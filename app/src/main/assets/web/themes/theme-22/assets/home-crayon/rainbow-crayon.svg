@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 28" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="crayonRainbow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#eb5449"/>
+      <stop offset="22%" stop-color="#f59645"/>
+      <stop offset="48%" stop-color="#fae054"/>
+      <stop offset="74%" stop-color="#8cd368"/>
+      <stop offset="100%" stop-color="#a88be8"/>
+    </linearGradient>
+    <pattern id="crayonGrain" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-28)">
+      <line x1="0" y1="3" x2="12" y2="3" stroke="rgba(255,255,255,0.28)" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="0" y1="8.5" x2="12" y2="8.5" stroke="rgba(60,35,20,0.08)" stroke-width="1.5" stroke-linecap="round"/>
+    </pattern>
+  </defs>
+  <rect width="520" height="28" fill="url(#crayonRainbow)"/>
+  <rect width="520" height="28" fill="url(#crayonGrain)"/>
+  <rect x="0" y="2" width="520" height="4" fill="rgba(255,255,255,0.34)"/>
+</svg>

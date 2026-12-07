@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="42" viewBox="0 0 580 42" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="glassTubeBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d4932a"/>
+      <stop offset="35%" stop-color="#f7cf75"/>
+      <stop offset="75%" stop-color="#b87418"/>
+      <stop offset="100%" stop-color="#7c4408"/>
+    </linearGradient>
+    <linearGradient id="caramelGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffd970"/>
+      <stop offset="22%" stop-color="#d88014"/>
+      <stop offset="48%" stop-color="#ffe285"/>
+      <stop offset="74%" stop-color="#c46b0c"/>
+      <stop offset="100%" stop-color="#8c4206"/>
+    </linearGradient>
+    <linearGradient id="caramelDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6e2e09"/>
+      <stop offset="28%" stop-color="#3d1504"/>
+      <stop offset="56%" stop-color="#84380c"/>
+      <stop offset="84%" stop-color="#381203"/>
+      <stop offset="100%" stop-color="#5c2407"/>
+    </linearGradient>
+    <linearGradient id="rightCapCream" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff8e2"/>
+      <stop offset="60%" stop-color="#f4dfaa"/>
+      <stop offset="100%" stop-color="#cfa452"/>
+    </linearGradient>
+    <clipPath id="tubeClip">
+      <rect x="4" y="4" width="572" height="34" rx="17"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer glass candy cylinder -->
+  <rect x="4" y="4" width="572" height="34" rx="17" fill="url(#glassTubeBg)" stroke="#8c5b14" stroke-width="1.5"/>
+
+  <g clip-path="url(#tubeClip)">
+    <!-- Full-bodied swirling golden caramel & dark chocolate ribbons filling the cylinder -->
+    <path d="M 0,10 C 48,-2 98,28 158,10 C 218,-6 274,28 336,11 C 398,-5 446,24 494,10 L 494,40 L 0,40 Z" fill="url(#caramelGold)"/>
+    <path d="M 0,26 C 54,10 108,38 168,20 C 228,2 288,38 352,19 C 410,3 454,30 494,18 L 494,42 L 0,42 Z" fill="url(#caramelDark)"/>
+    <path d="M 16,38 C 74,22 132,42 194,26 C 256,10 316,40 378,24 C 430,11 466,32 494,28 L 494,42 L 16,42 Z" fill="url(#caramelGold)" opacity="0.72"/>
+    <path d="M 8,18 C 64,3 120,29 180,13 C 240,-2 298,28 358,12 C 412,-1 454,22 490,14" fill="none" stroke="#fff3ba" stroke-width="2.6" stroke-linecap="round" opacity="0.78"/>
+
+    <!-- Cream-gold right meter chamber behind 86% -->
+    <rect x="482" y="4" width="96" height="34" fill="url(#rightCapCream)"/>
+    <line x1="482" y1="4" x2="482" y2="38" stroke="#9e6d20" stroke-width="1.4"/>
+
+    <!-- Crisp cylindrical white glass reflection streak -->
+    <rect x="14" y="7.2" width="552" height="4.2" rx="2.1" fill="#ffffff" opacity="0.78"/>
+    <rect x="14" y="34" width="552" height="2" rx="1" fill="#fff4c4" opacity="0.48"/>
+  </g>
+</svg>

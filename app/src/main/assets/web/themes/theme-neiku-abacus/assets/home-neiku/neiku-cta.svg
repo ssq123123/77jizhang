@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 152 48" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="brushedGold" x1="0" y1="0" x2="0" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCEAA8"/>
+      <stop offset="22%" stop-color="#ECC570"/>
+      <stop offset="65%" stop-color="#C8963E"/>
+      <stop offset="100%" stop-color="#A87624"/>
+    </linearGradient>
+    <linearGradient id="rimLight" x1="0" y1="0" x2="152" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF5C8"/>
+      <stop offset="50%" stop-color="#D7A74F"/>
+      <stop offset="100%" stop-color="#7B5114"/>
+    </linearGradient>
+  </defs>
+  <polygon points="10,1.5 142,1.5 150.5,10 150.5,38 142,46.5 10,46.5 1.5,38 1.5,10"
+           fill="url(#brushedGold)" stroke="url(#rimLight)" stroke-width="2"/>
+  <polygon points="12.5,5 139.5,5 147,12.5 147,35.5 139.5,43 12.5,43 5,35.5 5,12.5"
+           fill="none" stroke="#6B440E" stroke-width="1" opacity="0.65"/>
+  <circle cx="12" cy="12" r="1.5" fill="#5E3B0B" opacity="0.7"/>
+  <circle cx="140" cy="12" r="1.5" fill="#5E3B0B" opacity="0.7"/>
+  <circle cx="12" cy="36" r="1.5" fill="#5E3B0B" opacity="0.7"/>
+  <circle cx="140" cy="36" r="1.5" fill="#5E3B0B" opacity="0.7"/>
+</svg>

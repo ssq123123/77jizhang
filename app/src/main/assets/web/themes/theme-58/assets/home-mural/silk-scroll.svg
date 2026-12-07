@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 88" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="ssPaper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4e6ca"/>
+      <stop offset="50%" stop-color="#ebd8b4"/>
+      <stop offset="100%" stop-color="#dec59a"/>
+    </linearGradient>
+    <linearGradient id="ssRoller" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1f5349"/>
+      <stop offset="45%" stop-color="#358676"/>
+      <stop offset="100%" stop-color="#1b463e"/>
+    </linearGradient>
+    <linearGradient id="ssKnob" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8c6220"/>
+      <stop offset="50%" stop-color="#f2d286"/>
+      <stop offset="100%" stop-color="#8c6220"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Silk brocade mounting top & bottom edges -->
+  <rect x="11" y="8" width="170" height="72" fill="#d3b682" stroke="#8a6529" stroke-width="1.5"/>
+  <!-- Inner scroll parchment -->
+  <rect x="13" y="12" width="166" height="64" fill="url(#ssPaper)" stroke="#b89356" stroke-width="1"/>
+
+  <!-- Left wooden/malachite scroll roller + gilt knobs -->
+  <rect x="5" y="1" width="6.5" height="6" rx="1.5" fill="url(#ssKnob)" stroke="#5c3e10" stroke-width="1"/>
+  <rect x="5" y="81" width="6.5" height="6" rx="1.5" fill="url(#ssKnob)" stroke="#5c3e10" stroke-width="1"/>
+  <rect x="3.5" y="6" width="9.5" height="76" rx="3" fill="url(#ssRoller)" stroke="#4f3817" stroke-width="1.3"/>
+  <line x1="13" y1="8" x2="13" y2="80" stroke="#e8c577" stroke-width="1.2"/>
+
+  <!-- Right wooden/malachite scroll roller + gilt knobs -->
+  <rect x="180.5" y="1" width="6.5" height="6" rx="1.5" fill="url(#ssKnob)" stroke="#5c3e10" stroke-width="1"/>
+  <rect x="180.5" y="81" width="6.5" height="6" rx="1.5" fill="url(#ssKnob)" stroke="#5c3e10" stroke-width="1"/>
+  <rect x="179" y="6" width="9.5" height="76" rx="3" fill="url(#ssRoller)" stroke="#4f3817" stroke-width="1.3"/>
+  <line x1="179" y1="8" x2="179" y2="80" stroke="#e8c577" stroke-width="1.2"/>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 712 272" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="metalFrame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0ecf7"/>
+      <stop offset="18%" stop-color="#d5cde3"/>
+      <stop offset="78%" stop-color="#b6acc9"/>
+      <stop offset="100%" stop-color="#9387ac"/>
+    </linearGradient>
+    <linearGradient id="pinkHeader" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e81e7e"/>
+      <stop offset="52%" stop-color="#ff459f"/>
+      <stop offset="100%" stop-color="#eb2282"/>
+    </linearGradient>
+    <linearGradient id="yellowPlaque" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff252"/>
+      <stop offset="100%" stop-color="#ffd510"/>
+    </linearGradient>
+    <linearGradient id="silverPlaque" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbf9fe"/>
+      <stop offset="55%" stop-color="#e4deef"/>
+      <stop offset="100%" stop-color="#cbc2dc"/>
+    </linearGradient>
+    <radialGradient id="jellyAura" cx="73%" cy="46%" r="32%">
+      <stop offset="0%" stop-color="#ff70bc" stop-opacity="0.46"/>
+      <stop offset="65%" stop-color="#ffc4e4" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#fffbf7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pinkDiag" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <rect width="6" height="14" fill="#ff8ac0" fill-opacity="0.78"/>
+    </pattern>
+    <g id="screw">
+      <circle cx="0" cy="0" r="6.8" fill="#ebe6f4" stroke="#261b24" stroke-width="1.8"/>
+      <circle cx="0" cy="0" r="4.8" fill="none" stroke="#ffffff" stroke-width="1"/>
+      <line x1="-3.8" y1="2.4" x2="3.8" y2="-2.4" stroke="#4f425b" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <!-- Outer Brushed Lavender-Silver Analyzer Frame -->
+  <rect x="2" y="4" width="708" height="264" rx="22" fill="url(#metalFrame)" stroke="#1d151c" stroke-width="2.8"/>
+  <rect x="6" y="8" width="700" height="256" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.82" stroke-width="1.8"/>
+
+  <!-- Recessed Inner Analyzer Cavity -->
+  <polygon points="34,18 678,18 690,30 690,238 674,254 38,254 22,238 22,30"
+           fill="#fffaf5" stroke="#382531" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="34,18 678,18 690,30 690,238 674,254 38,254 22,238 22,30"
+           fill="url(#jellyAura)"/>
+
+  <!-- Top Hot-Pink Psychic Header Strip + White ECG Brainwave -->
+  <polygon points="34,19 678,19 689,30 689,58 23,58 23,30" fill="url(#pinkHeader)" stroke="#382531" stroke-width="2"/>
+  <polyline points="228,41 398,41 407,30 416,52 426,22 435,49 444,36 452,41 472,41"
+            fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Top-Left Chamfered Yellow Metal Plaque ("11月钱袋中枢") -->
+  <polygon points="44,9 232,9 242,19 242,52 232,60 44,60 34,52 34,19"
+           fill="url(#yellowPlaque)" stroke="#281820" stroke-width="2.4" stroke-linejoin="round"/>
+  <polygon points="47,13 229,13 237,21 237,49 229,56 47,56 39,49 39,21"
+           fill="none" stroke="#c88700" stroke-width="1.2"/>
+  <circle cx="44" cy="18" r="1.7" fill="#9c6a00"/>
+  <circle cx="232" cy="18" r="1.7" fill="#9c6a00"/>
+  <circle cx="44" cy="51" r="1.7" fill="#9c6a00"/>
+  <circle cx="232" cy="51" r="1.7" fill="#9c6a00"/>
+
+  <!-- Top-Right Riveted Brushed-Silver Plaque ("总预算 ¥3,200 >") -->
+  <rect x="466" y="12" width="222" height="46" rx="9" fill="url(#silverPlaque)" stroke="#281820" stroke-width="2.3"/>
+  <rect x="469" y="15" width="216" height="40" rx="7" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.8"/>
+  <circle cx="476" cy="35" r="2.4" fill="#a89eb9" stroke="#4a3e59" stroke-width="1.1"/>
+  <circle cx="678" cy="35" r="2.4" fill="#a89eb9" stroke="#4a3e59" stroke-width="1.1"/>
+
+  <!-- Bottom Pink-Striped Flyer Story Strip -->
+  <rect x="36" y="210" width="640" height="36" rx="5" fill="#ffeaf3" stroke="#dca6bd" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <rect x="42" y="215" width="76" height="26" rx="3" fill="url(#pinkDiag)"/>
+  <rect x="594" y="215" width="76" height="26" rx="3" fill="url(#pinkDiag)"/>
+
+  <!-- 4 Outer Metallic Analyzer Screws -->
+  <use href="#screw" transform="translate(15, 22)"/>
+  <use href="#screw" transform="translate(697, 22)"/>
+  <use href="#screw" transform="translate(15, 250)"/>
+  <use href="#screw" transform="translate(697, 250)"/>
+</svg>

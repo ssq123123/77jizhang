@@ -1,0 +1,17 @@
+<resources>
+    <style name="PocketFarmAppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#386F38</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#F5F8EF</item>
+        <item name="android:navigationBarColor">#F5F8EF</item>
+        <item name="android:windowBackground">#F5F8EF</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="PocketFarmAlertDialog" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#386F38</item>
+        <item name="android:colorBackground">#FFFDF3</item>
+        <item name="android:textColorPrimary">#243021</item>
+    </style>
+</resources>

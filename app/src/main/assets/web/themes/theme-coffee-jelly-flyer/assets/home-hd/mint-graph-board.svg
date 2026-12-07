@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 330">
+  <defs>
+    <pattern id="mmGrid" width="14" height="14.1" patternUnits="userSpaceOnUse">
+      <path d="M 14 0 L 0 0 0 14.1" fill="none" stroke="#c3ede1" stroke-width="0.95"/>
+    </pattern>
+    <radialGradient id="pinOrb" cx="34%" cy="28%" r="68%">
+      <stop offset="0%" stop-color="#ffe3f1"/>
+      <stop offset="32%" stop-color="#ff77bf"/>
+      <stop offset="76%" stop-color="#ea1c82"/>
+      <stop offset="100%" stop-color="#960b50"/>
+    </radialGradient>
+    <linearGradient id="pinNeedle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <g id="cornerTack">
+      <ellipse cx="10" cy="14" rx="11" ry="5.5" transform="rotate(35 10 14)" fill="#133b32" fill-opacity="0.28"/>
+      <polygon points="4,4 16,16 12,18 1,7" fill="url(#pinNeedle)" stroke="#1d151c" stroke-width="1.8" stroke-linejoin="round"/>
+      <ellipse cx="2" cy="3" rx="7.5" ry="5" transform="rotate(-42 2 3)" fill="#d61874" stroke="#1d151c" stroke-width="2"/>
+      <circle cx="-4.5" cy="-4.5" r="11.2" fill="url(#pinOrb)" stroke="#1d151c" stroke-width="2.3"/>
+      <ellipse cx="-8.2" cy="-8.2" rx="4.2" ry="2.6" transform="rotate(-32 -8.2 -8.2)" fill="#ffffff" fill-opacity="0.92"/>
+    </g>
+  </defs>
+
+  <!-- Outer Mint-Aqua Board (x=12..732, w=720 aligns flush with 720ru cards!) -->
+  <rect x="12" y="14" width="720" height="302" rx="16" fill="#7be8cf" stroke="#1c4a40" stroke-width="2.6"/>
+  <rect x="16" y="18" width="712" height="294" rx="13" fill="none" stroke="#dcfff5" stroke-width="1.8"/>
+
+  <!-- Inner Millimeter Graph-Paper Sheet (x=22..722, w=700; y=24..306, h=282) -->
+  <rect x="22" y="24" width="700" height="282" rx="9" fill="#edfcf7"/>
+  <rect x="22" y="24" width="700" height="282" rx="9" fill="url(#mmGrid)"/>
+  <rect x="22" y="24" width="700" height="282" rx="9" fill="none" stroke="#5ecbb1" stroke-width="2"/>
+
+  <!-- Exact 5x2 Cell Dividers (5 cols x 140 = 700; 2 rows x 141 = 282) -->
+  <g stroke="#66ccb3" stroke-width="2">
+    <line x1="162" y1="24" x2="162" y2="306"/>
+    <line x1="302" y1="24" x2="302" y2="306"/>
+    <line x1="442" y1="24" x2="442" y2="306"/>
+    <line x1="582" y1="24" x2="582" y2="306"/>
+    <line x1="22" y1="165" x2="722" y2="165"/>
+  </g>
+
+  <!-- 4 Glossy Pink 3D Pushpins Protruding Outside the 4 Corners -->
+  <use href="#cornerTack" transform="translate(18, 19)"/>
+  <use href="#cornerTack" transform="translate(726, 19) scale(-1, 1)"/>
+  <use href="#cornerTack" transform="translate(18, 311) scale(1, -1)"/>
+  <use href="#cornerTack" transform="translate(726, 311) scale(-1, -1)"/>
+</svg>

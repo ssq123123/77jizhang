@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <!-- Non-distorting 9-slice classical hotel concierge ledger card (notches only in 28x28 corners!) -->
+  <path d="M18 2 H222 A14 14 0 0 0 236 16 V144 A14 14 0 0 0 222 158 H18 A14 14 0 0 0 4 144 V16 A14 14 0 0 0 18 2 Z"
+        fill="#f1c1ca" stroke="#241219" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="14" y="10" width="212" height="140" rx="3" fill="#fbf0e4" stroke="#b58d7e" stroke-width="1.3" stroke-dasharray="3.5 2.5"/>
+</svg>

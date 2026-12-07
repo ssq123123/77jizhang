@@ -1,0 +1,1067 @@
+/* Theme 07 ("林间蜂蜜储藏室") — Ultra-HD @3x Home & Bottom Navigation Rebuild.
+   Every single rule in this stylesheet is strictly scoped to html[data-ledger-theme="theme-woodland-honey-larder"]. */
+
+html[data-ledger-theme="theme-woodland-honey-larder"] {
+  --hu: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --honey-cream-canvas: #fcf6e6;
+  --honey-cream-warm: #f8eed6;
+  --honey-espresso: #3b220f;
+  --honey-chestnut: #4e1f0d;
+  --honey-bark-muted: #664528;
+  --honey-header-art: url('assets/home-honey/honey-tree-header.webp');
+  --honey-nav-h: max(60px, calc(120 * var(--hu)));
+  --budget-nav-height: var(--honey-nav-h);
+  --budget-nav-lift: 0px;
+  --budget-nav-clearance: calc(var(--honey-nav-h) + 1.65rem);
+}
+
+/* ---------- 1. Sunlit Hollow-Oak "储蜜树洞" Storybook Header ---------- */
+html[data-ledger-theme="theme-woodland-honey-larder"] .tab-window.home-window {
+  --home-status-scene-content: none;
+  --hub-wash: var(--honey-cream-canvas);
+  --home-status-tint: rgba(255, 249, 232, 0.24);
+  background:
+    var(--home-status-scrim),
+    var(--honey-header-art) center top / min(100%, var(--native-page-max-width, 560px)) auto no-repeat,
+    var(--honey-cream-canvas);
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home.service-home {
+  --hub-edge: calc(18 * var(--hu));
+  --hub-gap: calc(12 * var(--hu));
+  background:
+    var(--honey-header-art) center calc(0px - var(--home-status-inset, 0px)) / 100% auto no-repeat,
+    var(--honey-cream-canvas);
+  color: var(--honey-espresso);
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .honey-tree-header {
+  display: block;
+  inline-size: 100%;
+  block-size: max(0px, calc(280 * var(--hu) - var(--home-status-inset, 0px)));
+  background: transparent;
+  pointer-events: none;
+}
+
+/* ---------- 2. Woodland Branch & Dripping Honey Search Capsule + Storybook Quick Rail ---------- */
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-search-zone {
+  position: sticky;
+  top: 0;
+  z-index: 6;
+  margin-top: calc(-10 * var(--hu));
+  padding: calc(2 * var(--hu)) calc(14 * var(--hu)) calc(6 * var(--hu));
+  gap: calc(7 * var(--hu));
+  background: linear-gradient(
+    180deg,
+    rgba(252, 246, 230, 0) 0%,
+    rgba(252, 246, 230, 0.92) 24%,
+    var(--honey-cream-canvas) 45%,
+    var(--honey-cream-canvas) 100%
+  );
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-search-capsule {
+  position: relative;
+  overflow: visible;
+  min-height: max(40px, calc(82 * var(--hu)));
+  padding: calc(8 * var(--hu)) max(76px, calc(160 * var(--hu))) calc(8 * var(--hu)) calc(42 * var(--hu));
+  gap: calc(8 * var(--hu));
+  border: 0;
+  border-radius: calc(28 * var(--hu));
+  background: transparent url('assets/home-honey/branch-search.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 3px 6px rgba(84, 48, 16, 0.14));
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-omni-icon {
+  width: max(18px, calc(34 * var(--hu)));
+  height: max(18px, calc(34 * var(--hu)));
+  border-radius: 0;
+  background: none;
+  color: #6b431f;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-omni-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-omni-icon svg path:nth-of-type(2) {
+  display: none;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-omni-copy {
+  min-width: 0;
+  padding-inline-end: 6px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-omni-copy b {
+  color: var(--honey-espresso);
+  font-size: max(10.5px, calc(22 * var(--hu)));
+  font-weight: 780;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-omni-cta {
+  position: absolute;
+  right: calc(18 * var(--hu));
+  top: calc(11 * var(--hu));
+  z-index: 2;
+  min-width: max(64px, calc(134 * var(--hu)));
+  height: max(32px, calc(66 * var(--hu)));
+  padding: 0 calc(16 * var(--hu)) calc(12 * var(--hu));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-honey/honey-cta.svg') center top / 100% 100% no-repeat;
+  box-shadow: none;
+  color: #381e0a;
+  font-size: max(11px, calc(23.5 * var(--hu)));
+  font-weight: 880;
+  letter-spacing: 0.02em;
+  text-shadow: 0 1px 0 rgba(255, 251, 224, 0.85);
+}
+
+/* Quick Search Rail with Leaf Sprig & Warm Golden-Cream Storybook Pills */
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-quick-rail {
+  justify-content: space-between;
+  align-items: center;
+  gap: calc(8 * var(--hu));
+  padding: calc(2 * var(--hu)) calc(10 * var(--hu)) 0;
+  overflow-x: auto;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-rail-face svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-rail-label {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(3 * var(--hu));
+  margin: 0;
+  color: var(--honey-espresso);
+  font-size: max(11.5px, calc(23.5 * var(--hu)));
+  font-weight: 860;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-rail-label::after {
+  content: "";
+  display: inline-block;
+  width: max(14px, calc(27 * var(--hu)));
+  height: max(13px, calc(24 * var(--hu)));
+  background: url('assets/home-honey/leaf-sprig.svg') center / contain no-repeat;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-rail-chip {
+  flex: 1 1 auto;
+  justify-content: center;
+  min-height: max(21px, calc(40 * var(--hu)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-rail-face {
+  width: 100%;
+  justify-content: center;
+  height: max(20px, calc(38 * var(--hu)));
+  padding: 0 calc(14 * var(--hu));
+  border: 1.5px solid #ba8e45;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fdefc3 0%, #f5da91 100%);
+  box-shadow:
+    inset 0 1.2px 0 #fffdf3,
+    0 2px 4px rgba(124, 84, 24, 0.12);
+  color: var(--honey-espresso);
+  font-size: max(10px, calc(20 * var(--hu)));
+  font-weight: 780;
+}
+
+/* ---------- 3. Four Primary Twisted-Twig & Dripping-Honey Frames ---------- */
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-primary {
+  position: relative;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: calc(8 * var(--hu));
+  padding: calc(2 * var(--hu)) calc(18 * var(--hu)) calc(8 * var(--hu));
+  background: var(--honey-cream-canvas);
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-primary::before {
+  content: none;
+  display: none;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-service {
+  min-height: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-primary .hub-service {
+  position: relative;
+  overflow: visible;
+  aspect-ratio: 184 / 168;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 0;
+  padding: calc(12 * var(--hu)) calc(8 * var(--hu)) calc(12 * var(--hu));
+  border-radius: calc(20 * var(--hu));
+  background: transparent url('assets/home-honey/twig-frame.svg') center / 100% 100% no-repeat;
+  filter: drop-shadow(0 3px 5px rgba(84, 50, 18, 0.13));
+  color: var(--honey-espresso);
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-primary .hub-service:is([data-service="books"], [data-service="aa"])::after {
+  content: "";
+  position: absolute;
+  top: calc(-4 * var(--hu));
+  right: calc(4 * var(--hu));
+  width: max(18px, calc(34 * var(--hu)));
+  height: max(14px, calc(26 * var(--hu)));
+  background: url('assets/home-honey/bee-pin.svg') center / contain no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-primary .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 88%;
+  height: 76%;
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-icon > img {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-primary .hub-label {
+  position: relative;
+  z-index: 2;
+  margin-top: calc(-10 * var(--hu));
+  padding: 0 calc(6 * var(--hu));
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--honey-espresso);
+  font-size: max(12.5px, calc(26 * var(--hu)));
+  font-weight: 880;
+  line-height: 1.08;
+  letter-spacing: 0.01em;
+  text-shadow:
+    0 1.8px 0 #fffbf0,
+    1.8px 0 0 #fffbf0,
+    -1.8px 0 0 #fffbf0,
+    0 -1.8px 0 #fffbf0;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-badge:not([hidden]) {
+  z-index: 4;
+  top: 2%;
+  left: auto;
+  right: 6%;
+  min-width: max(16px, calc(28 * var(--hu)));
+  height: max(16px, calc(28 * var(--hu)));
+  padding: 0 calc(6 * var(--hu));
+  border: 1.5px solid #fff8e6;
+  background: linear-gradient(180deg, #d8432e, #a32616);
+  color: #ffffff;
+  box-shadow: 0 2px 4px rgba(68, 28, 12, 0.35);
+}
+
+/* ---------- 4. Ten Secondary Services: 5x2 Golden Translucent Honeycomb Grid ---------- */
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-body {
+  min-height: 0;
+  padding: calc(4 * var(--hu)) calc(18 * var(--hu)) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: var(--honey-cream-canvas);
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-services {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: stretch;
+  column-gap: calc(5 * var(--hu));
+  row-gap: calc(6 * var(--hu));
+  margin: 0 0 calc(10 * var(--hu));
+  padding: calc(2 * var(--hu)) 0 calc(4 * var(--hu));
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-services .hub-service {
+  position: relative;
+  overflow: visible;
+  aspect-ratio: 180 / 192;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 0;
+  padding: calc(13 * var(--hu)) calc(8 * var(--hu)) calc(34 * var(--hu));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-honey/honeycomb-cell.svg') center / 100% 100% no-repeat;
+  filter: drop-shadow(0 2px 4px rgba(154, 98, 14, 0.16));
+  color: var(--honey-espresso);
+}
+
+/* Curved storybook warning motto above 10th cell ("吃太胖卡住啦·克制！") */
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-services .hub-service[data-service="cooling"]::before {
+  content: "";
+  position: absolute;
+  top: calc(-14 * var(--hu));
+  left: -7%;
+  right: -7%;
+  height: calc(56 * var(--hu));
+  background: url('assets/home-honey/cooling-arch-text.svg') center top / 100% 100% no-repeat;
+  pointer-events: none;
+  z-index: 3;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-services .hub-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 84%;
+  height: 64%;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-services .hub-label {
+  color: var(--honey-espresso);
+  font-size: clamp(8.5px, calc(17.5 * var(--hu)), 11.5px);
+  font-weight: 840;
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+  text-shadow: 0 1px 0 rgba(255, 251, 228, 0.9);
+}
+
+/* ---------- 5. Woodland Tree-Branch, Mushroom & Daisy Wallet Cockpit ---------- */
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-cockpit {
+  margin: 0 calc(-4 * var(--hu)) calc(12 * var(--hu));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home #hub-month-budget,
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-cockpit[data-has-dock] .hub-cockpit-stage,
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-cockpit-stage.is-over {
+  overflow: visible;
+  border: 0;
+  border-radius: calc(22 * var(--hu));
+  background: transparent url('assets/home-honey/woodland-cockpit.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 4px 10px rgba(78, 46, 16, 0.16));
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-stage-btn {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: calc(28 * var(--hu)) calc(36 * var(--hu)) calc(30 * var(--hu)) calc(46 * var(--hu));
+  border: 0;
+  background: transparent;
+  color: var(--honey-espresso);
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-stage-eyebrow {
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(6 * var(--hu));
+  margin-bottom: calc(8 * var(--hu));
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-eyebrow-left {
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: calc(8 * var(--hu));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-stage-title {
+  color: var(--honey-chestnut);
+  font-size: max(14px, calc(30.5 * var(--hu)));
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-status-chip {
+  height: max(18px, calc(34 * var(--hu)));
+  padding: 0 calc(12 * var(--hu));
+  gap: calc(6 * var(--hu));
+  border-radius: 999px;
+  font-size: max(9.5px, calc(19 * var(--hu)));
+  font-weight: 780;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-status-chip.is-mint {
+  background: linear-gradient(180deg, #fde8a3 0%, #f5ca5d 100%);
+  border: 1.5px solid #c9942c;
+  color: #48270a;
+  box-shadow: inset 0 1px 0 rgba(255, 253, 236, 0.85);
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-status-chip.is-mint i {
+  width: max(6px, calc(11 * var(--hu)));
+  height: max(6px, calc(11 * var(--hu)));
+  background: #c84b1c;
+  box-shadow: 0 0 0 1px rgba(255, 248, 220, 0.8);
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-status-chip.is-butter {
+  background: #ffe8a8;
+  border: 1.5px solid #cf9428;
+  color: #5c3309;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-status-chip.is-danger {
+  background: #fbd9d2;
+  border: 1.5px solid #c44a38;
+  color: #872014;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-stage-total {
+  flex: none;
+  gap: calc(2 * var(--hu));
+  color: var(--honey-espresso);
+  font-size: max(10.5px, calc(22 * var(--hu)));
+  font-weight: 760;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-stage-total b {
+  color: var(--honey-chestnut);
+  font-size: max(12px, calc(26 * var(--hu)));
+  font-weight: 880;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-stage-total svg {
+  width: calc(20 * var(--hu));
+  height: calc(20 * var(--hu));
+  color: var(--honey-chestnut);
+}
+
+/* Stacked Left Figures (本月剩余可花 above 今日安心花·滚存) + Wide Right Pooh & HUNNY Meadow */
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-cp-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.22fr);
+  grid-template-rows: auto auto;
+  align-items: center;
+  column-gap: calc(4 * var(--hu));
+  row-gap: calc(6 * var(--hu));
+  margin-bottom: calc(6 * var(--hu));
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-hero-main {
+  grid-column: 1;
+  grid-row: 1;
+  align-self: end;
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-hero-caption {
+  display: block;
+  margin-bottom: calc(2 * var(--hu));
+  color: var(--honey-espresso);
+  font-size: max(10.5px, calc(21 * var(--hu)));
+  font-weight: 760;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-hero-figure {
+  white-space: nowrap;
+  color: var(--honey-chestnut);
+  line-height: 1.02;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-hero-figure :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  margin: 0;
+  color: var(--honey-chestnut);
+  font-size: max(22px, calc(50 * var(--hu)));
+  font-weight: 900;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-hero-figure.is-long :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  font-size: max(17px, calc(37 * var(--hu)));
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-hero-figure.is-danger :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  color: #b42d1e;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-safe-plinth {
+  grid-column: 1;
+  grid-row: 2;
+  align-self: start;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-safe-top {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0;
+  margin-bottom: calc(2 * var(--hu));
+  color: var(--honey-espresso);
+  font-size: max(10.5px, calc(20.5 * var(--hu)));
+  font-weight: 760;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-safe-top em.is-warn {
+  font-style: normal;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-safe-top em::before {
+  content: " · ";
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-safe-val {
+  justify-content: flex-start;
+  white-space: nowrap;
+  color: var(--honey-chestnut);
+  line-height: 1.04;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-safe-val :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  margin: 0;
+  color: var(--honey-chestnut);
+  font-size: max(18px, calc(41 * var(--hu)));
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-clay-art,
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-unconf-art {
+  content: url('assets/home-honey/bear-hunny-meadow.webp');
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-clay-art {
+  display: block !important;
+  grid-column: 2;
+  grid-row: 1 / 3;
+  justify-self: end;
+  width: 108%;
+  max-width: calc(400 * var(--hu));
+  height: auto;
+  max-height: calc(228 * var(--hu));
+  aspect-ratio: 560 / 480;
+  margin: calc(-18 * var(--hu)) calc(-4 * var(--hu)) calc(-12 * var(--hu)) calc(-12 * var(--hu));
+  object-fit: contain;
+  filter: none;
+}
+
+/* Dripping Golden Honey Progress Bar + Cute Buzzing Bee & Cream "今日 XX%" Pill */
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-ruler-burn,
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-ruler-reserved {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-ruler-block {
+  position: relative;
+  padding-top: calc(2 * var(--hu));
+  padding-inline-start: max(14px, calc(24 * var(--hu)));
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-ruler-wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  align-items: center;
+  gap: calc(8 * var(--hu));
+  height: auto;
+  margin: 0 0 calc(10 * var(--hu));
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-ruler-track {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: max(15px, calc(28 * var(--hu)));
+  border: 1.8px solid #b68d52;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f1e3c2 0%, #fcf4e2 100%);
+  box-shadow: inset 0 2px 3px rgba(120, 82, 28, 0.16);
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .toy25-calendar-fill {
+  display: block !important;
+  position: absolute;
+  left: -2px;
+  top: -2px;
+  min-width: 28%;
+  max-width: calc(100% + 4px);
+  height: max(25px, calc(46 * var(--hu)));
+  border-radius: 0;
+  background: transparent url('assets/home-honey/honey-bar.svg') left top / 100% 100% no-repeat;
+  pointer-events: none;
+  z-index: 2;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-ruler-pin {
+  position: static !important;
+  left: auto !important;
+  transform: none !important;
+  display: inline-flex !important;
+  flex-direction: row !important;
+  align-items: center;
+  gap: calc(5 * var(--hu));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-pin-dot {
+  order: 1;
+  display: block;
+  width: max(23px, calc(44 * var(--hu)));
+  height: max(17px, calc(33 * var(--hu)));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-honey/bee-pin.svg') center / contain no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-pin-tag {
+  order: 2;
+  position: static;
+  margin: 0;
+  padding: calc(3.5 * var(--hu)) calc(14 * var(--hu));
+  border: 1.5px solid #bda06d;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fdf8ea 0%, #f3e4c2 100%);
+  box-shadow: inset 0 1px 0 #ffffff;
+  color: var(--honey-espresso);
+  font-size: max(10px, calc(20.5 * var(--hu)));
+  font-weight: 840;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-story-row {
+  padding-inline-start: calc(38 * var(--hu));
+  padding-inline-end: 0;
+  gap: 0.12rem 0.25rem;
+  color: var(--honey-espresso);
+  font-size: max(10px, calc(20.5 * var(--hu)));
+  font-weight: 760;
+  line-height: 1.22;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-story-row :is(b, small, .hub-story-sep, .is-coral b, .is-sky b) {
+  color: var(--honey-espresso);
+  font-size: inherit;
+  font-weight: 820;
+}
+
+/* Unconfigured Budget & Auxiliary States */
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-stage-btn.is-unconfigured {
+  min-height: calc(188 * var(--hu));
+  padding: calc(24 * var(--hu)) calc(34 * var(--hu));
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-unconf-art {
+  width: calc(156 * var(--hu));
+  height: auto;
+  aspect-ratio: 580 / 380;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-cockpit-seam {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-cockpit-dock {
+  margin-top: calc(8 * var(--hu));
+  padding: calc(12 * var(--hu)) calc(18 * var(--hu));
+  border: 1.5px solid var(--h-edge);
+  border-radius: calc(16 * var(--hu));
+  background: var(--h-folio);
+  box-shadow: var(--h-edge-light);
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home #hub-data-error .hub-error {
+  min-height: 3.1rem;
+  border: 1px solid var(--h-edge);
+  border-radius: 0.9rem;
+  background: var(--h-folio);
+  color: var(--t2-danger-ink);
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home #hub-data-error .hub-error::before {
+  content: "";
+  flex: 0 0 2.48rem;
+  align-self: stretch;
+  background: url('assets/objects/receipt.webp') center / contain no-repeat;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-error button {
+  border: 1px solid var(--h-edge);
+  background: #f8eacb;
+  color: #70421b;
+}
+
+/* ---------- 6. Ongoing Accounts (#hub-channel): Dripping Honey Pill + Pipe Strip + Parchment Motto ---------- */
+html[data-ledger-theme="theme-woodland-honey-larder"] #home.service-home .hub-channel {
+  margin: 0 0 calc(0px - var(--budget-nav-clearance));
+  padding: 0 0 calc(var(--budget-nav-clearance) + 1rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home.service-home .hub-sticky-head {
+  position: relative;
+  top: auto;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: calc(4 * var(--hu));
+  margin: 0 0 calc(14 * var(--hu));
+  padding: calc(3 * var(--hu)) calc(10 * var(--hu)) calc(3 * var(--hu)) calc(4 * var(--hu));
+  border: 1.6px solid #c9ab76;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fcf6e6 0%, #f5e8cb 100%);
+  box-shadow:
+    inset 0 1px 0 #fffdf7,
+    0 2px 5px rgba(96, 62, 20, 0.10);
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home.service-home .hub-crown {
+  position: relative;
+  flex: none;
+  margin: calc(-4 * var(--hu)) 0 calc(-16 * var(--hu)) calc(-4 * var(--hu));
+  padding: calc(9 * var(--hu)) calc(24 * var(--hu)) calc(21 * var(--hu));
+  background: transparent url('assets/home-honey/honey-pill.svg') center top / 100% 100% no-repeat;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-woodland-honey-larder"] #home.service-home .hub-crown-actions {
+  display: none;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home.service-home .hub-crown-title {
+  color: #391f0b;
+  font-size: max(12px, calc(24 * var(--hu)));
+  font-weight: 880;
+  line-height: 1.1;
+  white-space: nowrap;
+  text-shadow: 0 1px 0 rgba(255, 250, 224, 0.8);
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home.service-home .hub-seg-bar {
+  flex: 1 1 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home.service-home .hub-seg-btn {
+  position: relative;
+  flex: 1 1 auto;
+  justify-content: center;
+  min-width: 0;
+  min-height: max(22px, calc(38 * var(--hu)));
+  height: auto;
+  padding: calc(2 * var(--hu)) calc(4 * var(--hu));
+  border: 0;
+  border-left: 1.5px solid #bfa373;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #4d3018;
+  font-size: max(10px, calc(20.5 * var(--hu)));
+  font-weight: 760;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  background: transparent;
+  box-shadow: none;
+  color: #351b08;
+  font-weight: 900;
+  text-decoration: underline;
+  text-decoration-color: #e69d1e;
+  text-decoration-thickness: 2.2px;
+  text-underline-offset: 3px;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+/* Cream Parchment Motto Strip with Gingham Honey Jar on Left & Woodland Leaf on Right */
+html[data-ledger-theme="theme-woodland-honey-larder"] #home.service-home .hub-feed {
+  gap: calc(12 * var(--hu));
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home.service-home .hub-feed::before {
+  content: "过冬储备十罐椴树蜜心愿单 · 只要有一罐甜蜂蜜日子就无比富足";
+  display: flex;
+  align-items: center;
+  min-height: max(30px, calc(56 * var(--hu)));
+  margin: 0 calc(8 * var(--hu));
+  padding: calc(6 * var(--hu)) calc(42 * var(--hu)) calc(6 * var(--hu)) calc(74 * var(--hu));
+  border: 1.5px solid #d4b987;
+  border-radius: calc(14 * var(--hu));
+  background:
+    url('assets/home-honey/motto-crock.webp') left calc(10 * var(--hu)) center / calc(54 * var(--hu)) calc(54 * var(--hu)) no-repeat,
+    url('assets/home-honey/leaf-sprig.svg') right calc(10 * var(--hu)) center / calc(28 * var(--hu)) calc(25 * var(--hu)) no-repeat,
+    linear-gradient(180deg, #fcf6e6 0%, #f4e6c6 100%);
+  box-shadow:
+    inset 0 1px 0 #fffdf7,
+    0 2px 5px rgba(96, 62, 20, 0.08);
+  color: var(--honey-espresso);
+  font-size: max(10px, calc(20 * var(--hu)));
+  font-weight: 820;
+  line-height: 1.25;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #home :is(.hub-spotlight, .hub-ed-sheet, .hub-gauge-card, .hub-stage-hero, .hub-empty-stage) {
+  border: 1.5px solid #d4b987;
+  border-radius: calc(16 * var(--hu));
+  background: #fffcf4;
+  box-shadow: 0 2px 6px rgba(92, 58, 20, 0.08);
+}
+
+/* ---------- 7. Intertwined Woodland Tree-Branch & Daisy-Vine Bottom Nav Dock ---------- */
+html[data-ledger-theme="theme-woodland-honey-larder"] #primary-navigation.budget-nav {
+  isolation: isolate;
+  box-sizing: border-box;
+  grid-template-columns: 1fr 1fr 1.22fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--honey-nav-h);
+  bottom: 0;
+  padding: 0 calc(8 * var(--hu));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-honey/woodland-dock.svg') center bottom / 100% 100% no-repeat;
+  box-shadow: 0 -3px 12px rgba(48, 28, 10, 0.22);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  overflow: visible;
+  contain: none;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #primary-navigation.budget-nav::before,
+html[data-ledger-theme="theme-woodland-honey-larder"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-woodland-honey-larder"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #primary-navigation .nav-item,
+html[data-ledger-theme="theme-woodland-honey-larder"] #primary-navigation .nav-item[aria-current] {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #primary-navigation #manual-add {
+  z-index: 2;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0 0 calc(7 * var(--hu));
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #primary-navigation .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(35px, calc(74 * var(--hu)));
+  height: max(35px, calc(74 * var(--hu)));
+  margin-top: calc(-26 * var(--hu));
+  stroke: none;
+  fill: none;
+  filter: drop-shadow(0 2px 4px rgba(42, 22, 6, 0.38));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(48px, calc(104 * var(--hu)));
+  height: max(48px, calc(104 * var(--hu)));
+  margin-top: calc(-48 * var(--hu));
+  filter: drop-shadow(0 3px 6px rgba(44, 24, 6, 0.45));
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #primary-navigation .nav-face > span,
+html[data-ledger-theme="theme-woodland-honey-larder"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+  position: static;
+  inset: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 1;
+  clip-path: none;
+  transform: none;
+  margin: calc(-6 * var(--hu)) 0 0;
+  padding: calc(2.5 * var(--hu)) calc(15 * var(--hu)) calc(3 * var(--hu));
+  border: 1.5px solid #a67830;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fdefc4 0%, #f1d386 100%);
+  box-shadow:
+    inset 0 1px 0 #fffdf4,
+    0 2px 4px rgba(48, 26, 8, 0.34);
+  color: #3b210e;
+  font-size: max(10.5px, calc(20.5 * var(--hu)));
+  font-weight: 840;
+  line-height: 1.1;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-woodland-honey-larder"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span,
+html[data-ledger-theme="theme-woodland-honey-larder"] #primary-navigation .nav-item[aria-current] .nav-face > span {
+  border-color: #7d4a10;
+  background: linear-gradient(180deg, #fff5cc 0%, #f8c84e 100%);
+  color: #2a1506;
+  font-weight: 900;
+  outline: none;
+}
+
+/* ---------- 8. Narrow 320px Viewport Adaptations (Zero Overflow) ---------- */
+@media (max-width: 368px) {
+  html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-search-zone {
+    padding-inline: calc(10 * var(--hu));
+  }
+  html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-search-capsule {
+    padding-inline: calc(34 * var(--hu)) 74px;
+  }
+  html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-omni-cta {
+    right: 7px;
+    min-width: 56px;
+    padding-inline: 8px;
+    font-size: 10.5px;
+  }
+  html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-rail-face {
+    padding-inline: 8px;
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-primary,
+  html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-body {
+    padding-inline: calc(12 * var(--hu));
+  }
+  html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-services .hub-service {
+    padding: calc(18 * var(--hu)) calc(4 * var(--hu)) calc(30 * var(--hu));
+  }
+  html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-services .hub-label {
+    font-size: 7.8px;
+    letter-spacing: -0.05em;
+  }
+  html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-stage-btn {
+    padding: max(14px, calc(26 * var(--hu))) calc(26 * var(--hu)) max(15px, calc(32 * var(--hu))) calc(38 * var(--hu));
+  }
+  html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-ruler-block {
+    padding-inline-start: 14px;
+  }
+  html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-story-row {
+    padding-inline-start: 22px;
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-clay-art {
+    width: 100%;
+    max-width: calc(320 * var(--hu));
+    margin: calc(-8 * var(--hu)) 0 calc(-6 * var(--hu)) calc(-8 * var(--hu));
+  }
+  html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-status-chip {
+    padding-inline: 6px;
+    font-size: 9px;
+  }
+  html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-hero-figure :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+    font-size: 19px;
+  }
+  html[data-ledger-theme="theme-woodland-honey-larder"] #home .hub-safe-val :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+    font-size: 16px;
+  }
+  html[data-ledger-theme="theme-woodland-honey-larder"] #home.service-home .hub-crown {
+    padding-inline: 10px;
+  }
+  html[data-ledger-theme="theme-woodland-honey-larder"] #home.service-home .hub-seg-btn {
+    padding-inline: 2px;
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-woodland-honey-larder"] #primary-navigation .nav-face > span,
+  html[data-ledger-theme="theme-woodland-honey-larder"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+    padding-inline: 6px;
+    font-size: 9.5px;
+  }
+}

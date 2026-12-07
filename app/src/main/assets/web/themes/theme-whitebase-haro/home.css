@@ -1,0 +1,961 @@
+/* White Base Hangar & Haro Tactical Cockpit Home (768x1376 master scale). */
+html[data-ledger-theme="theme-whitebase-haro"] {
+  --wb-u: min(calc(100vw / 768), calc(var(--native-page-max-width, 560px) / 768));
+  --wb-hangar-scene: url("assets/home-hangar/hangar-bay.webp");
+  --wb-deck: #e7ecf3;
+  --wb-gunmetal: #1b2330;
+  --wb-nav-h: max(54px, calc(104 * var(--wb-u)));
+  --budget-nav-clearance: calc(var(--wb-nav-h) + 1.45rem);
+}
+
+html[data-ledger-theme="theme-whitebase-haro"] .tab-window.home-window {
+  --hub-wash: var(--wb-deck);
+  --home-status-scene-content: none;
+  background: var(--wb-deck) var(--wb-hangar-scene) center top / min(100%, var(--native-page-max-width, 560px)) auto no-repeat;
+}
+
+#home.service-home {
+  --hub-edge: calc(28 * var(--wb-u));
+  --hub-gap: calc(14 * var(--wb-u));
+  --hub-search-height: calc(138 * var(--wb-u));
+  background: var(--wb-deck);
+  color: #111824;
+}
+
+#home::before {
+  content: none;
+  display: none;
+}
+
+#home .wb-hangar-scene {
+  display: block;
+  block-size: max(0px, calc(246 * var(--wb-u) - var(--home-status-inset, 0px)));
+  background: var(--wb-hangar-scene) center calc(0px - var(--home-status-inset, 0px)) / 100% auto no-repeat;
+  pointer-events: none;
+}
+
+/* ---------- 1. Tactical Search Bar & Quick Rail ---------- */
+#home .hub-search-zone {
+  gap: calc(13 * var(--wb-u));
+  padding: 0 var(--hub-edge) calc(15 * var(--wb-u));
+  background:
+    linear-gradient(#1b2330, #1b2330) center calc(36 * var(--wb-u)) / 100% 1.5px no-repeat,
+    linear-gradient(90deg, #3d4d63 0 50%, #c1cad6 50% 100%) center top / 100% calc(36 * var(--wb-u)) no-repeat,
+    var(--wb-deck);
+  box-shadow: none;
+}
+
+#home .hub-search-capsule {
+  gap: calc(12 * var(--wb-u));
+  min-height: max(38px, calc(71 * var(--wb-u)));
+  padding: calc(8 * var(--wb-u)) calc(11 * var(--wb-u)) calc(8 * var(--wb-u)) calc(24 * var(--wb-u));
+  border: 0;
+  border-radius: calc(12 * var(--wb-u));
+  background: transparent url("assets/home-hangar/search-bar.svg") center / 100% 100% no-repeat;
+  box-shadow: 0 calc(3 * var(--wb-u)) calc(6 * var(--wb-u)) rgb(22 32 48 / 14%);
+}
+
+#home .hub-omni-icon {
+  inline-size: max(18px, calc(36 * var(--wb-u)));
+  block-size: max(18px, calc(36 * var(--wb-u)));
+  border-radius: 0;
+  background: transparent;
+  color: #cd332c;
+}
+
+#home .hub-omni-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+#home .hub-omni-copy,
+#home .hub-omni-copy b {
+  color: #101722;
+  font-size: max(11px, calc(23.5 * var(--wb-u)));
+  font-weight: 780;
+  letter-spacing: -.015em;
+}
+
+#home .hub-omni-cta {
+  height: max(26px, calc(52 * var(--wb-u)));
+  padding-inline: calc(20 * var(--wb-u));
+  border: 0;
+  border-radius: calc(8 * var(--wb-u));
+  background: transparent url("assets/home-hangar/cta-red.svg") center / 100% 100% no-repeat;
+  box-shadow: 0 1px 2px rgb(20 28 40 / 24%);
+  color: #ffffff;
+  font-size: max(11px, calc(23.5 * var(--wb-u)));
+  font-weight: 800;
+  letter-spacing: .02em;
+}
+
+#home .hub-quick-rail {
+  gap: calc(11 * var(--wb-u));
+  padding: 0 calc(8 * var(--wb-u));
+}
+
+#home .hub-rail-label {
+  margin: 0 calc(2 * var(--wb-u)) 0 0;
+  color: #101722;
+  font-size: max(11px, calc(24 * var(--wb-u)));
+  font-weight: 820;
+  opacity: 1;
+}
+
+#home .hub-rail-label::before {
+  content: "[ ";
+  color: #7d8898;
+  font-weight: 600;
+}
+
+#home .hub-rail-label::after {
+  content: " ]";
+  color: #7d8898;
+  font-weight: 600;
+}
+
+#home .hub-rail-chip {
+  min-height: max(24px, calc(43 * var(--wb-u)));
+  padding: 0;
+}
+
+#home .hub-rail-face {
+  height: max(22px, calc(42 * var(--wb-u)));
+  padding: 0 calc(19 * var(--wb-u));
+  border: 1.2px solid #4a5668;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #eff4fa 0%, #dfe7f2 100%);
+  box-shadow: inset 0 1px 0 #ffffff, 0 1px 2px rgb(30 42 58 / 12%);
+  color: #111824;
+  font-size: max(10.5px, calc(22 * var(--wb-u)));
+  font-weight: 740;
+}
+
+#home .hub-rail-face svg,
+#home .hub-rail-dot {
+  display: none;
+}
+
+/* Prevent implicit grid auto-rows from letting tall sprite intrinsic heights overflow .hub-icon! */
+#home .hub-service .hub-icon {
+  display: block;
+  position: relative;
+}
+
+#home .hub-service .hub-icon > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: 100%;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+/* ---------- 2. Four Primary Mecha Armor Plates ---------- */
+#home .hub-primary {
+  gap: calc(14 * var(--wb-u));
+  padding: 0 var(--hub-edge) calc(16 * var(--wb-u));
+  align-items: stretch;
+}
+
+#home .hub-primary .hub-service {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-height: max(62px, calc(151 * var(--wb-u)));
+  padding: calc(15 * var(--wb-u)) calc(12 * var(--wb-u)) calc(16 * var(--wb-u));
+  gap: calc(4 * var(--wb-u));
+  border: 0;
+  border-radius: calc(12 * var(--wb-u));
+  background: transparent url("assets/home-hangar/plate-silver.svg") center / 100% 100% no-repeat;
+  box-shadow: 0 calc(3 * var(--wb-u)) calc(6 * var(--wb-u)) rgb(25 35 50 / 14%);
+  color: #101722;
+}
+
+#home .hub-primary .hub-service::before {
+  content: none;
+}
+
+#home .hub-primary .hub-service[data-service="reimburse"] {
+  background-image: url("assets/home-hangar/plate-reimburse.svg");
+}
+
+#home .hub-primary .hub-service:nth-child(4) {
+  background-image: url("assets/home-hangar/plate-amber.svg");
+}
+
+#home .hub-primary .hub-label {
+  order: -1;
+  align-self: flex-start;
+  padding-inline-start: calc(10 * var(--wb-u));
+  font-size: max(11.5px, calc(26 * var(--wb-u)));
+  font-weight: 840;
+  line-height: 1.12;
+  letter-spacing: -.015em;
+  color: #0f1621;
+  white-space: nowrap;
+}
+
+#home .hub-primary .hub-icon {
+  width: 82%;
+  height: max(32px, calc(82 * var(--wb-u)));
+  margin-inline: auto;
+}
+
+#home .hub-primary .hub-badge:not([hidden]) {
+  top: calc(-32 * var(--wb-u));
+  left: auto;
+  right: calc(-8 * var(--wb-u));
+  min-width: max(16px, calc(28 * var(--wb-u)));
+  height: max(16px, calc(28 * var(--wb-u)));
+  border: 1.5px solid #ffffff;
+  background: #c9332b;
+  color: #ffffff;
+  z-index: 2;
+}
+
+/* ---------- 3. Ten Secondary Octagonal Mecha Panels ---------- */
+#home .hub-body {
+  padding: 0 var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#home .hub-services {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: calc(8 * var(--wb-u)) calc(9 * var(--wb-u));
+  margin: 0 0 calc(15 * var(--wb-u));
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#home .hub-services .hub-service {
+  justify-content: space-between;
+  min-height: max(50px, calc(122 * var(--wb-u)));
+  padding: calc(11 * var(--wb-u)) calc(4 * var(--wb-u)) calc(11 * var(--wb-u));
+  gap: calc(3 * var(--wb-u));
+  border: 0;
+  border-radius: calc(8 * var(--wb-u));
+  background: transparent url("assets/home-hangar/slot-panel.svg") center / 100% 100% no-repeat;
+  box-shadow: 0 calc(2 * var(--wb-u)) calc(4 * var(--wb-u)) rgb(26 36 50 / 10%);
+}
+
+#home .hub-services .hub-icon {
+  width: 74%;
+  height: max(25px, calc(66 * var(--wb-u)));
+}
+
+#home .hub-services .hub-label {
+  color: #101722;
+  font-size: max(10px, calc(21.5 * var(--wb-u)));
+  font-weight: 780;
+  line-height: 1.16;
+  letter-spacing: -.02em;
+  white-space: nowrap;
+}
+
+/* ---------- 4. White Base Cockpit HUD (#hub-month-budget) ---------- */
+#home .hub-cockpit {
+  margin: 0 0 calc(15 * var(--wb-u));
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#home #hub-month-budget,
+#home .hub-cockpit[data-has-dock="false"] #hub-month-budget,
+#home #hub-month-budget.is-over {
+  position: relative;
+  overflow: visible;
+  border: 0;
+  border-radius: calc(18 * var(--wb-u));
+  background: transparent url("assets/home-hangar/hud-frame.svg") center / 100% 100% no-repeat;
+  box-shadow: 0 calc(4 * var(--wb-u)) calc(10 * var(--wb-u)) rgb(20 30 45 / 15%);
+}
+
+#home .hub-cockpit-stage::after {
+  content: none;
+}
+
+#home .toy25-calendar-fill {
+  display: none !important;
+}
+
+#home .hub-stage-btn {
+  min-height: calc(268 * var(--wb-u));
+  padding: calc(22 * var(--wb-u)) calc(34 * var(--wb-u)) calc(20 * var(--wb-u));
+  color: #101722;
+}
+
+#home .hub-stage-eyebrow {
+  gap: calc(8 * var(--wb-u));
+  margin-bottom: calc(18 * var(--wb-u));
+}
+
+#home .hub-eyebrow-left {
+  gap: calc(10 * var(--wb-u));
+  flex-wrap: nowrap;
+}
+
+#home .hub-stage-title {
+  color: #0e1520;
+  font-size: max(12.5px, calc(26.5 * var(--wb-u)));
+  font-weight: 840;
+  letter-spacing: -.015em;
+}
+
+#home .hub-stage-title::before {
+  content: "[WB] ";
+  font-weight: 860;
+}
+
+#home .hub-status-chip {
+  height: max(18px, calc(34 * var(--wb-u)));
+  padding: 0 calc(12 * var(--wb-u));
+  border: 0;
+  border-radius: 999px;
+  font-size: max(9.5px, calc(19.5 * var(--wb-u)));
+  font-weight: 780;
+}
+
+#home .hub-status-chip i {
+  width: calc(9 * var(--wb-u));
+  height: calc(9 * var(--wb-u));
+  background: currentColor;
+}
+
+#home .hub-status-chip.is-mint {
+  background: linear-gradient(180deg, #56bf2d 0%, #42a41d 100%);
+  color: #ffffff;
+}
+
+#home .hub-status-chip.is-butter {
+  background: linear-gradient(180deg, #f6ba2e 0%, #df9814 100%);
+  color: #1c1506;
+}
+
+#home .hub-status-chip.is-danger {
+  background: linear-gradient(180deg, #db3d34 0%, #b92820 100%);
+  color: #ffffff;
+}
+
+#home .hub-stage-total {
+  margin-inline-start: auto;
+  color: #161e2b;
+  font-size: max(10.5px, calc(22 * var(--wb-u)));
+  font-weight: 680;
+}
+
+#home .hub-stage-total b {
+  color: #0d141f;
+  font-weight: 820;
+}
+
+#home .hub-stage-total svg {
+  width: calc(20 * var(--wb-u));
+  height: calc(20 * var(--wb-u));
+  color: #161e2b;
+}
+
+#home .hub-cp-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.16fr) minmax(0, .86fr) auto;
+  align-items: center;
+  gap: calc(6 * var(--wb-u));
+  margin: 0 0 calc(8 * var(--wb-u));
+}
+
+#home .hub-hero-main {
+  min-width: 0;
+}
+
+#home .hub-hero-caption {
+  margin-bottom: calc(4 * var(--wb-u));
+  color: #18212e;
+  font-size: max(10.5px, calc(21 * var(--wb-u)));
+  font-weight: 700;
+}
+
+#home .hub-hero-figure {
+  color: #0b111b;
+  line-height: 1.02;
+  white-space: nowrap;
+}
+
+#home .hub-hero-figure :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  margin: 0;
+  color: inherit;
+  font-size: max(18px, calc(50 * var(--wb-u)));
+  font-weight: 860;
+  letter-spacing: -.03em;
+}
+
+#home .hub-hero-figure.is-long :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  font-size: max(15px, calc(39 * var(--wb-u)));
+}
+
+#home .hub-hero-figure.is-danger :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  color: #bf2c24;
+}
+
+#home .hub-safe-cluster {
+  display: contents;
+}
+
+#home .hub-clay-art,
+#home .hub-unconf-art {
+  content: url("assets/home-hangar/haro-coins.webp");
+}
+
+#home .hub-clay-art {
+  position: static;
+  display: block;
+  width: 100%;
+  max-width: calc(172 * var(--wb-u));
+  height: calc(104 * var(--wb-u));
+  margin: calc(-4 * var(--wb-u)) auto 0;
+  object-fit: contain;
+  filter: none;
+}
+
+#home .hub-safe-plinth {
+  position: relative;
+  align-items: flex-end;
+  justify-content: center;
+  min-width: calc(174 * var(--wb-u));
+  padding: calc(10 * var(--wb-u)) calc(14 * var(--wb-u));
+  border: 1.3px solid #9aa7b8;
+  border-radius: calc(10 * var(--wb-u));
+  background: linear-gradient(180deg, #e5ecf5 0%, #d8e2ef 100%);
+  box-shadow: inset 0 1px 0 #ffffff;
+  text-align: right;
+}
+
+#home .hub-safe-plinth::before {
+  content: "";
+  position: absolute;
+  left: calc(-8 * var(--wb-u));
+  top: 50%;
+  width: calc(12 * var(--wb-u));
+  height: calc(12 * var(--wb-u));
+  border-left: 1.3px solid #9aa7b8;
+  border-bottom: 1.3px solid #9aa7b8;
+  background: #dfe8f3;
+  transform: translateY(-50%) rotate(45deg);
+  pointer-events: none;
+}
+
+#home .hub-safe-top {
+  justify-content: flex-end;
+  gap: .15em;
+  margin-bottom: calc(3 * var(--wb-u));
+  color: #1b2432;
+  font-size: max(9.5px, calc(19 * var(--wb-u)));
+  font-weight: 700;
+}
+
+#home .hub-safe-top em {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+#home .hub-safe-top em::before {
+  content: "·";
+  margin-right: .12em;
+}
+
+#home .hub-safe-val {
+  color: #0b111b;
+  white-space: nowrap;
+}
+
+#home .hub-safe-val :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  margin: 0;
+  color: inherit;
+  font-size: max(13px, calc(31 * var(--wb-u)));
+  font-weight: 850;
+  letter-spacing: -.025em;
+}
+
+/* Catapult Deck Launch-Track Linear Gauge */
+#home .hub-ruler-block {
+  padding-top: 0;
+}
+
+#home .hub-ruler-wrap {
+  position: relative;
+  padding-top: max(16px, calc(31 * var(--wb-u)));
+  margin-bottom: calc(12 * var(--wb-u));
+}
+
+#home .hub-ruler-wrap::before {
+  content: "Catapult Deck Launch-Track";
+  position: absolute;
+  top: 0;
+  left: 0;
+  color: #121a26;
+  font-size: max(9.5px, calc(20 * var(--wb-u)));
+  font-weight: 680;
+  line-height: 1.15;
+  letter-spacing: -.01em;
+  pointer-events: none;
+}
+
+#home .hub-ruler-track {
+  height: max(10px, calc(18 * var(--wb-u)));
+  border: 1.6px solid #1b2330;
+  border-radius: 999px;
+  transform: scaleX(-1);
+  background:
+    repeating-linear-gradient(
+      90deg,
+      transparent 0 calc(54 * var(--wb-u)),
+      rgb(22 38 56 / 42%) calc(54 * var(--wb-u)) calc(56 * var(--wb-u))
+    ),
+    linear-gradient(90deg, #3ba6f4 0%, #2cd4e6 42%, #2ae8d7 100%);
+  box-shadow: inset 0 1px 1px rgb(255 255 255 / 55%);
+}
+
+#home .hub-ruler-ticks {
+  display: none;
+}
+
+#home .hub-ruler-burn {
+  border-radius: 0;
+  background: linear-gradient(90deg, #9d6816 0%, #ca8922 100%);
+}
+
+#home .hub-ruler-reserved {
+  border-radius: 0;
+  background: repeating-linear-gradient(125deg, #c68824 0 3px, #e3ac45 3px 6px);
+  box-shadow: none;
+}
+
+#home .hub-ruler-pin {
+  top: 0;
+  bottom: 0;
+  right: 0;
+  display: block;
+  transform: none;
+  pointer-events: none;
+}
+
+#home .hub-pin-tag {
+  position: absolute;
+  top: 0;
+  right: 0;
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #101722;
+  font-size: max(9.5px, calc(20 * var(--wb-u)));
+  font-weight: 760;
+  line-height: 1.15;
+}
+
+#home .hub-pin-tag::before {
+  content: "▼ ";
+  font-size: .76em;
+}
+
+#home .hub-pin-dot {
+  position: absolute;
+  left: 0;
+  bottom: calc(-5 * var(--wb-u));
+  width: max(8px, calc(15 * var(--wb-u)));
+  height: max(15px, calc(28 * var(--wb-u)));
+  border: 1.6px solid #1b2330;
+  border-radius: 999px;
+  background:
+    linear-gradient(90deg, transparent 43%, #573606 44% 56%, transparent 57%),
+    linear-gradient(180deg, #ffd257 0%, #f1a41e 65%, #cf7f0d 100%);
+  box-shadow: 0 1px 2px rgb(18 24 34 / 30%);
+  transform: translateX(-50%);
+}
+
+#home .hub-story-row {
+  justify-content: center;
+  gap: .12rem .34rem;
+  color: #161f2c;
+  font-size: max(10px, calc(20 * var(--wb-u)));
+  font-weight: 660;
+  line-height: 1.25;
+}
+
+#home .hub-story-row :is(b, small, .hub-story-sep) {
+  color: inherit;
+  font-size: inherit;
+  font-weight: 740;
+}
+
+/* Unconfigured Budget State inside HUD Frame */
+#home .hub-stage-btn.is-unconfigured {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: calc(16 * var(--wb-u));
+  min-height: calc(220 * var(--wb-u));
+  padding: calc(26 * var(--wb-u)) calc(36 * var(--wb-u));
+}
+
+#home .hub-unconf-art {
+  width: calc(136 * var(--wb-u));
+  height: calc(88 * var(--wb-u));
+  filter: none;
+}
+
+#home .hub-unconf-title {
+  color: #0f1622;
+  font-size: max(13px, calc(25 * var(--wb-u)));
+  font-weight: 820;
+}
+
+#home .hub-unconf-sub {
+  color: #3a4658;
+  font-size: max(10.5px, calc(19 * var(--wb-u)));
+}
+
+#home .hub-stage-btn.is-unconfigured .hub-micro-pill {
+  height: max(26px, calc(46 * var(--wb-u)));
+  padding-inline: calc(18 * var(--wb-u));
+  border: 0;
+  border-radius: calc(8 * var(--wb-u));
+  background: transparent url("assets/home-hangar/cta-red.svg") center / 100% 100% no-repeat;
+  color: #ffffff;
+  font-size: max(11px, calc(20 * var(--wb-u)));
+  font-weight: 780;
+}
+
+/* ---------- 5. Pending Tasks Dock (#hub-tasks-dock) ---------- */
+#home .hub-cockpit-seam {
+  display: none !important;
+}
+
+#home .hub-cockpit-dock {
+  margin-top: calc(12 * var(--wb-u));
+  padding: calc(12 * var(--wb-u)) calc(20 * var(--wb-u)) calc(14 * var(--wb-u));
+  border: 1.6px solid #2b3544;
+  border-radius: calc(12 * var(--wb-u));
+  background: linear-gradient(180deg, #f4f7fb 0%, #e7eef6 100%);
+  box-shadow: inset 0 1px 0 #ffffff, 0 calc(2 * var(--wb-u)) calc(5 * var(--wb-u)) rgb(22 32 46 / 10%);
+}
+
+#home .hub-cockpit-dock::after {
+  content: none;
+}
+
+#home .hub-dock-head,
+#home .hub-dock-row {
+  border-color: #c5d0de;
+}
+
+#home .hub-dock-title {
+  color: #101722;
+  font-size: max(12px, calc(23 * var(--wb-u)));
+  font-weight: 820;
+}
+
+#home .hub-dock-count {
+  background: #2556c7;
+  color: #ffffff;
+}
+
+#home .hub-dock-enter {
+  border: 1px solid #4a5668;
+  background: #e5ecf5;
+  color: #182334;
+}
+
+#home .hub-dock-wish-ribbon {
+  border: 1.2px solid #8ea2b8;
+  border-radius: calc(8 * var(--wb-u));
+  background: linear-gradient(90deg, #eef4fb 0%, #e1eaf4 100%);
+  color: #173668;
+}
+
+#home .hub-dock-ico img:is([src$="/business.png"], [src$="/reimbursement.png"]) {
+  content: url("assets/objects/terminal.webp");
+}
+
+#home .hub-dock-ico img[src$="/internet.png"] {
+  content: url("assets/objects/dish.webp");
+}
+
+#home .hub-dock-ico img[src$="/luggage.png"] {
+  content: url("assets/objects/case.webp");
+}
+
+/* ---------- 6. Active Accounts (#hub-channel) ---------- */
+#home.service-home .hub-channel {
+  margin: 0 0 calc(0px - var(--budget-nav-clearance));
+  padding: 0 0 calc(var(--budget-nav-clearance) + .75rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#home.service-home .hub-sticky-head {
+  margin: 0 0 calc(12 * var(--wb-u));
+  padding: calc(4 * var(--wb-u)) 0 calc(4 * var(--wb-u));
+  border-radius: 0;
+  background: var(--wb-deck);
+}
+
+#home.service-home .hub-crown {
+  padding: 0 calc(4 * var(--wb-u));
+  margin-bottom: calc(10 * var(--wb-u));
+}
+
+#home.service-home .hub-crown-title {
+  color: #0e1520;
+  font-size: max(14px, calc(28 * var(--wb-u)));
+  font-weight: 850;
+}
+
+#home.service-home .hub-crown-chip-face {
+  border: 1.2px solid #4a5668;
+  background: linear-gradient(180deg, #f2f6fb 0%, #dfe7f2 100%);
+  box-shadow: inset 0 1px 0 #ffffff;
+  color: #1a3a75;
+}
+
+#home.service-home .hub-crown-link {
+  color: #1e3f80;
+}
+
+#home.service-home .hub-seg-bar {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: calc(6 * var(--wb-u));
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+#home.service-home .hub-seg-btn {
+  min-width: 0;
+  min-height: max(28px, calc(48 * var(--wb-u)));
+  height: max(28px, calc(48 * var(--wb-u)));
+  padding: 0 calc(6 * var(--wb-u));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hangar/tab-idle.svg") center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: #101722;
+  font-size: max(10.5px, calc(22 * var(--wb-u)));
+  font-weight: 780;
+}
+
+#home.service-home .hub-seg-btn[aria-pressed="true"] {
+  background: transparent url("assets/home-hangar/tab-active.svg") center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: #ffffff;
+  font-weight: 820;
+}
+
+#home.service-home .hub-seg-btn::after {
+  content: none;
+}
+
+#home .hub-feed {
+  padding: calc(14 * var(--wb-u));
+  border: 1.8px solid #26303e;
+  border-radius: calc(12 * var(--wb-u));
+  background: linear-gradient(180deg, #f6f9fc 0%, #eaeff6 100%);
+  box-shadow: inset 0 1px 0 #ffffff, 0 calc(2 * var(--wb-u)) calc(6 * var(--wb-u)) rgb(22 32 46 / 10%);
+}
+
+#home .hub-spotlight,
+#home .hub-ed-sheet,
+#home .hub-empty-stage {
+  border: 1.2px solid #b5c2d3;
+  border-radius: calc(10 * var(--wb-u));
+  background: linear-gradient(180deg, #ffffff 0%, #f0f4fa 100%);
+  box-shadow: inset 0 1px 0 #ffffff;
+}
+
+#home .hub-spot-clay,
+#home .hub-empty-clay {
+  content: url("assets/home-hangar/haro-coins.webp");
+}
+
+#home .hub-spot-cta-face {
+  border: 1px solid #1b2330;
+  border-radius: calc(7 * var(--wb-u));
+  background: linear-gradient(180deg, #356de5 0%, #204bb5 100%);
+  box-shadow: inset 0 1px 0 #7aa6ff;
+  color: #ffffff;
+}
+
+#home .hub-spot-fill {
+  background: linear-gradient(90deg, #2ae8d7 0%, #3ba6f4 100%);
+}
+
+#home .hub-spot-pct,
+#home .hub-spot-figs strong {
+  color: #1f4cb8;
+}
+
+/* ---------- 7. RX-78-2 / White Base Console Bottom Nav ---------- */
+#primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.24fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--wb-nav-h);
+  bottom: 0;
+  padding: 0 calc(12 * var(--wb-u));
+  gap: 0;
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hangar/nav-dock.svg") center bottom / 100% 100% no-repeat;
+  box-shadow: 0 calc(-3 * var(--wb-u)) calc(8 * var(--wb-u)) rgb(18 28 42 / 14%);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+#primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+#primary-navigation .nav-item {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #141c28;
+}
+
+#primary-navigation .nav-item[aria-current]::before,
+#primary-navigation .nav-item[aria-current] .nav-face::before,
+#primary-navigation [data-tab="settings"] .nav-face::before {
+  content: none;
+  display: none;
+}
+
+#primary-navigation .nav-item .nav-face {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(3 * var(--wb-u));
+  width: 100%;
+  height: 100%;
+  padding: calc(8 * var(--wb-u)) 0 calc(10 * var(--wb-u));
+  transform: none !important;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#primary-navigation .nav-face > svg {
+  display: block;
+  width: max(24px, calc(58 * var(--wb-u)));
+  height: max(20px, calc(44 * var(--wb-u)));
+  stroke: none;
+  fill: none;
+  filter: none;
+  pointer-events: none;
+}
+
+#primary-navigation .nav-face > span {
+  position: static;
+  display: block;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: inherit;
+  font-size: max(10.5px, calc(22 * var(--wb-u)));
+  font-weight: 780;
+  line-height: 1.12;
+}
+
+#primary-navigation .nav-item[aria-current="page"] {
+  color: #0e1726;
+  border: 0;
+  box-shadow: none;
+}
+
+#primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+  font-weight: 860;
+}
+
+#primary-navigation #manual-add {
+  align-self: end;
+  height: calc(100% + 32 * var(--wb-u));
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #ffffff;
+}
+
+#primary-navigation #manual-add .nav-face {
+  justify-content: space-between;
+  padding: 0 0 calc(9 * var(--wb-u));
+  gap: 0;
+}
+
+#primary-navigation #manual-add .nav-face > svg {
+  width: calc(154 * var(--wb-u));
+  max-width: none;
+  height: auto;
+  aspect-ratio: 156 / 102;
+  filter: drop-shadow(0 2px 3px rgb(18 24 34 / 24%));
+}
+
+#primary-navigation #manual-add .nav-face > span {
+  color: #ffffff;
+  font-size: max(11px, calc(23 * var(--wb-u)));
+  font-weight: 840;
+  text-shadow: 0 1px 2px rgb(60 8 6 / 45%);
+}
+
+@media (max-width: 360px) {
+  #home.service-home {
+    --hub-edge: calc(16 * var(--wb-u));
+  }
+  #home .hub-primary {
+    gap: calc(8 * var(--wb-u));
+  }
+  #home .hub-services {
+    gap: calc(6 * var(--wb-u)) calc(5 * var(--wb-u));
+  }
+  #home .hub-services .hub-label {
+    font-size: 9.5px;
+    letter-spacing: -.04em;
+  }
+  #home .hub-stage-btn {
+    padding-inline: calc(22 * var(--wb-u));
+  }
+  #home .hub-cp-hero {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, .72fr) auto;
+  }
+  #home .hub-safe-plinth {
+    min-width: 0;
+    padding-inline: calc(9 * var(--wb-u));
+  }
+  #home.service-home .hub-seg-btn {
+    padding-inline: 2px;
+    font-size: 10px;
+  }
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 54" fill="none">
+  <defs>
+    <pattern id="sageGingham" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#F9F4E6"/>
+      <rect width="8" height="16" fill="#DCE4C6" fill-opacity="0.55"/>
+      <rect width="16" height="8" fill="#DCE4C6" fill-opacity="0.55"/>
+    </pattern>
+    <filter id="plaqueShadow" x="-6%" y="-8%" width="112%" height="124%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#6B4824" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <g filter="url(#plaqueShadow)">
+    <!-- Left & Right ruffled ribbon frill ends -->
+    <path d="M22 10 C10 8, 6 15, 12 20 C5 24, 5 30, 12 34 C6 39, 10 46, 22 44 Z" fill="#EFE8D4" stroke="#8F7D63" stroke-width="1.9" stroke-linejoin="round"/>
+    <path d="M258 10 C270 8, 274 15, 268 20 C275 24, 275 30, 268 34 C274 39, 270 46, 258 44 Z" fill="#EFE8D4" stroke="#8F7D63" stroke-width="1.9" stroke-linejoin="round"/>
+    <!-- Main stitched gingham label body -->
+    <rect x="20" y="6" width="240" height="42" rx="10" fill="url(#sageGingham)" stroke="#8D7B60" stroke-width="2"/>
+    <rect x="25" y="11" width="230" height="32" rx="7" fill="#FFFDF6" fill-opacity="0.52" stroke="#9A8567" stroke-width="1.5" stroke-dasharray="5 3.8" stroke-linecap="round"/>
+  </g>
+</svg>

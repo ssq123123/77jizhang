@@ -1,0 +1,20 @@
+/* Also displayed while a different theme is active. */
+.theme-card.ahv-catalog-card {
+  box-sizing: border-box; position: relative; isolation: isolate; overflow: hidden;
+  display: flex; align-items: center; justify-content: space-between; gap: .45rem;
+  padding: .75rem clamp(.9rem,4vw,1.3rem); min-block-size: 7rem;
+  border: 1px solid #d896b6; border-radius: 1.25rem;
+  background: radial-gradient(ellipse at 90% 24%, #e6f5ff, transparent 50%),
+    radial-gradient(ellipse at 14% 18%, #fff 0%, transparent 44%), linear-gradient(128deg,#ffe4ef,#faf2f9 52%,#f8ffdc);
+  box-shadow: inset 0 0 0 2px white, inset 0 -4px 1px #efb6ce, 0 .15rem .46rem #77375f22;
+  color: #352432; text-align: start;
+}
+.ahv-catalog-card::before { content:""; position:absolute; inset:auto 0 .75rem; block-size:.68rem; background:url('assets/ahv-ribbons.svg') center/100% 100% no-repeat; opacity:.48; z-index:-1; pointer-events:none; }
+.ahv-catalog-card .ahv-catalog-copy { display:grid; justify-items:start; gap:.45rem; flex:1; min-width:0; }
+.ahv-catalog-copy i { width:3.15rem; height:.46rem; border-radius:999px; background:linear-gradient(90deg,#ff93c1 0 31%,#fff 31% 34%,#8ed8f3 34% 66%,#fff 66% 69%,#bfdf75 69%); box-shadow:inset 0 1px 1px #fff; }
+.ahv-catalog-copy strong { font-size:clamp(.92rem,3.8vw,1.14rem); font-weight:750; line-height:1.4; text-wrap:balance; }
+.ahv-catalog-copy b { display:inline-block; padding:.16rem .53rem; border:1px solid #dc94b6; border-radius:999px; font-size:.68rem; color:#86204e; background:#fff1f7; }
+.ahv-catalog-copy [data-theme-current] { background:#eef8df; color:#365e2b; border-color:#aac98d; }
+.ahv-catalog-card [hidden] { display:none; }
+.theme-card.ahv-catalog-card > img { display:block; width:clamp(4.2rem,25%,8rem); max-height:6rem; object-fit:contain; filter:drop-shadow(0 .16rem .13rem #8443662c); }
+.ahv-catalog-card:focus-visible { outline:2px solid #a52766; outline-offset:2px; }

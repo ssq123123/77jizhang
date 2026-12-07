@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg"><symbol id="delete" viewBox="0 0 92 92"><defs><linearGradient id="deletepaper" x2=".85" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff5f5"/><stop offset=".52" stop-color="#fff5f5"/><stop offset="1" stop-color="#fbd1de"/></linearGradient></defs><g transform="rotate(-7 46 48)">
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" transform="translate(1 4)" fill="#c15277" opacity=".27"/>
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" fill="url(#deletepaper)" stroke="#c15277" stroke-width="2"/>
+      <path d="M14 32v-9h60M16 68h49" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M67 20v51" fill="none" stroke="#c15277" stroke-dasharray="3 2" stroke-width="1.4"/>
+      <path d="M71 24h7v7h-7z" fill="#ee83a0"/><path d="M71 53h7m-7 3h5m-5 3h7m-7 4h6m-6 3h7" stroke="#c15277" stroke-width="1.6"/>
+      <ellipse cx="40" cy="45" rx="21" ry="19" fill="#fbd1de"/><g transform="translate(21 24) scale(1.55)" fill="none" stroke="#792e4b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 11v6" />
+  <path d="M14 11v6" />
+  <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6" />
+  <path d="M3 6h18" />
+  <path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" /></g>
+    </g></symbol><symbol id="duplicate" viewBox="0 0 92 92"><defs><linearGradient id="duplicatepaper" x2=".85" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff7ea"/><stop offset=".52" stop-color="#fff7ea"/><stop offset="1" stop-color="#ffdcaf"/></linearGradient></defs><g transform="rotate(-7 46 48)">
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" transform="translate(1 4)" fill="#ac7446" opacity=".27"/>
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" fill="url(#duplicatepaper)" stroke="#ac7446" stroke-width="2"/>
+      <path d="M14 32v-9h60M16 68h49" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M67 20v51" fill="none" stroke="#ac7446" stroke-dasharray="3 2" stroke-width="1.4"/>
+      <path d="M71 24h7v7h-7z" fill="#e49d58"/><path d="M71 53h7m-7 3h5m-5 3h7m-7 4h6m-6 3h7" stroke="#ac7446" stroke-width="1.6"/>
+      <ellipse cx="40" cy="45" rx="21" ry="19" fill="#ffdcaf"/><g transform="translate(21 24) scale(1.55)" fill="none" stroke="#704323" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 15 2 2 4-4" />
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></g>
+    </g></symbol><symbol id="refund" viewBox="0 0 92 92"><defs><linearGradient id="refundpaper" x2=".85" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#effbf3"/><stop offset=".52" stop-color="#effbf3"/><stop offset="1" stop-color="#c7ead9"/></linearGradient></defs><g transform="rotate(-7 46 48)">
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" transform="translate(1 4)" fill="#428f76" opacity=".27"/>
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" fill="url(#refundpaper)" stroke="#428f76" stroke-width="2"/>
+      <path d="M14 32v-9h60M16 68h49" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M67 20v51" fill="none" stroke="#428f76" stroke-dasharray="3 2" stroke-width="1.4"/>
+      <path d="M71 24h7v7h-7z" fill="#76caaa"/><path d="M71 53h7m-7 3h5m-5 3h7m-7 4h6m-6 3h7" stroke="#428f76" stroke-width="1.6"/>
+      <ellipse cx="40" cy="45" rx="21" ry="19" fill="#c7ead9"/><g transform="translate(21 24) scale(1.55)" fill="none" stroke="#205d4d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5" />
+  <path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11" /></g>
+    </g></symbol><symbol id="logout" viewBox="0 0 92 92"><defs><linearGradient id="logoutpaper" x2=".85" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f7f2fc"/><stop offset=".52" stop-color="#f7f2fc"/><stop offset="1" stop-color="#e4d6ef"/></linearGradient></defs><g transform="rotate(-7 46 48)">
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" transform="translate(1 4)" fill="#8966a0" opacity=".27"/>
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" fill="url(#logoutpaper)" stroke="#8966a0" stroke-width="2"/>
+      <path d="M14 32v-9h60M16 68h49" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M67 20v51" fill="none" stroke="#8966a0" stroke-dasharray="3 2" stroke-width="1.4"/>
+      <path d="M71 24h7v7h-7z" fill="#bb98ce"/><path d="M71 53h7m-7 3h5m-5 3h7m-7 4h6m-6 3h7" stroke="#8966a0" stroke-width="1.6"/>
+      <ellipse cx="40" cy="45" rx="21" ry="19" fill="#e4d6ef"/><g transform="translate(21 24) scale(1.55)" fill="none" stroke="#58406a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 17 5-5-5-5" />
+  <path d="M21 12H9" />
+  <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" /></g>
+    </g></symbol></svg>

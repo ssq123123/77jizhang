@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <filter id="iouSh" x="-18%" y="-15%" width="136%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6.5" flood-color="#1e5a7a" flood-opacity="0.22"/>
+    </filter>
+    <radialGradient id="bubG" cx="35%" cy="25%" r="72%">
+      <stop offset="0%" stop-color="#9eff66"/>
+      <stop offset="48%" stop-color="#3de043"/>
+      <stop offset="100%" stop-color="#14a32e"/>
+    </radialGradient>
+    <linearGradient id="coinRim" x1="0.15" y1="0.1" x2="0.85" y2="0.9">
+      <stop offset="0%" stop-color="#fff49c"/>
+      <stop offset="48%" stop-color="#ffca28"/>
+      <stop offset="100%" stop-color="#d67f06"/>
+    </linearGradient>
+    <linearGradient id="coinFace" x1="0.2" y1="0.1" x2="0.8" y2="0.9">
+      <stop offset="0%" stop-color="#ffe86e"/>
+      <stop offset="58%" stop-color="#f5b114"/>
+      <stop offset="100%" stop-color="#cf7d06"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#iouSh)">
+    <!-- Glossy 3D green Sims social speech bubble -->
+    <path d="M108 38 C59 38 22 71 22 112 C22 138 38 161 63 174 L54 204 L88 184 C94.5 185.3 101.2 186 108 186 C157 186 194 153 194 112 C194 71 157 38 108 38 Z" fill="url(#bubG)" stroke="#baff82" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Glossy top highlight -->
+    <ellipse cx="92" cy="68" rx="46" ry="18" transform="rotate(-12 92 68)" fill="#ffffff" opacity="0.38"/>
+    <!-- Crisp white + symbol -->
+    <g stroke="#ffffff" stroke-width="16" stroke-linecap="round">
+      <line x1="106" y1="82" x2="106" y2="140"/>
+      <line x1="77" y1="111" x2="135" y2="111"/>
+    </g>
+    <!-- 3D Golden Simoleon Coin (§) bottom-right with coin tail -->
+    <g transform="translate(174 162)">
+      <path d="M14 44 L28 62 L35 38 Z" fill="#d98207"/>
+      <circle cx="4" cy="6" r="50" fill="#b56400"/>
+      <circle cx="0" cy="0" r="50" fill="url(#coinRim)" stroke="#fff7b8" stroke-width="2.2"/>
+      <circle cx="0" cy="0" r="38" fill="url(#coinFace)" stroke="#c77704" stroke-width="2"/>
+      <text x="1" y="18" text-anchor="middle" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-size="50" font-weight="900" fill="#a85c00" opacity="0.6">§</text>
+      <text x="-1" y="16" text-anchor="middle" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-size="50" font-weight="900" fill="#fff6b0" stroke="#d47f00" stroke-width="1.4">§</text>
+    </g>
+  </g>
+</svg>

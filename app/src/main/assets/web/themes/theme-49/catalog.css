@@ -1,0 +1,24 @@
+#theme-list .camp49-card {
+  box-sizing:border-box; display:flex; align-items:center; justify-content:space-between; text-align:start; gap:.5rem;
+  padding:.65rem 1.05rem; position:relative; overflow:hidden; border-radius:1.15rem; cursor:pointer;
+  color:#302822; border:1px solid #c6a675; background:#fff9ec url('assets/budget-paper.webp') center/100% 100%;
+  box-shadow:inset 0 0 0 2px #fff8e6,0 .18rem .55rem #6b4b221a;
+}
+.camp49-card-copy {display:grid; gap:.35rem; min-inline-size:0; position:relative}
+.camp49-card-copy strong {font-size:1rem;line-height:1.4}
+.camp49-card-copy b {display:inline-block;padding:.12rem .58rem;border:1px solid #c3b99a;border-radius:2rem;background:#f1eed8;color:#395846;font-size:.7rem}
+.camp49-card-copy [hidden] {display:none}
+.camp49-card-art {flex:0 0 29%;display:flex;align-items:end;justify-content:end;isolation:isolate}
+.camp49-card-art img {inline-size:75%;block-size:4.6rem;object-fit:contain}
+.camp49-card-art img+img {inline-size:44%;block-size:2.6rem;margin-inline-start:-19%;z-index:1}
+.camp49-card:focus-visible {outline:2px solid #286b61;outline-offset:2px}
+.camp49-skin-dot {background:linear-gradient(130deg,#195f57 42%,#f5d185 43% 57%,#7b4663 58%)}
+#theme-preview[data-preview-theme="theme-49"] {background:linear-gradient(#f5e3c9,#fffaf2 38%,#ede0cb)}
+#t2-widget-wallpaper[data-preview-skin="camp_d20"] :is(.t2-w-4x2,.t2-w-2x2) {color:#312a22;background:#fff8e9 url('assets/budget-paper.webp') center/100% 100%;border:1px solid #c9a16a}
+#t2-widget-wallpaper[data-preview-skin="camp_d20"] .t2-w-plus-orb {color:transparent;background:transparent url('assets/objects/d20.webp') center/contain no-repeat;box-shadow:none}
+#t2-widget-wallpaper[data-preview-skin="camp_d20"] .t2-w-prog i {background:linear-gradient(90deg,#bf9656,#377769)}
+#t2-widget-wallpaper[data-preview-skin="camp_d20"] .t2-w-quick-item img[src*="/category-icons/dining."] {content:url('assets/category-icons/dining.png')}
+#t2-widget-wallpaper[data-preview-skin="camp_d20"] .t2-w-quick-item img[src*="/category-icons/coffee."] {content:url('assets/category-icons/coffee.png')}
+#t2-widget-wallpaper[data-preview-skin="camp_d20"] .t2-w-quick-item img[src*="/category-icons/metro."] {content:url('assets/category-icons/metro.png')}
+#t2-widget-wallpaper[data-preview-skin="camp_d20"] .t2-w-quick-item img[src*="/category-icons/online."] {content:url('assets/category-icons/online.png')}
+

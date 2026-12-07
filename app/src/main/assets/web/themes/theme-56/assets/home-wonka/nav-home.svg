@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="gateGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff6c4"/>
+      <stop offset="32%" stop-color="#f2c85b"/>
+      <stop offset="68%" stop-color="#c88d22"/>
+      <stop offset="100%" stop-color="#87550a"/>
+    </linearGradient>
+    <linearGradient id="gateGoldV" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff8d1"/>
+      <stop offset="45%" stop-color="#e8b847"/>
+      <stop offset="100%" stop-color="#9b6511"/>
+    </linearGradient>
+    <radialGradient id="medallionBg" cx="45%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#471d0e"/>
+      <stop offset="100%" stop-color="#220c05"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Gate base plinths -->
+  <rect x="5" y="53" width="54" height="3.5" rx="1.5" fill="url(#gateGold)"/>
+  <!-- Left & Right ornate gate piers -->
+  <rect x="7" y="18" width="5.2" height="36" rx="1.2" fill="url(#gateGoldV)" stroke="#5c3604" stroke-width="0.7"/>
+  <rect x="51.8" y="18" width="5.2" height="36" rx="1.2" fill="url(#gateGoldV)" stroke="#5c3604" stroke-width="0.7"/>
+  <!-- Pier caps & finials -->
+  <rect x="5.8" y="16" width="7.6" height="3" rx="1" fill="url(#gateGold)"/>
+  <rect x="50.6" y="16" width="7.6" height="3" rx="1" fill="url(#gateGold)"/>
+  <path d="M9.6,9 L12.2,14.5 L9.6,16.5 L7,14.5 Z" fill="url(#gateGold)"/>
+  <path d="M54.4,9 L57,14.5 L54.4,16.5 L51.8,14.5 Z" fill="url(#gateGold)"/>
+
+  <!-- Vertical wrought-iron golden bars -->
+  <g stroke="url(#gateGoldV)" stroke-width="2.1" stroke-linecap="round">
+    <line x1="16.5" y1="21" x2="16.5" y2="53"/>
+    <line x1="21.5" y1="18" x2="21.5" y2="53"/>
+    <line x1="26.5" y1="15.5" x2="26.5" y2="53"/>
+    <line x1="32" y1="14" x2="32" y2="53"/>
+    <line x1="37.5" y1="15.5" x2="37.5" y2="53"/>
+    <line x1="42.5" y1="18" x2="42.5" y2="53"/>
+    <line x1="47.5" y1="21" x2="47.5" y2="53"/>
+  </g>
+
+  <!-- Spear tips along arch -->
+  <g fill="#fff4be">
+    <polygon points="16.5,17.5 18,21 15,21"/>
+    <polygon points="21.5,14.5 23,18 20,18"/>
+    <polygon points="26.5,12 28,15.5 25,15.5"/>
+    <polygon points="32,10 33.8,14 30.2,14"/>
+    <polygon points="37.5,12 39,15.5 36,15.5"/>
+    <polygon points="42.5,14.5 44,18 41,18"/>
+    <polygon points="47.5,17.5 49,21 46,21"/>
+  </g>
+
+  <!-- Double arched wrought-iron top & middle rails -->
+  <path d="M11.5,24 Q32,10 52.5,24" fill="none" stroke="url(#gateGold)" stroke-width="2.6"/>
+  <path d="M11.5,28.5 Q32,15.5 52.5,28.5" fill="none" stroke="url(#gateGold)" stroke-width="1.6"/>
+  <line x1="11.5" y1="47" x2="52.5" y2="47" stroke="url(#gateGold)" stroke-width="2"/>
+
+  <!-- Baroque scrollwork curls -->
+  <path d="M15,25.5 C18,22 21,25 19,27.5 M49,25.5 C46,22 43,25 45,27.5" fill="none" stroke="#ffe89c" stroke-width="1.3" stroke-linecap="round"/>
+
+  <!-- Central (W) Golden Medallion -->
+  <circle cx="32" cy="36.5" r="10.2" fill="url(#medallionBg)" stroke="url(#gateGold)" stroke-width="2.4"/>
+  <circle cx="32" cy="36.5" r="8" fill="none" stroke="#ffeaa0" stroke-width="0.7" stroke-opacity="0.75"/>
+  <path d="M26.3,33 L28.7,40.5 L32,34.6 L35.3,40.5 L37.7,33" fill="none" stroke="url(#gateGold)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

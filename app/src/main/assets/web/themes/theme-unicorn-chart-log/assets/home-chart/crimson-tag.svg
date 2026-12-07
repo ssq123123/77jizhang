@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 46" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="crimGrad" x1="0" y1="2" x2="0" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CF3529"/>
+      <stop offset="55%" stop-color="#B6261C"/>
+      <stop offset="100%" stop-color="#961B13"/>
+    </linearGradient>
+  </defs>
+  <path d="M6 5 L24 4 L31 7.5 L36 4.2 L68 4 L75 6.8 L81 4 L105 5 L108 14 L104.5 21 L108.5 29 L105 41 L82 42 L76 39.2 L70 42 L39 41.8 L33 38.8 L27 42 L6 41 L3 31 L7 23.5 L2.8 15 Z"
+        fill="url(#crimGrad)" stroke="#260E09" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M9 8.5 L102 8.5" stroke="#EA6B5C" stroke-width="1.2" stroke-linecap="round" opacity="0.55"/>
+</svg>

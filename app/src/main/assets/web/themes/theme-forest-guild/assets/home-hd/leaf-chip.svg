@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 46" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="lcFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f6e4"/>
+      <stop offset="55%" stop-color="#e5eed4"/>
+      <stop offset="100%" stop-color="#d8e6c5"/>
+    </linearGradient>
+  </defs>
+  <!-- Leaf-shaped celadon parchment tag -->
+  <path d="M3,39 C8,18 22,5 44,5 L194,5 C208,5 216,13 217,22 C214,34 202,41 182,41 L20,41 C10,41 5,40 3,39 Z"
+        fill="url(#lcFill)" stroke="#92ad82" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M9,36 C14,20 26,9 45,9 L192,9 C203,9 210,14 211,21 C208,31 198,37 181,37 L22,37 Z"
+        fill="none" stroke="#fbfdf4" stroke-opacity="0.8" stroke-width="1"/>
+  <!-- Tiny leaf-bud accents at left & right -->
+  <ellipse cx="18" cy="24" rx="3.2" ry="2.1" transform="rotate(-24 18 24)" fill="#88b874" opacity="0.65"/>
+  <ellipse cx="202" cy="22" rx="2.8" ry="1.9" transform="rotate(-24 202 22)" fill="#88b874" opacity="0.55"/>
+</svg>

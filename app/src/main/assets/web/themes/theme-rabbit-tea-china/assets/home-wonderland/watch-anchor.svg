@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 104">
+  <defs>
+    <radialGradient id="wa_bezel" cx="35%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#FFF7CA"/>
+      <stop offset="35%" stop-color="#E5B652"/>
+      <stop offset="72%" stop-color="#9A6A18"/>
+      <stop offset="100%" stop-color="#4A2E05"/>
+    </radialGradient>
+    <radialGradient id="wa_dial" cx="44%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="72%" stop-color="#F6EAD2"/>
+      <stop offset="100%" stop-color="#D4BC92"/>
+    </radialGradient>
+  </defs>
+  <!-- Bow Ring & Winding Crown -->
+  <ellipse cx="44" cy="14" rx="13" ry="10" fill="none" stroke="#4A2E05" stroke-width="5"/>
+  <ellipse cx="44" cy="14" rx="13" ry="10" fill="none" stroke="#F4CA68" stroke-width="3.2"/>
+  <rect x="38" y="21" width="12" height="9" rx="2.5" fill="#E5B652" stroke="#4A2E05" stroke-width="1.4"/>
+  <!-- Brass Pocket Watch Case -->
+  <circle cx="44" cy="61" r="39" fill="url(#wa_bezel)" stroke="#3D2404" stroke-width="2"/>
+  <circle cx="44" cy="61" r="34.5" fill="none" stroke="#FFF4BE" stroke-width="1.2"/>
+  <circle cx="44" cy="61" r="31.5" fill="url(#wa_dial)" stroke="#7B571A" stroke-width="1.5"/>
+  <!-- Dial Ticks -->
+  <g stroke="#3A2714" stroke-width="1.6">
+    <line x1="44" y1="32" x2="44" y2="36"/><line x1="44" y1="86" x2="44" y2="90"/>
+    <line x1="15" y1="61" x2="19" y2="61"/><line x1="69" y1="61" x2="73" y2="61"/>
+    <line x1="25" y1="42" x2="28" y2="45"/><line x1="63" y1="42" x2="60" y2="45"/>
+    <line x1="25" y1="80" x2="28" y2="77"/><line x1="63" y1="80" x2="60" y2="77"/>
+  </g>
+  <!-- Sitting Rabbit Silhouette + Hands -->
+  <path d="M42 75 C35 75, 33 66, 38 60 C36 56, 38 51, 42 52 C39 43, 42 37, 45 39 C47 40, 46 47, 45 51 C48 44, 52 40, 54 42 C55 44, 51 50, 48 54 C52 57, 53 63, 51 68 C54 70, 54 75, 48 75 Z"
+        fill="#6A5440"/>
+  <line x1="44" y1="61" x2="34" y2="48" stroke="#24170B" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="44" y1="61" x2="58" y2="54" stroke="#24170B" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

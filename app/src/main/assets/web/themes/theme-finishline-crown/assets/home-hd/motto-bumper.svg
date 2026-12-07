@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 68" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="pinkTube" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe8fa"/>
+      <stop offset="28%" stop-color="#ffc2ef"/>
+      <stop offset="78%" stop-color="#f59ce3"/>
+      <stop offset="100%" stop-color="#d772c6"/>
+    </linearGradient>
+    <linearGradient id="innerRibbon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff4fc"/>
+      <stop offset="50%" stop-color="#ffe4f7"/>
+      <stop offset="100%" stop-color="#fad0ef"/>
+    </linearGradient>
+    <linearGradient id="purpleCap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dda8ff"/>
+      <stop offset="36%" stop-color="#b464ff"/>
+      <stop offset="80%" stop-color="#8c3be0"/>
+      <stop offset="100%" stop-color="#651fb5"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="5" width="732" height="58" rx="29" fill="url(#pinkTube)" stroke="#c764b8" stroke-width="1.5"/>
+  <rect x="34" y="11" width="672" height="46" rx="23" fill="url(#innerRibbon)" stroke="#ffffff" stroke-width="1.8"/>
+  <!-- Left & right purple inflatable end-caps -->
+  <path d="M36,3 H52 C28,13 28,55 52,65 H36 A31,31 0 0,1 36,3 Z" fill="url(#purpleCap)" stroke="#6820b8" stroke-width="1.4"/>
+  <path d="M16,18 A24,24 0 0,1 36,7" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+  <path d="M704,3 H688 C712,13 712,55 688,65 H704 A31,31 0 0,0 704,3 Z" fill="url(#purpleCap)" stroke="#6820b8" stroke-width="1.4"/>
+  <path d="M724,18 A24,24 0 0,0 704,7" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+</svg>

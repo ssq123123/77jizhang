@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 40">
+  <defs>
+    <radialGradient id="elxCore" cx="38%" cy="36%" r="65%">
+      <stop offset="0%" stop-color="#ff99ff"/>
+      <stop offset="28%" stop-color="#f535f0"/>
+      <stop offset="68%" stop-color="#b310cf"/>
+      <stop offset="92%" stop-color="#6e068a"/>
+      <stop offset="100%" stop-color="#4c0363"/>
+    </radialGradient>
+    <linearGradient id="elxRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffb8ff"/>
+      <stop offset="50%" stop-color="#9e0fb8"/>
+      <stop offset="100%" stop-color="#3e0252"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer dark plum contour + plump Clash Royale elixir teardrop -->
+  <path d="M18,2 C21.5,9.2 31,17.8 31,26.2 C31,33.4 25.2,38.2 18,38.2 C10.8,38.2 5,33.4 5,26.2 C5,17.8 14.5,9.2 18,2 Z"
+        fill="url(#elxCore)" stroke="#340247" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Inner bright orchid rim -->
+  <path d="M18,4.8 C21,11 28.8,18.6 28.8,26 C28.8,32 24,36 18,36 C12,36 7.2,32 7.2,26 C7.2,18.6 15,11 18,4.8 Z"
+        fill="none" stroke="url(#elxRim)" stroke-width="1.1" opacity="0.75"/>
+  <!-- Bottom magenta internal bounce glow -->
+  <path d="M11,29.5 C13.2,33.5 22.8,33.5 25,29.5" fill="none" stroke="#ff73ff" stroke-width="2.4" stroke-linecap="round" opacity="0.65"/>
+  <!-- Glossy white-pink curved specular highlight -->
+  <path d="M14.8,12.2 C12.2,16.4 10.2,20.8 10.4,24.6" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" opacity="0.92"/>
+  <circle cx="11.2" cy="28.4" r="1.5" fill="#ffffff" opacity="0.82"/>
+</svg>

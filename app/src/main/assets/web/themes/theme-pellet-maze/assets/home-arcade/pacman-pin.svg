@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none">
+  <defs>
+    <filter id="pmGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3.5" flood-color="#FFAE00" flood-opacity="0.55"/>
+    </filter>
+    <radialGradient id="pmBody" cx="35%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#FFFBE0"/>
+      <stop offset="22%" stop-color="#FFE64D"/>
+      <stop offset="62%" stop-color="#FFC414"/>
+      <stop offset="88%" stop-color="#E58807"/>
+      <stop offset="100%" stop-color="#B85D00"/>
+    </radialGradient>
+    <linearGradient id="pmSpec" x1="22" y1="14" x2="52" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#pmGlow)">
+    <path d="M 51.00 48.00 L 80.36 24.49 A 40.0 40.0 0 1 0 80.36 71.51 Z"
+          fill="url(#pmBody)" stroke="#FFE97D" stroke-width="1.2" stroke-linejoin="round"/>
+    <ellipse cx="36" cy="24" rx="14" ry="7.5" transform="rotate(-28 36 24)" fill="url(#pmSpec)"/>
+  </g>
+</svg>

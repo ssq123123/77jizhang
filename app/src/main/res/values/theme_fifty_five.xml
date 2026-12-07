@@ -1,0 +1,17 @@
+<resources>
+    <style name="YuzuOnsenTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#B9490D</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#D2EFF0</item>
+        <item name="android:navigationBarColor">#F4FAF9</item>
+        <item name="android:windowBackground">#F4FAF9</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="YuzuOnsenAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#B9490D</item>
+        <item name="android:colorBackground">#FFFDF7</item>
+        <item name="android:textColorPrimary">#272823</item>
+    </style>
+</resources>

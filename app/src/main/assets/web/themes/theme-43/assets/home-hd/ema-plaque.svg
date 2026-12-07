@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 220">
+  <defs>
+    <linearGradient id="emaRoof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dfb280"/>
+      <stop offset="52%" stop-color="#c38e59"/>
+      <stop offset="100%" stop-color="#98673a"/>
+    </linearGradient>
+    <linearGradient id="emaTrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d5a876"/>
+      <stop offset="100%" stop-color="#b58350"/>
+    </linearGradient>
+    <linearGradient id="emaFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5ecd8"/>
+      <stop offset="65%" stop-color="#efe3ca"/>
+      <stop offset="100%" stop-color="#e5d5b7"/>
+    </linearGradient>
+    <linearGradient id="redCord" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#df4238"/>
+      <stop offset="55%" stop-color="#b82925"/>
+      <stop offset="100%" stop-color="#7f1815"/>
+    </linearGradient>
+    <filter id="emaShadow" x="-3%" y="-4%" width="106%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#1d120b" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+
+  <!-- Main Ema Wooden Plaque Body -->
+  <g filter="url(#emaShadow)">
+    <path d="M24,54 L372,15 L720,54 L720,213 Q720,216 716,216 L28,216 Q24,216 24,213 Z"
+          fill="url(#emaTrim)" stroke="#231711" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Inner recessed cream wood/washi face -->
+    <path d="M34,60 L372,24 L710,60 L710,208 L34,208 Z"
+          fill="url(#emaFace)" stroke="#8b5d34" stroke-width="1.6" stroke-linejoin="round"/>
+    <!-- Subtle wood grain lines -->
+    <path d="M52,72 Q220,66 390,71 T692,70" fill="none" stroke="#dccab0" stroke-width="1.2" opacity="0.65"/>
+    <path d="M46,196 Q260,192 470,197 T698,194" fill="none" stroke="#d5c1a3" stroke-width="1.2" opacity="0.65"/>
+
+    <!-- Overhanging Sloped Ema Roof Eaves -->
+    <path d="M372,7 L738,53 L731,72 L372,30 L13,72 L6,53 Z"
+          fill="url(#emaRoof)" stroke="#231711" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Roof top highlight & underside shadow -->
+    <path d="M14,55 L372,11 L730,55" fill="none" stroke="#f2cfa4" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+    <path d="M16,69 L372,27 L728,69" fill="none" stroke="#6c4422" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+  </g>
+
+  <!-- Center Plaque Ring Hole -->
+  <circle cx="372" cy="52" r="11.5" fill="#3a2114" stroke="#231711" stroke-width="3"/>
+  <circle cx="372" cy="52" r="8" fill="#1d0f08"/>
+
+  <!-- Braided Crimson Hanging Cord (#b82925) Looping Left & Right -->
+  <g stroke="#231711" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left braided cord -->
+    <path d="M369,53 C356,34 338,18 314,4 L328,2 C350,15 365,30 374,48 Z" fill="url(#redCord)"/>
+    <!-- Right braided cord -->
+    <path d="M375,53 C388,34 406,18 430,4 L416,2 C394,15 379,30 370,48 Z" fill="url(#redCord)"/>
+    <!-- Center knot -->
+    <ellipse cx="372" cy="50" rx="6.5" ry="8.5" fill="#c9302b"/>
+  </g>
+  <!-- Braided twist detail lines -->
+  <g fill="none" stroke="#6e1310" stroke-width="1.6" stroke-linecap="round">
+    <path d="M331,11 L338,19 M344,21 L350,30 M356,33 L362,42"/>
+    <path d="M413,11 L406,19 M400,21 L394,30 M388,33 L382,42"/>
+  </g>
+</svg>

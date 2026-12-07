@@ -1,0 +1,131 @@
+/* The ledger is a bound set of postcards: teal binding, airmail edge and an actual
+   category stamp on each record. Don't paint an amount or a note into the stationery. */
+html[data-ledger-theme="theme-clover-postcards"] :is(.ledger-window,.ledger-folder,.manual-folder) {
+  --folder-desk:#e7e9d3; --folder-paper:#fff9e9; --folder-stock:#e2cfaa;
+  --folder-backing-deep:#54786b; --folder-backing-mid:#a5bc9d;
+  --folder-tear-dash:#c0a576; --folder-accent:#4b7155;
+}
+#ledger .ledger-scroll {background: var(--t2-canvas)}
+#ledger .ledger-paper {background: var(--cp-stock) var(--cp-fiber); box-shadow: inset .18rem 0 #9eae83}
+#ledger .ledger-masthead-wrap {
+  background: var(--cp-airmail) top / 100% .16rem no-repeat,
+    linear-gradient(100deg,#fff8e9 25%,#fff8e9ed 59%,#fff8e96b),url('../assets/objects/field-ledger.webp') right .55rem center / auto 94% no-repeat, var(--cp-stock);
+}
+#ledger .ledger-day {border-color: var(--cp-rule)}
+#ledger .ledger-day-header {border-block-end: 1px dashed var(--cp-rule); color: var(--cp-pencil)}
+#ledger .transaction.entry {font-variant-numeric: tabular-nums}
+#ledger .category-icon.category-art,.clover-mail-tool {background: transparent; border: 0; box-shadow: none; border-radius: 0}
+#ledger .category-icon.category-art img {object-fit: contain; border-radius: 0}
+#ledger :is(#ledger-book-chip,.month-stepper-capsule,#ledger-stats,.ledger-batch-head-btn) {border-color: var(--cp-rim); background-color: var(--cp-stock)}
+#ledger .search-field {border-color: var(--cp-rim); background: #fffbee}
+#ledger :is(.ledger-batch-strip,.ledger-batch-bar) {border-color: var(--cp-rim); background: #f3ead2}
+
+#record-panel {background: var(--t2-canvas)}
+#record-panel .record-paper.voucher-card {
+  border: 1px solid var(--cp-rim);
+  background: var(--cp-airmail) top / 100% .22rem no-repeat,
+    url('../assets/postmark.webp') right .62rem bottom .23rem / auto 1.1rem no-repeat,var(--cp-stock) var(--cp-fiber);
+  box-shadow: inset 0 0 0 .18rem #fffbef, 0 .25rem .65rem #67543726;
+}
+#record-panel .voucher-status-stamp {color: var(--cp-vermilion); border-color: currentColor; background: #fff3dccc}
+#record-panel :is(.voucher-note-row,.record-extensions-hub,.record-quiet-footer) {border-color: var(--cp-rule)}
+#record-panel .record-topbar, #import .confirm-card {border-color: var(--cp-rim); background: var(--cp-stock) var(--cp-fiber)}
+#import .record-hero {background: linear-gradient(90deg,#fff8e9 52%,#fff8e9b0),url('../assets/objects/postmaster.webp') right .3rem center / auto 97% no-repeat, var(--cp-stock)}
+#screenshot-review .shot-row-copy {color: var(--cp-cocoa)}
+
+#stats :is(.stats-overview,.stats-card), #expense-category :is(.expense-category-summary,.expense-category-tools),
+#trend :is(.trend-card,.trend-header), #monthly-review .mr2-card, #annual-bill .ab-sheet-card {
+  border-color: var(--cp-rim); background-color: var(--cp-stock); box-shadow: var(--t2-shadow-soft);
+}
+#stats .stats-overview-window, #expense-category .expense-category-overview {
+  background: linear-gradient(110deg,#fffaec 30%,#fff6e7eb 77%,#fff5e7ad), url('../assets/objects/field-ledger.webp') right center / auto 100% no-repeat;
+}
+#stats .stats-ranking,#trend .trend-weeks,#expense-category .expense-category-breakdown {border-top: 1px dashed var(--cp-rim)}
+#trend .trend-header,#monthly-review .mr2-header,#annual-bill .ab-header {box-shadow: inset 0 -1px var(--cp-rim)}
+
+/* Picnic calendar: a bento ledger for wishes, cloth-bound payment schedules, and
+   a ring calendar for date-based pages. Existing user-picked covers stay visible. */
+#plans #plan-wishes, #plans #plan-payments {
+  border: 1px solid var(--cp-rim); background: var(--cp-stock) var(--cp-fiber);
+  box-shadow: inset .19rem 0 #afbe8d, var(--t2-shadow-soft);
+}
+#plans :is(#plan-wishes-title,#plan-payments-title)::before {
+  display: inline-block; content: ""; width: 1.75em; height: 1.55em; vertical-align: -.39em;
+  margin-inline-end: .22em; background: url('../assets/objects/picnic-route.webp') center / contain no-repeat;
+}
+#plans #plan-payments-title::before {background-image: url('../assets/objects/datebook.webp')}
+#plans .plan-presets .plan-pill > span[aria-hidden="true"], .pp-preset-chip[data-pp-preset] > span[aria-hidden="true"] {
+  display: inline-block; width: 1.28rem; height: 1.28rem; vertical-align: middle; font-size: 0;
+  background: var(--cp-preset) center / contain no-repeat;
+}
+#plans [onclick*="'rent'"],[data-pp-preset="rent"] {--cp-preset: url('../assets/category-icons/rent.png')}
+#plans [onclick*="'utilities'"],[data-pp-preset="utilities"] {--cp-preset: url('../assets/category-icons/water-bill.png')}
+#plans [onclick*="'phone'"],[data-pp-preset="phone"] {--cp-preset: url('../assets/category-icons/phone.png')}
+#plans [onclick*="'internet'"],[data-pp-preset="internet"] {--cp-preset: url('../assets/category-icons/internet.png')}
+#plans [onclick*="'subscription'"],[data-pp-preset="subscription"] {--cp-preset: url('../assets/category-icons/subscription.png')}
+[data-pp-preset="membership"] {--cp-preset: url('../assets/category-icons/membership.png')}
+[data-pp-preset="property"] {--cp-preset: url('../assets/category-icons/property.png')}
+[data-pp-preset="mortgage"] {--cp-preset: url('../assets/category-icons/housing.png')}
+[data-pp-preset="investment"] {--cp-preset: url('../assets/category-icons/investing.png')}
+[data-pp-preset="salary"] {--cp-preset: url('../assets/category-icons/salary.png')}
+
+#goal-editor .wish-postcard, #goal-detail :is(.wish-detail-overview,.wish-detail-history), #payment-editor .wish-postcard,
+#wish-savings .ws-vault-sheet,#payment-plans .pp-cockpit-card,#budget-center .bc-hero-card,#reimbursements .rb-folio,#shared-aa .aa-hero-sheet {
+  border: 1px solid var(--cp-rim); background-color: var(--cp-stock); box-shadow: inset 0 0 0 .17rem #fff9e9,var(--t2-shadow-soft);
+}
+#cashflow-calendar .cc-stage-hero {
+  background: linear-gradient(90deg,#fbf2dc 38%,#faf2dde0 72%,#edf0d5a3), var(--cp-fiber); border-color: var(--cp-rim);
+}
+#cashflow-calendar img.cc-hero-art[src$="/annual-clay-bloom.webp"] {content: url('../assets/objects/datebook.webp'); object-fit: contain}
+#budget-center .bc-hero-stage {background-color: #f9efd9; border-color: var(--cp-rim)}
+#active-hub .ah-pano-hero,#pending-hub .ph-clay-hero,#shared-aa .aa-hero-sheet,#installments .ia-detail-card,
+#social-ledger .sl-empty-stage,#gear-studio .gs-empty-stage,#cooling-pool .cp-onboard-card,#credit-cycles .cc-repay-card-summary {
+  background-color: var(--cp-stock); border-color: var(--cp-rim); box-shadow: var(--t2-shadow-soft);
+}
+#ledger-books .ca-gb-cover, #reimbursements .rb-folio-top {background: var(--cp-airmail) top / 100% .15rem no-repeat, var(--cp-stock) var(--cp-fiber)}
+#goal-detail-progress::-webkit-progress-value {background: var(--t2-mint-cta)}
+
+/* Accounts and audits: cloth purse, accounting slip, paper dividers. */
+#assets :is(.assets-overview,.assets-empty-card), #asset-checkup :is(.asset-checkup-card,.asset-checkup-queue-card,.checkup-top-card),
+#account-add :is(.account-add-card,.account-add-balance-card),#asset-review-editor :is(.account-add-card,.account-add-balance-card) {
+  background-color: var(--cp-stock); border-color: var(--cp-rim);
+}
+#assets .assets-overview-lead {border-bottom: 1px dashed var(--cp-rule)}
+#assets .assets-mode-switch,#asset-checkup .checkup-header {background-color: #f4ead2; border-color: var(--cp-rim)}
+#assets .assets-hero-grid,#monthly-review .mr2-cal-card {background-color: #f8efd9}
+#annual-bill .ab-state-art,#assets .assets-art-cluster img {object-fit: contain}
+
+/* Search, import, account, privacy and membership retain their real controls. */
+#global-search :is(.gs-input-shell,.gs-peek-card),#bill-search :is(.bs-ask-hero,.bs-matrix-card,.bs-foot-card),
+#backup-center .import-hero-stage,#smart-entry :is(.se-maker-card,.se-parsed-hero),#help-feedback .hf-hero-card,
+#recognition-settings .sc-bento-card,#privacy-lock .privacy-hero-card,#data-privacy .dp-hero-card {
+  background-color: var(--cp-stock); border-color: var(--cp-rim); box-shadow: var(--t2-shadow-soft);
+}
+#global-search .gs-input-shell {box-shadow: inset .18rem 0 #a0b484,0 .14rem .34rem #6b573d1c}
+#settings .profile-account {
+  background: linear-gradient(92deg,#fff7e7 23%,#fff7e7eb 63%,#fff7e7af),url('../assets/objects/letter-bundle.webp') 77% center / auto 84% no-repeat,var(--cp-stock);
+  border: 1px solid var(--cp-rim); box-shadow: inset 0 -.19rem #c7b48d,var(--t2-shadow-soft);
+}
+#settings .profile-avatar {background: #e7edd2; border-color: #beaa80; object-fit: contain}
+#settings .profile-section {background: var(--cp-stock) var(--cp-fiber); border: 1px solid var(--cp-rule)}
+#settings .profile-tool {border-color: var(--cp-rule)}
+#settings .clover-mail-tool {background: transparent; border: 0; box-shadow: none}
+#settings .clover-mail-tool img {width: 100%; height: 100%; object-fit: contain}
+#account-profile .account-profile-membership,#vip-benefits .vip-card,#vip-plans .vip-plan {
+  border-color: #b29666; background: var(--cp-airmail) top / 100% .18rem no-repeat,
+    url('../assets/vip-damask.svg') right center / auto 100% no-repeat,#f5edcf;
+}
+#account-profile .account-profile-identity {border-color: var(--cp-rim); background: var(--cp-stock) var(--cp-fiber)}
+#vip-benefits .vip-card {box-shadow: inset .2rem 0 #92a379,var(--t2-shadow-soft)}
+#vip-plans .vip-plan-choice input:checked + .vip-plan {border-color: var(--cp-moss); box-shadow: 0 0 0 1px var(--cp-moss)}
+#about-app .ab-chapter-card,#about-updates .ab-release-card,#about-licenses-page .ab-gpl-card,
+#milestones .t2-ms-shelf-card,#invite-hub .ih-row,#memory-gallery :is(.ml-polaroid-card,.ml-empty-card,.ml-ticket-card) {
+  background-color: var(--cp-stock); border-color: var(--cp-rim);
+}
+#statement-reconcile :is(.reconcile-funnel-card,.reconcile-stream-card,.reconcile-white-card,.reconcile-receipt-card),
+#account-add :is(.account-waterline-card,.crypto-sync-card), #asset-checkup .checkup-ticket-hero-grid {
+  border-color: var(--cp-rim); background-color: var(--cp-stock); box-shadow: inset .14rem 0 #b9c39d,var(--t2-shadow-soft);
+}
+#sheet :is(.reconcile-sample-card,.reconcile-rule-card,.reconcile-receipt-card) {
+  border-color: var(--cp-rim); background: var(--cp-airmail) top / 100% .13rem no-repeat,var(--cp-stock) var(--cp-fiber);
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="68" height="68" viewBox="0 0 68 68">
+  <defs>
+    <path id="elbow" d="M5 2h21.2q2.7 0 2.7 2.7v7.8q0 2.3-2.8 2.3H15.2v10.8q0 2.7-2.7 2.7H4.1q-2.5 0-2.5-2.8V5.6Q1.6 2 5 2Z"/>
+    <linearGradient id="r" x2="1" y2=".8"><stop stop-color="#ff5849"/><stop offset=".64" stop-color="#f43c33"/><stop offset="1" stop-color="#d62e25"/></linearGradient>
+    <linearGradient id="y" x2="0" y2="1"><stop stop-color="#ffed65"/><stop offset=".5" stop-color="#ffdc35"/><stop offset="1" stop-color="#e6b526"/></linearGradient>
+    <linearGradient id="b" x2="0" y2="1"><stop stop-color="#429eea"/><stop offset=".56" stop-color="#1e86db"/><stop offset="1" stop-color="#166dc4"/></linearGradient>
+    <linearGradient id="g" x2="1" y2="1"><stop stop-color="#69bd50"/><stop offset=".68" stop-color="#42ac43"/><stop offset="1" stop-color="#339236"/></linearGradient>
+  </defs>
+  <use href="#elbow" fill="url(#r)" stroke="#c5473a" stroke-width=".7"/>
+  <use href="#elbow" transform="translate(68 0) rotate(90)" fill="url(#y)" stroke="#d7af31" stroke-width=".7"/>
+  <use href="#elbow" transform="translate(0 68) rotate(-90)" fill="url(#b)" stroke="#266db9" stroke-width=".7"/>
+  <use href="#elbow" transform="translate(68 68) rotate(180)" fill="url(#g)" stroke="#358d38" stroke-width=".7"/>
+</svg>

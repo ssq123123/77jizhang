@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 146">
+  <defs>
+    <linearGradient id="lnMalachite" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#388f7d"/>
+      <stop offset="52%" stop-color="#2a7465"/>
+      <stop offset="100%" stop-color="#1e574c"/>
+    </linearGradient>
+    <linearGradient id="lnGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5d78c"/>
+      <stop offset="50%" stop-color="#cca048"/>
+      <stop offset="100%" stop-color="#8c6220"/>
+    </linearGradient>
+    <radialGradient id="lnGlow" cx="50%" cy="60%" r="58%">
+      <stop offset="0%" stop-color="#fbf0dc"/>
+      <stop offset="56%" stop-color="#ebd0a8"/>
+      <stop offset="86%" stop-color="#d7a776"/>
+      <stop offset="100%" stop-color="#c28b59"/>
+    </radialGradient>
+    <linearGradient id="lnFadeBottom" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="82%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="lnSoftBase">
+      <rect x="0" y="0" width="184" height="146" fill="url(#lnFadeBottom)"/>
+    </mask>
+  </defs>
+
+  <!-- Warm terracotta-sand recessed niche interior with trilobed cusped arch -->
+  <path d="M 23,138
+           C 10,112 11,76 31,52
+           C 35,47 39,34 50,27
+           C 60,21 76,22 92,7
+           C 108,22 124,21 134,27
+           C 145,34 149,47 153,52
+           C 173,76 174,112 161,138 Z"
+        fill="url(#lnGlow)" mask="url(#lnSoftBase)"/>
+
+  <!-- Cusped trilobed lotus-arch malachite outer band -->
+  <path d="M 18,139
+           C 3,110 4,70 26,46
+           C 31,40 35,27 48,20
+           C 59,14 76,15 92,2
+           C 108,15 125,14 136,20
+           C 149,27 153,40 158,46
+           C 180,70 181,110 166,139
+           L 156,136
+           C 169,110 168,75 149,54
+           C 144,48 140,36 130,30
+           C 120,25 106,25 92,13
+           C 78,25 64,25 54,30
+           C 44,36 40,48 35,54
+           C 16,75 15,110 28,136 Z"
+        fill="url(#lnMalachite)" stroke="url(#lnGold)" stroke-width="2.3" stroke-linejoin="round"/>
+
+  <!-- Crisp cinnabar-red & gold inner arch liner -->
+  <path d="M 28,135
+           C 16,110 17,76 35,55
+           C 40,49 44,37 54,31.5
+           C 64,26.5 78,26.5 92,14.8
+           C 106,26.5 120,26.5 130,31.5
+           C 140,37 144,49 149,55
+           C 167,76 168,110 156,135"
+        fill="none" stroke="#b94530" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 30.8,134
+           C 19.5,110 20.5,77 37.8,57
+           C 42.8,51 46.5,39.5 56,34
+           C 65.5,29 79,29 92,18
+           C 105,29 118.5,29 128,34
+           C 137.5,39.5 141.2,51 146.2,57
+           C 163.5,77 164.5,110 153.2,134"
+        fill="none" stroke="#ecc778" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

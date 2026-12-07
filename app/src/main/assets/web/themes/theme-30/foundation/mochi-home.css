@@ -1,0 +1,954 @@
+/* Dream Land Pastel Rainbow & Mochi Bubble Home — HD 1376px Reconstruction (384u grid).
+   Inner pages, manual keypad, and widgets remain owned by foundation/mochi.css. */
+
+html[data-ledger-theme="theme-30"] {
+  --m: min(.26041667vw, calc(var(--native-page-max-width, 560px) / 384));
+  --k30-plum: #291828;
+  --k30-plum-2: #4a3146;
+  --k30-plum-muted: #6e5268;
+  --k30-hdr: url('../assets/mochi-home/dream-header.webp');
+  --k30-hdr-h: calc(150 * var(--m));
+  --k30-search-top: max(calc(8 * var(--m)), calc(60 * var(--m) - var(--home-status-inset, 0px)));
+  --k30-edge: calc(18 * var(--m));
+  --budget-nav-height: max(3.25rem, calc(58 * var(--m)));
+  --budget-nav-lift: 0px;
+  --budget-nav-clearance: calc(var(--budget-nav-height) + calc(14 * var(--m)));
+}
+
+/* Seamless status-bar & HD Dream Land rainbow cloud panorama blending into #fff4f9 */
+html[data-ledger-theme="theme-30"] .tab-window.home-window {
+  --hub-wash: #fff4f9;
+  background:
+    var(--k30-hdr) center top / min(100%, var(--native-page-max-width, 560px)) var(--k30-hdr-h) no-repeat,
+    linear-gradient(180deg, #fff4f9 0%, #eaf6fd 38%, #f9eef9 100%);
+}
+
+html[data-ledger-theme="theme-30"] #home.service-home {
+  --hub-edge: var(--k30-edge);
+  --hub-gap: calc(8 * var(--m));
+  color: var(--k30-plum);
+  background:
+    radial-gradient(ellipse 95% calc(120 * var(--m)) at 15% 42%, rgba(255, 224, 240, .52), transparent 70%),
+    radial-gradient(ellipse 90% calc(130 * var(--m)) at 88% 58%, rgba(226, 212, 255, .46), transparent 72%),
+    linear-gradient(180deg, #fff4f9 0%, #e4f4fc 22%, #eef7fd 42%, #fdf3fa 64%, #f8eaf6 100%);
+}
+
+/* ---------- 1. Search Zone & Pastel Iridescent Quick Rail ---------- */
+html[data-ledger-theme="theme-30"] #home .hub-search-zone {
+  gap: calc(7 * var(--m));
+  padding: var(--k30-search-top) var(--k30-edge) calc(4 * var(--m));
+  background:
+    var(--k30-hdr) center calc(0px - var(--home-status-inset, 0px)) / 100% var(--k30-hdr-h) no-repeat,
+    #fff4f9;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-search-capsule {
+  position: relative;
+  gap: calc(4.5 * var(--m));
+  min-height: max(2.4rem, calc(39 * var(--m)));
+  padding: calc(3 * var(--m)) calc(4.5 * var(--m)) calc(3 * var(--m)) calc(8 * var(--m));
+  border-radius: 999px;
+  border: calc(1.5 * var(--m)) solid #e6a9c3;
+  background: linear-gradient(180deg, #fffdfe 0%, #fff6fa 56%, #ffe6f0 100%);
+  box-shadow:
+    inset 0 0 0 calc(2.5 * var(--m)) #ffffff,
+    inset 0 calc(2 * var(--m)) calc(5 * var(--m)) rgba(255, 198, 220, .35),
+    0 calc(4 * var(--m)) calc(10 * var(--m)) rgba(164, 108, 140, .2);
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-omni-icon {
+  width: calc(28 * var(--m));
+  height: calc(28 * var(--m));
+  margin-left: calc(-2 * var(--m));
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-omni-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-30"] #home .hub-omni-copy b {
+  color: var(--k30-plum);
+  font-size: clamp(.56rem, calc(11.6 * var(--m)), .78rem);
+  font-weight: 760;
+  letter-spacing: -.03em;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-omni-cta {
+  position: relative;
+  overflow: hidden;
+  height: calc(29 * var(--m));
+  padding: 0 calc(11 * var(--m));
+  border-radius: 999px;
+  border: calc(1.3 * var(--m)) solid #be3c6d;
+  background: linear-gradient(180deg, #ff92b9 0%, #f46197 52%, #df457d 100%);
+  color: #ffffff;
+  font-size: max(.68rem, calc(13.5 * var(--m)));
+  font-weight: 800;
+  text-shadow: 0 1px 1px rgba(145, 32, 76, .42);
+  box-shadow:
+    inset 0 calc(1.5 * var(--m)) 0 rgba(255, 255, 255, .65),
+    0 calc(2 * var(--m)) calc(5 * var(--m)) rgba(212, 68, 120, .3);
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-omni-cta::before {
+  content: "";
+  position: absolute;
+  top: calc(2.2 * var(--m));
+  left: 16%;
+  right: 16%;
+  height: calc(5 * var(--m));
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, .65), rgba(255, 255, 255, 0));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-quick-rail {
+  gap: calc(5 * var(--m));
+  padding: 0 calc(1 * var(--m));
+  overflow-x: auto;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-rail-label {
+  margin-right: calc(2 * var(--m));
+  color: var(--k30-plum);
+  font-size: max(.7rem, calc(14 * var(--m)));
+  font-weight: 820;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-rail-chip {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: calc(26 * var(--m));
+  padding: calc(1 * var(--m)) 0;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-rail-face {
+  justify-content: center;
+  width: 100%;
+  height: calc(23 * var(--m));
+  padding: 0 calc(6.5 * var(--m)) 0 calc(5 * var(--m));
+  gap: calc(3 * var(--m));
+  border-radius: 999px;
+  border: 1px solid #e39eb6;
+  background: linear-gradient(180deg, #fff1f5 0%, #ffc7d8 100%);
+  color: var(--k30-plum);
+  font-size: max(.58rem, calc(11.2 * var(--m)));
+  font-weight: 740;
+  box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, .88), 0 2px 4px rgba(146, 98, 128, .14);
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-rail-face > :is(svg, .hub-rail-dot) {
+  display: none;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-rail-face::before {
+  content: "";
+  width: calc(13.5 * var(--m));
+  height: calc(13.5 * var(--m));
+  flex: none;
+  background: url('../assets/mochi-home/star-aqua.svg') center / contain no-repeat;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-rail-chip:nth-of-type(2) .hub-rail-face {
+  border-color: #8ccbb8;
+  background: linear-gradient(180deg, #edfff8 0%, #bdf0df 100%);
+}
+html[data-ledger-theme="theme-30"] #home .hub-rail-chip:nth-of-type(2) .hub-rail-face::before {
+  background-image: url('../assets/mochi-home/star-pink.svg');
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-rail-chip:nth-of-type(3) .hub-rail-face {
+  border-color: #b79ede;
+  background: linear-gradient(180deg, #f6eeff 0%, #decaf9 100%);
+}
+html[data-ledger-theme="theme-30"] #home .hub-rail-chip:nth-of-type(3) .hub-rail-face::before {
+  background-image: url('../assets/mochi-home/star-gold.svg');
+}
+
+/* ---------- 2. Primary 4 HD Pastel Cloud Pedestal Cards ---------- */
+html[data-ledger-theme="theme-30"] #home .hub-primary {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: calc(4 * var(--m));
+  padding: calc(3 * var(--m)) calc(12 * var(--m)) calc(7 * var(--m));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-primary .hub-service {
+  gap: calc(2 * var(--m));
+  min-height: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-primary .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: calc(68 * var(--m));
+  min-width: 0;
+  min-height: 0;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-primary .hub-icon > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  min-width: 0;
+  min-height: 0;
+  object-fit: contain;
+  filter: drop-shadow(0 calc(3 * var(--m)) calc(5 * var(--m)) rgba(132, 98, 146, .16));
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-primary .hub-label {
+  position: relative;
+  z-index: 1;
+  margin-top: 0;
+  color: var(--k30-plum);
+  font-size: max(.74rem, calc(14.5 * var(--m)));
+  font-weight: 820;
+  line-height: 1.18;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, .9);
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-primary .hub-badge {
+  top: calc(1 * var(--m));
+  right: calc(6 * var(--m));
+  left: auto;
+  z-index: 2;
+  background: linear-gradient(180deg, #ff7ea9, #e1447c);
+  border: 1.5px solid #ffffff;
+}
+
+/* ---------- 3. 10 Glossy Iridescent Vector Mochi Orbs + HD Props ---------- */
+html[data-ledger-theme="theme-30"] #home .hub-body {
+  min-height: 0;
+  padding: calc(2 * var(--m)) var(--k30-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-services {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  row-gap: calc(6 * var(--m));
+  column-gap: calc(3 * var(--m));
+  margin: 0 calc(-3 * var(--m)) calc(10 * var(--m));
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-services .hub-service {
+  gap: calc(3 * var(--m));
+  min-height: 0;
+  padding: calc(1 * var(--m)) 0;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-services .hub-icon {
+  --k30-orb: url('../assets/mochi-home/orb-pink.svg');
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(56 * var(--m));
+  height: calc(56 * var(--m));
+  max-width: 100%;
+  min-width: 0;
+  min-height: 0;
+  padding: calc(9.5 * var(--m));
+  background: var(--k30-orb) center / 100% 100% no-repeat;
+  filter: drop-shadow(0 calc(3 * var(--m)) calc(5 * var(--m)) rgba(132, 95, 150, .18));
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-services :is([data-service="installment"], [data-service="gear"]) .hub-icon {
+  --k30-orb: url('../assets/mochi-home/orb-mint.svg');
+}
+html[data-ledger-theme="theme-30"] #home .hub-services :is([data-service="subscriptions"], [data-service="wishes"], [data-service="credit"]) .hub-icon {
+  --k30-orb: url('../assets/mochi-home/orb-lav.svg');
+}
+html[data-ledger-theme="theme-30"] #home .hub-services :is([data-service="calendar"], [data-service="cooling"]) .hub-icon {
+  --k30-orb: url('../assets/mochi-home/orb-sky.svg');
+}
+html[data-ledger-theme="theme-30"] #home .hub-services [data-service="stats"] .hub-icon {
+  --k30-orb: url('../assets/mochi-home/orb-butter.svg');
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-services .hub-icon > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  min-width: 0;
+  min-height: 0;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-services .hub-label {
+  color: var(--k30-plum);
+  font-size: max(.62rem, calc(12.4 * var(--m)));
+  font-weight: 780;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+/* ---------- 4. Monthly Purse Mochi Cockpit (#hub-month-budget) ---------- */
+html[data-ledger-theme="theme-30"] #home .hub-cockpit {
+  margin: 0 0 calc(10 * var(--m));
+  border-radius: calc(20 * var(--m));
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-cockpit-stage,
+html[data-ledger-theme="theme-30"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage {
+  position: relative;
+  overflow: visible;
+  border: calc(2 * var(--m)) solid transparent;
+  border-radius: calc(20 * var(--m));
+  background:
+    linear-gradient(135deg, #ffecf4 0%, #fff9fc 42%, #fff6fb 72%, #f4ebff 100%) padding-box,
+    linear-gradient(105deg, #f3aacb 0%, #b5e7df 35%, #b8dcfb 68%, #e4b5eb 100%) border-box;
+  box-shadow:
+    inset 0 0 0 calc(3.2 * var(--m)) #ffffff,
+    0 calc(6 * var(--m)) calc(14 * var(--m)) rgba(145, 98, 148, .18);
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-cockpit[data-has-dock="true"] .hub-cockpit-stage {
+  border-bottom-left-radius: calc(14 * var(--m));
+  border-bottom-right-radius: calc(14 * var(--m));
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-cockpit-stage::after {
+  display: none;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-cockpit-stage.is-over {
+  background:
+    linear-gradient(135deg, #ffe7ef 0%, #fff5f8 55%, #ffe3ec 100%) padding-box,
+    linear-gradient(105deg, #f089b0 0%, #f5b69d 55%, #e695c1 100%) border-box;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-stage-btn {
+  padding: calc(10 * var(--m)) calc(12 * var(--m)) calc(10 * var(--m));
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-stage-eyebrow {
+  gap: calc(4 * var(--m));
+  margin-bottom: calc(4 * var(--m));
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-eyebrow-left {
+  gap: calc(4 * var(--m));
+  min-width: 0;
+  flex-wrap: nowrap;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-stage-title {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(3.5 * var(--m));
+  color: var(--k30-plum);
+  font-size: clamp(.68rem, calc(13.8 * var(--m)), .9rem);
+  font-weight: 840;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-stage-title::before {
+  content: "";
+  width: calc(18 * var(--m));
+  height: calc(20 * var(--m));
+  flex: none;
+  background: url('../assets/mochi-home/medal.svg') center / contain no-repeat;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-status-chip {
+  height: calc(18.5 * var(--m));
+  padding: 0 calc(5.5 * var(--m));
+  gap: calc(3 * var(--m));
+  border-radius: 999px;
+  font-size: clamp(.52rem, calc(10.2 * var(--m)), .68rem);
+  font-weight: 760;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-status-chip.is-mint {
+  border: 1px solid #90dac1;
+  background: linear-gradient(180deg, #defaee 0%, #bcf0dc 100%);
+  color: #1c5344;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .8);
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-status-chip.is-mint i {
+  width: calc(5.5 * var(--m));
+  height: calc(5.5 * var(--m));
+  background: #3bc096;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-stage-total {
+  margin-inline-start: auto;
+  color: var(--k30-plum);
+  font-size: clamp(.58rem, calc(11.6 * var(--m)), .76rem);
+  font-weight: 720;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-stage-total b {
+  color: var(--k30-plum);
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-stage-total svg {
+  color: var(--k30-plum);
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-cp-hero {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr) max-content;
+  align-items: center;
+  gap: calc(2 * var(--m));
+  margin-bottom: calc(4 * var(--m));
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-hero-caption {
+  margin-bottom: calc(2 * var(--m));
+  color: var(--k30-plum);
+  font-size: max(.64rem, calc(12.4 * var(--m)));
+  font-weight: 720;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-hero-figure {
+  color: #2c0f22;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-hero-figure:not(.is-danger) .hub-fig-sym {
+  color: #2c0f22;
+  font-size: max(.98rem, calc(20 * var(--m)));
+  font-weight: 840;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-hero-figure .hub-fig-int {
+  font-size: max(1.35rem, calc(29 * var(--m)));
+  font-weight: 860;
+  letter-spacing: -.035em;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-hero-figure.is-long .hub-fig-int {
+  font-size: max(1.08rem, calc(22 * var(--m)));
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-hero-figure .hub-fig-dec {
+  color: #2c0f22;
+  font-size: max(.92rem, calc(19 * var(--m)));
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-clay-art {
+  display: block;
+  content: url('../assets/mochi-home/kirby-inhale.webp');
+  width: 100%;
+  max-width: calc(106 * var(--m));
+  height: calc(56 * var(--m));
+  margin: 0 auto;
+  object-fit: contain;
+  filter: none;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-safe-plinth {
+  align-items: center;
+  justify-content: center;
+  min-width: calc(98 * var(--m));
+  min-height: calc(52 * var(--m));
+  padding: calc(7 * var(--m)) calc(11 * var(--m)) calc(7 * var(--m)) calc(13 * var(--m));
+  border: 0;
+  border-radius: 0;
+  background: url('../assets/mochi-home/cloud-plinth.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 calc(2 * var(--m)) calc(4 * var(--m)) rgba(145, 168, 212, .22));
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-safe-top {
+  justify-content: center;
+  gap: .12em;
+  margin-bottom: calc(1 * var(--m));
+  color: var(--k30-plum);
+  font-size: max(.56rem, calc(10.8 * var(--m)));
+  font-weight: 740;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-safe-top em {
+  color: var(--k30-plum);
+  font-size: inherit;
+  font-weight: 740;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-safe-top em::before {
+  content: "·";
+  margin-right: .08em;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-safe-val,
+html[data-ledger-theme="theme-30"] #home .hub-safe-val :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  color: var(--k30-plum);
+  font-size: max(.78rem, calc(15 * var(--m)));
+  font-weight: 840;
+}
+
+/* Pastel Rainbow Starlight Progress Beam + Plump Vector Warp Star Pin */
+html[data-ledger-theme="theme-30"] #home .hub-ruler-block {
+  padding-top: calc(3 * var(--m));
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-ruler-wrap {
+  margin-bottom: calc(5 * var(--m));
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-ruler-track {
+  height: calc(10 * var(--m));
+  border-radius: 999px;
+  border: 1px solid #dfc5df;
+  background: #f2e2f3;
+  box-shadow: inset 0 1px 2px rgba(132, 92, 138, .18);
+  overflow: hidden;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-ruler-ticks {
+  display: none;
+}
+
+html[data-ledger-theme="theme-30"] #home .k30-star-beam {
+  position: absolute;
+  inset: 0 auto 0 0;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle calc(1.8 * var(--m)) at 18% 50%, rgba(255, 255, 255, .9), transparent 100%),
+    radial-gradient(circle calc(2 * var(--m)) at 48% 50%, rgba(255, 255, 255, .9), transparent 100%),
+    radial-gradient(circle calc(1.8 * var(--m)) at 78% 50%, rgba(255, 255, 255, .92), transparent 100%),
+    linear-gradient(90deg, #ff99c2 0%, #ffc89b 22%, #fff099 42%, #a6efd8 62%, #a8dcff 82%, #dfb6ff 100%);
+  box-shadow: inset 0 1.5px 1px rgba(255, 255, 255, .75);
+  z-index: 0;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-ruler-burn {
+  position: relative;
+  z-index: 1;
+  background: linear-gradient(90deg, rgba(255, 130, 182, .45), rgba(255, 255, 255, .35));
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-ruler-reserved {
+  z-index: 2;
+  background: repeating-linear-gradient(125deg, rgba(145, 108, 178, .48) 0 2px, rgba(255, 255, 255, .5) 2px 5px);
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-ruler-pin {
+  top: 50%;
+  bottom: auto;
+  display: block;
+  transform: none;
+  z-index: 3;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-pin-dot {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: calc(23 * var(--m));
+  height: calc(23 * var(--m));
+  transform: translate(-50%, -52%);
+  border: 0;
+  border-radius: 0;
+  background: url('../assets/mochi-home/star-pin.svg') center / contain no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 calc(1.5 * var(--m)) calc(2.5 * var(--m)) rgba(168, 115, 42, .28));
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-pin-tag {
+  position: absolute;
+  left: 0;
+  right: auto;
+  top: calc(9 * var(--m));
+  transform: translateX(-22%);
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  color: var(--k30-plum);
+  font-size: max(.62rem, calc(12.2 * var(--m)));
+  font-weight: 780;
+  white-space: nowrap;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-story-row {
+  padding-right: calc(62 * var(--m));
+  color: var(--k30-plum);
+  font-size: max(.61rem, calc(11.8 * var(--m)));
+  font-weight: 700;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-story-row :is(b, small) {
+  color: var(--k30-plum);
+  font-size: inherit;
+  font-weight: 760;
+}
+
+/* Unconfigured & Pending Dock states */
+html[data-ledger-theme="theme-30"] #home .hub-stage-btn.is-unconfigured {
+  padding: calc(12 * var(--m)) calc(10 * var(--m));
+  gap: calc(7 * var(--m));
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-stage-btn.is-unconfigured strong {
+  font-size: max(.76rem, calc(14.5 * var(--m)));
+  letter-spacing: -.02em;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-unconf-art {
+  content: url('../assets/mochi-home/kirby-inhale.webp');
+  width: calc(64 * var(--m));
+  height: calc(40 * var(--m));
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-stage-btn.is-unconfigured .hub-micro-pill.is-jelly {
+  height: calc(26 * var(--m));
+  padding: 0 calc(11 * var(--m));
+  border: 1px solid #be3c6d;
+  background: linear-gradient(180deg, #ff92b9 0%, #f46197 52%, #df457d 100%);
+  color: #ffffff;
+  font-weight: 800;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .65), 0 2px 5px rgba(212, 68, 120, .25);
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-cockpit-seam {
+  display: none;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-cockpit-dock {
+  margin-top: calc(5 * var(--m));
+  padding: calc(7 * var(--m)) calc(12 * var(--m)) calc(8 * var(--m));
+  border-radius: calc(16 * var(--m));
+  border: calc(1.5 * var(--m)) solid #e4bdd7;
+  background: linear-gradient(180deg, #ffffff, #fff6fb);
+  box-shadow: inset 0 0 0 2px #ffffff, 0 calc(4 * var(--m)) calc(10 * var(--m)) rgba(145, 98, 148, .14);
+}
+
+/* ---------- 5. Active Hub (#hub-channel) ---------- */
+html[data-ledger-theme="theme-30"] #home.service-home .hub-channel {
+  margin: 0;
+  padding: 0 0 calc(10 * var(--m));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-30"] #home.service-home .hub-sticky-head {
+  margin: 0 0 calc(8 * var(--m));
+  padding: calc(2 * var(--m)) 0 calc(4 * var(--m));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-30"] #home.service-home .hub-crown {
+  margin-bottom: calc(7 * var(--m));
+  padding: 0 calc(2 * var(--m));
+}
+
+html[data-ledger-theme="theme-30"] #home.service-home .hub-crown-title {
+  color: var(--k30-plum);
+  font-size: max(.86rem, calc(16.5 * var(--m)));
+  font-weight: 840;
+}
+
+html[data-ledger-theme="theme-30"] #home.service-home .hub-live-pill {
+  padding: 0 calc(4 * var(--m));
+  background: transparent;
+  color: var(--k30-plum);
+  font-size: max(.72rem, calc(13.5 * var(--m)));
+  font-weight: 760;
+}
+
+html[data-ledger-theme="theme-30"] #home.service-home .hub-live-pill::before {
+  content: "·";
+  margin-right: calc(4 * var(--m));
+  color: var(--k30-plum-2);
+}
+
+html[data-ledger-theme="theme-30"] #home.service-home .hub-live-dot {
+  width: calc(8 * var(--m));
+  height: calc(8 * var(--m));
+  background: #6f3557;
+}
+
+html[data-ledger-theme="theme-30"] #home.service-home .hub-crown-chip-face {
+  height: calc(22 * var(--m));
+  padding: 0 calc(9 * var(--m));
+  border: 1px solid #e3adc7;
+  background: linear-gradient(180deg, #fff5fa, #ffe0ee);
+  color: #7d2a52;
+  font-size: max(.62rem, calc(11.6 * var(--m)));
+  box-shadow: inset 0 1px 0 #ffffff;
+}
+
+html[data-ledger-theme="theme-30"] #home.service-home .hub-crown-link {
+  color: #6b3859;
+  font-size: max(.64rem, calc(12 * var(--m)));
+}
+
+/* 5 Soft Pastel Mochi Pill Tabs */
+html[data-ledger-theme="theme-30"] #home.service-home .hub-seg-bar {
+  display: flex;
+  gap: calc(5 * var(--m));
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+}
+
+html[data-ledger-theme="theme-30"] #home.service-home .hub-seg-btn {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: calc(25 * var(--m));
+  min-height: calc(25 * var(--m));
+  padding: 0 calc(6 * var(--m));
+  border-radius: 999px;
+  border: 1px solid #d49bb9;
+  background: linear-gradient(180deg, #fff1f7 0%, #f8d2e5 100%);
+  color: var(--k30-plum);
+  font-size: max(.62rem, calc(12.2 * var(--m)));
+  font-weight: 760;
+  box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, .85), 0 2px 4px rgba(138, 92, 128, .12);
+}
+
+html[data-ledger-theme="theme-30"] #home.service-home .hub-seg-btn[data-hub-tab="wish"] {
+  border-color: #e2a4a6;
+  background: linear-gradient(180deg, #fff2f0 0%, #ffd2cf 100%);
+}
+html[data-ledger-theme="theme-30"] #home.service-home .hub-seg-btn[data-hub-tab="payment"] {
+  border-color: #b59de2;
+  background: linear-gradient(180deg, #f5eeff 0%, #dac8fb 100%);
+}
+html[data-ledger-theme="theme-30"] #home.service-home .hub-seg-btn[data-hub-tab="iou"] {
+  border-color: #8fcdb5;
+  background: linear-gradient(180deg, #ecfff7 0%, #bef0dc 100%);
+}
+html[data-ledger-theme="theme-30"] #home.service-home .hub-seg-btn[data-hub-tab="coolgear"] {
+  border-color: #96c1e4;
+  background: linear-gradient(180deg, #eef8ff 0%, #c6e5fc 100%);
+}
+
+html[data-ledger-theme="theme-30"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  color: var(--k30-plum);
+  font-weight: 840;
+  box-shadow:
+    inset 0 0 0 1.5px #ffffff,
+    0 calc(2 * var(--m)) calc(6 * var(--m)) rgba(145, 86, 126, .22);
+}
+
+html[data-ledger-theme="theme-30"] #home.service-home .hub-seg-btn i {
+  opacity: 1;
+  font-size: .92em;
+  font-weight: 800;
+}
+
+/* Pearl-Lavender Wish Capsule & Feed Cards */
+html[data-ledger-theme="theme-30"] #home .hub-feed :is(.hub-spotlight, .hub-ed-sheet, .hub-empty-stage, .hub-stage-hero, .hub-gauge-card) {
+  border-radius: calc(22 * var(--m));
+  border: calc(1.5 * var(--m)) solid #dcc3e5;
+  background: linear-gradient(180deg, #ffffff 0%, #fcf5fc 60%, #f3e6f8 100%);
+  box-shadow:
+    inset 0 2px 0 #ffffff,
+    0 calc(4 * var(--m)) calc(12 * var(--m)) rgba(136, 98, 152, .16);
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-spot-clay {
+  display: none;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-spot-orb,
+html[data-ledger-theme="theme-30"] #home .hub-wish-ico {
+  width: calc(40 * var(--m));
+  height: calc(44 * var(--m));
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-spot-orb img,
+html[data-ledger-theme="theme-30"] #home .hub-wish-ico img,
+html[data-ledger-theme="theme-30"] #home .hub-empty-clay {
+  content: url('../assets/mochi-home/candy-jar.webp');
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-empty-clay {
+  width: calc(56 * var(--m));
+  height: calc(64 * var(--m));
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-spot-cta-face,
+html[data-ledger-theme="theme-30"] #home .hub-pill-face.is-peach,
+html[data-ledger-theme="theme-30"] #home .hub-pill-face.is-jelly {
+  height: calc(28 * var(--m));
+  padding: 0 calc(13 * var(--m));
+  border-radius: 999px;
+  border: calc(1.3 * var(--m)) solid #be3c6d;
+  background: linear-gradient(180deg, #ff92b9 0%, #f46197 52%, #df457d 100%);
+  color: #ffffff;
+  font-size: max(.66rem, calc(12.8 * var(--m)));
+  font-weight: 800;
+  text-shadow: 0 1px 1px rgba(145, 32, 76, .38);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, .65),
+    0 calc(2 * var(--m)) calc(5 * var(--m)) rgba(212, 68, 120, .26);
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-spot-figs strong {
+  color: var(--k30-plum);
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-feed .hub-tag.is-peach {
+  background: #ffe6f2;
+  color: #8f3160;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-spot-pct {
+  color: #9b3869;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-spot-bar {
+  background: #f1e1f2;
+}
+
+html[data-ledger-theme="theme-30"] #home .hub-spot-fill {
+  background: linear-gradient(90deg, #ff99c2, #ffe399, #a8dcff, #dfb6ff);
+}
+
+/* ---------- 6. Fluffy Scalloped Cloud-Wave Dock (#primary-navigation) ---------- */
+html[data-ledger-theme="theme-30"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: stretch;
+  inset-inline: 0;
+  bottom: 0;
+  margin-inline: auto;
+  transform: none;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: none;
+  height: var(--budget-nav-height);
+  padding: 0 calc(4 * var(--m));
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  background: url('../assets/mochi-home/nav-cloud.svg') center top / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 calc(-3 * var(--m)) calc(8 * var(--m)) rgba(164, 112, 152, .16));
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-30"] #primary-navigation.budget-nav::after {
+  display: none;
+}
+
+html[data-ledger-theme="theme-30"] #primary-navigation .nav-item {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--k30-plum);
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-30"] #primary-navigation .nav-item .nav-face {
+  position: absolute;
+  inset: auto 0 calc(3 * var(--m));
+  left: 0;
+  top: auto;
+  transform: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(1.5 * var(--m));
+  width: 100%;
+}
+
+html[data-ledger-theme="theme-30"] #primary-navigation .nav-item .nav-face > svg {
+  display: block;
+  width: calc(32 * var(--m));
+  height: calc(32 * var(--m));
+  fill: none;
+  stroke: none;
+}
+
+html[data-ledger-theme="theme-30"] #primary-navigation [data-tab="home"] .nav-face > svg {
+  width: calc(30 * var(--m));
+  height: calc(34 * var(--m));
+}
+
+html[data-ledger-theme="theme-30"] #primary-navigation #manual-add .nav-face > svg {
+  width: calc(56 * var(--m));
+  height: calc(45 * var(--m));
+  margin-bottom: calc(1 * var(--m));
+  filter: drop-shadow(0 calc(2 * var(--m)) calc(4 * var(--m)) rgba(145, 92, 118, .26));
+}
+
+html[data-ledger-theme="theme-30"] #primary-navigation .nav-item .nav-face > span {
+  display: block;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: var(--k30-plum);
+  font-size: max(.66rem, calc(12.6 * var(--m)));
+  font-weight: 800;
+  line-height: 1.18;
+}
+
+/* Narrow 320px viewport resilience */
+@media (max-width: 350px) {
+  html[data-ledger-theme="theme-30"] #home .hub-omni-copy,
+  html[data-ledger-theme="theme-30"] #home .hub-omni-copy b {
+    font-size: .58rem;
+  }
+  html[data-ledger-theme="theme-30"] #home .hub-rail-face {
+    padding: 0 calc(4 * var(--m));
+    font-size: .56rem;
+  }
+  html[data-ledger-theme="theme-30"] #home .hub-services .hub-label {
+    font-size: .58rem;
+    letter-spacing: -.03em;
+  }
+  html[data-ledger-theme="theme-30"] #home .hub-clay-art {
+    display: block;
+    max-width: calc(84 * var(--m));
+    height: calc(46 * var(--m));
+  }
+  html[data-ledger-theme="theme-30"] #home .hub-safe-plinth {
+    min-width: calc(86 * var(--m));
+    padding-inline: calc(8 * var(--m));
+  }
+  html[data-ledger-theme="theme-30"] #home.service-home .hub-seg-btn {
+    padding: 0 calc(3 * var(--m));
+    font-size: .58rem;
+  }
+}

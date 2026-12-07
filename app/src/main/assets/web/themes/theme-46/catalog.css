@@ -1,0 +1,28 @@
+#theme-list .kairo-catalog {
+  display:flex; align-items:center; justify-content:space-between; position:relative; isolation:isolate;
+  gap:.65rem; padding:.8rem 1.12rem; overflow:hidden; text-align:start;
+  background:#f6e6ce; color:#312c27; border:1px solid #c3ad85; border-radius:1rem;
+  box-shadow:inset 0 1px #fff8e8, 0 2px 4px #4a382b1a; cursor:pointer;
+}
+.kairo-catalog::before {content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(90deg,#fff9e9 25%,#fff7e5ed 51%,#fff7e517 85%),url("assets/street.webp") right center/auto 100% no-repeat}
+.kairo-card-copy {display:grid;gap:.35rem;min-width:0}
+.kairo-card-copy strong {color:#312c27;font-size:1.02rem;line-height:1.4}
+.kairo-card-copy b {display:inline-block;padding:.13em .6em;color:#fdf8e6;background:#395a41;border-radius:.25em;font-size:.7rem}
+.kairo-card-copy [hidden] {display:none}
+.kairo-catalog > img {width:24%;height:4.4rem;object-fit:contain;image-rendering:pixelated}
+.kairo-catalog:focus-visible {outline:2px solid #315c40;outline-offset:2px}
+.kairo-skin-dot {background:linear-gradient(135deg,#809d60 45%,#fff4d5 45% 63%,#f6bf2e 63%)}
+#theme-preview[data-preview-theme="theme-46"] {background:#edf1e6}
+#t2-widget-wallpaper[data-preview-skin="onsen_president"] :is(.t2-w-4x2,.t2-w-2x2) {
+  background:linear-gradient(120deg,#fff9eb,#f8f4df 65%,#e4ecd5);border:1px solid #ccbb92;box-shadow:inset 0 2px #59724e
+}
+#t2-widget-wallpaper[data-preview-skin="onsen_president"] .t2-w-plus-orb {
+  background:transparent url("assets/objects/plus.webp") center/contain no-repeat;color:transparent;box-shadow:none;image-rendering:pixelated
+}
+#t2-widget-wallpaper[data-preview-skin="onsen_president"] .t2-w-quick-item img {image-rendering:pixelated}
+#t2-widget-wallpaper[data-preview-skin="onsen_president"] .t2-w-quick-item img[src$="/category-icons/dining.png"] {content:url("assets/category-icons/dining.png")}
+#t2-widget-wallpaper[data-preview-skin="onsen_president"] .t2-w-quick-item img[src$="/category-icons/coffee.png"] {content:url("assets/category-icons/coffee.png")}
+#t2-widget-wallpaper[data-preview-skin="onsen_president"] .t2-w-quick-item img[src$="/category-icons/metro.png"] {content:url("assets/category-icons/metro.png")}
+#t2-widget-wallpaper[data-preview-skin="onsen_president"] .t2-w-quick-item img[src$="/category-icons/online.png"] {content:url("assets/category-icons/online.png")}
+

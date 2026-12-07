@@ -1,0 +1,51 @@
+html[data-ledger-theme="theme-44"], html[data-ledger-theme="theme-44"] #first-use {
+  color-scheme:light; accent-color:#b64223;
+  --carrot-sky:#57b9f4; --carrot-cloud:#e9f6ff; --carrot-grass:#9ece60;
+  --carrot-ink:#2b2a2a; --carrot-orange:#bd4925; --carrot-foam:#fffefc;
+  --carrot-wash:linear-gradient(154deg,#dff4ff,#fff6ee 59%,#fbe9e8);
+  --carrot-case:linear-gradient(112deg,#fff9ee,#fffaf7 38%,#ffe9e6);
+  --t2-home-canvas:#eaf5fc; --t2-canvas-base:#f7fbff; --t2-canvas-flat:#f1f9fe;
+  --t2-canvas:var(--carrot-wash); --t2-canvas-glow-peach:#ffded9; --t2-canvas-glow-cream:#d6f1ff;
+  --t2-surface:#fff; --t2-surface-soft:var(--carrot-foam); --t2-surface-peach:var(--carrot-case);
+  --t2-well:#edf3f7; --t2-well-hover:#e3edf3; --t2-well-active:#d6e5ee; --t2-track:#e3e8e9;
+  --t2-ink:var(--carrot-ink); --t2-ink-2:#514b47; --t2-muted:#72655e; --t2-faint:#8c8078;
+  --t2-line:#e5e9e9; --t2-line-strong:#c5d2d5;
+  --t2-accent:#b94223; --t2-accent-strong:#ac331e; --t2-accent-deep:#85381f;
+  --t2-accent-soft:#fff0df; --t2-accent-soft-2:#ffe3d1; --t2-accent-border:#f1baa2;
+  --t2-cta:linear-gradient(120deg,#f89640,#d04828); --t2-cta-press:linear-gradient(120deg,#d96e2d,#ac391e);
+  --t2-cta-shadow:inset 0 1px #ffcd91,0 .16rem .45rem #b6552f35; --t2-cta-shadow-sm:inset 0 1px #ffd5a6,0 .11rem .29rem #a655302a;
+  --t2-peach-bg:#ffdecf; --t2-peach-ink:#a13b20; --t2-mint-bg:#ddf5df; --t2-mint-ink:#216340;
+  --t2-sky-bg:#d9edff; --t2-sky-ink:#225d83; --t2-butter-bg:#ffefbf; --t2-butter-ink:#7c500f;
+  --t2-lavender-bg:#ede5fb; --t2-lavender-ink:#63468e; --t2-scrim:rgb(34 45 61 / 36%);
+  --t2-shadow-card:inset 0 1px white,0 .13rem .44rem #4c6c7d1a;
+}
+html[data-ledger-theme="theme-44"] :is(.tab-window:not(.home-window),#ledger .ledger-scroll,#manual,#plans,#settings.profile-page) {background:var(--carrot-wash)}
+#ledger .ledger-folder,#manual .manual-folder,html[data-ledger-theme="theme-44"] .ledger-window {
+  --folder-desk:#e4f4fa;--folder-paper:#fffefa;--folder-stock:#dff2e8;--folder-backing-deep:#70a165;--folder-backing-mid:#a7d083;--folder-tear-dash:#b8c9a7;--folder-accent:#ab4324;
+}
+#ledger .ledger-masthead-wrap {background:linear-gradient(100deg,#fffbef,#fffbf8dc 62%,#fafcf24d),url('../assets/objects/flag.webp') right .6rem bottom/auto 78% no-repeat}
+#ledger .ledger-paper {background-color:#fffefa;box-shadow:inset .17rem 0 #deebd0}
+#ledger .entry-amount,#manual-amount {font-variant-numeric:tabular-nums}
+#manual .manual-card.manual-folder-paper,#plans #plan-wishes,#settings .profile-account {background:var(--carrot-case);border-color:#fffcf6}
+#manual .manual-hero-ring {border:1px solid #c9deca;background:radial-gradient(at 30% 24%,#fffdf9,#e5f4d7 65%,#cfe0b0)}
+#manual .manual-keypad-dock {background:linear-gradient(135deg,#e6f5fc,#e2f3f2 64%,#eff5dd);border-block-start:2px solid #c4dfd7;box-shadow:inset 0 1px white}
+#manual .manual-kp-key {border:1px solid #d5e1e4;border-radius:.95rem;color:#28343a;background:linear-gradient(160deg,#fff,#fbffff 49%,#e1edf2);box-shadow:inset 0 1px white,0 .12rem #acbcc1;font-variant-numeric:tabular-nums}
+#manual .manual-kp-key:is(.is-op,.is-back) {background:linear-gradient(145deg,#fff6db,#ffe3af);border-color:#e8c88e;color:#744c15;box-shadow:inset 0 1px white,0 .12rem #d6b87b}
+#manual button.manual-kp-submit,#manual button.manual-kp-submit[data-kp-mode="equals"] {color:#fff;background:linear-gradient(145deg,#e87d37,#bb4322);border:1px solid #b45a32;border-radius:.95rem;box-shadow:inset 0 1px #ffd197,0 .12rem #9e4224}
+#manual[data-direction="income"] .manual-kp-key.is-op {background:linear-gradient(#e7f6e5,#c9e8d4);border-color:#92c9a9;color:#276744}
+#manual[data-direction="income"] button.manual-kp-submit {background:linear-gradient(140deg,#549569,#2c6a4b);border-color:#457e57;box-shadow:inset 0 1px #a5d9a6,0 .12rem #426d49}
+#manual .manual-kp-key:active,#manual button.manual-kp-submit:active {box-shadow:inset 0 .1rem .2rem #705c4e40}
+#plans .plan-jar,#plans .plan-calendar {object-fit:contain}
+#plans :is(#plan-wishes-title,#plan-payments-title)::before {content:"";display:inline-block;inline-size:1.48em;block-size:1.48em;margin-inline-end:.27em;vertical-align:-.34em;background:url('../assets/objects/wishes.webp') center/contain no-repeat}
+#plans #plan-payments-title::before {background-image:url('../assets/objects/calendar.webp')}
+#settings .carrot-sticker {background:linear-gradient(#fcfffe,#e6f3ef);border-radius:38%;border:1px solid #d7e7df;box-shadow:inset 0 1px white}
+#settings .carrot-sticker img {width:86%;height:86%;object-fit:contain}
+#settings .profile-account {box-shadow:inset 0 0 0 1px white,0 .16rem .45rem #779aa722}
+html[data-ledger-theme="theme-44"] .empty-state::before,#ledger .empty-state::before {
+  content:"";display:block;background:transparent url('../assets/objects/abo.webp') center/contain no-repeat;box-shadow:none;
+}
+html[data-ledger-theme="theme-44"] dialog::backdrop {background:var(--t2-scrim);backdrop-filter:none;-webkit-backdrop-filter:none}
+html[data-ledger-theme="theme-44"] :is(.sheet-body,#record-panel,.sheet-panel) {background-color:#fffefa}
+#sheet .sheet-heading {border-bottom-color:#deecef}
+html[data-ledger-theme="theme-44"] .toast {color:#fff;background:#344846;border:1px solid #a5c4a4}
+html[data-ledger-theme="theme-44"] .toast:not(:empty)::before {content:"";display:inline-block;inline-size:1.32em;block-size:1.32em;margin-inline-end:.35em;vertical-align:-.25em;background:url('../assets/objects/flag.webp') center/contain no-repeat}

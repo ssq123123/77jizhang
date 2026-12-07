@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 724 72" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="woodFrame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3d2416"/>
+      <stop offset="50%" stop-color="#28160d"/>
+      <stop offset="100%" stop-color="#190d07"/>
+    </linearGradient>
+    <linearGradient id="brassTrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5dc9b"/>
+      <stop offset="45%" stop-color="#c99c4b"/>
+      <stop offset="100%" stop-color="#835d20"/>
+    </linearGradient>
+    <linearGradient id="vellumPaper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbf3df"/>
+      <stop offset="52%" stop-color="#f2e3c3"/>
+      <stop offset="100%" stop-color="#e3cca2"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer dark mahogany & brass bar -->
+  <rect x="26" y="6" width="676" height="60" rx="12" fill="url(#woodFrame)" stroke="#140b06" stroke-width="2.4"/>
+  <rect x="29" y="9" width="670" height="54" rx="9.5" fill="none" stroke="url(#brassTrim)" stroke-width="2.4"/>
+  <!-- Warm aged vellum scroll interior -->
+  <rect x="33" y="12.5" width="662" height="47" rx="7" fill="url(#vellumPaper)" stroke="#7a5726" stroke-width="1.2"/>
+  <rect x="36" y="15.5" width="656" height="41" rx="5" fill="none" stroke="#fff9ea" stroke-opacity="0.7" stroke-width="1.2"/>
+  <!-- Subtle aged scroll edge shading -->
+  <line x1="42" y1="18" x2="686" y2="18" stroke="#cbb082" stroke-opacity="0.45" stroke-width="1"/>
+  <line x1="42" y1="54" x2="686" y2="54" stroke="#bfa06e" stroke-opacity="0.55" stroke-width="1"/>
+</svg>

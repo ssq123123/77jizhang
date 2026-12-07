@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 72" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="cTube" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#96fbff"/>
+      <stop offset="28%" stop-color="#28e4ff"/>
+      <stop offset="76%" stop-color="#0ec0eb"/>
+      <stop offset="100%" stop-color="#078cb3"/>
+    </linearGradient>
+    <linearGradient id="cEnd" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b5fcff"/>
+      <stop offset="36%" stop-color="#35e8ff"/>
+      <stop offset="100%" stop-color="#0893bd"/>
+    </linearGradient>
+    <linearGradient id="wSlot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ebfbff"/>
+      <stop offset="22%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f2fcff"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="734" height="66" rx="33" fill="url(#cTube)" stroke="#0884ab" stroke-width="1.5"/>
+  <path d="M40,7.5 H700" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" opacity="0.7"/>
+  <!-- Left & right cyan bumper caps -->
+  <path d="M36,2 H48 C27,12 27,60 48,70 H36 A34,34 0 0,1 36,2 Z" fill="url(#cEnd)" stroke="#0780a6" stroke-width="1.2"/>
+  <path d="M704,2 H692 C713,12 713,60 692,70 H704 A34,34 0 0,0 704,2 Z" fill="url(#cEnd)" stroke="#0780a6" stroke-width="1.2"/>
+  <!-- Inner white bar -->
+  <rect x="28" y="10" width="684" height="52" rx="26" fill="url(#wSlot)" stroke="#75efff" stroke-width="1.8"/>
+</svg>

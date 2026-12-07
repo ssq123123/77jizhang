@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 42" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="tabGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdedcf"/>
+      <stop offset="100%" stop-color="#f4d29e"/>
+    </linearGradient>
+  </defs>
+  <path d="M18 3 H114 C121 3 125 8 129 12 C125 14 125 17 130 21 C126 26 122 39 112 39 H20 C10 39 6 26 2 21 C7 17 7 14 3 12 C7 8 11 3 18 3 Z"
+        fill="url(#tabGold)" stroke="#9b6933" stroke-width="1.6" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+</svg>

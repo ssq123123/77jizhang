@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 256" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="cpBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#132535"/>
+      <stop offset="23%" stop-color="#102130"/>
+      <stop offset="24%" stop-color="#0d1e2b"/>
+      <stop offset="100%" stop-color="#091620"/>
+    </linearGradient>
+    <linearGradient id="cpGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ecd298"/>
+      <stop offset="45%" stop-color="#c89d47"/>
+      <stop offset="100%" stop-color="#806029"/>
+    </linearGradient>
+    <linearGradient id="cpInner" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a8843e"/>
+      <stop offset="50%" stop-color="#5d4721"/>
+      <stop offset="100%" stop-color="#9e7b38"/>
+    </linearGradient>
+    <radialGradient id="cpCyan" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#c6ffff"/>
+      <stop offset="52%" stop-color="#22ebe0"/>
+      <stop offset="100%" stop-color="#0c7d8e"/>
+    </radialGradient>
+  </defs>
+  <!-- Main dark teal-obsidian body -->
+  <polygon points="16,4 688,4 692,8 692,248 688,252 16,252 12,248 12,8" fill="url(#cpBg)" stroke="url(#cpGold)" stroke-width="2.6"/>
+  <!-- Subtle header divider line -->
+  <line x1="20" y1="60" x2="684" y2="60" stroke="#233b4e" stroke-width="1.2"/>
+  <!-- Inner gold filigree frame with angled inner corners -->
+  <polygon points="34,10 670,10 684,24 684,232 670,246 34,246 20,232 20,24" fill="none" stroke="url(#cpInner)" stroke-width="1.35"/>
+
+  <!-- 4 Corner Hextech Cyan Crystal Mounts -->
+  <polygon points="12,4 42,4 12,34" fill="#0d2530" stroke="url(#cpGold)" stroke-width="2"/>
+  <polygon points="15,7 34,7 15,26" fill="url(#cpCyan)"/>
+
+  <polygon points="692,4 662,4 692,34" fill="#0d2530" stroke="url(#cpGold)" stroke-width="2"/>
+  <polygon points="689,7 670,7 689,26" fill="url(#cpCyan)"/>
+
+  <polygon points="12,252 42,252 12,222" fill="#0d2530" stroke="url(#cpGold)" stroke-width="2"/>
+  <polygon points="15,249 34,249 15,230" fill="url(#cpCyan)"/>
+
+  <polygon points="692,252 662,252 692,222" fill="#0d2530" stroke="url(#cpGold)" stroke-width="2"/>
+  <polygon points="689,249 670,249 689,230" fill="url(#cpCyan)"/>
+
+  <!-- Left & Right Vertical Border Glowing Cyan Diamond Gems in Gold V-Mounts -->
+  <polyline points="20,96 28,112 28,144 20,160" fill="none" stroke="url(#cpGold)" stroke-width="1.8"/>
+  <polygon points="2,128 15,111 28,128 15,145" fill="#0c2430" stroke="url(#cpGold)" stroke-width="2.2"/>
+  <polygon points="6.5,128 15,116.5 23.5,128 15,139.5" fill="url(#cpCyan)"/>
+
+  <polyline points="684,96 676,112 676,144 684,160" fill="none" stroke="url(#cpGold)" stroke-width="1.8"/>
+  <polygon points="702,128 689,111 676,128 689,145" fill="#0c2430" stroke="url(#cpGold)" stroke-width="2.2"/>
+  <polygon points="697.5,128 689,116.5 680.5,128 689,139.5" fill="url(#cpCyan)"/>
+</svg>

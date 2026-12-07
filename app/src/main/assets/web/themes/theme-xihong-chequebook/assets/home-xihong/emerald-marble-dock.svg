@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 118" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="brassTrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c5617"/>
+      <stop offset="28%" stop-color="#fae59b"/>
+      <stop offset="58%" stop-color="#c99535"/>
+      <stop offset="85%" stop-color="#6e4910"/>
+      <stop offset="100%" stop-color="#0d2119"/>
+    </linearGradient>
+    <linearGradient id="brassHoriz" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b8862d" stop-opacity="0.35"/>
+      <stop offset="25%" stop-color="#fff2b3" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#c69233" stop-opacity="0.25"/>
+      <stop offset="78%" stop-color="#fff0ab" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#9e6f1e" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="emeraldMarble" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#153227"/>
+      <stop offset="32%" stop-color="#1c4032"/>
+      <stop offset="65%" stop-color="#122b21"/>
+      <stop offset="100%" stop-color="#193a2d"/>
+    </linearGradient>
+    <radialGradient id="centerGlow" cx="50%" cy="18%" r="36%">
+      <stop offset="0%" stop-color="#356b54" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#143025" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Deep emerald marble slab -->
+  <rect y="6" width="768" height="112" fill="url(#emeraldMarble)"/>
+  <rect y="6" width="768" height="112" fill="url(#centerGlow)"/>
+
+  <!-- Natural malachite / emerald marble mineral veins -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M-10 38 C45 26, 78 54, 132 42 C175 33, 205 68, 258 82 C295 92, 325 110, 355 122" stroke="#2c5c48" stroke-width="4.5" opacity="0.45"/>
+    <path d="M-10 40 C48 28, 80 56, 134 44 C178 35, 208 70, 260 84" stroke="#6ea38b" stroke-width="1.1" opacity="0.32"/>
+    <path d="M84 6 C102 32, 92 64, 126 94 C144 109, 162 114, 178 122" stroke="#0b1c15" stroke-width="3.5" opacity="0.5"/>
+    <path d="M210 8 C242 28, 268 20, 312 46 C348 67, 388 58, 434 88 C468 110, 504 104, 542 122" stroke="#295643" stroke-width="5" opacity="0.42"/>
+    <path d="M212 10 C244 30, 270 22, 314 48 C350 69, 390 60, 436 90" stroke="#85b8a0" stroke-width="0.95" opacity="0.28"/>
+    <path d="M518 6 C492 34, 524 62, 486 92 C468 106, 444 112, 428 122" stroke="#0c1f18" stroke-width="4" opacity="0.48"/>
+    <path d="M590 12 C628 36, 654 28, 696 58 C724 78, 746 74, 778 96" stroke="#2f614c" stroke-width="4.2" opacity="0.46"/>
+    <path d="M592 13 C630 37, 656 29, 698 59 C726 79, 748 75, 778 97" stroke="#7fb39b" stroke-width="1" opacity="0.3"/>
+    <!-- Subtle antique-gold mineral hairline veins -->
+    <path d="M42 18 C72 44, 66 72, 98 98" stroke="#d4ab54" stroke-width="0.7" opacity="0.26"/>
+    <path d="M642 16 C618 46, 636 78, 608 108" stroke="#d4ab54" stroke-width="0.7" opacity="0.26"/>
+  </g>
+
+  <!-- Top Brushed-Brass Molding Trim Bar -->
+  <rect x="0" y="0" width="768" height="7.5" fill="url(#brassTrim)"/>
+  <rect x="0" y="1" width="768" height="3.5" fill="url(#brassHoriz)"/>
+  <line x1="0" y1="7.8" x2="768" y2="7.8" stroke="#091812" stroke-width="1.4" opacity="0.75"/>
+</svg>

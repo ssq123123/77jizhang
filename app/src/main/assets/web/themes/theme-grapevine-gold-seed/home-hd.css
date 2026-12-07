@@ -1,0 +1,1115 @@
+/* Theme 10 ("沙地种金子与智斗巴依账房" / theme-grapevine-gold-seed) — Museum-Grade 3D Kashgar Craft Rebuild.
+   Every rule starts with html[data-ledger-theme="theme-grapevine-gold-seed"] and strictly scopes
+   to .tab-window.home-window, #home, and #primary-navigation. */
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] .tab-window.home-window,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #primary-navigation {
+  --ru: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --gv-hd-sand: #f2dfc1;
+  --gv-hd-ink: #25160b;
+  --gv-hd-sub: #4b311b;
+  --gv-hd-teal: #0c7478;
+  --gv-hd-header-art: url("assets/home-hd/header-scene.webp");
+  --gv-hd-wall-art: url("assets/home-hd/courtyard-backdrop.webp");
+  --gv-hd-nav-h: max(62px, calc(132 * var(--ru)));
+  --budget-nav-clearance: calc(var(--gv-hd-nav-h) + 1.35rem);
+}
+
+/* ---------- 1. Sunlit Kashgar Grapevine Courtyard Header & Adobe Wall Backdrop ---------- */
+html[data-ledger-theme="theme-grapevine-gold-seed"] .tab-window.home-window {
+  --hub-wash: var(--gv-hd-sand);
+  --home-status-tint: rgba(38, 22, 8, 0.14);
+  background:
+    var(--home-status-scrim),
+    var(--gv-hd-header-art) center top / min(100%, var(--native-page-max-width, 560px)) calc(282 * var(--ru)) no-repeat,
+    var(--gv-hd-wall-art) center calc(165 * var(--ru)) / min(100%, var(--native-page-max-width, 560px)) auto repeat-y,
+    var(--gv-hd-sand);
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home.service-home {
+  --hub-edge: calc(16 * var(--ru));
+  --hub-gap: calc(6 * var(--ru));
+  background:
+    var(--gv-hd-header-art) center calc(0px - var(--home-status-inset, 0px)) / 100% calc(282 * var(--ru)) no-repeat,
+    var(--gv-hd-wall-art) center calc(165 * var(--ru) - var(--home-status-inset, 0px)) / 100% auto repeat-y,
+    var(--gv-hd-sand);
+  color: var(--gv-hd-ink);
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home.service-home::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .gv-hd-header {
+  display: block;
+  block-size: max(0px, calc(268 * var(--ru) - var(--home-status-inset, 0px)));
+  background: transparent;
+  pointer-events: none;
+}
+
+/* ---------- 2. 3D Hand-Painted Glazed Ceramic Tile Search Frame & Quick Rail ---------- */
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-search-zone {
+  padding: 0 calc(10 * var(--ru)) calc(2 * var(--ru));
+  gap: calc(4 * var(--ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-search-capsule {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1440 / 138;
+  min-height: max(33px, calc(62 * var(--ru)));
+  padding: 0 8.3% 0 9.4%;
+  gap: calc(6 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/tile-search-frame.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 3px 6px rgba(48, 26, 8, 0.22));
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-omni-icon {
+  flex: none;
+  inline-size: max(14px, calc(26 * var(--ru)));
+  block-size: max(14px, calc(26 * var(--ru)));
+  border-radius: 0;
+  background: transparent;
+  color: #0b5d62;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-omni-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-omni-icon svg path:last-child,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-rail-face svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-omni-copy b {
+  color: #1f241f;
+  font-size: clamp(9.8px, calc(20.6 * var(--ru)), 13.2px);
+  font-weight: 760;
+  letter-spacing: -0.02em;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-omni-cta {
+  flex: 0 0 18%;
+  width: 18%;
+  justify-content: center;
+  height: max(22px, calc(42 * var(--ru)));
+  margin-inline-start: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  box-shadow: none;
+  color: #fffdf8;
+  font-size: max(10px, calc(21.5 * var(--ru)));
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-shadow: 0 1px 2px rgba(4, 38, 30, 0.72);
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-quick-rail {
+  justify-content: space-between;
+  align-items: center;
+  gap: calc(11 * var(--ru));
+  padding: 0 calc(16 * var(--ru));
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-rail-label {
+  margin: 0 calc(2 * var(--ru)) 0 0;
+  color: var(--gv-hd-ink);
+  font-size: max(11px, calc(23.5 * var(--ru)));
+  font-weight: 840;
+  opacity: 1;
+  text-shadow: 0 1px 0 rgba(255, 248, 234, 0.88);
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-rail-chip {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: max(21px, calc(36 * var(--ru)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-rail-chip + .hub-rail-chip::before {
+  content: "";
+  position: absolute;
+  left: calc(-6 * var(--ru));
+  top: 22%;
+  bottom: 22%;
+  width: 1px;
+  background: rgba(84, 50, 20, 0.45);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-rail-face {
+  width: 100%;
+  justify-content: center;
+  height: max(20px, calc(36 * var(--ru)));
+  padding: 0 calc(10 * var(--ru));
+  border: 1.5px solid #b5823c;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fcf1dc 0%, #f1dcba 58%, #e4c699 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 252, 244, 0.9), 0 2px 3px rgba(72, 42, 14, 0.14);
+  color: var(--gv-hd-ink);
+  font-size: max(9.5px, calc(19.8 * var(--ru)));
+  font-weight: 740;
+  white-space: nowrap;
+}
+
+/* ---------- 3. Four Primary 3D Glazed-Tile Pointed Arch Alcoves + Carved Sandstone Plaques ---------- */
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-primary::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-primary {
+  position: relative;
+  padding: 0 calc(18 * var(--ru)) calc(3 * var(--ru));
+  gap: calc(6 * var(--ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-service {
+  min-block-size: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--gv-hd-ink);
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-service::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-primary .hub-service {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-block-size: 0;
+  padding: 0;
+  gap: 0;
+  border-radius: 0;
+  filter: drop-shadow(0 3px 6px rgba(52, 28, 8, 0.22));
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-primary .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 500 / 458;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-primary .hub-icon > img {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-primary .hub-label {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 84%;
+  min-height: max(21px, calc(40 * var(--ru)));
+  margin-top: calc(-18 * var(--ru));
+  padding: 0 calc(10 * var(--ru));
+  background: transparent url("assets/home-hd/sandstone-plaque.webp") center / 100% 100% no-repeat;
+  color: var(--gv-hd-ink);
+  font-size: max(11px, calc(24.5 * var(--ru)));
+  font-weight: 860;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  text-shadow: 0 1px 0 rgba(255, 250, 238, 0.85);
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-primary .hub-badge:not([hidden]),
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-badge:not([hidden]) {
+  z-index: 4;
+  top: 6%;
+  left: auto;
+  right: 7%;
+  min-width: max(16px, calc(28 * var(--ru)));
+  height: max(16px, calc(28 * var(--ru)));
+  padding: 0 calc(6 * var(--ru));
+  border: 1.5px solid #fae39c;
+  background: linear-gradient(180deg, #bf362b 0%, #8f1f18 100%);
+  color: #fffaf0;
+  box-shadow: 0 2px 4px rgba(48, 16, 10, 0.36);
+}
+
+/* ---------- 4. Authentic 3D Woven Fringed Wool Carpet & 10 3D Bazaar Props ---------- */
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-body {
+  min-height: 0;
+  padding: 0 calc(8 * var(--ru)) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-services {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  aspect-ratio: 1440 / 512;
+  margin: 0 0 calc(4 * var(--ru));
+  padding: 4.5% 10.2% 5.1%;
+  column-gap: 0.8%;
+  row-gap: 1.4%;
+  background: transparent url("assets/home-hd/carpet-frame.webp") center / 100% 100% no-repeat;
+  border: 0;
+  box-shadow: none;
+  filter: drop-shadow(0 4px 9px rgba(56, 28, 10, 0.22));
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-services .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-block-size: 0;
+  padding: 0 0 calc(1 * var(--ru));
+  gap: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-services .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 96%;
+  height: auto;
+  flex: 1 1 auto;
+  min-height: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-services .hub-icon > img {
+  position: relative;
+  inset: auto;
+  width: 98%;
+  height: 98%;
+  object-fit: contain;
+  transform: scale(1.06);
+  filter: drop-shadow(0 2px 3px rgba(54, 30, 10, 0.24));
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-services .hub-label {
+  flex: none;
+  color: var(--gv-hd-ink);
+  font-size: clamp(9.5px, calc(19.5 * var(--ru)), 12.8px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  text-shadow: 0 1px 0 rgba(255, 249, 236, 0.8);
+  white-space: nowrap;
+}
+
+/* ---------- 5. 3D Grapevine & Glazed-Tile Courtyard Arch Cockpit (`11月钱袋中枢`) ---------- */
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-cockpit {
+  margin: 0 calc(4 * var(--ru)) calc(4 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-cockpit-stage::after {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home #hub-month-budget,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-cockpit-stage,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-cockpit-stage.is-over {
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/cockpit-arch.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 5px 10px rgba(52, 28, 8, 0.22));
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-stage-btn {
+  position: relative;
+  padding: calc(14 * var(--ru)) calc(30 * var(--ru)) calc(13 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: radial-gradient(ellipse 68% 58% at 34% 52%, rgba(253, 244, 226, 0.84) 0%, rgba(250, 237, 212, 0.46) 68%, transparent 100%);
+  color: var(--gv-hd-ink);
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-stage-eyebrow {
+  position: relative;
+  z-index: 3;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: calc(6 * var(--ru));
+  min-height: calc(40 * var(--ru));
+  margin-bottom: calc(4 * var(--ru));
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-eyebrow-left {
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: calc(7 * var(--ru));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-stage-title {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: max(24px, calc(44 * var(--ru)));
+  padding: 0 calc(20 * var(--ru));
+  background: transparent url("assets/home-hd/sandstone-plaque.webp") center / 100% 100% no-repeat;
+  color: var(--gv-hd-ink);
+  font-size: max(12px, calc(26 * var(--ru)));
+  font-weight: 860;
+  letter-spacing: -0.01em;
+  text-shadow: 0 1px 0 rgba(255, 250, 238, 0.85);
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-status-chip {
+  height: max(18px, calc(33 * var(--ru)));
+  padding: 0 calc(12 * var(--ru));
+  gap: calc(5 * var(--ru));
+  border-radius: 999px;
+  font-size: max(9.5px, calc(19 * var(--ru)));
+  font-weight: 760;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-status-chip.is-mint {
+  background: linear-gradient(180deg, #138a8e 0%, #0a686c 100%);
+  border: 1px solid #9de7df;
+  color: #ffffff;
+  box-shadow: 0 2px 4px rgba(10, 48, 50, 0.28);
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-status-chip.is-mint i {
+  inline-size: max(5.5px, calc(10 * var(--ru)));
+  block-size: max(5.5px, calc(10 * var(--ru)));
+  background: #ffffff;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-status-chip.is-butter {
+  background: #b87b22;
+  border: 1px solid #f7dc92;
+  color: #fffaf0;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-status-chip.is-danger {
+  background: #ab3126;
+  border: 1px solid #f7cbb8;
+  color: #fff8f0;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-stage-total {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: max(23px, calc(42 * var(--ru)));
+  margin-inline-start: auto;
+  padding: 0 calc(14 * var(--ru)) 0 calc(18 * var(--ru));
+  gap: calc(2 * var(--ru));
+  background: transparent url("assets/home-hd/sandstone-plaque.webp") center / 100% 100% no-repeat;
+  color: var(--gv-hd-ink);
+  font-size: max(10px, calc(20.5 * var(--ru)));
+  font-weight: 760;
+  text-shadow: 0 1px 0 rgba(255, 250, 238, 0.85);
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-stage-total b {
+  color: var(--gv-hd-ink);
+  font-weight: 860;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-stage-total svg {
+  width: calc(18 * var(--ru));
+  height: calc(18 * var(--ru));
+  color: var(--gv-hd-ink);
+}
+
+/* Side-by-Side Bold Walnut Amounts + Vertical Divider + 3D Donkey & Golden Coin-Tree */
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-cp-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: max-content max-content minmax(0, 1fr);
+  align-items: center;
+  column-gap: 0;
+  margin: calc(2 * var(--ru)) 0 calc(4 * var(--ru));
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-hero-main {
+  position: relative;
+  z-index: 2;
+  grid-area: 1 / 1;
+  padding: 0 calc(18 * var(--ru)) 0 calc(10 * var(--ru));
+  border-right: 1.5px solid rgba(58, 34, 14, 0.48);
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-hero-caption {
+  margin-bottom: calc(4 * var(--ru));
+  color: var(--gv-hd-ink);
+  font-size: max(10.5px, calc(21.5 * var(--ru)));
+  font-weight: 780;
+  text-shadow: 0 1px 0 rgba(255, 250, 240, 0.92), 0 0 8px rgba(255, 245, 225, 0.9);
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-hero-figure {
+  color: var(--gv-hd-ink);
+  line-height: 1.03;
+  text-shadow: 0 1px 0 rgba(255, 250, 240, 0.95), 0 0 10px rgba(255, 245, 225, 0.88);
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: var(--gv-hd-ink);
+  font-size: max(19px, calc(42 * var(--ru)));
+  font-weight: 880;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-hero-figure.is-long .hub-fig-sym,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-hero-figure.is-long .hub-fig-int,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-hero-figure.is-long .hub-fig-dec {
+  font-size: max(15.5px, calc(33 * var(--ru)));
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-hero-figure.is-danger .hub-fig-sym,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-hero-figure.is-danger .hub-fig-int,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-hero-figure.is-danger .hub-fig-dec {
+  color: #a82c21;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-safe-plinth {
+  position: relative;
+  z-index: 2;
+  grid-area: 1 / 2;
+  min-width: 0;
+  margin: 0;
+  padding: 0 calc(8 * var(--ru)) 0 calc(18 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  align-items: flex-start;
+  justify-content: center;
+  text-align: left;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-safe-top {
+  justify-content: flex-start;
+  gap: 0;
+  margin-bottom: calc(4 * var(--ru));
+  color: var(--gv-hd-ink);
+  font-size: max(10.5px, calc(21.5 * var(--ru)));
+  font-weight: 780;
+  text-shadow: 0 1px 0 rgba(255, 250, 240, 0.92), 0 0 8px rgba(255, 245, 225, 0.9);
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-safe-top em.is-warn {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  font-style: normal;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-safe-top em::before {
+  content: " · ";
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-safe-val {
+  justify-content: flex-start;
+  color: var(--gv-hd-ink);
+  line-height: 1.03;
+  text-shadow: 0 1px 0 rgba(255, 250, 240, 0.95), 0 0 10px rgba(255, 245, 225, 0.88);
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: var(--gv-hd-ink);
+  font-size: max(19px, calc(42 * var(--ru)));
+  font-weight: 880;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-clay-art,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-unconf-art {
+  content: url("assets/home-hd/cockpit-hero.webp");
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-clay-art {
+  position: relative;
+  z-index: 2;
+  grid-area: 1 / 3;
+  justify-self: end;
+  width: calc(222 * var(--ru));
+  max-width: none;
+  height: calc(152 * var(--ru));
+  margin: calc(-10 * var(--ru)) calc(-6 * var(--ru)) calc(-30 * var(--ru)) calc(-24 * var(--ru));
+  object-fit: contain;
+  filter: drop-shadow(0 3px 5px rgba(58, 34, 10, 0.22));
+  pointer-events: none;
+}
+
+/* 3D Leafy Green Grapevine Garland Progress Bar in Carved Trough + Live Teal Badge */
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-ruler-ticks {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-ruler-block {
+  position: relative;
+  z-index: 3;
+  padding-top: calc(8 * var(--ru));
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-ruler-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: calc(8 * var(--ru));
+  height: max(18px, calc(32 * var(--ru)));
+  margin: 0 calc(8 * var(--ru)) calc(5 * var(--ru));
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-ruler-track {
+  position: relative;
+  z-index: 1;
+  flex: 1 1 auto;
+  width: auto;
+  height: 100%;
+  border: 2px solid #7d4a1e;
+  border-radius: 999px;
+  overflow: visible;
+  background: linear-gradient(180deg, #ead5b3 0%, #fcf4e4 46%, #edd9b8 100%);
+  box-shadow: inset 0 2px 3px rgba(68, 38, 12, 0.28), 0 2px 4px rgba(58, 32, 10, 0.16);
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-ruler-track::after {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .toy25-calendar-fill {
+  display: block !important;
+  position: absolute;
+  left: calc(-2 * var(--ru));
+  top: -38%;
+  max-width: calc(100% + 4 * var(--ru));
+  min-width: calc(96 * var(--ru));
+  height: 184%;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/vine-garland.webp") left center / 100% 100% no-repeat;
+  filter: drop-shadow(0 2px 3px rgba(34, 22, 8, 0.3));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-ruler-burn,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-ruler-reserved {
+  opacity: 0;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-ruler-pin {
+  position: relative;
+  z-index: 4;
+  top: auto;
+  left: auto !important;
+  right: auto;
+  flex: none;
+  transform: none;
+  display: inline-flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-pin-tag {
+  margin: 0;
+  padding: calc(4 * var(--ru)) calc(14 * var(--ru));
+  border: 1.5px solid #e9fbf7;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #169398 0%, #0b6e73 100%);
+  box-shadow: 0 2px 5px rgba(10, 46, 48, 0.3);
+  color: #ffffff;
+  font-size: max(9.5px, calc(19 * var(--ru)));
+  font-weight: 800;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-pin-dot {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-story-row {
+  justify-content: center;
+  gap: 0.12rem 0.28rem;
+  color: var(--gv-hd-ink);
+  font-size: max(10px, calc(21 * var(--ru)));
+  font-weight: 760;
+  line-height: 1.2;
+  text-shadow: 0 1px 0 rgba(255, 250, 238, 0.9);
+  white-space: nowrap;
+  overflow: hidden;
+  flex-wrap: nowrap;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-story-row b,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-story-row .is-sky b,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-story-row .is-coral b {
+  color: var(--gv-hd-ink);
+  font-weight: 860;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-story-row small,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-story-sep {
+  color: var(--gv-hd-sub);
+  font-size: inherit;
+}
+
+/* Unconfigured Monthly Budget State */
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-stage-btn.is-unconfigured {
+  min-height: calc(188 * var(--ru));
+  padding: calc(24 * var(--ru)) calc(32 * var(--ru));
+  gap: calc(14 * var(--ru));
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-unconf-art {
+  width: calc(130 * var(--ru));
+  height: calc(100 * var(--ru));
+}
+
+/* ---------- 6. Ongoing Accounts (#hub-channel) & 3D Kashgar Arabesque Motto ---------- */
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-cockpit-seam {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-cockpit-dock {
+  margin: calc(8 * var(--ru)) calc(6 * var(--ru)) 0;
+  padding: calc(12 * var(--ru)) calc(18 * var(--ru));
+  border: 1.5px solid #c48e3c;
+  border-radius: calc(12 * var(--ru));
+  background: #fbf0da;
+  box-shadow: 0 3px 8px rgba(72, 42, 14, 0.14);
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home.service-home .hub-channel {
+  margin: 0 calc(8 * var(--ru)) calc(0px - var(--budget-nav-clearance));
+  padding: 0 0 calc(var(--budget-nav-clearance) + 1rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home.service-home .hub-sticky-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(6 * var(--ru));
+  margin: 0 0 calc(4 * var(--ru));
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home.service-home .hub-crown {
+  flex: none;
+  padding: 0;
+  margin: 0;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home.service-home .hub-crown-title {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: max(24px, calc(44 * var(--ru)));
+  padding: 0 calc(26 * var(--ru));
+  background: transparent url("assets/home-hd/ongoing-plaque.webp") center / 100% 100% no-repeat;
+  color: #fffdf7;
+  font-size: max(11px, calc(23 * var(--ru)));
+  font-weight: 840;
+  letter-spacing: 0.02em;
+  text-shadow: 0 1px 2px rgba(4, 34, 32, 0.65);
+  white-space: nowrap;
+  filter: drop-shadow(0 2px 4px rgba(34, 24, 10, 0.22));
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home.service-home .hub-crown-actions {
+  display: none;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home.service-home .hub-seg-bar {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home.service-home .hub-seg-btn {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: max(22px, calc(38 * var(--ru)));
+  height: max(22px, calc(38 * var(--ru)));
+  padding: 0 calc(6 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #3a2311;
+  font-size: max(10.5px, calc(22 * var(--ru)));
+  font-weight: 700;
+  text-shadow: 0 1px 0 rgba(255, 249, 236, 0.8);
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home.service-home .hub-seg-btn::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 24%;
+  bottom: 24%;
+  width: 1px;
+  background: rgba(84, 50, 20, 0.45);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  background: transparent;
+  color: var(--gv-hd-ink);
+  font-weight: 880;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home.service-home .hub-feed {
+  gap: calc(18 * var(--ru));
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home.service-home .hub-feed::before {
+  content: "秋季瓜果巴扎采买与旅费储备 · 用智慧看紧钱袋绝不花冤枉钱";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: max(24px, calc(42 * var(--ru)));
+  margin-bottom: calc(20 * var(--ru));
+  padding: calc(4 * var(--ru)) calc(94 * var(--ru));
+  border-top: 1px solid rgba(150, 108, 56, 0.48);
+  border-radius: 0;
+  background:
+    url("assets/home-hd/arabesque-scroll.webp") left calc(6 * var(--ru)) center / calc(82 * var(--ru)) auto no-repeat,
+    url("assets/home-hd/arabesque-scroll.webp") right calc(6 * var(--ru)) center / calc(82 * var(--ru)) auto no-repeat;
+  color: var(--gv-hd-ink);
+  font-size: max(10px, calc(20.5 * var(--ru)));
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  text-align: center;
+  text-shadow: 0 1px 0 rgba(255, 250, 238, 0.9);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-spotlight,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-ed-sheet,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-gauge-card,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-stage-hero,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-empty-stage {
+  border: 1.5px solid #c69140;
+  border-radius: calc(14 * var(--ru));
+  background: linear-gradient(180deg, #fcf3e1 0%, #f3dfc0 100%);
+  box-shadow: inset 0 1px 0 #fffdf8, 0 3px 9px rgba(72, 42, 14, 0.14);
+  color: var(--gv-hd-ink);
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-spot-fill,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-mini-fill {
+  background: linear-gradient(90deg, #0d777b, #2ab2ae);
+}
+
+/* ---------- 7. 3D Carved Terracotta & Glazed-Tile 5-Arch Arcade Bottom Dock ---------- */
+html[data-ledger-theme="theme-grapevine-gold-seed"] #primary-navigation.budget-nav {
+  grid-template-columns: 1.04fr 0.96fr 1.24fr 0.96fr 1.04fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--gv-hd-nav-h);
+  bottom: 0;
+  column-gap: 3.4%;
+  row-gap: 0;
+  padding: 0 4.4%;
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/nav-dock.webp") center bottom / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 -3px 10px rgba(38, 18, 6, 0.34));
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #primary-navigation .nav-item,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #primary-navigation .nav-item[aria-current="page"],
+html[data-ledger-theme="theme-grapevine-gold-seed"] #primary-navigation .nav-item[aria-current] {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--gv-hd-ink);
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #primary-navigation .nav-item .nav-face::before,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #primary-navigation [data-tab="settings"][aria-current="page"] .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(1 * var(--ru));
+  width: 100%;
+  height: 100%;
+  padding: calc(26 * var(--ru)) 0 calc(11 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #primary-navigation .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(28px, calc(62 * var(--ru)));
+  height: max(28px, calc(62 * var(--ru)));
+  stroke: none;
+  fill: none;
+  filter: drop-shadow(0 2px 3px rgba(42, 22, 6, 0.28));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #primary-navigation .nav-face > span,
+html[data-ledger-theme="theme-grapevine-gold-seed"] #primary-navigation [aria-current="page"] .nav-face > span {
+  position: static;
+  display: block;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: var(--gv-hd-ink);
+  font-size: max(10.5px, calc(22 * var(--ru)));
+  font-weight: 860;
+  line-height: 1.1;
+  text-shadow: 0 1px 0 rgba(255, 250, 238, 0.78);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] .large-text #primary-navigation .nav-face > span {
+  font-size: max(11px, calc(22.5 * var(--ru)));
+  max-inline-size: 100%;
+  white-space: nowrap;
+}
+
+/* Central 3D Clay Pot Sprouting Glowing Gold Coin Plant + Sandstone Nameplate (`记一笔`) */
+html[data-ledger-theme="theme-grapevine-gold-seed"] #primary-navigation #manual-add {
+  z-index: 3;
+  margin-top: 0;
+  overflow: visible;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #primary-navigation #manual-add .nav-face {
+  justify-content: flex-end;
+  padding: 0 0 calc(6 * var(--ru));
+  gap: 0;
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(46px, calc(102 * var(--ru)));
+  height: max(46px, calc(102 * var(--ru)));
+  margin-bottom: calc(-14 * var(--ru));
+  overflow: visible;
+  transform: none;
+  filter: drop-shadow(0 3px 5px rgba(6, 28, 30, 0.45));
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #primary-navigation #manual-add .nav-face > span {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 90%;
+  min-height: max(20px, calc(38 * var(--ru)));
+  padding: 0 calc(8 * var(--ru));
+  background: transparent url("assets/home-hd/sandstone-plaque.webp") center / 100% 100% no-repeat;
+  color: var(--gv-hd-ink);
+  font-size: max(11px, calc(23.5 * var(--ru)));
+  font-weight: 880;
+  text-shadow: 0 1px 0 rgba(255, 250, 238, 0.85);
+}
+
+html[data-ledger-theme="theme-grapevine-gold-seed"] #primary-navigation #manual-add:active .nav-face > svg {
+  transform: scale(0.95);
+}
+
+/* ---------- 8. Narrow 380px / 320px Viewport Zero-Overflow Adaptations ---------- */
+@media (max-width: 380px) {
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-stage-eyebrow {
+    flex-wrap: wrap;
+    gap: calc(5 * var(--ru));
+  }
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home.service-home .hub-sticky-head {
+    flex-wrap: wrap;
+    gap: calc(6 * var(--ru));
+  }
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home.service-home .hub-seg-bar {
+    width: 100%;
+    flex-basis: 100%;
+  }
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-story-row .is-sky,
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-story-row .is-sky + .hub-story-sep {
+    display: none;
+  }
+}
+
+@media (max-width: 360px) {
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-search-zone {
+    padding-inline: calc(6 * var(--ru));
+  }
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-omni-copy,
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-omni-copy b {
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-omni-cta {
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-quick-rail {
+    padding-inline: calc(8 * var(--ru));
+    gap: calc(7 * var(--ru));
+  }
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-rail-face {
+    padding-inline: calc(5 * var(--ru));
+    font-size: 9px;
+  }
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-primary {
+    padding-inline: calc(10 * var(--ru));
+    gap: calc(4 * var(--ru));
+  }
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-primary .hub-label {
+    width: 92%;
+    font-size: 10px;
+  }
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-body {
+    padding-inline: calc(4 * var(--ru));
+  }
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-services .hub-label {
+    font-size: 8.8px;
+  }
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-stage-btn {
+    padding-inline: calc(20 * var(--ru));
+  }
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-hero-main {
+    padding-inline: calc(4 * var(--ru)) calc(10 * var(--ru));
+  }
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-safe-plinth {
+    padding-inline: calc(10 * var(--ru)) calc(4 * var(--ru));
+  }
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-hero-figure .hub-fig-sym,
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-hero-figure .hub-fig-int,
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-hero-figure .hub-fig-dec,
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-safe-val .hub-fig-sym,
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-safe-val .hub-fig-int,
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-safe-val .hub-fig-dec {
+    font-size: 16px;
+  }
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home .hub-clay-art {
+    width: calc(172 * var(--ru));
+    height: calc(120 * var(--ru));
+  }
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home.service-home .hub-seg-btn {
+    padding-inline: calc(3 * var(--ru));
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-grapevine-gold-seed"] #home.service-home .hub-feed::before {
+    padding-inline: calc(52 * var(--ru));
+    font-size: 9px;
+    white-space: normal;
+  }
+}

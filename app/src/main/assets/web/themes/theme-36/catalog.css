@@ -1,0 +1,20 @@
+#theme-list .starry-ticket-card {
+  display:flex;align-items:center;justify-content:space-between;gap:.45rem;position:relative;isolation:isolate;
+  box-sizing:border-box;overflow:hidden;min-height:6.2rem;padding:.65rem 1rem .65rem 1.2rem;cursor:pointer;
+  text-align:start;color:#262331;border:1px solid #bdabb5;border-radius:.8rem .54rem .9rem .52rem;
+  background:#fffcf9 url('assets/paper.svg') repeat;box-shadow:0 .14rem .25rem #35253220;
+}
+.starry-ticket-card::after {content:"";position:absolute;inset:.23rem;pointer-events:none;border:1px dashed #c2abb5;border-radius:inherit}
+.starry-ticket-copy {min-width:0;display:grid;justify-items:start;gap:.27rem}
+.starry-ticket-copy small {color:#fffaf9;letter-spacing:.11em;font:bold italic .62rem/1.6 sans-serif;background:#302a32;transform:rotate(-3deg);padding:0 .43rem}
+.starry-ticket-copy strong {color:#292530;font-size:1.04rem;line-height:1.32}
+.starry-ticket-copy b {display:inline-block;padding:.14em .64em;background:#ffe1e9;color:#8b2d4a;border-radius:.4rem;font-size:.72rem}
+.starry-ticket-copy [hidden] {display:none}
+.starry-ticket-card>img {flex:none;width:28%;height:5rem;object-fit:contain;pointer-events:none}
+.starry-ticket-card:focus-visible {outline:2px solid #b32e65}
+#theme-preview[data-preview-theme="theme-36"] {background:#fffaf8 url('assets/paper.svg')}
+.starry-skin-dot {background:linear-gradient(120deg,#ec6fa9 25%,#ffcb47 26% 50%,#5ba8e3 51% 75%,#fa705c 76%)}
+#t2-widget-wallpaper[data-preview-skin="starry_payday"] :is(.t2-w-4x2,.t2-w-2x2) {
+  background:#fffaf8 url('assets/paper.svg');border:1px solid #d1c0c7;outline:1px dashed #c6aab7;outline-offset:-.27rem}
+#t2-widget-wallpaper[data-preview-skin="starry_payday"] .t2-w-plus-orb {background:transparent url('assets/objects/pick.webp') center/contain no-repeat;color:transparent;box-shadow:none}
+

@@ -1,0 +1,1007 @@
+/* Theme 08 ("终点金皇冠" / theme-finishline-crown) — @3x 3D Inflatable Vinyl & Hex-A-Gone Overhaul.
+   Strictly scoped to html[data-ledger-theme="theme-finishline-crown"] (.tab-window.home-window, #home, #primary-navigation). */
+
+html[data-ledger-theme="theme-finishline-crown"] :is(.tab-window.home-window, #home, #primary-navigation) {
+  --fc-ru: min(0.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --fc-hd-ink: #171329;
+  --fc-hd-sub: #2d254a;
+  --fc-dock-h: max(60px, calc(128 * var(--fc-ru)));
+  --budget-nav-clearance: calc(var(--fc-dock-h) + 1.5rem);
+}
+
+/* ---------- 1. Top 3D Blunderdome Scenic Header & Padded Course Cloud Backdrop ---------- */
+html[data-ledger-theme="theme-finishline-crown"] .tab-window.home-window {
+  --finishline-panorama-height: calc(var(--home-status-inset, 0px) + 324 * var(--fc-ru));
+  --home-status-tint: rgba(16, 46, 92, 0.16);
+  background: #eae0ff;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] .tab-window.home-window::before {
+  content: none;
+  display: none;
+  background: none;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home.service-home {
+  --hub-edge: calc(14 * var(--fc-ru));
+  --hub-gap: calc(6 * var(--fc-ru));
+  --hub-wash: #ece2ff;
+  background:
+    url('assets/home-hd/course-backdrop.webp') center calc(195 * var(--fc-ru)) / 100% auto repeat-y,
+    #ece2ff;
+  color: var(--fc-hd-ink);
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .finishline-arch {
+  display: block;
+  inline-size: 100%;
+  block-size: calc(var(--home-status-inset, 0px) + 324 * var(--fc-ru));
+  margin-block-start: calc(0px - var(--home-status-inset, 0px));
+  object-fit: cover;
+  object-position: center 8%;
+  pointer-events: none;
+  user-select: none;
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 84%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 0%, #000 84%, transparent 100%);
+}
+
+/* ---------- 2. Plump 3D Inflatable Search Bumper & 3D Candy Quick Rail ---------- */
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-search-zone {
+  position: relative;
+  top: auto;
+  z-index: 4;
+  margin-top: calc(-94 * var(--fc-ru));
+  padding: 0 calc(10 * var(--fc-ru)) calc(2 * var(--fc-ru));
+  gap: calc(4 * var(--fc-ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-search-capsule {
+  position: relative;
+  min-height: max(38px, calc(78 * var(--fc-ru)));
+  padding: calc(7 * var(--fc-ru)) calc(56 * var(--fc-ru)) calc(7 * var(--fc-ru)) calc(68 * var(--fc-ru));
+  gap: calc(8 * var(--fc-ru));
+  border: 0;
+  border-radius: 999px;
+  background: transparent url('assets/home-hd/search-bumper.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 5px 10px rgba(48, 28, 96, 0.2));
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-omni-icon {
+  display: none;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-omni-copy b {
+  color: var(--fc-hd-ink);
+  font-size: max(11px, calc(22.5 * var(--fc-ru)));
+  font-weight: 860;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-omni-cta {
+  height: max(25px, calc(50 * var(--fc-ru)));
+  padding: 0 calc(26 * var(--fc-ru));
+  border: 0;
+  border-radius: 999px;
+  background: transparent url('assets/home-hd/pill-yellow.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 4px rgba(132, 82, 0, 0.26));
+  color: var(--fc-hd-ink);
+  font-size: max(11.5px, calc(23.5 * var(--fc-ru)));
+  font-weight: 900;
+  letter-spacing: 0.01em;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-quick-rail {
+  justify-content: space-between;
+  align-items: center;
+  gap: calc(6 * var(--fc-ru));
+  padding: 0 calc(14 * var(--fc-ru));
+  overflow-x: auto;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-rail-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: calc(96 * var(--fc-ru));
+  height: max(22px, calc(42 * var(--fc-ru)));
+  margin: 0;
+  padding: 0 calc(22 * var(--fc-ru));
+  border: 0;
+  border-radius: 999px;
+  background: transparent url('assets/home-hd/pill-pink.webp') center / 100% 100% no-repeat;
+  filter: drop-shadow(0 2px 4px rgba(108, 36, 92, 0.18));
+  color: var(--fc-hd-ink);
+  font-size: max(10.5px, calc(20.5 * var(--fc-ru)));
+  font-weight: 880;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-rail-chip {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: max(22px, calc(42 * var(--fc-ru)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-rail-face svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-rail-face {
+  width: 100%;
+  justify-content: center;
+  height: max(22px, calc(42 * var(--fc-ru)));
+  padding: 0 calc(16 * var(--fc-ru));
+  border: 0;
+  border-radius: 999px;
+  background: transparent url('assets/home-hd/pill-pink.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 4px rgba(108, 36, 92, 0.18));
+  color: var(--fc-hd-ink);
+  font-size: max(10px, calc(20 * var(--fc-ru)));
+  font-weight: 860;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-rail-chip:nth-of-type(2) .hub-rail-face {
+  background-image: url('assets/home-hd/pill-cyan.webp');
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-rail-chip:nth-of-type(3) .hub-rail-face {
+  background-image: url('assets/home-hd/pill-butter.webp');
+}
+
+/* ---------- 3. 3D Yellow Hanging Pole & 4 Quilted 3D Inflatable Vinyl Cushions ---------- */
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-primary {
+  position: relative;
+  z-index: 2;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: calc(6 * var(--fc-ru));
+  padding: calc(1 * var(--fc-ru)) calc(14 * var(--fc-ru)) calc(2 * var(--fc-ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-primary::before {
+  content: "";
+  position: absolute;
+  top: calc(4 * var(--fc-ru));
+  left: 0;
+  right: 0;
+  height: calc(34 * var(--fc-ru));
+  background: url('assets/home-hd/hanging-pole.webp') center / 100% 100% no-repeat;
+  filter: drop-shadow(0 4px 6px rgba(96, 52, 6, 0.26));
+  pointer-events: none;
+  z-index: 1;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-primary .hub-service,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-primary [data-service="aa"],
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-primary [data-service="reimburse"],
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-primary [data-service="budget"] {
+  position: relative;
+  z-index: 2;
+  display: block;
+  aspect-ratio: 480 / 480;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  filter: drop-shadow(0 5px 9px rgba(72, 26, 92, 0.24));
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-primary .hub-icon {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-primary .hub-icon > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-primary .hub-label {
+  position: absolute;
+  left: 6%;
+  right: 6%;
+  bottom: 10.5%;
+  z-index: 3;
+  color: var(--fc-hd-ink);
+  font-size: max(12.5px, calc(26 * var(--fc-ru)));
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  text-align: center;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.72);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-badge:not([hidden]) {
+  z-index: 4;
+  top: 12%;
+  right: 8%;
+  left: auto;
+  min-width: max(16px, calc(28 * var(--fc-ru)));
+  height: max(16px, calc(28 * var(--fc-ru)));
+  padding: 0 calc(6 * var(--fc-ru));
+  border: 2px solid #ffffff;
+  background: linear-gradient(180deg, #ff3e6c, #d91448);
+  color: #ffffff;
+  box-shadow: 0 2px 5px rgba(72, 12, 38, 0.35);
+}
+
+/* ---------- 4. 10 Molded 3D Beveled Hex-A-Gone Honeycomb Tiles ---------- */
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-body {
+  position: relative;
+  z-index: 2;
+  min-height: 0;
+  padding: 0 calc(10 * var(--fc-ru)) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-services {
+  position: relative;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: start;
+  margin: 0 0 calc(2 * var(--fc-ru));
+  padding: 0 calc(2 * var(--fc-ru)) calc(2 * var(--fc-ru));
+  column-gap: 0;
+  row-gap: 0;
+  background: radial-gradient(ellipse 94% 82% at 50% 52%, rgba(255, 118, 198, 0.48) 0%, rgba(236, 152, 232, 0.24) 68%, transparent 100%);
+  border: 0;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-services .hub-service {
+  position: relative;
+  display: block;
+  aspect-ratio: 460 / 468;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  filter: drop-shadow(0 4px 7px rgba(66, 24, 88, 0.24));
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-services .hub-service:nth-child(n+6) {
+  margin-top: calc(-22 * var(--fc-ru));
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-services .hub-service .hub-icon,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-services .hub-service:nth-child(n) .hub-icon,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-services .hub-service[data-service="stats"] .hub-icon {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-services .hub-icon > img {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-services .hub-label {
+  position: absolute;
+  left: 4%;
+  right: 4%;
+  bottom: 13.5%;
+  z-index: 3;
+  color: var(--fc-hd-ink);
+  font-size: clamp(9.5px, calc(19.5 * var(--fc-ru)), 13px);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  text-align: center;
+  white-space: nowrap;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.78);
+  pointer-events: none;
+}
+
+/* ---------- 5. 3D Ribbed Yellow Inflatable Raft Cockpit (#hub-month-budget) ---------- */
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-cockpit {
+  margin: 0 0 calc(4 * var(--fc-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home #hub-month-budget,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-cockpit-stage,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-cockpit-stage.is-over {
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-hd/cockpit-tube.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 6px 14px rgba(58, 28, 92, 0.22));
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-stage-btn {
+  position: relative;
+  padding: calc(36 * var(--fc-ru)) calc(46 * var(--fc-ru)) calc(22 * var(--fc-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--fc-hd-ink);
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-stage-eyebrow {
+  position: relative;
+  z-index: 5;
+  justify-content: flex-start;
+  gap: calc(5 * var(--fc-ru));
+  margin-bottom: calc(5 * var(--fc-ru));
+  padding-right: calc(68 * var(--fc-ru));
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-eyebrow-left {
+  gap: calc(6 * var(--fc-ru));
+  flex: none;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-stage-title {
+  color: var(--fc-hd-ink);
+  font-size: max(13.5px, calc(28 * var(--fc-ru)));
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-status-chip,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-status-chip.is-mint,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-status-chip.is-butter {
+  height: max(19px, calc(35 * var(--fc-ru)));
+  padding: 0 calc(13 * var(--fc-ru));
+  gap: calc(5 * var(--fc-ru));
+  border: 0;
+  border-radius: 999px;
+  background: transparent url('assets/home-hd/pill-butter.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 3px rgba(96, 64, 0, 0.18));
+  color: var(--fc-hd-ink);
+  font-size: max(9.5px, calc(18 * var(--fc-ru)));
+  font-weight: 860;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-status-chip.is-danger {
+  border: 0;
+  background: transparent url('assets/home-hd/pill-pink.webp') center / 100% 100% no-repeat;
+  color: var(--fc-hd-ink);
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-status-chip i {
+  width: max(8px, calc(14 * var(--fc-ru)));
+  height: max(8px, calc(14 * var(--fc-ru)));
+  border-radius: 0;
+  background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ff2e93' d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-stage-total {
+  height: max(19px, calc(34 * var(--fc-ru)));
+  padding: 0 calc(11 * var(--fc-ru));
+  gap: calc(2 * var(--fc-ru));
+  border: 1.5px solid #ffffff;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ffffff 0%, #eafcff 100%);
+  box-shadow: inset 0 1px 0 #ffffff, 0 2px 4px rgba(14, 96, 104, 0.18);
+  color: var(--fc-hd-ink);
+  font-size: max(9.5px, calc(18.5 * var(--fc-ru)));
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-stage-total b {
+  color: var(--fc-hd-ink);
+  font-weight: 880;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-stage-total svg {
+  width: calc(17 * var(--fc-ru));
+  height: calc(17 * var(--fc-ru));
+  color: var(--fc-hd-ink);
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-cp-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: max-content max-content minmax(0, 1fr);
+  align-items: end;
+  column-gap: calc(18 * var(--fc-ru));
+  margin-bottom: calc(6 * var(--fc-ru));
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-hero-main {
+  grid-area: 1 / 1;
+  padding-right: calc(4 * var(--fc-ru));
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-hero-caption {
+  margin-bottom: calc(3 * var(--fc-ru));
+  color: var(--fc-hd-ink);
+  font-size: max(10.5px, calc(21 * var(--fc-ru)));
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-hero-figure {
+  color: var(--fc-hd-ink);
+  line-height: 1;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: var(--fc-hd-ink);
+  font-size: max(21px, calc(48 * var(--fc-ru)));
+  font-weight: 900;
+  letter-spacing: -0.03em;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-hero-figure.is-long .hub-fig-sym,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-hero-figure.is-long .hub-fig-int,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-hero-figure.is-long .hub-fig-dec {
+  font-size: max(16px, calc(34 * var(--fc-ru)));
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-safe-plinth {
+  position: relative;
+  z-index: 2;
+  grid-area: 1 / 2;
+  min-width: 0;
+  padding: 0 0 0 calc(18 * var(--fc-ru));
+  border: 0;
+  border-left: 1.5px solid rgba(16, 102, 114, 0.35);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  align-items: flex-start;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-safe-top {
+  justify-content: flex-start;
+  gap: 0;
+  margin-bottom: calc(3 * var(--fc-ru));
+  color: var(--fc-hd-ink);
+  font-size: max(10.5px, calc(21 * var(--fc-ru)));
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-safe-top em.is-warn {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.08em;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-safe-val {
+  color: var(--fc-hd-ink);
+  line-height: 1;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: var(--fc-hd-ink);
+  font-size: max(18px, calc(42 * var(--fc-ru)));
+  font-weight: 900;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-clay-art,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-unconf-art {
+  content: url('assets/home-hd/cockpit-hero.webp');
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-clay-art {
+  position: absolute;
+  right: calc(-4 * var(--fc-ru));
+  bottom: calc(-32 * var(--fc-ru));
+  z-index: 4;
+  width: calc(176 * var(--fc-ru));
+  max-width: none;
+  height: calc(162 * var(--fc-ru));
+  margin: 0;
+  object-fit: contain;
+  filter: drop-shadow(0 5px 10px rgba(18, 62, 76, 0.28));
+  pointer-events: none;
+}
+
+/* 3D Hot-Pink Candy Race Bar with Waving Checkered Finish Ribbon */
+html[data-ledger-theme="theme-finishline-crown"] #home .toy25-calendar-fill,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-ruler-burn,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-ruler-reserved,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-pin-dot {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-ruler-block {
+  position: relative;
+  z-index: 3;
+  padding-top: calc(2 * var(--fc-ru));
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-ruler-wrap {
+  position: relative;
+  height: max(23px, calc(46 * var(--fc-ru)));
+  margin: 0 0 calc(5 * var(--fc-ru));
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-ruler-track {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 999px;
+  overflow: visible;
+  background: transparent url('assets/home-hd/pink-progress-bar.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 5px rgba(18, 82, 94, 0.22));
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-ruler-pin {
+  position: absolute;
+  inset: 0;
+  left: 0 !important;
+  width: 84%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: none;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-pin-tag {
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--fc-hd-ink);
+  font-size: max(11.5px, calc(23 * var(--fc-ru)));
+  font-weight: 900;
+  text-shadow: 0 0 5px rgba(255, 255, 255, 0.9), 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-story-row {
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  min-height: max(19px, calc(34 * var(--fc-ru)));
+  margin: 0 calc(28 * var(--fc-ru));
+  padding: 0 calc(46 * var(--fc-ru));
+  gap: 0.1rem 0.28rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.56);
+  color: var(--fc-hd-ink);
+  font-size: max(10px, calc(20.5 * var(--fc-ru)));
+  font-weight: 820;
+  white-space: nowrap;
+  flex-wrap: nowrap;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-story-row::before,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-story-row::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: calc(48 * var(--fc-ru));
+  height: calc(42 * var(--fc-ru));
+  background: url('assets/home-hd/waving-flag.webp') center / contain no-repeat;
+  transform: translateY(-54%);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-story-row::before {
+  left: calc(-8 * var(--fc-ru));
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-story-row::after {
+  right: calc(-8 * var(--fc-ru));
+  background-image: url('assets/home-hd/waving-flag-right.webp');
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-story-row b,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-story-row small,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-story-sep {
+  color: var(--fc-hd-ink);
+  font-size: inherit;
+  font-weight: 860;
+}
+
+/* ---------- 6. 3D Cyan Inflatable Channel Bar & 3D Checkered Motto Bumper ---------- */
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-cockpit-seam {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-cockpit-dock {
+  margin-top: calc(8 * var(--fc-ru));
+  border: 2px solid #ffffff;
+  border-radius: calc(26 * var(--fc-ru));
+  background: linear-gradient(180deg, #ffffff, #f6efff);
+  box-shadow: 0 4px 10px rgba(64, 34, 98, 0.14);
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home.service-home .hub-channel {
+  margin: 0 0 calc(0px - var(--budget-nav-clearance));
+  padding: 0 0 calc(var(--budget-nav-clearance) + 1rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home.service-home .hub-sticky-head {
+  position: relative;
+  top: auto;
+  inset: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: max(31px, calc(56 * var(--fc-ru)));
+  gap: calc(8 * var(--fc-ru));
+  margin: 0 0 calc(4 * var(--fc-ru));
+  padding: calc(5 * var(--fc-ru)) calc(44 * var(--fc-ru));
+  border: 0;
+  border-radius: 999px;
+  background: transparent url('assets/home-hd/cyan-channel-bar.webp') center / 100% 100% no-repeat;
+  filter: drop-shadow(0 4px 8px rgba(24, 58, 102, 0.18));
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home.service-home .hub-crown {
+  flex: none;
+  margin: 0;
+  padding: 0 calc(12 * var(--fc-ru)) 0 0;
+  border-right: 1.5px solid rgba(36, 128, 168, 0.28);
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home.service-home .hub-crown-title {
+  color: var(--fc-hd-ink);
+  font-size: max(12.5px, calc(25 * var(--fc-ru)));
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-finishline-crown"] #home.service-home .hub-crown-actions {
+  display: none;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home.service-home .hub-seg-bar {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(4 * var(--fc-ru));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home.service-home .hub-seg-btn {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: max(22px, calc(40 * var(--fc-ru)));
+  height: max(22px, calc(40 * var(--fc-ru)));
+  padding: 0 calc(8 * var(--fc-ru));
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  box-shadow: none;
+  color: var(--fc-hd-ink);
+  font-size: max(10.5px, calc(21.5 * var(--fc-ru)));
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home.service-home .hub-seg-btn::before {
+  content: none;
+  display: none;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home.service-home .hub-seg-btn:not(:first-child):not([aria-pressed="true"])::before {
+  content: "";
+  display: block;
+  position: absolute;
+  left: calc(-2 * var(--fc-ru));
+  right: auto;
+  top: 24%;
+  bottom: 24%;
+  width: 1px;
+  background: rgba(36, 128, 168, 0.24);
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  border: 0;
+  background: transparent url('assets/home-hd/pill-yellow.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 3px rgba(132, 82, 0, 0.22));
+  color: var(--fc-hd-ink);
+  font-weight: 900;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home.service-home .hub-feed {
+  gap: calc(40 * var(--fc-ru));
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home.service-home .hub-feed::before {
+  content: "月底决赛圈省钱大闯关 · 躲开消费陷阱直奔终点金皇冠";
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: max(31px, calc(56 * var(--fc-ru)));
+  padding: calc(5 * var(--fc-ru)) 18.5%;
+  border: 0;
+  border-radius: 999px;
+  background: transparent url('assets/home-hd/motto-banner.webp') center / 100% 100% no-repeat;
+  filter: drop-shadow(0 4px 8px rgba(84, 28, 122, 0.2));
+  color: var(--fc-hd-ink);
+  font-size: clamp(9.5px, calc(19.2 * var(--fc-ru)), 13px);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-spotlight,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-ed-sheet,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-gauge-card,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-stage-hero,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-empty-stage {
+  border: 2px solid #ffffff;
+  border-radius: calc(26 * var(--fc-ru));
+  background: linear-gradient(180deg, #ffffff 0%, #f8f1ff 100%);
+  box-shadow: 0 4px 12px rgba(72, 36, 108, 0.14);
+  color: var(--fc-hd-ink);
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-spot-fill,
+html[data-ledger-theme="theme-finishline-crown"] #home .hub-mini-fill {
+  background: linear-gradient(90deg, #ff3ea5, #24e2ff);
+}
+
+/* ---------- 7. 5-Segment Quilted 3D Pink Inflatable Sofa Bottom Dock ---------- */
+html[data-ledger-theme="theme-finishline-crown"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.38fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--fc-dock-h);
+  bottom: 0;
+  padding: calc(14 * var(--fc-ru)) 4.6% calc(14 * var(--fc-ru));
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: calc(38 * var(--fc-ru)) calc(38 * var(--fc-ru)) 0 0;
+  background:
+    url('assets/home-hd/nav-dock-base.webp') center bottom / 101.5% 103% no-repeat,
+    linear-gradient(180deg, transparent 30%, #e42288 100%);
+  box-shadow: 0 -3px 12px rgba(108, 16, 74, 0.24);
+  filter: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #primary-navigation .nav-item {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border-radius: calc(22 * var(--fc-ru));
+  background: transparent;
+  box-shadow: none;
+  color: var(--fc-hd-ink);
+}
+
+/* 3D Quilted Electric-Cyan Active Cushion Insert */
+html[data-ledger-theme="theme-finishline-crown"] #primary-navigation .nav-item[aria-current]:not(#manual-add)::before {
+  content: "";
+  position: absolute;
+  inset: calc(-1 * var(--fc-ru)) calc(1 * var(--fc-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-hd/nav-cushion-cyan.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #primary-navigation .nav-item .nav-face::before,
+html[data-ledger-theme="theme-finishline-crown"] #primary-navigation [data-tab="settings"][aria-current="page"] .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  inset: auto;
+  top: auto;
+  left: auto;
+  right: auto;
+  bottom: auto;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: calc(1 * var(--fc-ru));
+  width: 100%;
+  height: 100%;
+  padding: calc(2 * var(--fc-ru)) 0 calc(2 * var(--fc-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #primary-navigation .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(30px, calc(64 * var(--fc-ru)));
+  height: max(30px, calc(64 * var(--fc-ru)));
+  stroke: none;
+  fill: none;
+  overflow: visible;
+  filter: drop-shadow(0 2px 4px rgba(58, 12, 44, 0.28));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #primary-navigation .nav-face > span,
+html[data-ledger-theme="theme-finishline-crown"] #primary-navigation [aria-current] .nav-face > span {
+  position: static;
+  display: block;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: var(--fc-hd-ink);
+  font-size: max(11px, calc(23 * var(--fc-ru)));
+  font-weight: 900;
+  line-height: 1.05;
+  text-shadow: 0 1px 1px rgba(255, 255, 255, 0.72);
+  pointer-events: none;
+}
+
+/* Center #manual-add Giant Gleaming 3D Jeweled Gold Crown + 3D Yellow "记一笔" Pill */
+html[data-ledger-theme="theme-finishline-crown"] #primary-navigation #manual-add {
+  z-index: 3;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #primary-navigation #manual-add .nav-face {
+  justify-content: flex-end;
+  padding-top: 0;
+  padding-bottom: calc(1 * var(--fc-ru));
+  gap: 0;
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(62px, calc(138 * var(--fc-ru)));
+  height: max(62px, calc(138 * var(--fc-ru)));
+  margin-top: calc(-56 * var(--fc-ru));
+  margin-bottom: calc(-20 * var(--fc-ru));
+  overflow: visible;
+  filter: drop-shadow(0 5px 10px rgba(88, 18, 58, 0.36));
+}
+
+html[data-ledger-theme="theme-finishline-crown"] #primary-navigation #manual-add .nav-face > span {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: max(21px, calc(40 * var(--fc-ru)));
+  padding: 0 calc(26 * var(--fc-ru));
+  border: 0;
+  border-radius: 999px;
+  background: transparent url('assets/home-hd/pill-yellow.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 4px rgba(112, 52, 0, 0.3));
+  color: var(--fc-hd-ink);
+  font-size: max(11.5px, calc(24 * var(--fc-ru)));
+  font-weight: 900;
+  line-height: 1;
+}
+
+/* ---------- 8. Narrow 320px / 360px Multi-Viewport Safeguards ---------- */
+@media (max-width: 375px) {
+  html[data-ledger-theme="theme-finishline-crown"] #home .hub-search-capsule {
+    padding-inline: calc(48 * var(--fc-ru)) calc(42 * var(--fc-ru));
+  }
+  html[data-ledger-theme="theme-finishline-crown"] #home .hub-stage-eyebrow {
+    flex-wrap: wrap;
+    padding-right: calc(48 * var(--fc-ru));
+  }
+  html[data-ledger-theme="theme-finishline-crown"] #home .hub-cp-hero {
+    column-gap: calc(10 * var(--fc-ru));
+  }
+  html[data-ledger-theme="theme-finishline-crown"] #home .hub-safe-plinth {
+    padding-left: calc(10 * var(--fc-ru));
+  }
+  html[data-ledger-theme="theme-finishline-crown"] #home .hub-clay-art {
+    width: calc(152 * var(--fc-ru));
+    height: calc(140 * var(--fc-ru));
+    right: calc(-10 * var(--fc-ru));
+    bottom: calc(-20 * var(--fc-ru));
+  }
+  html[data-ledger-theme="theme-finishline-crown"] #home .hub-story-row {
+    margin-inline: calc(10 * var(--fc-ru));
+    padding-inline: calc(34 * var(--fc-ru));
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-finishline-crown"] #home.service-home .hub-sticky-head {
+    flex-wrap: wrap;
+    border-radius: calc(24 * var(--fc-ru));
+    padding-inline: calc(26 * var(--fc-ru));
+    gap: calc(4 * var(--fc-ru));
+  }
+  html[data-ledger-theme="theme-finishline-crown"] #home.service-home .hub-crown {
+    border-right: 0;
+  }
+  html[data-ledger-theme="theme-finishline-crown"] #home.service-home .hub-seg-bar {
+    width: 100%;
+    flex-basis: 100%;
+  }
+  html[data-ledger-theme="theme-finishline-crown"] #home.service-home .hub-seg-btn {
+    padding-inline: calc(4 * var(--fc-ru));
+    font-size: 10px;
+  }
+  html[data-ledger-theme="theme-finishline-crown"] #home.service-home .hub-feed::before {
+    padding-inline: calc(64 * var(--fc-ru));
+    font-size: 9px;
+    white-space: normal;
+    text-align: center;
+  }
+  html[data-ledger-theme="theme-finishline-crown"] #home .hub-services .hub-label {
+    font-size: 8.8px;
+    letter-spacing: -0.04em;
+  }
+}

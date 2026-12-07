@@ -1,0 +1,17 @@
+<resources>
+    <style name="JuxialouTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#AD4029</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#FDE8DF</item>
+        <item name="android:navigationBarColor">#FFFDFA</item>
+        <item name="android:windowBackground">#FFFDFA</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="JuxialouAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#244D7B</item>
+        <item name="android:colorBackground">#FFFDFA</item>
+        <item name="android:textColorPrimary">#29272A</item>
+    </style>
+</resources>

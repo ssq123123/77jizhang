@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 158">
+  <defs>
+    <radialGradient id="rfGrad" cx="50%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#f6554b"/>
+      <stop offset="64%" stop-color="#e3372f"/>
+      <stop offset="100%" stop-color="#c8251d"/>
+    </radialGradient>
+    <filter id="rfDrop" x="-8%" y="-6%" width="116%" height="118%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2.2" flood-color="#6b2514" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <g filter="url(#rfDrop)">
+    <path d="M 48.55 29.33 A 43.46 39.36 0 0 1 131.45 29.33 A 43.46 39.36 0 0 1 157.07 100.74 A 43.46 39.36 0 0 1 90.00 144.87 A 43.46 39.36 0 0 1 22.93 100.74 A 43.46 39.36 0 0 1 48.55 29.33 Z" fill="url(#rfGrad)" stroke="#721913" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M 53.44 35.43 A 37.10 33.60 0 0 1 126.56 35.43 A 37.10 33.60 0 0 1 149.15 98.41 A 37.10 33.60 0 0 1 90.00 137.33 A 37.10 33.60 0 0 1 30.85 98.41 A 37.10 33.60 0 0 1 53.44 35.43 Z" fill="none" stroke="#fbd569" stroke-width="1.9" stroke-dasharray="5.5 4.2" stroke-linecap="round" opacity="0.9"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<resources>
+    <style name="WoodlandHoneyLarderWindow" parent="@style/ThemeTwoAppTheme">
+        <item name="android:colorAccent">#8B481C</item>
+        <item name="android:windowBackground">#FFF4DF</item>
+        <item name="android:statusBarColor">#F9EDCF</item>
+        <item name="android:navigationBarColor">#FFF4DF</item>
+    </style>
+    <style name="WoodlandHoneyLarderAlert" parent="@style/ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#8B481C</item>
+        <item name="android:colorBackground">#FFF9ED</item>
+        <item name="android:windowBackground">@drawable/woodland_honey_larder_paper</item>
+        <item name="android:textColorPrimary">#3D2917</item>
+        <item name="android:textColorSecondary">#644B30</item>
+    </style>
+</resources>

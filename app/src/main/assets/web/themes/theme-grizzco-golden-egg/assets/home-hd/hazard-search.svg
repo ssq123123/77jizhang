@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 716 78" preserveAspectRatio="none">
+  <defs>
+    <pattern id="hz" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(42)">
+      <rect width="28" height="28" fill="#f3c514"/>
+      <rect x="0" y="0" width="14" height="28" fill="#14161b"/>
+    </pattern>
+    <linearGradient id="cavity" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c313b"/>
+      <stop offset="50%" stop-color="#232730"/>
+      <stop offset="100%" stop-color="#1b1e26"/>
+    </linearGradient>
+    <linearGradient id="rimGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#586170"/>
+      <stop offset="100%" stop-color="#12141a"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer dark steel casing -->
+  <rect x="1" y="1" width="714" height="76" rx="20" fill="#0d0f13" stroke="#363c46" stroke-width="1.5"/>
+  <!-- Diagonal yellow-black hazard stripe ring -->
+  <rect x="3.5" y="3.5" width="709" height="71" rx="17.5" fill="url(#hz)"/>
+  <!-- Subtle top specular & bottom shadow on hazard ring -->
+  <rect x="3.5" y="3.5" width="709" height="71" rx="17.5" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1"/>
+  <!-- Inner dark steel bezel -->
+  <rect x="11.5" y="10.5" width="693" height="57" rx="12" fill="url(#cavity)" stroke="url(#rimGlow)" stroke-width="2"/>
+  <!-- Subtle brushed metal horizontal sheen lines -->
+  <line x1="26" y1="18" x2="686" y2="18" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+  <line x1="24" y1="61" x2="688" y2="61" stroke="#000000" stroke-opacity="0.45" stroke-width="1.5"/>
+</svg>

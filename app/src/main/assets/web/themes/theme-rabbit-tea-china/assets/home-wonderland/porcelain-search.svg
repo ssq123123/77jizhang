@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 724 68" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="ps_blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ADC8E2"/>
+      <stop offset="48%" stop-color="#7B9EC0"/>
+      <stop offset="100%" stop-color="#537699"/>
+    </linearGradient>
+    <linearGradient id="ps_cream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="65%" stop-color="#FBF3E4"/>
+      <stop offset="100%" stop-color="#EDE0CA"/>
+    </linearGradient>
+    <linearGradient id="ps_gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF4BE"/>
+      <stop offset="32%" stop-color="#D8A442"/>
+      <stop offset="68%" stop-color="#8F6015"/>
+      <stop offset="100%" stop-color="#F2CF78"/>
+    </linearGradient>
+  </defs>
+  <!-- Scalloped Wedgwood Powder-Blue & Gold Porcelain Outer Bar -->
+  <path d="M34 6 L690 6 C704 6, 712 17, 720 34 C712 51, 704 62, 690 62 L34 62 C20 62, 12 51, 4 34 C12 17, 20 6, 34 6 Z"
+        fill="url(#ps_blue)" stroke="url(#ps_gold)" stroke-width="2.6" stroke-linejoin="round"/>
+  <!-- White Jasperware Relief Filigree Curls on Left & Right Wings -->
+  <path d="M12 34 C18 22, 26 16, 36 18 M12 34 C18 46, 26 52, 36 50" fill="none" stroke="#FFFDF8" stroke-width="2" stroke-linecap="round" opacity="0.88"/>
+  <path d="M712 34 C706 22, 698 16, 688 18 M712 34 C706 46, 698 52, 688 50" fill="none" stroke="#FFFDF8" stroke-width="2" stroke-linecap="round" opacity="0.88"/>
+  <!-- Recessed Warm Ivory Porcelain Capsule for Input Text (Left..546) -->
+  <rect x="30" y="11" width="522" height="46" rx="23" fill="url(#ps_cream)" stroke="url(#ps_gold)" stroke-width="2.2"/>
+  <rect x="34" y="14.5" width="514" height="39" rx="19.5" fill="none" stroke="#DFCCA8" stroke-width="0.9"/>
+</svg>

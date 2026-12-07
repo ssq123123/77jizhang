@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144">
+  <defs>
+    <linearGradient id="silk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbf5e4"/>
+      <stop offset="52%" stop-color="#f6ecd4"/>
+      <stop offset="100%" stop-color="#efe1c1"/>
+    </linearGradient>
+    <linearGradient id="goldRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e5c585"/>
+      <stop offset="50%" stop-color="#b98f4a"/>
+      <stop offset="100%" stop-color="#8c652c"/>
+    </linearGradient>
+    <pattern id="fretH" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#2c190f"/>
+      <path d="M2 3h12v10H5V6h6v4H8V8" fill="none" stroke="#cda663" stroke-width="1.5" stroke-linecap="square"/>
+    </pattern>
+  </defs>
+  <!-- Outer dark bronze shadow + gold bezel -->
+  <rect x="1" y="1" width="142" height="142" rx="18" fill="#24130b" stroke="url(#goldRim)" stroke-width="2"/>
+  <!-- Fret band -->
+  <rect x="4" y="4" width="136" height="136" rx="15" fill="url(#fretH)" stroke="#dcb874" stroke-width="1.2"/>
+  <!-- Corner medallions so 9-slice corners (slice=24) are crisp symmetrical palace corners -->
+  <g fill="#2c190f" stroke="#d9b46e" stroke-width="1.5">
+    <rect x="4" y="4" width="20" height="20" rx="10"/>
+    <rect x="120" y="4" width="20" height="20" rx="10"/>
+    <rect x="4" y="120" width="20" height="20" rx="10"/>
+    <rect x="120" y="120" width="20" height="20" rx="10"/>
+  </g>
+  <g fill="none" stroke="#e7c98a" stroke-width="1.4">
+    <rect x="8.5" y="8.5" width="11" height="11" rx="3"/>
+    <rect x="124.5" y="8.5" width="11" height="11" rx="3"/>
+    <rect x="8.5" y="124.5" width="11" height="11" rx="3"/>
+    <rect x="124.5" y="124.5" width="11" height="11" rx="3"/>
+  </g>
+  <!-- Inner gold & dark-wood bead molding + warm imperial silk interior -->
+  <rect x="16" y="16" width="112" height="112" rx="8" fill="#3a2113" stroke="#dfb975" stroke-width="1.4"/>
+  <rect x="19" y="19" width="106" height="106" rx="6" fill="url(#silk)" stroke="#c7a467" stroke-width="1"/>
+</svg>

@@ -1,0 +1,24 @@
+/* Visible in every theme, so catalog rules must not escape this pack's cards. */
+#theme-list .ndt-catalog {
+  position:relative;isolation:isolate;display:flex;align-items:center;justify-content:space-between;gap:.4rem;
+  padding:.65rem 1rem;overflow:hidden;text-align:start;border:1px solid #9caf9f;border-radius:1.05rem;
+  color:#213e35;background:#fcf8e9 url('assets/ridge.svg') center bottom / 100% 1.6rem no-repeat;
+  box-shadow:inset .23rem 0 #3f7663,inset 0 1px #fffdf6;cursor:pointer;
+}
+.ndt-catalog::after {content:"";position:absolute;inset:.26rem;z-index:-1;border:1px dashed #c6c5a5;border-radius:.77rem;pointer-events:none}
+.ndt-catalog-copy {display:grid;gap:.22rem;min-width:0}
+.ndt-catalog-copy strong {font-size:1.04rem;line-height:1.36}
+.ndt-catalog-copy b {display:inline-block;font-size:.72rem;color:#275a46;background:#e4eddf;border:1px solid #b6caaf;border-radius:.5em;padding:.1em .5em}
+.ndt-catalog-copy b[data-theme-vip] {color:#8c392b;background:#f9e4d4;border-color:#dfb8a0}
+.ndt-catalog-copy [hidden] {display:none}
+.ndt-catalog>img {inline-size:29%;block-size:4.15rem;object-fit:contain}
+.ndt-catalog:focus-visible {outline:2px solid #24684f;outline-offset:2px}
+#theme-preview[data-preview-theme="theme-nadoutong-travel"] {background:#f9f7ee url('assets/ridge.svg') center bottom / 100% auto no-repeat}
+#theme-preview[data-preview-theme="theme-nadoutong-travel"] .account-add-header.t2-ts-topbar {grid-template-columns:minmax(3.35rem,max-content) minmax(0,1fr) minmax(3.35rem,max-content)}
+#theme-preview[data-preview-theme="theme-nadoutong-travel"] #theme-preview-title {white-space:normal;font-size:clamp(.88rem,3.8vw,1.08rem)}
+#t2-widget-wallpaper[data-preview-skin="nadoutong_travel"] :is(.t2-w-4x2,.t2-w-2x2,.t2-w-4x1) {
+  border:1px solid #8daa97;background:#faf6e9 url('assets/ridge.svg') center bottom / 100% 19% no-repeat;
+  box-shadow:inset .18rem 0 #54816d,inset 0 1px #fff;
+}
+#t2-widget-wallpaper[data-preview-skin="nadoutong_travel"] .t2-w-plus-orb {color:transparent;background:transparent url('assets/objects/widget-add.webp') center / contain no-repeat;box-shadow:none}
+

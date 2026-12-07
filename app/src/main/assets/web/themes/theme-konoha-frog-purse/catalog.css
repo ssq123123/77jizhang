@@ -1,0 +1,26 @@
+.theme-card.kfp-theme-card {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  width: 100%;
+  min-height: 6.2rem;
+  padding: 1rem 5% .85rem;
+  overflow: hidden;
+  border: 1px solid #b48b5e;
+  border-radius: .79rem .85rem .74rem .68rem;
+  background: linear-gradient(90deg,#fff1dafc 4%,#fff1daf2 39%,#fff1da47 79%), url('assets/village.webp') top right / auto 56% no-repeat, url('assets/paper.webp') center / 6rem auto, #fff2dd;
+  box-shadow: inset .21rem 0 #ac7542, inset -.21rem 0 #ac7542;
+  color: #37271a;
+  text-align: start;
+}
+.theme-card.kfp-theme-card.is-active-theme { outline: 2px solid #8d3e26; outline-offset: -2px; }
+.kfp-theme-card > img { order: 1; width: 23%; max-width: 6.1rem; height: 4.5rem; object-fit: contain; }
+.kfp-card-copy { min-width: 0; }
+.kfp-card-copy > strong { display: block; max-width: 14em; font-size: 1.02rem; line-height: 1.35; font-weight: 770; color: #35271d; }
+.kfp-card-state { display: flex; flex-wrap: wrap; gap: .3rem; margin-top: .4rem; }
+.kfp-card-state > b { border: 1px solid #b98e56; border-radius: .35rem; background: #fffae9; padding: .1rem .38rem; color: #773f24; font-size: .67rem; }
+.kfp-card-state [data-theme-current] { background: #e1edcf; color: #34572a; border-color: #89a26c; }
+.kfp-card-state [hidden] { display: none; }

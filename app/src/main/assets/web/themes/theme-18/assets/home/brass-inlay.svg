@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <defs>
+    <linearGradient id="bronze" x2="33%" y2="100%">
+      <stop stop-color="#ffe3aa"/><stop offset=".27" stop-color="#c6a56c"/><stop offset=".61" stop-color="#dfbd7c"/><stop offset="1" stop-color="#8b6b43"/>
+    </linearGradient>
+    <path id="join" d="M2 13 13 2h14l-11 4L6 16 2 27Z"/>
+    <path id="cut" d="M6 13 13 6h6L8 17 6 19Z"/>
+  </defs>
+  <path d="M11 1h74l10 10v74L85 95H11L1 85V11Z" fill="none" stroke="#362d20" stroke-width="2"/>
+  <path d="M12 3h72l9 9v72l-9 9H12l-9-9V12Z" fill="none" stroke="url(#bronze)" stroke-width="3.1"/>
+  <path d="M15 7h66l8 8v66l-8 8H15l-8-8V15Z" fill="none" stroke="#8f7147" stroke-opacity=".86" stroke-width="1.8"/>
+  <g fill="#d7b67b"><use href="#join"/><use href="#join" transform="translate(96 0) scale(-1 1)"/><use href="#join" transform="translate(0 96) scale(1 -1)"/><use href="#join" transform="translate(96 96) scale(-1)"/></g>
+  <g fill="#f7dca3"><use href="#cut"/><use href="#cut" transform="translate(96 0) scale(-1 1)"/><use href="#cut" transform="translate(0 96) scale(1 -1)"/><use href="#cut" transform="translate(96 96) scale(-1)"/></g>
+</svg>

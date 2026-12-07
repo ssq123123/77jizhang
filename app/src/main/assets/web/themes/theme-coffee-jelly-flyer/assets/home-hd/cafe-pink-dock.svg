@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 114" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="dockMint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#80ecd2"/>
+      <stop offset="55%" stop-color="#a2f4e0"/>
+      <stop offset="100%" stop-color="#c2faec"/>
+    </linearGradient>
+    <linearGradient id="dockPink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff58aa"/>
+      <stop offset="100%" stop-color="#f22789"/>
+    </linearGradient>
+  </defs>
+  <!-- Top Mint-Turquoise Geometric Anime Bar -->
+  <polygon points="0,8 302,8 320,2 448,2 466,8 768,8 768,114 0,114" fill="url(#dockMint)"/>
+  <polyline points="0,8 302,8 320,2 448,2 466,8 768,8" fill="none" stroke="#ff4ca2" stroke-width="3"/>
+  <polyline points="0,10.5 302,10.5 320,4.5 448,4.5 466,10.5 768,10.5" fill="none" stroke="#1d151c" stroke-width="1.8"/>
+
+  <!-- Inner Crisp White Anime Frame Line -->
+  <polyline points="0,16 158,16 174,30 298,30 318,13 450,13 470,30 594,30 610,16 768,16"
+            fill="none" stroke="#ffffff" stroke-width="2.5" stroke-opacity="0.92"/>
+
+  <!-- Lower Stepped Hot-Pink Comic Base -->
+  <polygon points="
+    0,88 18,72 148,72 168,90
+    296,90 318,74 450,74 472,90
+    600,90 618,76 750,76 768,90
+    768,114 0,114"
+    fill="url(#dockPink)" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>

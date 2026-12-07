@@ -1,0 +1,1027 @@
+/* Grand Budapest Hotel & Mendl's Patisserie Home Architecture (768-grid proportional system).
+   Inner pages remain governed by concierge.css; this sheet refactors #home & #primary-navigation. */
+html[data-ledger-theme="theme-40"] {
+  --gb: min(calc(100vw / 768), calc(var(--native-page-max-width, 560px) / 768));
+  --gb-pink: #f8dce1;
+  --gb-rose-wall: #f3c4cc;
+  --gb-ink: #1e1017;
+  --gb-ink-soft: #593b47;
+  --gb-plum: #4c2556;
+  --gb-burgundy: #8f293b;
+  --gb-brass: #c59f5c;
+  --gb-cream: #fbf1dc;
+  --gb-mast: calc(182 * var(--gb));
+  --gb-scene-h: calc(var(--home-status-inset, 0px) + var(--gb-mast));
+  --budget-nav-height: max(3.2rem, calc(94 * var(--gb)));
+  --budget-nav-lift: 0px;
+  --budget-nav-clearance: calc(var(--budget-nav-height) + calc(24 * var(--gb)));
+}
+
+html[data-ledger-theme="theme-40"] .tab-window.home-window {
+  --hub-wash: var(--gb-pink);
+  background:
+    url('../assets/concierge-home/header-scene.webp') center top / min(100%, var(--native-page-max-width, 560px)) var(--gb-scene-h) no-repeat,
+    var(--gb-pink);
+}
+
+html[data-ledger-theme="theme-40"] #home.service-home {
+  --hub-edge: calc(18 * var(--gb));
+  --hub-gap: calc(14 * var(--gb));
+  color: var(--gb-ink);
+  background: var(--gb-pink);
+}
+
+/* ---------- Top Grand Budapest Facade + Search & Perforated Coupon Rail ---------- */
+html[data-ledger-theme="theme-40"] #home .hub-search-zone {
+  position: sticky;
+  top: calc(0px - var(--gb-mast));
+  z-index: 4;
+  isolation: isolate;
+  gap: calc(10 * var(--gb));
+  padding: var(--gb-mast) calc(22 * var(--gb)) calc(8 * var(--gb));
+  background:
+    url('../assets/concierge-home/header-scene.webp') center calc(0px - var(--home-status-inset, 0px)) / 100% var(--gb-scene-h) no-repeat,
+    var(--gb-pink);
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-search-capsule {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  gap: calc(8 * var(--gb));
+  min-height: max(42px, calc(74 * var(--gb)));
+  padding: 0 0 0 calc(24 * var(--gb));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-search-capsule::before {
+  content: "";
+  position: absolute;
+  inset: 0 calc(148 * var(--gb)) 0 0;
+  z-index: -1;
+  pointer-events: none;
+  border-style: solid;
+  border-width: calc(14 * var(--gb)) calc(18 * var(--gb));
+  border-image: url('../assets/concierge-home/search-ledger.svg') 18 22 fill / calc(14 * var(--gb)) calc(18 * var(--gb)) stretch;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-omni-icon {
+  width: calc(34 * var(--gb));
+  height: calc(34 * var(--gb));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--gb-ink);
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-omni-icon svg {
+  width: 100%;
+  height: 100%;
+  stroke-width: 2.5;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-omni-icon svg path:last-child {
+  display: none;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-40"] #home .hub-omni-copy b {
+  color: var(--gb-ink);
+  font-size: max(.66rem, calc(23.5 * var(--gb)));
+  font-weight: 700;
+  letter-spacing: -.02em;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-omni-cta {
+  align-self: stretch;
+  flex: 0 0 auto;
+  width: calc(150 * var(--gb));
+  height: auto;
+  min-height: max(42px, calc(74 * var(--gb)));
+  margin-left: calc(4 * var(--gb));
+  padding: 0 calc(10 * var(--gb));
+  border: 0;
+  border-radius: 0;
+  background: url('../assets/concierge-home/search-cta.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: #fff9f2;
+  font-size: max(.72rem, calc(26 * var(--gb)));
+  font-weight: 780;
+  letter-spacing: .02em;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-quick-rail {
+  display: flex;
+  align-items: center;
+  gap: calc(10 * var(--gb));
+  padding: 0 calc(4 * var(--gb));
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-rail-label {
+  margin-right: calc(2 * var(--gb));
+  color: var(--gb-ink);
+  font-size: max(.74rem, calc(26 * var(--gb)));
+  font-weight: 820;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-rail-chip {
+  flex: 1 0 auto;
+  min-height: max(30px, calc(52 * var(--gb)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-rail-face {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: max(28px, calc(50 * var(--gb)));
+  padding: 0 calc(20 * var(--gb));
+  border-style: solid;
+  border-width: calc(8 * var(--gb)) calc(16 * var(--gb));
+  border-image: url('../assets/concierge-home/coupon-ticket.svg') 12 26 fill / calc(8 * var(--gb)) calc(16 * var(--gb)) stretch;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--gb-ink);
+  font-size: max(.62rem, calc(21.5 * var(--gb)));
+  font-weight: 740;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-rail-face :is(svg, .hub-rail-dot) {
+  display: none;
+}
+
+/* ---------- Primary 4 Arched Concierge Niches ---------- */
+html[data-ledger-theme="theme-40"] #home .hub-primary {
+  position: relative;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: calc(10 * var(--gb));
+  padding: calc(4 * var(--gb)) calc(16 * var(--gb)) calc(14 * var(--gb));
+  background: var(--gb-pink);
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-primary::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: calc(13 * var(--gb));
+  background: linear-gradient(180deg, #bfd5ee 0%, #9ab6d8 100%);
+  border-top: max(1px, calc(2 * var(--gb))) solid #211118;
+  border-bottom: max(1px, calc(2 * var(--gb))) solid #211118;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-primary .hub-service {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr);
+  justify-items: center;
+  align-items: stretch;
+  aspect-ratio: 176 / 214;
+  min-height: 0;
+  gap: calc(2 * var(--gb));
+  padding: calc(44 * var(--gb)) calc(12 * var(--gb)) calc(18 * var(--gb));
+  border-radius: 0;
+  background: url('../assets/concierge-home/niche-arch.svg') center / 100% 100% no-repeat;
+  text-align: center;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-primary .hub-label {
+  justify-self: center;
+  color: var(--gb-ink);
+  font-size: max(.66rem, calc(23.5 * var(--gb)));
+  font-weight: 820;
+  line-height: 1.1;
+  text-align: center;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-service .hub-icon {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-service .hub-icon::before {
+  display: none;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-service .hub-icon img {
+  position: static;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  min-width: 0;
+  min-height: 0;
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-primary .hub-service .hub-icon img {
+  width: 90%;
+  height: 94%;
+  margin-inline: auto;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-badge {
+  top: calc(-4 * var(--gb));
+  right: calc(2 * var(--gb));
+  left: auto;
+  background: var(--gb-burgundy);
+  border-color: #fff6f0;
+  color: #fff;
+}
+
+/* ---------- Body & 10-Pigeonhole Grand Budapest Key Rack ---------- */
+html[data-ledger-theme="theme-40"] #home .hub-body {
+  min-height: 0;
+  padding: 0 var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: linear-gradient(180deg, #f3bfc5 0%, #f1bec8 100%);
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-services {
+  counter-reset: gbkey;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  height: calc(264 * var(--gb));
+  margin: 0 calc(0px - var(--hub-edge)) calc(8 * var(--gb));
+  padding: calc(8 * var(--gb)) calc(42 * var(--gb)) calc(10 * var(--gb));
+  border-radius: 0;
+  background: url('../assets/concierge-home/key-rack.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-services .hub-service {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr) calc(34 * var(--gb));
+  justify-items: center;
+  align-items: end;
+  min-height: 0;
+  height: 100%;
+  gap: 0;
+  padding: calc(22 * var(--gb)) calc(4 * var(--gb)) calc(3 * var(--gb));
+  border-radius: 0;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-services .hub-service::before {
+  counter-increment: gbkey;
+  content: counter(gbkey);
+  position: absolute;
+  top: calc(4 * var(--gb));
+  left: calc(5 * var(--gb));
+  color: #7c5661;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: max(.5rem, calc(15 * var(--gb)));
+  font-weight: 700;
+  line-height: 1;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-services .hub-label {
+  align-self: center;
+  color: var(--gb-ink);
+  font-size: max(.62rem, calc(21.5 * var(--gb)));
+  font-weight: 760;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+/* ---------- Classical Mahogany & Brass Hotel Concierge Desk (#hub-month-budget) ---------- */
+html[data-ledger-theme="theme-40"] #home .hub-cockpit {
+  position: relative;
+  margin: 0 0 calc(12 * var(--gb));
+  border-radius: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-cockpit::before {
+  display: none;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-cockpit-stage,
+html[data-ledger-theme="theme-40"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage {
+  position: relative;
+  overflow: visible;
+  margin-inline: calc(0px - var(--hub-edge));
+  padding: 0 calc(46 * var(--gb));
+  border: 0;
+  border-top: max(1.5px, calc(2.2 * var(--gb))) solid #211118;
+  border-bottom: max(1.5px, calc(2.4 * var(--gb))) solid #211118;
+  border-radius: 0;
+  background: linear-gradient(180deg, #f8d9df 0%, #f9dce2 68%, #c9a768 68.2%, #b99452 100%);
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-cockpit-stage.is-over {
+  background: linear-gradient(180deg, #fbe0e3 0%, #f8d0d6 68%, #c9a768 68.2%, #b99452 100%);
+}
+
+/* Fluted classical pilasters on left & right of concierge desk */
+html[data-ledger-theme="theme-40"] #home .hub-cockpit-stage::before,
+html[data-ledger-theme="theme-40"] #home .hub-cockpit-stage::after {
+  content: "";
+  position: absolute;
+  top: calc(2 * var(--gb));
+  bottom: 0;
+  width: calc(52 * var(--gb));
+  height: auto;
+  z-index: 2;
+  pointer-events: none;
+  background: url('../assets/concierge-home/desk-column.svg') center bottom / 100% 100% no-repeat;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-cockpit-stage::before {
+  left: 0;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-cockpit-stage::after {
+  right: 0;
+  transform: scaleX(-1);
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-stage-btn {
+  padding: 0;
+  border-radius: 0;
+  text-align: start;
+}
+
+/* Top Frieze: [● 节奏极稳] | [Brass Plaque: 11月钱袋中枢] | [总预算 ¥3,200 >] */
+html[data-ledger-theme="theme-40"] #home .hub-stage-eyebrow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: calc(6 * var(--gb));
+  min-height: calc(52 * var(--gb));
+  margin: 0 calc(-46 * var(--gb));
+  padding: calc(3 * var(--gb)) calc(52 * var(--gb));
+  background: linear-gradient(180deg, #f6ccd3 0%, #f9dde2 100%);
+  border-bottom: max(1.5px, calc(2.2 * var(--gb))) solid #211118;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-eyebrow-left {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-status-chip {
+  grid-row: 1;
+  grid-column: 1;
+  justify-self: start;
+  height: calc(34 * var(--gb));
+  padding: 0 calc(12 * var(--gb));
+  border: 1px solid #78be9f;
+  border-radius: 999px;
+  font-size: max(.56rem, calc(18.5 * var(--gb)));
+  font-weight: 760;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-status-chip.is-mint {
+  background: #bcead5;
+  border-color: #77bd9d;
+  color: #1c533c;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-status-chip i {
+  width: calc(10 * var(--gb));
+  height: calc(10 * var(--gb));
+  background: #2f966d;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-stage-title {
+  grid-row: 1;
+  grid-column: 2;
+  justify-self: center;
+  display: inline-grid;
+  place-items: center;
+  min-width: calc(246 * var(--gb));
+  height: calc(50 * var(--gb));
+  margin-block: calc(-5 * var(--gb));
+  padding: 0 calc(32 * var(--gb));
+  background: url('../assets/concierge-home/brass-plaque.svg') center / 100% 100% no-repeat;
+  color: #1f1108;
+  font-size: max(.7rem, calc(24 * var(--gb)));
+  font-weight: 840;
+  letter-spacing: .01em;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-stage-total {
+  grid-row: 1;
+  grid-column: 3;
+  justify-self: end;
+  gap: calc(2 * var(--gb));
+  color: var(--gb-ink);
+  font-size: max(.58rem, calc(19.5 * var(--gb)));
+  font-weight: 740;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-stage-total b {
+  color: var(--gb-ink);
+  font-weight: 800;
+}
+
+/* Center Reception Window: [本月剩余可花] | [M. Gustave & Zero] | [今日安心花·滚存] */
+html[data-ledger-theme="theme-40"] #home .hub-cp-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) calc(222 * var(--gb)) minmax(0, 1fr);
+  align-items: stretch;
+  gap: 0;
+  min-height: calc(128 * var(--gb));
+  margin: 0;
+  border-bottom: max(1.5px, calc(2.4 * var(--gb))) solid #211118;
+  background: #f9dce1;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-hero-main {
+  grid-column: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: calc(10 * var(--gb)) calc(6 * var(--gb));
+  text-align: center;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-hero-caption {
+  margin-bottom: calc(4 * var(--gb));
+  color: var(--gb-ink);
+  font-size: max(.62rem, calc(20 * var(--gb)));
+  font-weight: 720;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-hero-figure {
+  color: var(--gb-ink);
+  font-size: max(.98rem, calc(33 * var(--gb)));
+  font-weight: 840;
+  line-height: 1.08;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-hero-figure.is-long {
+  font-size: max(.84rem, calc(26 * var(--gb)));
+}
+
+html[data-ledger-theme="theme-40"] #home :is(.hub-hero-figure, .hub-safe-val) :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  margin: 0;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  letter-spacing: -.025em;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-hero-figure.is-danger {
+  color: var(--gb-burgundy);
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-clay-art {
+  grid-column: 2;
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: calc(128 * var(--gb));
+  margin: 0;
+  padding-top: calc(4 * var(--gb));
+  content: url('../assets/concierge-home/concierge-duo.webp');
+  background: url('../assets/concierge-home/concierge-backdrop.svg') center / 100% 100% no-repeat;
+  object-fit: contain;
+  object-position: center bottom;
+  border-inline: max(1.5px, calc(2.2 * var(--gb))) solid #261218;
+  filter: none;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-safe-plinth {
+  grid-column: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  padding: calc(10 * var(--gb)) calc(6 * var(--gb));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  text-align: center;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-safe-top {
+  justify-content: center;
+  gap: .1em;
+  margin-bottom: calc(4 * var(--gb));
+  color: var(--gb-ink);
+  font-size: max(.6rem, calc(19.5 * var(--gb)));
+  font-weight: 720;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-safe-top em {
+  color: inherit;
+  font: inherit;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-safe-top em::before {
+  content: "·";
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-safe-val {
+  color: var(--gb-ink);
+  font-size: max(.98rem, calc(32 * var(--gb)));
+  font-weight: 840;
+  line-height: 1.08;
+  white-space: nowrap;
+}
+
+/* Lower Brushed Brass Desk Apron + Mahogany Slider Track */
+html[data-ledger-theme="theme-40"] #home .hub-ruler-block {
+  position: relative;
+  margin: 0 calc(-46 * var(--gb));
+  padding: calc(12 * var(--gb)) calc(58 * var(--gb)) calc(10 * var(--gb));
+  background:
+    linear-gradient(90deg, #b8914f 0%, #dfc284 22%, #caa663 50%, #dfc284 78%, #b58d4b 100%);
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-ruler-wrap {
+  --gb-cap: max(58px, calc(126 * var(--gb)));
+  position: relative;
+  isolation: isolate;
+  height: calc(26 * var(--gb));
+  margin: calc(4 * var(--gb)) var(--gb-cap) calc(11 * var(--gb)) calc(6 * var(--gb));
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-ruler-wrap::before {
+  content: "";
+  position: absolute;
+  inset: calc(-5 * var(--gb)) calc(0px - var(--gb-cap)) calc(-5 * var(--gb)) calc(-6 * var(--gb));
+  z-index: -1;
+  border: max(1px, calc(1.8 * var(--gb))) solid #26150b;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #c69f5c 0%, #dfc384 100%);
+  box-shadow: inset 0 1px 0 #f6e2b3;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-ruler-track {
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+  border: max(1px, calc(1.6 * var(--gb))) solid #241115;
+  border-radius: 999px;
+  background:
+    repeating-linear-gradient(90deg, transparent 0 calc(11 * var(--gb)), rgba(28, 6, 12, .45) calc(11 * var(--gb)) calc(12.5 * var(--gb))),
+    linear-gradient(180deg, #982b3c 0%, #731d2b 100%);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, .4);
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-ruler-ticks {
+  display: none;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-ruler-burn,
+html[data-ledger-theme="theme-40"] #home .hub-ruler-reserved {
+  opacity: 0;
+}
+
+/* Pin: dot tracks progress% on the dark slider; tag stays neatly inside right brass cap */
+html[data-ledger-theme="theme-40"] #home .hub-ruler-pin {
+  position: absolute;
+  top: 0;
+  right: calc(0px - var(--gb-cap));
+  bottom: 0;
+  display: block;
+  transform: none;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-pin-dot {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: calc(13 * var(--gb));
+  height: calc(30 * var(--gb));
+  transform: translate(-50%, -50%);
+  border: max(1px, calc(1.8 * var(--gb))) solid #21100b;
+  border-radius: calc(4 * var(--gb));
+  background: linear-gradient(180deg, #f3d89c 0%, #c69c54 60%, #9b7433 100%);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .35);
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-pin-tag {
+  position: absolute;
+  right: calc(12 * var(--gb));
+  top: 50%;
+  margin: 0;
+  padding: 0;
+  transform: translateY(-50%);
+  background: transparent;
+  color: #1d1008;
+  font-size: max(.62rem, calc(20 * var(--gb)));
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-story-row {
+  justify-content: center;
+  gap: .1rem calc(8 * var(--gb));
+  color: #1f1108;
+  font-size: max(.6rem, calc(20 * var(--gb)));
+  font-weight: 720;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-story-row :is(b, small, .hub-story-sep) {
+  color: inherit;
+  font-size: inherit;
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-env-strip {
+  margin-inline: calc(8 * var(--gb));
+  padding-bottom: calc(8 * var(--gb));
+  border-top-color: rgba(45, 25, 12, .22);
+}
+
+/* Unconfigured state inside the same classical concierge desk */
+html[data-ledger-theme="theme-40"] #home .hub-stage-btn.is-unconfigured {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: calc(14 * var(--gb));
+  min-height: calc(168 * var(--gb));
+  padding: calc(18 * var(--gb)) calc(12 * var(--gb));
+  background: #f9dce1;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-unconf-art {
+  box-sizing: border-box;
+  width: calc(136 * var(--gb));
+  height: calc(96 * var(--gb));
+  padding-top: calc(4 * var(--gb));
+  content: url('../assets/concierge-home/concierge-duo.webp');
+  background: url('../assets/concierge-home/concierge-backdrop.svg') center / 100% 100% no-repeat;
+  object-fit: contain;
+  object-position: center bottom;
+  border: max(1px, calc(1.8 * var(--gb))) solid #261218;
+  border-radius: calc(4 * var(--gb));
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-unconf-title {
+  color: var(--gb-ink);
+  font-size: max(.78rem, calc(24 * var(--gb)));
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-unconf-sub {
+  color: var(--gb-ink-soft);
+}
+
+html[data-ledger-theme="theme-40"] #home .is-unconfigured .hub-micro-pill {
+  background: var(--gb-plum);
+  border-color: var(--gb-brass);
+  color: #fff8ee;
+}
+
+/* ---------- Notched Pink Hotel Concierge Invoice Slip (#hub-tasks-dock) ---------- */
+html[data-ledger-theme="theme-40"] #home .hub-cockpit-seam {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-cockpit-dock {
+  margin-top: calc(10 * var(--gb));
+  padding: calc(12 * var(--gb)) calc(42 * var(--gb)) calc(12 * var(--gb)) calc(34 * var(--gb));
+  border-style: solid;
+  border-width: calc(14 * var(--gb)) calc(26 * var(--gb)) calc(14 * var(--gb)) calc(18 * var(--gb));
+  border-image: url('../assets/concierge-home/invoice-slip.svg') 18 34 18 24 fill / calc(14 * var(--gb)) calc(26 * var(--gb)) calc(14 * var(--gb)) calc(18 * var(--gb)) stretch;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-dock-head {
+  position: relative;
+  justify-content: center;
+  min-height: calc(36 * var(--gb));
+  padding-bottom: calc(6 * var(--gb));
+  border-bottom: 3px double #382028;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-dock-head-left {
+  justify-content: center;
+  gap: calc(6 * var(--gb));
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-dock-title {
+  color: var(--gb-ink);
+  font-size: max(.76rem, calc(25 * var(--gb)));
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-dock-count {
+  display: none;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-dock-summary {
+  color: #4f2536;
+  font-size: max(.74rem, calc(24 * var(--gb)));
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-dock-summary::before {
+  content: "· ";
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-dock-enter {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-56%);
+  height: auto;
+  padding: calc(2 * var(--gb)) calc(8 * var(--gb));
+  background: transparent;
+  color: var(--gb-plum);
+  font-size: max(.6rem, calc(18 * var(--gb)));
+  font-weight: 740;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-dock-row {
+  min-height: calc(54 * var(--gb));
+  padding: calc(6 * var(--gb)) 0 calc(2 * var(--gb));
+  gap: calc(10 * var(--gb));
+  border-top-color: rgba(56, 32, 40, .18);
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-dock-cal {
+  width: calc(62 * var(--gb));
+  height: auto;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  align-items: center;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-dock-cal-top {
+  height: auto;
+  background: transparent;
+  color: var(--gb-ink);
+  font-size: max(.62rem, calc(20 * var(--gb)));
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-dock-cal-day {
+  color: var(--gb-ink);
+  font-size: max(.74rem, calc(24 * var(--gb)));
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-dock-line1 strong {
+  color: var(--gb-ink);
+  font-size: max(.76rem, calc(25 * var(--gb)));
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-dock-line2 {
+  color: #6a4c56;
+  font-size: max(.6rem, calc(18 * var(--gb)));
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-task-amt.is-out {
+  color: var(--gb-burgundy);
+  font-size: max(.78rem, calc(25 * var(--gb)));
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-dock-right .hub-micro-pill {
+  height: auto;
+  padding: calc(3 * var(--gb)) calc(8 * var(--gb));
+  border: 1px solid #caa98e;
+  border-radius: calc(6 * var(--gb));
+  background: #fff8ef;
+  color: var(--gb-ink);
+  font-size: max(.66rem, calc(21 * var(--gb)));
+  font-weight: 780;
+}
+
+/* ---------- Active Hub (#hub-channel) Styled as Mendl's Concierge Ledger ---------- */
+html[data-ledger-theme="theme-40"] #home.service-home .hub-channel {
+  margin: 0 0 calc(8 * var(--gb));
+  padding: calc(14 * var(--gb)) calc(26 * var(--gb)) calc(18 * var(--gb));
+  border-style: solid;
+  border-width: calc(16 * var(--gb));
+  border-image: url('../assets/concierge-home/channel-card.svg') 24 24 fill / calc(16 * var(--gb)) stretch;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-40"] #home.service-home .hub-channel[data-hub-objects] {
+  min-height: 0;
+}
+
+html[data-ledger-theme="theme-40"] #home.service-home .hub-sticky-head {
+  position: relative;
+  top: 0;
+  margin: 0 0 calc(10 * var(--gb));
+  padding: 0 0 calc(8 * var(--gb));
+  border-bottom: 1px solid #dcc4b4;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-40"] #home.service-home .hub-crown-title {
+  color: var(--gb-ink);
+  font-size: max(.84rem, calc(26 * var(--gb)));
+}
+
+html[data-ledger-theme="theme-40"] #home.service-home .hub-live-pill {
+  background: #efe0eb;
+  color: var(--gb-plum);
+}
+
+html[data-ledger-theme="theme-40"] #home.service-home .hub-live-dot {
+  background: var(--gb-plum);
+}
+
+html[data-ledger-theme="theme-40"] #home.service-home .hub-crown-chip-face {
+  background: #fff8ee;
+  border-color: #c59f5c;
+  color: var(--gb-plum);
+}
+
+html[data-ledger-theme="theme-40"] #home.service-home .hub-crown-link {
+  color: var(--gb-plum);
+}
+
+html[data-ledger-theme="theme-40"] #home.service-home .hub-seg-bar {
+  background: #f1dfcf;
+  border: 1px solid #d5b99e;
+  border-radius: calc(8 * var(--gb));
+}
+
+html[data-ledger-theme="theme-40"] #home.service-home .hub-seg-btn {
+  border-radius: calc(6 * var(--gb));
+  color: #543744;
+  font-weight: 700;
+}
+
+html[data-ledger-theme="theme-40"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  background: var(--gb-plum);
+  color: #fff8ef;
+  box-shadow: inset 0 0 0 1px #9e78ab;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-spotlight,
+html[data-ledger-theme="theme-40"] #home .hub-ed-sheet,
+html[data-ledger-theme="theme-40"] #home .hub-empty-stage,
+html[data-ledger-theme="theme-40"] #home .hub-stage-hero,
+html[data-ledger-theme="theme-40"] #home .hub-gauge-card {
+  border: 1px solid #d6b69d;
+  border-radius: calc(10 * var(--gb));
+  background: linear-gradient(135deg, #fffcf6 0%, #faeee2 100%);
+  box-shadow: inset 0 0 0 1px #fffdf9;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-spot-clay,
+html[data-ledger-theme="theme-40"] #home .hub-empty-clay {
+  content: url('../assets/concierge-home/prop-wishes.webp');
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-spot-cta-face {
+  background: linear-gradient(135deg, #5d3269 0%, #462050 100%);
+  border: 1px solid #b89252;
+  color: #fff9ef;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-40"] #home .hub-spot-fill {
+  background: linear-gradient(90deg, #b53b4e, #4c2556);
+}
+
+/* ---------- Lobby Boy Plum-Purple & Gold Bottom Navigation ---------- */
+html[data-ledger-theme="theme-40"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: stretch;
+  inset-inline: 0;
+  bottom: 0;
+  margin-inline: auto;
+  transform: none;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: none;
+  height: var(--budget-nav-height);
+  padding: calc(8 * var(--gb)) 0 0;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: url('../assets/concierge-home/nav-dock.svg') center top / 100% 100% no-repeat;
+  box-shadow: 0 -2px 10px rgba(32, 12, 38, .28);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-40"] #primary-navigation .nav-item {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #f6e7d4;
+}
+
+html[data-ledger-theme="theme-40"] #primary-navigation .nav-item[aria-current="page"] {
+  color: #fffaf0;
+}
+
+html[data-ledger-theme="theme-40"] #primary-navigation .nav-item .nav-face,
+html[data-ledger-theme="theme-40"] #primary-navigation #manual-add .nav-face {
+  position: absolute;
+  inset: auto 0 calc(5 * var(--gb));
+  left: 0;
+  top: auto;
+  transform: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(2 * var(--gb));
+  width: 100%;
+  height: auto;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-40"] #primary-navigation .nav-item .nav-face::before,
+html[data-ledger-theme="theme-40"] #primary-navigation .nav-item::before {
+  display: none;
+}
+
+html[data-ledger-theme="theme-40"] #primary-navigation .nav-face > svg {
+  display: block;
+  width: calc(64 * var(--gb));
+  height: calc(50 * var(--gb));
+  fill: none;
+  stroke: none;
+  filter: drop-shadow(0 0 1px rgba(246, 218, 162, .45));
+}
+
+html[data-ledger-theme="theme-40"] #primary-navigation [data-tab="settings"] .nav-face > svg {
+  width: calc(74 * var(--gb));
+  height: calc(48 * var(--gb));
+  filter: drop-shadow(0 0 1.2px rgba(246, 218, 162, .6));
+}
+
+html[data-ledger-theme="theme-40"] #primary-navigation #manual-add .nav-face > svg {
+  width: calc(78 * var(--gb));
+  height: calc(78 * var(--gb));
+  margin-bottom: calc(2 * var(--gb));
+  filter: drop-shadow(0 calc(2 * var(--gb)) calc(4 * var(--gb)) rgba(24, 8, 28, .42));
+}
+
+html[data-ledger-theme="theme-40"] #primary-navigation .nav-face > span {
+  display: block;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: inherit;
+  font-size: max(.68rem, calc(21 * var(--gb)));
+  font-weight: 740;
+  line-height: 1.15;
+  text-shadow: 0 1px 2px rgba(22, 8, 28, .65);
+}
+
+@media (max-width: 355px) {
+  html[data-ledger-theme="theme-40"] #home .hub-primary .hub-label {
+    font-size: .58rem;
+    letter-spacing: -.03em;
+  }
+  html[data-ledger-theme="theme-40"] #home .hub-rail-face {
+    padding-inline: calc(12 * var(--gb));
+    letter-spacing: -.03em;
+  }
+  html[data-ledger-theme="theme-40"] #home .hub-services .hub-label {
+    letter-spacing: -.035em;
+  }
+  html[data-ledger-theme="theme-40"] #home .hub-cp-hero {
+    grid-template-columns: minmax(0, 1fr) calc(188 * var(--gb)) minmax(0, 1fr);
+  }
+}

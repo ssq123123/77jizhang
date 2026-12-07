@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 248" preserveAspectRatio="none">
+  <defs>
+    <g id="sparkle4" fill="#e6be78" opacity="0.72">
+      <path d="M0 -7 L1.8 -1.8 L7 0 L1.8 1.8 L0 7 L-1.8 1.8 L-7 0 L-1.8 -1.8 Z"/>
+    </g>
+  </defs>
+  <!-- Delicate Rose-Gold Magic Circle Arcs on Left & Right -->
+  <g fill="none" stroke="#eabec8" stroke-width="1.2" opacity="0.78">
+    <path d="M28 6 Q-14 124 28 242"/>
+    <path d="M40 16 Q2 124 40 232" stroke-dasharray="4 4"/>
+    <path d="M672 6 Q714 124 672 242"/>
+    <path d="M660 16 Q698 124 660 232" stroke-dasharray="4 4"/>
+  </g>
+  <use href="#sparkle4" x="12" y="124"/>
+  <use href="#sparkle4" x="688" y="124"/>
+  <use href="#sparkle4" x="166" y="118" transform="scale(0.75)"/>
+  <use href="#sparkle4" x="424" y="118" transform="scale(0.75)"/>
+  <use href="#sparkle4" x="698" y="118" transform="scale(0.75)"/>
+</svg>

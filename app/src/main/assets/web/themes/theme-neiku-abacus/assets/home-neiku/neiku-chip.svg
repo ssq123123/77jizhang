@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 42" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="chipRim" x1="0" y1="0" x2="0" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7DF98"/>
+      <stop offset="50%" stop-color="#C5933B"/>
+      <stop offset="100%" stop-color="#8B601D"/>
+    </linearGradient>
+    <linearGradient id="chipBg" x1="0" y1="0" x2="0" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#261C14"/>
+      <stop offset="55%" stop-color="#17110C"/>
+      <stop offset="100%" stop-color="#1F1610"/>
+    </linearGradient>
+  </defs>
+  <polygon points="10,1.5 210,1.5 218.5,10 218.5,32 210,40.5 10,40.5 1.5,32 1.5,10"
+           fill="url(#chipBg)" stroke="url(#chipRim)" stroke-width="1.8"/>
+  <polygon points="12.5,4.5 207.5,4.5 215,12 215,30 207.5,37.5 12.5,37.5 5,30 5,12"
+           fill="none" stroke="#9F742C" stroke-width="0.8" opacity="0.6"/>
+  <circle cx="9.5" cy="21" r="1.6" fill="#E8BE68"/>
+  <circle cx="210.5" cy="21" r="1.6" fill="#E8BE68"/>
+</svg>

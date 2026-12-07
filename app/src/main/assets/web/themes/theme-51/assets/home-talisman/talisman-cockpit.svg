@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 284" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="brassRail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2d590"/>
+      <stop offset="45%" stop-color="#c99c4e"/>
+      <stop offset="100%" stop-color="#876124"/>
+    </linearGradient>
+    <linearGradient id="brassHoriz" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9e7430"/>
+      <stop offset="22%" stop-color="#e3be72"/>
+      <stop offset="50%" stop-color="#f5da99"/>
+      <stop offset="78%" stop-color="#e3be72"/>
+      <stop offset="100%" stop-color="#9e7430"/>
+    </linearGradient>
+    <linearGradient id="jadeChannel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f3b35"/>
+      <stop offset="50%" stop-color="#134740"/>
+      <stop offset="100%" stop-color="#0c302b"/>
+    </linearGradient>
+    <linearGradient id="parchmentFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdf7ea"/>
+      <stop offset="58%" stop-color="#fbf2de"/>
+      <stop offset="100%" stop-color="#f4e7cb"/>
+    </linearGradient>
+    <filter id="runeGlow" x="-40%" y="-20%" width="180%" height="140%">
+      <feGaussianBlur stdDeviation="1.8" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer dark jade-brass backing -->
+  <rect x="8" y="8" width="688" height="268" rx="18" fill="url(#jadeChannel)" stroke="#101f1c" stroke-width="3"/>
+  <rect x="11" y="11" width="682" height="262" rx="15" fill="none" stroke="url(#brassHoriz)" stroke-width="3.2"/>
+
+  <!-- Left & Right vertical jade rune channels (x=13..38 and x=666..691) -->
+  <rect x="13" y="36" width="24" height="212" fill="url(#jadeChannel)" stroke="#8e692c" stroke-width="1.4"/>
+  <rect x="667" y="36" width="24" height="212" fill="url(#jadeChannel)" stroke="#8e692c" stroke-width="1.4"/>
+
+  <!-- Glowing cyan-emerald talisman runes in Left & Right side channels -->
+  <g fill="none" stroke="#4bf59b" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" filter="url(#runeGlow)">
+    <!-- Left runes -->
+    <path d="M20,56 L30,56 L22,67 L30,67 M25,52 L25,71"/>
+    <path d="M20,86 C23,82 28,82 30,86 C30,91 21,91 21,96 L30,96"/>
+    <path d="M25,112 L20,122 L30,122 Z M25,122 L25,130"/>
+    <path d="M20,146 L30,146 M22,152 L28,152 M25,146 L25,163 M20,160 L30,160"/>
+    <path d="M21,178 L29,184 L21,190 L29,196"/>
+    <path d="M25,211 C20,211 20,221 25,221 C30,221 30,211 25,211 Z M25,221 L25,229"/>
+    <!-- Right runes -->
+    <path d="M674,56 L684,56 M679,53 L679,70 M674,64 L684,64"/>
+    <path d="M674,85 L684,85 L675,97 L684,97"/>
+    <path d="M679,112 L684,120 L679,128 L674,120 Z"/>
+    <path d="M674,146 C679,143 684,147 679,153 C674,158 679,163 684,160"/>
+    <path d="M674,178 L684,178 M676,184 L682,193 M682,184 L676,193"/>
+    <path d="M674,212 L684,212 L684,225 L674,225 Z M679,209 L679,228"/>
+  </g>
+
+  <!-- Warm Cream Parchment Center Stage -->
+  <rect x="37" y="15" width="630" height="254" rx="14" fill="url(#parchmentFill)" stroke="url(#brassRail)" stroke-width="3"/>
+  <rect x="42" y="20" width="620" height="244" rx="10" fill="none" stroke="#d5c097" stroke-width="1.2"/>
+
+  <!-- 4 Ornate Antique-Brass Ruyi Cloud Corners -->
+  <!-- Top-Left Cloud Bracket -->
+  <g stroke="#14221e" stroke-width="2" stroke-linejoin="round">
+    <path d="M4,42 C4,16 16,4 44,4 L68,4 C68,12 60,17 51,17 L39,17 C27,17 20,24 20,36 L20,48 C12,48 4,46 4,42 Z" fill="url(#brassRail)"/>
+    <circle cx="23" cy="23" r="6.5" fill="#f5dba0"/>
+    <path d="M21,23 A3,3 0 1,1 26,25" fill="none" stroke="#7d581e" stroke-width="1.6"/>
+  </g>
+  <!-- Top-Right Cloud Bracket -->
+  <g transform="translate(704,0) scale(-1,1)" stroke="#14221e" stroke-width="2" stroke-linejoin="round">
+    <path d="M4,42 C4,16 16,4 44,4 L68,4 C68,12 60,17 51,17 L39,17 C27,17 20,24 20,36 L20,48 C12,48 4,46 4,42 Z" fill="url(#brassRail)"/>
+    <circle cx="23" cy="23" r="6.5" fill="#f5dba0"/>
+    <path d="M21,23 A3,3 0 1,1 26,25" fill="none" stroke="#7d581e" stroke-width="1.6"/>
+  </g>
+  <!-- Bottom-Left Cloud Bracket -->
+  <g transform="translate(0,284) scale(1,-1)" stroke="#14221e" stroke-width="2" stroke-linejoin="round">
+    <path d="M4,42 C4,16 16,4 44,4 L68,4 C68,12 60,17 51,17 L39,17 C27,17 20,24 20,36 L20,48 C12,48 4,46 4,42 Z" fill="url(#brassRail)"/>
+    <circle cx="23" cy="23" r="6.5" fill="#f5dba0"/>
+    <path d="M21,23 A3,3 0 1,1 26,25" fill="none" stroke="#7d581e" stroke-width="1.6"/>
+  </g>
+  <!-- Bottom-Right Cloud Bracket -->
+  <g transform="translate(704,284) scale(-1,-1)" stroke="#14221e" stroke-width="2" stroke-linejoin="round">
+    <path d="M4,42 C4,16 16,4 44,4 L68,4 C68,12 60,17 51,17 L39,17 C27,17 20,24 20,36 L20,48 C12,48 4,46 4,42 Z" fill="url(#brassRail)"/>
+    <circle cx="23" cy="23" r="6.5" fill="#f5dba0"/>
+    <path d="M21,23 A3,3 0 1,1 26,25" fill="none" stroke="#7d581e" stroke-width="1.6"/>
+  </g>
+</svg>

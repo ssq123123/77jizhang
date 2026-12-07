@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 136" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="dockOuter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff93d5"/>
+      <stop offset="24%" stop-color="#ff45ab"/>
+      <stop offset="78%" stop-color="#df1882"/>
+      <stop offset="100%" stop-color="#a80b5c"/>
+    </linearGradient>
+    <linearGradient id="cushionPink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffb8e4"/>
+      <stop offset="35%" stop-color="#ff79c6"/>
+      <stop offset="100%" stop-color="#ef3b9e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Plump hot-pink inflatable dock mattress flush to bottom edge -->
+  <path d="M48,6 H720 A44,44 0 0,1 764,50 V136 H4 V50 A44,44 0 0,1 48,6 Z" fill="url(#dockOuter)" stroke="#a30a59" stroke-width="2"/>
+  <!-- Outer pleated ribs -->
+  <g stroke="#ba0e67" stroke-width="2.2" opacity="0.45" stroke-linecap="round">
+    <line x1="82" y1="7" x2="82" y2="20"/><line x1="226" y1="7" x2="226" y2="20"/>
+    <line x1="384" y1="7" x2="384" y2="20"/><line x1="542" y1="7" x2="542" y2="20"/>
+    <line x1="686" y1="7" x2="686" y2="20"/>
+    <line x1="82" y1="122" x2="82" y2="135"/><line x1="226" y1="122" x2="226" y2="135"/>
+    <line x1="384" y1="122" x2="384" y2="135"/><line x1="542" y1="122" x2="542" y2="135"/>
+    <line x1="686" y1="122" x2="686" y2="135"/>
+  </g>
+  <path d="M52,12 H716" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.58"/>
+
+  <!-- 5 Recessed inflatable cushion cells matching 1fr 1fr 1.24fr 1fr 1fr -->
+  <rect x="18"  y="18" width="134" height="104" rx="30" fill="url(#cushionPink)" stroke="#ffcce9" stroke-width="1.6"/>
+  <rect x="160" y="18" width="134" height="104" rx="30" fill="url(#cushionPink)" stroke="#ffcce9" stroke-width="1.6"/>
+  <rect x="302" y="18" width="164" height="104" rx="32" fill="url(#cushionPink)" stroke="#ffcce9" stroke-width="1.6"/>
+  <rect x="474" y="18" width="134" height="104" rx="30" fill="url(#cushionPink)" stroke="#ffcce9" stroke-width="1.6"/>
+  <rect x="616" y="18" width="134" height="104" rx="30" fill="url(#cushionPink)" stroke="#ffcce9" stroke-width="1.6"/>
+</svg>

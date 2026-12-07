@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 48" fill="none" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="tabActive" x1="0" y1="0" x2="0" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f5e7ca"/>
+      <stop offset="100%" stop-color="#e7d4af"/>
+    </linearGradient>
+  </defs>
+  <path d="M13 2.5H127C130.6 2.5 133.7 4.9 134.7 8.4L139 48H1L5.3 8.4C6.3 4.9 9.4 2.5 13 2.5Z" fill="url(#tabActive)" stroke="#b69460" stroke-width="2.2"/>
+  <path d="M13.5 5H126.5" stroke="#fff9ec" stroke-width="1.8" stroke-opacity="0.9" stroke-linecap="round"/>
+  <rect x="2" y="45.5" width="136" height="2.5" fill="#e7d4af"/>
+</svg>

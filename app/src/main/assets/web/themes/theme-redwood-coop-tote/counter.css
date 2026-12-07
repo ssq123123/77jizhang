@@ -1,0 +1,996 @@
+/* Theme 01 ("红杉街区与帆布拼单袋" · theme-redwood-coop-tote) — Ultra-HD (@3x Retina) Home & Bottom Navigation.
+   All stylesheet asset references resolve inside the pack's local assets/ directory. */
+
+html[data-ledger-theme="theme-redwood-coop-tote"] {
+  --ru: min(0.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --coop-canvas-cream: #f4eee0;
+  --coop-canvas-light: #faf6ea;
+  --coop-forest: #1b462c;
+  --coop-forest-deep: #12321e;
+  --coop-espresso: #211d16;
+  --coop-header-art: url("assets/home-coop/coop-header.webp");
+  --coop-nav-h: max(51px, calc(102 * var(--ru)));
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] .native-app {
+  --budget-nav-height: var(--coop-nav-h);
+  --budget-nav-lift: 0px;
+  --budget-nav-clearance: calc(var(--coop-nav-h) + 1.5rem);
+}
+
+/* ---------- 1. Sunlit Redwood Co-op Scenic Storefront Header ---------- */
+html[data-ledger-theme="theme-redwood-coop-tote"] .tab-window.home-window {
+  --hub-wash: var(--coop-canvas-cream);
+  --home-status-tint: rgba(25, 48, 32, 0.34);
+  background:
+    var(--home-status-scrim),
+    var(--coop-header-art) center top / min(100%, var(--native-page-max-width, 560px)) auto no-repeat,
+    var(--coop-canvas-cream);
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home.service-home {
+  --hub-edge: calc(14 * var(--ru));
+  --hub-gap: calc(9 * var(--ru));
+  background: var(--coop-canvas-cream) url("assets/budget-paper.webp") center / 5.5rem repeat;
+  color: var(--coop-espresso);
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .coop-scenic-header {
+  display: block;
+  block-size: max(0px, calc(280 * var(--ru) - var(--home-status-inset, 0px)));
+  background: var(--coop-header-art) center 56% / 100% auto no-repeat;
+  box-shadow: 0 calc(2 * var(--ru)) calc(6 * var(--ru)) rgba(42, 22, 10, 0.22);
+  pointer-events: none;
+}
+
+/* ---------- 2. Stitched Cream Search Capsule & Kraft Eyelet Quick-Search Tags ---------- */
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-search-zone {
+  padding: calc(9 * var(--ru)) var(--hub-edge) calc(7 * var(--ru));
+  gap: calc(7 * var(--ru));
+  background: var(--coop-canvas-cream) url("assets/budget-paper.webp") center / 5.5rem repeat;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-search-capsule {
+  position: relative;
+  min-height: max(34px, calc(64 * var(--ru)));
+  padding: calc(6 * var(--ru)) calc(8 * var(--ru)) calc(6 * var(--ru)) calc(16 * var(--ru));
+  gap: calc(10 * var(--ru));
+  border: calc(1.8 * var(--ru)) solid #958a72;
+  border-radius: calc(14 * var(--ru));
+  background: linear-gradient(180deg, #fbf7ec 0%, #f0e8d6 100%);
+  box-shadow:
+    inset 0 1px 0 #ffffff,
+    0 calc(3 * var(--ru)) calc(7 * var(--ru)) rgba(58, 42, 22, 0.14);
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-search-capsule::before {
+  content: "";
+  position: absolute;
+  inset: calc(4.5 * var(--ru));
+  border: calc(1.4 * var(--ru)) dashed #756c57;
+  border-radius: calc(10 * var(--ru));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-omni-icon {
+  width: max(18px, calc(34 * var(--ru)));
+  height: max(18px, calc(34 * var(--ru)));
+  border-radius: 0;
+  background: transparent;
+  color: var(--coop-forest);
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-omni-icon svg {
+  width: 100%;
+  height: 100%;
+  stroke-width: 2.6;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-omni-copy {
+  color: #1f251e;
+  font-size: max(11px, calc(22.5 * var(--ru)));
+  font-weight: 780;
+  letter-spacing: -0.01em;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-omni-cta {
+  position: relative;
+  z-index: 1;
+  min-width: max(54px, calc(118 * var(--ru)));
+  height: max(25px, calc(48 * var(--ru)));
+  padding: 0 calc(15 * var(--ru));
+  border: calc(1.6 * var(--ru)) solid #102a19;
+  border-radius: calc(10 * var(--ru));
+  outline: calc(1.3 * var(--ru)) dashed rgba(246, 239, 222, 0.8);
+  outline-offset: calc(-4 * var(--ru));
+  background: linear-gradient(180deg, #285b3b 0%, #1a4128 100%);
+  box-shadow: 0 calc(2 * var(--ru)) calc(4 * var(--ru)) rgba(18, 42, 26, 0.28);
+  color: #fbf6e9;
+  font-size: max(11.5px, calc(23 * var(--ru)));
+  font-weight: 840;
+  letter-spacing: 0.03em;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-quick-rail {
+  justify-content: flex-start;
+  gap: calc(5 * var(--ru));
+  padding: 0 calc(2 * var(--ru));
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-rail-label {
+  margin: 0 calc(2 * var(--ru)) 0 calc(4 * var(--ru));
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+  color: #173722;
+  font-size: max(12px, calc(24 * var(--ru)));
+  font-weight: 880;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-rail-face svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-rail-chip {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: max(20px, calc(38 * var(--ru)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-rail-face {
+  box-sizing: border-box;
+  width: 100%;
+  justify-content: center;
+  height: max(20px, calc(38 * var(--ru)));
+  padding: 0 calc(12 * var(--ru)) 0 calc(38 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-coop/kraft-tag.svg") left center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: #241b11;
+  font-size: max(9.5px, calc(18.5 * var(--ru)));
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-rail-chip:last-child .hub-rail-face {
+  padding-inline: calc(46 * var(--ru)) calc(12 * var(--ru));
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-rail-face > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ---------- 3. Dark-Green Webbing Strap & 4 Stitched Canvas Tote Pockets ---------- */
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-primary {
+  position: relative;
+  padding: calc(4 * var(--ru)) var(--hub-edge) calc(7 * var(--ru));
+  column-gap: calc(9 * var(--ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-primary::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(10 * var(--ru));
+  height: calc(38 * var(--ru));
+  background: url("assets/home-coop/green-strap.svg") center / 100% 100% no-repeat;
+  box-shadow: 0 calc(3 * var(--ru)) calc(6 * var(--ru)) rgba(16, 36, 22, 0.28);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-service {
+  min-height: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-service .hub-icon {
+  position: relative;
+  min-block-size: 0;
+  min-inline-size: 0;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-service .hub-icon > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-primary .hub-service {
+  position: relative;
+  z-index: 1;
+  justify-content: flex-start;
+  gap: calc(2 * var(--ru));
+  padding: calc(17 * var(--ru)) calc(10 * var(--ru)) calc(14 * var(--ru));
+  border-radius: calc(12 * var(--ru));
+  background: transparent url("assets/home-coop/primary-pocket.svg") center / 100% 100% no-repeat;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-primary .hub-service[data-service="reimburse"]::after {
+  content: "";
+  position: absolute;
+  top: calc(-13 * var(--ru));
+  left: 53%;
+  transform: translateX(-50%);
+  width: max(18px, calc(35 * var(--ru)));
+  height: max(25px, calc(50 * var(--ru)));
+  background: url("assets/home-coop/clothespin.svg") center / contain no-repeat;
+  z-index: 2;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-primary .hub-icon {
+  width: 86%;
+  height: auto;
+  aspect-ratio: 1 / 0.81;
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-primary .hub-label {
+  min-inline-size: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #153a24;
+  font-size: max(12.5px, calc(26.5 * var(--ru)));
+  font-weight: 880;
+  line-height: 1.14;
+  letter-spacing: 0.01em;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-badge:not([hidden]) {
+  z-index: 3;
+  inset: calc(-4 * var(--ru)) calc(-4 * var(--ru)) auto auto;
+  min-width: max(16px, calc(30 * var(--ru)));
+  height: max(16px, calc(30 * var(--ru)));
+  padding: 0 calc(6 * var(--ru));
+  background: linear-gradient(180deg, #c93b27, #972515);
+  border: 1.5px solid #fff8ea;
+  color: #ffffff;
+  box-shadow: 0 2px 4px rgba(42, 16, 8, 0.38);
+}
+
+/* ---------- 4. 5x2 Kraft Cardboard Service Board with Brass Rivets & Dashed Dividers ---------- */
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-body {
+  min-height: 0;
+  padding: calc(2 * var(--ru)) var(--hub-edge) var(--budget-nav-clearance);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-services {
+  position: relative;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  column-gap: 0;
+  row-gap: 0;
+  margin: 0 0 calc(8 * var(--ru));
+  padding: calc(15 * var(--ru)) calc(22 * var(--ru)) calc(15 * var(--ru));
+  border-radius: calc(16 * var(--ru));
+  background: transparent url("assets/home-coop/services-board.svg") center / 100% 100% no-repeat;
+  box-shadow: 0 calc(4 * var(--ru)) calc(10 * var(--ru)) rgba(56, 38, 16, 0.16);
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-services .hub-service {
+  justify-content: flex-start;
+  gap: calc(3 * var(--ru));
+  padding: calc(5 * var(--ru)) calc(4 * var(--ru)) calc(6 * var(--ru));
+  border-radius: 0;
+  color: #1c251c;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-services .hub-service:not(:nth-child(5n)) {
+  border-right: 1.4px dashed rgba(124, 94, 56, 0.58);
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-services .hub-service:nth-child(-n+5) {
+  border-bottom: 1.4px dashed rgba(124, 94, 56, 0.58);
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-services .hub-icon {
+  inline-size: 86%;
+  block-size: auto;
+  aspect-ratio: 1 / 0.8;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-services .hub-icon > img {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-services .hub-label {
+  color: #1c261d;
+  font-size: clamp(9.5px, calc(19.5 * var(--ru)), 13px);
+  font-weight: 820;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+/* ---------- 5. Stitched Cream Canvas Wallet Cockpit ("11月钱袋中枢") ---------- */
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-cockpit {
+  margin: 0 0 calc(8 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home :is(#hub-month-budget, .hub-cockpit-stage, .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage, .hub-cockpit-stage.is-over) {
+  position: relative;
+  overflow: visible;
+  border: 0;
+  border-radius: calc(16 * var(--ru));
+  background: transparent url("assets/home-coop/cockpit-frame.svg") center / 100% 100% no-repeat;
+  box-shadow: 0 calc(4 * var(--ru)) calc(10 * var(--ru)) rgba(58, 42, 20, 0.16);
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-cockpit-stage::after {
+  content: none;
+  display: none;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-stage-btn {
+  position: relative;
+  padding: calc(19 * var(--ru)) calc(36 * var(--ru)) calc(18 * var(--ru));
+  border-radius: calc(16 * var(--ru));
+  background: transparent;
+  color: var(--coop-espresso);
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-stage-eyebrow {
+  flex-wrap: nowrap;
+  gap: calc(6 * var(--ru));
+  margin-bottom: calc(7 * var(--ru));
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-eyebrow-left {
+  flex-wrap: nowrap;
+  gap: calc(8 * var(--ru));
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-stage-title {
+  color: #143822;
+  font-size: max(13px, calc(28 * var(--ru)));
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-status-chip {
+  height: max(18px, calc(33 * var(--ru)));
+  padding: 0 calc(11 * var(--ru));
+  gap: calc(5 * var(--ru));
+  border-radius: 999px;
+  font-size: max(9.5px, calc(18.5 * var(--ru)));
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-status-chip.is-mint {
+  border: 1.2px solid #102b1a;
+  outline: 1px dashed rgba(246, 239, 222, 0.65);
+  outline-offset: -2.5px;
+  background: linear-gradient(180deg, #265839 0%, #1a4028 100%);
+  color: #fbf6e9;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-status-chip.is-mint i {
+  width: max(5px, calc(9 * var(--ru)));
+  height: max(5px, calc(9 * var(--ru)));
+  background: #fbf6e9;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-stage-total {
+  margin-inline-start: auto;
+  gap: calc(2 * var(--ru));
+  color: #202a20;
+  font-size: max(10.5px, calc(21.5 * var(--ru)));
+  font-weight: 760;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-stage-total b {
+  color: #122e1c;
+  font-size: max(11.5px, calc(24 * var(--ru)));
+  font-weight: 880;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-stage-total svg {
+  width: calc(18 * var(--ru));
+  height: calc(18 * var(--ru));
+  color: #2c382c;
+}
+
+/* Left: Remaining | Divider | Middle: Safe-to-Spend | Right: Large Tote & Coins */
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-cp-hero {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: end;
+  gap: 0;
+  margin: 0 0 calc(8 * var(--ru));
+  padding-right: calc(214 * var(--ru));
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-hero-main {
+  padding-right: calc(14 * var(--ru));
+  margin-right: calc(14 * var(--ru));
+  border-right: 1.5px solid #8a816d;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-hero-caption {
+  margin-bottom: calc(3 * var(--ru));
+  color: #232c22;
+  font-size: max(10px, calc(20 * var(--ru)));
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-hero-figure {
+  white-space: nowrap;
+  line-height: 1.02;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: #10341e;
+  font-size: max(18.5px, calc(41.5 * var(--ru)));
+  font-weight: 900;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-hero-figure.is-long .hub-fig-sym,
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-hero-figure.is-long .hub-fig-int,
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-hero-figure.is-long .hub-fig-dec {
+  font-size: max(15.5px, calc(32 * var(--ru)));
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-hero-figure.is-danger .hub-fig-sym,
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-hero-figure.is-danger .hub-fig-int,
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-hero-figure.is-danger .hub-fig-dec {
+  color: #a62b1c;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-safe-plinth {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  align-items: flex-start;
+  text-align: left;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-safe-top {
+  justify-content: flex-start;
+  gap: 0;
+  margin-bottom: calc(3 * var(--ru));
+  color: #232c22;
+  font-size: max(10px, calc(19.5 * var(--ru)));
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-safe-top em.is-warn {
+  font-style: normal;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.08em;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-safe-val {
+  white-space: nowrap;
+  line-height: 1.02;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #10341e;
+  font-size: max(16.5px, calc(38.5 * var(--ru)));
+  font-weight: 900;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-clay-art,
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-stage-btn.is-unconfigured .hub-unconf-art {
+  content: url("assets/home-coop/tote-bounty.webp");
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-clay-art {
+  display: block;
+  position: absolute;
+  right: calc(26 * var(--ru));
+  bottom: calc(16 * var(--ru));
+  width: calc(214 * var(--ru));
+  max-width: calc(214 * var(--ru));
+  height: calc(164 * var(--ru));
+  margin: 0;
+  object-fit: contain;
+  object-position: right bottom;
+  filter: none;
+  pointer-events: none;
+}
+
+/* Dark-Green Woven Webbing Progress Bar + Embedded "今日 XX%" Label */
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-ruler-block {
+  padding-top: calc(2 * var(--ru));
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-ruler-wrap {
+  margin: 0 calc(216 * var(--ru)) calc(7 * var(--ru)) 0;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-ruler-track {
+  position: relative;
+  height: max(15px, calc(30 * var(--ru)));
+  border: 1.5px solid #5a5343;
+  border-radius: calc(9 * var(--ru));
+  background: #ebe2ce;
+  box-shadow: inset 0 1px 2px rgba(52, 38, 20, 0.16);
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .toy25-calendar-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  display: block;
+  height: 100%;
+  border-radius: calc(7 * var(--ru));
+  background: url("assets/home-coop/green-strap.svg") left center / auto 100% repeat-x;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-pin-dot {
+  display: none;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-ruler-burn {
+  position: relative;
+  z-index: 1;
+  background: rgba(14, 38, 22, 0.24);
+  border-radius: calc(7 * var(--ru)) 0 0 calc(7 * var(--ru));
+  border-right: 1.5px dashed rgba(248, 242, 226, 0.52);
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-ruler-reserved {
+  z-index: 1;
+  background: repeating-linear-gradient(128deg, rgba(196, 222, 200, 0.35) 0 3px, rgba(28, 70, 44, 0.35) 3px 6px);
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-ruler-pin {
+  top: 50%;
+  z-index: 2;
+  transform: translate(-96%, -50%);
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-pin-tag {
+  margin: 0;
+  padding: calc(1 * var(--ru)) calc(7 * var(--ru));
+  border-radius: calc(5 * var(--ru));
+  background: #1c462c;
+  color: #fbf6e9;
+  font-size: max(9px, calc(19 * var(--ru)));
+  font-weight: 820;
+  line-height: 1.2;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-story-row {
+  padding-right: calc(204 * var(--ru));
+  gap: 0.1rem 0.28rem;
+  color: #252c23;
+  font-size: max(10px, calc(19.5 * var(--ru)));
+  font-weight: 700;
+  line-height: 1.22;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-story-row b {
+  color: #152b1c;
+  font-weight: 840;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-story-row small,
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-story-sep {
+  color: #484e42;
+  font-size: inherit;
+}
+
+/* Pending Tasks Dock Cohesive Styling (When Active) */
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-cockpit-seam {
+  height: 0.42rem;
+  background: none;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-cockpit-seam > * {
+  visibility: hidden;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-cockpit-dock {
+  position: relative;
+  background: var(--coop-ticket);
+  border: 1.5px solid #b5a284;
+  border-radius: calc(14 * var(--ru));
+  box-shadow: var(--coop-stitch);
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-cockpit-dock::after {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  pointer-events: none;
+  border: 1px dashed #8f7e63;
+  border-radius: inherit;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-dock-row {
+  border-block-end: 1px dashed #c9b599;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-dock-head {
+  border-color: var(--t2-line-strong);
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-dock-enter {
+  color: var(--coop-tomato);
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-dock-ico img[src$="/reimbursement.png"] {
+  content: url("assets/objects/reimburse.webp");
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-dock-ico img[src$="/internet.png"] {
+  content: url("assets/objects/router.webp");
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-dock-ico img[src$="/luggage.png"] {
+  content: url("assets/objects/suitcase.webp");
+}
+
+/* ---------- 6. Ongoing Accounts Strip (#hub-channel) & Torn Kraft Motto Banner ---------- */
+html[data-ledger-theme="theme-redwood-coop-tote"] #home.service-home .hub-channel {
+  margin: 0 0 calc(0px - var(--budget-nav-clearance));
+  padding: 0 0 calc(var(--budget-nav-clearance) + 0.8rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home.service-home .hub-sticky-head {
+  position: relative;
+  top: auto;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 0;
+  min-height: max(26px, calc(49 * var(--ru)));
+  margin: 0 0 calc(6 * var(--ru));
+  padding: calc(5 * var(--ru)) calc(10 * var(--ru)) calc(5 * var(--ru)) calc(18 * var(--ru));
+  border: calc(1.6 * var(--ru)) solid #9a8f77;
+  border-radius: calc(13 * var(--ru));
+  background: linear-gradient(180deg, #faf6ea 0%, #eee6d3 100%);
+  box-shadow:
+    inset 0 1px 0 #ffffff,
+    0 calc(2 * var(--ru)) calc(5 * var(--ru)) rgba(58, 42, 22, 0.1);
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home.service-home .hub-sticky-head::after {
+  content: "";
+  position: absolute;
+  inset: calc(4 * var(--ru));
+  border: calc(1.3 * var(--ru)) dashed #786f5a;
+  border-radius: calc(9 * var(--ru));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home.service-home .hub-crown {
+  flex: none;
+  margin: 0;
+  padding: 0 calc(14 * var(--ru)) 0 0;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home.service-home .hub-crown-title {
+  color: #153923;
+  font-size: max(12px, calc(24 * var(--ru)));
+  font-weight: 880;
+  letter-spacing: -0.01em;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-redwood-coop-tote"] #home.service-home .hub-crown-actions {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home.service-home .hub-seg-bar {
+  flex: 1 1 0;
+  display: flex;
+  align-items: center;
+  gap: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home.service-home .hub-seg-btn {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: max(18px, calc(30 * var(--ru)));
+  height: max(18px, calc(30 * var(--ru)));
+  padding: 0 calc(4 * var(--ru));
+  border-left: 1.5px solid #968c76;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #2c2820;
+  font-size: max(10px, calc(20 * var(--ru)));
+  font-weight: 740;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  background: transparent;
+  box-shadow: none;
+  color: #143c24;
+  font-weight: 900;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home.service-home .hub-feed {
+  gap: calc(10 * var(--ru));
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home.service-home .hub-feed::before {
+  content: "周末农夫市集家常做饭挑战 · 少点外卖多下厨月底结余翻倍";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: max(26px, calc(50 * var(--ru)));
+  padding: calc(7 * var(--ru)) calc(98 * var(--ru)) calc(7 * var(--ru)) calc(86 * var(--ru));
+  background:
+    url("assets/home-coop/carrot.webp") left calc(26 * var(--ru)) center / calc(48 * var(--ru)) calc(40 * var(--ru)) no-repeat,
+    url("assets/home-coop/tomatoes.webp") right calc(18 * var(--ru)) center / calc(50 * var(--ru)) calc(40 * var(--ru)) no-repeat,
+    url("assets/home-coop/torn-kraft-strip.svg") center / 100% 100% no-repeat;
+  color: #1a271c;
+  font-size: max(9.5px, calc(18.5 * var(--ru)));
+  font-weight: 860;
+  line-height: 1.22;
+  letter-spacing: -0.015em;
+  text-align: center;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #home :is(.hub-spotlight, .hub-ed-sheet, .hub-gauge-card, .hub-stage-hero, .hub-empty-stage) {
+  border: 1.5px solid #b5a284;
+  border-radius: calc(14 * var(--ru));
+  background: var(--coop-ticket);
+  box-shadow: var(--coop-stitch);
+}
+
+/* ---------- 7. Full-Width Redwood Plank & Woven Green Strap Bottom Navigation ---------- */
+html[data-ledger-theme="theme-redwood-coop-tote"] #primary-navigation.budget-nav {
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--coop-nav-h);
+  bottom: 0;
+  padding: 0 calc(8 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-coop/redwood-dock.svg") center top / 100% 100% no-repeat;
+  box-shadow: 0 -4px 12px rgba(32, 14, 5, 0.34);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  overflow: visible;
+  contain: none;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #primary-navigation:not([hidden]) {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.22fr 1fr 1fr;
+  align-items: stretch;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #primary-navigation .nav-item,
+html[data-ledger-theme="theme-redwood-coop-tote"] #primary-navigation .nav-item[aria-current] {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #fcf5e6;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #primary-navigation .nav-item[aria-current]:not(#manual-add) {
+  background: url("assets/home-coop/nav-active-patch.svg") center calc(2 * var(--ru)) / 90% calc(100% - 3 * var(--ru)) no-repeat;
+  color: #ffffff;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-redwood-coop-tote"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #primary-navigation .nav-item .nav-face {
+  position: relative;
+  top: auto;
+  inset: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0 0 max(7.5px, calc(15 * var(--ru)));
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #primary-navigation .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(25px, calc(55 * var(--ru)));
+  height: max(25px, calc(55 * var(--ru)));
+  margin-top: calc(-10 * var(--ru));
+  fill: none;
+  stroke: none;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #primary-navigation .nav-face > span,
+html[data-ledger-theme="theme-redwood-coop-tote"] #primary-navigation [aria-current] .nav-face > span,
+html[data-ledger-theme="theme-redwood-coop-tote"] #primary-navigation :not([aria-current]) > .nav-face > span {
+  position: static;
+  inset: auto;
+  display: block;
+  margin: 0;
+  padding: 0;
+  opacity: 1;
+  clip-path: none;
+  transform: none;
+  background: transparent;
+  color: inherit;
+  font-size: max(10px, calc(21.5 * var(--ru)));
+  font-weight: 840;
+  line-height: 1.06;
+  text-shadow: 0 1.5px 2px rgba(24, 9, 3, 0.78);
+  pointer-events: none;
+}
+
+/* Protruding Center Cream Stitched Canvas Tote (#manual-add) */
+html[data-ledger-theme="theme-redwood-coop-tote"] #primary-navigation #manual-add {
+  z-index: 2;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #primary-navigation #manual-add .nav-face {
+  position: relative;
+  justify-content: flex-end;
+  padding-bottom: calc(10 * var(--ru));
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #primary-navigation #manual-add .nav-face > svg {
+  position: absolute;
+  left: 50%;
+  bottom: calc(2 * var(--ru));
+  transform: translateX(-50%);
+  width: max(58px, calc(134 * var(--ru)));
+  height: max(55px, calc(126 * var(--ru)));
+  margin: 0;
+}
+
+html[data-ledger-theme="theme-redwood-coop-tote"] #primary-navigation #manual-add .nav-face > span {
+  position: relative;
+  z-index: 1;
+  color: #153b24;
+  font-size: max(11px, calc(23.5 * var(--ru)));
+  font-weight: 900;
+  text-shadow: 0 1px 0 rgba(255, 252, 242, 0.85);
+}
+
+/* ---------- 8. Narrow 320px Viewport Adaptations ---------- */
+@media (max-width: 360px) {
+  html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-omni-cta {
+    min-width: 50px;
+    padding-inline: 8px;
+  }
+  html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-rail-face {
+    padding-inline: 22px 7px;
+    font-size: 9px;
+  }
+  html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-rail-chip:last-child .hub-rail-face {
+    padding-inline: 24px 7px;
+    font-size: 9px;
+  }
+  html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-services {
+    padding-inline: calc(14 * var(--ru));
+  }
+  html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-services .hub-label {
+    font-size: 9.5px;
+    letter-spacing: -0.03em;
+  }
+  html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-stage-btn {
+    padding-inline: calc(28 * var(--ru));
+  }
+  html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-cp-hero {
+    padding-right: calc(158 * var(--ru));
+  }
+  html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-hero-figure .hub-fig-sym,
+  html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-hero-figure .hub-fig-int,
+  html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-hero-figure .hub-fig-dec {
+    font-size: 16px;
+  }
+  html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-safe-val .hub-fig-sym,
+  html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-safe-val .hub-fig-int,
+  html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-safe-val .hub-fig-dec {
+    font-size: 14.5px;
+  }
+  html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-clay-art {
+    right: calc(20 * var(--ru));
+    width: calc(156 * var(--ru));
+    max-width: calc(156 * var(--ru));
+    height: calc(124 * var(--ru));
+  }
+  html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-ruler-wrap {
+    margin-right: calc(162 * var(--ru));
+  }
+  html[data-ledger-theme="theme-redwood-coop-tote"] #home .hub-story-row {
+    padding-right: calc(160 * var(--ru));
+  }
+  html[data-ledger-theme="theme-redwood-coop-tote"] #home.service-home .hub-sticky-head {
+    padding-inline: 10px 6px;
+  }
+  html[data-ledger-theme="theme-redwood-coop-tote"] #home.service-home .hub-crown {
+    padding-right: 6px;
+  }
+  html[data-ledger-theme="theme-redwood-coop-tote"] #home.service-home .hub-seg-btn {
+    font-size: 9.5px;
+    padding-inline: 2px;
+  }
+  html[data-ledger-theme="theme-redwood-coop-tote"] #home.service-home .hub-feed::before {
+    padding-inline: 46px 52px;
+    background:
+      url("assets/home-coop/carrot.webp") left 11px center / 20px 18px no-repeat,
+      url("assets/home-coop/tomatoes.webp") right 8px center / 21px 18px no-repeat,
+      url("assets/home-coop/torn-kraft-strip.svg") center / 100% 100% no-repeat;
+    font-size: 9px;
+  }
+}

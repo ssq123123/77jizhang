@@ -1,0 +1,17 @@
+<resources>
+    <style name="DunhuangLotusTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#AD402A</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#F9EBD3</item>
+        <item name="android:navigationBarColor">#FCF2DF</item>
+        <item name="android:windowBackground">#FCF2DF</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="DunhuangLotusAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#AD402A</item>
+        <item name="android:colorBackground">#FFF8E9</item>
+        <item name="android:textColorPrimary">#342A22</item>
+    </style>
+</resources>

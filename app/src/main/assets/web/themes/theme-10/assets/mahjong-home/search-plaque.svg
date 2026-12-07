@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 76" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ebd59b"/>
+      <stop offset="50%" stop-color="#bfa05c"/>
+      <stop offset="100%" stop-color="#8b6c32"/>
+    </linearGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fcf9ef"/>
+      <stop offset="100%" stop-color="#eae2cb"/>
+    </linearGradient>
+    <linearGradient id="jadeEar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b9d6ad"/>
+      <stop offset="60%" stop-color="#89b584"/>
+      <stop offset="100%" stop-color="#628f64"/>
+    </linearGradient>
+  </defs>
+  <!-- Ruyi scalloped plaque outer brass silhouette -->
+  <path d="M26,4 H614 A14,14 0 0 1 626,16 Q638,24 638,38 Q638,52 626,60 A14,14 0 0 1 614,72 H26 A14,14 0 0 1 14,60 Q2,52 2,38 Q2,24 14,16 A14,14 0 0 1 26,4 Z"
+        fill="url(#brass)" stroke="#5c451c" stroke-width="1.5"/>
+  <!-- Inner bone-ivory recessed face -->
+  <path d="M29,8.5 H611 A10,10 0 0 1 620,18.5 Q631,26 631,38 Q631,50 620,57.5 A10,10 0 0 1 611,67.5 H29 A10,10 0 0 1 20,57.5 Q9,50 9,38 Q9,26 20,18.5 A10,10 0 0 1 29,8.5 Z"
+        fill="url(#ivory)" stroke="#c7b079" stroke-width="1.2"/>
+  <!-- Left celadon-jade ruyi crescent inlay -->
+  <path d="M20,20 Q10,27 10,38 Q10,49 20,56 Q27,46 31,38 Q27,30 20,20 Z"
+        fill="url(#jadeEar)" stroke="#a8bf8f" stroke-width="1"/>
+</svg>

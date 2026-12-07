@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 36" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="jamBody" x1="0" y1="0" x2="0" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFC63E"/>
+      <stop offset="0.35" stop-color="#FA8F1B"/>
+      <stop offset="0.78" stop-color="#DF590D"/>
+      <stop offset="1" stop-color="#B63D07"/>
+    </linearGradient>
+    <linearGradient id="jamGloss" x1="0" y1="3" x2="0" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF9DC" stop-opacity="0.82"/>
+      <stop offset="1" stop-color="#FFE184" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="1" width="560" height="34" rx="15" fill="url(#jamBody)"/>
+  <!-- Shredded Seville Orange Peel Ribbons & Amber Bubbles -->
+  <g stroke="#B33404" stroke-width="2.2" stroke-linecap="round" opacity="0.58">
+    <path d="M26 22 C35 16 46 18 54 24"/>
+    <path d="M88 15 C98 11 109 14 116 20"/>
+    <path d="M154 24 C166 19 178 20 188 26"/>
+    <path d="M236 14 C248 10 260 12 269 18"/>
+    <path d="M312 23 C324 18 336 19 346 25"/>
+    <path d="M392 15 C404 11 416 14 425 20"/>
+    <path d="M466 23 C478 18 490 19 500 25"/>
+    <path d="M522 14 C532 11 542 13 548 18"/>
+  </g>
+  <g fill="#FFE885" opacity="0.65">
+    <circle cx="68" cy="24" r="2.6"/>
+    <circle cx="134" cy="18" r="2.1"/>
+    <circle cx="208" cy="22" r="2.8"/>
+    <circle cx="292" cy="17" r="2.2"/>
+    <circle cx="368" cy="24" r="2.5"/>
+    <circle cx="446" cy="19" r="2.3"/>
+    <circle cx="512" cy="23" r="2.4"/>
+  </g>
+  <!-- Top Jelly Specular Highlight -->
+  <rect x="8" y="3.5" width="544" height="9" rx="4.5" fill="url(#jamGloss)"/>
+</svg>

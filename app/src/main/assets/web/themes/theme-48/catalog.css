@@ -1,0 +1,16 @@
+#theme-list .fjord-catalog {
+  box-sizing:border-box; display:flex; align-items:center; justify-content:space-between; isolation:isolate;
+  position:relative; gap:.4rem; padding:.7rem 1.05rem; border:1px solid #f9fbff; border-radius:1rem;
+  background:linear-gradient(94deg,#f9faff 3%,#f1f4fff2 45%,#ebf1ff4d),url('assets/harbor.webp') center/cover;
+  color:#222d4a; box-shadow:inset 0 0 0 2px #c5d7fa,0 .15rem .4rem #42588f26;text-align:start;cursor:pointer;
+}
+.fjord-catalog:focus-visible {outline:2px solid #315db4;outline-offset:2px}
+.fjord-card-copy {display:grid;gap:.35rem;min-width:0}
+.fjord-card-copy strong {font-size:1.02rem;line-height:1.35}
+.fjord-card-copy b {background:#dbe9ff;color:#274977;border:1px solid #afc9f1;border-radius:1em;padding:.12em .58em;font-size:.72rem}
+.fjord-card-copy [hidden] {display:none}.fjord-catalog>img {object-fit:contain;inline-size:27%;block-size:4.5rem}
+.fjord48-swatch {background:linear-gradient(125deg,#91bafa 27%,#e1e4ff 28% 53%,#557ecb 54% 74%,#ffca7f 74%)}
+#theme-preview[data-preview-theme="theme-48"] {background:linear-gradient(145deg,#e1e7ff,#f9faff 54%,#d9edff)}
+#t2-widget-wallpaper[data-preview-skin="arendelle_crystal"] :is(.t2-w-4x2,.t2-w-2x2) {background:linear-gradient(130deg,#fff,#ecf2ff 46%,#e3e5fb);border:1px solid #abc6ed;box-shadow:inset 0 0 0 .16rem #f9fdff,inset 0 0 0 .22rem #c3cef3}
+#t2-widget-wallpaper[data-preview-skin="arendelle_crystal"] .t2-w-plus-orb {background:transparent url('assets/objects/plus.webp') center/contain no-repeat;color:transparent;box-shadow:none}
+

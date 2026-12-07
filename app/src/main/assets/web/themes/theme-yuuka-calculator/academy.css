@@ -1,0 +1,64 @@
+:root[data-ledger-theme="theme-yuuka-calculator"] {
+  color-scheme:light;
+  --yk-navy:#18294d; --yk-graphite:#405579; --yk-blue:#2c56af; --yk-cobalt:#355ebf; --yk-sky:#d4e9ff;
+  --yk-rule:#c9daef; --yk-rim:#b2c8e7; --yk-aqua:#51cbe0; --yk-rose:#cd4074;
+  --yk-frost:linear-gradient(144deg,#fffffff9,#f7fafff5 57%,#eaf2fff5);
+  --yk-facet:linear-gradient(122deg,transparent 56%,#dfedff9c 56.1%,#e7f5ff83 60%,transparent 60.1%);
+  --yk-key:linear-gradient(155deg,#fff 5%,#fcfdff 46%,#e0ebfd);
+  --yk-rise:inset 0 1.4px #fff,inset 0 -1px #d8e5f7,0 .16rem .33rem -.12rem #4967a145;
+  --yk-desk:linear-gradient(122deg,transparent 10%,#fff9 10.15%,#fff4 13%,transparent 13.1%,transparent 77%,#c8e2fd66 77.1%,#e8f4ff78 80%,transparent 80.1%),linear-gradient(155deg,#e2efff,#f5f9ff 45%,#e4f0ff);
+  --t2-canvas-base:#ecf5ff; --t2-home-canvas:#eaf3ff; --t2-canvas-flat:#edf5ff;
+  --t2-canvas-glow-peach:#dde8ff; --t2-canvas-glow-cream:#e4fafe; --t2-canvas-wash:var(--yk-desk); --t2-canvas:var(--yk-desk);
+  --t2-wallpaper-stage:var(--yk-desk); --t2-coastal-canvas:var(--yk-desk); --t2-coastal-card:var(--yk-frost);
+  --t2-surface:#fff; --t2-surface-soft:#f8fbff; --t2-well:#edf3fc; --t2-well-soft:#f4f8ff;
+  --t2-well-hover:#e3edfc; --t2-well-active:#d3e3fa; --t2-track:#e2ebf7; --t2-grabber:#b6c6df;
+  --t2-surface-peach:var(--yk-frost); --t2-glass:#ffffffdf; --t2-glass-border:#fffffff2;
+  --t2-scrim:#14274c58; --t2-scrim-strong:#13234370;
+  --t2-ink:var(--yk-navy); --t2-ink-2:var(--yk-graphite); --t2-muted:#596b88; --t2-faint:#8697b1;
+  --t2-line:#d8e3f1; --t2-line-strong:#bacce4;
+  --t2-accent:#375dbb; --t2-accent-strong:#2b53ab; --t2-accent-deep:#233f8c;
+  --t2-accent-soft:#eaf2ff; --t2-accent-soft-2:#dae9ff; --t2-accent-border:#a7c3ed;
+  --t2-cta:linear-gradient(128deg,#4b79d5,#3659b5); --t2-cta-press:linear-gradient(128deg,#385fae,#254593);
+  --t2-cta-shadow:inset 0 1px #b4d4ff,0 .25rem .65rem -.28rem #3b65ab73; --t2-cta-shadow-sm:var(--t2-cta-shadow);
+  --t2-focus-ring:0 0 0 3px #5c88e144;
+  --t2-peach-bg:#deebff; --t2-peach-tint:#f3f8ff; --t2-peach-ink:#3455a8; --t2-peach-edge:#aec8ef;
+  --t2-sky-bg:#dff3ff; --t2-sky-soft:#f2faff; --t2-sky-ink:#285d92; --t2-sky-edge:#afd8ee;
+  --t2-lavender-bg:#eee9ff; --t2-lavender-ink:#67529a; --t2-lavender-edge:#c9b9e5;
+  --t2-mint-bg:#dff7f0; --t2-mint-soft:#effbf7; --t2-mint-ink:#176953; --t2-mint-edge:#a3dfce;
+  --t2-mint-cta:linear-gradient(112deg,#23806d,#12654e); --t2-mint-shadow:inset 0 1px #7acdb7,0 2px 5px #286d5129;
+  --t2-butter-bg:#fff0ce; --t2-butter-soft:#fffaea; --t2-butter-ink:#845811; --t2-butter-edge:#e9d49d; --t2-butter-fill:#eab857;
+  --t2-butter-cta:linear-gradient(115deg,#f6d38a,#e8b454);
+  --t2-danger:#ce3f65; --t2-danger-ink:#a4234b; --t2-danger-soft:#ffedf2; --t2-danger-press:#a82751;
+  --t2-danger-shadow:0 .16rem .3rem #992e4f26; --t2-heatmap-mint:#67cbbb; --t2-heatmap-peach:#aad3ff;
+  --t2-heatmap-coral:#587ccb; --t2-heatmap-empty:#e9eff8;
+  --t2-shadow-card:0 .22rem .7rem -.28rem #41669b3c,inset 0 1px #fff;
+  --t2-shadow-soft:0 .13rem .38rem -.18rem #486ca34a; --t2-shadow-pill:var(--yk-rise);
+  --t2-shadow-modal:0 .55rem 1.9rem -.7rem #283e7263; --t2-shadow-inset:inset 0 1px 2px #6f90b71c;
+  --t2-drop-ticket:drop-shadow(0 .25rem .45rem #46628c2b); --hm-brand-tint:#f2f7ff;
+  --t2-r-card:1.06rem; --t2-r-sheet:1.3rem; --t2-r-lg:1rem; --t2-r-md:.8rem; --t2-r-sm:.62rem;
+  --budget-nav-height:clamp(3.05rem,13.2vw,3.75rem); --budget-nav-lift:.37rem;
+}
+html[data-ledger-theme="theme-yuuka-calculator"] .tab-window,
+html[data-ledger-theme="theme-yuuka-calculator"] .yk-desk { background:var(--yk-desk); color:var(--yk-navy); }
+.yk-desk :is(.card,.profile-section,.account-card,.pf-card,.t2-card,.t2-list-card,.ops-card,.asset-card),
+#sheet :is(.sheet-content-card,.t2-picker-card) {
+  border-color:var(--yk-rule); background-color:var(--t2-surface); box-shadow:var(--t2-shadow-card);
+}
+.yk-desk :is(.empty-state,.pf-empty,.t2-empty,.empty-copy), #sheet :is(.empty-state,.pf-empty) {
+  color:var(--t2-ink-2); border-color:var(--yk-rule);
+}
+.yk-desk .empty-state::before, #sheet .empty-state::before {
+  content:""; display:block; width:3.4rem; height:2.8rem; margin:0 auto .45rem;
+  border:0; border-radius:0; background:transparent url('assets/objects/empty-tray.webp') center/contain no-repeat; box-shadow:none;
+}
+#home .hub-error, .yk-desk :is(.pf-read-error,[role="alert"]), #plans-error, #budget-error {
+  color:var(--t2-danger-ink); border-color:#e6b2c1;
+}
+#sheet[open], #record-panel, #first-use { background-color:var(--t2-surface); color:var(--t2-ink); }
+#sheet::backdrop, #first-use::backdrop { background:var(--t2-scrim); backdrop-filter:none; }
+.toast.show { background:#23385f; color:#fff; border:1px solid #91adc5; }
+.yk-posted-stamp { width:1.65em; height:1.6em; margin-inline-end:.3em; object-fit:contain; vertical-align:-.38em; }
+@media (forced-colors:active) {
+  [aria-current="page"], .manual-option[aria-pressed="true"] { outline:1px solid ButtonText; }
+}
+

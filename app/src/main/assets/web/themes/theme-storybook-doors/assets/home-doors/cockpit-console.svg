@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 316" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="steelFrame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9aa8b7"/>
+      <stop offset="30%" stop-color="#6b7a8a"/>
+      <stop offset="75%" stop-color="#4d5b6a"/>
+      <stop offset="100%" stop-color="#35414e"/>
+    </linearGradient>
+    <linearGradient id="tealConsole" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#225f73"/>
+      <stop offset="18%" stop-color="#194d5f"/>
+      <stop offset="78%" stop-color="#123b4a"/>
+      <stop offset="100%" stop-color="#0d2d39"/>
+    </linearGradient>
+    <linearGradient id="yelHinge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe44d"/>
+      <stop offset="55%" stop-color="#f0b313"/>
+      <stop offset="100%" stop-color="#ba7d05"/>
+    </linearGradient>
+  </defs>
+  <!-- Left yellow pipe elbow connecting canister nozzle down to bottom corner -->
+  <path d="M32,212 L12,212 Q3,212 3,222 L3,290 Q3,300 13,300 L26,300 L26,286 L17,286 L17,226 L32,226 Z" fill="url(#yelHinge)" stroke="#2e2104" stroke-width="2"/>
+  <!-- Outer riveted steel console frame -->
+  <rect x="10" y="2" width="724" height="312" rx="22" fill="url(#steelFrame)" stroke="#1f2832" stroke-width="2.8"/>
+  <rect x="14" y="6" width="716" height="304" rx="19" fill="none" stroke="rgba(255,255,255,0.42)" stroke-width="1.4"/>
+  <!-- Inner dark-teal steel cockpit chamber -->
+  <rect x="20" y="12" width="704" height="292" rx="15" fill="url(#tealConsole)" stroke="#0a242e" stroke-width="2.4"/>
+  <rect x="22" y="14" width="700" height="288" rx="13" fill="none" stroke="rgba(130,206,232,0.22)" stroke-width="1.2"/>
+  <!-- Top eyebrow divider groove -->
+  <line x1="32" y1="62" x2="712" y2="62" stroke="#0b2833" stroke-width="2"/>
+  <line x1="32" y1="64" x2="712" y2="64" stroke="rgba(132,208,235,0.18)" stroke-width="1"/>
+  <!-- Left yellow industrial hinge plate tucked cleanly on outer rim (x=0..16, clear of readout bezel!) -->
+  <rect x="1" y="82" width="15" height="52" rx="4" fill="url(#yelHinge)" stroke="#332405" stroke-width="2"/>
+  <circle cx="8.5" cy="94" r="2.2" fill="#7c5608" stroke="#2c1e03" stroke-width="0.9"/>
+  <circle cx="8.5" cy="122" r="2.2" fill="#7c5608" stroke="#2c1e03" stroke-width="0.9"/>
+  <!-- Right yellow hazard side latch -->
+  <g>
+    <rect x="724" y="182" width="19" height="46" rx="4" fill="url(#yelHinge)" stroke="#332405" stroke-width="2"/>
+    <path d="M726,194 L741,185 M726,209 L741,200 M726,224 L741,215" stroke="#261d08" stroke-width="3"/>
+  </g>
+  <!-- Steel perimeter rivets -->
+  <g fill="#bcc8d4" stroke="#28333f" stroke-width="1">
+    <circle cx="30" cy="22" r="2.6"/><circle cx="714" cy="22" r="2.6"/>
+    <circle cx="30" cy="294" r="2.6"/><circle cx="714" cy="294" r="2.6"/>
+    <circle cx="240" cy="7" r="2.3"/><circle cx="504" cy="7" r="2.3"/>
+    <circle cx="240" cy="309" r="2.3"/><circle cx="504" cy="309" r="2.3"/>
+  </g>
+</svg>

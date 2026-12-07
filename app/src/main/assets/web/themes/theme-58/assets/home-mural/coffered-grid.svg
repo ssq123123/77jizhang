@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 716 288">
+  <defs>
+    <linearGradient id="cgGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2d388"/>
+      <stop offset="50%" stop-color="#c99842"/>
+      <stop offset="100%" stop-color="#8c6320"/>
+    </linearGradient>
+    <radialGradient id="cgBoss" cx="38%" cy="35%" r="62%">
+      <stop offset="0%" stop-color="#fff0b8"/>
+      <stop offset="48%" stop-color="#dfb155"/>
+      <stop offset="100%" stop-color="#855a1a"/>
+    </radialGradient>
+    <linearGradient id="cgCell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fcf6e8"/>
+      <stop offset="100%" stop-color="#f6ebd5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer lapis base -->
+  <rect x="1" y="1" width="714" height="286" rx="4" fill="#204969" stroke="url(#cgGold)" stroke-width="2"/>
+
+  <!-- Horizontal mineral-pigment coffered beams (Top y=2..12, Mid y=139..149, Bot y=276..286) -->
+  <rect x="13" y="2" width="130" height="10" fill="#b54430"/>
+  <rect x="153" y="2" width="130" height="10" fill="#2b7768"/>
+  <rect x="293" y="2" width="130" height="10" fill="#204969"/>
+  <rect x="433" y="2" width="130" height="10" fill="#2b7768"/>
+  <rect x="573" y="2" width="130" height="10" fill="#b54430"/>
+
+  <rect x="13" y="139" width="130" height="10" fill="#2b7768"/>
+  <rect x="153" y="139" width="130" height="10" fill="#b54430"/>
+  <rect x="293" y="139" width="130" height="10" fill="#2b7768"/>
+  <rect x="433" y="139" width="130" height="10" fill="#b54430"/>
+  <rect x="573" y="139" width="130" height="10" fill="#2b7768"/>
+
+  <rect x="13" y="276" width="130" height="10" fill="#b54430"/>
+  <rect x="153" y="276" width="130" height="10" fill="#2b7768"/>
+  <rect x="293" y="276" width="130" height="10" fill="#204969"/>
+  <rect x="433" y="276" width="130" height="10" fill="#2b7768"/>
+  <rect x="573" y="276" width="130" height="10" fill="#b54430"/>
+
+  <!-- Vertical mineral-pigment coffered pillars -->
+  <rect x="2" y="13" width="10" height="126" fill="#2b7768"/>
+  <rect x="143" y="13" width="10" height="126" fill="#204969"/>
+  <rect x="283" y="13" width="10" height="126" fill="#2b7768"/>
+  <rect x="423" y="13" width="10" height="126" fill="#b54430"/>
+  <rect x="563" y="13" width="10" height="126" fill="#204969"/>
+  <rect x="704" y="13" width="10" height="126" fill="#2b7768"/>
+
+  <rect x="2" y="149" width="10" height="126" fill="#204969"/>
+  <rect x="143" y="149" width="10" height="126" fill="#2b7768"/>
+  <rect x="283" y="149" width="10" height="126" fill="#b54430"/>
+  <rect x="423" y="149" width="10" height="126" fill="#204969"/>
+  <rect x="563" y="149" width="10" height="126" fill="#2b7768"/>
+  <rect x="704" y="149" width="10" height="126" fill="#204969"/>
+
+  <!-- 10 Warm Dunhuang Silk-Parchment Cells (130 x 126 each) -->
+  <g fill="url(#cgCell)" stroke="#c89741" stroke-width="1.8">
+    <rect x="13" y="13" width="130" height="126"/>
+    <rect x="153" y="13" width="130" height="126"/>
+    <rect x="293" y="13" width="130" height="126"/>
+    <rect x="433" y="13" width="130" height="126"/>
+    <rect x="573" y="13" width="130" height="126"/>
+
+    <rect x="13" y="149" width="130" height="126"/>
+    <rect x="153" y="149" width="130" height="126"/>
+    <rect x="293" y="149" width="130" height="126"/>
+    <rect x="433" y="149" width="130" height="126"/>
+    <rect x="573" y="149" width="130" height="126"/>
+  </g>
+
+  <!-- Subtle inner silk hairline inside all 10 cells -->
+  <g fill="none" stroke="#e4cda0" stroke-width="1">
+    <rect x="16.5" y="16.5" width="123" height="119"/>
+    <rect x="156.5" y="16.5" width="123" height="119"/>
+    <rect x="296.5" y="16.5" width="123" height="119"/>
+    <rect x="436.5" y="16.5" width="123" height="119"/>
+    <rect x="576.5" y="16.5" width="123" height="119"/>
+    <rect x="16.5" y="152.5" width="123" height="119"/>
+    <rect x="156.5" y="152.5" width="123" height="119"/>
+    <rect x="296.5" y="152.5" width="123" height="119"/>
+    <rect x="436.5" y="152.5" width="123" height="119"/>
+    <rect x="576.5" y="152.5" width="123" height="119"/>
+  </g>
+
+  <!-- 18 Sculpted Gilt-Gold Stud Bosses at every coffered intersection -->
+  <g fill="url(#cgBoss)" stroke="#6d4813" stroke-width="1.1">
+    <circle cx="7" cy="7" r="4.8"/><circle cx="148" cy="7" r="4.8"/><circle cx="288" cy="7" r="4.8"/>
+    <circle cx="428" cy="7" r="4.8"/><circle cx="568" cy="7" r="4.8"/><circle cx="709" cy="7" r="4.8"/>
+
+    <circle cx="7" cy="144" r="4.8"/><circle cx="148" cy="144" r="4.8"/><circle cx="288" cy="144" r="4.8"/>
+    <circle cx="428" cy="144" r="4.8"/><circle cx="568" cy="144" r="4.8"/><circle cx="709" cy="144" r="4.8"/>
+
+    <circle cx="7" cy="281" r="4.8"/><circle cx="148" cy="281" r="4.8"/><circle cx="288" cy="281" r="4.8"/>
+    <circle cx="428" cy="281" r="4.8"/><circle cx="568" cy="281" r="4.8"/><circle cx="709" cy="281" r="4.8"/>
+  </g>
+</svg>

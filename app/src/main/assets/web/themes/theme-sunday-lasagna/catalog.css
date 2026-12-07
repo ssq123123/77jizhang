@@ -1,0 +1,36 @@
+#theme-list .sunday-lasagna-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .65rem;
+  padding: .72rem 1rem;
+  overflow: hidden;
+  color: #21180f;
+  border: 1.5px solid #3a271a;
+  border-radius: 1.12rem;
+  background: #fff2d4 url('art/paper.webp') repeat;
+  box-shadow: inset 0 -.16rem #efbb76;
+  text-align: start;
+}
+.sunday-lasagna-card > div { display: grid; gap: .28rem; }
+.sunday-lasagna-card strong { font-size: 1rem; line-height: 1.35; }
+.sunday-lasagna-card b {
+  display: inline-block;
+  padding: .14rem .55rem;
+  border: 1px solid #cf934d;
+  border-radius: 1rem;
+  background: #fff8e7;
+  color: #8b3814;
+  font-size: .71rem;
+}
+.sunday-lasagna-card [hidden] { display: none; }
+.sunday-lasagna-card > img { width: 30%; max-width: 7rem; height: 3.9rem; object-fit: contain; }
+.sunday-lasagna-card:focus-visible { outline: 2px solid #a3370b; outline-offset: 2px; }
+#theme-preview[data-preview-theme="theme-sunday-lasagna"] #theme-preview-title {
+  font-size: clamp(.85rem, 3.6vw, 1rem);
+  white-space: normal;
+}
+.sunday-press-listen {
+  margin-inline-start: .3rem; padding: .25em .65em; border: 1px solid #8e603e;
+  border-radius: 1rem; color: #733918; background: #fff0c9; font: inherit;
+}

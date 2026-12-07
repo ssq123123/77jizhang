@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <radialGradient id="waxBody" cx="36%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#c93840"/>
+      <stop offset="50%" stop-color="#9b1e25"/>
+      <stop offset="86%" stop-color="#751217"/>
+      <stop offset="100%" stop-color="#540a0e"/>
+    </radialGradient>
+    <radialGradient id="waxWell" cx="40%" cy="36%" r="62%">
+      <stop offset="0%" stop-color="#ae282f"/>
+      <stop offset="70%" stop-color="#89181e"/>
+      <stop offset="100%" stop-color="#680e13"/>
+    </radialGradient>
+    <linearGradient id="waxRimHi" x1="18" y1="18" x2="108" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ea686f"/>
+      <stop offset="48%" stop-color="#a8242b"/>
+      <stop offset="100%" stop-color="#52090d"/>
+    </linearGradient>
+    <filter id="waxShadow" x="-12%" y="-10%" width="124%" height="126%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#2a080a" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+  <g filter="url(#waxShadow)">
+    <path d="M64 7 C74 6,83 12,92 16 C102 20,112 26,116 37 C120 47,118 57,120 67 C122 78,117 89,110 98 C102 107,93 114,82 118 C71 122,59 121,48 119 C36 117,24 111,17 101 C10 91,9 79,8 67 C7 55,10 42,17 31 C24 21,34 15,45 11 C52 8,58 7,64 7 Z"
+          fill="url(#waxBody)" stroke="#3e070a" stroke-width="2.6"/>
+    <path d="M64 13 C73 12,81 17,89 21 C98 25,106 30,110 39 C113 48,112 57,113 66 C115 76,110 86,104 93 C97 101,89 108,79 111 C69 115,59 114,49 112 C39 110,28 105,22 96 C16 87,15 76,14 66 C13 55,16 44,22 35 C28 26,37 20,47 17 C53 14,58 13,64 13 Z"
+          fill="none" stroke="url(#waxRimHi)" stroke-width="3.2" opacity="0.88"/>
+    <path d="M27 36 C33 26,45 20,57 18" stroke="#ee7b81" stroke-width="3.2" stroke-linecap="round" opacity="0.7"/>
+    <circle cx="64" cy="64" r="41" fill="url(#waxWell)" stroke="#4f090d" stroke-width="3"/>
+    <circle cx="64" cy="64" r="37.5" fill="none" stroke="#dc555c" stroke-width="1.6" opacity="0.78"/>
+    <g transform="rotate(-13 64 64)">
+      <path d="M31 51 H97 M31 77 H97" stroke="#470609" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M31 52.5 H97 M31 78.5 H97" stroke="#dc585f" stroke-width="1" stroke-linecap="round" opacity="0.7"/>
+      <text x="64.8" y="70.2" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="900" font-size="16.8" letter-spacing="1" fill="#e26067" opacity="0.78">SECRET</text>
+      <text x="64" y="69" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="900" font-size="16.8" letter-spacing="1" fill="#3d0407">SECRET</text>
+    </g>
+  </g>
+</svg>

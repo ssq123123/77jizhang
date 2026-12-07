@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 158" fill="none">
+  <defs>
+    <linearGradient id="pedGold" x1="0" y1="42" x2="0" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBE5A2"/>
+      <stop offset="32%" stop-color="#D4A146"/>
+      <stop offset="72%" stop-color="#8A5C19"/>
+      <stop offset="100%" stop-color="#E5BA64"/>
+    </linearGradient>
+    <linearGradient id="pedDeck" x1="88" y1="42" x2="88" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#33251A"/>
+      <stop offset="60%" stop-color="#211710"/>
+      <stop offset="100%" stop-color="#17100B"/>
+    </linearGradient>
+    <linearGradient id="pedFront" x1="88" y1="78" x2="88" y2="152" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1610"/>
+      <stop offset="45%" stop-color="#110C09"/>
+      <stop offset="100%" stop-color="#19120D"/>
+    </linearGradient>
+    <radialGradient id="stageGlow" cx="50%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#C88D32" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#150F0A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- 3D Sloped Black-Lacquer Top Stage Deck + Chamfered Front Plinth -->
+  <path d="M22 48 L154 48 L168 64 L172 138 L158 152 L18 152 L4 138 L8 64 Z"
+        fill="url(#pedFront)" stroke="url(#pedGold)" stroke-width="2.4"/>
+
+  <!-- Top Stage Perspective Surface -->
+  <polygon points="24,50 152,50 165,65 11,65" fill="url(#pedDeck)"/>
+  <ellipse cx="88" cy="68" rx="64" ry="20" fill="url(#stageGlow)"/>
+
+  <!-- Gold Molding Separating Stage Deck & Label Face -->
+  <line x1="9" y1="66" x2="167" y2="66" stroke="#BA8938" stroke-width="1" opacity="0.55"/>
+
+  <!-- Inner Filigree Frame -->
+  <path d="M25 54 L151 54 L163 67 L166 135 L154 147 L22 147 L10 135 L13 67 Z"
+        fill="none" stroke="#B48536" stroke-width="0.95" opacity="0.66"/>
+
+  <!-- Bottom Carved Ruyi-Cloud Corner Brackets -->
+  <path d="M6 126 L6 138 L19 151 L34 151 C28 146, 23 145, 19 141 C15 137, 14 132, 6 126 Z"
+        fill="url(#pedGold)"/>
+  <path d="M170 126 L170 138 L157 151 L142 151 C148 146, 153 145, 157 141 C161 137, 162 132, 170 126 Z"
+        fill="url(#pedGold)"/>
+  <!-- Top Corner Filigree Accents -->
+  <path d="M14 68 L24 54 L35 54" stroke="#FCE7A4" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M162 68 L152 54 L141 54" stroke="#FCE7A4" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Bottom Center Gold Glow Rule -->
+  <line x1="50" y1="147" x2="126" y2="147" stroke="#FCE69E" stroke-width="1.6" stroke-linecap="round" opacity="0.85"/>
+</svg>

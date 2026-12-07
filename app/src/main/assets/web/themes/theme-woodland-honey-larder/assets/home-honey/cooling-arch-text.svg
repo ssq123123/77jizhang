@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 76" fill="none">
+  <defs>
+    <path id="coolingArch" d="M 14,56 Q 100,-2 186,56" />
+  </defs>
+  <text font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16.5" font-weight="800" letter-spacing="0.4"
+        stroke="#FFF9E6" stroke-width="4.2" stroke-linejoin="round" paint-order="stroke" fill="#3D2411">
+    <textPath href="#coolingArch" startOffset="50%" text-anchor="middle">吃太胖卡住啦·克制！</textPath>
+  </text>
+</svg>

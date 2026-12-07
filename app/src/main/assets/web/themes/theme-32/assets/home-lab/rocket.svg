@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 32">
+  <defs>
+    <linearGradient id="steel" x2=".18" y2="1"><stop stop-color="#fff"/><stop offset=".48" stop-color="#e9eef4"/><stop offset="1" stop-color="#899aaa"/></linearGradient>
+    <linearGradient id="red" x2=".3" y2="1"><stop stop-color="#ff876a"/><stop offset=".4" stop-color="#ed503e"/><stop offset="1" stop-color="#a82124"/></linearGradient>
+    <radialGradient id="port" cx=".33" cy=".27" r=".75"><stop stop-color="#c5f4ff"/><stop offset=".38" stop-color="#4e97c3"/><stop offset="1" stop-color="#254362"/></radialGradient>
+  </defs>
+  <path d="M20 8C14 1 8 .6 2.5 3.2l4.3 6.9 6.6 2.3Zm.8 15.5c-5 6-11.2 8.4-18.4 6.1l5.4-7.1 6.1-2.6Z" fill="url(#red)" stroke="#a83d32" stroke-width=".7"/>
+  <path d="M5.5 10.5C14.7 4.2 34.8 4.6 40 8.8c4.8 2.8 7.1 6.4 7.1 7.4 0 1.8-4.6 6.1-8.7 7.8-11.1 5.1-26.9 2.1-32.9-2.6Z" fill="url(#steel)" stroke="#5d6471" stroke-width="1"/>
+  <path d="M37.5 7.7c4.9 1 8.6 5.5 9.5 8.5-1.9 4.1-5.8 7.3-10 8.4 2.9-6 3.2-11 .5-16.9Z" fill="url(#red)"/>
+  <circle cx="28.6" cy="15.5" r="5.4" fill="#8b9cab" stroke="#d6e0e9"/><circle cx="28.6" cy="15.4" r="3.9" fill="url(#port)"/>
+  <path d="M4.3 15c5.8-1.9 10.3-2 16.3.7-4.6 2-10.8 2.6-16.3 1.6Z" fill="url(#red)"/>
+</svg>

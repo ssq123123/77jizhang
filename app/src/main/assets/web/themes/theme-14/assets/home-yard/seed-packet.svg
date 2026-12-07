@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 89 115">
+<defs>
+  <linearGradient id="kraft"><stop stop-color="#c7a779"/><stop offset=".09" stop-color="#e1c293"/><stop offset=".18" stop-color="#efd4a6"/><stop offset=".67" stop-color="#f0d4a6"/><stop offset=".93" stop-color="#e6c89b"/><stop offset="1" stop-color="#c3a077"/></linearGradient>
+  <linearGradient id="edge" x2="0" y2="1"><stop stop-color="#eacfa2"/><stop offset=".45" stop-color="#e2bf91"/><stop offset="1" stop-color="#b79567"/></linearGradient>
+  <pattern id="seal" width="2.7" height="3" patternUnits="userSpaceOnUse"><path d="m0 2 1.3-1 1.4 1" stroke="#6f5738" stroke-width=".65" fill="none"/></pattern>
+</defs>
+<path d="M3 4Q39 2 85 3l-.3 15-1.7 19 .8 46 .4 13 2 13q-39 4-84 .2l1-12 1.8-10-1-51Z" fill="#476f2c" opacity=".65" transform="translate(.8 2.8)"/>
+<path d="M2.8 3.5Q43 2.7 85.1 3.2l-.5 14.4q-2.3 20-1.4 33.6l.7 32.3-.3 9.9 2.2 16q-37.3 2.7-83.4-.7l1.1-10.3 1.5-9.7-1-56.1Z" fill="url(#kraft)" stroke="#563f28" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M4.1 5.5q36 .9 79-1l-.8 7q-36 1.3-77 .7Z" fill="url(#edge)"/>
+<path d="M4.5 4.7q40 .2 79-.7v2.3q-41 .4-79 .5Z" fill="url(#seal)"/>
+<path d="M5.8 15q22-2 44-1.1l28-.9" stroke="#fce4b9" stroke-width="1.3" fill="none"/>
+<path d="M6.1 87q2.8 5.1 7.7 7.9L5 99.3Zm76.5 1.4-5.2 8.4 6.4 3.2Z" fill="#c3a078" opacity=".7"/>
+<path d="M4.8 99.4q40 3.9 78.6-.1l1.4 8.8q-40 3-81 0Z" fill="url(#edge)"/>
+<path d="M4.2 106.3q38 3.1 79.7 0v2q-40.1 3.1-80 0Z" fill="url(#seal)"/>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 188" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="steelBase" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#ced5dd"/>
+      <stop offset="36%" stop-color="#b4bcc6"/>
+      <stop offset="72%" stop-color="#949da8"/>
+      <stop offset="100%" stop-color="#79828d"/>
+    </linearGradient>
+    <radialGradient id="rustPatch" cx="85%" cy="88%" r="48%">
+      <stop offset="0%" stop-color="#7c4424" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#7c4424" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bolt" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#d5dce4"/>
+      <stop offset="55%" stop-color="#7d8692"/>
+      <stop offset="100%" stop-color="#3a404a"/>
+    </radialGradient>
+  </defs>
+  <!-- Galvanized brushed steel plate -->
+  <rect x="2" y="2" width="164" height="184" rx="16" fill="url(#steelBase)" stroke="#1b1f26" stroke-width="3"/>
+  <rect x="3.5" y="3.5" width="161" height="181" rx="14.5" fill="url(#rustPatch)"/>
+  <rect x="5" y="5" width="158" height="178" rx="13.5" fill="none" stroke="#eef3f8" stroke-opacity="0.55" stroke-width="1.4"/>
+
+  <!-- Brushed diagonal metallic sheen -->
+  <path d="M18,5 L74,5 L22,183 L5,183 L5,120 Z" fill="#ffffff" opacity="0.13"/>
+  <g stroke="#505864" stroke-opacity="0.22" stroke-width="1">
+    <line x1="16" y1="42" x2="152" y2="42"/>
+    <line x1="12" y1="146" x2="156" y2="146"/>
+  </g>
+
+  <!-- Cyan & Purple crew ink splatters -->
+  <path d="M40,146 C48,139 60,144 58,156 C56,166 54,179 49,179 C44,179 47,165 42,163 C37,161 36,174 32,173 C28,172 32,152 40,146 Z" fill="#0be3e0" opacity="0.85"/>
+  <circle cx="63" cy="169" r="3.4" fill="#0be3e0" opacity="0.88"/>
+  <path d="M126,46 C135,40 148,44 150,53 C152,61 142,68 134,64 C126,60 120,50 126,46 Z" fill="#8b3dff" opacity="0.45"/>
+
+  <!-- 4 Corner Hex Bolts -->
+  <g stroke="#1c2026" stroke-width="1.4">
+    <polygon points="18,11 23,14 23,20 18,23 13,20 13,14" fill="url(#bolt)"/>
+    <circle cx="18" cy="17" r="2.1" fill="#2c313a" stroke="none"/>
+    <polygon points="150,11 155,14 155,20 150,23 145,20 145,14" fill="url(#bolt)"/>
+    <circle cx="150" cy="17" r="2.1" fill="#2c313a" stroke="none"/>
+    <polygon points="18,165 23,168 23,174 18,177 13,174 13,168" fill="url(#bolt)"/>
+    <circle cx="18" cy="171" r="2.1" fill="#2c313a" stroke="none"/>
+    <polygon points="150,165 155,168 155,174 150,177 145,174 145,168" fill="url(#bolt)"/>
+    <circle cx="150" cy="171" r="2.1" fill="#2c313a" stroke="none"/>
+  </g>
+</svg>

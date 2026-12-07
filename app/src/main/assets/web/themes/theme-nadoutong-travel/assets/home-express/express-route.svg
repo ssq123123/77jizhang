@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 72" fill="none">
+  <defs>
+    <linearGradient id="er-green" x1="0" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#19873b"/>
+      <stop offset="0.5" stop-color="#22a947"/>
+      <stop offset="1" stop-color="#28c452"/>
+    </linearGradient>
+    <pattern id="er-stripes" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="7" height="14" fill="#ffffff" fill-opacity="0.2"/>
+    </pattern>
+  </defs>
+
+  <!-- Unspent grey-cream background track -->
+  <rect x="96" y="21" width="516" height="12" rx="6" fill="#d5d9cc" stroke="#aeb6a5" stroke-width="1"/>
+
+  <!-- Glowing green active express route bar (from 寄件 -> 中转 -> 签收 -> 89%) -->
+  <rect x="96" y="21" width="462" height="12" rx="6" fill="url(#er-green)"/>
+  <rect x="96" y="21" width="462" height="12" rx="6" fill="url(#er-stripes)"/>
+
+  <!-- Node 1: 寄件 (x=136, y=27) -->
+  <g transform="translate(136 27)">
+    <circle r="19" fill="#fdfcf7" stroke="#166832" stroke-width="3"/>
+    <circle r="14.5" stroke="#26a64b" stroke-width="1.2" opacity="0.5"/>
+    <!-- Isometric Parcel Box Icon -->
+    <path d="M0 -9 L8.5 -4.5 L8.5 5 L0 9.5 L-8.5 5 L-8.5 -4.5 Z" fill="#176933"/>
+    <path d="M-8.5 -4.5 L0 0 L8.5 -4.5 M0 0 L0 9.5 M-4.2 -6.7 L4.2 -2.2" stroke="#fdfcf7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="0" y="36" text-anchor="middle" fill="#182b1e" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="15.5" font-weight="800">寄件</text>
+  </g>
+
+  <!-- Node 2: 中转 (x=312, y=27) -->
+  <g transform="translate(312 27)">
+    <circle r="19" fill="#fdfcf7" stroke="#166832" stroke-width="3"/>
+    <circle r="14.5" stroke="#26a64b" stroke-width="1.2" opacity="0.5"/>
+    <!-- Express Delivery Van Icon -->
+    <rect x="-9.5" y="-6.5" width="12" height="9.5" rx="1.5" fill="#176933"/>
+    <path d="M2.5 -3.5 L7.5 -3.5 L9.8 0 L9.8 3 L2.5 3 Z" fill="#176933"/>
+    <polygon points="3.8,-2.2 6.8,-2.2 8.4,0.2 3.8,0.2" fill="#fdfcf7"/>
+    <circle cx="-5" cy="4.5" r="2.3" fill="#176933" stroke="#fdfcf7" stroke-width="1"/>
+    <circle cx="6" cy="4.5" r="2.3" fill="#176933" stroke="#fdfcf7" stroke-width="1"/>
+    <text x="0" y="36" text-anchor="middle" fill="#182b1e" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="15.5" font-weight="800">中转</text>
+  </g>
+
+  <!-- Node 3: 签收 (x=488, y=27) -->
+  <g transform="translate(488 27)">
+    <circle r="19" fill="#fdfcf7" stroke="#166832" stroke-width="3"/>
+    <circle r="14.5" fill="#1c8b3d"/>
+    <!-- Crisp Checkmark Icon -->
+    <path d="M-6 0.5 L-1.8 4.8 L6.5 -4.2" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="0" y="36" text-anchor="middle" fill="#182b1e" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="15.5" font-weight="800">签收</text>
+  </g>
+</svg>

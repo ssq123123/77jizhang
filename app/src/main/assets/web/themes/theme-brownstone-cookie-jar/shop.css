@@ -1,0 +1,116 @@
+html[data-ledger-theme="theme-brownstone-cookie-jar"],html[data-ledger-theme="theme-brownstone-cookie-jar"] #first-use {
+  color-scheme:light;accent-color:#ab3927;
+  --bc-ink:#20283a;--bc-red:#ad3927;--bc-blue:#33496c;--bc-edge:#c9a37b;
+  --bc-paper:#fff4df url('/web/themes/theme-brownstone-cookie-jar/assets/budget-paper.webp') repeat center / 9rem;
+  --bc-check:#e9dcc7 url('/web/themes/theme-brownstone-cookie-jar/assets/gingham.webp') repeat center / 4.4rem;
+  --bc-lift:inset 0 1px #fffcf0,0 .14rem .23rem #5d351d46;
+  --t2-canvas-base:#f4e6cd;--t2-home-canvas:#a66945;--t2-canvas-flat:#faecd4;--t2-canvas:var(--bc-paper);
+  --t2-canvas-wash:linear-gradient(150deg,#fff6e5,#f2e3c8);--t2-canvas-glow-peach:#f0d6af;--t2-canvas-glow-cream:#fff4da;
+  --t2-surface:#fff9ec;--t2-surface-soft:#fff5e4;--t2-surface-peach:linear-gradient(124deg,#fff9e9,#f7e4c7);
+  --t2-well:#f3e6cf;--t2-well-soft:#faf0dd;--t2-well-hover:#edddc1;--t2-well-active:#e3cfad;--t2-track:#eadbbf;
+  --t2-glass:#fff8eaf5;--t2-glass-border:#f1d8b4;--t2-ink:var(--bc-ink);--t2-ink-2:#50463e;--t2-muted:#706558;--t2-faint:#847562;
+  --t2-line:#e3cfb1;--t2-line-strong:#c9ac86;--t2-accent:var(--bc-red);--t2-accent-strong:#953420;--t2-accent-deep:#792c20;
+  --t2-accent-soft:#fce5d1;--t2-accent-soft-2:#f3d2b8;--t2-accent-border:#d4a181;
+  --t2-cta:linear-gradient(117deg,#d75727,#ad3520);--t2-cta-press:linear-gradient(110deg,#b34421,#8a291b);
+  --t2-cta-shadow:inset 0 1px #ffbd83,0 .14rem .3rem #97452238;--t2-cta-shadow-sm:inset 0 1px #f4ad74,0 .11rem .2rem #97452230;
+  --t2-peach-bg:#fae1ca;--t2-peach-tint:#fff3e6;--t2-peach-ink:#933421;--t2-peach-edge:#d7a087;
+  --t2-mint-bg:#e0edd6;--t2-mint-soft:#ebf4e2;--t2-mint-ink:#285f3c;--t2-mint-edge:#aac5a1;--t2-mint-cta:linear-gradient(115deg,#477956,#2c613e);
+  --t2-sky-bg:#e2e8ef;--t2-sky-soft:#eff2f6;--t2-sky-ink:#2d466e;--t2-sky-edge:#acbbcf;
+  --t2-butter-bg:#ffecbf;--t2-butter-ink:#825519;--t2-butter-soft:#fff5d9;--t2-butter-edge:#d2ad71;
+  --t2-lavender-bg:#e8e6ee;--t2-lavender-ink:#50536f;--t2-lavender-edge:#bbb8cf;
+  --t2-danger:#b83225;--t2-danger-press:#972b20;--t2-danger-soft:#ffe6d7;--t2-danger-ink:#a33024;
+  --t2-scrim:rgba(31,32,38,.4);--t2-scrim-strong:rgba(31,32,38,.55);--t2-shadow-card:0 .14rem .46rem #57351720;
+  --t2-shadow-soft:0 .12rem .27rem #5e3a1c20;--t2-shadow-pill:inset 0 1px #fff9e6,0 .1rem .2rem #5e3a1c26;
+  --t2-focus-ring:0 0 0 3px #42659759;--t2-coastal-canvas:var(--bc-paper);--t2-coastal-card:linear-gradient(125deg,#fffaeb,#f2e4cd);
+  --t2-coastal-stage:linear-gradient(135deg,#ede7d7,#e1e6eb);--t2-coastal-pill-bg:#e1e8ef;--t2-coastal-pill-ink:var(--bc-blue);
+  --hm-brand-tint:#fff5e5;--t2-wallpaper-stage:var(--bc-check)
+}
+html[data-ledger-theme="theme-brownstone-cookie-jar"] :is(.tab-window:not(.home-window),.screen.app:not(#home),#record-panel) {background:var(--bc-paper)}
+html[data-ledger-theme="theme-brownstone-cookie-jar"] :is(.ledger-window,.ledger-folder,.manual-folder,#record-panel) {
+  --folder-desk:#e2ccb0;--folder-paper:#fff6e4;--folder-stock:#f6e4c8;--folder-backing-deep:#33486d;--folder-backing-mid:#7286a4;--folder-tear-dash:#b49069;--folder-accent:var(--bc-red)
+}
+#ledger .ledger-scroll,#ledger .ledger-paper {background:var(--bc-paper)}
+#ledger .ledger-paper {border-inline-start:.22rem solid #344c73;box-shadow:inset .08rem 0 #d8bd92}
+#ledger .ledger-masthead-wrap {border-bottom:1px dashed var(--bc-edge);background:linear-gradient(90deg,#fff5e0 64%,#fff5e0ce),url('assets/gingham.webp') right center/5rem}
+#ledger .ledger-day {border-color:#dbc4a5}#ledger .entry {font-variant-numeric:tabular-nums}
+#record-panel #record-page-summary {background:var(--bc-paper);border:1px solid #cbaa83;border-top:.24rem solid #a73e30;box-shadow:var(--bc-lift)}
+#record-panel .record-page-header {background:var(--t2-surface);border-bottom:1px dashed var(--bc-edge)}
+#manual .manual-card.manual-folder-paper {background:var(--bc-paper);border-color:#c9aa80}
+#manual .manual-hero-ring {background:radial-gradient(ellipse at 43% 35%,#fffae6,#edc77d 78%,#b67c2a);border:1px solid #bd9155}
+#manual .manual-all-orb {background:var(--bc-check);border:1px solid #9d876c}
+#manual .manual-keypad-dock {background:var(--bc-check);border-block-start:.16rem solid #ac855d;box-shadow:inset 0 .1rem #f9e7c7}
+#manual button.manual-kp-key {background:linear-gradient(160deg,#fff9e7,#f7e3bf);color:var(--bc-ink);border:1px solid #b5956e;border-radius:.54rem;box-shadow:inset 0 1px #fffdf2,0 .12rem #a38868;font-variant-numeric:tabular-nums}
+#manual button.manual-kp-key:is(.is-back,.is-op) {background:#e7eaed;color:var(--bc-blue);border-color:#96a5bd}
+#manual button.manual-kp-submit,#manual button.manual-kp-submit[data-kp-mode="equals"] {background:var(--t2-cta);border-color:#963924;color:white;border-radius:.58rem;box-shadow:inset 0 1px #ec9c70,0 .12rem #8f4b2b}
+#manual[data-direction="income"] button.manual-kp-submit {background:var(--t2-mint-cta)}
+#manual button.manual-kp-key:active,#manual button.manual-kp-submit:active {box-shadow:inset 0 .12rem .18rem #7e532e55}
+#plans :is(#plan-wishes,#plan-payments),#settings .profile-account,#settings .profile-group,#assets .section-card {
+  background:var(--bc-paper);border:1px solid var(--bc-edge);box-shadow:var(--t2-shadow-card)
+}
+#plans :is(#plan-wishes-title,#plan-payments-title)::before {content:"";display:inline-block;width:1.5em;height:1.5em;margin-inline-end:.27em;vertical-align:-.32em;background:url('assets/objects/wishes.webp') center/contain no-repeat}
+#plans #plan-payments-title::before {background-image:url('assets/objects/datebook.webp')}
+#plans .plan-presets .plan-pill>span[aria-hidden="true"],.pp-preset-chip[data-pp-preset]>span[aria-hidden="true"] {display:inline-block;width:1.1rem;height:1.1rem;font-size:0;vertical-align:middle;background:var(--bc-preset) center/contain no-repeat}
+#plans [onclick*="'rent'"],[data-pp-preset="rent"] {--bc-preset:url('assets/category-icons/rent.png')}
+#plans [onclick*="'utilities'"],[data-pp-preset="utilities"] {--bc-preset:url('assets/category-icons/water-bill.png')}
+#plans [onclick*="'phone'"],[data-pp-preset="phone"] {--bc-preset:url('assets/category-icons/phone.png')}
+#plans [onclick*="'internet'"],[data-pp-preset="internet"] {--bc-preset:url('assets/category-icons/internet.png')}
+#plans [onclick*="'subscription'"],[data-pp-preset="subscription"] {--bc-preset:url('assets/category-icons/subscription.png')}
+[data-pp-preset="property"] {--bc-preset:url('assets/category-icons/property.png')}[data-pp-preset="investment"] {--bc-preset:url('assets/category-icons/investing.png')}[data-pp-preset="salary"] {--bc-preset:url('assets/category-icons/salary.png')}
+#settings .profile-account {border-top:.24rem solid var(--bc-blue);background:linear-gradient(110deg,#fff5e1 55%,#fff5e1bb),url('assets/gingham.webp') right center/4rem}
+#settings .bcj-piece {border:0;background:none;box-shadow:none}#settings .bcj-piece img {width:100%;height:100%;object-fit:contain}
+#settings #profile-theme {grid-template-columns:var(--profile-icon-col) max-content minmax(0,1fr)}
+#settings #profile-theme .profile-tool-tail {min-width:0;justify-self:end}#settings #profile-theme-name{white-space:normal;text-align:end;line-height:1.23}
+html[data-ledger-theme="theme-brownstone-cookie-jar"] :is(#stats,#trend,#monthly-review,#expense-category) {--hm-info:#344c76;--hm-brand:var(--bc-red)}
+:is(#stats,#trend,#monthly-review,#expense-category,#assets,#asset-checkup) :is(.card,.trend-summary,.stats-card,.cfo-card,.expense-category-summary) {border-color:#d7bd99;background:var(--bc-paper);box-shadow:var(--t2-shadow-card)}
+html[data-ledger-theme="theme-brownstone-cookie-jar"] :is(#goal-editor,#payment-editor,#goal-detail,#wish-archive,#account-add,#account-profile,#vip-benefits,#vip-plans,#themes,#theme-preview) > header,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] :is(#ledger-books,#shared-aa,#reimbursements,#budget-center,#annual-bill,#payment-plans,#wish-savings,#cashflow-calendar,#installments,#credit-cycles,#gear-studio,#social-ledger,#cooling-pool,#pending-hub,#active-hub,#screenshot-review,#global-search,#smart-entry,#backup-center,#help-feedback,#data-privacy,#memory-gallery,#invite-hub,#milestones,#about-app) > header {
+  border-bottom:1px dashed #c9aa84;background-color:#fcf1dd
+}
+:is(.ca-poster,.bc-hero-card,.rb-hero-card,.mr2-hero-card,.cp-hero,.ar-hero,.pp-hero-card,.ws-hero-card,.t2-ms-hero,.gs-clay-hero) {border-color:#d3b48a;box-shadow:var(--t2-shadow-card)}
+html[data-ledger-theme="theme-brownstone-cookie-jar"] :is(#sheet,.sheet-panel) {background-color:#fff6e5;color:var(--bc-ink)}
+#sheet .sheet-heading {background:var(--bc-paper);border-block-end:1px dashed #d3b597}
+#sheet:has(.month-grid-picker) {border-block-start:.2rem solid var(--bc-blue);background:var(--bc-paper);--mp-paper:var(--t2-surface);--mp-ink:var(--bc-ink);--mp-accent:var(--bc-red)}
+#sheet .month-grid-picker {background:var(--bc-paper)}#sheet .month-grid-cell {border-color:#d6bd99;border-radius:.5rem}
+#sheet .month-grid-cell.is-selected {background:var(--bc-blue);border-color:#243959;color:#fff6df}
+html[data-ledger-theme="theme-brownstone-cookie-jar"] dialog::backdrop {background:var(--t2-scrim);backdrop-filter:none}
+html[data-ledger-theme="theme-brownstone-cookie-jar"] :is(.empty-state,#ledger .empty-state)::before {content:"";display:block;position:static;inline-size:4.8rem;block-size:3.25rem;margin:0 auto .35rem;border-radius:0;box-shadow:none;background:transparent url('assets/empty.webp') center/contain no-repeat;background-image:image-set(url('assets/empty.webp') 1x,url('assets/empty-2x.webp') 2x)}
+#home .hub-error,.lb-error-card,.stats-read-failure {border-inline-start:.18rem solid var(--bc-red);background-color:#fff0e3;color:#872e23}
+.bcj-posted {width:1.5em;height:1.45em;object-fit:contain;vertical-align:middle;margin-inline-end:.28em}
+
+/* Reuse the title that the controller owns. Each counter department has a different counter object. */
+:is(#ledger-books,#backup-center,#account-profile,#expense-category) {--bc-sign:url('assets/objects/journal.webp')}
+:is(#stats,#trend,#monthly-review,#annual-bill,#asset-checkup) {--bc-sign:url('assets/objects/stats.webp')}
+:is(#assets,#account-add,#asset-review-editor,#budget-center) {--bc-sign:url('assets/objects/budget.webp')}
+:is(#plans,#goal-editor,#goal-detail,#wish-archive,#wish-savings) {--bc-sign:url('assets/objects/wishes.webp')}
+:is(#payment-plans,#payment-editor,#cashflow-calendar) {--bc-sign:url('assets/objects/datebook.webp')}
+:is(#record-panel,#reimbursements,#import,#screenshot-review,#pending-hub) {--bc-sign:url('assets/objects/reimburse.webp')}
+:is(#vip-benefits,#vip-plans,#invite-hub,#social-ledger,#milestones) {--bc-sign:url('assets/objects/gift.webp')}
+:is(#themes,#about-app,#about-updates,#about-licenses-page) {--bc-sign:url('assets/objects/store.webp')}
+:is(#global-search,#bill-search,#smart-entry,#active-hub) {--bc-sign:url('assets/objects/register.webp')}
+:is(#gear-studio,#memory-gallery) {--bc-sign:url('assets/objects/gear.webp')}
+:is(#data-privacy,#privacy-lock) {--bc-sign:url('assets/objects/privacy-lock.webp')}
+:is(#help-feedback,#support-ticket-detail) {--bc-sign:url('assets/objects/bell.webp')}
+#cooling-pool {--bc-sign:url('assets/objects/cooling.webp')}#shared-aa {--bc-sign:url('assets/objects/aa.webp')}
+#credit-cycles {--bc-sign:url('assets/objects/credit.webp')}#installments {--bc-sign:url('assets/objects/installment.webp')}
+:is(#stats,#trend,#expense-category,#assets,#asset-checkup,#monthly-review,#ledger-books,#shared-aa,#reimbursements,#budget-center,#installments,#credit-cycles,#payment-plans,#wish-savings,#cashflow-calendar,#gear-studio,#cooling-pool,#smart-entry,#backup-center,#data-privacy,#pending-hub,#active-hub,#help-feedback,#about-app) > header h1::before,
+#record-page-title::before {
+  content:"";display:inline-block;inline-size:1.35em;block-size:1.35em;margin-inline-end:.28em;vertical-align:-.28em;
+  background:var(--bc-sign) center/contain no-repeat
+}
+/* Cashier's receipt, bookcloth spine, and a real ring-bound month divider. */
+#record-page-summary.voucher-card {background:linear-gradient(90deg,transparent 0 2.7%,#b242393b 2.7% 3%,transparent 3%),var(--bc-paper);border-radius:.6rem}
+#record-panel .record-extensions-hub {border-inline-start:.14rem solid #354870;padding-inline-start:.35rem}
+#stats .stats-overview-window {background:linear-gradient(111deg,#fff4dc 60%,#fff0d4c9),url('assets/gingham.webp') center/3.6rem;border-block-end:1px dashed #b99c76}
+#stats :is(.stats-status,.stats-card),#expense-category .expense-category-summary {border-inline-start:.17rem solid #456082}
+#plans .plan-section {background:var(--bc-paper);border:1px solid #cfb28d;border-inline-start:.22rem solid #344b72}
+#plans .plan-section .budget-heading {border-block-end:1px dashed #cfb28d}
+#plans .plan-calendar,#sheet:has(.month-grid-picker) > .sheet-heading {
+  background:radial-gradient(ellipse at 1.1rem .19rem,#be9458 0 .13rem,#6f5439 .15rem .18rem,transparent .2rem) left top/2rem .5rem repeat-x,var(--bc-paper)
+}
+#sheet .month-grid-cell:not(.is-selected) {background:linear-gradient(#fffaef,#f8edd5);border:1px solid #dcc3a2}
+#manual .manual-amount-pretty {font-variant-numeric:tabular-nums}
+#manual #manual-all .manual-all-orb {background:transparent url('assets/objects/budget.webp') center/contain no-repeat;border:none;box-shadow:none}
+#manual #manual-all .manual-all-dots {visibility:hidden}
+@media(max-width:340px) {
+  :is(#credit-cycles,#asset-checkup,#cashflow-calendar,#payment-plans) > header h1::before {inline-size:1.05em;margin-inline-end:.12em}
+}

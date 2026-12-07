@@ -1,0 +1,12 @@
+#theme-list .bells-island-card {
+  display:flex; align-items:center; justify-content:space-between; gap:.6rem;
+  min-height:8rem; padding:1rem 1.15rem; overflow:hidden; text-align:start;
+  background:linear-gradient(95deg,#fffcf4 22%,#fcf8e7ed 55%,#fff7e000),url('assets/budget-window.webp') center 53%/cover;
+  border:1px solid #d1dfc9; border-radius:1.35rem; box-shadow:inset 0 1px #fff,0 2px 4px #596e481c;
+  color:#304a3d;
+}
+#theme-list .bells-card-copy {display:grid;justify-items:start;gap:.4rem;font-size:.78rem;line-height:1.25}
+#theme-list .bells-card-copy strong {font:750 1.07rem/1.32 system-ui,sans-serif;color:#263f32}
+#theme-list .bells-card-copy b:not([hidden]) {display:inline-block;padding:.12rem .48rem;border-radius:1rem;background:#daf1d9;color:#285e45;font-size:.68rem}
+#theme-list .bells-island-card > img {width:31%;max-height:6.8rem;object-fit:contain;pointer-events:none}
+#theme-preview[data-preview-theme="theme-17"] .t2-stage-aura {background:#dcebd8 url('assets/budget-window.webp') center/cover}

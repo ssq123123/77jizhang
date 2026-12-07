@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 84" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="plaqueBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c291d"/>
+      <stop offset="50%" stop-color="#1e2428"/>
+      <stop offset="100%" stop-color="#14202b"/>
+    </linearGradient>
+    <linearGradient id="plaqueGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dfc07d"/>
+      <stop offset="100%" stop-color="#8b6c34"/>
+    </linearGradient>
+  </defs>
+  <polygon points="10,2 182,2 190,10 190,74 182,82 10,82 2,74 2,10" fill="url(#plaqueBg)" stroke="url(#plaqueGold)" stroke-width="2.2"/>
+  <polygon points="14,6.5 178,6.5 185.5,14 185.5,70 178,77.5 14,77.5 6.5,70 6.5,14" fill="none" stroke="#a68545" stroke-opacity="0.52" stroke-width="1.1"/>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 114">
+  <defs>
+    <linearGradient id="stMerlon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a5b0c0"/>
+      <stop offset="28%" stop-color="#7c8798"/>
+      <stop offset="100%" stop-color="#535d6c"/>
+    </linearGradient>
+    <linearGradient id="stPier" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b96a7"/>
+      <stop offset="55%" stop-color="#667182"/>
+      <stop offset="100%" stop-color="#485160"/>
+    </linearGradient>
+    <radialGradient id="alcoveNiche" cx="50%" cy="54%" r="58%">
+      <stop offset="0%" stop-color="#593d28"/>
+      <stop offset="65%" stop-color="#362316"/>
+      <stop offset="100%" stop-color="#21150c"/>
+    </radialGradient>
+    <linearGradient id="woodPier" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b5783e"/>
+      <stop offset="50%" stop-color="#8c5627"/>
+      <stop offset="100%" stop-color="#613917"/>
+    </linearGradient>
+    <linearGradient id="woodShelf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dfa05b"/>
+      <stop offset="28%" stop-color="#b5763a"/>
+      <stop offset="76%" stop-color="#875123"/>
+      <stop offset="100%" stop-color="#593212"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Recessed warm dark timber/stone alcove interior -->
+  <rect x="14" y="20" width="104" height="74" rx="4" fill="url(#alcoveNiche)" stroke="#170f09" stroke-width="2"/>
+  <!-- Subtle horizontal plank lines in alcove back wall -->
+  <line x1="20" y1="44" x2="112" y2="44" stroke="#1b1008" stroke-width="1.4" opacity="0.65"/>
+  <line x1="20" y1="68" x2="112" y2="68" stroke="#1b1008" stroke-width="1.4" opacity="0.65"/>
+
+  <!-- Left & Right Timber Support Posts -->
+  <rect x="11" y="24" width="12" height="68" rx="2" fill="url(#woodPier)" stroke="#241409" stroke-width="2"/>
+  <rect x="109" y="24" width="12" height="68" rx="2" fill="url(#woodPier)" stroke="#241409" stroke-width="2"/>
+  <!-- Left & Right Outer Stone Buttress Trim -->
+  <rect x="7" y="24" width="6" height="66" rx="1.5" fill="url(#stPier)" stroke="#1e2530" stroke-width="1.6"/>
+  <rect x="119" y="24" width="6" height="66" rx="1.5" fill="url(#stPier)" stroke="#1e2530" stroke-width="1.6"/>
+
+  <!-- Top Stone Castle Battlement (城垛) Header with 3 Merlons -->
+  <path d="M5,16 L5,6 Q5,3 8,3 L34,3 Q37,3 37,6 L37,12 L50,12 L50,6 Q50,3 53,3 L79,3 Q82,3 82,6 L82,12 L95,12 L95,6 Q95,3 98,3 L124,3 Q127,3 127,6 L127,23 Q127,26 124,26 L8,26 Q5,26 5,23 Z"
+        fill="url(#stMerlon)" stroke="#1d2430" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Battlement top stone highlights -->
+  <path d="M8,5.5 L34,5.5 M53,5.5 L79,5.5 M98,5.5 L124,5.5" stroke="#cdd6e4" stroke-width="2" stroke-linecap="round"/>
+  <!-- Stone lintel shadow groove & mortar joints -->
+  <line x1="7" y1="22.5" x2="125" y2="22.5" stroke="#3b4352" stroke-width="2"/>
+  <path d="M24,13 L24,24 M66,13 L66,24 M108,13 L108,24" stroke="#454e5e" stroke-width="1.6"/>
+
+  <!-- Warm Timber Shelf Base -->
+  <path d="M6,89 L126,89 Q129,89 129,92 L129,104 Q129,108 125,108 L7,108 Q3,108 3,104 L3,92 Q3,89 6,89 Z"
+        fill="url(#woodShelf)" stroke="#261407" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Timber shelf top edge highlight & grain -->
+  <line x1="7" y1="91.8" x2="125" y2="91.8" stroke="#f7c583" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+  <line x1="6" y1="102.5" x2="126" y2="102.5" stroke="#47260d" stroke-width="1.8"/>
+</svg>

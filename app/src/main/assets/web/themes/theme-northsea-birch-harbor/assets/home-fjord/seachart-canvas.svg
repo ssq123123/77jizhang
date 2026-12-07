@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 316" width="744" height="316" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="scPaper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBF5E6"/>
+      <stop offset="50%" stop-color="#F2E5CB"/>
+      <stop offset="100%" stop-color="#E4D1AE"/>
+    </linearGradient>
+    <pattern id="ropeH" width="18" height="14" patternUnits="userSpaceOnUse">
+      <rect width="18" height="14" fill="#9E7640"/>
+      <path d="M-2 12 L10 2 M7 12 L19 2" stroke="#E8C78E" stroke-width="5.5" stroke-linecap="round"/>
+      <path d="M0 12 L12 2 M9 12 L21 2" stroke="#FFF4D9" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="0" y1="13" x2="18" y2="13" stroke="#5E401B" stroke-width="1.6"/>
+    </pattern>
+    <pattern id="ropeV" width="14" height="18" patternUnits="userSpaceOnUse">
+      <rect width="14" height="18" fill="#9E7640"/>
+      <path d="M2 -2 L12 10 M2 7 L12 19" stroke="#E8C78E" stroke-width="5.5" stroke-linecap="round"/>
+      <path d="M2 0 L12 12 M2 9 L12 21" stroke="#FFF4D9" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="13" y1="0" x2="13" y2="18" stroke="#5E401B" stroke-width="1.6"/>
+    </pattern>
+  </defs>
+
+  <!-- Vintage Nautical Sea-Chart Canvas Sheet -->
+  <rect x="14" y="12" width="716" height="292" rx="10" fill="url(#scPaper)" stroke="#8F734C" stroke-width="2"/>
+  <rect x="24" y="22" width="696" height="272" fill="none" stroke="#B69E78" stroke-width="1" stroke-dasharray="6 3"/>
+
+  <!-- Faint Sea-Chart Rhumb Lines, Latitude Grid & Compass Rose Watermarks -->
+  <g stroke="#7A684E" fill="none" opacity="0.18">
+    <!-- Subtle 5x2 Cell Dividers -->
+    <line x1="163" y1="22" x2="163" y2="294" stroke-width="1"/>
+    <line x1="302" y1="22" x2="302" y2="294" stroke-width="1"/>
+    <line x1="442" y1="22" x2="442" y2="294" stroke-width="1"/>
+    <line x1="581" y1="22" x2="581" y2="294" stroke-width="1"/>
+    <line x1="24" y1="158" x2="720" y2="158" stroke-width="1"/>
+    <!-- Radiating Rhumb Lines from Center Compass Rose -->
+    <line x1="372" y1="158" x2="40" y2="30" stroke-width="1"/>
+    <line x1="372" y1="158" x2="704" y2="30" stroke-width="1"/>
+    <line x1="372" y1="158" x2="40" y2="286" stroke-width="1"/>
+    <line x1="372" y1="158" x2="704" y2="286" stroke-width="1"/>
+    <circle cx="372" cy="158" r="78" stroke-width="1.2"/>
+    <circle cx="372" cy="158" r="52" stroke-width="1" stroke-dasharray="4 4"/>
+    <polygon points="372,72 382,148 458,158 382,168 372,244 362,168 286,158 362,148" fill="#8E795B" opacity="0.35"/>
+    <!-- Secondary Compass Rose Watermarks -->
+    <circle cx="152" cy="108" r="36" stroke-width="1"/>
+    <circle cx="592" cy="206" r="42" stroke-width="1"/>
+    <path d="M64 238 Q186 196 312 224 T564 188 T688 124" stroke="#2D4F73" stroke-width="1.8" stroke-dasharray="5 5"/>
+  </g>
+
+  <!-- Twisted Marine Hemp Rope Borders -->
+  <rect x="18" y="6" width="708" height="12" rx="6" fill="url(#ropeH)" stroke="#5E401B" stroke-width="1.4"/>
+  <rect x="18" y="298" width="708" height="12" rx="6" fill="url(#ropeH)" stroke="#5E401B" stroke-width="1.4"/>
+  <rect x="6" y="18" width="12" height="280" rx="6" fill="url(#ropeV)" stroke="#5E401B" stroke-width="1.4"/>
+  <rect x="726" y="18" width="12" height="280" rx="6" fill="url(#ropeV)" stroke="#5E401B" stroke-width="1.4"/>
+
+  <!-- 4 Sculpted Corner Hemp Knots -->
+  <g fill="#DFBA7E" stroke="#5A3D18" stroke-width="2">
+    <g transform="translate(16, 16)">
+      <ellipse cx="0" cy="0" rx="14" ry="10" transform="rotate(-35)"/>
+      <ellipse cx="0" cy="0" rx="14" ry="10" transform="rotate(35)" fill="#CFA466"/>
+      <circle cx="0" cy="0" r="6" fill="#F0D29C"/>
+    </g>
+    <g transform="translate(728, 16)">
+      <ellipse cx="0" cy="0" rx="14" ry="10" transform="rotate(35)"/>
+      <ellipse cx="0" cy="0" rx="14" ry="10" transform="rotate(-35)" fill="#CFA466"/>
+      <circle cx="0" cy="0" r="6" fill="#F0D29C"/>
+    </g>
+    <g transform="translate(16, 300)">
+      <ellipse cx="0" cy="0" rx="14" ry="10" transform="rotate(35)"/>
+      <ellipse cx="0" cy="0" rx="14" ry="10" transform="rotate(-35)" fill="#CFA466"/>
+      <circle cx="0" cy="0" r="6" fill="#F0D29C"/>
+    </g>
+    <g transform="translate(728, 300)">
+      <ellipse cx="0" cy="0" rx="14" ry="10" transform="rotate(-35)"/>
+      <ellipse cx="0" cy="0" rx="14" ry="10" transform="rotate(35)" fill="#CFA466"/>
+      <circle cx="0" cy="0" r="6" fill="#F0D29C"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,94 @@
+/* Writable letter paper, perforated category stamps and the app's own key bed.
+   All values, operations, form fields and keyboard handlers are the originals. */
+#manual-panel {background-color: var(--cp-stock); border-color: var(--cp-rim)}
+#manual .manual-folder,.manual-panel-content #manual {
+  --folder-paper: var(--cp-stock); --folder-stock:#e6d4ad; --folder-desk:#e6e8d0;
+  background-color: var(--cp-stock);
+}
+#manual .manual-card.manual-folder-paper {
+  border-color: var(--cp-rim); background: var(--cp-airmail) top / 100% .13rem no-repeat,var(--cp-stock) var(--cp-fiber);
+  box-shadow: inset .17rem 0 #cbbb92,var(--t2-shadow-card);
+}
+#manual .manual-hero-ring {
+  border: 1px dashed #ad956d; border-radius: .45rem; background: #fbefd3 var(--cp-fiber); box-shadow: inset 0 0 0 .14rem #fff8e5;
+}
+#manual .manual-hero-edit-badge {background: var(--cp-moss); color: white}
+#manual .manual-hero-swap-chip {border-color: #c4b38a; background: #f1e9d2; color: var(--cp-pencil)}
+#manual #manual-all .manual-all-orb {border: 0; background: transparent url('../assets/objects/field-ledger.webp') center / contain no-repeat; box-shadow: none}
+#manual #manual-all .manual-all-dots {visibility: hidden}
+#manual .manual-option .manual-object,#sheet .manual-option .manual-object {border-radius: .35rem}
+#manual .manual-option.active .manual-object,#sheet .manual-option.active .manual-object {
+  outline: 1px dashed #78935a; outline-offset: -.05rem; background: #e9efd9;
+}
+#manual .manual-keypad-dock {
+  border-top: 1px solid #bfa67b;
+  background: url('../assets/washi.webp') center / 6.25rem auto repeat,#f5e9cc;
+  box-shadow: inset 0 .19rem #d9c4a0,0 -.18rem .52rem #765b3821;
+}
+#manual .manual-kp-key {
+  border: 1px solid #c9b48d; border-radius: .47rem .58rem .5rem .57rem;
+  background: #fffaeb var(--cp-fiber); box-shadow: inset 0 1px #fffdf2,0 .11rem #c8b99b;
+  color: var(--cp-cocoa); font-variant-numeric: tabular-nums;
+}
+#manual .manual-kp-key:is(.is-op,.is-back),#manual[data-direction="income"] .manual-kp-key.is-op {
+  background: #e9efd8; border-color: #a8b88b; color: var(--cp-moss);
+}
+#manual button.manual-kp-submit,#manual button.manual-kp-submit[data-kp-mode="equals"] {
+  background: var(--t2-cta); border: 1px solid #536e43; color: #fffbec;
+  border-radius: .58rem; box-shadow: inset 0 0 0 .14rem #809660,0 .12rem #42623e;
+}
+#manual[data-direction="income"] button.manual-kp-submit {background: var(--t2-mint-cta)}
+#manual .manual-kp-key:active,#manual button.manual-kp-submit:active {box-shadow: inset 0 .12rem .18rem #68522c4d}
+#manual .manual-kp-key:disabled,#manual button.manual-kp-submit:disabled {opacity: .55}
+#manual .manual-folder-edge button[aria-pressed="true"] {color: var(--cp-moss)}
+
+#sheet[open], #detailDialog[open] {color: var(--cp-cocoa); border-color: var(--cp-rim); background-color: var(--cp-stock)}
+#sheet .sheet-heading,#detailDialog .sheet-heading {
+  background: var(--cp-airmail) bottom / 100% .11rem no-repeat,var(--cp-stock) var(--cp-fiber);
+  border-color: var(--cp-rule);
+}
+#sheet :is(.selection-list,.category-picker,.record-picker-subs,.manual-catalog) {background-color: var(--cp-stock)}
+#sheet :is(.sheet-row,.selection-row,.category-picker-section) {border-color: var(--cp-rule)}
+#sheet .sheet-close {background: #f0e7d0; color: var(--cp-pencil)}
+#sheet .selection-row[aria-selected="true"],#sheet .sheet-row[aria-pressed="true"],
+#sheet .manual-catalog label:has(input:checked) .manual-object {
+  border-color: var(--cp-moss); background-color: #e6ecd5; color: var(--cp-moss);
+}
+#sheet[data-sheet-variant^="manual-"] .manual-object img,#sheet .category-icon-tile img {object-fit: contain; border-radius: 0}
+#sheet[data-sheet-variant^="manual-"] .manual-caption {color: var(--cp-cocoa)}
+#sheet .manual-check {background: #496b42; color: #fffdf0}
+#sheet input:focus-visible,#sheet button:focus-visible,#manual button:focus-visible {
+  outline: 2px solid var(--cp-moss); outline-offset: 1px;
+}
+
+/* Month selection on an open clover datebook. Monetary/daily cells retain all
+   live accessibility, pressed, current month, overspent and disabled states. */
+#sheet[open]:has(> #sheet-content > .month-grid-picker) {
+  background: var(--cp-stock) var(--cp-fiber); border-color: var(--cp-rim);
+  box-shadow: 0 -.3rem 1rem #5f4d3242;
+}
+#sheet:has(> #sheet-content > .month-grid-picker) .sheet-heading {background: var(--cp-stock) var(--cp-fiber)}
+#sheet:has(> #sheet-content > .month-grid-picker) .sheet-heading::before {background-color: #b7a57e}
+#sheet .month-grid-picker .alm-summary-row {
+  background: linear-gradient(90deg,#f3efd9 38%,#f3efd9e8 69%,#f3efd971),url('../assets/objects/datebook.webp') right .42rem center / auto 96% no-repeat,#f3efd9;
+  border-color: var(--cp-rim);
+}
+#sheet .month-grid-picker .alm-year-text {color: var(--cp-cocoa)}
+#sheet .alm-year-step-btn,#sheet .alm-mode-seg {border-color: var(--cp-rim); background-color: #f6ecd6}
+#sheet .alm-mode-seg > button.is-active,#sheet .alm-dir-pill.is-active {border-color: #9faf80; background-color: #e5ecd5; color: var(--cp-moss)}
+#sheet .month-grid-cells {background-color: transparent}
+#sheet .month-grid-cell {border-color: #d9c59e; background-color: #fff8e7}
+#sheet .month-grid-cell:is(.selected,[aria-pressed="true"],[aria-selected="true"]) {
+  background-color: #e5ebcf; border-color: #779053; box-shadow: inset 0 0 0 1px #779053;
+}
+#sheet .month-grid-cell:disabled {color: #857761; border-color: #e0d5bd}
+#sheet .month-grid-picker .alm-footer {background: var(--cp-stock); border-top: 1px dashed var(--cp-rim)}
+
+#sheet[data-sheet-variant^="wish-"],#sheet[data-sheet-variant^="payment-"],#sheet[data-sheet-variant^="budget-"],
+#sheet[data-sheet-variant^="assets-"],#sheet[data-sheet-variant^="ledger-"],#sheet[data-sheet-variant^="t2-"] {
+  background-color: var(--cp-stock); border-color: var(--cp-rim);
+}
+#sheet :is(.bc-sheet-head-custom,.gs-sheet-head,.t2-ph-scroll,.aa-ticket-head,.wcs-photo-slot),
+#detailDialog .card {border-color: var(--cp-rule); background-color: var(--cp-stock)}
+#sheet .hub-dock-ico img {border-radius: 0; object-fit: contain}
+html[data-ledger-theme="theme-clover-postcards"] #account-profile .account-vip-card {background-image: url('../assets/vip-damask.svg')}

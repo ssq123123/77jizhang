@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 128" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="mdLapis" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d405c"/>
+      <stop offset="48%" stop-color="#17354e"/>
+      <stop offset="100%" stop-color="#10273b"/>
+    </linearGradient>
+    <linearGradient id="mdGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f6d88e"/>
+      <stop offset="50%" stop-color="#cd9c44"/>
+      <stop offset="100%" stop-color="#8b601c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main deep lapis lazuli bottom bar (y=22..128) with stepped side shoulders -->
+  <polygon points="0,34 20,22 748,22 768,34 768,128 0,128" fill="url(#mdLapis)"/>
+
+  <!-- Top architectural malachite & double-gold cornice band -->
+  <polygon points="0,34 20,22 748,22 768,34 768,42 746,30 22,30 0,42" fill="#2b7768"/>
+  <polyline points="0,34 20,22 748,22 768,34" fill="none" stroke="url(#mdGold)" stroke-width="3.2"/>
+  <polyline points="0,42 22,30 746,30 768,42" fill="none" stroke="url(#mdGold)" stroke-width="2.4"/>
+
+  <!-- Central protruding circular double-gold-rimmed lapis arch cradling 记一笔 -->
+  <circle cx="384" cy="56" r="68" fill="url(#mdLapis)" stroke="url(#mdGold)" stroke-width="3.4"/>
+  <circle cx="384" cy="56" r="61" fill="#17354d" stroke="#e4bf70" stroke-opacity="0.82" stroke-width="1.8"/>
+  <!-- Seamless lower dock floor blend -->
+  <rect x="304" y="45" width="160" height="83" fill="url(#mdLapis)"/>
+  <!-- Sculpted curved gold collar arms framing the lotus medallion -->
+  <path d="M 316,42 A 68,68 0 0,0 326,88" fill="none" stroke="url(#mdGold)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 452,42 A 68,68 0 0,1 442,88" fill="none" stroke="url(#mdGold)" stroke-width="3" stroke-linecap="round"/>
+</svg>

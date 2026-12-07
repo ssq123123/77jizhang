@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 756 340" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="roofTile" x1="378" y1="4" x2="378" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#283D73"/>
+      <stop offset="60%" stop-color="#172448"/>
+      <stop offset="100%" stop-color="#0E1730"/>
+    </linearGradient>
+    <linearGradient id="vermilionBeam" x1="0" y1="28" x2="0" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CE3729"/>
+      <stop offset="65%" stop-color="#9A2017"/>
+      <stop offset="100%" stop-color="#6B130D"/>
+    </linearGradient>
+    <linearGradient id="sanctuaryNight" x1="378" y1="50" x2="378" y2="334" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#101B3B"/>
+      <stop offset="52%" stop-color="#1A2D5D"/>
+      <stop offset="100%" stop-color="#0F1A38"/>
+    </linearGradient>
+    <linearGradient id="goldLeaf" x1="0" y1="0" x2="0" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF4D2"/>
+      <stop offset="48%" stop-color="#E5B655"/>
+      <stop offset="100%" stop-color="#A8711B"/>
+    </linearGradient>
+    <radialGradient id="lanternGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF7D6" stop-opacity="0.88"/>
+      <stop offset="55%" stop-color="#FFCA62" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#FF9E2C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lanternBody" x1="0" y1="98" x2="0" y2="158" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF4CF"/>
+      <stop offset="50%" stop-color="#FFE29A"/>
+      <stop offset="100%" stop-color="#F3B855"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main Sanctuary Deep Midnight-Indigo Stage (inset x=44..712 so outer lanterns never overlap text) -->
+  <rect x="44" y="42" width="668" height="292" rx="14" fill="url(#sanctuaryNight)" stroke="url(#goldLeaf)" stroke-width="2.2"/>
+
+  <!-- Vermilion Shrine Side Pillars -->
+  <rect x="34" y="48" width="14" height="278" rx="4" fill="#9E2219" stroke="#57100B" stroke-width="1.5"/>
+  <rect x="708" y="48" width="14" height="278" rx="4" fill="#9E2219" stroke="#57100B" stroke-width="1.5"/>
+
+  <!-- Subtle starry gold dust inside sanctuary -->
+  <g fill="#FCE6AC" opacity="0.28">
+    <circle cx="116" cy="96" r="1.3"/>
+    <circle cx="212" cy="84" r="1.1"/>
+    <circle cx="342" cy="108" r="1.4"/>
+    <circle cx="460" cy="92" r="1.2"/>
+    <circle cx="610" cy="86" r="1.3"/>
+  </g>
+
+  <!-- Curved Heian Shrine Eaves & Vermilion Rafters -->
+  <path d="M4 46 Q98 22 218 16 L538 16 Q658 22 752 46 L740 62 Q650 42 538 38 L218 38 Q106 42 16 62 Z"
+        fill="url(#vermilionBeam)" stroke="#4D100B" stroke-width="1.8"/>
+  <path d="M2 38 Q100 12 218 8 L538 8 Q656 12 754 38 L748 48 Q652 24 538 20 L218 20 Q104 24 8 48 Z"
+        fill="url(#roofTile)" stroke="url(#goldLeaf)" stroke-width="2"/>
+
+  <!-- Golden Rafter Studs under eaves -->
+  <g fill="#F4CC74" stroke="#633F10" stroke-width="0.9">
+    <rect x="72" y="39" width="12" height="7" rx="1.5"/>
+    <rect x="122" y="33" width="12" height="7" rx="1.5"/>
+    <rect x="172" y="29" width="12" height="7" rx="1.5"/>
+    <rect x="572" y="29" width="12" height="7" rx="1.5"/>
+    <rect x="622" y="33" width="12" height="7" rx="1.5"/>
+    <rect x="672" y="39" width="12" height="7" rx="1.5"/>
+  </g>
+
+  <!-- Center-Top Crown Plaque (frames .hub-stage-title: 11月钱袋中枢) -->
+  <rect x="214" y="2" width="328" height="44" rx="14" fill="#162449" stroke="url(#goldLeaf)" stroke-width="2.6"/>
+  <rect x="220" y="7" width="316" height="34" rx="10" stroke="#FCE5AA" stroke-width="1.1" opacity="0.85"/>
+  <g transform="translate(242,24) scale(0.82)" fill="#F5CB70">
+    <circle cx="0" cy="-6.5" r="4.4"/><circle cx="6.2" cy="-2" r="4.4"/><circle cx="3.8" cy="5.2" r="4.4"/><circle cx="-3.8" cy="5.2" r="4.4"/><circle cx="-6.2" cy="-2" r="4.4"/>
+    <circle cx="0" cy="0" r="2.2" fill="#8C5814"/>
+  </g>
+  <g transform="translate(514,24) scale(0.82)" fill="#F5CB70">
+    <circle cx="0" cy="-6.5" r="4.4"/><circle cx="6.2" cy="-2" r="4.4"/><circle cx="3.8" cy="5.2" r="4.4"/><circle cx="-3.8" cy="5.2" r="4.4"/><circle cx="-6.2" cy="-2" r="4.4"/>
+    <circle cx="0" cy="0" r="2.2" fill="#8C5814"/>
+  </g>
+
+  <!-- Outer Left Hanging Warm Paper Lantern (cx=18, outside the sanctuary stage!) -->
+  <circle cx="18" cy="130" r="26" fill="url(#lanternGlow)"/>
+  <line x1="18" y1="56" x2="18" y2="98" stroke="#E5B655" stroke-width="2"/>
+  <ellipse cx="18" cy="128" rx="15" ry="24" fill="url(#lanternBody)" stroke="#B5741E" stroke-width="1.5"/>
+  <path d="M5 120 Q18 117 31 120 M4 128 Q18 125 32 128 M5 136 Q18 133 31 136" stroke="#D99330" stroke-width="1" opacity="0.65"/>
+  <rect x="9" y="101" width="18" height="5" rx="2" fill="#2A1B18" stroke="#E5B655" stroke-width="1"/>
+  <rect x="9" y="150" width="18" height="5" rx="2" fill="#2A1B18" stroke="#E5B655" stroke-width="1"/>
+  <path d="M18 155 L15 182 M18 155 L18 184 M18 155 L21 182" stroke="#D13628" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Outer Right Hanging Warm Paper Lantern (cx=738, outside the sanctuary stage!) -->
+  <circle cx="738" cy="130" r="26" fill="url(#lanternGlow)"/>
+  <line x1="738" y1="56" x2="738" y2="98" stroke="#E5B655" stroke-width="2"/>
+  <ellipse cx="738" cy="128" rx="15" ry="24" fill="url(#lanternBody)" stroke="#B5741E" stroke-width="1.5"/>
+  <path d="M725 120 Q738 117 751 120 M724 128 Q738 125 752 128 M725 136 Q738 133 751 136" stroke="#D99330" stroke-width="1" opacity="0.65"/>
+  <rect x="729" y="101" width="18" height="5" rx="2" fill="#2A1B18" stroke="#E5B655" stroke-width="1"/>
+  <rect x="729" y="150" width="18" height="5" rx="2" fill="#2A1B18" stroke="#E5B655" stroke-width="1"/>
+  <path d="M738 155 L735 182 M738 155 L738 184 M738 155 L741 182" stroke="#D13628" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Lower-Left & Lower-Right Sculpted Golden Auspicious Clouds -->
+  <path d="M8 280 C16 270 30 270 38 278 C46 272 60 274 64 284 C74 284 80 292 78 302 C88 304 94 314 90 324 C98 326 102 332 96 338 L18 338 C10 338 6 330 8 322 C4 314 6 304 14 300 C8 292 6 286 8 280 Z"
+        fill="url(#goldLeaf)" stroke="#5B390C" stroke-width="1.8"/>
+  <path d="M748 280 C740 270 726 270 718 278 C710 272 696 274 692 284 C682 284 676 292 678 302 C668 304 662 314 666 324 C658 326 654 332 660 338 L738 338 C746 338 750 330 748 322 C752 314 750 304 742 300 C748 292 750 286 748 280 Z"
+        fill="url(#goldLeaf)" stroke="#5B390C" stroke-width="1.8"/>
+
+  <!-- Bottom Golden Base Trim -->
+  <line x1="94" y1="334" x2="662" y2="334" stroke="url(#goldLeaf)" stroke-width="2.4"/>
+</svg>

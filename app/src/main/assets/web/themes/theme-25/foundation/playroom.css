@@ -1,0 +1,53 @@
+/* The active pack alone loads this sheet; shared controls keep their native hit targets. */
+html[data-ledger-theme="theme-25"],html[data-ledger-theme="theme-25"] #first-use {
+  color-scheme:light;--toy-sky:#56a8e8;--toy-cloud:#fffdf8;--toy-pink:#eaa0a6;--toy-ink:#2d2422;
+  --toy-gold:#f4ca57;--toy-seam:#d9c09d;--toy-wood:linear-gradient(132deg,#fffdf8,#fff8e9 72%,#fff4df);
+  --toy-room:linear-gradient(155deg,#eef7fd,#fffdf8 45%,#fff5e6);
+  --t2-ink:var(--toy-ink);--t2-ink-2:#55453e;--t2-muted:#6b6056;--t2-faint:#72655d;
+  --t2-home-canvas:#fff7e5;--t2-canvas-base:#fffdf8;--t2-canvas-flat:#fffaf1;--t2-canvas:var(--toy-room);
+  --t2-surface:#fffdf8;--t2-surface-soft:#fffaf4;--t2-surface-peach:var(--toy-wood);--t2-well:#f5eddf;
+  --t2-glass:#fffdf8;--t2-line:#e9ded0;--t2-line-strong:#d8c9b9;--t2-track:#eadcca;
+  --t2-accent:#ad424f;--t2-accent-strong:#a03849;--t2-accent-deep:#842c3c;--t2-accent-soft:#fff0ed;--t2-accent-soft-2:#ffdfda;
+  --t2-accent-border:#e3a0a4;--t2-cta:linear-gradient(170deg,#c35564,#a33849);--t2-cta-press:#922d40;
+  --t2-peach-bg:#ffe3dc;--t2-peach-ink:#873c44;--t2-sky-bg:#dceffc;--t2-sky-ink:#245c85;
+  --t2-mint-bg:#d6f3ea;--t2-mint-ink:#195c53;--t2-butter-bg:#ffedbc;--t2-butter-ink:#714b0f;
+  --t2-danger-ink:#a02b3d;accent-color:var(--t2-accent)
+}
+html[data-ledger-theme="theme-25"] .tab-window:not(.home-window),#manual .manual-toolbar {background:var(--toy-room)}
+#ledger .ledger-folder,#manual .manual-folder,html[data-ledger-theme="theme-25"] .ledger-window {
+  --folder-desk:#eff5f8;--folder-paper:#fffdf8;--folder-stock:#f5dfb5;--folder-backing-deep:#a77242;--folder-backing-mid:#ddb67e;--folder-tear-dash:#cfb18c;--folder-accent:#953b4c}
+#ledger .ledger-scroll,#manual,#plans,#settings.profile-page,#wish-savings,#cooling-pool,#shared-aa {background:var(--toy-room);color:var(--toy-ink)}
+#ledger:not(.expense-detail) .ledger-folder .summary,#manual .manual-card.manual-folder-paper,#settings .profile-account,
+#cooling-pool :is(.cp-cockpit-stage,.cp-onboard-hero),#shared-aa :is(.aa-stage-sheet,.aa-hero-sheet),#wish-savings .ws-stage {
+  background:var(--toy-wood);border:1px solid #e8d8bf;border-radius:1rem}
+#ledger:not(.expense-detail) .ledger-folder .summary {background:url('../assets/objects/journal.webp') right .45rem center / auto 76% no-repeat,var(--toy-wood);padding-inline-end:3.65rem}
+#ledger #ledger-book-chip[data-book-icon="daily"] .book-chip-icon {background:transparent url('../assets/objects/books.webp') center/contain no-repeat}
+#ledger #ledger-book-chip[data-book-icon="daily"] .book-chip-icon>* {visibility:hidden}
+#ledger .empty-state::before {content:"";background:transparent url('../assets/objects/chest.webp') center/contain no-repeat;box-shadow:none}
+#manual .manual-hero-ring {background:radial-gradient(at 28% 20%,#fffdf2,#ffe5ad 67%,#edc38d);border-color:#f2d59e}
+#manual #manual-all .manual-all-orb {background:transparent url('../assets/objects/installment.webp') center/contain no-repeat;box-shadow:none}
+#manual #manual-all .manual-all-dots {visibility:hidden}
+#manual .manual-keypad-dock {background:linear-gradient(130deg,#eaf4fa,#f7edda 70%);border-top:1px solid #bed4df}
+#manual .manual-kp-key {--cap-top:#fffefa;--cap-mid:#fbe5bb;--cap-edge:#ba9770;
+  color:#352a25;border:1px solid var(--cap-edge);border-radius:.78rem;background:linear-gradient(165deg,var(--cap-top),var(--cap-mid) 77%);
+  box-shadow:inset 0 2px 1px #ffffffd9,inset 0 -2px 2px #83634215,0 3px 0 var(--cap-edge);font-variant-numeric:tabular-nums;touch-action:manipulation}
+#manual .manual-kp-key:nth-child(4n+1) {--cap-top:#f1faff;--cap-mid:#b9ddf6;--cap-edge:#779ebc}
+#manual .manual-kp-key:nth-child(4n+2) {--cap-top:#fff7fa;--cap-mid:#f4cad0;--cap-edge:#c4979d}
+#manual .manual-kp-key:nth-child(4n+3) {--cap-top:#f4fff7;--cap-mid:#c9e6d5;--cap-edge:#89b19e}
+#manual .manual-kp-key.is-op {--cap-top:#fff2ac;--cap-mid:#fed36a;--cap-edge:#b49542}
+#manual .manual-kp-key.is-back {--cap-top:#fbe3db;--cap-mid:#f1b4a2;--cap-edge:#b78372}
+#manual button.manual-kp-submit,#manual button.manual-kp-submit[data-kp-mode="equals"] {color:#4d2a0b;border:1px solid #b69143;background:linear-gradient(#fff09d,#ffce57 75%);box-shadow:inset 0 2px 1px #fff8cc,0 3px #ac803c;border-radius:.78rem}
+#manual .manual-kp-key:active,#manual button.manual-kp-submit:active {transform:translateY(2px);box-shadow:inset 0 1px 2px #76605244,0 1px var(--cap-edge,#ac803c)}
+#plans :is(#plan-wishes-title,#plan-payments-title)::before {content:"";display:inline-block;width:1.72em;height:1.52em;vertical-align:-.36em;margin-inline-end:.28em;background:url('../assets/objects/wishes.webp') center/contain no-repeat}
+#plans #plan-payments-title::before {background-image:url('../assets/objects/rocket.webp')}
+#shared-aa .aa-ticket-stage {background:transparent url('../assets/objects/aa.webp') center/contain no-repeat}
+#shared-aa .aa-ticket-stage>* {visibility:hidden}
+#settings .toy25-icon {background:transparent;border:0;box-shadow:none}
+#settings .toy25-icon img {width:100%;height:100%;object-fit:contain}
+#settings .profile-account::after {pointer-events:none}
+[data-toy-story-start] {background-image:url('../assets/objects/hamm.webp');background-repeat:no-repeat;background-size:auto 38%;background-position:96% 12%}
+html[data-ledger-theme="theme-25"] :is(dialog,[role="dialog"],.fluid-surface,.sheet-panel),
+#sheet,#record[open],#manual-panel .fluid-surface {background-color:var(--toy-cloud);backdrop-filter:none;-webkit-backdrop-filter:none}
+html[data-ledger-theme="theme-25"] dialog::backdrop,html[data-ledger-theme="theme-25"] :is(.sheet-scrim,.fluid-backdrop,.modal-backdrop) {backdrop-filter:none;-webkit-backdrop-filter:none}
+#sheet .month-grid-cell.is-selected {background:#a43c4b;color:white}
+#sheet .month-grid-cell.is-selected :is(.mc-top b,.mc-mid,.mc-cnt) {color:white}

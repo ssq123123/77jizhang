@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 128" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="bdCoral" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ef6850"/>
+      <stop offset="52%" stop-color="#d83f2c"/>
+      <stop offset="100%" stop-color="#b02415"/>
+    </linearGradient>
+    <linearGradient id="bdCushion" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="54%" stop-color="#fbf2ed"/>
+      <stop offset="86%" stop-color="#ede0d8"/>
+      <stop offset="100%" stop-color="#dbc3b7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Coral-Red Base Tray -->
+  <rect x="6" y="96" width="756" height="32" rx="16" fill="url(#bdCoral)"/>
+  <path d="M26 118 H742" stroke="#ff9d8b" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+
+  <!-- 5-Cushion Quilted White Inflatable Vinyl Bar -->
+  <rect x="8" y="14" width="752" height="100" rx="46" fill="url(#bdCushion)" stroke="#ffffff" stroke-width="2"/>
+  <rect x="9" y="15" width="750" height="98" rx="45" fill="none" stroke="#d8c0b4" stroke-width="1.2" opacity="0.8"/>
+
+  <!-- Top Glossy Highlight -->
+  <path d="M52 20 H716" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" opacity="0.92"/>
+
+  <!-- Stitched Seam Around Dock -->
+  <rect x="18" y="22" width="732" height="84" rx="38" fill="none" stroke="#dbc5ba" stroke-width="1.2" stroke-dasharray="5 4"/>
+
+  <!-- Soft Quilted Cushion Dividers Between the 5 Nav Slots -->
+  <g stroke="#dec8bd" stroke-width="1.8" stroke-linecap="round" opacity="0.72">
+    <path d="M156 20 Q152 64 156 108" fill="none"/>
+    <path d="M298 20 Q295 64 298 108" fill="none"/>
+    <path d="M470 20 Q473 64 470 108" fill="none"/>
+    <path d="M612 20 Q616 64 612 108" fill="none"/>
+  </g>
+
+  <!-- Quilt Tuft Creases Along Bottom Edge -->
+  <g stroke="#d8c0b4" stroke-width="1.6" stroke-linecap="round" opacity="0.68">
+    <line x1="82"  y1="104" x2="82"  y2="112"/>
+    <line x1="226" y1="104" x2="226" y2="112"/>
+    <line x1="542" y1="104" x2="542" y2="112"/>
+    <line x1="686" y1="104" x2="686" y2="112"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<resources>
+    <style name="BeikaOfficeTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#2C5888</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:statusBarColor">#1B385E</item>
+        <item name="android:navigationBarColor">#1B385E</item>
+        <item name="android:windowBackground">#1B385E</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="BeikaOfficeAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#2C5888</item>
+        <item name="android:colorBackground">#FFFDF8</item>
+        <item name="android:textColorPrimary">#18293F</item>
+    </style>
+</resources>

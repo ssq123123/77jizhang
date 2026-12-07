@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 724 292" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="cc-canvas" x1="0" y1="0" x2="724" y2="292" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2c5338"/>
+      <stop offset="0.5" stop-color="#20402a"/>
+      <stop offset="1" stop-color="#162e1e"/>
+    </linearGradient>
+    <linearGradient id="cc-paper" x1="22" y1="14" x2="700" y2="278" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fbf8ee"/>
+      <stop offset="0.6" stop-color="#f5efe0"/>
+      <stop offset="1" stop-color="#ebe2cd"/>
+    </linearGradient>
+    <linearGradient id="cc-brass" x1="0" y1="74" x2="34" y2="218" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f7e39c"/>
+      <stop offset="0.28" stop-color="#c99c42"/>
+      <stop offset="0.55" stop-color="#fbeaa8"/>
+      <stop offset="0.82" stop-color="#9c7123"/>
+      <stop offset="1" stop-color="#694911"/>
+    </linearGradient>
+    <radialGradient id="cc-rivet" cx="40%" cy="35%" r="65%">
+      <stop offset="0" stop-color="#fff0b3"/>
+      <stop offset="0.55" stop-color="#c6963b"/>
+      <stop offset="1" stop-color="#6b4b12"/>
+    </radialGradient>
+    <pattern id="cc-weave" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#ffffff" stroke-width="1" stroke-opacity="0.05"/>
+    </pattern>
+  </defs>
+
+  <!-- Right brown courier bag shoulder strap loop -->
+  <path d="M694 44 C716 48 723 68 722 104 L720 244 C719 268 708 280 690 282 L684 262 C698 260 704 252 705 234 L707 104 C708 78 701 66 688 64 Z" fill="#9c7343" stroke="#3c2812" stroke-width="1.8"/>
+  <path d="M700 56 L712 262" stroke="#d9b786" stroke-width="1.1" stroke-dasharray="5 4" opacity="0.65"/>
+
+  <!-- Outer Stitched Army-Green Canvas Courier Bag Body -->
+  <rect x="8" y="3" width="702" height="286" rx="19" fill="url(#cc-canvas)" stroke="#0f2215" stroke-width="2.2"/>
+  <rect x="8" y="3" width="702" height="286" rx="19" fill="url(#cc-weave)"/>
+
+  <!-- Perimeter Cream Saddle Stitching -->
+  <rect x="13.5" y="8.5" width="691" height="275" rx="15" stroke="#d9cca1" stroke-width="1.6" stroke-dasharray="7 5" opacity="0.88"/>
+
+  <!-- Inner Cream Ruled Manifest Sheet (y=13..279) -->
+  <path d="M22 13 L695 13 L699 38 L697 238 L685 279 L22 279 Z" fill="url(#cc-paper)" stroke="#bfb59b" stroke-width="1.4" stroke-linejoin="round"/>
+  <!-- Subtle horizontal manifest ledger lines -->
+  <g stroke="#ded6c1" stroke-width="1" stroke-dasharray="2 3">
+    <line x1="36" y1="84" x2="684" y2="84"/>
+    <line x1="36" y1="168" x2="684" y2="168"/>
+  </g>
+
+  <!-- Two Antique Brass Rivets tucked cleanly into Left Sheet Corners -->
+  <g>
+    <circle cx="35" cy="26" r="5.8" fill="url(#cc-rivet)" stroke="#4c350d" stroke-width="1.2"/>
+    <circle cx="35" cy="26" r="1.9" fill="#5b4010"/>
+    <circle cx="35" cy="266" r="5.8" fill="url(#cc-rivet)" stroke="#4c350d" stroke-width="1.2"/>
+    <circle cx="35" cy="266" r="1.9" fill="#5b4010"/>
+  </g>
+
+  <!-- Left Metallic Brass Clipboard Spring Clip -->
+  <g>
+    <rect x="6" y="78" width="28" height="136" rx="6" fill="#1d180e" opacity="0.32"/>
+    <rect x="2" y="74" width="26" height="136" rx="6" fill="url(#cc-brass)" stroke="#4a330b" stroke-width="1.8"/>
+    <rect x="10.5" y="89" width="12" height="106" rx="4.5" fill="url(#cc-brass)" stroke="#4a330b" stroke-width="1.4"/>
+    <line x1="6" y1="80" x2="6" y2="204" stroke="#fff7cc" stroke-width="1.7" stroke-linecap="round" opacity="0.8"/>
+    <line x1="14.5" y1="94" x2="14.5" y2="189" stroke="#fff8d6" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/>
+    <circle cx="15" cy="83" r="2.4" fill="#593e0e"/>
+    <circle cx="15" cy="201" r="2.4" fill="#593e0e"/>
+  </g>
+
+  <!-- Bottom-Right Diagonal Yellow "N 哪都通" Sealing Tape Corner -->
+  <g transform="translate(658 254) rotate(-25)">
+    <path d="M0 0 L68 0 L66 19 L2 19 Z" fill="#f5d245" stroke="#b58d15" stroke-width="1.2"/>
+    <path d="M8 14.5 L11 4.5 L14.5 4.5 L16.8 11 L18.8 4.5 L22 4.5 L19 14.5 L15.5 14.5 L13.2 8 L11.2 14.5 Z" fill="#145a32"/>
+    <text x="24" y="13.8" fill="#1d241b" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="9.5" font-weight="900">哪都通</text>
+  </g>
+</svg>

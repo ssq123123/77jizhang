@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 126" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="whiteBay" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbfcfd"/>
+      <stop offset="65%" stop-color="#f2f4f8"/>
+      <stop offset="100%" stop-color="#e3e7ee"/>
+    </linearGradient>
+    <linearGradient id="blueBay" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d74db"/>
+      <stop offset="55%" stop-color="#1563c2"/>
+      <stop offset="100%" stop-color="#0d4a99"/>
+    </linearGradient>
+    <linearGradient id="redBrick" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ef352a"/>
+      <stop offset="100%" stop-color="#c21910"/>
+    </linearGradient>
+    <linearGradient id="blueBrick" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2880e8"/>
+      <stop offset="100%" stop-color="#125bb5"/>
+    </linearGradient>
+    <linearGradient id="yelBrick" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffde33"/>
+      <stop offset="100%" stop-color="#dfa900"/>
+    </linearGradient>
+    <linearGradient id="whiteBrick" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dde2ea"/>
+    </linearGradient>
+    <linearGradient id="greenBrick" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#25a84b"/>
+      <stop offset="100%" stop-color="#11782e"/>
+    </linearGradient>
+
+    <g id="stRed">
+      <rect x="-11" y="2" width="22" height="9" rx="2.5" fill="url(#redBrick)" stroke="#9e120a" stroke-width="0.8"/>
+      <line x1="-8" y1="3.4" x2="8" y2="3.4" stroke="#ff8d85" stroke-width="1.3" stroke-linecap="round"/>
+    </g>
+    <g id="stBlue">
+      <rect x="-11" y="2" width="22" height="9" rx="2.5" fill="url(#blueBrick)" stroke="#0d4791" stroke-width="0.8"/>
+      <line x1="-8" y1="3.4" x2="8" y2="3.4" stroke="#85c1ff" stroke-width="1.3" stroke-linecap="round"/>
+    </g>
+    <g id="stYel">
+      <rect x="-11" y="2" width="22" height="9" rx="2.5" fill="url(#yelBrick)" stroke="#b58600" stroke-width="0.8"/>
+      <line x1="-8" y1="3.4" x2="8" y2="3.4" stroke="#fff6ad" stroke-width="1.3" stroke-linecap="round"/>
+    </g>
+    <g id="stWhite">
+      <rect x="-11" y="2" width="22" height="9" rx="2.5" fill="url(#whiteBrick)" stroke="#b8c0cc" stroke-width="0.8"/>
+      <line x1="-8" y1="3.4" x2="8" y2="3.4" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+    <g id="stGreen">
+      <rect x="-11" y="2" width="22" height="9" rx="2.5" fill="url(#greenBrick)" stroke="#0b5c21" stroke-width="0.8"/>
+      <line x1="-8" y1="3.4" x2="8" y2="3.4" stroke="#7ce398" stroke-width="1.3" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <!-- Raised Stud Caps along Top Interlocking Brick Strip -->
+  <use href="#stRed" x="14" y="0"/>
+  <use href="#stBlue" x="50" y="0"/>
+  <use href="#stBlue" x="88" y="0"/>
+  <use href="#stBlue" x="126" y="0"/>
+  <use href="#stBlue" x="164" y="0"/>
+  <use href="#stBlue" x="202" y="0"/>
+  <use href="#stBlue" x="240" y="0"/>
+  <use href="#stBlue" x="278" y="0"/>
+
+  <use href="#stYel" x="316" y="0"/>
+  <use href="#stYel" x="452" y="0"/>
+
+  <use href="#stWhite" x="490" y="0"/>
+  <use href="#stWhite" x="528" y="0"/>
+  <use href="#stWhite" x="566" y="0"/>
+
+  <use href="#stGreen" x="604" y="0"/>
+  <use href="#stGreen" x="642" y="0"/>
+  <use href="#stGreen" x="680" y="0"/>
+  <use href="#stGreen" x="718" y="0"/>
+  <use href="#stGreen" x="754" y="0"/>
+
+  <!-- Top Multi-Color Interlocking Trim Strip (y=9..24) -->
+  <rect x="0" y="9" width="28" height="16" fill="url(#redBrick)" stroke="#9e120a" stroke-width="0.8"/>
+  <rect x="28" y="9" width="272" height="16" fill="url(#blueBrick)" stroke="#0e4994" stroke-width="0.8"/>
+  <rect x="300" y="9" width="168" height="16" fill="url(#yelBrick)" stroke="#b58600" stroke-width="0.8"/>
+  <rect x="468" y="9" width="118" height="16" fill="url(#whiteBrick)" stroke="#bec6d2" stroke-width="0.8"/>
+  <rect x="586" y="9" width="182" height="16" fill="url(#greenBrick)" stroke="#0c5e22" stroke-width="0.8"/>
+  <line x1="0" y1="10.5" x2="768" y2="10.5" stroke="#ffffff" stroke-width="1.2" opacity="0.42"/>
+
+  <!-- Left Red End-Post + Left White Side Bay (首页, 明细) -->
+  <rect x="0" y="24" width="28" height="102" fill="url(#redBrick)" stroke="#981109" stroke-width="0.9"/>
+  <rect x="28" y="24" width="272" height="102" rx="4" fill="url(#whiteBay)" stroke="#cfd6e0" stroke-width="1"/>
+  <line x1="30" y1="25.5" x2="298" y2="25.5" stroke="#ffffff" stroke-width="1.6"/>
+
+  <!-- Center Royal-Blue Bay (记一笔) -->
+  <rect x="300" y="22" width="168" height="104" rx="5" fill="url(#blueBay)" stroke="#0b3f82" stroke-width="1.1"/>
+  <line x1="303" y1="23.8" x2="465" y2="23.8" stroke="#6db3ff" stroke-width="1.6" opacity="0.7"/>
+
+  <!-- Right White Side Bay (计划, 我的) + Right Green End-Post -->
+  <rect x="468" y="24" width="272" height="102" rx="4" fill="url(#whiteBay)" stroke="#cfd6e0" stroke-width="1"/>
+  <line x1="470" y1="25.5" x2="738" y2="25.5" stroke="#ffffff" stroke-width="1.6"/>
+  <rect x="740" y="24" width="28" height="102" fill="url(#greenBrick)" stroke="#0c5c21" stroke-width="0.9"/>
+</svg>

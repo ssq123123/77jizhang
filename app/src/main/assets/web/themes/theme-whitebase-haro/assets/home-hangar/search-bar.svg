@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 712 71" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wb-sb-rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e5ebf3"/>
+      <stop offset=".5" stop-color="#d5deea"/>
+      <stop offset="1" stop-color="#bec9d8"/>
+    </linearGradient>
+    <linearGradient id="wb-sb-well" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef2f7"/>
+      <stop offset=".25" stop-color="#f5f7fb"/>
+      <stop offset="1" stop-color="#ebeef4"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer chamfered mecha tactical bar -->
+  <polygon points="15,1.6 697,1.6 710.4,15 710.4,56 697,69.4 15,69.4 1.6,56 1.6,15" fill="url(#wb-sb-rim)" stroke="#1b2330" stroke-width="2.4" stroke-linejoin="round"/>
+  <polyline points="4,16 16,4 696,4 708,16" fill="none" stroke="#ffffff" stroke-width="1.6" opacity=".88"/>
+  <!-- Inner recessed white-steel well -->
+  <polygon points="19,8 693,8 704,19 704,52 693,63 19,63 8,52 8,19" fill="url(#wb-sb-well)" stroke="#b3bfd0" stroke-width="1.2" stroke-linejoin="round"/>
+</svg>

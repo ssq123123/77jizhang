@@ -1,0 +1,1037 @@
+/* Theme 10 ("鹅城账房与现大洋 · theme-goosecity-counter") — Ultra-HD Home & Bottom Navigation Rebuild.
+   Strictly scoped under html[data-ledger-theme="theme-goosecity-counter"] and targeting ONLY
+   .tab-window.home-window, #home, and #primary-navigation so all non-home desks stay untouched. */
+
+html[data-ledger-theme="theme-goosecity-counter"] {
+  --gc-ru: min(0.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --gc-hd-canvas: #f5efdc;
+  --gc-hd-walnut: #362417;
+  --gc-hd-cinnabar: #a83222;
+  --gc-hd-ink: #18130c;
+  --gc-hd-muted: #56422f;
+  --gc-hd-nav-h: max(58px, calc(116 * var(--gc-ru)));
+}
+
+/* ---------- 1. Sunlit Sepia-Parchment Canvas & Goosecity Diaolou + Steam Train Header ---------- */
+html[data-ledger-theme="theme-goosecity-counter"] .tab-window.home-window {
+  --gc-counter-height: 0px;
+  --hub-wash: var(--gc-hd-canvas);
+  --home-status-scene-content: none;
+  --home-status-scene: none;
+  --home-status-tint: rgba(54, 36, 23, 0.16);
+  background: var(--gc-hd-canvas) url("assets/home-goosecity/diaolou-train-header.webp") center top / 100% auto no-repeat;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] .home-window > #home.service-home,
+.native-app html[data-ledger-theme="theme-goosecity-counter"] .home-window > #home.service-home,
+html[data-ledger-theme="theme-goosecity-counter"] .native-app .home-window > #home.service-home {
+  bottom: 0;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home.service-home {
+  --hub-edge: calc(26 * var(--gc-ru));
+  --hub-gap: calc(12 * var(--gc-ru));
+  --hub-wash: var(--gc-hd-canvas);
+  --budget-nav-clearance: calc(var(--gc-hd-nav-h) + 1.15rem);
+  background:
+    radial-gradient(ellipse 95% 28% at 50% 18%, rgba(255, 248, 232, 0.4), transparent 72%),
+    linear-gradient(180deg, #f4ecda 0%, #f7f2df 52%, #f4ecd6 100%);
+  color: var(--gc-hd-ink);
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home.service-home::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .gc-diaolou-header {
+  display: block;
+  inline-size: 100%;
+  block-size: max(88px, calc(222 * var(--gc-ru) - var(--home-status-inset, 0px) * 0.25));
+  margin-block-start: calc(0px - var(--home-status-inset, 0px));
+  object-fit: cover;
+  object-position: center 48%;
+  background: #ead1a3;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* ---------- 2. Carved Walnut & Brass Search Capsule + Dog-Eared Parchment Ticket Rail ---------- */
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-search-zone {
+  position: relative;
+  z-index: 2;
+  margin-block-start: calc(-32 * var(--gc-ru));
+  padding: 0 calc(26 * var(--gc-ru)) calc(8 * var(--gc-ru));
+  gap: calc(12 * var(--gc-ru));
+  background: linear-gradient(180deg, rgba(243, 235, 217, 0) 0%, rgba(243, 235, 217, 0.88) 42%, var(--gc-hd-canvas) 68%);
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-search-capsule {
+  position: relative;
+  min-height: max(38px, calc(74 * var(--gc-ru)));
+  padding: calc(8 * var(--gc-ru)) calc(38 * var(--gc-ru)) calc(8 * var(--gc-ru)) calc(48 * var(--gc-ru));
+  gap: calc(9 * var(--gc-ru));
+  border: 0;
+  border-radius: 999px;
+  background: transparent url("assets/home-goosecity/walnut-search.webp") center / 100% 100% no-repeat;
+  box-shadow: 0 2px 4px rgba(42, 24, 11, 0.15);
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-omni-icon {
+  flex: none;
+  inline-size: max(18px, calc(34 * var(--gc-ru)));
+  block-size: max(18px, calc(34 * var(--gc-ru)));
+  border-radius: 0;
+  background: transparent url("assets/home-goosecity/yuan-magnifier.webp") center / contain no-repeat;
+  color: transparent;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-omni-icon svg {
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-omni-copy b {
+  color: #17130f;
+  font-size: max(10.5px, calc(22.3 * var(--gc-ru)));
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-omni-cta {
+  flex: none;
+  height: max(23px, calc(43 * var(--gc-ru)));
+  padding: 0 calc(16 * var(--gc-ru));
+  border: 1.4px solid #6b1a0e;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #cb422c 0%, var(--gc-hd-cinnabar) 54%, #822013 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 212, 184, 0.52), 0 2px 4px rgba(56, 20, 10, 0.28);
+  color: #fff9ef;
+  font-size: max(11px, calc(24 * var(--gc-ru)));
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-quick-rail {
+  justify-content: center;
+  align-items: center;
+  gap: calc(11 * var(--gc-ru));
+  padding: 0 calc(6 * var(--gc-ru));
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-rail-label {
+  margin: 0 calc(2 * var(--gc-ru)) 0 calc(4 * var(--gc-ru));
+  color: #22160c;
+  font-size: max(11.5px, calc(23.5 * var(--gc-ru)));
+  font-weight: 650;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-rail-face svg {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-rail-chip {
+  min-height: max(22px, calc(40 * var(--gc-ru)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-rail-chip .hub-rail-face {
+  height: max(22px, calc(40 * var(--gc-ru)));
+  padding: 0 calc(16 * var(--gc-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-goosecity/ticket-stub.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 1.5px 2.5px rgba(68, 46, 22, 0.16));
+  color: #24170c;
+  font-size: max(10px, calc(22 * var(--gc-ru)));
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  white-space: nowrap;
+}
+
+/* ---------- 3. Four Primary Walnut & Brass Counter Plaques ---------- */
+html[data-ledger-theme="theme-goosecity-counter"] #home :is(.hub-primary, .hub-services) .hub-icon::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-primary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: calc(12 * var(--gc-ru));
+  padding: calc(9 * var(--gc-ru)) var(--hub-edge) calc(15 * var(--gc-ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-primary .hub-service {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  aspect-ratio: 176 / 180;
+  min-height: 0;
+  padding: calc(11 * var(--gc-ru)) calc(5 * var(--gc-ru)) calc(15 * var(--gc-ru));
+  gap: 0;
+  border: 0;
+  border-radius: calc(14 * var(--gc-ru));
+  background: transparent url("assets/home-goosecity/walnut-plaque.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 2px rgba(38, 22, 10, 0.22));
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-primary .hub-icon {
+  position: relative;
+  width: 91%;
+  height: 70%;
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-primary .hub-icon > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: auto;
+  padding: 0;
+  object-fit: contain;
+  filter: drop-shadow(0 1px 1.5px rgba(18, 10, 5, 0.35));
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-primary .hub-label {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  width: 72%;
+  height: calc(30 * var(--gc-ru));
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #221409;
+  font-size: max(11.5px, calc(26 * var(--gc-ru)));
+  font-weight: 650;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-service .hub-badge:not([hidden]) {
+  z-index: 3;
+  left: auto;
+  right: 2%;
+  top: -2%;
+  min-width: max(16px, calc(28 * var(--gc-ru)));
+  height: max(16px, calc(28 * var(--gc-ru)));
+  padding: 0 calc(6 * var(--gc-ru));
+  border: 1.5px solid #f7dfa0;
+  background: linear-gradient(180deg, #cf3f29, #8f2213);
+  color: #fffaf0;
+  box-shadow: 0 2px 5px rgba(28, 14, 6, 0.45);
+}
+
+/* ---------- 4. Ten Secondary Stone-Arch Diaolou Window Niches ---------- */
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-body {
+  min-height: 0;
+  padding: 0 var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-services {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  column-gap: calc(11 * var(--gc-ru));
+  row-gap: calc(14 * var(--gc-ru));
+  padding: 0;
+  margin: 0 0 calc(13 * var(--gc-ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-services .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 0;
+  padding: 0;
+  gap: calc(3 * var(--gc-ru));
+  border: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-services .hub-icon {
+  position: relative;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 136 / 114;
+  border: 0;
+  background: transparent url("assets/home-goosecity/stone-arch-niche.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: none;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-services .hub-icon > img {
+  position: absolute;
+  inset: 26% 15% 4%;
+  width: 70%;
+  height: 70%;
+  margin: 0;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-services .hub-label {
+  margin-block-start: calc(-5 * var(--gc-ru));
+  color: #22150b;
+  font-size: clamp(10px, calc(23.5 * var(--gc-ru)), 16px);
+  font-weight: 600;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+/* ---------- 5. Monthly Budget Cockpit: Walnut & Brass Ledger Chest + Train Track ---------- */
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-cockpit {
+  margin: 0 0 calc(12 * var(--gc-ru));
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home #hub-month-budget,
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-cockpit-stage,
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-cockpit[data-has-dock] .hub-cockpit-stage,
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-cockpit-stage.is-over {
+  position: relative;
+  overflow: visible;
+  border: 0;
+  border-radius: calc(18 * var(--gc-ru));
+  background: transparent url("assets/home-goosecity/goosecity-cockpit.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 2.5px rgba(42, 24, 11, 0.2));
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-stage-btn,
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-stage-btn:not(.is-unconfigured) {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: calc(22 * var(--gc-ru)) calc(36 * var(--gc-ru)) calc(16 * var(--gc-ru));
+  border: 0;
+  background: transparent !important;
+  color: var(--gc-hd-ink);
+  text-align: left;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-stage-eyebrow {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: calc(8 * var(--gc-ru));
+  margin-block-end: calc(10 * var(--gc-ru));
+  padding-block-end: calc(8 * var(--gc-ru));
+  border-block-end: 1px solid rgba(188, 158, 112, 0.55);
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-eyebrow-left {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: calc(10 * var(--gc-ru));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-stage-title {
+  color: #1c1108;
+  font-size: max(14.5px, calc(31 * var(--gc-ru)));
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-status-chip {
+  height: max(19px, calc(34 * var(--gc-ru)));
+  padding: 0 calc(13 * var(--gc-ru));
+  gap: calc(6 * var(--gc-ru));
+  border-radius: 999px;
+  font-size: max(10px, calc(20 * var(--gc-ru)));
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-status-chip.is-mint {
+  background: #61927b;
+  border: 1px solid #4b7764;
+  color: #f9fdf9;
+  box-shadow: inset 0 1px 0 rgba(214, 245, 221, 0.35);
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-status-chip.is-mint i {
+  inline-size: max(6px, calc(10.5 * var(--gc-ru)));
+  block-size: max(6px, calc(10.5 * var(--gc-ru)));
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 0 4px rgba(255, 255, 255, 0.7);
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-status-chip.is-butter {
+  background: #876023;
+  border: 1.3px solid #593d12;
+  color: #fff4d4;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-status-chip.is-danger {
+  background: #9e2d1d;
+  border: 1.3px solid #69190e;
+  color: #fff2ee;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-stage-total {
+  margin-inline-start: auto;
+  gap: calc(3 * var(--gc-ru));
+  color: #362516;
+  font-size: max(11px, calc(23 * var(--gc-ru)));
+  font-weight: 550;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-stage-total b {
+  color: #1c1108;
+  font-weight: 600;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-stage-total svg {
+  width: calc(19 * var(--gc-ru));
+  height: calc(19 * var(--gc-ru));
+  color: #4f3924;
+}
+
+/* Cockpit Hero Row: Left Remaining + Center Gavel/9-Dot Mask/Silver Yuan + Right Riveted Silver Plate */
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-cp-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(8 * var(--gc-ru));
+  min-height: calc(108 * var(--gc-ru));
+  margin: calc(2 * var(--gc-ru)) 0 calc(8 * var(--gc-ru));
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-hero-main {
+  position: relative;
+  z-index: 2;
+  flex: 0 0 auto;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-hero-caption {
+  display: block;
+  margin-bottom: calc(4 * var(--gc-ru));
+  color: #3a291a;
+  font-size: max(11px, calc(23 * var(--gc-ru)));
+  font-weight: 500;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-hero-figure {
+  color: #180f07;
+  line-height: 1.02;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: #180f07;
+  font-size: max(22px, calc(46 * var(--gc-ru)));
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-hero-figure.is-long .hub-fig-sym,
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-hero-figure.is-long .hub-fig-int,
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-hero-figure.is-long .hub-fig-dec {
+  font-size: max(17px, calc(36 * var(--gc-ru)));
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-hero-figure.is-danger .hub-fig-sym,
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-hero-figure.is-danger .hub-fig-int,
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-hero-figure.is-danger .hub-fig-dec {
+  color: var(--gc-hd-cinnabar);
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-clay-art,
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-unconf-art {
+  content: url("assets/home-goosecity/gavel-mahjong-yuan.webp");
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-clay-art {
+  position: absolute;
+  z-index: 1;
+  left: 52%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: calc(205 * var(--gc-ru));
+  height: calc(112 * var(--gc-ru));
+  max-width: none;
+  margin: 0;
+  object-fit: fill;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-safe-plinth {
+  position: relative;
+  z-index: 2;
+  flex: 0 0 auto;
+  min-width: calc(184 * var(--gc-ru));
+  padding: calc(10 * var(--gc-ru)) calc(12 * var(--gc-ru));
+  border: 0;
+  border-radius: calc(11 * var(--gc-ru));
+  background: transparent url("assets/home-goosecity/silver-safe-plate.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-safe-top {
+  justify-content: center;
+  gap: 0;
+  margin-bottom: calc(3 * var(--gc-ru));
+  color: #24292e;
+  font-size: max(10px, calc(20.5 * var(--gc-ru)));
+  font-weight: 550;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-safe-top em.is-warn {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.12em;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-safe-val {
+  justify-content: center;
+  line-height: 1.06;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #14181c;
+  font-size: max(14px, calc(31.5 * var(--gc-ru)));
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Steam-Train Iron Track + Stacked Silver Yuan Coins + Brass Arch Gate + Brass Plaque */
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-ruler-ticks {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-ruler-block {
+  position: relative;
+  z-index: 2;
+  padding-top: calc(2 * var(--gc-ru));
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-ruler-block::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(4 * var(--gc-ru));
+  height: calc(40 * var(--gc-ru));
+  background: url("assets/home-goosecity/yuan-rail-track.webp") center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-ruler-wrap {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  width: calc(100% - 66 * var(--gc-ru));
+  height: calc(44 * var(--gc-ru));
+  margin: 0 0 calc(8 * var(--gc-ru));
+  padding: 0;
+  background: transparent;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-ruler-track {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: calc(36 * var(--gc-ru));
+  transform: translateY(calc(-6 * var(--gc-ru)));
+  overflow: hidden;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .toy25-calendar-fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  z-index: 2;
+  display: block !important;
+  border-radius: 0;
+  background: url("assets/home-goosecity/yuan-coin-repeat.webp") right center / calc(190 * var(--gc-ru)) calc(35 * var(--gc-ru)) no-repeat;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-ruler-burn {
+  position: absolute;
+  left: 0;
+  bottom: calc(4 * var(--gc-ru));
+  height: calc(6 * var(--gc-ru));
+  z-index: 1;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(212, 152, 52, 0.52), rgba(212, 152, 52, 0.14));
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-ruler-reserved {
+  position: absolute;
+  bottom: calc(4 * var(--gc-ru));
+  height: calc(5 * var(--gc-ru));
+  background: rgba(68, 114, 138, 0.45);
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-ruler-pin {
+  position: absolute;
+  z-index: 4;
+  top: 50%;
+  width: 0;
+  height: calc(48 * var(--gc-ru));
+  transform: translateY(-65%);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-pin-dot {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translate(-45%, -52%);
+  width: calc(16 * var(--gc-ru));
+  height: max(26px, calc(50 * var(--gc-ru)));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-goosecity/brass-arch-gate.webp") center / contain no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-pin-tag {
+  position: absolute;
+  left: calc(13 * var(--gc-ru));
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: max(20px, calc(36 * var(--gc-ru)));
+  margin: 0;
+  padding: 0 calc(16 * var(--gc-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-goosecity/brass-pin-plaque.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: #1f1307;
+  font-size: max(10px, calc(23 * var(--gc-ru)));
+  font-weight: 650;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-story-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  padding-inline: 0 !important;
+  padding-top: calc(6 * var(--gc-ru));
+  border-top: 0;
+  gap: 0.22rem;
+  color: #2c1e12;
+  font-size: max(10.5px, calc(23 * var(--gc-ru)));
+  font-weight: 500;
+  line-height: 1.25;
+  text-align: center;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-story-row b {
+  color: #191008;
+  font-weight: 600;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-story-row .is-coral b {
+  color: var(--gc-hd-cinnabar);
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-story-row .is-sky b {
+  color: #2b5468;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-story-row small,
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-story-sep {
+  color: #54402c;
+  font-size: inherit;
+}
+
+/* Unconfigured Budget State */
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-stage-btn.is-unconfigured {
+  display: flex;
+  align-items: center;
+  min-height: calc(182 * var(--gc-ru));
+  padding: calc(22 * var(--gc-ru)) calc(34 * var(--gc-ru));
+  gap: calc(16 * var(--gc-ru));
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home .hub-unconf-art {
+  width: calc(134 * var(--gc-ru));
+  height: calc(92 * var(--gc-ru));
+}
+
+/* ---------- 6. Active Accounts (#hub-channel) & Aged Parchment Motto Strip ---------- */
+html[data-ledger-theme="theme-goosecity-counter"] #home.service-home .hub-channel {
+  margin: 0 0 calc(0px - var(--budget-nav-clearance));
+  padding: 0 0 calc(var(--budget-nav-clearance) + 0.85rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home.service-home .hub-sticky-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(10 * var(--gc-ru));
+  margin: 0 0 calc(10 * var(--gc-ru));
+  padding: calc(2 * var(--gc-ru)) 0;
+  border: 0;
+  border-radius: 0;
+  background: var(--gc-hd-canvas);
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home.service-home .hub-crown {
+  flex: none;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-goosecity-counter"] #home.service-home .hub-crown-actions {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home.service-home .hub-crown-title {
+  margin: 0;
+  color: #1e130a;
+  font-size: max(14.5px, calc(30.5 * var(--gc-ru)));
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home.service-home .hub-seg-bar {
+  flex: 1 1 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1.48fr;
+  gap: calc(7 * var(--gc-ru));
+  min-width: 0;
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home.service-home .hub-seg-btn {
+  min-width: 0;
+  min-height: max(24px, calc(43 * var(--gc-ru)));
+  height: max(24px, calc(43 * var(--gc-ru)));
+  padding: 0 calc(6 * var(--gc-ru));
+  border: 0;
+  border-radius: 999px;
+  background: transparent url("assets/home-goosecity/walnut-pill.webp") center / 100% 100% no-repeat;
+  box-shadow: 0 1px 2px rgba(38, 22, 10, 0.2);
+  color: #f4e7ce;
+  font-size: max(10px, calc(23 * var(--gc-ru)));
+  font-weight: 550;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  background: transparent url("assets/home-goosecity/cinnabar-pill.webp") center / 100% 100% no-repeat;
+  box-shadow: 0 2px 6px rgba(120, 32, 18, 0.28);
+  color: #fffaf0;
+  font-weight: 600;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home.service-home .hub-seg-btn i {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home.service-home .hub-feed {
+  gap: calc(14 * var(--gc-ru));
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #home.service-home #hub-feed::before {
+  content: "年末大计：吃着火锅攒够心愿银两 · 账目一清二楚";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: calc(48 * var(--gc-ru));
+  height: calc(48 * var(--gc-ru));
+  padding: 0 calc(22 * var(--gc-ru));
+  border: 0;
+  border-radius: calc(8 * var(--gc-ru));
+  background: linear-gradient(#f1e5c780, #f1e5c780), url("assets/home-goosecity/parchment-motto.webp") center / 100% 100% no-repeat;
+  filter: none;
+  color: #21140a;
+  font-size: max(11px, calc(25 * var(--gc-ru)));
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: none;
+}
+
+/* Below-the-fold Ledger Feed Cards on #home */
+html[data-ledger-theme="theme-goosecity-counter"] #home :is(.hub-spotlight, .hub-ed-sheet, .hub-gauge-card, .hub-stage-hero, .hub-empty-stage) {
+  border: 1.5px solid #bfa074;
+  border-radius: calc(14 * var(--gc-ru));
+  background: linear-gradient(180deg, #fcf6e8 0%, #f4e7ce 100%);
+  box-shadow: inset 0 1px 0 #ffffff, 0 3px 8px rgba(54, 36, 18, 0.14);
+  color: var(--gc-hd-ink);
+}
+
+/* ---------- 7. Carved Dark Mahogany Counter Bottom Navigation (#primary-navigation) ---------- */
+html[data-ledger-theme="theme-goosecity-counter"] #primary-navigation.bottom-nav.budget-nav {
+  grid-template-columns: 1fr 1fr 1.24fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--gc-hd-nav-h);
+  bottom: 0;
+  padding: 0 calc(6 * var(--gc-ru));
+  gap: 0;
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-goosecity/mahogany-dock.webp") center bottom / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 -1px 2px rgba(24, 13, 6, 0.28));
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #primary-navigation.bottom-nav.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #primary-navigation .nav-item,
+html[data-ledger-theme="theme-goosecity-counter"] #primary-navigation .nav-item[aria-current] {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0 !important;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #eadbc0;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #primary-navigation .nav-item[aria-current="page"] {
+  background: radial-gradient(circle at 50% 60%, rgba(245, 212, 142, 0.16) 0%, transparent 68%);
+  color: #fff7e2;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-goosecity-counter"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  inset: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(2 * var(--gc-ru));
+  width: 100%;
+  height: 100%;
+  padding: calc(22 * var(--gc-ru)) 0 calc(7 * var(--gc-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #primary-navigation .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(29px, calc(60 * var(--gc-ru)));
+  height: max(29px, calc(60 * var(--gc-ru)));
+  filter: drop-shadow(0 2px 3px rgba(16, 8, 3, 0.55));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #primary-navigation .nav-item .nav-face > span {
+  position: static;
+  display: block !important;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: inherit;
+  font-size: max(10.5px, calc(27 * var(--gc-ru)));
+  font-weight: 600;
+  line-height: 1.15;
+  white-space: nowrap;
+  text-shadow: 0 1px 2px rgba(16, 8, 3, 0.85);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #primary-navigation [aria-current="page"] .nav-face > span {
+  color: #fff8e6;
+  font-weight: 600;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #primary-navigation #manual-add {
+  z-index: 3;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #primary-navigation #manual-add .nav-face {
+  position: relative;
+  justify-content: flex-end;
+  padding-top: calc(6 * var(--gc-ru));
+  padding-bottom: calc(7 * var(--gc-ru));
+  gap: calc(2 * var(--gc-ru));
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #primary-navigation #manual-add .nav-face > svg {
+  position: absolute;
+  bottom: calc(-2 * var(--gc-ru));
+  width: calc(164 * var(--gc-ru));
+  height: calc(136 * var(--gc-ru));
+  margin: 0;
+  overflow: visible;
+  filter: drop-shadow(0 3px 6px rgba(28, 8, 4, 0.58));
+}
+
+html[data-ledger-theme="theme-goosecity-counter"] #primary-navigation #manual-add .nav-face > span {
+  position: relative;
+  z-index: 1;
+  color: #fce7b2;
+  font-weight: 650;
+}
+
+/* ---------- 8. Narrow 320px Viewport Safeguards ---------- */
+@media (max-width: 380px) {
+  html[data-ledger-theme="theme-goosecity-counter"] #home.service-home .hub-sticky-head {
+    flex-direction: column;
+    align-items: stretch;
+    gap: calc(7 * var(--gc-ru));
+  }
+  html[data-ledger-theme="theme-goosecity-counter"] #home .hub-clay-art {
+    width: calc(158 * var(--gc-ru));
+    height: calc(92 * var(--gc-ru));
+  }
+}
+
+@media (max-width: 360px) {
+  html[data-ledger-theme="theme-goosecity-counter"] #home .hub-search-zone {
+    padding-inline: calc(10 * var(--gc-ru));
+  }
+  html[data-ledger-theme="theme-goosecity-counter"] #home .hub-search-capsule {
+    padding-inline: calc(20 * var(--gc-ru)) calc(14 * var(--gc-ru));
+  }
+  html[data-ledger-theme="theme-goosecity-counter"] #home .hub-omni-cta {
+    padding-inline: calc(13 * var(--gc-ru));
+  }
+  html[data-ledger-theme="theme-goosecity-counter"] #home .hub-quick-rail {
+    gap: calc(4 * var(--gc-ru));
+    padding-inline: calc(2 * var(--gc-ru));
+  }
+  html[data-ledger-theme="theme-goosecity-counter"] #home .hub-rail-chip .hub-rail-face {
+    padding-inline: calc(9 * var(--gc-ru));
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-goosecity-counter"] #home .hub-primary,
+  html[data-ledger-theme="theme-goosecity-counter"] #home .hub-body {
+    padding-inline: calc(14 * var(--gc-ru));
+  }
+  html[data-ledger-theme="theme-goosecity-counter"] #home .hub-services {
+    column-gap: calc(6 * var(--gc-ru));
+  }
+  html[data-ledger-theme="theme-goosecity-counter"] #home .hub-services .hub-label {
+    font-size: 9px;
+    letter-spacing: -0.04em;
+  }
+  html[data-ledger-theme="theme-goosecity-counter"] #home .hub-stage-btn,
+  html[data-ledger-theme="theme-goosecity-counter"] #home .hub-stage-btn:not(.is-unconfigured) {
+    padding-inline: calc(22 * var(--gc-ru));
+  }
+  html[data-ledger-theme="theme-goosecity-counter"] #home .hub-clay-art {
+    display: none;
+  }
+  html[data-ledger-theme="theme-goosecity-counter"] #home .hub-safe-plinth {
+    min-width: calc(156 * var(--gc-ru));
+    padding-inline: calc(10 * var(--gc-ru));
+  }
+  html[data-ledger-theme="theme-goosecity-counter"] #home .hub-story-row {
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-goosecity-counter"] #home.service-home #hub-feed::before {
+    font-size: 10px;
+    padding-inline: 10px;
+  }
+}

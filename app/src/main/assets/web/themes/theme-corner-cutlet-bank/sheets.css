@@ -1,0 +1,100 @@
+#manual-panel,#record-panel {border-color: var(--cutlet-edge); background: var(--cutlet-cloth)}
+#manual .manual-folder {
+  --folder-paper: var(--cutlet-paper); --folder-stock: #f2d9ce;
+  --folder-backing-deep: #cfb59b; --folder-backing-mid: #efdecc; --folder-desk: #f6ecde;
+}
+#manual .manual-card.manual-folder-paper {
+  background: var(--cutlet-stitch) left top .3rem / auto 1px repeat-x,var(--cutlet-paper);
+  border-color: var(--cutlet-edge); box-shadow: inset .17rem 0 #e5c4b4,var(--cutlet-seam-shadow);
+}
+#manual .manual-hero-ring {
+  border: 1px dashed #be957b; background: #f9eadb; box-shadow: inset 0 0 0 .14rem #fff7ec;
+}
+#manual .manual-hero-edit-badge {background: #976348; color: white}
+#manual .manual-hero-swap-chip {border: 1px dashed #c7a386; background: #fcf1e2; color: #7c5139}
+#manual #manual-all .manual-all-orb {background: url('assets/objects/books.webp') center / contain no-repeat; border: 0; box-shadow: none}
+#manual #manual-all .manual-all-dots {visibility: hidden}
+#manual .manual-option.active .manual-object,#sheet .manual-option.active .manual-object,
+#sheet .manual-catalog label:has(input:checked) .manual-object {
+  outline: 2px dashed #9e6048; outline-offset: 0; background-color: #fbebdf;
+}
+#manual .manual-object img,#sheet .manual-object img,#sheet .category-icon-tile img {object-fit: contain}
+#manual .manual-keypad-dock {
+  border-top: 1px solid var(--cutlet-edge); background: var(--cutlet-stitch) left top .2rem / auto 1px repeat-x,
+    linear-gradient(#fff9ed93,#fff9ed93),var(--cutlet-gingham),#fff1e0;
+  box-shadow: inset 0 .1rem #fffcf5,0 -.15rem .42rem #795e4622;
+}
+#manual .manual-kp-key {
+  border: 1px solid #c3a98f; border-radius: .74rem .65rem .76rem .69rem;
+  background: var(--cutlet-paper); color: var(--cutlet-ink); font-variant-numeric: tabular-nums;
+  box-shadow: inset 0 0 0 .13rem #fff7ea,0 .1rem #c7b098;
+}
+#manual .manual-kp-key:is(.is-op,.is-back) {background: #f4dfd4; border-color: #be9680; color: #813f2e}
+#manual .manual-kp-chip.is-active {background: #f8e3d8; border: 1px dashed #a76f54; color: #81402f}
+#manual button.manual-kp-submit,#manual button.manual-kp-submit[data-kp-mode="equals"] {
+  color: #fffdf6; background: var(--t2-cta); border: 1px dashed #f7d7c7;
+  border-radius: .85rem; box-shadow: 0 .1rem #9c6551;
+}
+#manual[data-direction="income"] .manual-kp-key.is-op {background: var(--t2-mint-bg); border-color: var(--t2-mint-edge); color: var(--t2-mint-ink)}
+#manual[data-direction="income"] button.manual-kp-submit {background: var(--t2-mint-cta); border-color: #c7dabd}
+#manual :is(.manual-kp-key,.manual-kp-submit):active {box-shadow: inset 0 .1rem .19rem #714c3244}
+#manual :is(.manual-kp-key,.manual-kp-submit):disabled {opacity: .56}
+#sheet[open],#detailDialog[open] {border-color: var(--cutlet-edge); color: var(--cutlet-ink); background-color: var(--cutlet-paper)}
+#sheet .sheet-heading,#detailDialog .sheet-heading {
+  background: var(--cutlet-stitch) left bottom / auto 1px repeat-x,var(--cutlet-cloth);
+  border-color: var(--cutlet-rule);
+}
+#sheet .sheet-close {border: 1px solid var(--cutlet-edge); background: #f5eadc; color: #654e3d}
+#sheet :is(.selection-list,.category-picker,.record-picker-subs,.manual-catalog) {background-color: var(--cutlet-paper)}
+#sheet :is(.sheet-row,.selection-row,.category-picker-section) {border-color: var(--cutlet-rule)}
+#sheet .selection-row[aria-selected="true"],#sheet .sheet-row[aria-pressed="true"] {
+  border-color: #a77458; background: #f7e8d7; color: #73442f;
+}
+#sheet .manual-check {background: #85513c; color: white}
+#sheet .manual-caption {color: var(--cutlet-ink)}
+#sheet .month-grid-picker .alm-summary-row {
+  background: linear-gradient(90deg,#f6e9d8 40%,#f8ecdfeb 70%,#f8ecd9a1),url('assets/objects/calendar.webp') right .55rem center / auto 92% no-repeat;
+  border: 1px dashed var(--cutlet-thread);
+}
+#sheet .month-grid-picker .alm-year-text {color: var(--cutlet-ink)}
+#sheet .alm-year-step-btn,#sheet .alm-mode-seg {background: #f6ecde; border-color: var(--cutlet-edge)}
+#sheet .alm-mode-seg > button.is-active,#sheet .alm-dir-pill.is-active {background: #e5eedb; color: #3c6041; border-color: #99ae90}
+#sheet .month-grid-cells {background-color: transparent}
+#sheet .month-grid-cell {background: #fffaf2; border: 1px solid #d9c6b1}
+#sheet .month-grid-cell.is-selected,#sheet .yr-row.is-selected,#sheet .yr-grid-pill.is-selected {
+  background: var(--t2-cta); border: 1px dashed #ffddd0; color: white; box-shadow: 0 0 0 1px #974530;
+}
+#sheet .month-grid-cell:disabled {background: #f0e9df; border-color: #e2d5c6}
+#sheet .month-grid-picker .alm-footer {background: var(--cutlet-paper); border-top: 1px dashed var(--cutlet-thread)}
+#sheet :is(.bc-sheet-head-custom,.gs-sheet-head,.t2-ph-scroll,.aa-ticket-head,.wcs-photo-slot),
+#detailDialog .card {border-color: var(--cutlet-rule); background-color: var(--cutlet-paper)}
+#sheet[open]:has(> #sheet-content > .action-confirm-art) {
+  background: var(--cutlet-stitch) left top .34rem / auto 1px repeat-x,var(--cutlet-cloth);
+  border: 1px solid var(--cutlet-edge);
+}
+#sheet .sheet-actions.action-confirm-actions > button {border: 1px solid var(--cutlet-edge)}
+#sheet .sheet-actions.action-confirm-actions > .danger {background: var(--t2-danger); border-color: #943c2d; color: white}
+#sheet .category-icon-tile input:checked + .manual-object {border-radius: .64rem; outline: 2px dashed #95644d}
+#sheet .category-icon-tile input:focus-visible + .manual-object {outline: 2px solid #865a3e}
+
+/* Form fields use their own dialog, not #sheet (notably account, bank and date fields). */
+#theme-two-picker[open] {border: 1px solid var(--cutlet-edge); background: var(--cutlet-cloth); color: var(--cutlet-ink)}
+#theme-two-picker .t2-picker-head {
+  background: var(--cutlet-stitch) left bottom / auto 1px repeat-x, var(--cutlet-paper);
+}
+#theme-two-picker .t2-picker-close {background: #f2e8da; color: #634b39; border-color: var(--cutlet-edge)}
+#theme-two-picker .t2-choice-row {background: var(--cutlet-paper); border-color: var(--cutlet-rule)}
+#theme-two-picker .t2-choice-row.is-selected {
+  border: 1px dashed #9c7456; background: #f9eadb; box-shadow: inset 0 0 0 1px #e4c7ac;
+}
+#theme-two-picker .t2-choice-row.is-selected .t2-choice-check {background: #89553b; color: #fffaf2}
+#theme-two-picker .t2-choice-title,#theme-two-picker .t2-cal-day b {color: var(--cutlet-ink)}
+#theme-two-picker .t2-choice-sub {color: var(--cutlet-muted)}
+:is(#sheet,#theme-two-picker) .t2-cal-day.is-today:not(.is-selected) {border: 1px dashed #9c7456}
+:is(#sheet,#theme-two-picker) .t2-cal-day.is-selected {background: var(--t2-cta); border: 1px solid #9e4934}
+:is(#sheet,#theme-two-picker) .t2-cal-day.is-selected :is(b,small) {color: #fffaf5}
+:is(#theme-two-picker,#sheet) .t2-wheel-lens {
+  border-block: 1px dashed #b08e72; background: #e9dbc766;
+}
+:is(#theme-two-picker,#sheet) .t2-wheel-item.is-selected {color: #76422f; font-weight: 730}
+#theme-two-picker button:focus-visible {outline: 2px solid #865a3e; outline-offset: 1px}

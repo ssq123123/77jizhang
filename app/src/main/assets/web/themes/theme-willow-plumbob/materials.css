@@ -1,0 +1,49 @@
+html[data-ledger-theme="theme-willow-plumbob"], html[data-ledger-theme="theme-willow-plumbob"] #first-use {
+  color-scheme: light;
+  --willow-ink: #202d23; --willow-muted: #536356; --willow-wood-edge: #cabfa9;
+  --willow-edge: #b0c3b5; --willow-fern: #336646; --willow-shadow: #38554230;
+  --willow-wood: repeating-linear-gradient(0deg,#f6f1e5 0,#fffaf0 1.26rem,#e4dac7 1.3rem,#fffdf5 1.37rem);
+  --willow-key: linear-gradient(142deg,#fffef9 4%,#fffdf4 35%,#eee6d5 78%,#e1d9c9);
+  --willow-glass: linear-gradient(135deg,#ffffffed 2%,#e8f0eaeb 26%,#f9fbf2ee 58%,#d4e2d8ec 98%);
+  --willow-paper: linear-gradient(142deg,#fffdf5 10%,#fbfaf3 60%,#edf1e6 100%);
+  --willow-shelf: inset 0 2px 1px #fff,inset 1px 0 2px #fff,inset -1px -2px 1px #b6cabb,0 3px 5px var(--willow-shadow);
+  --willow-key-edge: inset 0 2px #fffdf7,inset 0 -.2rem #c9c1aa,0 .14rem .2rem #3c4c342b;
+  --t2-canvas-base: #f4f6eb; --t2-home-canvas: #ecf1e7; --t2-canvas-flat: #f5f7ef;
+  --t2-canvas-glow-peach: #deeddb; --t2-canvas-glow-cream: #f8edce;
+  --t2-canvas-wash: linear-gradient(148deg,#eef5ed 0%,#fafaf2 46%,#f2eee1 100%);
+  --t2-canvas: var(--t2-canvas-wash); --t2-coastal-canvas: var(--t2-canvas-wash);
+  --t2-wallpaper-stage: linear-gradient(128deg,#e1eee4,#f9f4e4 70%,#e0eee0);
+  --t2-surface: #fffef8; --t2-surface-soft: #fafbf4; --t2-surface-peach: var(--willow-paper);
+  --t2-glass: #fffff5e8; --t2-glass-border: #fcfff8; --t2-well: #edf2e8; --t2-well-soft: #f5f7ed;
+  --t2-well-hover: #e4ebdf; --t2-well-active: #d8e3d3; --t2-track: #dde6d9;
+  --t2-ink: var(--willow-ink); --t2-ink-2: #465647; --t2-muted: var(--willow-muted); --t2-faint: #778577;
+  --t2-line: #cdd7c9; --t2-line-strong: #a6b8a5; --t2-grabber: #b1c0b2;
+  --t2-scrim: #23362d5e; --t2-scrim-strong: #23362d79;
+  --t2-accent: #a5442b; --t2-accent-strong: #973b24; --t2-accent-deep: #81321c; --t2-accent-soft: #fff0e6;
+  --t2-accent-soft-2: #fce4d8; --t2-accent-border: #e5b9a7; --hm-brand-tint: #fff7ed;
+  --t2-cta: linear-gradient(120deg,#bf572e,#ad4328 81%); --t2-cta-press: linear-gradient(120deg,#aa4727,#93391f);
+  --t2-cta-shadow: inset 0 1px #ffd7aa,0 3px 7px #8b44202d; --t2-cta-shadow-sm: inset 0 1px #ffd7aa,0 2px 4px #8b442026;
+  --t2-focus-ring: 0 0 0 3px #497b5460; --t2-peach-bg: #ffeee1; --t2-peach-tint: #fff8ef; --t2-peach-ink: #a6442b; --t2-peach-edge: #edbda6;
+  --t2-mint-bg: #deefdc; --t2-mint-soft: #f1f8ed; --t2-mint-ink: #255c3e; --t2-mint-edge: #a6c8a3;
+  --t2-mint-cta: linear-gradient(115deg,#4b7855,#316540); --t2-mint-shadow: 0 3px 6px #2d513132;
+  --t2-sky-bg: #deeeef; --t2-sky-soft: #eef7f6; --t2-sky-ink: #315f70; --t2-sky-edge: #a7c7ce;
+  --t2-butter-bg: #f9e8bd; --t2-butter-soft: #fff7e3; --t2-butter-ink: #805318; --t2-butter-edge: #dfc081;
+  --t2-butter-cta: linear-gradient(110deg,#efd39b,#d9af67); --t2-butter-fill: #c29337;
+  --t2-lavender-bg: #eae4ef; --t2-lavender-ink: #655075; --t2-lavender-edge: #c9bbd4;
+  --t2-danger: #b63a2e; --t2-danger-press: #9c3329; --t2-danger-soft: #ffebe6; --t2-danger-ink: #9a3026;
+  --t2-danger-shadow: 0 3px 7px #933b2a2a; --t2-shadow-card: 0 .2rem .75rem #3855421f,0 1px 2px #38554215;
+  --t2-shadow-soft: 0 .14rem .4rem #38554223; --t2-shadow-pill: inset 0 1px #fff,0 2px 4px #38554226;
+  --t2-shadow-modal: 0 .45rem 1.3rem #304a3733; --t2-drop-ticket: drop-shadow(0 4px 8px #243b3030);
+}
+html[data-ledger-theme="theme-willow-plumbob"] body, html[data-ledger-theme="theme-willow-plumbob"] .tab-window {color: var(--willow-ink); background: var(--t2-canvas)}
+html[data-ledger-theme="theme-willow-plumbob"] :is(button,[role="button"],[tabindex]):focus-visible {outline: 2px solid #2a6254; outline-offset: 2px}
+html[data-ledger-theme="theme-willow-plumbob"] :is(.empty-state,.list-empty) {color: var(--willow-muted)}
+html[data-ledger-theme="theme-willow-plumbob"] .empty-state::before, html[data-ledger-theme="theme-willow-plumbob"] #ledger .empty-state::before {
+  content: ""; display: block; width: 3.7rem; height: 2.75rem; margin: 0 auto .32rem;
+  background: url("assets/entries/books.webp") center/contain no-repeat; box-shadow: none; border: 0; pointer-events: none;
+}
+html[data-ledger-theme="theme-willow-plumbob"] :is(.hub-error,.bc-error-card,.aa-error-card,.cc-error-card,.mr2-error-card,.rb-error-card,#expense-category-error) {
+  color: #8f3125; border-color: #dcab97; border-inline-start: .2rem solid #ac4f39; background-color: #fff0e9;
+}
+html[data-ledger-theme="theme-willow-plumbob"] :is(.profile-icon,.hub-icon) > img {object-fit: contain; pointer-events: none}
+

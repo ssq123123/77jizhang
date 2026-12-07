@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 294" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="sf-bg" x1="352" y1="0" x2="352" y2="294" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f7fbff" stop-opacity=".95"/>
+      <stop offset=".5" stop-color="#eef6fe" stop-opacity=".92"/>
+      <stop offset="1" stop-color="#e5f1fc" stop-opacity=".95"/>
+    </linearGradient>
+    <linearGradient id="sf-rim" x1="0" y1="0" x2="704" y2="294" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b4d3f0"/>
+      <stop offset=".35" stop-color="#d8ebfc"/>
+      <stop offset=".7" stop-color="#a8caec"/>
+      <stop offset="1" stop-color="#cce3f8"/>
+    </linearGradient>
+  </defs>
+  <polygon points="22,2 682,2 702,22 702,272 682,292 22,292 2,272 2,22" fill="url(#sf-bg)" stroke="url(#sf-rim)" stroke-width="2.5"/>
+  <polygon points="26,9 678,9 695,26 695,268 678,285 26,285 9,268 9,26" stroke="#ffffff" stroke-width="2"/>
+  <polygon points="28,12 676,12 692,28 692,266 676,282 28,282 12,266 12,28" stroke="#c3dcf4" stroke-width="1.2"/>
+  <!-- Corner crystal facets -->
+  <path d="M2 22 22 2l6 10-16 16ZM702 22 682 2l-6 10 16 16ZM2 272l20 20 6-10-16-16ZM702 272l-20 20-6-10 16-16Z" fill="#ffffff" fill-opacity=".8"/>
+</svg>

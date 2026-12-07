@@ -1,0 +1,15 @@
+<resources>
+    <style name="NadoutongTravelTheme" parent="ThemeTwoAppTheme">
+        <item name="android:colorAccent">#2D6552</item>
+        <item name="android:windowBackground">#F7F6EF</item>
+        <item name="android:statusBarColor">#C8E3ED</item>
+        <item name="android:navigationBarColor">#E4EBDD</item>
+    </style>
+    <style name="NadoutongTravelAlert" parent="ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#2D6552</item>
+        <item name="android:colorBackground">#FFFBED</item>
+        <item name="android:textColorPrimary">#292C28</item>
+        <item name="android:textColorSecondary">#556150</item>
+    </style>
+</resources>
+

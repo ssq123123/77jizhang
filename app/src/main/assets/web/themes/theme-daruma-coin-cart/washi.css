@@ -1,0 +1,35 @@
+html[data-ledger-theme="theme-daruma-coin-cart"], html[data-ledger-theme="theme-daruma-coin-cart"] #first-use {
+  color-scheme:light; accent-color:#a93229;
+  --dcc-ink:#30221f; --dcc-vermilion:#aa3026; --dcc-indigo:#2d5379; --dcc-jade:#256648; --dcc-gold:#bb8b47;
+  --dcc-paper:#fff8ed url("/web/themes/theme-daruma-coin-cart/assets/washi.svg") repeat; --dcc-leaf:#fffbf4;
+  --dcc-card:linear-gradient(116deg,#fffdf8dd,#fff5e5ad),url("assets/washi.svg") repeat;
+  --dcc-edge:#d4b688; --dcc-rim:inset 0 0 0 2px #fffaf0, 0 .12rem .33rem #71472a23;
+  --dcc-key:inset 0 1px #fffdf6,inset 0 -2px #dbc099,0 .08rem .13rem #76503224;
+  --t2-canvas-base:#fbf1e2; --t2-home-canvas:#fff8ed; --t2-canvas-flat:#fffaf2; --t2-canvas-glow-peach:#fae2db; --t2-canvas-glow-cream:#fff2d8;
+  --t2-canvas-wash:linear-gradient(150deg,#fffbef,#fff7ea 62%,#f7e7d8); --t2-canvas:var(--dcc-paper);
+  --t2-coastal-canvas:var(--t2-canvas-wash); --t2-coastal-card:linear-gradient(112deg,#fff8e9,#fffdf8); --t2-coastal-stage:linear-gradient(140deg,#e2edf4,#fdf6e9);
+  --t2-coastal-pill-bg:#e6edf4; --t2-coastal-pill-ink:#345573; --t2-coastal-muted:#5b635e;
+  --t2-wallpaper-stage:linear-gradient(145deg,#e3edf4,#f5e5da 68%,#f9e3cd);
+  --t2-surface:#fffdf8; --t2-surface-soft:#fffaf2; --t2-surface-peach:linear-gradient(125deg,#fff8e8,#fff6ec 65%,#f8e2d7);
+  --t2-well:#f5ead8; --t2-well-soft:#faf2e5; --t2-well-hover:#efdfca; --t2-well-active:#eed8c3; --t2-track:#eddfcb;
+  --t2-glass:#fffdf7f2; --t2-glass-border:#e7d4b6; --t2-grabber:#b59b82;
+  --t2-ink:var(--dcc-ink); --t2-ink-2:#594a40; --t2-muted:#705f54; --t2-faint:#816f62; --t2-line:#eaddca; --t2-line-strong:#cbb49a;
+  --t2-accent:var(--dcc-vermilion); --t2-accent-strong:#a12c22; --t2-accent-deep:#79241f; --t2-accent-soft:#fde6d9; --t2-accent-soft-2:#fad2c4; --t2-accent-border:#dfa491;
+  --t2-cta:linear-gradient(125deg,#cb4933,#b13229 72%,#a92c24); --t2-cta-press:linear-gradient(125deg,#a93325,#89281f);
+  --t2-cta-shadow:inset 0 1px #fbb59a,0 .14rem .28rem #8f372940; --t2-cta-shadow-sm:inset 0 1px #f5a68c,0 .1rem .17rem #8f372934;
+  --t2-peach-bg:#ffe4d9; --t2-peach-tint:#fff3e9; --t2-peach-ink:#a12c22; --t2-peach-edge:#dfad97;
+  --t2-mint-bg:#e0f1e3; --t2-mint-soft:#eff7ec; --t2-mint-ink:var(--dcc-jade); --t2-mint-edge:#9bbda4; --t2-mint-cta:linear-gradient(135deg,#36795a,#245f43);
+  --t2-sky-bg:#e4edf5; --t2-sky-soft:#f1f5f8; --t2-sky-ink:var(--dcc-indigo); --t2-sky-edge:#a5b9cc;
+  --t2-butter-bg:#f9eac7; --t2-butter-soft:#fff5dd; --t2-butter-ink:#785121; --t2-butter-edge:#cfaf72;
+  --t2-lavender-bg:#f1e6f1; --t2-lavender-ink:#67496f; --t2-lavender-edge:#c9acc8;
+  --t2-danger:#b0362d; --t2-danger-ink:#94271f; --t2-danger-soft:#ffe8df; --t2-danger-press:#9a3027;
+  --t2-scrim:rgb(43 33 31 / .42); --t2-scrim-strong:rgb(40 32 32 / .54);
+  --t2-shadow-card:0 .18rem .45rem #764b2d22; --t2-shadow-soft:0 .1rem .26rem #704c3426;
+  --t2-focus-ring:0 0 0 3px #35588166; --hm-brand-tint:#fff6e9;
+}
+html[data-ledger-theme="theme-daruma-coin-cart"] .dcc-posted {width:1.55em;height:1.55em;object-fit:contain;vertical-align:-.39em;margin-inline-end:.3em;pointer-events:none}
+html[data-ledger-theme="theme-daruma-coin-cart"] .toast {color:#fffaf0;background:#432e2b;border:1px solid #caa264}
+html[data-ledger-theme="theme-daruma-coin-cart"] .empty-state::before, html[data-ledger-theme="theme-daruma-coin-cart"] #ledger .empty-state::before {content:"";display:block;margin:0 auto .35rem;width:3rem;height:2.6rem;background:transparent url("assets/objects/blue-ticket.webp") center/contain no-repeat;border:0;border-radius:0;box-shadow:none;pointer-events:none}
+html[data-ledger-theme="theme-daruma-coin-cart"] :is(.hub-error,.bc-error-card,.aa-error-card,.cc-error-card,.mr2-error-card,.rb-error-card,#expense-category-error) {color:#922d24;background-color:#ffebe4;border-color:#dda794;border-inline-start:3px solid #af3b2d}
+html[data-ledger-theme="theme-daruma-coin-cart"] .screen :is(.hub-error,.bc-error-card,.rb-error-card) button {color:#922d24}
+html[data-ledger-theme="theme-daruma-coin-cart"] dialog::backdrop {background:var(--t2-scrim);backdrop-filter:none}

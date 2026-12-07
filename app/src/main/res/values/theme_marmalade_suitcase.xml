@@ -1,0 +1,16 @@
+<resources>
+    <style name="MarmaladeSuitcaseTheme" parent="@style/ThemeTwoAppTheme">
+        <item name="android:colorAccent">#A43D1D</item>
+        <item name="android:statusBarColor">#21354D</item>
+        <item name="android:navigationBarColor">#21354D</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowBackground">#FFF4E7</item>
+    </style>
+    <style name="MarmaladeSuitcaseAlert" parent="@style/ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#9D361A</item>
+        <item name="android:colorBackground">#FFF9EE</item>
+        <item name="android:textColorPrimary">#2C221E</item>
+        <item name="android:textColorSecondary">#584736</item>
+    </style>
+</resources>

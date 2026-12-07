@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 136" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="consoleBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6d7d8e"/>
+      <stop offset="48%" stop-color="#536272"/>
+      <stop offset="100%" stop-color="#3c4957"/>
+    </linearGradient>
+    <linearGradient id="sideTeal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2a6f85"/>
+      <stop offset="100%" stop-color="#1b4d5e"/>
+    </linearGradient>
+  </defs>
+  <!-- Main steel search & rail console backing (sits directly under header's wooden workbench ledge) -->
+  <rect x="0" y="0" width="768" height="136" fill="url(#consoleBody)" stroke="#232d37" stroke-width="2"/>
+  <line x1="24" y1="2" x2="744" y2="2" stroke="rgba(255,255,255,0.36)" stroke-width="1.4"/>
+  <!-- Left & right teal riveted side brackets -->
+  <rect x="0" y="0" width="22" height="136" fill="url(#sideTeal)" stroke="#163542" stroke-width="2"/>
+  <rect x="746" y="0" width="22" height="136" fill="url(#sideTeal)" stroke="#163542" stroke-width="2"/>
+  <g fill="#b9cad8" stroke="#1e3c4a" stroke-width="1">
+    <circle cx="11" cy="22" r="2.6"/><circle cx="11" cy="68" r="2.6"/><circle cx="11" cy="114" r="2.6"/>
+    <circle cx="757" cy="22" r="2.6"/><circle cx="757" cy="68" r="2.6"/><circle cx="757" cy="114" r="2.6"/>
+  </g>
+</svg>

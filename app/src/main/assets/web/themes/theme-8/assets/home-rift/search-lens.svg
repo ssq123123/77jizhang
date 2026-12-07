@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="cyanRing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#afffff"/>
+      <stop offset="45%" stop-color="#27ece2"/>
+      <stop offset="100%" stop-color="#0c90a4"/>
+    </linearGradient>
+    <radialGradient id="lensGlass" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#64ffff" stop-opacity="0.48"/>
+      <stop offset="65%" stop-color="#0f6c7d" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#072834" stop-opacity="0.55"/>
+    </radialGradient>
+  </defs>
+  <circle cx="15.5" cy="15.5" r="10" fill="url(#lensGlass)" stroke="url(#cyanRing)" stroke-width="3.1"/>
+  <circle cx="15.5" cy="15.5" r="6.6" fill="none" stroke="#9effff" stroke-opacity="0.45" stroke-width="0.9"/>
+  <path d="M11.5 12.2 A5.2 5.2 0 0 1 16.5 9.8" fill="none" stroke="#d8ffff" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M22.8 22.8 L31.2 31.2" stroke="url(#cyanRing)" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="21.5,24.1 24.1,21.5 26.2,23.6 23.6,26.2" fill="#b4ffff"/>
+</svg>

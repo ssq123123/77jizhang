@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none">
+  <defs>
+    <linearGradient id="lgBig" x1="14" y1="8" x2="58" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#96F028"/>
+      <stop offset="52%" stop-color="#58CC02"/>
+      <stop offset="100%" stop-color="#3B9600"/>
+    </linearGradient>
+    <linearGradient id="lgSmall" x1="6" y1="46" x2="64" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6FE012"/>
+      <stop offset="65%" stop-color="#3EA300"/>
+      <stop offset="100%" stop-color="#277300"/>
+    </linearGradient>
+  </defs>
+  <!-- Upper tropical leaf -->
+  <path d="M18 6C42 10 58 30 56 64C31 60 12 40 18 6Z" fill="url(#lgBig)" stroke="#2E7D00" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M20 10C34 25 46 43 54 62" stroke="#C8FF6E" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M31 25L41 22M38 37L48 34M43 48L51 46" stroke="#B6FA55" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Lower overlapping leaf -->
+  <path d="M5 45C28 43 50 56 58 78C34 83 13 70 5 45Z" fill="url(#lgSmall)" stroke="#226600" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M9 48C27 56 42 65 55 76" stroke="#A6F24B" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

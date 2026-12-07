@@ -1,0 +1,83 @@
+/* Keep ink away from transaction rows and form values. Only headers, tabs and keys wear printing. */
+html[data-ledger-theme="theme-grizzco-golden-egg"] :is(#ledger .ledger-folder,#manual .manual-folder,.tab-window.ledger-window) {
+  --folder-desk:#eeebe5;--folder-paper:#fffdf8;--folder-stock:#dad8c9;--folder-backing-deep:#383f4d;
+  --folder-backing-mid:#838a9a;--folder-tear-dash:#a6a298;--folder-accent:#af371b;
+}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #ledger .ledger-paper {background:#fffefa;border:1px solid #c9c5bb;box-shadow:inset .16rem 0 #e1f500,var(--gz-shell)}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #ledger .ledger-masthead-wrap {border-bottom:1px solid #c6c1b8;background:var(--gz-hazard) left .7rem bottom/2.4rem .16rem no-repeat,var(--gz-stock)}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #ledger :is(.month-stepper-capsule,.book-switcher-pill) {background:#fffdf9;border:1px solid #57545b;color:var(--gz-ink);box-shadow:0 .08rem 0 #28263030}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #ledger .ledger-day-header {color:var(--gz-text);border-color:var(--t2-line)}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #ledger .ledger-day-rel.is-today {background:#e3f5eb;color:#165b3c}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #ledger .entry {background-color:#fffefa;border-color:var(--t2-line)}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #ledger .entry-amount {font-variant-numeric:tabular-nums;color:#962d18}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #ledger .entry-amount.positive {color:var(--t2-mint-ink)}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #ledger .entry-subtitle {color:var(--gz-muted)}
+html[data-ledger-theme="theme-grizzco-golden-egg"] :is(#record-panel,#import,#asset-review-editor) :is(.record-paper,.voucher-card) {background:var(--gz-stock);border-color:var(--gz-edge);box-shadow:var(--gz-shell)}
+html[data-ledger-theme="theme-grizzco-golden-egg"] :is(#record-panel,#import,#asset-review-editor) .voucher-amount-stage {background:linear-gradient(110deg,#fffdf8 54%,#edecd9);border-bottom:1px dashed #9a968f}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #manual-panel {background-color:var(--gz-paper);border-color:var(--gz-edge)}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #manual .manual-card.manual-folder-paper {background:var(--gz-stock);border:1px solid #b2aca3;box-shadow:inset .15rem 0 var(--gz-lemon),var(--gz-shell)}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #manual .manual-hero-ring {background:#fffdf6;border:1px dashed #4c4a52;box-shadow:inset 0 0 0 .2rem #eeeedc}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #manual :is(.manual-hero-edit-badge,.manual-check) {background:var(--gz-deep);color:white}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #manual :is(.manual-hero-swap-chip,.manual-kp-chip.is-active) {color:#07545b;background:#d4f7f4;border:1px solid #498688}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #manual #manual-all .manual-all-orb {border:0;box-shadow:none;background:transparent url("assets/objects/tag.webp") center/contain no-repeat}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #manual #manual-all .manual-all-dots {visibility:hidden}
+html[data-ledger-theme="theme-grizzco-golden-egg"] :is(#manual,#sheet) :is(.manual-option.active,.manual-catalog label:has(input:checked)) .manual-object {outline:2px solid var(--gz-deep);outline-offset:1px}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #manual .manual-keypad-dock {border-top:2px solid #22242a;background:var(--gz-hazard) left .72rem top .1rem/3.1rem .18rem no-repeat,#e7e5dd;box-shadow:0 -.13rem .3rem #2c2b3329}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #manual .manual-kp-key {background:#fffdf8;color:var(--gz-ink);border:1px solid #615f67;border-radius:.63rem .7rem .69rem .6rem;box-shadow:var(--gz-key);font-variant-numeric:tabular-nums}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #manual .manual-kp-key:is(.is-op,.is-back) {background:linear-gradient(140deg,#abfbf6,#59dadd);color:#103039;border-color:#35595d}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #manual button.manual-kp-submit, html[data-ledger-theme="theme-grizzco-golden-egg"] #manual button.manual-kp-submit[data-kp-mode="equals"] {background:linear-gradient(145deg,#f1fa65,#d5e800);color:var(--gz-ink);border:1.5px solid #23252c;box-shadow:var(--gz-key)}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #manual[data-direction="income"] button.manual-kp-submit {background:linear-gradient(145deg,#a2efcc,#62d7ac);color:#12372c}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #manual :is(.manual-kp-key,.manual-kp-submit):active:not(:disabled) {box-shadow:inset 0 .12rem .19rem #28293052}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #manual :is(.manual-kp-key,.manual-kp-submit):disabled {opacity:.52}
+html[data-ledger-theme="theme-grizzco-golden-egg"] :is(#sheet[open],#detailDialog[open],#theme-two-picker[open]) {background-color:var(--gz-paper);border-color:var(--gz-edge);color:var(--gz-ink)}
+html[data-ledger-theme="theme-grizzco-golden-egg"] :is(#sheet,#detailDialog) .sheet-heading, html[data-ledger-theme="theme-grizzco-golden-egg"] #theme-two-picker .t2-picker-head {border-bottom:1px solid var(--gz-edge);background:var(--gz-hazard) left .88rem bottom/2.4rem .14rem no-repeat,var(--gz-stock)}
+html[data-ledger-theme="theme-grizzco-golden-egg"] :is(#sheet .sheet-close,#theme-two-picker .t2-picker-close) {border:1px solid #827e7a;background:#fffcf4;color:#262831}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #sheet :is(.category-icon-tile,.t2-grid-cell,.selection-option,.selection-row,.sheet-row), html[data-ledger-theme="theme-grizzco-golden-egg"] #theme-two-picker .t2-choice-row {border-color:var(--t2-line)}
+html[data-ledger-theme="theme-grizzco-golden-egg"] :is(#sheet,#theme-two-picker) :is(.t2-choice-row.is-selected,.t2-grid-cell.is-selected,.t2-ym-cell.is-selected,.selection-option[aria-selected="true"],.selection-row[aria-selected="true"],.category-icon-tile[aria-pressed="true"]) {
+  border-color:#26787d;background:#dcf8f3;color:#064d53;box-shadow:inset .16rem 0 #20747e;
+}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #theme-two-picker .t2-choice-row.is-selected .t2-choice-check, html[data-ledger-theme="theme-grizzco-golden-egg"] #sheet .manual-check {background:var(--gz-deep);color:white}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #sheet .month-grid-picker {--mp-ink:var(--gz-ink);--mp-muted:var(--gz-muted);--mp-line:var(--t2-line);--mp-accent:var(--gz-deep)}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #sheet .month-grid-picker .alm-summary-row {background:var(--gz-stock);border:1px dashed #928e87}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #sheet .month-grid-cell {border:1px solid #ccc6bb;background:#fffcf7;box-shadow:inset 0 1px white}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #sheet :is(.month-grid-cell,.yr-grid-pill,.yr-row).is-selected, html[data-ledger-theme="theme-grizzco-golden-egg"] :is(#theme-two-picker,#sheet) .t2-cal-day.is-selected {background:#daf14a;border:1px solid #33383a;color:var(--gz-ink);box-shadow:0 .08rem 0 #44483e55}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #sheet .month-grid-cell.is-selected :is(.mc-mid,.mc-top b,.mc-cnt), html[data-ledger-theme="theme-grizzco-golden-egg"] :is(#theme-two-picker,#sheet) .t2-cal-day.is-selected :is(b,small) {color:var(--gz-ink)}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #sheet .month-grid-cell:disabled {background:#eeece7;color:#69656b;border-color:#d2cec5}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #sheet .sheet-actions.action-confirm-actions>.danger {background:var(--t2-danger);color:white}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #theme-two-picker .t2-wheel-lens {border-block:1px solid #75aba8;background:#a3e6dc45}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #theme-two-picker .t2-cal-day.is-today:not(.is-selected) {outline:1px dashed var(--gz-deep);outline-offset:-2px}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] :is(#plans,#goal-editor,#goal-detail,#wish-archive,#wish-savings) {--gz-trim:#b3a0d7;--gz-counter:url("assets/entries/wishes.webp")}
+html[data-ledger-theme="theme-grizzco-golden-egg"] :is(#payment-editor,#payment-plans,#installments,#credit-cycles) {--gz-trim:#8ac5d2;--gz-counter:url("assets/entries/installment.webp")}
+html[data-ledger-theme="theme-grizzco-golden-egg"] :is(#assets,#asset-checkup,#account-add,#budget-center) {--gz-trim:#e7bb76;--gz-counter:url("assets/objects/widget-mark.webp")}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #gear-studio {--gz-trim:#b0d2c6;--gz-counter:url("assets/entries/gear.webp")}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #social-ledger {--gz-trim:#f2afc3;--gz-counter:url("assets/entries/iou.webp")}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #shared-aa {--gz-trim:#9cdac4;--gz-counter:url("assets/entries/aa.webp")}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #reimbursements {--gz-trim:#7bd7d8;--gz-counter:url("assets/entries/reimburse.webp")}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #cooling-pool {--gz-trim:#aaa2de;--gz-counter:url("assets/entries/cooling.webp")}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #cashflow-calendar {--gz-trim:#9ad9d6;--gz-counter:url("assets/entries/calendar.webp")}
+html[data-ledger-theme="theme-grizzco-golden-egg"] :is(#stats,#trend,#monthly-review,#expense-category,#annual-bill) {--gz-trim:#b6b4e0;--gz-counter:url("assets/entries/stats.webp")}
+html[data-ledger-theme="theme-grizzco-golden-egg"] .screen :is(.plan-card,.wish-editor-stage,.wish-gal-card,.wish-postcard,.payment-editor-card,.account-profile-card,.assets-trend-panel,.asset-checkup-card,.stats-card,.trend-card,.stats-overview-window,.expense-category-summary,.bc-entry-card,.gs-detail-card,.ia-detail-card,.sl-detail-card,.lb-detail-card,.mr2-editorial-card,.ab-chapter-card,.hf-detail-summary,.profile-section,.profile-recognition-card,.dp-hero-card,.hf-white-card,.ab-sheet-card,.rb-stage-section,.cc-dock-panel,.cp-sheet-card,.ledger-book-card,.cc-other-panel) {
+  background:#fffefa;border:1px solid #d0cbc2;border-top-color:var(--gz-trim,#b6c5bc);box-shadow:var(--gz-shell);
+}
+html[data-ledger-theme="theme-grizzco-golden-egg"] :is(#plans,#wish-savings,#payment-plans,#assets,#asset-checkup,#budget-center,#reimbursements,#installments,#social-ledger,#shared-aa,#cooling-pool,#gear-studio,#credit-cycles,#cashflow-calendar,#stats,#trend,#monthly-review,#expense-category) :is(.gs-summary-panel,.ia-summary-panel,.sl-summary-panel,.aa-ticket-stage,.rb-stage-section,.bc-hero-card,.ws-vault-summary,.pp-cockpit-card,.cp-cockpit-stage,.cc-stage-hero,.cc-dock-panel,.ws-stage,.asset-checkup-queue-card,.stats-overview-window,.mr2-ticket-card) {
+  border:1px solid var(--gz-edge);border-inline-start:.2rem solid var(--gz-trim);
+  background:linear-gradient(100deg,#fffdf8 30%,#fffdf8ef 66%,#fffdf8af),var(--gz-counter) right .45rem center/auto 82% no-repeat,#fffdf8;box-shadow:var(--gz-shell);
+}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #plans :is(#plan-wishes,#plan-payments) {background:#fffdf9;border:1px solid var(--gz-edge);border-radius:var(--t2-r-card);padding:.45rem;box-shadow:var(--gz-shell)}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #plans :is(.budget-heading,.plan-heading-actions) {flex-wrap:wrap;gap:.2rem .4rem}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #plans .plan-heading-actions {min-inline-size:0}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #settings .profile-account, html[data-ledger-theme="theme-grizzco-golden-egg"] #account-profile .account-profile-membership {
+  color:var(--gz-ink);border:1.5px solid #33343a;
+  background:linear-gradient(105deg,#fffdf5 18%,#f9f5deed 64%,#f7f4e7c9),url("assets/ink-corners.svg") center/cover,var(--gz-stock);box-shadow:var(--gz-shell);
+}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #settings .profile-identity :is(strong,span) {color:var(--gz-ink)}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #settings .profile-tool {border-color:var(--t2-line)}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #settings #profile-theme {grid-template-columns:var(--profile-icon-col) max-content minmax(0,1fr)}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #settings #profile-theme-name {min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #settings #profile-theme .profile-tool-tail {min-width:0;justify-content:flex-end}
+html[data-ledger-theme="theme-grizzco-golden-egg"] :is(.hub-error,.bc-error-card,.aa-error-card,.cc-error-card,.rb-error-card,.mr2-error-card,#expense-category-error,.lb-error-card) {
+  color:var(--t2-danger-ink);border-inline-start:.2rem solid var(--t2-danger);background:#fff2ed;
+}
+html[data-ledger-theme="theme-grizzco-golden-egg"] :is(#sheet,#manual,.screen) [aria-invalid="true"] {outline:2px solid var(--t2-danger);outline-offset:-2px}
+

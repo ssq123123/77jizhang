@@ -1,0 +1,17 @@
+<resources>
+    <style name="PawpsicleStandTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#FF4757</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#9DDEF0</item>
+        <item name="android:navigationBarColor">#FFFDF9</item>
+        <item name="android:windowBackground">#FFFDF9</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="PawpsicleStandAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#B53046</item>
+        <item name="android:colorBackground">#FFFDF9</item>
+        <item name="android:textColorPrimary">#28221F</item>
+    </style>
+</resources>

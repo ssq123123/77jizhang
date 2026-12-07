@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 54" fill="none">
+  <defs>
+    <linearGradient id="ms-gold" x1="0" y1="0" x2="0" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF4BE"/>
+      <stop offset="0.4" stop-color="#E2AC46"/>
+      <stop offset="0.8" stop-color="#9A6312"/>
+      <stop offset="1" stop-color="#FFE394"/>
+    </linearGradient>
+    <linearGradient id="ms-crimson" x1="0" y1="5" x2="0" y2="49" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5E1821"/>
+      <stop offset="0.5" stop-color="#3E0D14"/>
+      <stop offset="1" stop-color="#27060B"/>
+    </linearGradient>
+    <g id="gold-peony">
+      <path d="M-14 -4C-22 -12 -18 -20 -8 -16C-3 -14 -2 -8 -4 -3Z" fill="#C98E2B" stroke="#FFF0AE" stroke-width="0.9"/>
+      <path d="M14 -4C22 -12 18 -20 8 -16C3 -14 2 -8 4 -3Z" fill="#C98E2B" stroke="#FFF0AE" stroke-width="0.9"/>
+      <circle cx="0" cy="-8" r="8" fill="#E6A942" stroke="#FFF3BC" stroke-width="0.8"/>
+      <circle cx="-8" cy="-1" r="8" fill="#D89830" stroke="#FFF3BC" stroke-width="0.8"/>
+      <circle cx="8" cy="-1" r="8" fill="#D89830" stroke="#FFF3BC" stroke-width="0.8"/>
+      <circle cx="-5" cy="7" r="7.5" fill="#C88722" stroke="#FFF3BC" stroke-width="0.8"/>
+      <circle cx="5" cy="7" r="7.5" fill="#C88722" stroke="#FFF3BC" stroke-width="0.8"/>
+      <circle cx="0" cy="0" r="5" fill="#FFE999" stroke="#9B6210" stroke-width="0.8"/>
+    </g>
+  </defs>
+
+  <!-- Pointed crimson-gold scroll banner -->
+  <path d="M40 5H660L686 27L660 49H40L14 27L40 5Z" fill="url(#ms-crimson)" stroke="url(#ms-gold)" stroke-width="2.6"/>
+  <path d="M44 9.5H656L678 27L656 44.5H44L22 27L44 9.5Z" stroke="#FFEAA0" stroke-opacity="0.38" stroke-width="1"/>
+
+  <!-- Left & right sculpted golden peony crests -->
+  <use href="#gold-peony" transform="translate(42 27) scale(0.95)"/>
+  <use href="#gold-peony" transform="translate(658 27) scale(0.95)"/>
+</svg>

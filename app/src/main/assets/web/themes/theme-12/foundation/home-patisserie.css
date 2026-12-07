@@ -1,0 +1,827 @@
+/* Theme 12 ("三丽鸥 Sanrio · 云端甜品账房") — Home (#home) & Bottom Navigation (#primary-navigation) @3x 1:1 HD Rebuild.
+   Strictly scoped to html[data-ledger-theme="theme-12"]; non-home pages in patisserie.css remain intact. */
+
+html[data-ledger-theme="theme-12"] {
+  --ru: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --cp12-ink: #381e2c;
+  --cp12-sub: #664457;
+  --cp12-nav-h: max(62px, calc(134 * var(--ru)));
+  --cp12-ongoing-h: calc(168 * var(--ru));
+  --budget-nav-clearance: calc(var(--cp12-nav-h) + 0.5rem);
+}
+
+html[data-ledger-theme="theme-12"] .tab-window.home-window {
+  --hub-wash: #f4dcf0;
+  --home-status-tint: rgba(255, 236, 248, 0.18);
+  background: var(--home-status-scrim), linear-gradient(180deg, #e5ccf6 0%, #f5ddf0 52%, #f8e5f3 100%);
+}
+
+html[data-ledger-theme="theme-12"] #home.service-home {
+  --hub-edge: 0px;
+  --hub-gap: 0px;
+  padding: 0;
+  background: linear-gradient(180deg, #eed6f5 0%, #f5dff1 50%, #f8e6f4 100%);
+  color: var(--cp12-ink);
+}
+
+html[data-ledger-theme="theme-12"] #home.service-home::before {
+  content: none !important;
+  display: none !important;
+}
+
+/* ---------- Zone 1: Scenic Cloud Patisserie Gazebo Header (236ru) ---------- */
+html[data-ledger-theme="theme-12"] #home .cp12-scenic-header {
+  position: relative;
+  width: 100%;
+  height: calc(236 * var(--ru));
+  margin: 0;
+  background: url('../assets/home-patisserie/scenic-header.webp') center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-12"] #home .cp12-marquee-plaque {
+  position: absolute;
+  left: 29%;
+  right: 29%;
+  top: 19%;
+  height: 34%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-12"] #home .cp12-marquee-plaque b {
+  color: #4d293b;
+  font-size: clamp(12px, calc(26.5 * var(--ru)), 18px);
+  font-weight: 880;
+  letter-spacing: 0.015em;
+  white-space: nowrap;
+  text-shadow: 0 1px 0 #ffffff, 0 2px 6px rgba(176, 112, 148, 0.22);
+}
+
+/* ---------- Zone 2: Sculpted 3D Cloud Search & Satin Ribbon Quick Rail (156ru) ---------- */
+html[data-ledger-theme="theme-12"] #home .hub-search-zone {
+  position: relative;
+  width: 100%;
+  height: calc(156 * var(--ru));
+  margin: 0;
+  padding: calc(12 * var(--ru)) 0 calc(10 * var(--ru));
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0;
+  background: url('../assets/home-patisserie/search-zone-bg.webp') center / 100% 100% no-repeat;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-search-capsule {
+  position: relative;
+  width: 100%;
+  min-height: 0;
+  height: calc(74 * var(--ru));
+  margin: 0;
+  padding: 0 8.5% 0 12%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(8 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-omni-icon {
+  flex: none;
+  inline-size: max(14px, calc(26 * var(--ru)));
+  block-size: max(14px, calc(26 * var(--ru)));
+  background: transparent;
+  color: #4c2b3c;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-omni-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-omni-icon svg path:last-child {
+  display: none;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-12"] #home .hub-omni-copy b {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: left;
+  color: #381f2d;
+  font-size: clamp(10px, calc(21.5 * var(--ru)), 15px);
+  font-weight: 780;
+  letter-spacing: -0.015em;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-omni-cta {
+  flex: none;
+  width: 16.5%;
+  min-width: max(46px, calc(96 * var(--ru)));
+  height: calc(52 * var(--ru));
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  box-shadow: none;
+  color: #3a1929;
+  font-size: clamp(10.5px, calc(22 * var(--ru)), 15px);
+  font-weight: 880;
+  letter-spacing: 0.02em;
+  text-shadow: 0 1px 0 rgba(255, 240, 246, 0.85);
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-quick-rail {
+  width: 100%;
+  height: calc(52 * var(--ru));
+  padding: 0 8.5% 0 8%;
+  display: grid;
+  grid-template-columns: 9.5% 1fr 1fr 1fr;
+  align-items: center;
+  column-gap: 2.2%;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-rail-label {
+  margin: 0;
+  color: #351d2b;
+  font-size: clamp(10.5px, calc(22.5 * var(--ru)), 15px);
+  font-weight: 880;
+  text-align: center;
+  opacity: 1;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-12"] #home .hub-rail-face svg {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-rail-chip {
+  min-width: 0;
+  min-height: 0;
+  height: calc(44 * var(--ru));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-rail-face {
+  width: 100%;
+  height: 100%;
+  padding: 0 calc(8 * var(--ru));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #39202e;
+  font-size: clamp(8.5px, calc(19 * var(--ru)), 13px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+/* ---------- Zone 3: Four Primary Puff-Pastry Tart Cups on 3D Clouds (240ru) ---------- */
+html[data-ledger-theme="theme-12"] #home .hub-primary {
+  width: 100%;
+  height: calc(240 * var(--ru));
+  margin: 0;
+  padding: calc(4 * var(--ru)) calc(18 * var(--ru)) calc(10 * var(--ru));
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: center;
+  gap: calc(8 * var(--ru));
+  background: url('../assets/home-patisserie/primary-bg.webp') center / 100% 100% no-repeat;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-service {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-primary .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-primary .hub-icon {
+  position: relative;
+  width: 100%;
+  height: calc(192 * var(--ru));
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-primary .hub-icon > img {
+  width: 104%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 5px 10px rgba(142, 84, 120, 0.22));
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-primary .hub-label {
+  position: relative;
+  z-index: 2;
+  margin-top: calc(-26 * var(--ru));
+  padding: calc(3 * var(--ru)) calc(20 * var(--ru));
+  border-radius: 999px;
+  border: 1.5px solid #e4b77e;
+  background: linear-gradient(180deg, #fffdf9 0%, #fcead3 100%);
+  box-shadow: inset 0 1px 0 #ffffff, 0 2px 6px rgba(145, 92, 68, 0.2);
+  color: #391e2b;
+  font-size: clamp(10.5px, calc(23 * var(--ru)), 15px);
+  font-weight: 860;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-badge:not([hidden]) {
+  z-index: 3;
+  top: 4%;
+  left: auto;
+  right: 8%;
+  min-width: max(16px, calc(28 * var(--ru)));
+  height: max(16px, calc(28 * var(--ru)));
+  padding: 0 calc(6 * var(--ru));
+  border: 1.5px solid #ffffff;
+  background: linear-gradient(180deg, #ef5d8c, #c83766);
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(164, 52, 92, 0.36);
+}
+
+/* ---------- Zone 4: Ten Secondary Services on 3D Crystal Two-Tier Cake Stand (400ru) ---------- */
+html[data-ledger-theme="theme-12"] #home .hub-body {
+  min-height: 0;
+  margin: 0;
+  padding: 0 0 var(--budget-nav-clearance);
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-services {
+  position: relative;
+  width: 100%;
+  height: calc(400 * var(--ru));
+  margin: 0;
+  padding: calc(32 * var(--ru)) calc(32 * var(--ru)) calc(18 * var(--ru));
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: 1fr 1fr;
+  align-items: end;
+  column-gap: calc(6 * var(--ru));
+  row-gap: calc(10 * var(--ru));
+  border: 0;
+  background: url('../assets/home-patisserie/services-bg.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-services .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(2 * var(--ru));
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-services .hub-icon {
+  position: relative;
+  width: 100%;
+  height: calc(130 * var(--ru));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-services .hub-icon > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 3px 6px rgba(126, 74, 108, 0.2));
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-services .hub-label {
+  padding: calc(2 * var(--ru)) calc(9 * var(--ru));
+  border-radius: 999px;
+  border: 1px solid #f0bfd5;
+  background: linear-gradient(180deg, #fff9fc 0%, #fde5f1 100%);
+  box-shadow: inset 0 1px 0 #ffffff, 0 1.5px 4px rgba(154, 92, 124, 0.16);
+  color: #381e2c;
+  font-size: clamp(8.5px, calc(18.5 * var(--ru)), 12.5px);
+  font-weight: 820;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+/* ---------- Zone 5: 3D Piped Buttercream Cockpit & Cinnamoroll Bell Dome (312ru) ---------- */
+html[data-ledger-theme="theme-12"] #home .hub-cockpit {
+  margin: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-12"] #home #hub-month-budget,
+html[data-ledger-theme="theme-12"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-12"] #home .hub-cockpit-stage.is-over {
+  position: relative;
+  width: 100%;
+  min-height: calc(312 * var(--ru));
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: url('../assets/home-patisserie/cockpit-bg.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-12"] #home #hub-month-budget::before,
+html[data-ledger-theme="theme-12"] #home #hub-month-budget::after {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-stage-btn {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  min-height: calc(312 * var(--ru));
+  padding: calc(32 * var(--ru)) calc(44 * var(--ru)) calc(28 * var(--ru)) calc(52 * var(--ru));
+  border: 0;
+  background: transparent;
+  color: var(--cp12-ink);
+  text-align: left;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-stage-btn:not(.is-unconfigured) .hub-clay-art {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-unconf-art {
+  content: url('../assets/home-patisserie/cockpit-hero.webp');
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-stage-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: calc(8 * var(--ru));
+  padding-right: 14%;
+  margin: 0;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-eyebrow-left {
+  display: flex;
+  align-items: center;
+  gap: calc(10 * var(--ru));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-stage-title {
+  color: #2b1521;
+  font-size: clamp(13.5px, calc(30 * var(--ru)), 20px);
+  font-weight: 900;
+  line-height: 1.08;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-status-chip {
+  height: max(18px, calc(34 * var(--ru)));
+  padding: 0 calc(14 * var(--ru));
+  gap: calc(5 * var(--ru));
+  border-radius: 999px;
+  font-size: clamp(8.5px, calc(18 * var(--ru)), 12px);
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-status-chip.is-mint {
+  background: linear-gradient(180deg, #f27fa7 0%, #df5f8c 100%);
+  border: 1px solid #f9b8cf;
+  color: #ffffff;
+  box-shadow: 0 2px 5px rgba(212, 92, 136, 0.25);
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-status-chip.is-mint i {
+  inline-size: max(5px, calc(9 * var(--ru)));
+  block-size: max(5px, calc(9 * var(--ru)));
+  background: #ffffff;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-stage-total {
+  gap: calc(2 * var(--ru));
+  color: #4f3141;
+  font-size: clamp(9.5px, calc(20 * var(--ru)), 13.5px);
+  font-weight: 760;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-stage-total b {
+  color: #2b1521;
+  font-weight: 880;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-cp-hero {
+  display: grid;
+  grid-template-columns: max-content max-content;
+  align-items: end;
+  column-gap: calc(22 * var(--ru));
+  margin: calc(4 * var(--ru)) 0 calc(6 * var(--ru));
+  padding-right: 30%;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-hero-main {
+  padding-right: calc(20 * var(--ru));
+  border-right: 1.5px solid #e8cddb;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-hero-caption,
+html[data-ledger-theme="theme-12"] #home .hub-safe-top {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0;
+  margin-bottom: calc(3 * var(--ru));
+  color: #543546;
+  font-size: clamp(9.5px, calc(20 * var(--ru)), 13.5px);
+  font-weight: 740;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-safe-plinth {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  align-items: flex-start;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-safe-top em {
+  background: transparent;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-safe-top em::before {
+  content: " · ";
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-12"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-12"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: #210f19;
+  font-size: clamp(18px, calc(42 * var(--ru)), 28px);
+  font-weight: 900;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-12"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-12"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #210f19;
+  font-size: clamp(16px, calc(37 * var(--ru)), 25px);
+  font-weight: 880;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-12"] #home .hub-pin-dot {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-ruler-block {
+  padding-right: 32%;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-ruler-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(10 * var(--ru));
+  height: calc(44 * var(--ru));
+  margin: 0 0 calc(4 * var(--ru));
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-ruler-track {
+  flex: 1 1 auto;
+  height: 100%;
+  opacity: 0;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-ruler-pin {
+  position: static !important;
+  flex: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-pin-tag {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  height: max(18px, calc(34 * var(--ru)));
+  padding: 0 calc(14 * var(--ru));
+  border-radius: 999px;
+  border: 1.5px solid #edd3df;
+  background: #ffffff;
+  color: #291420;
+  font-size: clamp(9.5px, calc(19.5 * var(--ru)), 13px);
+  font-weight: 860;
+  white-space: nowrap;
+  box-shadow: 0 2px 5px rgba(146, 92, 126, 0.14);
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-story-row {
+  gap: 0.14rem 0.26rem;
+  color: #3a212f;
+  font-size: clamp(9.5px, calc(19.5 * var(--ru)), 13px);
+  font-weight: 740;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+html[data-ledger-theme="theme-12"] #home .hub-story-row b {
+  color: #22101a;
+  font-weight: 880;
+}
+
+/* ---------- Zone 6: Ongoing Accounts & 3D Strawberry Lace Satin Banner (174ru) ---------- */
+html[data-ledger-theme="theme-12"] #home .hub-cockpit-seam,
+html[data-ledger-theme="theme-12"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-12"] #home.service-home .hub-crown-actions,
+html[data-ledger-theme="theme-12"] #home.service-home .hub-seg-btn i {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-12"] #home.service-home .hub-channel {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: url('../assets/home-patisserie/ongoing-bg.webp') center top / 100% var(--cp12-ongoing-h) no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-12"] #home.service-home .hub-sticky-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(10 * var(--ru));
+  height: calc(66 * var(--ru));
+  margin: 0;
+  padding: calc(4 * var(--ru)) calc(22 * var(--ru)) 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-12"] #home.service-home .hub-crown {
+  flex: none;
+  margin: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-12"] #home.service-home .hub-crown-title {
+  color: #2b1622;
+  font-size: clamp(13px, calc(28.5 * var(--ru)), 19px);
+  font-weight: 880;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-12"] #home.service-home .hub-seg-bar {
+  flex: 1 1 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1.48fr;
+  gap: calc(7 * var(--ru));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-12"] #home.service-home .hub-seg-btn {
+  min-width: 0;
+  min-height: 0;
+  height: max(22px, calc(42 * var(--ru)));
+  padding: 0 calc(6 * var(--ru));
+  border: 1.4px dashed #e2c6b8;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fffdf9 0%, #f9efe6 100%);
+  box-shadow: inset 0 1px 0 #ffffff, 0 2px 4px rgba(146, 94, 122, 0.12);
+  color: #462b39;
+  font-size: clamp(9.5px, calc(19.5 * var(--ru)), 13px);
+  font-weight: 780;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-12"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  border-style: solid;
+  border-color: #e287a8;
+  background: linear-gradient(180deg, #ffd4e4 0%, #f8aec9 100%);
+  color: #3a1828;
+  font-weight: 880;
+}
+
+html[data-ledger-theme="theme-12"] #home.service-home .hub-feed::before {
+  content: "冬季草莓季烘焙礼盒心愿 · 每一口甜蜜都留在预算云朵里";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(102 * var(--ru));
+  padding: 0 12% calc(16 * var(--ru)) 14%;
+  background: transparent;
+  color: #381e2c;
+  font-size: clamp(9.5px, calc(20.5 * var(--ru)), 13.5px);
+  font-weight: 820;
+  white-space: nowrap;
+  text-align: center;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.88);
+  pointer-events: none;
+}
+
+/* Style below-the-fold feed cards in native cloud patisserie palette */
+html[data-ledger-theme="theme-12"] #home.service-home .hub-feed > * {
+  margin: calc(16 * var(--ru)) calc(22 * var(--ru)) 0;
+  border: 1.5px solid #efc6da !important;
+  border-radius: calc(22 * var(--ru)) !important;
+  background: linear-gradient(180deg, #fffafd 0%, #fcebf4 100%) !important;
+  box-shadow: 0 4px 12px rgba(164, 98, 134, 0.14) !important;
+}
+
+/* ---------- Zone 7: Sculpted 3D Cloud & Pink Satin Bow Bottom Dock (134ru) ---------- */
+html[data-ledger-theme="theme-12"] #primary-navigation.bottom-nav.budget-nav,
+html[data-ledger-theme="theme-12"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.32fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--cp12-nav-h);
+  bottom: 0;
+  padding: 0 calc(8 * var(--ru));
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: url('../assets/home-patisserie/dock-bg.webp') center top / 100% 100% no-repeat;
+  box-shadow: 0 -4px 14px rgba(158, 98, 136, 0.18);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-12"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-12"] #primary-navigation .nav-item,
+html[data-ledger-theme="theme-12"] #primary-navigation .nav-item[aria-current] {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #3b2230;
+}
+
+html[data-ledger-theme="theme-12"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-12"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-12"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  inset: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(1.5 * var(--ru));
+  width: 100%;
+  height: 100%;
+  padding: calc(2 * var(--ru)) 0 calc(5 * var(--ru));
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-12"] #primary-navigation .nav-face > svg,
+html[data-ledger-theme="theme-12"] #primary-navigation .nav-item[aria-current="page"] .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(38px, calc(82 * var(--ru)));
+  height: max(36px, calc(76 * var(--ru)));
+  margin-top: calc(-18 * var(--ru));
+  transform: none;
+  filter: drop-shadow(0 3px 5px rgba(142, 86, 120, 0.22));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-12"] #primary-navigation .nav-face > span,
+html[data-ledger-theme="theme-12"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+  position: static;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: calc(1.5 * var(--ru)) calc(14 * var(--ru));
+  border-radius: 999px;
+  border: 1px solid #ead4df;
+  background: rgba(255, 250, 253, 0.94);
+  opacity: 1;
+  clip-path: none;
+  color: #3d2230;
+  font-size: clamp(9.5px, calc(19.5 * var(--ru)), 13px);
+  font-weight: 820;
+  line-height: 1.15;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-12"] #primary-navigation [aria-current="page"] .nav-face > span {
+  border-color: #e489ab;
+  background: linear-gradient(180deg, #ffd2e3 0%, #f8aec9 100%);
+  color: #3a1828;
+  font-weight: 880;
+}
+
+html[data-ledger-theme="theme-12"] #primary-navigation #manual-add {
+  z-index: 2;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-12"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(56px, calc(118 * var(--ru)));
+  height: max(52px, calc(110 * var(--ru)));
+  margin-top: calc(-46 * var(--ru));
+  overflow: visible;
+  transform: none !important;
+  filter: drop-shadow(0 4px 10px rgba(162, 84, 124, 0.32));
+}
+
+html[data-ledger-theme="theme-12"] #primary-navigation #manual-add .nav-face > span {
+  border-color: #e387a9;
+  background: linear-gradient(180deg, #ffd6e6 0%, #f7b0cb 100%);
+  color: #3a1828;
+  font-weight: 880;
+}
+
+@media (max-width: 365px) {
+  html[data-ledger-theme="theme-12"] #home .hub-stage-eyebrow {
+    padding-right: 4%;
+    gap: 4px;
+  }
+  html[data-ledger-theme="theme-12"] #home .hub-cp-hero {
+    padding-right: 26%;
+    column-gap: 8px;
+  }
+  html[data-ledger-theme="theme-12"] #home .hub-hero-main {
+    padding-right: 8px;
+  }
+  html[data-ledger-theme="theme-12"] #home .hub-services {
+    padding-inline: 10px;
+    column-gap: 3px;
+  }
+  html[data-ledger-theme="theme-12"] #home .hub-services .hub-label {
+    padding-inline: 4px;
+    font-size: 8px;
+  }
+  html[data-ledger-theme="theme-12"] #home.service-home .hub-sticky-head {
+    padding-inline: 8px;
+    gap: 4px;
+  }
+  html[data-ledger-theme="theme-12"] #home.service-home .hub-seg-btn {
+    padding-inline: 2px;
+    font-size: 8.5px;
+  }
+}

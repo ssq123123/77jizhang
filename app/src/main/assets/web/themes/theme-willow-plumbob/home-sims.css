@@ -1,0 +1,1029 @@
+/* Theme 08 ("柳溪绿水晶与建造 · theme-willow-plumbob") — The Sims 4 Build Mode Home & Bottom Nav Ultra-HD Rebuild.
+   Strictly scoped under html[data-ledger-theme="theme-willow-plumbob"] targeting ONLY
+   .tab-window.home-window, #home, and #primary-navigation so ledger/manual/plans/settings remain untouched. */
+
+html[data-ledger-theme="theme-willow-plumbob"] {
+  --sims-ru: min(0.130208333dvw, calc(var(--native-page-max-width, 560px) / 768));
+  --sims-sky-top: #dceefb;
+  --sims-sky-mid: #ebf8ff;
+  --sims-sky-bot: #eaf8ff;
+  --sims-ink-hi: #101a27;
+  --sims-ink-mid: #263645;
+  --sims-ink-soft: #4e6985;
+  --sims-plumbob: #20d44a;
+  --sims-blue: #1e82ea;
+  --sims-nav-h: calc(96 * var(--sims-ru));
+}
+
+/* ---------- 1. Sunlit Sky-Ice Blue Canvas & Isometric Cutaway Room Header ---------- */
+html[data-ledger-theme="theme-willow-plumbob"] .tab-window.home-window {
+  --hub-wash: var(--sims-sky-mid);
+  --willow-porch: none !important;
+  --home-status-tint: rgba(223, 239, 252, 0.62);
+  background: linear-gradient(180deg, var(--sims-sky-top) 0%, var(--sims-sky-mid) 42%, var(--sims-sky-bot) 100%) !important;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home.service-home {
+  --hub-edge: calc(34 * var(--sims-ru));
+  --hub-gap: calc(12 * var(--sims-ru));
+  --budget-nav-clearance: calc(var(--sims-nav-h) + 1.35rem + env(safe-area-inset-bottom, 0px));
+  padding-top: var(--home-status-inset, 0px);
+  background: linear-gradient(180deg, var(--sims-sky-top) 0%, var(--sims-sky-mid) 36%, var(--sims-sky-bot) 100%) !important;
+  color: var(--sims-ink-hi);
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home::before {
+  content: none !important;
+  display: none !important;
+  height: 0 !important;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .willow-build-header {
+  position: relative;
+  width: 100%;
+  height: calc(230 * var(--sims-ru));
+  background: url("assets/home-sims/isometric-home-header.webp") center top / 100% 100% no-repeat;
+  pointer-events: none;
+  z-index: 0;
+  aspect-ratio: 10 / 3;
+}
+
+/* ---------- 2. Frosted Sky-Glass Search Capsule & Glossy Sims Moodlet Quick Rail ---------- */
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-search-zone {
+  position: relative;
+  z-index: 2;
+  isolation: isolate;
+  margin-top: calc(-14 * var(--sims-ru));
+  padding: 0 var(--hub-edge) calc(19 * var(--sims-ru));
+  gap: calc(16 * var(--sims-ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-search-capsule {
+  min-height: calc(66 * var(--sims-ru));
+  padding: calc(5 * var(--sims-ru)) calc(10 * var(--sims-ru)) calc(5 * var(--sims-ru)) calc(18 * var(--sims-ru));
+  gap: calc(12 * var(--sims-ru));
+  border: 0.7px solid #a9d3e4;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f1fcffef, #ddf3fbee);
+  box-shadow: 0 calc(4 * var(--sims-ru)) calc(8 * var(--sims-ru)) #4c9cb634, inset 0 0 0 1px #ffffffc9;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-omni-icon {
+  inline-size: calc(40 * var(--sims-ru));
+  block-size: calc(48 * var(--sims-ru));
+  flex: 0 0 auto;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-sims/plumbob-mini.webp") center / contain no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-omni-icon svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-omni-copy b {
+  color: #17252d;
+  font-size: clamp(0.625rem, calc(24 * var(--sims-ru)), 1.125rem);
+  font-weight: 400;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-omni-cta {
+  height: calc(48 * var(--sims-ru));
+  padding: 0 calc(20 * var(--sims-ru));
+  border: 0.8px solid #187fce;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #39b0f9, #1087e7);
+  color: #ffffff;
+  font-size: clamp(0.6875rem, calc(24 * var(--sims-ru)), 1.1875rem);
+  font-weight: 500;
+  letter-spacing: 0;
+  text-shadow: none;
+  box-shadow: inset 0 1px 1px #ffffff85, 0 1px 3px #318aca33;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-quick-rail {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: calc(10 * var(--sims-ru));
+  padding: 0 calc(16 * var(--sims-ru));
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-rail-label {
+  margin: 0 calc(2 * var(--sims-ru)) 0 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #101a27;
+  font-size: clamp(0.6875rem, calc(24 * var(--sims-ru)), 1.1875rem);
+  font-weight: 500;
+  opacity: 1;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-rail-face svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-rail-chip {
+  min-height: max(19px, calc(38 * var(--sims-ru)));
+  padding: 0;
+  flex: 0 1 auto;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-rail-face {
+  width: 100%;
+  justify-content: center;
+  height: max(19px, calc(38 * var(--sims-ru)));
+  padding: 0 calc(15 * var(--sims-ru));
+  border-radius: 999px;
+  color: #ffffff;
+  font-size: clamp(0.625rem, calc(23 * var(--sims-ru)), 1.125rem);
+  font-weight: 500;
+  letter-spacing: 0;
+  white-space: nowrap;
+  text-shadow: none;
+}
+
+/* 1st Moodlet Chip: Bright Aqua-Teal (#19b8c8) */
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-quick-rail .hub-rail-chip:nth-of-type(1) .hub-rail-face {
+  border: 0.6px solid #13b4bd;
+  background: #13b4bd;
+  box-shadow: none;
+}
+
+/* 2nd Moodlet Chip: Lush Plumbob Green (#1bb954) */
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-quick-rail .hub-rail-chip:nth-of-type(2) .hub-rail-face {
+  border: 0.6px solid #08ac50;
+  background: #08ac50;
+  box-shadow: none;
+}
+
+/* 3rd Moodlet Chip: Clear Sky Blue (#3b96f5) */
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-quick-rail .hub-rail-chip:nth-of-type(3) .hub-rail-face {
+  border: 0.6px solid #43a4e7;
+  background: #43a4e7;
+  box-shadow: none;
+}
+
+/* ---------- 3. Four Primary Frosted Sky-Glass Squircle Cards (.hub-primary) ---------- */
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-primary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: stretch;
+  margin: 0;
+  padding: 0 var(--hub-edge) calc(23 * var(--sims-ru));
+  gap: calc(14 * var(--sims-ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-primary::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-primary .hub-service {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-height: calc(180 * var(--sims-ru));
+  padding: calc(12 * var(--sims-ru)) calc(8 * var(--sims-ru)) calc(12 * var(--sims-ru));
+  gap: calc(2 * var(--sims-ru));
+  border: 0.7px solid #c5dfea;
+  border-radius: calc(24 * var(--sims-ru));
+  background: linear-gradient(150deg, #ffffffef, #f0faffeb);
+  box-shadow: 0 calc(5 * var(--sims-ru)) calc(8 * var(--sims-ru)) #639cbf30, inset 0 0 0 1px #fff;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-primary .hub-icon {
+  position: relative;
+  width: calc(128 * var(--sims-ru));
+  height: calc(114 * var(--sims-ru));
+  background: none;
+  border: 0;
+  box-shadow: none;
+  flex-shrink: 0;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-primary .hub-icon > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-primary .hub-label {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--sims-ink-hi);
+  font-size: clamp(0.75rem, calc(28 * var(--sims-ru)), 1.375rem);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: 0;
+  -webkit-text-stroke: 0.12px currentColor;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-badge:not([hidden]) {
+  inset: calc(-5 * var(--sims-ru)) calc(-3 * var(--sims-ru)) auto auto;
+  z-index: 3;
+  border: 1.5px solid #ffffff;
+  background: linear-gradient(180deg, #ff5449, #d9261c);
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(185, 30, 24, 0.35);
+}
+
+/* ---------- 4. Ten Secondary Frosted White/Ice-Blue Squircle Tiles (.hub-services) ---------- */
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-body {
+  min-height: 0;
+  padding: 0 var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-services {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  width: 100%;
+  max-width: none;
+  margin: 0 0 calc(17 * var(--sims-ru));
+  padding: 0;
+  gap: calc(10 * var(--sims-ru)) calc(12 * var(--sims-ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-services .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-height: calc(141 * var(--sims-ru));
+  padding: calc(7 * var(--sims-ru)) calc(4 * var(--sims-ru)) calc(8 * var(--sims-ru));
+  gap: calc(2 * var(--sims-ru));
+  border: 0.7px solid #9dced0;
+  border-radius: calc(22 * var(--sims-ru));
+  background: linear-gradient(145deg, #faffffff, #edfcfcef);
+  box-shadow: 0 calc(4 * var(--sims-ru)) calc(7 * var(--sims-ru)) #509eac2b, inset 0 0 0 1px #ffffff, inset 0 0 calc(10 * var(--sims-ru)) #b4e4dc50;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-services .hub-icon {
+  position: relative;
+  width: calc(108 * var(--sims-ru));
+  height: calc(93 * var(--sims-ru));
+  flex: 0 0 auto;
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-services .hub-icon > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-services .hub-label {
+  color: #111c23;
+  font-size: clamp(0.59375rem, calc(23.5 * var(--sims-ru)), 1.125rem);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+  white-space: nowrap;
+  -webkit-text-stroke: 0.06px currentColor;
+}
+
+/* ---------- 5. Monthly Budget Cockpit (<willow-plumbob-purse> / #hub-month-budget) ---------- */
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-cockpit {
+  margin: 0 0 calc(22 * var(--sims-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-cockpit[data-has-dock="false"]:not([hidden])::after,
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-cockpit-stage::after,
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-cockpit-seam {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home willow-plumbob-purse {
+  display: block;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home #hub-month-budget,
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-cockpit-stage,
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage {
+  position: relative;
+  overflow: hidden;
+  border: 2px solid transparent;
+  border-radius: calc(22 * var(--sims-ru));
+  background: linear-gradient(180deg, #cceffc 0 calc(60 * var(--sims-ru)), #edfbff calc(60 * var(--sims-ru)), #eaf8ff 100%) padding-box, linear-gradient(180deg, #87dc62, #10a742) border-box;
+  box-shadow: 0 calc(5 * var(--sims-ru)) calc(9 * var(--sims-ru)) #2cbc4630, inset 0 1px 1px #ffffff;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-cockpit-stage.is-over {
+  border-color: #f05248;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-stage-btn {
+  position: relative;
+  width: 100%;
+  padding: 0 calc(20 * var(--sims-ru)) calc(8 * var(--sims-ru));
+  border: 0;
+  background: transparent;
+  color: var(--sims-ink-hi);
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-stage-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: calc(8 * var(--sims-ru));
+  margin-bottom: 0;
+  min-height: calc(60 * var(--sims-ru));
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-eyebrow-left {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: calc(10 * var(--sims-ru));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-stage-title {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(8 * var(--sims-ru));
+  color: #101a27;
+  font-size: clamp(0.75rem, calc(28 * var(--sims-ru)), 1.375rem);
+  font-weight: 500;
+  letter-spacing: 0;
+  white-space: nowrap;
+  -webkit-text-stroke: 0.14px currentColor;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-stage-title::before {
+  content: "";
+  display: inline-block;
+  flex: 0 0 auto;
+  width: calc(30 * var(--sims-ru));
+  height: calc(44 * var(--sims-ru));
+  background: url("assets/home-sims/plumbob-mini.webp") center / contain no-repeat;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-status-chip {
+  height: calc(34 * var(--sims-ru));
+  padding: 0 calc(10 * var(--sims-ru));
+  gap: calc(6 * var(--sims-ru));
+  border-radius: 999px;
+  font-size: clamp(0.5625rem, calc(21 * var(--sims-ru)), 1rem);
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-status-chip.is-mint {
+  border: 0.5px solid #65e668;
+  background: linear-gradient(180deg, #00d62c, #09c41d);
+  box-shadow: none;
+  color: #ffffff;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-status-chip i {
+  width: calc(12 * var(--sims-ru));
+  height: calc(12 * var(--sims-ru));
+  border-radius: 50%;
+  clip-path: none;
+  background: #ffffff;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-status-chip.is-butter {
+  border: 1px solid #ffd466;
+  background: linear-gradient(180deg, #ffb82e 0%, #e08b0b 100%);
+  color: #ffffff;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-status-chip.is-danger {
+  border: 1px solid #ff8c85;
+  background: linear-gradient(180deg, #ff5449 0%, #d4261e 100%);
+  color: #ffffff;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-stage-total {
+  margin-inline-start: auto;
+  gap: calc(3 * var(--sims-ru));
+  color: #15212d;
+  font-size: clamp(0.625rem, calc(22 * var(--sims-ru)), 1.0625rem);
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-stage-total b {
+  color: inherit;
+  font-weight: 500;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-stage-total svg {
+  width: calc(20 * var(--sims-ru));
+  height: calc(20 * var(--sims-ru));
+  color: inherit;
+}
+
+/* Cockpit Hero Row: Left Remaining + Center Plumbob Cottage Coins + Right Ice-Blue Plinth */
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-cp-hero {
+  position: relative;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(6 * var(--sims-ru));
+  margin: 0 0 calc(6 * var(--sims-ru));
+  min-height: calc(100 * var(--sims-ru));
+  height: calc(100 * var(--sims-ru));
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-hero-main {
+  flex: 0 0 auto;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-hero-caption {
+  display: block;
+  margin-bottom: calc(2 * var(--sims-ru));
+  color: #14212a;
+  font-size: clamp(0.6875rem, calc(24 * var(--sims-ru)), 1.1875rem);
+  font-weight: 400;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-hero-figure {
+  color: #121e2a;
+  line-height: 1.05;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-hero-figure .hub-fig-sym {
+  color: inherit;
+  font-size: clamp(1.25rem, calc(50 * var(--sims-ru)), 2.375rem);
+  font-weight: 700;
+  margin-right: 0;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-hero-figure .hub-fig-int {
+  color: inherit;
+  font-size: clamp(1.5625rem, calc(54 * var(--sims-ru)), 2.625rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-hero-figure .hub-fig-dec {
+  color: inherit;
+  font-size: clamp(1.4375rem, calc(54 * var(--sims-ru)), 2.625rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-hero-figure.is-long .hub-fig-int {
+  font-size: max(19px, calc(40 * var(--sims-ru)));
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-safe-cluster {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex: 1 1 auto;
+  min-width: 0;
+  gap: calc(10 * var(--sims-ru));
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-clay-art,
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-stage-btn:has(.hub-status-chip.is-mint) .hub-clay-art,
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-stage-btn:has(.hub-status-chip.is-butter) .hub-clay-art,
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-stage-btn:has(.hub-status-chip.is-danger) .hub-clay-art,
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-unconf-art {
+  content: url("assets/home-sims/plumbob-cottage-coins.webp");
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-clay-art {
+  position: relative;
+  z-index: 2;
+  flex: 0 1 auto;
+  width: calc(180 * var(--sims-ru));
+  max-width: none;
+  height: calc(110 * var(--sims-ru));
+  margin: calc(-6 * var(--sims-ru)) 0 calc(-6 * var(--sims-ru)) auto;
+  object-fit: contain;
+  filter: none;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-safe-plinth {
+  position: relative;
+  z-index: 3;
+  flex: 0 0 auto;
+  min-width: calc(176 * var(--sims-ru));
+  padding: calc(6 * var(--sims-ru)) calc(9 * var(--sims-ru));
+  border: 0.7px solid #9bcbd7;
+  border-radius: calc(18 * var(--sims-ru));
+  background: linear-gradient(180deg, #f2fcfe, #dcf3f9);
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-shadow: inset 0 0 0 1px #ffffffba, 0 2px 4px #5596a42b;
+  margin-inline-start: 0;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-safe-top {
+  justify-content: center;
+  gap: 0;
+  margin-bottom: calc(2 * var(--sims-ru));
+  color: #10202b;
+  font-size: clamp(0.59375rem, calc(21 * var(--sims-ru)), 1rem);
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-safe-top em.is-warn {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.12em;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-safe-val {
+  justify-content: center;
+  line-height: 1.08;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #10202b;
+  font-size: clamp(0.8125rem, calc(29 * var(--sims-ru)), 1.4375rem);
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+/* Glossy 3D Emerald Sims Mood Bar + Pale-Ice Track */
+html[data-ledger-theme="theme-willow-plumbob"] #home .toy25-calendar-fill,
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-ruler-burn::after,
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-pin-dot {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-ruler-block {
+  position: relative;
+  padding-top: 0;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-ruler-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: max(16px, calc(32 * var(--sims-ru)));
+  padding: calc(2 * var(--sims-ru)) calc(12 * var(--sims-ru)) calc(2 * var(--sims-ru)) calc(2 * var(--sims-ru));
+  margin: 0 0 calc(8 * var(--sims-ru));
+  border: 0.6px solid #b0d6e9;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #c6e3f4, #e4f5ff);
+  box-shadow: inset 0 1px 2px #74a7c42e, 0 1px 0 #fff;
+  overflow: hidden;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-ruler-track {
+  position: relative;
+  flex: 1 1 auto;
+  height: 100%;
+  margin-right: calc(8 * var(--sims-ru));
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  box-shadow: none;
+  overflow: hidden;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-ruler-burn {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: min(100%, calc(var(--sims-mood-fill, 87%) * 1.14)) !important;
+  border: 0.7px solid #1aaf29;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #b5fa87 0%, #50ec3b 30%, #02cc19 62%, #04bb19 100%);
+  box-shadow: inset 0 1px 1px #dcffc5;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-ruler-reserved {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  border: 0;
+  background: rgba(58, 160, 255, 0.45);
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-ruler-pin {
+  position: static;
+  left: auto !important;
+  transform: none;
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-pin-tag {
+  position: static;
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #112431;
+  font-size: clamp(0.625rem, calc(22 * var(--sims-ru)), 1.0625rem);
+  font-weight: 400;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-story-row {
+  color: #15222d;
+  font-size: clamp(0.65625rem, calc(23 * var(--sims-ru)), 1.125rem);
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-story-row b {
+  color: inherit;
+  font-weight: 500;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-story-row small,
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-story-sep {
+  color: inherit;
+  font-size: inherit;
+}
+
+/* Cockpit Dock & Unconfigured Fallbacks */
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-cockpit-dock {
+  margin-top: calc(10 * var(--sims-ru));
+  border: 1.5px solid #ffffff;
+  border-radius: calc(28 * var(--sims-ru));
+  background: rgba(245, 251, 255, 0.95);
+  box-shadow: 0 4px 14px rgba(34, 114, 188, 0.1), 0 0 0 1px rgba(170, 212, 245, 0.55);
+  color: var(--sims-ink-hi);
+}
+
+/* ---------- 6. Active Accounts (#hub-channel) & Cozy Sofa Aspiration Milestone ---------- */
+html[data-ledger-theme="theme-willow-plumbob"] #home.service-home .hub-channel {
+  margin: 0 0 calc(0px - var(--budget-nav-clearance));
+  padding: 0 0 calc(var(--budget-nav-clearance) + 1rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home.service-home .hub-sticky-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(24 * var(--sims-ru));
+  margin: 0 0 calc(14 * var(--sims-ru));
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home.service-home .hub-crown {
+  flex: 0 0 auto;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home.service-home .hub-crown-title {
+  margin: 0;
+  color: #111c28;
+  font-size: clamp(0.875rem, calc(30 * var(--sims-ru)), 1.4375rem);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: 0;
+  white-space: nowrap;
+  -webkit-text-stroke: 0.14px currentColor;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-willow-plumbob"] #home.service-home .hub-crown-actions {
+  display: none;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home.service-home .hub-seg-bar {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(10 * var(--sims-ru));
+  padding: 0;
+  background: transparent;
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home.service-home .hub-seg-btn {
+  flex: 0 1 auto;
+  min-width: 0;
+  min-height: calc(44 * var(--sims-ru));
+  height: calc(44 * var(--sims-ru));
+  padding: 0 calc(17 * var(--sims-ru));
+  border: 0.7px solid #aacbdc;
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(250, 253, 255, 0.94) 0%, rgba(232, 245, 254, 0.92) 100%);
+  box-shadow: inset 0 1px 0 #ffffffa8;
+  color: #14212d;
+  font-size: clamp(0.625rem, calc(23 * var(--sims-ru)), 1.125rem);
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  border: 0.8px solid #1c75bc;
+  background: linear-gradient(180deg, #40b2fc, #0d81df);
+  box-shadow: inset 0 1px 1px #c8ecff66;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home.service-home .hub-feed {
+  gap: calc(56 * var(--sims-ru));
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home.service-home #hub-feed::before {
+  content: "抱负里程碑：全款添置客厅新沙发 · 每日稳步储蓄中";
+  display: flex;
+  align-items: flex-start;
+  min-height: calc(94 * var(--sims-ru));
+  padding: calc(17 * var(--sims-ru)) calc(20 * var(--sims-ru)) calc(12 * var(--sims-ru)) calc(108 * var(--sims-ru));
+  border: 0.7px solid #d5e8ed;
+  border-radius: calc(24 * var(--sims-ru));
+  color: #121b27;
+  font-size: clamp(0.625rem, calc(23 * var(--sims-ru)), 1.125rem);
+  font-weight: 500;
+  letter-spacing: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: none;
+  background: url("assets/home-sims/aspiration-sofa.webp") left calc(18 * var(--sims-ru)) top calc(17 * var(--sims-ru)) / calc(76 * var(--sims-ru)) auto no-repeat, linear-gradient(180deg, #ffffffee, #f0faffee);
+  box-shadow: 0 calc(3 * var(--sims-ru)) calc(8 * var(--sims-ru)) #65a2c01c, inset 0 1px 1px #fff;
+  box-sizing: border-box;
+  height: calc(94 * var(--sims-ru));
+  -webkit-text-stroke: 0.08px currentColor;
+}
+
+/* Frosted Sky-Glass Feed Cards Below the Fold on #home */
+html[data-ledger-theme="theme-willow-plumbob"] #home :is(.hub-spotlight, .hub-ed-sheet, .hub-gauge-card, .hub-stage-hero, .hub-empty-stage) {
+  border: 1.6px solid #ffffff;
+  border-radius: clamp(15px, calc(30 * var(--sims-ru)), 20px);
+  background: linear-gradient(180deg, rgba(252, 254, 255, 0.96) 0%, rgba(238, 248, 255, 0.94) 100%);
+  box-shadow: 0 6px 16px rgba(36, 114, 188, 0.1), 0 0 0 1px rgba(176, 214, 245, 0.55);
+  color: var(--sims-ink-hi);
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home :is(.hub-spot-cta-face, .hub-pill-face.is-peach, .hub-pill-face.is-jelly) {
+  border: 1px solid #6cf088;
+  background: linear-gradient(180deg, #2cd652, #17ad38);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.55), 0 3px 8px rgba(23, 173, 56, 0.28);
+  color: #ffffff;
+  font-weight: 760;
+}
+
+/* ---------- 7. Curved Frosted-White Sims Bottom Navigation Dock (#primary-navigation) ---------- */
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation.budget-nav {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: stretch;
+  width: calc(min(100%, var(--native-page-max-width, 560px)) - calc(68 * var(--sims-ru)));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--sims-nav-h);
+  bottom: calc(calc(16 * var(--sims-ru)) + env(safe-area-inset-bottom, 0px));
+  padding: 0 calc(4 * var(--sims-ru));
+  gap: 0;
+  overflow: visible;
+  contain: none;
+  border: 0.7px solid #a1cadf;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f6fcff, #def3fd);
+  box-shadow: inset 0 0 0 1px #fff, 0 calc(5 * var(--sims-ru)) calc(10 * var(--sims-ru)) #418fbb38;
+  filter: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation.budget-nav::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: calc(100% + 1px);
+  width: min(100dvw, var(--native-page-max-width, 560px));
+  height: calc(16 * var(--sims-ru) + env(safe-area-inset-bottom, 0px) + 2px);
+  transform: translateX(-50%);
+  background: var(--sims-sky-bot);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation .nav-item {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #1f3349;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation .nav-item[aria-current="page"],
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation .nav-item[aria-current] {
+  border: 0;
+  background: transparent;
+  color: #188bcf;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  inset: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(5 * var(--sims-ru));
+  width: 100%;
+  height: 100%;
+  padding: calc(7 * var(--sims-ru)) 0 calc(9 * var(--sims-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation .nav-face > svg {
+  display: block;
+  flex: none;
+  width: calc(46 * var(--sims-ru));
+  height: calc(44 * var(--sims-ru));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation .nav-face > span {
+  position: static;
+  display: block;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: inherit;
+  font-size: clamp(0.625rem, calc(23 * var(--sims-ru)), 1.125rem);
+  font-weight: 400;
+  line-height: 1.12;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation [data-tab="home"] .nav-face > span,
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation [aria-current] .nav-face > span {
+  color: #1386c7;
+  font-weight: 500;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation #manual-add {
+  z-index: 3;
+  background: transparent;
+  border: 0;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation #manual-add .nav-face {
+  inset: auto;
+  width: 100%;
+  height: 100%;
+  justify-content: flex-end;
+  padding-bottom: calc(9 * var(--sims-ru));
+  gap: calc(5 * var(--sims-ru));
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation #manual-add .nav-face > svg {
+  width: calc(84 * var(--sims-ru));
+  height: calc(84 * var(--sims-ru));
+  margin-top: calc(-40 * var(--sims-ru));
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation #manual-add .nav-face > span {
+  color: #13202a;
+  font-weight: 400;
+}
+
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-ruler-burn::before {
+  content: "\203A\203A\203A";
+  position: absolute;
+  right: calc(12 * var(--sims-ru));
+  top: 50%;
+  transform: translateY(-55%);
+  color: #fff;
+  font: 700 calc(34 * var(--sims-ru))/1 Arial, sans-serif;
+  letter-spacing: -0.08em;
+}
+
+/* ---------- 8. Narrow 320px Viewport Safeguards ---------- */
+@media (max-width: 360px) {
+  html[data-ledger-theme="theme-willow-plumbob"] #home .hub-search-zone,
+  html[data-ledger-theme="theme-willow-plumbob"] #home .hub-primary,
+  html[data-ledger-theme="theme-willow-plumbob"] #home .hub-body {
+    padding-inline: calc(16 * var(--sims-ru));
+  }
+  html[data-ledger-theme="theme-willow-plumbob"] #home .hub-rail-face {
+    padding-inline: calc(10 * var(--sims-ru));
+    font-size: 9.8px;
+  }
+  html[data-ledger-theme="theme-willow-plumbob"] #home .hub-services .hub-label {
+    font-size: 9.5px;
+    letter-spacing: -0.04em;
+  }
+  html[data-ledger-theme="theme-willow-plumbob"] #home .hub-stage-btn {
+    padding-inline: calc(18 * var(--sims-ru));
+  }
+  html[data-ledger-theme="theme-willow-plumbob"] #home .hub-clay-art {
+    width: calc(158 * var(--sims-ru));
+    height: calc(92 * var(--sims-ru));
+  }
+  html[data-ledger-theme="theme-willow-plumbob"] #home .hub-safe-plinth {
+    min-width: calc(152 * var(--sims-ru));
+    padding-inline: calc(10 * var(--sims-ru));
+  }
+  html[data-ledger-theme="theme-willow-plumbob"] #home.service-home .hub-sticky-head {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  html[data-ledger-theme="theme-willow-plumbob"] #home.service-home .hub-seg-bar {
+    width: 100%;
+    justify-content: space-between;
+    gap: 4px;
+  }
+  html[data-ledger-theme="theme-willow-plumbob"] #home.service-home .hub-seg-btn {
+    font-size: 9.8px;
+    padding-inline: 7px;
+  }
+  html[data-ledger-theme="theme-willow-plumbob"] #home.service-home #hub-feed::before {
+    font-size: 10.5px;
+    padding-left: calc(116 * var(--sims-ru));
+  }
+}

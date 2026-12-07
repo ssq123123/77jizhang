@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 118" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="scrollBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdebf0"/>
+      <stop offset="45%" stop-color="#fff5f8"/>
+      <stop offset="100%" stop-color="#fad9e5"/>
+    </linearGradient>
+    <linearGradient id="scrollCurl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#eec1cf"/>
+      <stop offset="55%" stop-color="#fbe1ea"/>
+      <stop offset="100%" stop-color="#d89eb0"/>
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#deb465"/>
+      <stop offset="50%" stop-color="#f8e2a2"/>
+      <stop offset="100%" stop-color="#deb465"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Back Curl Ears (Left & Right) -->
+  <g stroke="#855622" stroke-width="1.6" stroke-linejoin="round" vector-effect="non-scaling-stroke">
+    <path d="M12 16 C12 6 38 6 42 18 L42 92 C24 92 12 84 12 72 Z" fill="url(#scrollCurl)"/>
+    <path d="M24 18 C24 12 38 12 38 20 L38 30 C28 30 24 25 24 18 Z" fill="#c7889b"/>
+    <path d="M756 16 C756 6 730 6 726 18 L726 92 C744 92 756 84 756 72 Z" fill="url(#scrollCurl)"/>
+    <path d="M744 18 C744 12 730 12 730 20 L730 30 C740 30 744 25 744 18 Z" fill="#c7889b"/>
+  </g>
+
+  <!-- Main Unfurled Pink-Cream Ribbon Scroll -->
+  <path d="M32 21 H736 V96 C736 107 725 114 710 114 H58 C43 114 32 107 32 96 Z"
+        fill="url(#goldTrim)" stroke="#855622" stroke-width="1.7" vector-effect="non-scaling-stroke"/>
+  <path d="M37 26 H731 V94 C731 103 722 109 708 109 H60 C46 109 37 103 37 94 Z"
+        fill="url(#scrollBody)" stroke="#a47438" stroke-width="1.1" vector-effect="non-scaling-stroke"/>
+</svg>

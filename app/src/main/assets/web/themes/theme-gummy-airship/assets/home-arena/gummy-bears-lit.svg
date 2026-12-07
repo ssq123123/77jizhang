@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 546 38" preserveAspectRatio="none">
+  <defs>
+    <radialGradient id="g0" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#ff8a95"/><stop offset="52%" stop-color="#ff293b"/><stop offset="100%" stop-color="#b50618"/></radialGradient>
+    <radialGradient id="g1" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#ffa07a"/><stop offset="52%" stop-color="#ff511a"/><stop offset="100%" stop-color="#bd2800"/></radialGradient>
+    <radialGradient id="g2" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#ffc270"/><stop offset="52%" stop-color="#ff840a"/><stop offset="100%" stop-color="#c24e00"/></radialGradient>
+    <radialGradient id="g3" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#ffe07d"/><stop offset="52%" stop-color="#ffb300"/><stop offset="100%" stop-color="#bf7400"/></radialGradient>
+    <radialGradient id="g4" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#fff89e"/><stop offset="52%" stop-color="#ffe100"/><stop offset="100%" stop-color="#bfa000"/></radialGradient>
+    <radialGradient id="g5" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#e3ff8c"/><stop offset="52%" stop-color="#a8eb00"/><stop offset="100%" stop-color="#629c00"/></radialGradient>
+    <radialGradient id="g6" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#b7ff85"/><stop offset="52%" stop-color="#5ae612"/><stop offset="100%" stop-color="#248f00"/></radialGradient>
+    <radialGradient id="g7" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#8cffb3"/><stop offset="52%" stop-color="#14db58"/><stop offset="100%" stop-color="#048732"/></radialGradient>
+    <radialGradient id="g8" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#96f7ff"/><stop offset="52%" stop-color="#00d2eb"/><stop offset="100%" stop-color="#007e99"/></radialGradient>
+    <radialGradient id="g9" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#99d6ff"/><stop offset="52%" stop-color="#0a95ff"/><stop offset="100%" stop-color="#0050b5"/></radialGradient>
+    <radialGradient id="g10" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#b5b0ff"/><stop offset="52%" stop-color="#5d52ff"/><stop offset="100%" stop-color="#2c1fb8"/></radialGradient>
+    <radialGradient id="g11" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#dfabff"/><stop offset="52%" stop-color="#a838ff"/><stop offset="100%" stop-color="#670cb5"/></radialGradient>
+    <radialGradient id="g12" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#f7b3ff"/><stop offset="52%" stop-color="#dc42ff"/><stop offset="100%" stop-color="#8f0da8"/></radialGradient>
+
+    <filter id="jellyGlow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.4" flood-color="#ffffff" flood-opacity="0.32"/>
+    </filter>
+
+    <g id="bodyShape">
+      <circle cx="-8.5" cy="-12.5" r="4.6"/>
+      <circle cx="8.5" cy="-12.5" r="4.6"/>
+      <rect x="-12" y="-1" width="24" height="17" rx="8.5"/>
+      <circle cx="-11.5" cy="4" r="4"/>
+      <circle cx="11.5" cy="4" r="4"/>
+      <circle cx="-7.5" cy="14.5" r="4.8"/>
+      <circle cx="7.5" cy="14.5" r="4.8"/>
+      <ellipse cx="0" cy="-6.5" rx="10.8" ry="9"/>
+    </g>
+    <g id="gloss">
+      <ellipse cx="0" cy="-4.8" rx="3.4" ry="2.2" fill="#ffffff" fill-opacity="0.26"/>
+      <circle cx="-3.6" cy="-7.2" r="1.05" fill="#1b0d06" fill-opacity="0.45"/>
+      <circle cx="3.6" cy="-7.2" r="1.05" fill="#1b0d06" fill-opacity="0.45"/>
+      <ellipse cx="-4.2" cy="-10.5" rx="3.5" ry="1.6" fill="#ffffff" fill-opacity="0.68" transform="rotate(-18 -4.2 -10.5)"/>
+      <ellipse cx="-3.6" cy="5.2" rx="4" ry="2.4" fill="#ffffff" fill-opacity="0.44" transform="rotate(-12 -3.6 5.2)"/>
+      <circle cx="-7.5" cy="13.8" r="1.7" fill="#ffffff" fill-opacity="0.45"/>
+      <circle cx="7.5" cy="13.8" r="1.7" fill="#ffffff" fill-opacity="0.45"/>
+    </g>
+  </defs>
+
+  <g filter="url(#jellyGlow)" stroke="#ffffff" stroke-opacity="0.42" stroke-width="0.75">
+    <g transform="translate(21,19) scale(0.92)"><use href="#bodyShape" fill="url(#g0)"/><use href="#gloss" stroke="none"/></g>
+    <g transform="translate(63,19) scale(0.92)"><use href="#bodyShape" fill="url(#g1)"/><use href="#gloss" stroke="none"/></g>
+    <g transform="translate(105,19) scale(0.92)"><use href="#bodyShape" fill="url(#g2)"/><use href="#gloss" stroke="none"/></g>
+    <g transform="translate(147,19) scale(0.92)"><use href="#bodyShape" fill="url(#g3)"/><use href="#gloss" stroke="none"/></g>
+    <g transform="translate(189,19) scale(0.92)"><use href="#bodyShape" fill="url(#g4)"/><use href="#gloss" stroke="none"/></g>
+    <g transform="translate(231,19) scale(0.92)"><use href="#bodyShape" fill="url(#g5)"/><use href="#gloss" stroke="none"/></g>
+    <g transform="translate(273,19) scale(0.92)"><use href="#bodyShape" fill="url(#g6)"/><use href="#gloss" stroke="none"/></g>
+    <g transform="translate(315,19) scale(0.92)"><use href="#bodyShape" fill="url(#g7)"/><use href="#gloss" stroke="none"/></g>
+    <g transform="translate(357,19) scale(0.92)"><use href="#bodyShape" fill="url(#g8)"/><use href="#gloss" stroke="none"/></g>
+    <g transform="translate(399,19) scale(0.92)"><use href="#bodyShape" fill="url(#g9)"/><use href="#gloss" stroke="none"/></g>
+    <g transform="translate(441,19) scale(0.92)"><use href="#bodyShape" fill="url(#g10)"/><use href="#gloss" stroke="none"/></g>
+    <g transform="translate(483,19) scale(0.92)"><use href="#bodyShape" fill="url(#g11)"/><use href="#gloss" stroke="none"/></g>
+    <g transform="translate(525,19) scale(0.92)"><use href="#bodyShape" fill="url(#g12)"/><use href="#gloss" stroke="none"/></g>
+  </g>
+</svg>

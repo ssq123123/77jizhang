@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="38" height="41" viewBox="0 0 38 41">
+  <defs>
+    <radialGradient id="sphere" cx=".28" cy=".22" r=".91"><stop stop-color="#fff8a4"/><stop offset=".4" stop-color="#ffe254"/><stop offset=".81" stop-color="#efbd1f"/><stop offset="1" stop-color="#bf8d18"/></radialGradient>
+    <linearGradient id="sea" x2=".61" y2="1"><stop stop-color="#5bc9ec"/><stop offset=".5" stop-color="#2692c8"/><stop offset="1" stop-color="#215789"/></linearGradient>
+    <linearGradient id="ruby" x2=".8" y2="1"><stop stop-color="#f14835"/><stop offset="1" stop-color="#af232e"/></linearGradient>
+    <clipPath id="rim"><circle cx="18.9" cy="20.8" r="16.6"/></clipPath>
+  </defs>
+  <circle cx="18.9" cy="20.8" r="16.6" fill="url(#sphere)" stroke="#dcb949" stroke-width=".6"/>
+  <g clip-path="url(#rim)"><path d="M13 3.6C2.2 14 8.7 32 24.2 33.2q5.3.5 12.2-3.1l-1.7 9.5L4.3 40.8-.8 18.9 3.9 6.2Z" fill="url(#sea)"/><path d="M12.6 5.1C4.8 15.7 11.6 30.6 26.8 31.8" fill="none" stroke="#f9e683" stroke-width="1.3"/><path d="m23.2 7.9 3.1 6.7 7.4 1.6-5.5 5.1.4 7.5-6-4.2-6.9 2.6 2.7-7-4.3-6.1 7.4.3Z" fill="url(#ruby)"/><ellipse cx="14.2" cy="9.8" rx="6.1" ry="2" transform="rotate(-37 14.2 9.8)" fill="white" opacity=".37"/></g>
+</svg>

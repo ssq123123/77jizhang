@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 44" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="chipCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffaf0"/>
+      <stop offset="60%" stop-color="#fdf2da"/>
+      <stop offset="100%" stop-color="#f4e2be"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="217" height="41" rx="20.5" fill="url(#chipCream)" stroke="#b68553" stroke-width="2"/>
+  <rect x="5.5" y="5.5" width="209" height="33" rx="16.5" fill="none" stroke="#9d6d3e" stroke-width="1.35" stroke-dasharray="4.5 3.5"/>
+</svg>

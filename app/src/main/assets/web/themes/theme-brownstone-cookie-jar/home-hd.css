@@ -1,0 +1,1075 @@
+/* Theme 02 ("街角曲奇记账铺" / theme-brownstone-cookie-jar) — @3x 1:1 Tactile 3D Craft Home & Bottom-Nav Overhaul.
+   Strictly scoped to .tab-window.home-window, #home, and #primary-navigation. */
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] .tab-window.home-window,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #primary-navigation {
+  --ru: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --bcj-brick-bg: #6f2d1e url('assets/home-hd/brick-backdrop.webp') center calc(184 * var(--ru)) / 100% auto repeat-y;
+  --bcj-ink: #24150c;
+  --bcj-ink-soft: #4e3422;
+  --bcj-cream: #fdf4dc;
+  --bcj-nav-h: max(62px, calc(140 * var(--ru)));
+  --budget-nav-clearance: calc(var(--bcj-nav-h) + 1.25rem);
+}
+
+/* ---------- 1. Photorealistic/3D Sunlit Sesame Street Brownstone Header & Real Brick Backdrop ---------- */
+html[data-ledger-theme="theme-brownstone-cookie-jar"] .tab-window.home-window {
+  --hub-wash: #6f2d1e;
+  --home-status-scene-content: none;
+  --home-status-scene-depth: 0px;
+  --home-status-tint: rgba(28, 12, 6, 0.22);
+  background: var(--bcj-brick-bg);
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] .tab-window.home-window::before {
+  content: none !important;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home.service-home {
+  --hub-edge: calc(16 * var(--ru));
+  --hub-gap: calc(8 * var(--ru));
+  background: var(--bcj-brick-bg);
+  color: var(--bcj-ink);
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .bcj-facade.bcj-hd-header {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: max(116px, calc(242 * var(--ru) - var(--home-status-inset, 0px)));
+  overflow: visible;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .bcj-facade.bcj-hd-header .bcj-hd-scene {
+  position: absolute;
+  inset: calc(0px - var(--home-status-inset, 0px)) 0 calc(-68 * var(--ru)) 0;
+  width: 100%;
+  height: calc(100% + var(--home-status-inset, 0px) + 68 * var(--ru));
+  object-fit: cover;
+  object-position: 50% 48%;
+  mask-image: linear-gradient(180deg, #000 0%, #000 88%, transparent 100%);
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 88%, transparent 100%);
+  filter: none;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .bcj-signboard {
+  position: absolute;
+  z-index: 2;
+  top: calc(-4 * var(--ru));
+  right: calc(8 * var(--ru));
+  width: calc(336 * var(--ru));
+  height: calc(114 * var(--ru));
+  background: transparent url('assets/home-hd/signboard-3d.webp') center / 100% 100% no-repeat;
+  filter: drop-shadow(0 4px 7px rgba(24, 9, 3, 0.46));
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .bcj-sign-sub {
+  position: absolute;
+  top: 16.5%;
+  left: 17%;
+  right: 17%;
+  height: 22%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #24170f;
+  font-size: max(8px, calc(16.5 * var(--ru)));
+  font-weight: 860;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .bcj-sign-title {
+  position: absolute;
+  top: 47%;
+  left: 11%;
+  right: 22%;
+  height: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #381b0d;
+  font-size: max(14px, calc(33 * var(--ru)));
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  line-height: 1;
+  text-shadow: 0 1px 0 rgba(255, 250, 236, 0.88);
+  white-space: nowrap;
+}
+
+/* Clear legacy dashed pseudo-boxes from home.css */
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-search-capsule::before,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-primary .hub-service::after,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-services .hub-service::before,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home #hub-month-budget::before,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home #hub-month-budget::after,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home #hub-month-budget .hub-stage-btn:not(.is-unconfigured)::after,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home #hub-tasks-dock::before,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #primary-navigation.budget-nav::before,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #primary-navigation.budget-nav::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* ---------- 2. Stitched Gingham-Piped Linen Search & 3D Cookie-Chip Quick Rail ---------- */
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-search-zone {
+  position: relative;
+  z-index: 3;
+  top: auto;
+  padding: 0 var(--hub-edge) calc(3 * var(--ru));
+  gap: calc(5 * var(--ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-search-capsule {
+  min-height: max(33px, calc(62 * var(--ru)));
+  padding: calc(6 * var(--ru)) calc(18 * var(--ru)) calc(6 * var(--ru)) calc(28 * var(--ru));
+  gap: calc(10 * var(--ru));
+  border: 0;
+  border-radius: 999px;
+  background: transparent url('assets/home-hd/search-banner.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 4px 7px rgba(24, 9, 3, 0.44));
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-omni-icon {
+  width: max(16px, calc(31 * var(--ru)));
+  height: max(16px, calc(31 * var(--ru)));
+  border-radius: 0;
+  background: transparent;
+  color: #2f1b0e;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-omni-icon svg {
+  width: 100%;
+  height: 100%;
+  stroke-width: 2.5;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-omni-icon svg path:last-child {
+  display: none;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-omni-copy b {
+  color: var(--bcj-ink);
+  font-size: max(11px, calc(23.5 * var(--ru)));
+  font-weight: 840;
+  letter-spacing: -0.015em;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-omni-cta {
+  height: max(23px, calc(45 * var(--ru)));
+  padding: 0 calc(22 * var(--ru));
+  border: 0;
+  border-radius: 999px;
+  background: transparent url('assets/home-hd/pill-green.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 3px rgba(18, 36, 20, 0.34));
+  color: #fffdf5;
+  font-size: max(11px, calc(22.5 * var(--ru)));
+  font-weight: 860;
+  letter-spacing: 0.02em;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-quick-rail {
+  justify-content: space-between;
+  align-items: center;
+  gap: calc(6 * var(--ru));
+  padding: 0 calc(2 * var(--ru));
+  overflow-x: auto;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-rail-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: max(22px, calc(42 * var(--ru)));
+  margin: 0;
+  padding: 0 calc(15 * var(--ru)) 0 calc(24 * var(--ru));
+  background: transparent url('assets/home-hd/quick-ticket.webp') center / 100% 100% no-repeat;
+  color: #29170a;
+  font-size: max(11px, calc(22 * var(--ru)));
+  font-weight: 880;
+  text-shadow: none;
+  transform: rotate(-2deg);
+  filter: drop-shadow(0 2px 4px rgba(28, 11, 4, 0.36));
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-rail-chip {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: max(22px, calc(41 * var(--ru)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-rail-face {
+  width: 100%;
+  justify-content: center;
+  gap: calc(5 * var(--ru));
+  height: max(21px, calc(40 * var(--ru)));
+  padding: 0 calc(11 * var(--ru));
+  border: 0;
+  border-radius: 999px;
+  background: transparent url('assets/home-hd/pill-cream.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 4px rgba(28, 11, 4, 0.34));
+  color: #26170c;
+  font-size: max(10px, calc(20 * var(--ru)));
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-rail-face svg,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-rail-dot {
+  display: none;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-rail-face::before {
+  content: "";
+  flex: none;
+  display: inline-block;
+  width: max(8px, calc(15 * var(--ru)));
+  height: max(8px, calc(15 * var(--ru)));
+  background: transparent url('assets/home-hd/mini-cookie.webp') center / contain no-repeat;
+}
+
+/* ---------- 3. Primary 4 Scalloped 3D Baked Cookies over Real Cast-Iron Fence ---------- */
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-primary {
+  position: relative;
+  z-index: 2;
+  padding: 0 calc(12 * var(--ru)) calc(5 * var(--ru));
+  gap: calc(4 * var(--ru));
+  border: 0;
+  background: transparent url('assets/home-hd/primary-fence.webp') center 66% / 102% auto no-repeat;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-primary .hub-service {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-primary .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 0.87;
+  padding: 0;
+  background: none;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-primary .hub-icon > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  transform: scale(1.06);
+  filter: drop-shadow(0 5px 8px rgba(24, 9, 3, 0.5));
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-primary .hub-label {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 74%;
+  height: max(21px, calc(39 * var(--ru)));
+  margin-top: calc(-26 * var(--ru));
+  padding: 0 calc(16 * var(--ru));
+  border-radius: 999px;
+  background: transparent url('assets/home-hd/pill-cream.webp') center / 100% 100% no-repeat;
+  filter: drop-shadow(0 3px 4px rgba(32, 13, 5, 0.4));
+  color: var(--bcj-ink);
+  font-size: max(12px, calc(25 * var(--ru)));
+  font-weight: 880;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-badge:not([hidden]) {
+  z-index: 4;
+  top: 5%;
+  left: auto;
+  right: 8%;
+  min-width: max(16px, calc(28 * var(--ru)));
+  height: max(16px, calc(28 * var(--ru)));
+  padding: 0 calc(6 * var(--ru));
+  border: 1.5px solid #fff6df;
+  background: linear-gradient(180deg, #d13f2c, #9e2517);
+  color: #fffaf2;
+  box-shadow: 0 2px 4px rgba(48, 16, 8, 0.38);
+}
+
+/* ---------- 4. Ten Secondary Services: Real Woven Blue-White Gingham Cloth Mat ---------- */
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-body {
+  min-height: 0;
+  padding: calc(2 * var(--ru)) var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-services {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  aspect-ratio: 1957 / 706;
+  margin: 0 calc(-4 * var(--ru)) calc(5 * var(--ru));
+  padding: calc(12 * var(--ru)) calc(18 * var(--ru)) calc(13 * var(--ru));
+  column-gap: calc(6 * var(--ru));
+  row-gap: calc(5 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-hd/gingham-mat.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 6px 12px rgba(22, 8, 3, 0.5));
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-services .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 0;
+  padding: 0;
+  gap: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-services .hub-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 98%;
+  height: auto;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-services .hub-icon > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  transform: scale(1.14);
+  filter: drop-shadow(0 3px 5px rgba(10, 22, 46, 0.48));
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-services .hub-label {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 98%;
+  height: max(17px, calc(32 * var(--ru)));
+  padding: 0 calc(4 * var(--ru));
+  border-radius: 999px;
+  background: transparent url('assets/home-hd/pill-cream.webp') center / 100% 100% no-repeat;
+  filter: drop-shadow(0 2px 3px rgba(12, 24, 52, 0.34));
+  color: var(--bcj-ink);
+  font-size: clamp(9.5px, calc(19.5 * var(--ru)), 12.5px);
+  font-weight: 840;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+/* ---------- 5. Monthly Budget Cockpit: Real 3D Carved Brownstone & Wood Window Frame ---------- */
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-cockpit {
+  margin: 0 calc(-10 * var(--ru)) calc(5 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home #hub-month-budget,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-cockpit-stage,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-cockpit-stage.is-over {
+  position: relative;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-hd/cockpit-window.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 6px 12px rgba(24, 9, 3, 0.5));
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-stage-btn {
+  position: relative;
+  padding: calc(34 * var(--ru)) calc(62 * var(--ru)) calc(30 * var(--ru)) calc(142 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--bcj-ink);
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-stage-eyebrow {
+  flex-wrap: nowrap;
+  gap: calc(4 * var(--ru));
+  margin-bottom: calc(6 * var(--ru));
+  padding-bottom: calc(4 * var(--ru));
+  border-bottom: 1px solid rgba(176, 128, 78, 0.34);
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-eyebrow-left {
+  gap: calc(5 * var(--ru));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-stage-title {
+  color: var(--bcj-ink);
+  font-size: max(12px, calc(25.5 * var(--ru)));
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-status-chip {
+  height: max(18px, calc(33 * var(--ru)));
+  padding: 0 calc(12 * var(--ru));
+  gap: calc(4 * var(--ru));
+  border-radius: 999px;
+  font-size: max(8.5px, calc(16.5 * var(--ru)));
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-status-chip.is-mint {
+  border: 0;
+  background: transparent url('assets/home-hd/pill-navy.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: #fffaf0;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-status-chip.is-mint i {
+  width: max(6px, calc(10 * var(--ru)));
+  height: max(6px, calc(10 * var(--ru)));
+  background: #f5bf47;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-status-chip.is-butter {
+  border: 1.5px solid #96601a;
+  background: #d89634;
+  color: #fffaf0;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-status-chip.is-danger {
+  border: 1.5px solid #7d2015;
+  background: #b93323;
+  color: #fffaf0;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-stage-total {
+  height: max(19px, calc(34 * var(--ru)));
+  padding: 0 calc(10 * var(--ru));
+  gap: calc(2 * var(--ru));
+  border-radius: 999px;
+  background: transparent url('assets/home-hd/pill-cream.webp') center / 100% 100% no-repeat;
+  color: #2f1e11;
+  font-size: max(9.5px, calc(18 * var(--ru)));
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-stage-total b {
+  color: var(--bcj-ink);
+  font-weight: 880;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-stage-total svg {
+  width: calc(16 * var(--ru));
+  height: calc(16 * var(--ru));
+  color: #3a2515;
+}
+
+/* Side-by-side Remaining Spend | Dashed Divider | Today Safe Spend + Right 3D Cookie Jar & Milk on Gingham Napkin */
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-cp-hero {
+  display: grid;
+  grid-template-columns: max-content max-content minmax(0, 1fr);
+  align-items: start;
+  column-gap: calc(9 * var(--ru));
+  margin: calc(2 * var(--ru)) 0 calc(5 * var(--ru));
+  padding-right: calc(180 * var(--ru));
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-hero-main {
+  grid-column: 1;
+  padding-right: calc(9 * var(--ru));
+  border-right: 1.5px dashed #b48655;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-hero-caption {
+  margin-bottom: calc(4 * var(--ru));
+  color: var(--bcj-ink);
+  font-size: max(10px, calc(20 * var(--ru)));
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-hero-figure {
+  display: inline-flex;
+  align-items: baseline;
+  padding: calc(4 * var(--ru)) calc(9 * var(--ru));
+  border-radius: calc(12 * var(--ru));
+  background: linear-gradient(90deg, #fae296 0%, #f8d87b 100%);
+  color: var(--bcj-ink);
+  line-height: 1.02;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-hero-figure .hub-fig-sym {
+  margin-right: calc(2 * var(--ru));
+  color: var(--bcj-ink);
+  font-size: max(14px, calc(30 * var(--ru)));
+  font-weight: 880;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-hero-figure .hub-fig-int {
+  color: var(--bcj-ink);
+  font-size: max(18px, calc(40 * var(--ru)));
+  font-weight: 900;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-hero-figure .hub-fig-dec {
+  margin-left: 0;
+  color: var(--bcj-ink);
+  font-size: max(13px, calc(28 * var(--ru)));
+  font-weight: 860;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-hero-figure.is-long .hub-fig-int {
+  font-size: max(15px, calc(33 * var(--ru)));
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-safe-plinth {
+  grid-column: 2;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  align-items: flex-start;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-safe-top {
+  justify-content: flex-start;
+  gap: 0;
+  margin-bottom: calc(4 * var(--ru));
+  color: var(--bcj-ink);
+  font-size: max(10px, calc(20 * var(--ru)));
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-safe-top em.is-warn {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.08em;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-safe-val {
+  display: inline-flex;
+  align-items: baseline;
+  padding: calc(4 * var(--ru)) calc(9 * var(--ru));
+  border-radius: calc(12 * var(--ru));
+  background: linear-gradient(90deg, #fae296 0%, #f8d87b 100%);
+  color: var(--bcj-ink);
+  line-height: 1.02;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-safe-val .hub-fig-sym {
+  margin-right: calc(2 * var(--ru));
+  color: var(--bcj-ink);
+  font-size: max(14px, calc(30 * var(--ru)));
+  font-weight: 880;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-safe-val .hub-fig-int {
+  color: var(--bcj-ink);
+  font-size: max(18px, calc(40 * var(--ru)));
+  font-weight: 900;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-safe-val .hub-fig-dec {
+  color: var(--bcj-ink);
+  font-size: max(13px, calc(28 * var(--ru)));
+  font-weight: 860;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-clay-art,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-unconf-art {
+  content: url('assets/home-hd/cockpit-hero.webp');
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-clay-art {
+  position: absolute;
+  z-index: 3;
+  right: calc(52 * var(--ru));
+  bottom: calc(18 * var(--ru));
+  width: calc(188 * var(--ru));
+  height: calc(188 * var(--ru));
+  max-width: none;
+  margin: 0;
+  object-fit: contain;
+  object-position: center bottom;
+  filter: drop-shadow(0 4px 7px rgba(32, 14, 4, 0.34));
+  pointer-events: none;
+}
+
+/* 3D Baked Cookie Row Progress Bar + Bitten Cookie + Crumbs + Butter Pill */
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-ruler-ticks {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-ruler-block {
+  position: relative;
+  width: calc(100% - 166 * var(--ru));
+  padding-top: calc(2 * var(--ru));
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-ruler-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: max(19px, calc(35 * var(--ru)));
+  margin: 0 0 calc(4 * var(--ru));
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-ruler-track {
+  position: relative;
+  flex: 1 1 auto;
+  height: 100%;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  background: transparent url('assets/home-hd/cookie-progress.webp') left center / contain no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-ruler-burn,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-ruler-reserved,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-pin-dot {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-ruler-pin {
+  position: static;
+  flex: none;
+  transform: none;
+  margin-left: calc(4 * var(--ru));
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-pin-tag {
+  margin: 0;
+  padding: calc(3 * var(--ru)) calc(11 * var(--ru));
+  border: 1px solid #d7a846;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fce598 0%, #f5cf68 100%);
+  color: var(--bcj-ink);
+  font-size: max(9.5px, calc(19.5 * var(--ru)));
+  font-weight: 860;
+  line-height: 1.15;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-story-row {
+  padding-inline-end: 0;
+  gap: 0.1rem 0.24rem;
+  color: var(--bcj-ink);
+  font-size: max(9.5px, calc(19.5 * var(--ru)));
+  font-weight: 780;
+  line-height: 1.25;
+  white-space: nowrap;
+  flex-wrap: nowrap;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-story-row b,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-story-row .is-sky b,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-story-row .is-coral b {
+  color: var(--bcj-ink);
+  font-weight: 860;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-story-row small,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-story-sep {
+  color: var(--bcj-ink-soft);
+  font-size: inherit;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-stage-btn.is-unconfigured {
+  min-height: calc(184 * var(--ru));
+  padding: calc(30 * var(--ru)) calc(64 * var(--ru)) calc(32 * var(--ru)) calc(122 * var(--ru));
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-unconf-art {
+  width: calc(116 * var(--ru));
+  height: calc(112 * var(--ru));
+}
+
+/* ---------- 6. Stitched Parchment Ongoing Accounts Bar & 3D Cookie-Bow Motto Strip ---------- */
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home #hub-cockpit-seam {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-cockpit-dock {
+  margin: calc(6 * var(--ru)) calc(16 * var(--ru)) 0;
+  padding: calc(10 * var(--ru)) calc(18 * var(--ru));
+  border: 1.5px solid #b68450;
+  border-radius: calc(16 * var(--ru));
+  background: var(--bcj-cream);
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home.service-home .hub-channel {
+  margin: 0 0 calc(0px - var(--budget-nav-clearance));
+  padding: 0 0 calc(var(--budget-nav-clearance) + 1rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home.service-home .hub-sticky-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(6 * var(--ru));
+  min-height: max(28px, calc(50 * var(--ru)));
+  margin: 0 0 calc(4 * var(--ru));
+  padding: calc(4 * var(--ru)) calc(16 * var(--ru)) calc(4 * var(--ru)) calc(12 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-hd/ongoing-bar.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 3px 6px rgba(26, 10, 4, 0.4));
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home.service-home .hub-crown {
+  flex: none;
+  padding: 0;
+  margin: 0;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home.service-home .hub-crown-title {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: max(21px, calc(41 * var(--ru)));
+  padding: 0 calc(18 * var(--ru));
+  border: 1.5px dashed #8c561c;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fee278 0%, #efb838 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 250, 220, 0.7);
+  color: var(--bcj-ink);
+  font-size: max(12px, calc(23.5 * var(--ru)));
+  font-weight: 890;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home.service-home .hub-crown-actions {
+  display: none;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home.service-home .hub-seg-bar {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home.service-home .hub-seg-btn {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: max(22px, calc(38 * var(--ru)));
+  height: max(22px, calc(38 * var(--ru)));
+  padding: 0 calc(5 * var(--ru));
+  border: 0;
+  border-left: 1.5px solid #c29e74;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #362011;
+  font-size: max(10.5px, calc(21 * var(--ru)));
+  font-weight: 780;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  color: var(--bcj-ink);
+  font-weight: 900;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.18em;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home.service-home .hub-feed {
+  gap: calc(10 * var(--ru));
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home.service-home .hub-feed::before {
+  content: "街角烘焙坊周末采购心愿 · 一块曲奇一笔账清清楚楚";
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: max(30px, calc(56 * var(--ru)));
+  margin: 0 calc(8 * var(--ru));
+  padding: calc(6 * var(--ru)) calc(98 * var(--ru)) calc(6 * var(--ru)) calc(116 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-hd/motto-strip.webp') center / 100% 100% no-repeat;
+  filter: drop-shadow(0 4px 7px rgba(26, 10, 4, 0.42));
+  color: var(--bcj-ink);
+  font-size: max(10.5px, calc(20.5 * var(--ru)));
+  font-weight: 860;
+  letter-spacing: -0.015em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-spotlight,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-ed-sheet,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-gauge-card,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-stage-hero,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-empty-stage,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-card {
+  border: 1.5px solid #b88652;
+  border-radius: calc(16 * var(--ru));
+  background: linear-gradient(180deg, #fffaf0 0%, #f6e6c6 100%);
+  box-shadow: inset 0 1px 0 #fffdf7, 0 3px 8px rgba(36, 15, 6, 0.28);
+  color: var(--bcj-ink);
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-spot-fill,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-mini-fill {
+  background: linear-gradient(90deg, #27539c, #4b7dcc);
+}
+
+/* ---------- 7. Bottom Navigation: Real 3D Cast-Iron Stoop Fence & Brick Ledge Dock ---------- */
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #primary-navigation.bottom-nav.budget-nav {
+  grid-template-columns: 1fr 1fr 1.22fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--bcj-nav-h);
+  bottom: 0;
+  padding: 0 calc(20 * var(--ru));
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-hd/nav-dock.webp') center bottom / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 -4px 10px rgba(20, 7, 2, 0.48));
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #primary-navigation .nav-item {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #primary-navigation .nav-item .nav-face::before,
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #primary-navigation [data-tab="settings"][aria-current="page"] .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(1 * var(--ru));
+  width: 100%;
+  height: 100%;
+  padding: 0 0 calc(7 * var(--ru));
+  background: transparent;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #primary-navigation .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(45px, calc(98 * var(--ru)));
+  height: max(45px, calc(98 * var(--ru)));
+  margin-top: calc(-32 * var(--ru));
+  stroke: none;
+  fill: none;
+  filter: drop-shadow(0 4px 6px rgba(18, 7, 2, 0.52));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #primary-navigation .nav-face > span {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 80%;
+  height: max(18px, calc(34 * var(--ru)));
+  margin: 0;
+  padding: 0 calc(10 * var(--ru));
+  border: 0;
+  border-radius: 999px;
+  background: transparent url('assets/home-hd/pill-cream.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 4px rgba(24, 9, 3, 0.42));
+  color: var(--bcj-ink);
+  font-size: max(10.5px, calc(22 * var(--ru)));
+  font-weight: 880;
+  line-height: 1;
+  text-decoration: none !important;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+/* Stitched Forest-Green Gold-Rimmed Plaque for Active Tab (首页) */
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+  border: 0;
+  background: transparent url('assets/home-hd/pill-green.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: #fffdf5;
+  text-decoration: none !important;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #primary-navigation #manual-add {
+  z-index: 2;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(54px, calc(114 * var(--ru)));
+  height: max(54px, calc(114 * var(--ru)));
+  max-width: none;
+  margin-top: calc(-38 * var(--ru));
+  overflow: visible;
+  filter: drop-shadow(0 5px 8px rgba(20, 8, 2, 0.55));
+}
+
+html[data-ledger-theme="theme-brownstone-cookie-jar"] #primary-navigation #manual-add .nav-face > span {
+  min-width: 82%;
+  font-size: max(11px, calc(23.5 * var(--ru)));
+}
+
+/* ---------- 8. Narrow 390px / 320px Zero-Overflow Responsive Adaptations ---------- */
+@media (max-width: 395px) {
+  html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-stage-btn {
+    padding-inline: calc(140 * var(--ru)) calc(68 * var(--ru));
+  }
+  html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-cp-hero {
+    column-gap: calc(8 * var(--ru));
+    padding-right: calc(160 * var(--ru));
+  }
+  html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-hero-main {
+    padding-right: calc(8 * var(--ru));
+  }
+  html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-clay-art {
+    width: calc(180 * var(--ru));
+    height: calc(180 * var(--ru));
+  }
+}
+
+@media (max-width: 365px) {
+  html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .bcj-signboard {
+    width: calc(320 * var(--ru));
+  }
+  html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-search-capsule {
+    padding-inline: calc(18 * var(--ru)) calc(12 * var(--ru));
+  }
+  html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-omni-cta {
+    padding-inline: calc(14 * var(--ru));
+  }
+  html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-services .hub-label {
+    font-size: 9px;
+  }
+  html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-stage-btn {
+    padding-inline: calc(130 * var(--ru)) calc(62 * var(--ru));
+  }
+  html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-stage-eyebrow {
+    flex-wrap: wrap;
+    row-gap: 4px;
+  }
+  html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-cp-hero {
+    padding-right: 0;
+  }
+  html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-clay-art {
+    display: none;
+  }
+  html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-ruler-block {
+    width: 100%;
+  }
+  html[data-ledger-theme="theme-brownstone-cookie-jar"] #home .hub-story-row {
+    flex-wrap: wrap;
+    white-space: normal;
+  }
+  html[data-ledger-theme="theme-brownstone-cookie-jar"] #home.service-home .hub-sticky-head {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  html[data-ledger-theme="theme-brownstone-cookie-jar"] #home.service-home .hub-seg-bar {
+    width: 100%;
+    flex-basis: 100%;
+  }
+  html[data-ledger-theme="theme-brownstone-cookie-jar"] #home.service-home .hub-seg-btn {
+    padding-inline: 2px;
+    font-size: 9.5px;
+  }
+}

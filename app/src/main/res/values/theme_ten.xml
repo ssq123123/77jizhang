@@ -1,0 +1,17 @@
+<resources>
+    <style name="MahjongTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#286743</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:statusBarColor">#214D39</item>
+        <item name="android:navigationBarColor">#214D39</item>
+        <item name="android:windowBackground">#F7F4E9</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="MahjongAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#286743</item>
+        <item name="android:colorBackground">#FFFCF1</item>
+        <item name="android:textColorPrimary">#272820</item>
+    </style>
+</resources>

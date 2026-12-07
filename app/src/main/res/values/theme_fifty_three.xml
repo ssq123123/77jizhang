@@ -1,0 +1,18 @@
+<resources>
+    <style name="SubwayBoardTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#C83427</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#C9E8FF</item>
+        <item name="android:navigationBarColor">#F2F5FA</item>
+        <item name="android:windowBackground">#F2F5FA</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="SubwayBoardAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#C83427</item>
+        <item name="android:colorBackground">#FFFDFA</item>
+        <item name="android:textColorPrimary">#202331</item>
+    </style>
+</resources>
+

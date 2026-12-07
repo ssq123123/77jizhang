@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 218 44" width="218" height="44" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="chipBirch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF4E6"/>
+      <stop offset="55%" stop-color="#ECDEC4"/>
+      <stop offset="100%" stop-color="#D7C3A1"/>
+    </linearGradient>
+  </defs>
+  <path d="M18 3 L96 2 L102 4.5 L108 2 L200 3 C210 3, 216 11, 216 22 C216 33, 210 41, 200 41 L138 42 L132 39.5 L126 42 L18 41 C8 41, 2 33, 2 22 C2 11, 8 3, 18 3 Z"
+        fill="url(#chipBirch)" stroke="#8F7451" stroke-width="1.8"/>
+  <rect x="7" y="6.5" width="204" height="31" rx="15.5" fill="none" stroke="#FFFDF7" stroke-width="1.2" opacity="0.72"/>
+  <circle cx="12" cy="22" r="2.6" fill="#785B37"/>
+  <circle cx="206" cy="22" r="2.6" fill="#785B37"/>
+</svg>

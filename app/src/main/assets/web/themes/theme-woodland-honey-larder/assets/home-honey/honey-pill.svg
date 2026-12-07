@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 68" fill="none">
+  <defs>
+    <linearGradient id="pillHoney" x1="96" y1="4" x2="96" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF2A6"/>
+      <stop offset="30%" stop-color="#FFD754"/>
+      <stop offset="75%" stop-color="#F1A41D"/>
+      <stop offset="100%" stop-color="#D7800E"/>
+    </linearGradient>
+  </defs>
+  <path d="M28 5 H164 C178 5, 187 14, 187 26.5 C187 39, 178 48, 164 48 H56 C50 48, 48 52, 49 57 C50 62, 47 66, 42 66 C37 66, 35 61, 36 56 C37 51, 34 48, 28 48 C14 48, 5 39, 5 26.5 C5 14, 14 5, 28 5 Z"
+        fill="url(#pillHoney)" stroke="#6D3B0C" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M26 11 H162 C170 11, 176 15, 178 21" stroke="#FFFCE4" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+  <circle cx="42" cy="61" r="2" fill="#FFFCE2" opacity="0.85"/>
+</svg>

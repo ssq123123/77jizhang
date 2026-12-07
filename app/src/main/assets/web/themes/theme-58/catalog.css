@@ -1,0 +1,17 @@
+#theme-list .dh58-card {
+  position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;justify-content:space-between;
+  gap:.4rem;padding:.65rem 1.05rem;text-align:start;color:#362c22;border:1px solid #c4944b;border-radius:1.2rem;
+  background:#fbecd3 url('assets/budget-paper.webp') repeat;box-shadow:inset 0 0 0 .16rem #fff5dc;cursor:pointer
+}
+.dh58-card::before {content:"";position:absolute;z-index:-1;inset:.22rem;border:1px solid #d8b784;border-radius:1rem;background:url('assets/silk-road.svg') bottom/100% auto no-repeat;pointer-events:none}
+.dh58-copy {align-self:center;min-width:0;display:grid;gap:.25rem;padding-block-end:.3rem}
+.dh58-copy strong {font-size:1.04rem;line-height:1.45}
+.dh58-copy b {display:inline-block;border-radius:1rem;font-size:.72rem;padding:.13em .65em;color:#963922;background:#f9e0c9}
+.dh58-copy [hidden] {display:none}.dh58-card>img {inline-size:27%;block-size:4.4rem;object-fit:contain}
+.dh58-card:focus-visible {outline:2px solid #39766c;outline-offset:2px}
+.dh58-skin-dot {background:conic-gradient(#35857b 0 30%,#d2633e 30% 55%,#efbd65 55% 77%,#28547c 77%)}
+#theme-preview[data-preview-theme="theme-58"] {background:linear-gradient(135deg,#e6d6b5,#fff6e6 55%,#e4ddcd)}
+#theme-preview[data-preview-theme="theme-58"] .account-add-header.t2-ts-topbar {grid-template-columns:minmax(3.65rem,max-content) minmax(0,1fr) minmax(3.65rem,max-content)}
+#theme-preview[data-preview-theme="theme-58"] #theme-preview-title {font-size:clamp(.87rem,3.9vw,1.08rem);white-space:normal}
+#t2-widget-wallpaper[data-preview-skin="dunhuang_lotus"] :is(.t2-w-4x2,.t2-w-2x2,.t2-w-4x1) {background:#fff4de url('assets/silk-road.svg') bottom/100% auto no-repeat;border:1px solid #c49a58;outline:1px solid #e7c584;outline-offset:-.2rem}
+#t2-widget-wallpaper[data-preview-skin="dunhuang_lotus"] .t2-w-plus-orb {color:transparent;background:transparent url('assets/objects/plus.webp') center/contain no-repeat;box-shadow:none}

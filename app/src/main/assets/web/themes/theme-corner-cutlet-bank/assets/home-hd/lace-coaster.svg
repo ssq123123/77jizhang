@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 156" fill="none">
+  <defs>
+    <radialGradient id="coasterYarn" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#FFFDF6"/>
+      <stop offset="68%" stop-color="#FBF0D9"/>
+      <stop offset="92%" stop-color="#F1DCB6"/>
+      <stop offset="100%" stop-color="#E7C998"/>
+    </radialGradient>
+    <filter id="coasterDrop" x="-8%" y="-6%" width="116%" height="118%">
+      <feDropShadow dx="0" dy="3.5" stdDeviation="2.8" flood-color="#7C4E24" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#coasterDrop)">
+    <!-- Scalloped knitted crochet outer ring (28 soft yarn petals along oval) -->
+    <path d="
+      M100 12
+      Q109 8 117 13 Q127 10 134 16 Q144 15 150 22 Q160 22 164 30
+      Q174 32 176 41 Q185 45 185 54 Q193 60 190 69 Q196 77 191 86
+      Q195 95 188 103 Q190 112 181 118 Q181 127 170 131 Q167 139 156 141
+      Q150 148 139 147 Q131 153 120 150 Q110 155 100 151 Q90 155 80 150
+      Q69 153 61 147 Q50 148 44 141 Q33 139 30 131 Q19 127 19 118
+      Q10 112 12 103 Q5 95 9 86 Q4 77 10 69 Q7 60 15 54
+      Q15 45 24 41 Q26 32 36 30 Q40 22 50 22 Q56 15 66 16
+      Q73 10 83 13 Q91 8 100 12 Z"
+      fill="url(#coasterYarn)" stroke="#BA8B57" stroke-width="2.1" stroke-linejoin="round"/>
+
+    <!-- Subtle radial crochet rib marks around outer rim -->
+    <ellipse cx="100" cy="82" rx="82" ry="61" fill="none" stroke="#D5AF7E" stroke-width="4.5" stroke-dasharray="2.2 6.2" stroke-linecap="round" opacity="0.65"/>
+
+    <!-- Inner stitched linen coaster face -->
+    <ellipse cx="100" cy="81" rx="74" ry="54" fill="#FEF8EB" stroke="#CFA777" stroke-width="1.5"/>
+    <ellipse cx="100" cy="81" rx="68" ry="48.5" fill="none" stroke="#B78958" stroke-width="1.6" stroke-dasharray="5.5 4.2" stroke-linecap="round"/>
+  </g>
+</svg>

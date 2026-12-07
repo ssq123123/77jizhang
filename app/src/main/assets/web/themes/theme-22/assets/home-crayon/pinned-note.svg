@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 78" preserveAspectRatio="none">
+  <!-- Notice paper strip with top room for thumbtacks -->
+  <rect x="6" y="18" width="668" height="56" rx="10" fill="rgba(95,68,40,0.10)" transform="translate(0,2)"/>
+  <path d="M16,17 H664 Q673,17 673,26 V65 Q673,73 664,73 H16 Q7,73 7,65 V26 Q7,17 16,17 Z"
+        fill="#fffef9" stroke="#241b17" stroke-width="2.6" stroke-linejoin="round"/>
+  <line x1="16" y1="21.5" x2="664" y2="21.5" stroke="#fff5dc" stroke-width="2"/>
+</svg>

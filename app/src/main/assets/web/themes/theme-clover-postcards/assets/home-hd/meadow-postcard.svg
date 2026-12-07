@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 180" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="postSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d2ecf2"/>
+      <stop offset="52%" stop-color="#eaf6ee"/>
+      <stop offset="100%" stop-color="#f7faee"/>
+    </linearGradient>
+    <linearGradient id="postHillFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b7d7c8"/>
+      <stop offset="100%" stop-color="#cde3cb"/>
+    </linearGradient>
+    <linearGradient id="postMeadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c9e2a4"/>
+      <stop offset="100%" stop-color="#aed084"/>
+    </linearGradient>
+  </defs>
+  <rect width="680" height="180" fill="url(#postSky)"/>
+  <!-- Soft watercolor clouds -->
+  <ellipse cx="145" cy="34" rx="58" ry="14" fill="#ffffff" opacity=".68"/>
+  <ellipse cx="520" cy="28" rx="68" ry="16" fill="#ffffff" opacity=".65"/>
+  <!-- Distant misty hills -->
+  <path d="M0 118 Q130 74 270 106 Q420 68 560 98 Q630 84 680 96 L680 180 L0 180 Z" fill="url(#postHillFar)"/>
+  <!-- Foreground sunny clover meadow -->
+  <path d="M0 132 Q180 104 360 126 Q530 106 680 124 L680 180 L0 180 Z" fill="url(#postMeadow)"/>
+  <path d="M0 132 Q180 104 360 126 Q530 106 680 124" fill="none" stroke="#6f8d54" stroke-width="1.4" opacity=".55"/>
+</svg>

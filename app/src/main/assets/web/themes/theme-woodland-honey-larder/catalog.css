@@ -1,0 +1,22 @@
+#theme-list .honey-larder-card {
+  display: flex; justify-content: space-between; align-items: center; gap: .5rem; position: relative;
+  overflow: hidden; padding: .6rem .95rem; text-align: start; color: #422c19; border: 1px solid #ceab77;
+  border-radius: 1.1rem; background: linear-gradient(95deg,#fff6e3 27%,#fff2dceb 57%,#fff2d450),url('assets/canopy-512.webp') center / cover;
+  box-shadow: inset 0 0 0 2px #fff9eebf; cursor: pointer;
+}
+.honey-larder-card > div { min-width: 0; display: grid; gap: .32rem; }
+.honey-larder-card strong { font-size: 1.03rem; }
+.honey-larder-card b { display: inline-block; border-radius: 1rem; background: #f8e3bc; color: #76401a; font-size: .69rem; padding: .12em .55em; }
+.honey-larder-card b[hidden] { display: none; }
+.honey-larder-card > img { width: 31%; height: 4.2rem; object-fit: contain; }
+.honey-larder-card:focus-visible { outline: 2px solid #597442; outline-offset: 2px; }
+#theme-preview[data-preview-theme="theme-woodland-honey-larder"] .t2-preview-stage { background: #fbefd7; }
+#theme-preview[data-preview-theme="theme-woodland-honey-larder"] #theme-preview-title { font-size: clamp(.89rem,3.9vw,1.12rem); }
+#t2-widget-wallpaper[data-preview-skin="woodland_honey_larder"] :is(.t2-w-4x2,.t2-w-2x2,.t2-w-4x1) {
+  background: linear-gradient(102deg,#fff6e5 45%,#fff7e9df 80%,#fff7e77d),url('assets/oak-room.webp') center / cover;
+  border: 1px solid #cfaa75; color: #3d2917;
+}
+#t2-widget-wallpaper[data-preview-skin="woodland_honey_larder"] .t2-w-plus-orb {
+  background: transparent url('assets/objects/widget-add.webp') center / contain no-repeat; color: transparent; box-shadow: none;
+}
+

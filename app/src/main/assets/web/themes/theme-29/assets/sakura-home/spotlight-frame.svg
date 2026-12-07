@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 676 68" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="spotGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e5c273"/>
+      <stop offset="32%" stop-color="#faecc0"/>
+      <stop offset="65%" stop-color="#fef5d4"/>
+      <stop offset="100%" stop-color="#e6c476"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="673" height="65" rx="12" fill="url(#spotGold)" stroke="#885822" stroke-width="1.8" vector-effect="non-scaling-stroke"/>
+  <rect x="6" y="6" width="664" height="56" rx="8" fill="none" stroke="#9e6f31" stroke-width="1.1" vector-effect="non-scaling-stroke"/>
+</svg>

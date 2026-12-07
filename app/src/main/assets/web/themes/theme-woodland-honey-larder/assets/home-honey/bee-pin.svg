@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 42" fill="none">
+  <!-- Dotted flight trail -->
+  <path d="M3 31 C10 35, 16 29, 21 24" stroke="#6E4927" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="2.5 3.5"/>
+  <!-- Translucent wings -->
+  <ellipse cx="31" cy="11" rx="6.5" ry="9" transform="rotate(-24 31 11)" fill="#FFFDF6" stroke="#422611" stroke-width="1.8"/>
+  <ellipse cx="38" cy="11" rx="5.8" ry="8.2" transform="rotate(18 38 11)" fill="#F4F9FB" stroke="#422611" stroke-width="1.8"/>
+  <!-- Plump golden bee body -->
+  <ellipse cx="36" cy="23" rx="12.5" ry="9.5" transform="rotate(-8 36 23)" fill="#FFD447" stroke="#3B220F" stroke-width="2"/>
+  <!-- Stripes -->
+  <path d="M31 14.5 C29.5 20, 30 26, 32 31.5" stroke="#3B220F" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M37.5 14 C36 20, 36.5 26.5, 38.5 31.5" stroke="#3B220F" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Stinger -->
+  <path d="M23.5 24.5 L19.5 26 L23.8 27.5" fill="#3B220F"/>
+  <!-- Cute eye, cheek & antennae -->
+  <circle cx="44" cy="20.5" r="1.6" fill="#3B220F"/>
+  <circle cx="45" cy="23.8" r="1.8" fill="#F27D65" opacity="0.75"/>
+  <path d="M44 15 C46 10, 49 9, 51 10.5 M47 16.5 C50 13, 53 13, 54 15" stroke="#3B220F" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

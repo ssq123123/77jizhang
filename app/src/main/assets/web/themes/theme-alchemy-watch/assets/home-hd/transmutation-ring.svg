@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="silverBezel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eef4fa"/>
+      <stop offset="26%" stop-color="#b4c0cc"/>
+      <stop offset="52%" stop-color="#6b7785"/>
+      <stop offset="78%" stop-color="#c4cfd9"/>
+      <stop offset="100%" stop-color="#434d57"/>
+    </linearGradient>
+    <linearGradient id="silverInner" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3c4650"/>
+      <stop offset="50%" stop-color="#9aa7b4"/>
+      <stop offset="100%" stop-color="#e3ebf2"/>
+    </linearGradient>
+    <radialGradient id="arcaneWell" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#1d4454"/>
+      <stop offset="58%" stop-color="#112834"/>
+      <stop offset="88%" stop-color="#0b1a24"/>
+      <stop offset="100%" stop-color="#060f16"/>
+    </radialGradient>
+    <radialGradient id="cyanAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4ef4ff" stop-opacity="0.22"/>
+      <stop offset="72%" stop-color="#22d3ee" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer Dark Rim & Engraved Sterling-Silver Bezel -->
+  <circle cx="100" cy="100" r="97" fill="#0d1318"/>
+  <circle cx="100" cy="100" r="95" fill="url(#silverBezel)" stroke="#232a32" stroke-width="1.8"/>
+  <circle cx="100" cy="100" r="89.5" fill="none" stroke="url(#silverInner)" stroke-width="1.5"/>
+  <circle cx="100" cy="100" r="86" fill="url(#arcaneWell)" stroke="#384654" stroke-width="1.4"/>
+
+  <!-- Ambient Cyan Glow -->
+  <circle cx="100" cy="100" r="84" fill="url(#cyanAura)"/>
+
+  <!-- Double Outer Glowing Transmutation Rings -->
+  <g fill="none" stroke="#22d8f0" stroke-opacity="0.32" stroke-width="4.2">
+    <circle cx="100" cy="100" r="80"/>
+    <circle cx="100" cy="100" r="71"/>
+  </g>
+  <g fill="none" stroke="#7af8ff" stroke-width="1.5">
+    <circle cx="100" cy="100" r="80"/>
+    <circle cx="100" cy="100" r="71"/>
+    <circle cx="100" cy="100" r="54"/>
+  </g>
+
+  <!-- 16 Radial Rune Segments Between r=71 and r=80 -->
+  <g stroke="#64f4ff" stroke-width="1.2" stroke-opacity="0.82">
+    <line x1="100" y1="20" x2="100" y2="29"/>
+    <line x1="100" y1="171" x2="100" y2="180"/>
+    <line x1="20" y1="100" x2="29" y2="100"/>
+    <line x1="171" y1="100" x2="180" y2="100"/>
+    <line x1="43.4" y1="43.4" x2="49.8" y2="49.8"/>
+    <line x1="156.6" y1="43.4" x2="150.2" y2="49.8"/>
+    <line x1="43.4" y1="156.6" x2="49.8" y2="150.2"/>
+    <line x1="156.6" y1="156.6" x2="150.2" y2="150.2"/>
+    <line x1="69.4" y1="26.1" x2="72.8" y2="34.4"/>
+    <line x1="130.6" y1="26.1" x2="127.2" y2="34.4"/>
+    <line x1="69.4" y1="173.9" x2="72.8" y2="165.6"/>
+    <line x1="130.6" y1="173.9" x2="127.2" y2="165.6"/>
+    <line x1="26.1" y1="69.4" x2="34.4" y2="72.8"/>
+    <line x1="173.9" y1="69.4" x2="165.6" y2="72.8"/>
+    <line x1="26.1" y1="130.6" x2="34.4" y2="127.2"/>
+    <line x1="173.9" y1="130.6" x2="165.6" y2="127.2"/>
+  </g>
+
+  <!-- Double Geometric Hexagram + Inscribed Diamond & Nodes -->
+  <g fill="none" stroke="#29e3fa" stroke-opacity="0.28" stroke-width="3.6" stroke-linejoin="round">
+    <polygon points="100,29 161.5,135.5 38.5,135.5"/>
+    <polygon points="100,171 161.5,64.5 38.5,64.5"/>
+  </g>
+  <g fill="none" stroke="#8cfaff" stroke-width="1.35" stroke-linejoin="round">
+    <polygon points="100,29 161.5,135.5 38.5,135.5"/>
+    <polygon points="100,171 161.5,64.5 38.5,64.5"/>
+    <polygon points="100,46 154,100 100,154 46,100" stroke-opacity="0.72"/>
+  </g>
+
+  <!-- 6 Alchemical Node Circles at Hexagram Vertices -->
+  <g fill="#0f2936" stroke="#96fcff" stroke-width="1.3">
+    <circle cx="100" cy="29" r="4.2"/>
+    <circle cx="100" cy="171" r="4.2"/>
+    <circle cx="161.5" cy="64.5" r="4.2"/>
+    <circle cx="38.5" cy="64.5" r="4.2"/>
+    <circle cx="161.5" cy="135.5" r="4.2"/>
+    <circle cx="38.5" cy="135.5" r="4.2"/>
+  </g>
+</svg>

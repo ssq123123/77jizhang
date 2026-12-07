@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 52" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="crGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c69139"/>
+      <stop offset="22%" stop-color="#f0ce7e"/>
+      <stop offset="55%" stop-color="#d8a348"/>
+      <stop offset="100%" stop-color="#f3d58c"/>
+    </linearGradient>
+    <linearGradient id="crTurquoise" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#226357"/>
+      <stop offset="30%" stop-color="#45a191"/>
+      <stop offset="65%" stop-color="#297769"/>
+      <stop offset="100%" stop-color="#62bba9"/>
+    </linearGradient>
+    <linearGradient id="crCeladon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#76c6b5"/>
+      <stop offset="50%" stop-color="#419989"/>
+      <stop offset="100%" stop-color="#87d4c3"/>
+    </linearGradient>
+  </defs>
+  <!-- Flowing gilt-gold ribbon underlayer -->
+  <path d="M 8,28 C 36,46 82,42 126,18 C 172,-4 228,38 292,32 C 358,26 408,8 468,26 C 520,42 574,18 634,26
+           L 632,37 C 572,30 518,50 464,36 C 406,20 356,38 292,43 C 224,48 170,10 124,30 C 80,48 32,52 4,36 Z"
+        fill="url(#crGold)" stroke="#7c5418" stroke-width="1.3"/>
+  <!-- Main lush malachite-turquoise silk wave -->
+  <path d="M 16,35 C 54,32 92,6 144,12 C 202,18 248,44 316,40 C 382,36 426,14 488,20 C 538,25 584,36 636,28
+           L 632,40 C 580,47 534,37 484,32 C 424,26 380,48 314,50 C 244,52 198,30 142,24 C 92,18 54,44 12,43 Z"
+        fill="url(#crTurquoise)" stroke="#1a4a41" stroke-width="1.3"/>
+  <!-- Inner celadon silk highlight fold -->
+  <path d="M 74,22 C 102,10 132,12 168,22 M 396,28 C 432,16 466,18 504,26"
+        fill="none" stroke="url(#crCeladon)" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Curled golden scroll end on far left -->
+  <path d="M 16,32 C 3,28 2,16 14,15 C 24,14 26,24 18,28" fill="#dfb057" stroke="#7c5418" stroke-width="1.3"/>
+</svg>

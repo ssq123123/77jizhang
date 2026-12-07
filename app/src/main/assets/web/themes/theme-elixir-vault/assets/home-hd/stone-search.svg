@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 716 84" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="stOuter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9ca7b8"/>
+      <stop offset="14%" stop-color="#7f8b9c"/>
+      <stop offset="84%" stop-color="#5d6777"/>
+      <stop offset="100%" stop-color="#414956"/>
+    </linearGradient>
+    <linearGradient id="stRimHi" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c3cddc"/>
+      <stop offset="40%" stop-color="#8591a3"/>
+      <stop offset="100%" stop-color="#39414e"/>
+    </linearGradient>
+    <linearGradient id="parchSlot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e5d3b0"/>
+      <stop offset="14%" stop-color="#fbf1da"/>
+      <stop offset="86%" stop-color="#f3e2be"/>
+      <stop offset="100%" stop-color="#fff8e8"/>
+    </linearGradient>
+    <radialGradient id="goldRivet" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#fff3b8"/>
+      <stop offset="45%" stop-color="#e6b44c"/>
+      <stop offset="85%" stop-color="#9c6b1e"/>
+      <stop offset="100%" stop-color="#5c3c0d"/>
+    </radialGradient>
+  </defs>
+  <!-- Outer heavy chiseled stone slab -->
+  <path d="M18,3 L240,3 L245,6 L251,3 L520,3 L525,6 L530,3 L698,3 Q713,3 713,18 L713,66 Q713,81 698,81 L460,81 L455,78 L450,81 L175,81 L170,78 L165,81 L18,81 Q3,81 3,66 L3,18 Q3,3 18,3 Z"
+        fill="url(#stOuter)" stroke="#222934" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Top stone bevel highlight -->
+  <path d="M19,6.5 L697,6.5 Q708.5,6.5 708.5,18 L708.5,65 Q708.5,76.5 697,76.5 L19,76.5 Q7.5,76.5 7.5,65 L7.5,18 Q7.5,6.5 19,6.5 Z"
+        fill="none" stroke="url(#stRimHi)" stroke-width="2.2"/>
+  <!-- Subtle chiseled stone mortar seams -->
+  <path d="M142,4.5 L142,13 M382,4.5 L382,13 M594,4.5 L594,13 M212,71 L212,79.5 M518,71 L518,79.5"
+        stroke="#434c5a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M144,4.5 L144,12 M384,4.5 L384,12 M596,4.5 L596,12"
+        stroke="#aeb8c8" stroke-opacity="0.55" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- Recessed warm parchment inner slot -->
+  <rect x="27" y="12" width="662" height="60" rx="14" fill="#3a424f"/>
+  <rect x="29" y="14" width="658" height="56" rx="12.5" fill="url(#parchSlot)" stroke="#8c7756" stroke-width="1.5"/>
+  <!-- Inner top carve shadow & bottom warm rim -->
+  <path d="M41,16.5 L675,16.5" stroke="#cbb58d" stroke-width="2" stroke-linecap="round"/>
+  <path d="M41,68 L675,68" stroke="#fffbf0" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- 4 Corner Brass/Iron Fortress Rivets -->
+  <g>
+    <circle cx="16" cy="17" r="5.4" fill="#2d3440"/>
+    <circle cx="16" cy="16" r="4.6" fill="url(#goldRivet)" stroke="#3d280a" stroke-width="1"/>
+    <circle cx="700" cy="17" r="5.4" fill="#2d3440"/>
+    <circle cx="700" cy="16" r="4.6" fill="url(#goldRivet)" stroke="#3d280a" stroke-width="1"/>
+    <circle cx="16" cy="68" r="5.4" fill="#2d3440"/>
+    <circle cx="16" cy="67" r="4.6" fill="url(#goldRivet)" stroke="#3d280a" stroke-width="1"/>
+    <circle cx="700" cy="68" r="5.4" fill="#2d3440"/>
+    <circle cx="700" cy="67" r="4.6" fill="url(#goldRivet)" stroke="#3d280a" stroke-width="1"/>
+  </g>
+</svg>

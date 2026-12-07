@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 152" fill="none" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="dockSoilMoss" x1="384" y1="36" x2="384" y2="152" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#769E3C" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#6A9434" stop-opacity="0.88"/>
+      <stop offset="75%" stop-color="#537927"/>
+      <stop offset="100%" stop-color="#3E5D1B"/>
+    </linearGradient>
+    <linearGradient id="dockBark" x1="384" y1="18" x2="384" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C18D56"/>
+      <stop offset="32%" stop-color="#9B6738"/>
+      <stop offset="72%" stop-color="#784B24"/>
+      <stop offset="100%" stop-color="#593416"/>
+    </linearGradient>
+    <radialGradient id="cradleWarm" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#FBF0D5"/>
+      <stop offset="70%" stop-color="#EBD3A3"/>
+      <stop offset="100%" stop-color="#C5985E"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Soft mossy meadow base across very bottom -->
+  <path d="M0 78 C64 62, 138 68, 212 64 C290 59, 336 42, 384 42 C432 42, 478 59, 556 64 C630 68, 704 62, 768 78 V152 H0 Z"
+        fill="url(#dockSoilMoss)"/>
+
+  <!-- Upper sprouting woodland leaves on left, center shoulders & right -->
+  <g stroke="#3A210E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 68 C4 56, -2 40, 6 29 C19 31, 30 43, 33 58 Z" fill="#82B543"/>
+    <path d="M36 56 C28 42, 30 28, 39 24 C48 29, 50 43, 45 55 Z" fill="#6D9E32"/>
+    <path d="M750 68 C764 56, 770 40, 762 29 C749 31, 738 43, 735 58 Z" fill="#82B543"/>
+    <path d="M732 56 C740 42, 738 28, 729 24 C720 29, 718 43, 723 55 Z" fill="#6D9E32"/>
+    <!-- Leaves flanking center honey pot -->
+    <path d="M306 46 C294 34, 292 21, 300 16 C311 19, 318 31, 317 43 Z" fill="#85B846"/>
+    <path d="M462 46 C474 34, 476 21, 468 16 C457 19, 450 31, 451 43 Z" fill="#85B846"/>
+  </g>
+
+  <!-- Intertwined giant woodland oak root-branches forming 5 cradles -->
+  <path d="M-8 66 C28 50, 72 44, 114 48 C148 51, 178 58, 214 52 C252 45, 286 46, 316 38 C340 31, 360 18, 384 18 C408 18, 428 31, 452 38 C482 46, 516 45, 554 52 C590 58, 620 51, 654 48 C696 44, 740 50, 776 66 L776 146 L-8 146 Z"
+        fill="url(#dockBark)" stroke="#3B220F" stroke-width="2.6" stroke-linejoin="round"/>
+
+  <!-- 5 Warm wooden recessed nest medallions for the 5 nav items -->
+  <ellipse cx="84" cy="86" rx="54" ry="34" fill="url(#cradleWarm)" stroke="#4C2C13" stroke-width="2.2"/>
+  <ellipse cx="230" cy="86" rx="54" ry="34" fill="url(#cradleWarm)" stroke="#4C2C13" stroke-width="2.2"/>
+  <ellipse cx="384" cy="78" rx="68" ry="48" fill="url(#cradleWarm)" stroke="#4C2C13" stroke-width="2.6"/>
+  <ellipse cx="538" cy="86" rx="54" ry="34" fill="url(#cradleWarm)" stroke="#4C2C13" stroke-width="2.2"/>
+  <ellipse cx="684" cy="86" rx="54" ry="34" fill="url(#cradleWarm)" stroke="#4C2C13" stroke-width="2.2"/>
+
+  <!-- Lower weaving front root branch & bark texture -->
+  <path d="M-8 122 C54 112, 118 128, 178 118 C242 108, 306 128, 384 126 C462 128, 526 108, 590 118 C650 128, 714 112, 776 122 L776 152 L-8 152 Z"
+        fill="#69401E" stroke="#38200D" stroke-width="2.2"/>
+  <path d="M18 58 C62 50, 108 52, 152 57 M478 48 C524 52, 572 58, 622 53 M644 52 C686 49, 728 53, 758 63"
+        stroke="#D8A972" stroke-width="2.2" stroke-linecap="round" opacity="0.72"/>
+
+  <!-- Moss tufts & white woodland daisies along bottom dock -->
+  <g stroke="#3A210E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 152 C14 132, 34 134, 48 152 C62 136, 82 138, 96 152 Z" fill="#6EA135"/>
+    <path d="M278 152 C292 135, 312 136, 326 152 Z" fill="#6EA135"/>
+    <path d="M442 152 C456 135, 476 136, 490 152 Z" fill="#6EA135"/>
+    <path d="M672 152 C686 136, 706 136, 720 152 C734 134, 754 132, 768 152 Z" fill="#6EA135"/>
+
+    <!-- Daisy Left -->
+    <g transform="translate(26, 126) scale(0.88)">
+      <ellipse cx="0" cy="-8" rx="4" ry="7" fill="#FFFDF8"/>
+      <ellipse cx="0" cy="8" rx="4" ry="7" fill="#FFFDF8"/>
+      <ellipse cx="-8" cy="0" rx="7" ry="4" fill="#FFFDF8"/>
+      <ellipse cx="8" cy="0" rx="7" ry="4" fill="#FFFDF8"/>
+      <circle cx="0" cy="0" r="4.6" fill="#F6BC28"/>
+    </g>
+    <!-- Daisy Mid-Left -->
+    <g transform="translate(302, 134) scale(0.72)">
+      <ellipse cx="0" cy="-8" rx="4" ry="7" fill="#FFFDF8"/>
+      <ellipse cx="0" cy="8" rx="4" ry="7" fill="#FFFDF8"/>
+      <ellipse cx="-8" cy="0" rx="7" ry="4" fill="#FFFDF8"/>
+      <ellipse cx="8" cy="0" rx="7" ry="4" fill="#FFFDF8"/>
+      <circle cx="0" cy="0" r="4.6" fill="#F6BC28"/>
+    </g>
+    <!-- Daisy Mid-Right -->
+    <g transform="translate(466, 134) scale(0.72)">
+      <ellipse cx="0" cy="-8" rx="4" ry="7" fill="#FFFDF8"/>
+      <ellipse cx="0" cy="8" rx="4" ry="7" fill="#FFFDF8"/>
+      <ellipse cx="-8" cy="0" rx="7" ry="4" fill="#FFFDF8"/>
+      <ellipse cx="8" cy="0" rx="7" ry="4" fill="#FFFDF8"/>
+      <circle cx="0" cy="0" r="4.6" fill="#F6BC28"/>
+    </g>
+    <!-- Daisy Right -->
+    <g transform="translate(742, 126) scale(0.88)">
+      <ellipse cx="0" cy="-8" rx="4" ry="7" fill="#FFFDF8"/>
+      <ellipse cx="0" cy="8" rx="4" ry="7" fill="#FFFDF8"/>
+      <ellipse cx="-8" cy="0" rx="7" ry="4" fill="#FFFDF8"/>
+      <ellipse cx="8" cy="0" rx="7" ry="4" fill="#FFFDF8"/>
+      <circle cx="0" cy="0" r="4.6" fill="#F6BC28"/>
+    </g>
+  </g>
+</svg>

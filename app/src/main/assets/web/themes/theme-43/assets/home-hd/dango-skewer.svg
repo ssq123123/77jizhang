@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 52">
+  <defs>
+    <radialGradient id="dangoPink" cx="36%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#ffdbe4"/>
+      <stop offset="45%" stop-color="#f49db1"/>
+      <stop offset="100%" stop-color="#d8738b"/>
+    </radialGradient>
+    <radialGradient id="dangoIvory" cx="36%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#fbf4e4"/>
+      <stop offset="100%" stop-color="#dfd3ba"/>
+    </radialGradient>
+    <radialGradient id="dangoMatcha" cx="36%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#c3df8f"/>
+      <stop offset="48%" stop-color="#8eb356"/>
+      <stop offset="100%" stop-color="#698b38"/>
+    </radialGradient>
+    <linearGradient id="bambooStick" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ecd09c"/>
+      <stop offset="55%" stop-color="#cfa66a"/>
+      <stop offset="100%" stop-color="#9b723b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Pointed Bamboo Skewer Stick -->
+  <path d="M12,23.5 L186,23.5 L204,26 L186,28.5 L12,28.5 Z"
+        fill="url(#bambooStick)" stroke="#231711" stroke-width="2.4" stroke-linejoin="round"/>
+
+  <!-- 3. Matcha Green Dango (rightmost ball so overlap stacks naturally left-to-right) -->
+  <circle cx="110" cy="26" r="21" fill="url(#dangoMatcha)" stroke="#231711" stroke-width="2.8"/>
+  <ellipse cx="103" cy="17" rx="5.5" ry="3.2" transform="rotate(-24 103 17)" fill="#e4f5be" opacity="0.85"/>
+
+  <!-- 2. Ivory White Dango (middle) -->
+  <circle cx="69" cy="26" r="21" fill="url(#dangoIvory)" stroke="#231711" stroke-width="2.8"/>
+  <ellipse cx="62" cy="17" rx="5.5" ry="3.2" transform="rotate(-24 62 17)" fill="#ffffff" opacity="0.95"/>
+
+  <!-- 1. Sakura Pink Dango (leftmost) -->
+  <circle cx="28" cy="26" r="21" fill="url(#dangoPink)" stroke="#231711" stroke-width="2.8"/>
+  <ellipse cx="21" cy="17" rx="5.5" ry="3.2" transform="rotate(-24 21 17)" fill="#fff0f4" opacity="0.9"/>
+</svg>

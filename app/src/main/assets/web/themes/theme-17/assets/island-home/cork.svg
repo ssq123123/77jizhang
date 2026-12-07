@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <defs>
+    <filter id="flecks" width="100%" height="100%" x="0" y="0" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".62" numOctaves="3" seed="24" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 .24 0 0 0 0 .11 0 0 0 0 .05 1.6 0 0 0 -.64"/>
+    </filter>
+    <filter id="chips" width="100%" height="100%" x="0" y="0" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".24 .33" numOctaves="3" seed="53" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 .81 0 0 0 0 .53 1.5 0 0 0 -.56"/>
+    </filter>
+  </defs>
+  <rect width="96" height="96" fill="#c99263"/>
+  <rect width="96" height="96" filter="url(#chips)"/>
+  <rect width="96" height="96" filter="url(#flecks)" opacity=".58"/>
+</svg>

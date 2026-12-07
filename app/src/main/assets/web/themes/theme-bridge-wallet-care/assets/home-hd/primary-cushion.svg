@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 156" preserveAspectRatio="none">
+  <defs>
+    <radialGradient id="pcGlow" cx="50%" cy="34%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="58%" stop-color="#fbf2ec"/>
+      <stop offset="86%" stop-color="#eee0d8"/>
+      <stop offset="100%" stop-color="#dec7bc"/>
+    </radialGradient>
+    <linearGradient id="pcBase" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="72%" stop-color="#ead7ce" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#cfb4a7" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Plump Marshmallow Dome Cushion -->
+  <path d="M11 112 C8 46 38 6 90 6 C142 6 172 46 169 112 C167 139 148 149 90 149 C32 149 13 139 11 112 Z"
+        fill="url(#pcGlow)" stroke="#ffffff" stroke-width="2"/>
+  <path d="M11 112 C8 46 38 6 90 6 C142 6 172 46 169 112 C167 139 148 149 90 149 C32 149 13 139 11 112 Z"
+        fill="url(#pcBase)" stroke="#d9c2b6" stroke-width="1.2"/>
+
+  <!-- Top Specular Highlight -->
+  <path d="M36 28 C54 14 126 14 144 28" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" opacity="0.92"/>
+
+  <!-- Subtle Quilted Radial Tuft Creases -->
+  <g stroke="#dcc6bb" stroke-width="1.6" stroke-linecap="round" opacity="0.72">
+    <line x1="90" y1="8" x2="90" y2="18"/>
+    <line x1="52" y1="16" x2="57" y2="26"/>
+    <line x1="128" y1="16" x2="123" y2="26"/>
+    <line x1="25" y1="44" x2="35" y2="50"/>
+    <line x1="155" y1="44" x2="145" y2="50"/>
+    <line x1="14" y1="84" x2="25" y2="85"/>
+    <line x1="166" y1="84" x2="155" y2="85"/>
+    <line x1="28" y1="136" x2="36" y2="127"/>
+    <line x1="152" y1="136" x2="144" y2="127"/>
+  </g>
+
+  <!-- Soft Stitched Inner Seam -->
+  <path d="M22 109 C20 52 46 17 90 17 C134 17 160 52 158 109 C156 131 139 138 90 138 C41 138 24 131 22 109 Z"
+        fill="none" stroke="#dfcac0" stroke-width="1.2" stroke-dasharray="4 3.5" opacity="0.8"/>
+</svg>

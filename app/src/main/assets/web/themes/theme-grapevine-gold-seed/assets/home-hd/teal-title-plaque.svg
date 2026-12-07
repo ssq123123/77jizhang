@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 186 48" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="tpGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7d683"/>
+      <stop offset="50%" stop-color="#cf9030"/>
+      <stop offset="100%" stop-color="#8b5614"/>
+    </linearGradient>
+    <linearGradient id="tpTeal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1ca6ad"/>
+      <stop offset="52%" stop-color="#0d7a82"/>
+      <stop offset="100%" stop-color="#08535c"/>
+    </linearGradient>
+  </defs>
+  <polygon points="18,2 168,2 184,24 168,46 18,46 2,24" fill="url(#tpGold)" stroke="#6d400c" stroke-width="1.5"/>
+  <polygon points="21,6 165,6 179,24 165,42 21,42 7,24" fill="url(#tpTeal)" stroke="#f8df98" stroke-width="1.1"/>
+  <polygon points="14,24 20,18 26,24 20,30" fill="#f6d275"/>
+  <polygon points="160,24 166,18 172,24 166,30" fill="#f6d275"/>
+</svg>

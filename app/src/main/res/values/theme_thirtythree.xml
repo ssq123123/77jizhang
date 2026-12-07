@@ -1,0 +1,17 @@
+<resources>
+    <style name="VillageTillTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#BC4B32</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#ADDCF5</item>
+        <item name="android:navigationBarColor">#F5F6F1</item>
+        <item name="android:windowBackground">#F5F6F1</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="VillageTillAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#AE432A</item>
+        <item name="android:colorBackground">#FFFEFB</item>
+        <item name="android:textColorPrimary">#2D302B</item>
+    </style>
+</resources>

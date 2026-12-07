@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 34" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="goldPole" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff49c"/>
+      <stop offset="26%" stop-color="#ffd82b"/>
+      <stop offset="72%" stop-color="#f5aa0a"/>
+      <stop offset="100%" stop-color="#bd7400"/>
+    </linearGradient>
+    <linearGradient id="goldCap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff8bd"/>
+      <stop offset="40%" stop-color="#ffcf1c"/>
+      <stop offset="100%" stop-color="#b86d00"/>
+    </linearGradient>
+  </defs>
+  <!-- Horizontal yellow obstacle bar -->
+  <rect x="0" y="7" width="768" height="20" fill="url(#goldPole)" stroke="#b06a00" stroke-width="1.2"/>
+  <rect x="0" y="9.5" width="768" height="4.5" fill="#ffffff" opacity="0.65"/>
+  <!-- Segmented bumper collars -->
+  <rect x="4" y="4" width="16" height="26" rx="6" fill="url(#goldCap)" stroke="#a86300" stroke-width="1.2"/>
+  <rect x="748" y="4" width="16" height="26" rx="6" fill="url(#goldCap)" stroke="#a86300" stroke-width="1.2"/>
+  <rect x="196" y="5.5" width="10" height="23" rx="4" fill="url(#goldCap)" opacity="0.85"/>
+  <rect x="379" y="5.5" width="10" height="23" rx="4" fill="url(#goldCap)" opacity="0.85"/>
+  <rect x="562" y="5.5" width="10" height="23" rx="4" fill="url(#goldCap)" opacity="0.85"/>
+</svg>

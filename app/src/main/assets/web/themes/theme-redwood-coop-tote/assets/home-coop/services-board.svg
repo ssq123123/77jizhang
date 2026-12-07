@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 300" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="boardKraft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E3C9A3"/>
+      <stop offset="50%" stop-color="#D8B98D"/>
+      <stop offset="100%" stop-color="#CCA97B"/>
+    </linearGradient>
+    <pattern id="kraftFiber" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="7" r="0.7" fill="#9E7B4F" fill-opacity="0.22"/>
+      <circle cx="17" cy="4" r="0.55" fill="#FFF3DC" fill-opacity="0.28"/>
+      <circle cx="12" cy="18" r="0.65" fill="#8C6A3E" fill-opacity="0.2"/>
+      <path d="M2 14 l4 -1 M16 20 l5 1" stroke="#A68254" stroke-width="0.6" stroke-opacity="0.22"/>
+    </pattern>
+    <radialGradient id="rivetB" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFF1AD"/>
+      <stop offset="42%" stop-color="#D7A84A"/>
+      <stop offset="82%" stop-color="#8F6319"/>
+      <stop offset="100%" stop-color="#533709"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="736" height="296" rx="18" fill="#204930" stroke="#132F1E" stroke-width="2.5"/>
+  <rect x="8.5" y="8.5" width="723" height="283" rx="13" fill="url(#boardKraft)" stroke="#9B7A4E" stroke-width="1.5"/>
+  <rect x="8.5" y="8.5" width="723" height="283" rx="13" fill="url(#kraftFiber)"/>
+  <rect x="11" y="11" width="718" height="278" rx="11" fill="none" stroke="#F6E6CA" stroke-width="1" stroke-opacity="0.42"/>
+  <g transform="translate(19,19)">
+    <circle cx="0" cy="1.4" r="6.2" fill="#3B260C" fill-opacity="0.3"/>
+    <circle cx="0" cy="0" r="5.6" fill="url(#rivetB)" stroke="#4F3409" stroke-width="0.95"/>
+    <circle cx="-1.7" cy="-1.7" r="1.4" fill="#FFF9DE" fill-opacity="0.82"/>
+  </g>
+  <g transform="translate(721,19)">
+    <circle cx="0" cy="1.4" r="6.2" fill="#3B260C" fill-opacity="0.3"/>
+    <circle cx="0" cy="0" r="5.6" fill="url(#rivetB)" stroke="#4F3409" stroke-width="0.95"/>
+    <circle cx="-1.7" cy="-1.7" r="1.4" fill="#FFF9DE" fill-opacity="0.82"/>
+  </g>
+  <g transform="translate(19,281)">
+    <circle cx="0" cy="1.4" r="6.2" fill="#3B260C" fill-opacity="0.3"/>
+    <circle cx="0" cy="0" r="5.6" fill="url(#rivetB)" stroke="#4F3409" stroke-width="0.95"/>
+    <circle cx="-1.7" cy="-1.7" r="1.4" fill="#FFF9DE" fill-opacity="0.82"/>
+  </g>
+  <g transform="translate(721,281)">
+    <circle cx="0" cy="1.4" r="6.2" fill="#3B260C" fill-opacity="0.3"/>
+    <circle cx="0" cy="0" r="5.6" fill="url(#rivetB)" stroke="#4F3409" stroke-width="0.95"/>
+    <circle cx="-1.7" cy="-1.7" r="1.4" fill="#FFF9DE" fill-opacity="0.82"/>
+  </g>
+</svg>

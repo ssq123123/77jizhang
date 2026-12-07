@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="64" viewBox="0 0 96 64">
+  <defs>
+    <linearGradient id="wood" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ecd0a5"/>
+      <stop offset=".45" stop-color="#dcb183"/>
+      <stop offset="1" stop-color="#d9a471"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#wood)" stroke="#64452f" stroke-width="2.1" d="M8 1h80l7 7v48l-7 7H8l-7-7V8z"/>
+  <path fill="none" stroke="#f3d4a8" stroke-width="1.7" d="M9 4h78l5 5v46l-5 5H9l-5-5V9z"/>
+  <path fill="none" stroke="#946a47" stroke-width=".82" d="M11 6h74l5 5v42l-5 5H11l-5-5V11z"/>
+  <path fill="none" stroke="#805438" opacity=".2" d="M8 13h79m-81 8h82M6 40h83M8 48h80M10 54h76"/>
+</svg>

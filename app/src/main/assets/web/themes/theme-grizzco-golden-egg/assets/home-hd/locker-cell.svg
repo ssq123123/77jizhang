@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 138" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="cellSteel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#353b45"/>
+      <stop offset="48%" stop-color="#272c34"/>
+      <stop offset="100%" stop-color="#1d2128"/>
+    </linearGradient>
+    <linearGradient id="cellRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5d6675"/>
+      <stop offset="55%" stop-color="#3a404b"/>
+      <stop offset="100%" stop-color="#14171d"/>
+    </linearGradient>
+    <pattern id="cellHz" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#f0c414"/>
+      <rect width="5" height="10" fill="#15181e"/>
+    </pattern>
+    <clipPath id="cornerClip">
+      <rect x="4" y="4" width="128" height="130" rx="7"/>
+    </clipPath>
+  </defs>
+  <!-- Dark brushed steel locker cell -->
+  <rect x="1.5" y="1.5" width="133" height="135" rx="9" fill="url(#cellSteel)" stroke="url(#cellRim)" stroke-width="2.2"/>
+  <rect x="4" y="4" width="128" height="130" rx="7" fill="none" stroke="#0d0f14" stroke-opacity="0.65" stroke-width="1.2"/>
+
+  <!-- Top-right corner diagonal hazard stripe badge -->
+  <g clip-path="url(#cornerClip)">
+    <polygon points="108,4 132,4 132,26" fill="url(#cellHz)"/>
+    <line x1="108" y1="4" x2="132" y2="26" stroke="#0e1015" stroke-width="1.4"/>
+  </g>
+
+  <!-- Subtle top specular edge -->
+  <line x1="12" y1="5.5" x2="104" y2="5.5" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+
+  <!-- 4 Tiny Corner Steel Rivets -->
+  <g fill="#6d7684" stroke="#13161c" stroke-width="0.9">
+    <circle cx="9.5" cy="9.5" r="2.1"/>
+    <circle cx="9.5" cy="128.5" r="2.1"/>
+    <circle cx="126.5" cy="128.5" r="2.1"/>
+  </g>
+</svg>

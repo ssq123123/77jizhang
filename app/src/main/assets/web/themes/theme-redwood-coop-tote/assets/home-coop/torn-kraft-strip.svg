@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 60" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="tornKraft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E6CCA4"/>
+      <stop offset="55%" stop-color="#DAB98B"/>
+      <stop offset="100%" stop-color="#CFA978"/>
+    </linearGradient>
+  </defs>
+  <path d="M14 7 L42 5 L78 8 L124 5 L176 7 L232 5 L294 7 L356 5 L418 7 L482 5 L544 7 L606 5 L664 7 L724 6 L732 18 L728 31 L734 44 L725 54 L672 56 L612 53 L552 56 L488 54 L424 56 L360 53 L298 56 L236 54 L174 56 L116 54 L62 56 L16 54 L8 42 L13 29 L7 17 Z"
+        fill="#3F2B14" fill-opacity="0.18" transform="translate(0, 2.2)"/>
+  <path d="M12 6 L42 4 L78 7 L124 4 L176 6 L232 4 L294 6 L356 4 L418 6 L482 4 L544 6 L606 4 L664 6 L726 5 L734 18 L729 31 L735 44 L727 55 L672 57 L612 54 L552 57 L488 55 L424 57 L360 54 L298 57 L236 55 L174 57 L116 55 L62 57 L14 55 L6 42 L11 29 L5 17 Z"
+        fill="#F5E6CB"/>
+  <path d="M15 8 L44 6 L80 9 L126 6 L178 8 L234 6 L296 8 L358 6 L420 8 L484 6 L546 8 L608 6 L666 8 L723 7 L730 19 L726 31 L731 43 L723 53 L670 55 L610 52 L550 55 L486 53 L422 55 L358 52 L296 55 L234 53 L172 55 L114 53 L60 55 L17 53 L10 41 L14 29 L9 18 Z"
+        fill="url(#tornKraft)" stroke="#B79263" stroke-width="1"/>
+  <!-- Tucked Hand-Drawn Accent Ticks Right Next to Left Carrot & Right Tomatoes -->
+  <g stroke="#243B28" stroke-width="2.2" stroke-linecap="round" opacity="0.82">
+    <line x1="19" y1="22" x2="28" y2="27"/>
+    <line x1="17" y1="35" x2="27" y2="36"/>
+    <line x1="658" y1="22" x2="667" y2="27"/>
+    <line x1="656" y1="35" x2="666" y2="36"/>
+  </g>
+</svg>

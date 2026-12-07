@@ -1,0 +1,17 @@
+/* This swatch also appears when a different theme is active. */
+#theme-list .milkcat-card {
+  position: relative; display: flex; align-items: center; gap: 1rem; width: 100%;
+  box-sizing: border-box; padding: .88rem 1rem; border: 1px solid #d4d9ed;
+  border-radius: 1.32rem; color: #302e3e; text-align: start; cursor: pointer;
+  background: linear-gradient(115deg,#f3f1ff,#fffaf1 82%); box-shadow: 0 .2rem .65rem #49548416;
+}
+.milkcat-card::after {content:"";position:absolute;inset:.23rem;border:1px dashed #abb2d2;border-radius:1.1rem;pointer-events:none}
+.milkcat-swatch {flex:0 0 34%;display:grid;place-items:center}
+.milkcat-swatch img {display:block;inline-size:100%;max-inline-size:6.1rem;block-size:5.1rem;object-fit:contain}
+.milkcat-copy {display:grid;justify-items:start;gap:.28rem}
+.milkcat-copy strong {font-size:1.08rem;color:#302d3c}
+.milkcat-tags b {display:inline-block;border-radius:2em;padding:.12em .65em;background:#e3e6f7;color:#465389;font-size:.68rem}
+.milkcat-tags [hidden] {display:none}
+.milkcat-preview-link {color:#4b598e;font-size:.78rem;font-weight:650}
+#theme-preview[data-preview-theme="theme-4"] {background:linear-gradient(155deg,#eaedfb,#fffaf5)}
+

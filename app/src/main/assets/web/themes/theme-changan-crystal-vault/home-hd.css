@@ -1,0 +1,1170 @@
+/* Theme 03 ("盛世长安坊市与太乙炼金炉 · theme-changan-crystal-vault") — 1:1 @3x 3D Honor-of-Kings Game UI Rebuild.
+   Every CSS rule starts with html[data-ledger-theme="theme-changan-crystal-vault"] and strictly scopes
+   ONLY .tab-window.home-window, #home, and #primary-navigation so all non-home pages stay untouched. */
+
+/* ---------- 1. Grand Chang'an Dusk/Night Lantern Street Backdrop & 3D Taiyi Furnace Header ---------- */
+html[data-ledger-theme="theme-changan-crystal-vault"] .tab-window.home-window {
+  --ccv-ru: min(0.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --ccv-nav-h: max(60px, calc(122 * var(--ccv-ru)));
+  --hub-wash: #0a151e;
+  --home-status-tint: rgba(8, 16, 32, 0.28);
+  background:
+    url("assets/home-hd/changan-backdrop.webp") center top / min(100%, var(--native-page-max-width, 560px)) calc(1376 * var(--ccv-ru)) no-repeat,
+    #09141d;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home.service-home {
+  --ccv-ru: min(0.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --ccv-nav-h: max(60px, calc(122 * var(--ccv-ru)));
+  --hub-edge: calc(14 * var(--ccv-ru));
+  --hub-gap: calc(8 * var(--ccv-ru));
+  --budget-nav-clearance: calc(var(--ccv-nav-h) + 1.35rem);
+  overflow-x: clip;
+  background:
+    url("assets/home-hd/header-scene.webp") center calc(0px - var(--home-status-inset, 0px)) / 100% auto no-repeat,
+    url("assets/home-hd/changan-backdrop.webp") center calc(0px - var(--home-status-inset, 0px)) / 100% calc(1376 * var(--ccv-ru)) no-repeat,
+    linear-gradient(180deg, #1b1326 0%, #3a141c 28%, #0d1f28 56%, #09151d 100%);
+  color: #fff8ec;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home.service-home::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .ccv-market-sky {
+  display: block;
+  block-size: max(80px, calc(222 * var(--ccv-ru) - var(--home-status-inset, 0px)));
+  background: transparent;
+  pointer-events: none;
+}
+
+/* ---------- 2. 3D Sculpted Cast-Gold & Burgundy Search Bar + Quick Rail ---------- */
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-search-zone {
+  position: relative;
+  z-index: 4;
+  padding: 0 var(--hub-edge) calc(4 * var(--ccv-ru));
+  gap: calc(6 * var(--ccv-ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-search-capsule {
+  position: relative;
+  min-height: max(35px, calc(66 * var(--ccv-ru)));
+  padding: calc(7 * var(--ccv-ru)) calc(26 * var(--ccv-ru)) calc(7 * var(--ccv-ru)) calc(46 * var(--ccv-ru));
+  gap: calc(9 * var(--ccv-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/search-bar.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: none;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-omni-icon {
+  inline-size: max(15px, calc(28 * var(--ccv-ru)));
+  block-size: max(15px, calc(28 * var(--ccv-ru)));
+  border-radius: 0;
+  background: transparent;
+  color: #ffe8a2;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.75));
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-omni-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-omni-icon svg path:last-child,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-rail-face svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-omni-copy b {
+  color: #fff8ee;
+  font-size: max(11px, calc(22 * var(--ccv-ru)));
+  font-weight: 740;
+  letter-spacing: -0.01em;
+  text-shadow: 0 1px 4px rgba(14, 2, 4, 0.95);
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-omni-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: max(24px, calc(44 * var(--ccv-ru)));
+  padding: 0 calc(24 * var(--ccv-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/gold-plaque.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 5px rgba(18, 6, 2, 0.65));
+  color: #2b1503;
+  font-size: max(10.5px, calc(21 * var(--ccv-ru)));
+  font-weight: 860;
+  letter-spacing: 0.02em;
+  text-shadow: 0 1px 0 rgba(255, 250, 215, 0.65);
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-quick-rail {
+  justify-content: space-between;
+  align-items: center;
+  gap: calc(4 * var(--ccv-ru));
+  padding: 0 calc(2 * var(--ccv-ru));
+  overflow: hidden;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-rail-label {
+  flex: none;
+  margin: 0 calc(2 * var(--ccv-ru)) 0 0;
+  color: #ffe59e;
+  font-size: max(11px, calc(22 * var(--ccv-ru)));
+  font-weight: 840;
+  opacity: 1;
+  text-shadow: 0 2px 5px rgba(10, 2, 4, 0.95);
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-rail-chip {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: max(22px, calc(38 * var(--ccv-ru)));
+  padding: 0;
+  overflow: hidden;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-rail-face {
+  position: relative;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  gap: calc(3 * var(--ccv-ru));
+  height: max(22px, calc(38 * var(--ccv-ru)));
+  padding: 0 calc(11 * var(--ccv-ru)) 0 calc(9 * var(--ccv-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/crimson-plaque.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: none;
+  color: #fff6e8;
+  font-size: max(9.2px, calc(17.6 * var(--ccv-ru)));
+  font-weight: 740;
+  white-space: nowrap;
+  overflow: hidden;
+  text-shadow: 0 1px 3px rgba(18, 3, 5, 0.95);
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-rail-chip .hub-rail-face::before {
+  content: "";
+  flex: none;
+  width: calc(26 * var(--ccv-ru));
+  height: calc(26 * var(--ccv-ru));
+  margin: 0;
+  background: center / contain no-repeat;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.65));
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-rail-chip:nth-of-type(1) .hub-rail-face::before {
+  background-image: url("assets/home-hd/chip-potion.webp");
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-rail-chip:nth-of-type(2) .hub-rail-face::before {
+  background-image: url("assets/home-hd/chip-wechat.webp");
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-rail-chip:nth-of-type(3) .hub-rail-face::before {
+  background-image: url("assets/home-hd/chip-coins.webp");
+}
+
+/* ---------- 3. Four Primary Services: 3D Cast-Gold Hexagonal Medallions + Crimson Nameplates ---------- */
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-primary {
+  padding: calc(1 * var(--ccv-ru)) calc(18 * var(--ccv-ru)) calc(4 * var(--ccv-ru));
+  gap: calc(8 * var(--ccv-ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-primary .hub-service {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 0;
+  padding: 0;
+  gap: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-primary .hub-icon {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 98%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-primary .hub-icon > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: none;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-primary .hub-label {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 86%;
+  height: max(20px, calc(37 * var(--ccv-ru)));
+  margin-top: calc(-28 * var(--ccv-ru));
+  padding: 0 calc(8 * var(--ccv-ru));
+  background: transparent url("assets/home-hd/crimson-plaque.webp") center / 100% 100% no-repeat;
+  filter: none;
+  color: #fff5df;
+  font-size: max(11.5px, calc(23.5 * var(--ccv-ru)));
+  font-weight: 840;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  text-shadow: 0 1px 3px rgba(24, 3, 5, 0.95);
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-badge:not([hidden]) {
+  z-index: 4;
+  top: calc(6 * var(--ccv-ru));
+  left: auto;
+  right: calc(8 * var(--ccv-ru));
+  border: 1.5px solid #ffe89e;
+  background: linear-gradient(180deg, #e03a3c, #99161d);
+  color: #fffaf0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.75);
+}
+
+/* ---------- 4. Ten Secondary Services: 3D Sculpted Gold Cloud & Peony 5x2 Frame ---------- */
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-services::after,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-cockpit-stage::after,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-cockpit-dock::after {
+  content: none !important;
+  display: none !important;
+  border: 0 !important;
+  border-image: none !important;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-body {
+  min-height: 0;
+  padding: 0 var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-services {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  width: 100%;
+  height: calc(292 * var(--ccv-ru));
+  margin: 0 0 calc(6 * var(--ccv-ru));
+  padding: calc(29 * var(--ccv-ru)) calc(32 * var(--ccv-ru)) calc(27 * var(--ccv-ru));
+  column-gap: 0;
+  row-gap: calc(3 * var(--ccv-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/services-frame.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: none;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-services .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 0;
+  height: 100%;
+  padding: calc(2 * var(--ccv-ru)) calc(2 * var(--ccv-ru)) calc(3 * var(--ccv-ru));
+  gap: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-services .hub-icon {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 96%;
+  height: 82%;
+  flex: none;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-services .hub-icon > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 5px rgba(3, 8, 12, 0.72));
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-services .hub-label {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 97%;
+  height: max(16.5px, calc(27 * var(--ccv-ru)));
+  margin-top: calc(-8 * var(--ccv-ru));
+  padding: 0 calc(6 * var(--ccv-ru));
+  background: transparent url("assets/home-hd/jade-plaque.webp") center / 100% 100% no-repeat;
+  filter: drop-shadow(0 2px 4px rgba(2, 6, 10, 0.8));
+  color: #fff6e6;
+  font-size: clamp(8.8px, calc(16.8 * var(--ccv-ru)), 11.8px);
+  font-weight: 780;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+  text-shadow: 0 1px 3px rgba(3, 8, 12, 0.95);
+}
+
+/* ---------- 5. Monthly Budget Cockpit (#hub-month-budget) in 3D Gold & Peony Frame ---------- */
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-cockpit {
+  margin: 0 0 calc(8 * var(--ccv-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-cockpit-seam {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home #hub-month-budget,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-cockpit-stage,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-cockpit-stage.is-over {
+  position: relative;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/cockpit-frame.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: none;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-stage-btn {
+  position: relative;
+  width: 100%;
+  padding: calc(15 * var(--ccv-ru)) calc(34 * var(--ccv-ru)) calc(17 * var(--ccv-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #fff6e8;
+}
+
+/* Top Eyebrow Row: 3D Crimson-Gold Plaque + Jade Steady Pill + 3D Jade-Gold Total Plaque */
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-stage-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: calc(5 * var(--ccv-ru));
+  margin-bottom: calc(6 * var(--ccv-ru));
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-eyebrow-left {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: calc(6 * var(--ccv-ru));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-stage-title {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: max(22px, calc(38 * var(--ccv-ru)));
+  padding: 0 calc(26 * var(--ccv-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/crimson-plaque.webp") center / 100% 100% no-repeat;
+  filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.55));
+  color: #fff5df;
+  font-size: max(11.2px, calc(22 * var(--ccv-ru)));
+  font-weight: 850;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  text-shadow: 0 1px 3px rgba(24, 4, 6, 0.95);
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-status-chip {
+  height: max(19px, calc(33 * var(--ccv-ru)));
+  padding: 0 calc(11 * var(--ccv-ru));
+  gap: calc(6 * var(--ccv-ru));
+  border-radius: 999px;
+  font-size: max(9.6px, calc(18.5 * var(--ccv-ru)));
+  font-weight: 740;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-status-chip.is-mint {
+  background: linear-gradient(180deg, #113e33 0%, #09241d 100%);
+  border: 1.3px solid #4cc998;
+  color: #eefcf5;
+  box-shadow: 0 0 calc(8 * var(--ccv-ru)) rgba(76, 201, 152, 0.28);
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-status-chip.is-mint i {
+  inline-size: max(6px, calc(10.5 * var(--ccv-ru)));
+  block-size: max(6px, calc(10.5 * var(--ccv-ru)));
+  border-radius: 50%;
+  background: #46ff94;
+  box-shadow: 0 0 6px #46ff94;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-status-chip.is-butter {
+  background: #402b0b;
+  border: 1.3px solid #f0be54;
+  color: #ffe8a3;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-status-chip.is-danger {
+  background: #4d1219;
+  border: 1.3px solid #ff5c6c;
+  color: #ffd0d6;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-stage-total {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: max(21px, calc(36 * var(--ccv-ru)));
+  padding: 0 calc(22 * var(--ccv-ru));
+  margin-inline-start: auto;
+  gap: calc(2 * var(--ccv-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/jade-plaque.webp") center / 100% 100% no-repeat;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.52));
+  color: #e8f1f4;
+  font-size: max(9.6px, calc(18.2 * var(--ccv-ru)));
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-stage-total b {
+  color: #fff6df;
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-stage-total svg {
+  width: calc(17 * var(--ccv-ru));
+  height: calc(17 * var(--ccv-ru));
+  color: #ffe294;
+}
+
+/* Side-by-Side Luminous Gold Amounts | Vertical Gilt Line | Right 3D Chibi Taiyi Furnace & Crystals */
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-cp-hero {
+  display: grid;
+  grid-template-columns: max-content max-content minmax(0, 1fr);
+  align-items: center;
+  column-gap: 0;
+  margin: calc(2 * var(--ccv-ru)) 0 calc(6 * var(--ccv-ru));
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-hero-main {
+  grid-column: 1;
+  grid-row: 1;
+  padding-inline: calc(4 * var(--ccv-ru)) calc(16 * var(--ccv-ru));
+  border-inline-end: 1.2px solid rgba(232, 184, 88, 0.38);
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-hero-caption {
+  display: block;
+  margin-bottom: calc(4 * var(--ccv-ru));
+  color: #f0f8fa;
+  font-size: max(11px, calc(21 * var(--ccv-ru)));
+  font-weight: 700;
+  text-shadow: 0 1px 3px rgba(3, 10, 16, 0.9);
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-hero-figure {
+  display: inline-flex;
+  align-items: baseline;
+  line-height: 1.02;
+  white-space: nowrap;
+  filter: drop-shadow(0 2px 5px rgba(6, 3, 1, 0.8));
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: #ffe88a;
+  background: linear-gradient(180deg, #ffffe0 0%, #ffe37e 48%, #e09e2a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 860;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-hero-figure .hub-fig-sym {
+  font-size: max(18px, calc(38 * var(--ccv-ru)));
+  margin-right: 0.03em;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-hero-figure .hub-fig-int {
+  font-size: max(22px, calc(52 * var(--ccv-ru)));
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-hero-figure .hub-fig-dec {
+  font-size: max(16px, calc(36 * var(--ccv-ru)));
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-hero-figure.is-long .hub-fig-int {
+  font-size: max(18px, calc(38 * var(--ccv-ru)));
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-hero-figure.is-danger .hub-fig-sym,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-hero-figure.is-danger .hub-fig-int,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-hero-figure.is-danger .hub-fig-dec {
+  -webkit-text-fill-color: #ff7b86;
+  color: #ff7b86;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-safe-plinth {
+  grid-column: 2;
+  grid-row: 1;
+  align-items: flex-start;
+  justify-content: center;
+  min-width: 0;
+  margin: 0;
+  padding: 0 calc(6 * var(--ccv-ru)) 0 calc(16 * var(--ccv-ru));
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  text-align: start;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-safe-top {
+  justify-content: flex-start;
+  gap: 0;
+  margin-bottom: calc(4 * var(--ccv-ru));
+  color: #f0f8fa;
+  font-size: max(11px, calc(21 * var(--ccv-ru)));
+  font-weight: 700;
+  white-space: nowrap;
+  text-shadow: 0 1px 3px rgba(3, 10, 16, 0.9);
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-safe-top em.is-warn {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-safe-top em::before {
+  content: " · ";
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-safe-val {
+  justify-content: flex-start;
+  line-height: 1.02;
+  white-space: nowrap;
+  filter: drop-shadow(0 2px 5px rgba(6, 3, 1, 0.8));
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #ffe88a;
+  background: linear-gradient(180deg, #ffffe0 0%, #ffe37e 48%, #e09e2a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 860;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-safe-val .hub-fig-sym {
+  font-size: max(16px, calc(34 * var(--ccv-ru)));
+  margin-right: 0.03em;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-safe-val .hub-fig-int {
+  font-size: max(20px, calc(46 * var(--ccv-ru)));
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-safe-val .hub-fig-dec {
+  font-size: max(15px, calc(33 * var(--ccv-ru)));
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-clay-art,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-unconf-art {
+  content: url("assets/home-hd/cockpit-hero.webp");
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-clay-art {
+  grid-column: 3;
+  grid-row: 1;
+  z-index: 4;
+  justify-self: end;
+  width: calc(222 * var(--ccv-ru));
+  max-width: 100%;
+  height: calc(144 * var(--ccv-ru));
+  margin: calc(-24 * var(--ccv-ru)) 0 calc(-28 * var(--ccv-ru)) calc(-8 * var(--ccv-ru));
+  object-fit: contain;
+  filter: drop-shadow(0 4px 10px rgba(3, 8, 14, 0.78));
+  pointer-events: none;
+}
+
+/* 3D Faceted Diamond-Capped Electric-Cyan Mana Bar & Centered "今日 XX%" */
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-pin-dot {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-ruler-block {
+  position: relative;
+  z-index: 3;
+  padding-top: 0;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-ruler-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: max(23px, calc(44 * var(--ccv-ru)));
+  padding: 0 calc(46 * var(--ccv-ru)) 0 calc(44 * var(--ccv-ru));
+  margin: 0 0 calc(5 * var(--ccv-ru));
+  background: transparent url("assets/home-hd/mana-trough.webp") center / 100% 100% no-repeat;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-ruler-wrap::before {
+  content: "";
+  position: absolute;
+  z-index: 5;
+  left: calc(4 * var(--ccv-ru));
+  top: 48%;
+  transform: translateY(-50%);
+  width: max(28px, calc(54 * var(--ccv-ru)));
+  height: max(28px, calc(54 * var(--ccv-ru)));
+  background: transparent url("assets/home-hd/mana-gem.webp") center / contain no-repeat;
+  filter: drop-shadow(0 2px 6px rgba(3, 10, 18, 0.8));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-ruler-track {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: max(11px, calc(21 * var(--ccv-ru)));
+  border: 0;
+  border-radius: calc(4 * var(--ccv-ru));
+  overflow: hidden;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .toy25-calendar-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  display: block !important;
+  height: 100%;
+  border-radius: calc(4 * var(--ccv-ru));
+  background:
+    repeating-linear-gradient(125deg, rgba(255, 255, 255, 0.28) 0 10px, rgba(255, 255, 255, 0.04) 10px 22px),
+    linear-gradient(180deg, #d8ffff 0%, #3cf5ff 36%, #0bb8eb 76%, #7dfbff 100%);
+  box-shadow: 0 0 calc(14 * var(--ccv-ru)) rgba(51, 243, 255, 0.82), inset 0 1px 0 #ffffff;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-ruler-burn,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-ruler-reserved {
+  opacity: 0;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-ruler-pin {
+  position: absolute;
+  z-index: 6;
+  top: 50%;
+  left: 50% !important;
+  right: auto;
+  bottom: auto;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-pin-tag {
+  display: block;
+  margin: 0;
+  padding: 0 calc(8 * var(--ccv-ru));
+  border-radius: 0;
+  background: transparent;
+  color: #ffffff;
+  font-size: max(10.5px, calc(20.5 * var(--ccv-ru)));
+  font-weight: 840;
+  line-height: 1;
+  white-space: nowrap;
+  text-shadow: 0 1px 3px rgba(3, 14, 24, 0.98), 0 0 7px rgba(4, 22, 34, 0.95);
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-story-row {
+  justify-content: center;
+  padding: calc(2 * var(--ccv-ru)) calc(34 * var(--ccv-ru)) 0;
+  gap: 0.14rem 0.34rem;
+  color: #e4f0f2;
+  font-size: max(10.5px, calc(20 * var(--ccv-ru)));
+  font-weight: 700;
+  line-height: 1.25;
+  white-space: nowrap;
+  overflow: hidden;
+  flex-wrap: nowrap;
+  text-shadow: 0 1px 3px rgba(2, 8, 12, 0.92);
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-story-row b,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-story-row .is-sky b,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-story-row .is-coral b {
+  color: #fff7e2;
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-story-row small,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-story-row .hub-story-sep {
+  color: #bcd0d6;
+  font-size: inherit;
+}
+
+/* Unconfigured Budget & Pending Dock Fallbacks */
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-unconf-title {
+  color: #fff6df;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-unconf-sub {
+  color: #c2d6dc;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-cockpit-dock {
+  margin-top: calc(8 * var(--ccv-ru));
+  border: 1.5px solid #d8a242;
+  border-radius: calc(14 * var(--ccv-ru));
+  background: linear-gradient(180deg, #112a34 0%, #091820 100%);
+  box-shadow: 0 4px 10px rgba(4, 10, 16, 0.65);
+  color: #e8f2f4;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-dock-title,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-dock-line1 strong,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-task-amt {
+  color: #fff6df;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-dock-summary,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-dock-line2 {
+  color: #b5cad0;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-dock-enter {
+  color: #ffe396;
+}
+
+/* ---------- 6. Ongoing Accounts (#hub-channel) & 3D Sculpted Peony Motto Scroll ---------- */
+html[data-ledger-theme="theme-changan-crystal-vault"] #home.service-home .hub-channel {
+  margin: 0 0 calc(0px - var(--budget-nav-clearance));
+  padding: 0 0 calc(var(--budget-nav-clearance) + 1rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home.service-home .hub-sticky-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(8 * var(--ccv-ru));
+  margin: 0 0 calc(7 * var(--ccv-ru));
+  padding: calc(6 * var(--ccv-ru)) calc(14 * var(--ccv-ru));
+  border: 1.6px solid #d8a242;
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(16, 42, 52, 0.94) 0%, rgba(8, 22, 30, 0.96) 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 236, 176, 0.32), 0 3px 10px rgba(3, 8, 14, 0.68);
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home.service-home .hub-crown {
+  flex: none;
+  padding: 0 calc(11 * var(--ccv-ru)) 0 calc(4 * var(--ccv-ru));
+  margin: 0;
+  border-inline-end: 1.2px solid rgba(232, 184, 88, 0.46);
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home.service-home .hub-crown-title {
+  margin: 0;
+  color: #fff6e6;
+  font-size: max(12.5px, calc(25.5 * var(--ccv-ru)));
+  font-weight: 840;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-changan-crystal-vault"] #home.service-home .hub-crown-actions {
+  display: none;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home.service-home .hub-seg-bar {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(5 * var(--ccv-ru));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home.service-home .hub-seg-btn {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: max(22px, calc(37 * var(--ccv-ru)));
+  height: max(22px, calc(37 * var(--ccv-ru)));
+  padding: 0 calc(9 * var(--ccv-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/jade-plaque.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: #dceef0;
+  font-size: max(9.8px, calc(19.5 * var(--ccv-ru)));
+  font-weight: 740;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  background-image: url("assets/home-hd/gold-plaque.webp");
+  color: #2b1503;
+  font-weight: 860;
+  text-shadow: 0 1px 0 rgba(255, 250, 215, 0.6);
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home.service-home .hub-feed {
+  gap: calc(68 * var(--ccv-ru));
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home.service-home #hub-feed::before {
+  content: "年度限定心愿储蓄池 · 稳住发育不浪每一波预算团战";
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  min-height: max(28px, calc(54 * var(--ccv-ru)));
+  padding: calc(5 * var(--ccv-ru)) calc(52 * var(--ccv-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/motto-scroll.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: none;
+  color: #fff6e6;
+  font-size: max(10.8px, calc(21.5 * var(--ccv-ru)));
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  text-shadow: 0 1px 4px rgba(18, 3, 5, 0.95);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: none;
+}
+
+/* Dark Imperial Jade & Gilt Styling for Feed Cards Below the Fold */
+html[data-ledger-theme="theme-changan-crystal-vault"] #home :is(.hub-spotlight, .hub-ed-sheet, .hub-gauge-card, .hub-stage-hero, .hub-empty-stage) {
+  border: 1.5px solid #d8a242;
+  border-radius: calc(14 * var(--ccv-ru));
+  background: linear-gradient(180deg, #122c37 0%, #0a1921 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 236, 176, 0.22), 0 4px 12px rgba(4, 10, 16, 0.65);
+  color: #fff6e6;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home :is(.hub-spot-name, .hub-ed-title, .hub-ed-amt, .hub-gauge-name, .hub-empty-copy h3, .hub-stage-amount, .hub-wish-figs b) {
+  color: #fff6e6;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home :is(.hub-spot-figs strong, .hub-spot-pct, .hub-mini-pct) {
+  color: #33f3ff;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home :is(.hub-spot-side, .hub-spot-figs, .hub-ed-meta, .hub-sheet-subhead, .hub-gauge-sub, .hub-empty-copy p, .hub-stage-kicker, .hub-stage-foot, .hub-wish-figs) {
+  color: #b7ccd2;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home :is(.hub-spot-orb, .hub-wish-ico, .hub-gauge-ico) {
+  background: #163642;
+  border: 1px solid #d8a242;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home :is(.hub-spot-bar, .hub-mini-track, .hub-dual-bar) {
+  background: #07131a;
+  border: 1px solid #8c6422;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home :is(.hub-spot-fill, .hub-mini-fill, .hub-seg-coral) {
+  background: linear-gradient(90deg, #16c5eb, #33f3ff, #ffe384);
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #home :is(.hub-spot-cta-face, .hub-pill-face.is-peach, .hub-pill-face.is-jelly) {
+  border: 1.2px solid #8a5710;
+  background: linear-gradient(180deg, #fff4be, #e5ad42);
+  color: #2b1604;
+  font-weight: 800;
+}
+
+/* ---------- 7. 3D Sculpted Dark-Jade & Cast-Gold Cloud Bottom Navigation Dock ---------- */
+html[data-ledger-theme="theme-changan-crystal-vault"] .native-app #primary-navigation.ccv-palace-rail,
+html[data-ledger-theme="theme-changan-crystal-vault"] #primary-navigation.ccv-palace-rail.budget-nav {
+  --ccv-ru: min(0.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --ccv-nav-h: max(60px, calc(122 * var(--ccv-ru)));
+  grid-template-columns: 1fr 1fr 1.32fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--ccv-nav-h);
+  bottom: 0;
+  padding: 0 calc(46 * var(--ccv-ru));
+  gap: 0;
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/nav-dock.webp") center bottom / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 -5px 14px rgba(3, 8, 14, 0.82));
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #primary-navigation.ccv-palace-rail.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #primary-navigation.ccv-palace-rail .nav-item {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #f4ead6;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #primary-navigation.ccv-palace-rail .nav-item[aria-current="page"],
+html[data-ledger-theme="theme-changan-crystal-vault"] #primary-navigation.ccv-palace-rail .nav-item[aria-current] {
+  background: radial-gradient(circle at 50% 45%, rgba(255, 206, 84, 0.22) 0%, transparent 66%);
+  color: #ffe99e;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #primary-navigation.ccv-palace-rail .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-changan-crystal-vault"] #primary-navigation.ccv-palace-rail .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #primary-navigation.ccv-palace-rail .nav-face {
+  position: static;
+  inset: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(1 * var(--ccv-ru));
+  width: 100%;
+  height: 100%;
+  padding: calc(8 * var(--ccv-ru)) 0 calc(14 * var(--ccv-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #primary-navigation.ccv-palace-rail .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(32px, calc(68 * var(--ccv-ru)));
+  height: max(32px, calc(68 * var(--ccv-ru)));
+  margin-top: calc(-6 * var(--ccv-ru));
+  stroke: none;
+  fill: none;
+  filter: drop-shadow(0 3px 6px rgba(3, 8, 14, 0.78));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #primary-navigation.ccv-palace-rail .nav-face > span,
+html[data-ledger-theme="theme-changan-crystal-vault"] #primary-navigation.ccv-palace-rail [aria-current="page"] .nav-face > span {
+  position: static;
+  display: block;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: inherit;
+  font-size: max(10.5px, calc(22 * var(--ccv-ru)));
+  font-weight: 780;
+  line-height: 1.1;
+  white-space: nowrap;
+  text-shadow: 0 1px 4px rgba(2, 6, 10, 0.95);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #primary-navigation.ccv-palace-rail [aria-current="page"] .nav-face > span {
+  color: #ffe898;
+  font-weight: 860;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #primary-navigation.ccv-palace-rail #manual-add {
+  z-index: 3;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #primary-navigation.ccv-palace-rail #manual-add .nav-face {
+  justify-content: flex-end;
+  padding-top: 0;
+  padding-bottom: calc(14 * var(--ccv-ru));
+  gap: 0;
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #primary-navigation.ccv-palace-rail #manual-add .nav-face > svg {
+  width: max(54px, calc(120 * var(--ccv-ru)));
+  height: max(54px, calc(120 * var(--ccv-ru)));
+  margin-top: calc(-48 * var(--ccv-ru));
+  overflow: visible;
+  filter: drop-shadow(0 5px 12px rgba(2, 6, 12, 0.85));
+}
+
+html[data-ledger-theme="theme-changan-crystal-vault"] #primary-navigation.ccv-palace-rail #manual-add .nav-face > span {
+  color: #ffe898;
+  font-weight: 860;
+}
+
+/* ---------- 8. Narrow 320px / 360px Viewport Zero-Overflow Safeguards ---------- */
+@media (max-width: 380px) {
+  html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-rail-chip .hub-rail-face::before {
+    display: none;
+  }
+  html[data-ledger-theme="theme-changan-crystal-vault"] #home.service-home .hub-sticky-head {
+    flex-wrap: wrap;
+    border-radius: calc(14 * var(--ccv-ru));
+    gap: calc(5 * var(--ccv-ru));
+  }
+  html[data-ledger-theme="theme-changan-crystal-vault"] #home.service-home .hub-crown {
+    border-inline-end: 0;
+    padding-inline-end: 0;
+  }
+  html[data-ledger-theme="theme-changan-crystal-vault"] #home.service-home .hub-seg-bar {
+    flex-basis: 100%;
+    width: 100%;
+  }
+}
+
+@media (max-width: 360px) {
+  html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-search-zone,
+  html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-primary,
+  html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-body {
+    padding-inline: calc(12 * var(--ccv-ru));
+  }
+  html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-search-capsule {
+    padding-inline: calc(32 * var(--ccv-ru)) calc(14 * var(--ccv-ru));
+  }
+  html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-omni-cta {
+    padding-inline: calc(14 * var(--ccv-ru));
+  }
+  html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-rail-face {
+    padding-inline: calc(8 * var(--ccv-ru));
+    font-size: 9.2px;
+  }
+  html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-services {
+    padding-inline: calc(22 * var(--ccv-ru));
+  }
+  html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-services .hub-label {
+    font-size: 8.8px;
+    letter-spacing: -0.04em;
+  }
+  html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-stage-btn {
+    padding-inline: calc(20 * var(--ccv-ru));
+  }
+  html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-stage-eyebrow {
+    gap: 4px;
+  }
+  html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-stage-title {
+    padding-inline: 10px;
+    font-size: 10.5px;
+  }
+  html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-status-chip {
+    padding-inline: 6px;
+    font-size: 8.8px;
+  }
+  html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-stage-total {
+    padding-inline: 8px;
+    font-size: 9.2px;
+  }
+  html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-hero-main {
+    padding-inline: 2px 8px;
+  }
+  html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-safe-plinth {
+    padding-inline: 8px 2px;
+  }
+  html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-hero-figure .hub-fig-int {
+    font-size: 18.5px;
+  }
+  html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-safe-val .hub-fig-int {
+    font-size: 16.5px;
+  }
+  html[data-ledger-theme="theme-changan-crystal-vault"] #home .hub-clay-art {
+    width: calc(154 * var(--ccv-ru));
+    height: calc(104 * var(--ccv-ru));
+  }
+  html[data-ledger-theme="theme-changan-crystal-vault"] #home.service-home #hub-feed::before {
+    padding-inline: calc(36 * var(--ccv-ru));
+    font-size: 9.8px;
+  }
+}

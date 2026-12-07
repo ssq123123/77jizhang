@@ -1,0 +1,960 @@
+/* Theme 34 ("菊下楼特级发光账本") — @3x Retina HD Home & Bottom Navigation Rebuild.
+   Every rule is strictly scoped under html[data-ledger-theme="theme-34"]. */
+
+html[data-ledger-theme="theme-34"] {
+  --ru: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --jx-porcelain-canvas: #f5f8fc;
+  --jx-porcelain-card: #fbfdff;
+  --jx-cobalt-deep: #183b72;
+  --jx-cobalt-mid: #275599;
+  --jx-lacquer-red: #a82014;
+  --jx-ink-strong: #151820;
+  --jx-ink-warm: #241d15;
+  --jx-banquet-art: url('../assets/home-juxialou/glowing-banquet.webp');
+  --jx-nav-h: max(56px, calc(108 * var(--ru)));
+  --budget-nav-clearance: calc(var(--jx-nav-h) + 1.65rem);
+}
+
+/* ---------- 1. Top Scenic Glowing Banquet Header & Porcelain Canvas ---------- */
+html[data-ledger-theme="theme-34"] .tab-window.home-window {
+  --hub-wash: var(--jx-porcelain-canvas);
+  --home-status-tint: rgba(42, 18, 10, 0.22);
+  background:
+    var(--home-status-scrim),
+    var(--jx-banquet-art) center top / min(100%, var(--native-page-max-width, 560px)) auto no-repeat,
+    var(--jx-porcelain-canvas);
+}
+
+html[data-ledger-theme="theme-34"] #home.service-home {
+  --hub-edge: calc(26 * var(--ru));
+  --hub-gap: calc(14 * var(--ru));
+  background: var(--jx-porcelain-canvas);
+  color: var(--jx-ink-strong);
+}
+
+html[data-ledger-theme="theme-34"] #home .jx-banquet-header {
+  display: block;
+  position: relative;
+  z-index: 0;
+  block-size: max(0px, calc(268 * var(--ru) - var(--home-status-inset, 0px)));
+  background: var(--jx-banquet-art) center calc(0px - var(--home-status-inset, 0px)) / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+/* ---------- 2. Jingdezhen Porcelain Search Capsule & Lacquer Quick Rail ---------- */
+html[data-ledger-theme="theme-34"] #home .hub-search-zone {
+  position: relative;
+  z-index: 2;
+  margin-top: calc(-38 * var(--ru));
+  padding: 0 var(--hub-edge) calc(5 * var(--ru));
+  gap: calc(11 * var(--ru));
+  background: linear-gradient(180deg, rgba(245, 248, 252, 0) 0%, rgba(245, 248, 252, 0) calc(38 * var(--ru)), #f5f8fc calc(38 * var(--ru)), #f5f8fc 100%);
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-search-capsule {
+  position: relative;
+  min-height: max(36px, calc(68 * var(--ru)));
+  padding: calc(6 * var(--ru)) calc(26 * var(--ru)) calc(6 * var(--ru)) calc(54 * var(--ru));
+  gap: calc(8 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-juxialou/porcelain-search.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 4px 10px rgba(20, 44, 82, 0.2));
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-omni-icon,
+html[data-ledger-theme="theme-34"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-34"] #home .hub-rail-face svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-34"] #home .hub-omni-copy b {
+  color: #141821;
+  font-size: max(11.5px, calc(23.5 * var(--ru)));
+  font-weight: 720;
+  letter-spacing: 0.01em;
+  text-shadow: none;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-omni-cta {
+  flex: none;
+  height: max(25px, calc(48 * var(--ru)));
+  padding: 0 calc(25 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-juxialou/cta-lacquer.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: #fff6df;
+  font-size: max(11px, calc(22.5 * var(--ru)));
+  font-weight: 760;
+  letter-spacing: 0.03em;
+  text-shadow: 0 1px 2px rgba(68, 8, 4, 0.65);
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-quick-rail {
+  justify-content: center;
+  align-items: center;
+  gap: calc(9 * var(--ru));
+  padding: 0 calc(4 * var(--ru));
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-rail-label {
+  margin: 0 calc(3 * var(--ru)) 0 0;
+  color: #11151d;
+  font-size: max(12.5px, calc(25.5 * var(--ru)));
+  font-weight: 840;
+  opacity: 1;
+  text-shadow: none;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-rail-chip {
+  min-height: max(24px, calc(41 * var(--ru)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-rail-face {
+  height: max(22px, calc(40 * var(--ru)));
+  padding: 0 calc(22 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-juxialou/lacquer-chip.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 4px rgba(105, 22, 12, 0.18));
+  color: #fff5dd;
+  font-size: max(10px, calc(20 * var(--ru)));
+  font-weight: 680;
+  letter-spacing: 0.01em;
+  text-shadow: 0 1px 2px rgba(68, 8, 4, 0.65);
+}
+
+/* ---------- 3. Four Primary Bamboo Steamer Pedestal Props ---------- */
+html[data-ledger-theme="theme-34"] #home .hub-primary {
+  padding: calc(2 * var(--ru)) calc(26 * var(--ru)) calc(8 * var(--ru));
+  gap: calc(8 * var(--ru));
+  background: var(--jx-porcelain-canvas);
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-service {
+  min-height: 0;
+  padding: 0;
+  border-radius: calc(10 * var(--ru));
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-primary .hub-service {
+  gap: calc(2 * var(--ru));
+  color: var(--jx-ink-strong);
+  font-size: max(12.5px, calc(25.5 * var(--ru)));
+  font-weight: 800;
+  line-height: 1.18;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-primary .hub-icon {
+  position: relative;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 168 / 152;
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-primary .hub-icon > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform: scale(1.06);
+  filter: drop-shadow(0 4px 6px rgba(92, 54, 18, 0.18));
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-primary .hub-label {
+  position: relative;
+  z-index: 2;
+  margin-top: calc(-4 * var(--ru));
+  color: #151820;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-badge:not([hidden]) {
+  z-index: 3;
+  top: 4%;
+  left: auto;
+  right: 8%;
+  min-width: max(16px, calc(28 * var(--ru)));
+  height: max(16px, calc(28 * var(--ru)));
+  padding: 0 calc(6 * var(--ru));
+  border: 1.5px solid #fbe29c;
+  background: linear-gradient(180deg, #cf3222, #8c170c);
+  color: #fff8e6;
+  box-shadow: 0 2px 5px rgba(80, 14, 8, 0.35);
+}
+
+/* ---------- 4. Ten Secondary Services in Porcelain Floral Panel ---------- */
+html[data-ledger-theme="theme-34"] #home .hub-body {
+  min-height: 0;
+  padding: calc(2 * var(--ru)) calc(32 * var(--ru)) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: var(--jx-porcelain-canvas);
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-services {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: start;
+  column-gap: calc(8 * var(--ru));
+  row-gap: calc(10 * var(--ru));
+  margin: 0 0 calc(12 * var(--ru));
+  padding: calc(12 * var(--ru)) calc(32 * var(--ru)) calc(14 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-juxialou/porcelain-panel.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 4px 12px rgba(26, 61, 115, 0.1));
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-services .hub-service {
+  justify-content: flex-start;
+  gap: calc(2 * var(--ru));
+  color: #161922;
+  font-size: clamp(10px, calc(19.8 * var(--ru)), 13px);
+  font-weight: 760;
+  line-height: 1.2;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-services .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 116 / 88;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-services .hub-icon > img {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform: scale(1.16);
+  filter: drop-shadow(0 2px 4px rgba(30, 48, 76, 0.16));
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-services .hub-label {
+  color: #161922;
+  font-size: clamp(10px, calc(19.8 * var(--ru)), 13px);
+  font-weight: 760;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+/* ---------- 5. Monthly Budget Cockpit: Imperial Cobalt & Golden Sunburst ---------- */
+html[data-ledger-theme="theme-34"] #home .hub-cockpit {
+  margin: 0 calc(-4 * var(--ru)) calc(10 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-34"] #home #hub-month-budget,
+html[data-ledger-theme="theme-34"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-34"] #home .hub-cockpit-stage.is-over {
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-juxialou/juxialou-cockpit.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 5px 14px rgba(26, 52, 94, 0.16));
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-stage-btn {
+  position: relative;
+  padding: calc(15 * var(--ru)) calc(30 * var(--ru)) calc(15 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--jx-ink-warm);
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-stage-eyebrow {
+  gap: calc(8 * var(--ru));
+  min-height: calc(40 * var(--ru));
+  margin-bottom: calc(10 * var(--ru));
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-eyebrow-left {
+  gap: calc(9 * var(--ru));
+  align-items: center;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-stage-title {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(8 * var(--ru));
+  color: #161310;
+  font-size: max(13.5px, calc(27.5 * var(--ru)));
+  font-weight: 860;
+  letter-spacing: -0.01em;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-stage-title::before {
+  content: "";
+  flex: none;
+  inline-size: max(18px, calc(35 * var(--ru)));
+  block-size: max(18px, calc(35 * var(--ru)));
+  background: url('../assets/home-juxialou/te-seal.svg') center / contain no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-status-chip {
+  height: max(19px, calc(34 * var(--ru)));
+  padding: 0 calc(13 * var(--ru));
+  gap: calc(6 * var(--ru));
+  border-radius: 999px;
+  font-size: max(10px, calc(19.5 * var(--ru)));
+  font-weight: 720;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-status-chip.is-mint {
+  background: linear-gradient(180deg, #359867, #22734b);
+  border: 1px solid #1b5e3d;
+  color: #ffffff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-status-chip.is-mint i {
+  inline-size: max(6px, calc(11 * var(--ru)));
+  block-size: max(6px, calc(11 * var(--ru)));
+  background: #c8f79c;
+  box-shadow: 0 0 4px rgba(200, 247, 156, 0.8);
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-status-chip.is-butter {
+  background: #8f5c14;
+  border: 1px solid #f2c96b;
+  color: #fff6dc;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-status-chip.is-danger {
+  background: #9e2115;
+  border: 1px solid #f5b49c;
+  color: #fff5f0;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-stage-total {
+  gap: calc(3 * var(--ru));
+  color: #292116;
+  font-size: max(11px, calc(21.5 * var(--ru)));
+  font-weight: 700;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-stage-total b {
+  color: #16120d;
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-stage-total svg {
+  width: calc(20 * var(--ru));
+  height: calc(20 * var(--ru));
+  color: #3d3120;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-cp-hero {
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(4 * var(--ru));
+  margin-bottom: calc(8 * var(--ru));
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-hero-main {
+  padding-inline-start: calc(2 * var(--ru));
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-hero-caption {
+  margin-bottom: calc(4 * var(--ru));
+  color: #2b2317;
+  font-size: max(11px, calc(22 * var(--ru)));
+  font-weight: 680;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-hero-figure {
+  color: #12100e;
+  line-height: 1.02;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-34"] #home .hub-hero-figure .hub-fig-int {
+  margin: 0;
+  color: #12100e;
+  font-size: max(22px, calc(51 * var(--ru)));
+  font-weight: 860;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: #12100e;
+  font-size: max(16px, calc(35 * var(--ru)));
+  font-weight: 840;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-hero-figure.is-long .hub-fig-sym,
+html[data-ledger-theme="theme-34"] #home .hub-hero-figure.is-long .hub-fig-int {
+  font-size: max(18px, calc(40 * var(--ru)));
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-hero-figure.is-danger .hub-fig-sym,
+html[data-ledger-theme="theme-34"] #home .hub-hero-figure.is-danger .hub-fig-int,
+html[data-ledger-theme="theme-34"] #home .hub-hero-figure.is-danger .hub-fig-dec {
+  color: #b52115;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-safe-cluster {
+  padding-top: 0;
+  gap: calc(4 * var(--ru));
+  align-items: center;
+  justify-content: flex-end;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-clay-art,
+html[data-ledger-theme="theme-34"] #home .hub-unconf-art {
+  content: url('../assets/home-juxialou/mao-cloche.webp');
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-clay-art {
+  width: calc(188 * var(--ru));
+  height: calc(134 * var(--ru));
+  max-height: none;
+  margin: calc(-20 * var(--ru)) calc(-4 * var(--ru)) calc(-14 * var(--ru)) calc(-14 * var(--ru));
+  object-fit: contain;
+  filter: drop-shadow(0 3px 6px rgba(84, 50, 14, 0.22));
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-safe-plinth {
+  min-width: calc(192 * var(--ru));
+  padding: calc(12 * var(--ru)) calc(18 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-juxialou/porcelain-safe.svg') center / 100% 100% no-repeat;
+  box-shadow: 0 3px 8px rgba(26, 56, 102, 0.14);
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-safe-top {
+  justify-content: center;
+  gap: 0;
+  margin-bottom: calc(3 * var(--ru));
+  color: #182232;
+  font-size: max(10px, calc(19.5 * var(--ru)));
+  font-weight: 720;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-34"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-34"] #home .hub-safe-top em.is-warn {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.08em;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-safe-val {
+  justify-content: center;
+  color: #111722;
+  line-height: 1.08;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-34"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-34"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #111722;
+  font-size: max(14.5px, calc(30 * var(--ru)));
+  font-weight: 840;
+  letter-spacing: -0.02em;
+}
+
+/* Stove-Flame Progress Bar (#1455c0 blue flame -> #ffb81c -> #fff275 golden flame) + super-chef-pin.svg */
+html[data-ledger-theme="theme-34"] #home .toy25-calendar-fill,
+html[data-ledger-theme="theme-34"] #home .hub-ruler-ticks {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-ruler-block {
+  position: relative;
+  padding-top: calc(4 * var(--ru));
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-ruler-wrap {
+  position: relative;
+  height: max(13px, calc(24 * var(--ru)));
+  margin: 0 calc(2 * var(--ru)) calc(12 * var(--ru));
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-ruler-wrap::before {
+  content: "";
+  position: absolute;
+  inset: calc(-2 * var(--ru)) calc(-3 * var(--ru));
+  border-radius: 999px;
+  background: linear-gradient(180deg, #4f3112, #734a1e);
+  border: 1.5px solid #c99238;
+  box-shadow: inset 0 2px 4px rgba(28, 15, 4, 0.65);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-ruler-track {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  border-radius: 999px;
+  overflow: visible;
+  transform: scaleX(-1);
+  /* Flipped horizontally so left=blue stove flame (#1455c0) -> right=golden flame (#ffb81c -> #fff275) */
+  background: linear-gradient(90deg, #fff275 0%, #ffb81c 28%, #358cf7 64%, #1455c0 100%);
+  box-shadow: inset 0 2px 2px rgba(255, 255, 255, 0.45);
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-ruler-burn {
+  position: relative;
+  border-radius: 999px 0 0 999px;
+  background: linear-gradient(180deg, #573614, #7a4e20);
+  box-shadow: none;
+}
+
+/* Sculpted golden stove-flame tongues licking upward-right at the flame frontier */
+html[data-ledger-theme="theme-34"] #home .hub-ruler-burn::after {
+  content: "";
+  position: absolute;
+  right: calc(-14 * var(--ru));
+  bottom: 0;
+  width: calc(56 * var(--ru));
+  height: calc(34 * var(--ru));
+  transform: scaleX(-1);
+  background: url('../assets/home-juxialou/stove-flame-tip.svg') bottom center / contain no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-ruler-reserved {
+  border-radius: 0;
+  background: repeating-linear-gradient(45deg, #6e451b 0 3px, #8c5a26 3px 6px);
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-ruler-pin {
+  position: absolute;
+  z-index: 3;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  display: block;
+  transform: none;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-pin-dot {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translate(-55%, -50%);
+  width: max(25px, calc(48 * var(--ru)));
+  height: max(25px, calc(48 * var(--ru)));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-juxialou/super-chef-pin.svg') center / contain no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 4px rgba(74, 42, 6, 0.45));
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-pin-tag {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 10 * var(--ru));
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #1f1910;
+  font-size: max(10.5px, calc(21 * var(--ru)));
+  font-weight: 780;
+  line-height: 1.25;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-story-row {
+  padding-right: max(60px, calc(126 * var(--ru)));
+  justify-content: center;
+  gap: 0.1rem 0.26rem;
+  color: #241c12;
+  font-size: max(10px, calc(20.5 * var(--ru)));
+  font-weight: 680;
+  line-height: 1.28;
+  white-space: nowrap;
+  overflow: hidden;
+  flex-wrap: nowrap;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-story-row b,
+html[data-ledger-theme="theme-34"] #home .hub-story-row .is-sky b,
+html[data-ledger-theme="theme-34"] #home .hub-story-row .is-coral b {
+  color: #14100a;
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-story-row small,
+html[data-ledger-theme="theme-34"] #home .hub-story-sep {
+  color: #4a3b26;
+  font-size: inherit;
+}
+
+/* Unconfigured Monthly Budget State */
+html[data-ledger-theme="theme-34"] #home .hub-stage-btn.is-unconfigured {
+  min-height: calc(190 * var(--ru));
+  padding: calc(24 * var(--ru)) calc(32 * var(--ru));
+  gap: calc(18 * var(--ru));
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-unconf-art {
+  width: calc(140 * var(--ru));
+  height: calc(100 * var(--ru));
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-unconf-title {
+  color: #17130e;
+  font-size: max(14px, calc(26 * var(--ru)));
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-unconf-sub {
+  color: #4f402a;
+  font-size: max(11px, calc(20 * var(--ru)));
+}
+
+/* ---------- 6. Ongoing Accounts (#hub-channel) & Motto Banner ---------- */
+html[data-ledger-theme="theme-34"] #home .hub-cockpit-seam {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-34"] #home .hub-cockpit-dock {
+  margin: calc(10 * var(--ru)) calc(4 * var(--ru)) 0;
+  padding: calc(12 * var(--ru)) calc(18 * var(--ru));
+  border: 1.5px solid #bdd0e8;
+  border-radius: calc(16 * var(--ru));
+  background: #ffffff;
+  box-shadow: 0 3px 10px rgba(27, 61, 112, 0.08);
+}
+
+html[data-ledger-theme="theme-34"] #home.service-home .hub-channel {
+  margin: 0 0 calc(0px - var(--budget-nav-clearance));
+  padding: calc(10 * var(--ru)) calc(18 * var(--ru)) calc(var(--budget-nav-clearance) + 1rem);
+  border: 1px solid #dce6f4;
+  border-radius: calc(20 * var(--ru)) calc(20 * var(--ru)) 0 0;
+  background: var(--jx-porcelain-card);
+  box-shadow: 0 2px 10px rgba(28, 56, 98, 0.06);
+}
+
+html[data-ledger-theme="theme-34"] #home.service-home .hub-sticky-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(10 * var(--ru));
+  margin: 0 0 calc(9 * var(--ru));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-34"] #home.service-home .hub-crown {
+  flex: none;
+  padding: 0;
+  margin: 0;
+}
+
+html[data-ledger-theme="theme-34"] #home.service-home .hub-crown-title {
+  color: #131720;
+  font-size: max(15px, calc(31 * var(--ru)));
+  font-weight: 860;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-34"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-34"] #home.service-home .hub-crown-actions {
+  display: none;
+}
+
+html[data-ledger-theme="theme-34"] #home.service-home .hub-seg-bar {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(7 * var(--ru));
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-34"] #home.service-home .hub-seg-btn {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: max(24px, calc(41 * var(--ru)));
+  height: max(24px, calc(41 * var(--ru)));
+  padding: 0 calc(10 * var(--ru));
+  border: 1px solid #b5c8e0;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f3f7fd, #e3ecf7);
+  box-shadow: inset 0 1px 0 #ffffff;
+  color: #1b2433;
+  font-size: max(10px, calc(20 * var(--ru)));
+  font-weight: 720;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-34"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-juxialou/tab-lacquer-active.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 4px rgba(112, 22, 12, 0.22));
+  color: #fff5dd;
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-34"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+html[data-ledger-theme="theme-34"] #home.service-home .hub-feed {
+  gap: calc(14 * var(--ru));
+}
+
+html[data-ledger-theme="theme-34"] #home.service-home .hub-feed::before {
+  content: "寻访全国名菜旅行基金 · 每一笔买菜开销尽在掌握";
+  display: flex;
+  align-items: center;
+  min-height: max(32px, calc(56 * var(--ru)));
+  padding: calc(8 * var(--ru)) calc(22 * var(--ru));
+  border-radius: calc(14 * var(--ru));
+  background: linear-gradient(180deg, #fdf3db 0%, #f8e8c2 100%);
+  border: 1.5px solid #dfc184;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  color: #181510;
+  font-size: max(11.5px, calc(23.5 * var(--ru)));
+  font-weight: 780;
+  letter-spacing: 0.01em;
+  pointer-events: none;
+}
+
+/* Porcelain & Warm Gold Feed Cards below the fold */
+html[data-ledger-theme="theme-34"] #home .hub-spotlight,
+html[data-ledger-theme="theme-34"] #home .hub-ed-sheet,
+html[data-ledger-theme="theme-34"] #home .hub-gauge-card,
+html[data-ledger-theme="theme-34"] #home .hub-stage-hero,
+html[data-ledger-theme="theme-34"] #home .hub-empty-stage {
+  border: 1.5px solid #c5d6ec;
+  border-radius: calc(16 * var(--ru));
+  background: linear-gradient(180deg, #ffffff 0%, #f5f9ff 100%);
+  box-shadow: 0 3px 10px rgba(27, 61, 112, 0.08);
+  color: #161c26;
+}
+
+/* ---------- 7. White Porcelain Dock with Cobalt Floral Top & Side Borders ---------- */
+html[data-ledger-theme="theme-34"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.26fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--jx-nav-h);
+  bottom: 0;
+  padding: 0 calc(24 * var(--ru));
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-juxialou/porcelain-dock.svg') center top / 100% 100% no-repeat;
+  box-shadow: 0 -3px 14px rgba(24, 52, 96, 0.12);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-34"] #primary-navigation.budget-nav::before,
+html[data-ledger-theme="theme-34"] #primary-navigation.budget-nav::after {
+  display: none !important;
+  content: none !important;
+}
+
+html[data-ledger-theme="theme-34"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-34"] #primary-navigation .nav-item {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #161b24;
+}
+
+html[data-ledger-theme="theme-34"] #primary-navigation .nav-item[aria-current="page"],
+html[data-ledger-theme="theme-34"] #primary-navigation .nav-item[aria-current] {
+  color: #a82014;
+}
+
+html[data-ledger-theme="theme-34"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-34"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-34"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(2 * var(--ru));
+  width: 100%;
+  height: 100%;
+  padding: calc(6 * var(--ru)) 0 calc(8 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-34"] #primary-navigation .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(29px, calc(66 * var(--ru)));
+  height: max(27px, calc(60 * var(--ru)));
+  stroke: none;
+  fill: none;
+  filter: drop-shadow(0 2px 3px rgba(24, 42, 72, 0.18));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-34"] #primary-navigation [data-tab="settings"] .nav-face > svg {
+  width: max(30px, calc(68 * var(--ru)));
+  height: max(28px, calc(62 * var(--ru)));
+}
+
+html[data-ledger-theme="theme-34"] #primary-navigation .nav-face > span {
+  position: static;
+  display: block;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: #161b24;
+  font-size: max(11px, calc(23 * var(--ru)));
+  font-weight: 780;
+  line-height: 1.15;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-34"] #primary-navigation [aria-current="page"] .nav-face > span,
+html[data-ledger-theme="theme-34"] #primary-navigation [aria-current] .nav-face > span {
+  display: block;
+  color: #a82014;
+  font-weight: 840;
+}
+
+html[data-ledger-theme="theme-34"] #primary-navigation #manual-add {
+  z-index: 2;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-34"] #primary-navigation #manual-add .nav-face {
+  justify-content: flex-end;
+  padding-bottom: calc(8 * var(--ru));
+  gap: calc(1 * var(--ru));
+}
+
+html[data-ledger-theme="theme-34"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(54px, calc(122 * var(--ru)));
+  height: max(46px, calc(102 * var(--ru)));
+  margin-top: calc(-48 * var(--ru));
+  transform: none;
+  filter: drop-shadow(0 4px 8px rgba(96, 56, 12, 0.28));
+}
+
+html[data-ledger-theme="theme-34"] #primary-navigation #manual-add .nav-face > span {
+  color: #161b24;
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-34"] #primary-navigation #manual-add:active .nav-face > svg {
+  transform: scale(0.95);
+}
+
+/* ---------- 8. Narrow 320px Viewport Adaptations ---------- */
+@media (max-width: 375px) {
+  html[data-ledger-theme="theme-34"] #home .hub-story-row .is-sky,
+  html[data-ledger-theme="theme-34"] #home .hub-story-row .is-sky + .hub-story-sep {
+    display: none;
+  }
+  html[data-ledger-theme="theme-34"] #home.service-home .hub-sticky-head {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 360px) {
+  html[data-ledger-theme="theme-34"] #home .hub-search-zone {
+    padding-inline: calc(18 * var(--ru));
+  }
+  html[data-ledger-theme="theme-34"] #home .hub-search-capsule {
+    padding-inline: calc(36 * var(--ru)) calc(16 * var(--ru));
+  }
+  html[data-ledger-theme="theme-34"] #home .hub-omni-cta {
+    padding-inline: calc(15 * var(--ru));
+  }
+  html[data-ledger-theme="theme-34"] #home .hub-rail-face {
+    padding-inline: calc(12 * var(--ru));
+  }
+  html[data-ledger-theme="theme-34"] #home .hub-body {
+    padding-inline: calc(18 * var(--ru));
+  }
+  html[data-ledger-theme="theme-34"] #home .hub-services {
+    padding-inline: calc(22 * var(--ru));
+    column-gap: calc(4 * var(--ru));
+  }
+  html[data-ledger-theme="theme-34"] #home .hub-services .hub-label {
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-34"] #home .hub-stage-btn {
+    padding-inline: calc(20 * var(--ru));
+  }
+  html[data-ledger-theme="theme-34"] #home .hub-clay-art {
+    width: calc(136 * var(--ru));
+    height: calc(98 * var(--ru));
+  }
+  html[data-ledger-theme="theme-34"] #home .hub-safe-plinth {
+    min-width: calc(156 * var(--ru));
+    padding-inline: calc(10 * var(--ru));
+  }
+  html[data-ledger-theme="theme-34"] #primary-navigation.budget-nav {
+    padding-inline: calc(14 * var(--ru));
+  }
+}

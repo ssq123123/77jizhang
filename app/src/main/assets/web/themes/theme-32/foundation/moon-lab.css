@@ -1,0 +1,63 @@
+/* Yellow equipment, silver instruments, navy housings. The controls underneath are theme two. */
+html[data-ledger-theme="theme-32"], html[data-ledger-theme="theme-32"] #first-use {
+  color-scheme:light; accent-color:#245482;
+  --lab-ink:#192735; --lab-blue:#244a72; --lab-gold:#fdc72d; --lab-steel:#c0cad5;
+  --lab-metal:linear-gradient(156deg,#fff 4%,#f1f5f9 40%,#e4eaf0 78%,#fafbfc);
+  --lab-paper:linear-gradient(128deg,#fff9f0,#fffdfb 68%,#ffefea);
+  --lab-desk:linear-gradient(156deg,#dbe4ef,#f8f9fb 35%,#edf1f6);
+  --t2-canvas-base:#eef2f6; --t2-home-canvas:#edf0f5; --t2-canvas-flat:#f4f6f9;
+  --t2-canvas-glow-cream:#f7edd9; --t2-canvas-glow-peach:#e1e9f3; --t2-canvas:var(--lab-desk);
+  --t2-surface:#fff; --t2-surface-soft:#fcfdfe; --t2-surface-peach:var(--lab-paper);
+  --t2-ink:var(--lab-ink); --t2-ink-2:#3d4a58; --t2-muted:#596675; --t2-faint:#73808e;
+  --t2-line:#dce2e9; --t2-line-strong:#c1ccd7; --t2-well:#edf1f6; --t2-well-soft:#f5f7fa; --t2-well-hover:#e3eaf1;
+  --t2-well-active:#d6e0e9; --t2-track:#dce4ec; --t2-grabber:#b9c5d0;
+  --t2-accent:#245784; --t2-accent-strong:#1d4972; --t2-accent-deep:#173a5b;
+  --t2-accent-soft:#e2edf8; --t2-accent-soft-2:#d1e4f4; --t2-accent-border:#a5bdd4;
+  --t2-cta:linear-gradient(145deg,#4675a1,#244b74 68%,#193e62); --t2-cta-press:linear-gradient(140deg,#234b74,#173858);
+  --t2-cta-shadow:inset 0 1px 1px #93b4d1,0 .18rem .42rem #29496439; --t2-cta-shadow-sm:var(--t2-cta-shadow);
+  --t2-focus-ring:0 0 0 .16rem #5283ab54;
+  --t2-butter-bg:#fff0ba; --t2-butter-ink:#734e0c; --t2-butter-fill:var(--lab-gold);
+  --t2-peach-bg:#ffe4db; --t2-peach-ink:#a93622; --t2-peach-tint:#fff4ee;
+  --t2-mint-bg:#dcf3e7; --t2-mint-ink:#186343; --t2-sky-ink:#265584; --t2-sky-bg:#e2edf8;
+  --t2-scrim:rgb(20 32 48 / 38%); --t2-danger-ink:#b6322c;
+  --t2-shadow-card:0 .22rem .65rem #32496013,inset 0 1px white;
+  --t2-shadow-soft:0 .14rem .33rem #30435917; --t2-shadow-pill:0 .12rem .32rem #30435921,inset 0 1px white;
+}
+#ledger .ledger-folder,#manual .manual-folder,html[data-ledger-theme="theme-32"] .ledger-window {
+  --folder-desk:#e6ebf1;--folder-paper:#fdfefe;--folder-stock:#dae4ef;--folder-backing-deep:#547595;--folder-backing-mid:#aac0d3;
+  --folder-tear-dash:#b1c4d5;--folder-accent:#2c5682;--folder-hero-wash:linear-gradient(#e9f0f7,#fff)}
+#ledger[data-direction="income"] .ledger-folder,#manual[data-direction="income"] .manual-folder {--folder-accent:var(--t2-mint-ink)}
+#ledger .ledger-paper,#manual .manual-card.manual-folder-paper {
+  background-color:#fcfdff;background-image:linear-gradient(90deg,#e1e8f030 1px,transparent 1px),linear-gradient(#e1e8f030 1px,transparent 1px);
+  background-size:.65rem .65rem}
+#ledger:not(.expense-detail) .ledger-masthead-wrap {background:transparent url('../assets/moon-chart.svg') right 65%/min(30%,7.5rem) auto no-repeat}
+#ledger .ledger-scroll,#manual,#settings.profile-page,#plans {background:var(--lab-desk)}
+#manual .manual-hero-ring {background:var(--lab-metal);border:1px solid #bbc6d1}
+#manual #manual-all .manual-all-orb {background:transparent url('../assets/objects/gear.webp') center/contain no-repeat;box-shadow:none}
+#manual #manual-all .manual-all-dots {visibility:hidden}
+#manual .manual-keypad-dock {background:linear-gradient(155deg,#d6e0e9,#edf2f6 52%,#c8d4df);border-block-start:1px solid #aab9c7}
+#manual .manual-kp-key {border:1px solid #acb9c5;border-radius:.72rem;color:var(--lab-ink);font-variant-numeric:tabular-nums;
+  background:var(--lab-metal);box-shadow:inset 0 .11rem .12rem white,inset 0 -.12rem .15rem #bfcad6,0 .12rem .06rem #8794a2}
+#manual .manual-kp-key:is(.is-op,.is-back),#manual[data-direction="income"] .manual-kp-key.is-op {
+  color:#3b3011;border-color:#d2aa49;background:linear-gradient(152deg,#fff1b6,#ffd45a 65%,#efb63d)}
+#manual button.manual-kp-submit,#manual button.manual-kp-submit[data-kp-mode="equals"] {color:white;border:1px solid #244666;border-radius:.85rem;background:var(--t2-cta);box-shadow:inset 0 .13rem .12rem #91b2cf,0 .14rem .08rem #253e59}
+#manual .manual-kp-key:active,#manual button.manual-kp-submit:active {box-shadow:inset 0 .15rem .22rem #152b4942;filter:brightness(.94)}
+#plans :is(#plan-wishes-title,#plan-payments-title)::before {content:"";display:inline-block;inline-size:1.65em;block-size:1.55em;margin-inline-end:.26em;vertical-align:-.35em;background:url('../assets/objects/wishes.webp') center/contain no-repeat}
+#plans #plan-payments-title::before {background-image:url('../assets/objects/calendar.webp')}
+#plans #plan-wishes {--wish-card-paper:#fcfdff}
+#plans #plan-wishes .plan-heading-actions {column-gap:.35rem}
+#settings .profile-account {background:var(--lab-paper);border-color:#d2d9df}
+#settings .lab32-tool {border:0;box-shadow:none;background:transparent}#settings .lab32-tool>img {width:100%;height:100%;object-fit:contain}
+#settings #profile-theme {grid-template-columns:var(--profile-icon-col) max-content minmax(0,1fr)}
+#settings #profile-theme-name {min-inline-size:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#account-profile .account-profile-membership {background:url('../assets/vip-damask.svg') right center/auto 100% no-repeat,linear-gradient(114deg,#385777,#1e3751);color:#fff8e6;box-shadow:var(--t2-shadow-soft)}
+#ledger .empty-state::before,html[data-ledger-theme="theme-32"] .empty-state::before {content:"";background:transparent url('../assets/objects/scope.webp') center/contain no-repeat;box-shadow:none}
+#bill-search .bs-state-card:not(.is-error) .bs-state-ico {background:transparent url('../assets/objects/scope.webp') center/contain no-repeat;box-shadow:none}
+#bill-search .bs-state-card:not(.is-error) .bs-state-ico svg {visibility:hidden}
+html[data-ledger-theme="theme-32"] :is(dialog[open],#sheet,.sheet-panel,#record-panel) {background-color:#fbfcfe}
+#sheet .month-grid-picker .alm-year-text::before {content:"";display:inline-block;width:1.35em;height:1.35em;vertical-align:-.27em;margin-inline-end:.24em;background:url('../assets/objects/calendar.webp') center/contain no-repeat}
+dialog::backdrop,.fluid-backdrop,.sheet-scrim,.modal-backdrop {-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+html[data-ledger-theme="theme-32"] .toast {background:#243b55;color:white;border:1px solid #6b829b;box-shadow:inset .21rem 0 #ffce41,0 .14rem .55rem #1729413d}
+.lab32-saved {display:inline-flex;align-items:center;gap:.42em}.lab32-saved img {width:1.6em;height:1.5em;object-fit:contain}
+#delete-undo {background:#243b55;color:white}#delete-undo button {color:#ffe08b}
+html[data-ledger-theme="theme-32"] :is(button,[role="button"]):focus-visible {outline:.14rem solid #225d95;outline-offset:2px}

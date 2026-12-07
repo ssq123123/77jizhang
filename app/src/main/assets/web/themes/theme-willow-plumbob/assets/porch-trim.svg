@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 54" fill="none">
+  <defs>
+    <linearGradient id="leaf" x2=".65" y2="1"><stop stop-color="#bbd591"/><stop offset="1" stop-color="#7aa980"/></linearGradient>
+    <g id="picket" fill="#fffcf0" stroke="#c1cbb3" stroke-width=".7"><path d="m0 14 4-5 4 5v24H0z"/><path d="M2 15v21" stroke="#fff"/></g>
+    <g id="sprig"><path d="M0 21Q12 19 21 0" stroke="#85a67c"/><path d="M8 17Q1 15 2 9Q8 10 8 17Zm3-3Q17 14 19 9Q13 8 11 14Zm4-6Q10 4 14 0Q17 3 15 8Zm3-4Q23 5 25 0Q20 0 18 4Z" fill="url(#leaf)"/></g>
+  </defs>
+  <path d="M0 52Q61 49 109 39Q137 33 168 43Q211 32 260 26v28H0" fill="#c5d9ac"/>
+  <g transform="translate(127 10)"><path d="M-4 20h86m-86 12h86" stroke="#dde3c9" stroke-width="4"/>
+    <use href="#picket"/><use href="#picket" x="14"/><use href="#picket" x="28"/><use href="#picket" x="42"/><use href="#picket" x="56"/><use href="#picket" x="70"/>
+  </g>
+  <use href="#sprig" transform="translate(214 14) scale(1.6)"/><use href="#sprig" transform="translate(233 0) scale(1.8)"/>
+  <use href="#sprig" transform="translate(98 30) scale(.88)"/>
+  <g fill="#b69bcb"><circle cx="230" cy="35" r="4"/><circle cx="224" cy="34" r="3"/><circle cx="242" cy="30" r="5"/><circle cx="236" cy="32" r="3"/></g>
+</svg>
+

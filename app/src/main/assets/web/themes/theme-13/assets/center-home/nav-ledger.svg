@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+  <linearGradient id="pearl" x2=".3" y2="1"><stop stop-color="#fff"/><stop offset=".58" stop-color="#f6fafc"/><stop offset="1" stop-color="#b9ccdc"/></linearGradient>
+  <linearGradient id="steel" x2=".2" y2="1"><stop stop-color="#dce8f2"/><stop offset=".52" stop-color="#9bb4c8"/><stop offset="1" stop-color="#71869b"/></linearGradient>
+  <linearGradient id="red" x2=".35" y2="1"><stop stop-color="#ff7977"/><stop offset=".46" stop-color="#ef4449"/><stop offset="1" stop-color="#af232b"/></linearGradient>
+  <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#6dc7ff"/><stop offset=".48" stop-color="#258cdb"/><stop offset="1" stop-color="#1262ae"/></linearGradient>
+</defs>
+<g stroke-linejoin="round">
+  <path d="M19 6h31q5 0 5 6v40q0 6-5.5 7H16q-7 0-7-7V13q0-7 10-7Z" fill="#1b568c" stroke="#36516c" stroke-width="2"/>
+  <path d="M17 46h33v8H16q-4.5 0-4.5-3.5T17 46Z" fill="url(#pearl)" stroke="#51718c" stroke-width="1.6"/>
+  <path d="M16 5h31q4.2 0 4.2 5v35q0 3.7-4.2 3.7H16q-3.6 0-6 2.7V12q0-7 6-7Z" fill="url(#blue)" stroke="#286499" stroke-width="1.8"/>
+  <path d="M15.2 7.2v38.4" stroke="#78c7ff" stroke-width="2.3"/><path d="M18 7.3h27" stroke="#b7e5ff" stroke-width="1.4"/>
+  <rect x="24" y="18" width="15" height="14" rx="3" fill="url(#pearl)" stroke="#c7edff" stroke-width="1"/>
+  <path d="M27 21.5h8v6h-8Z" fill="none" stroke="#2a8ecb" stroke-width="1.55"/><path d="M29 24h4" stroke="#2a8ecb" stroke-width="1.2"/>
+</g>
+</svg>

@@ -1,0 +1,188 @@
+/* Apple-green enamel, dark ink and readable semantic states. No timing, haptic or sound overrides. */
+html[data-ledger-theme="theme-duo-green-ledger"],html[data-ledger-theme="theme-duo-green-ledger"] #first-use {
+  --duo-leaf:#357612; --duo-face:#6fc731; --duo-edge:#bcd3a9; --duo-paper:#fff;
+  --duo-foot:0 3px 0 #c6d8b8; --duo-key:0 3px 0 #c3d2b8,inset 0 1px 0 #fff;
+  --duo-lime:linear-gradient(145deg,#95d947,#65bd27 60%,#4da925);
+  --duo-garden:radial-gradient(ellipse at 4% 0%,#ddf3ba 0,transparent 44%),linear-gradient(160deg,#edf8dd,#f6faee 68%,#f1f7e9);
+  --t2-ink:#1c281a; --t2-ink-2:#455541; --t2-muted:#62705b; --t2-faint:#87937e;
+  --t2-canvas-base:#f6faef; --t2-home-canvas:#f5f9f0; --t2-canvas-flat:#f5faed; --t2-canvas:var(--duo-garden);
+  --t2-canvas-wash:linear-gradient(150deg,#eff9dd,#fbfcf8); --t2-canvas-glow-peach:#e3f2c8; --t2-canvas-glow-cream:#f8fae9;
+  --t2-coastal-canvas:var(--duo-garden); --t2-coastal-card:linear-gradient(140deg,#e8f6d1,#fff); --t2-coastal-stage:#ecf7de;
+  --t2-coastal-pill-bg:#e6f5d7; --t2-coastal-pill-ink:#396325; --t2-coastal-sec-bg:#eef4e8; --t2-coastal-sec-ink:#41543b;
+  --t2-coastal-muted:#596b50; --t2-wallpaper-stage:var(--duo-garden);
+  --t2-surface:#fff; --t2-surface-soft:#fbfdf8; --t2-surface-peach:linear-gradient(140deg,#edf8d8,#fbfff2);
+  --t2-well:#f0f5eb; --t2-well-soft:#f7faf4; --t2-well-hover:#e4efd9; --t2-well-active:#d8eac8;
+  --t2-line:#e0e7da; --t2-line-strong:#c4d2bb; --t2-track:#e7eedf; --t2-grabber:#bdcdb3;
+  --t2-accent:#448318; --t2-accent-strong:#347113; --t2-accent-deep:#285b11;
+  --t2-accent-soft:#ebf7d9; --t2-accent-soft-2:#dfefc7; --t2-accent-border:#b5d68d;
+  --t2-cta:linear-gradient(135deg,#528f22,#397a14); --t2-cta-press:#376f19;
+  --t2-cta-shadow:0 4px 0 #316b12,inset 0 1px #a3d765; --t2-cta-shadow-sm:0 2px 0 #327315;
+  --t2-focus-ring:0 0 0 3px #c6e999; --t2-glass:#fffffff3;
+  --t2-peach-bg:#ffecd9; --t2-peach-tint:#fff9f0; --t2-peach-ink:#ad4219; --t2-peach-edge:#efbf9e;
+  --t2-mint-bg:#e1f4d2; --t2-mint-soft:#f0fae8; --t2-mint-ink:#28672d; --t2-mint-edge:#a6cd96;
+  --t2-sky-bg:#e3f2fb; --t2-sky-soft:#f3faff; --t2-sky-ink:#25658c; --t2-sky-edge:#aacfe4;
+  --t2-butter-bg:#fff0ba; --t2-butter-soft:#fffae4; --t2-butter-ink:#82551a; --t2-butter-edge:#e4cf8e;
+  --t2-danger:#bf421f; --t2-danger-press:#ab3316; --t2-danger-soft:#fff0e5; --t2-danger-ink:#a0341b;
+  --t2-scrim:rgba(27,43,21,.38); --t2-scrim-strong:rgba(23,37,18,.5);
+  --t2-shadow-card:0 2px 0 #d3dfca,0 .26rem .72rem #46602e12;
+  --t2-shadow-soft:0 2px 0 #dbe5d4; --t2-shadow-pill:0 2px 0 #d3e1c7,inset 0 1px #fff;
+  --t2-shadow-modal:0 -2px 0 #dbe6d3,0 .7rem 2rem #293f202b; --t2-shadow-inset:inset 0 1px 3px #3f542621;
+  --hm-brand-tint:#f3fae8; --page:var(--t2-canvas-base); --ink:var(--t2-ink); --muted:var(--t2-muted); --green:var(--duo-leaf);
+}
+[data-ledger-theme="theme-duo-green-ledger"] :is(button,a,[role="button"],input,select,textarea):focus-visible {outline:2px solid #326818;outline-offset:2px;}
+[data-ledger-theme="theme-duo-green-ledger"] :is(.plan-window,.ledger-window,.profile-window,.stats-window) {background:var(--duo-garden);}
+[data-duo-chapter] {--duo-seal:url('assets/objects/feather.webp');--duo-trim:#acd780;}
+[data-duo-chapter="ledger"] {--duo-seal:url('assets/books.webp');--duo-trim:#8cc990;}
+[data-duo-chapter="money"] {--duo-seal:url('assets/budget.webp');--duo-trim:#e8ce76;}
+[data-duo-chapter="plans"] {--duo-seal:url('assets/calendar.webp');}
+[data-duo-chapter="profile"] {--duo-seal:url('assets/bird-wave.webp');}
+[data-duo-chapter="care"] {--duo-seal:url('assets/objects/shield.webp');}
+#social-ledger {--duo-seal:url('assets/iou.webp');} #reimbursements {--duo-seal:url('assets/reimburse.webp');}
+#shared-aa {--duo-seal:url('assets/aa.webp');} #credit-cycles {--duo-seal:url('assets/credit.webp');}
+#cooling-pool {--duo-seal:url('assets/cooling.webp');} #gear-studio {--duo-seal:url('assets/gear.webp');}
+#installments {--duo-seal:url('assets/installment.webp');} #wish-savings {--duo-seal:url('assets/wishes.webp');}
+#payment-plans {--duo-seal:url('assets/subscriptions.webp');} #global-search {--duo-seal:url('assets/objects/search.webp');}
+.native-app .workspace [data-duo-chapter]:not(#manual):not(#theme-preview) {background-color:var(--t2-canvas-base);}
+.workspace [data-duo-chapter] :is(.sl-header,.aa-header,.ia-header,.cc-header,.gs-header,.rb-header,.pp-header,.ws-header,.bc-header,.cp-header,.hf-header,.t2-ms-header,.ml-header) {
+  background:#f7fbf1; border-block-end:1px solid var(--duo-edge); box-shadow:0 2px 0 #e2edda;
+}
+.workspace [data-duo-chapter] :is(.sl-header,.aa-header,.ia-header,.cc-header,.gs-header,.rb-header,.pp-header,.ws-header,.bc-header,.cp-header,.hf-header,.t2-ms-header,.ml-header) h1::before {
+  content:"";display:inline-block;width:1.3em;height:1.25em;vertical-align:-.25em;margin-inline-end:.26em;
+  background:var(--duo-seal) center/contain no-repeat;pointer-events:none;
+}
+/* The ledger stays a dense notebook: the raised edge belongs to the whole sheet, never every row. */
+.ledger-window #ledger .ledger-paper {background:#fff;border:1px solid #d0dfc6;box-shadow:var(--duo-foot);}
+.ledger-window #ledger .ledger-folder::before {background:#a9d276;}
+.ledger-window #ledger .ledger-folder::after {background:#dbedbd;}
+#ledger .ledger-masthead-wrap {background:linear-gradient(145deg,#f1f9dc,#fff 72%);border-color:var(--duo-edge);}
+#ledger .ledger-day + .ledger-day {border-color:#d1dfc8;}
+#ledger .ledger-day-title time {color:#34572d;}
+#ledger .ledger-day-rel.is-today {color:#306124;background:#e2f4d0;}
+#ledger .ledger-day .transactions .entry {border-color:#e5ede0;}
+#ledger .ledger-day-sum.is-income b,.transaction .amount.income {color:var(--t2-mint-ink);}
+#ledger .ledger-tabs button.active > span::after {background:var(--duo-leaf);}
+#ledger .empty-state::before {content:"";display:block;width:3.5rem;height:2.7rem;margin:0 auto .3rem;background:url('assets/books.webp') center/contain no-repeat;}
+#record-panel .record-panel-content {background:var(--duo-garden);}
+#record-panel .record-page-toolbar {background:#f7fbf0;border-color:var(--duo-edge);}
+#record-panel :is(.voucher-card,.record-extensions-hub) {background:#fff;border:1px solid #d0ddc6;box-shadow:var(--duo-foot);}
+#record-panel .record-topbar-save {background:var(--t2-cta);color:#fff;box-shadow:var(--t2-cta-shadow-sm);}
+#stats :is(.stats-card,.stats-overview-window),#trend .trend-week,#expense-category .expense-summary {border-color:var(--duo-edge);box-shadow:var(--duo-foot);}
+#stats .stats-overview-ink {background:linear-gradient(130deg,#305e2c,#48792d);color:white;}
+/* The account, date, category, expression and submit targets all remain the original controls. */
+#manual {background:var(--duo-garden);}
+#manual .manual-toolbar {background:#edf8de;border-block-end:1px solid #cddfc0;}
+#manual .manual-folder {--folder-stock:#d5ecab;--folder-backing-deep:#a9ce7a;--folder-backing-mid:#e4f1c9;--folder-accent:#457c22;--folder-accent-strong:#325d1a;--folder-tear-dash:#cadaae;}
+#manual[data-direction="income"] .manual-folder {--folder-stock:#c9eacd;--folder-backing-deep:#93be94;--folder-backing-mid:#e0f3df;--folder-accent:#2c7341;--folder-accent-strong:#215c34;}
+#manual .manual-card.manual-folder-paper {background:#fff;border:1px solid var(--duo-edge);box-shadow:var(--duo-foot);}
+#manual .manual-stage {background:linear-gradient(142deg,#f0f9db,#fff 65%);}
+#manual .manual-hero-ring {background:#f0f9de;box-shadow:0 3px 0 #bcd49a,inset 0 0 0 1px #d2e4b9;}
+#manual .manual-hero-edit-badge {background:#5f9833;border-color:#fff;}
+#manual .manual-all-orb {background:#e6f4d6;box-shadow:0 2px 0 #b7cc9e;}
+#manual .manual-shelf .manual-option[aria-pressed="true"] .manual-object,
+#manual[data-direction="income"] .manual-shelf .manual-option[aria-pressed="true"] .manual-object {
+  outline:.13rem solid #468424;outline-offset:.08rem;box-shadow:0 .18rem 0 #bdd696;background:#f2fbe4;
+}
+#manual .manual-shelf .manual-option[aria-pressed="true"] .manual-caption {color:#345f1b;font-weight:760;}
+#manual .manual-keypad-dock {background:#eaf2df;border-block-start:1px solid #bdcfb0;box-shadow:0 -.18rem .6rem #314c2117;}
+#manual .manual-kp-ribbon {background:#f6faee;}
+#manual .manual-kp-key,#sheet .wish-keypad button {background:#fff;border:1px solid #cedac4;box-shadow:var(--duo-key);color:#263021;}
+#manual .manual-kp-key.is-op,#manual[data-direction="income"] .manual-kp-key.is-op {background:#e2f3ce;color:#345e1e;border-color:#bad19c;box-shadow:0 3px 0 #a7c789;}
+#manual .manual-kp-key.is-back {background:#fff1d1;color:#795219;box-shadow:0 3px 0 #dbc58e;}
+#manual button.manual-kp-submit,#manual button.manual-kp-submit[data-kp-mode="equals"] {
+  background:var(--duo-lime);color:#1e400c;border:1px solid #79ab42;box-shadow:0 4px 0 #46851e,inset 0 1px #cdf58c;font-weight:790;
+}
+#manual button.manual-kp-submit[data-kp-mode="equals"] {background:#ffda76;border-color:#d9b450;box-shadow:0 4px 0 #c4973b;color:#573e10;}
+#manual .manual-kp-grid button:active:not(:disabled),#sheet .wish-keypad button:active:not(:disabled) {
+  box-shadow:inset 0 2px 1px #3c5a2528;transform:translateY(2px);
+}
+#manual .manual-kp-chip.is-active,#manual[data-direction="income"] .manual-kp-chip.is-active {background:#e0f4ce;color:#315e1e;border-color:#aacb8e;}
+#manual .manual-kp-again {color:#3f652c;}
+#manual :is(.manual-shelf,.manual-memo-block,.manual-meta-bar) {border-color:#dbe7d2;}
+/* Forms and sheets: green indicates selection; orange-red remains destructive or failed. */
+#sheet .selection-option,#sheet .catmgr-item,#sheet .t2-picker-field {border-color:#d4e1cb;}
+#sheet .selection-choice[aria-pressed="true"],#sheet .manual-option.active .manual-object,
+#sheet .catmgr-dir-switch [aria-pressed="true"],#sheet .t2-picker-option[aria-checked="true"] {
+  border-color:#87b75e;background:#ecf8da;box-shadow:0 2px 0 #b3ce94;
+}
+#sheet .month-grid-picker {--mp-paper:#fff;--mp-accent:#437d1f;--mp-line:#d5e1cd;}
+#sheet .month-grid-cell {border-color:#d3dfc9;}
+#sheet .month-grid-cell.is-selected,#sheet .month-grid-cell[aria-pressed="true"] {background:#e7f7d7;border:2px solid #609737;box-shadow:0 2px 0 #a2c77f;color:#284a16;}
+#sheet .month-grid-cell.is-current-open {border-color:#88b779;}
+#sheet .month-grid-cell.is-selected .mc-top b,#sheet .month-grid-cell.is-selected .mc-mid {color:#294d19;}
+#sheet .month-grid-cell.is-selected .mc-cnt,#sheet .month-grid-cell.is-selected .mc-cur-tag {color:#315d1c;}
+#sheet .month-grid-cell.is-selected .mc-bar-track {background:#c4dbad;}
+#sheet .month-grid-cell.is-selected .mc-bar-fill {background:#578c30;}
+#sheet .month-grid-cell.is-future:not(.is-selected) {color:#6b7463;}
+#sheet .sheet-actions .primary:not(.danger),#permissions .primary,.workspace .plan-form .primary {background:var(--t2-cta);box-shadow:var(--t2-cta-shadow-sm);color:#fff;}
+#sheet .sheet-actions.action-confirm-actions > .danger {background:#ba4225;color:#fff;box-shadow:0 3px 0 #8d321c;}
+#sheet .sheet-actions.action-confirm-actions > button:not(.primary):not(.danger) {border:1px solid #d2deca;box-shadow:0 2px 0 #c2d1b8;}
+#sheet .sheet-actions button:active:not(:disabled) {box-shadow:inset 0 2px 1px #283f2222;}
+#sheet [role="alert"]:not(:empty),.workspace [data-duo-chapter] [role="alert"]:not(:empty),#home .hub-error {color:#98391b;}
+.toast .duo-posted-mark {display:inline-block;width:1.5rem;height:1.5rem;margin-inline-end:.45rem;object-fit:contain;vertical-align:middle;}
+.toast:has(.duo-posted-mark) {background:#f0fadd;color:#284e1c;border:1px solid #a8cb8b;box-shadow:0 3px 0 #9bbd7e;}
+/* Plans and other real summaries use a molded lower edge. Keep heatmaps, chart ink and status dots semantic. */
+#plans :is(.plan-goal,#plan-payments),#goal-detail .wish-postcard,#goal-editor .wish-postcard,
+#payment-editor .plan-detail-card,#account-add .account-add-card,#assets .assets-metrics-strip,
+#asset-checkup .asset-checkup-deck-stage,#assets .assets-stage-upper,
+#installments .ia-deck-sheet,#social-ledger .sl-summary-panel,#gear-studio .gs-deck-sheet,
+#cooling-pool .cp-cockpit-stage,#shared-aa .aa-ticket-stage,#reimbursements .rb-empty-stage,
+#credit-cycles .cc-live-card-stage,#cashflow-calendar .cc-stage-hero,#payment-plans .pp-cockpit-stage,
+#wish-savings .ws-stage,#budget-center .bc-hero-card,#milestones .t2-ms-shelf-card {
+  border:1px solid var(--duo-edge);box-shadow:var(--duo-foot);
+}
+#plans :is(.plan-wish,.plan-payment),#goal-detail .wish-postcard,#goal-editor .wish-postcard {background-color:#fff;}
+#plans .plan-pill,.pp-preset-chip {border-color:#cddfbb;box-shadow:0 2px 0 #cbdbbd;}
+#plans #plan-wishes-title::before,#plans #plan-payments-title::before {
+  content:"";display:inline-block;width:1.4em;height:1.33em;vertical-align:-.27em;margin-inline-end:.25em;background:url('assets/wishes.webp') center/contain no-repeat;
+}
+#plans #plan-payments-title::before {background-image:url('assets/subscriptions.webp');}
+.workspace :is(.sl-editor-form,.ia-editor-form,.cc-editor-form,.gs-editor-form,.cp-sheet-form,.pp-confirm-form,.plan-form) :is(input:not([type="hidden"]):not([type="checkbox"]),textarea,select) {
+  border-color:#bdcdb1;color:var(--t2-ink);
+}
+.workspace :is(.sl-empty-stage,.ia-empty-stage,.gs-empty-stage,.cp-inline-empty,.pp-empty-stage,.ws-empty,.rb-empty-stage,.cc-filter-empty,.aa-tab-empty) {
+  border-color:#d2e1c6;background-color:#f8fcf1;
+}
+[data-duo-chapter] :is(.ws-error-box,.mr2-error-card,.lb-error-card,.ml-error-card,.hub-error) {
+  border-color:#e3bd9d;background-color:#fff8ed;color:var(--t2-danger-ink);
+}
+#settings .profile-account {border:1px solid #bbd998;background:linear-gradient(125deg,#edfad4,#fff 65%);box-shadow:var(--duo-foot);}
+#settings .profile-section {border:1px solid #d3e1c8;background:#fff;box-shadow:var(--duo-foot);}
+#settings .profile-icon.duo-tool {background:#f3f8ec;border:1px solid #deead2;box-shadow:0 2px 0 #d4e2c8;}
+#settings .duo-tool img {display:block;width:81%;height:81%;object-fit:contain;}
+#settings .profile-membership {border-color:#e9cf83;background:linear-gradient(110deg,#fff8db,#fff0be);}
+#global-search .gs-bento-tile,#smart-entry .se-cap-tile,#bill-search .bs-feat-tile,#help-feedback .hf-diag-switch-card,
+#data-privacy .dp-hero-card,#privacy-lock .privacy-hero-card,#import .import-hero-stage,
+#backup-center .import-hero-stage,#memory-gallery .ml-ticket-card,#invite-hub .ih-ticket,#themes .t2-hero-layout {
+  border-color:var(--duo-edge);box-shadow:var(--duo-foot);
+}
+
+
+.ledger-window #ledger {--folder-stock:#d9ebbc;--folder-backing-deep:#a9cd7b;--folder-backing-mid:#dfedc5;--folder-muted:#58684b;--folder-accent:#356b1e;}
+.ledger-window #ledger[data-direction="income"] {--folder-stock:#c9eac6;--folder-accent:#27683b;}
+#home .hub-unconf-art {content:url("assets/duo-bank.webp");}
+/* Keep the menu label readable even when the current design has a long catalog title. */
+#settings #profile-theme {grid-template-columns:var(--profile-icon-col) max-content minmax(0,1fr);}
+#settings #profile-theme .profile-tool-tail {min-width:0;justify-content:flex-end;}
+#settings #profile-theme-name {min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+#primary-navigation [data-tab="settings"][aria-current="page"] .nav-face::before {content:none;}
+#plans [onclick*="'rent'"],[data-pp-preset="rent"] {--duo-preset:url('assets/category-icons/rent.png');}
+#plans [onclick*="'utilities'"],[data-pp-preset="utilities"] {--duo-preset:url('assets/category-icons/water-bill.png');}
+#plans [onclick*="'phone'"],[data-pp-preset="phone"] {--duo-preset:url('assets/category-icons/phone.png');}
+#plans [onclick*="'internet'"],[data-pp-preset="internet"] {--duo-preset:url('assets/category-icons/internet.png');}
+#plans [onclick*="'subscription'"],[data-pp-preset="subscription"] {--duo-preset:url('assets/subscriptions.webp');}
+[data-pp-preset="salary"] {--duo-preset:url('assets/category-icons/salary.png');}
+[data-pp-preset="mortgage"] {--duo-preset:url('assets/category-icons/loan.png');}
+[data-pp-preset="investment"] {--duo-preset:url('assets/category-icons/investing.png');}
+[data-pp-preset="property"] {--duo-preset:url('assets/category-icons/property.png');}
+[data-pp-preset="membership"] {--duo-preset:url('assets/category-icons/membership.png');}
+#plans .plan-presets .plan-pill > span[aria-hidden="true"],
+.pp-preset-chip:is([data-pp-preset="rent"],[data-pp-preset="utilities"],[data-pp-preset="phone"],[data-pp-preset="internet"],[data-pp-preset="subscription"],[data-pp-preset="salary"],[data-pp-preset="mortgage"],[data-pp-preset="investment"],[data-pp-preset="property"],[data-pp-preset="membership"]) > span[aria-hidden="true"] {display:inline-block;width:1.08rem;height:1.08rem;vertical-align:middle;font-size:0;background:var(--duo-preset) center/contain no-repeat;}
+/* This selectable field dialog is a different surface from the shared bottom sheet. */
+#theme-two-picker[open] {border:1px solid var(--duo-edge);background:#fff;box-shadow:var(--t2-shadow-modal);}
+#theme-two-picker .t2-picker-head {background:linear-gradient(110deg,#e7f6d5,#f8fcf0);border-bottom:1px solid #d4e3c6;}
+#theme-two-picker .t2-choice-row {border-color:#d5e1cc;}
+#theme-two-picker .t2-choice-row.is-selected {border-color:#8fb86a;background:#edf8df;box-shadow:0 2px 0 #b6cf9c;}
+#theme-two-picker .t2-choice-row.is-selected .t2-choice-check {background:#477f26;border-color:#477f26;color:#fff;}
+#theme-two-picker .t2-grid-cell.is-selected,#theme-two-picker .t2-cal-day.is-selected,
+#theme-two-picker .t2-ym-cell.is-selected,#sheet .t2-cal-day.is-selected {background:#467d22;color:#fff;box-shadow:0 2px 0 #345f18;}
+#theme-two-picker .t2-wheel-item.is-selected,#sheet .t2-wheel-item.is-selected {color:var(--duo-leaf);}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 152" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wb-rem-main" x1="0" y1="0" x2=".75" y2="1">
+      <stop offset="0" stop-color="#e5edf7"/>
+      <stop offset=".48" stop-color="#d8e2ef"/>
+      <stop offset="1" stop-color="#c6d3e4"/>
+    </linearGradient>
+    <linearGradient id="wb-rem-bevel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".9"/>
+      <stop offset=".7" stop-color="#dfe8f3" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#9aa8bc" stop-opacity=".55"/>
+    </linearGradient>
+  </defs>
+  <path d="M16 2.2 H152 L165.8 16 V136 L152 149.8 H16 L2.2 136 V16 Z" fill="url(#wb-rem-main)" stroke="#1b222d" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M17 4.6 H151 L163.4 17 V135 L151 147.4 H17 L4.6 135 V17 Z" fill="none" stroke="url(#wb-rem-bevel)" stroke-width="2"/>
+  <!-- Federation-red recessed side armor notches -->
+  <path d="M2.6 41 L11.5 48 V104 L2.6 111 Z" fill="#cf332b" stroke="#1b222d" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M165.4 41 L156.5 48 V104 L165.4 111 Z" fill="#cf332b" stroke="#1b222d" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M27 12 H141 L155 26 V126 L141 140 H112 L106 145 H62 L56 140 H27 L13 126 V26 Z" fill="none" stroke="#9eabbd" stroke-width="1.35" stroke-linejoin="round"/>
+  <path d="M28 13.5 H140 L153.5 27 V125" fill="none" stroke="#f7faff" stroke-width="1" opacity=".8"/>
+  <g fill="#6d7888" stroke="#232b37" stroke-width="1.4">
+    <circle cx="15.5" cy="15.5" r="3.8"/>
+    <circle cx="152.5" cy="15.5" r="3.8"/>
+    <circle cx="15.5" cy="136.5" r="3.8"/>
+    <circle cx="152.5" cy="136.5" r="3.8"/>
+  </g>
+  <g fill="#eef3f9">
+    <circle cx="14.5" cy="14.5" r="1.1"/>
+    <circle cx="151.5" cy="14.5" r="1.1"/>
+    <circle cx="14.5" cy="135.5" r="1.1"/>
+    <circle cx="151.5" cy="135.5" r="1.1"/>
+  </g>
+</svg>

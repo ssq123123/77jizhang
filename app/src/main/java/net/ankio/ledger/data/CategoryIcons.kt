@@ -9,6 +9,7 @@ import android.net.Uri
 import android.util.Base64
 import android.util.Log
 import net.ankio.ledger.core.Direction
+import org.json.JSONArray
 import org.json.JSONObject
 import java.io.ByteArrayOutputStream
 import java.io.File
@@ -20,9 +21,44 @@ import kotlin.math.roundToInt
 internal class CategoryIcons(private val context: Context) {
     companion object {
         const val ASSETS = "web/themes/theme-2/assets/category-icons"
+        const val ASSETS_THEME_THREE = "web/themes/theme-3/assets/category-icons"
         const val MAX_PHOTO_TEXT = 220_000
         const val PHOTO_PREFIX = "photo:"
         private const val SIZE = 192
+        private val namedCategoryThemes = setOf(
+            "theme-willow-plumbob",
+            "theme-grizzco-golden-egg",
+            "theme-pellet-maze",
+            "theme-coffee-jelly-flyer",
+            "theme-daruma-coin-cart",
+            "theme-grapevine-gold-seed",
+            "theme-pinegrove-honey-wages",
+            "theme-redwood-coop-tote",
+            "theme-marmalade-suitcase",
+            "theme-bagend-arkenstone",
+            "theme-picnic-lens", "theme-neiku-abacus", "theme-forest-guild",
+            "theme-clover-postcards", "theme-palico-canteen", "theme-elixir-vault",
+            "theme-bridge-wallet-care", "theme-storybook-doors", "theme-jade-bun-shop",
+            "theme-sunday-lasagna",
+            "theme-konoha-frog-purse",
+            "theme-elf-travel-grimoire",
+            "theme-wisteria-charcoal-ledger",
+            "theme-duo-green-ledger",
+            "theme-corner-cutlet-bank",
+            "theme-acrylic-heart-vault",
+            "theme-whitebase-haro",
+            "theme-changan-crystal-vault",
+            "theme-arles-sunflowers",
+            "theme-zitan-curio-vault",
+            "theme-goosecity-counter", "theme-yuuka-calculator", "theme-wheat-merchant",
+            "theme-alchemy-watch", "theme-bubble-kart", "theme-peter-avenue-bank",
+            "theme-gummy-airship", "theme-woodland-honey-larder", "theme-rabbit-tea-china",
+            "theme-brownstone-cookie-jar",
+            "theme-lunar-prism-ledger", "theme-attic-tandem-savings", "theme-xihong-chequebook",
+            "theme-nadoutong-travel", "theme-wumen-treasure-basin", "theme-tutu-pocket-jar",
+            "theme-dune-silver-freight", "theme-finishline-crown", "theme-northsea-birch-harbor",
+            "theme-unicorn-chart-log",
+        )
         private val digestPattern = Regex("[a-f0-9]{64}")
         private val bookPattern = Regex("ledger(?:-cloud-[a-f0-9-]{36})?\\.db")
         private val expense = mapOf(
@@ -45,6 +81,7 @@ internal class CategoryIcons(private val context: Context) {
     }
 
     private fun prefs(book: String) = context.getSharedPreferences("category-icons-${checkedBook(book)}", Context.MODE_PRIVATE)
+    private fun orderPrefs(book: String) = context.getSharedPreferences("category-order-${checkedBook(book)}", Context.MODE_PRIVATE)
     private fun billPrefs(book: String) = context.getSharedPreferences("bill-icons-${checkedBook(book)}", Context.MODE_PRIVATE)
     private fun checkedBook(book: String) = book.also { require(bookPattern.matches(it)) { "账本标识无效" } }
     private fun key(category: CustomCategory) = "${category.direction.name.lowercase()}:${category.name}"
@@ -56,7 +93,25 @@ internal class CategoryIcons(private val context: Context) {
     fun state(book: String): JSONObject {
         val choices = JSONObject()
         prefs(book).all.forEach { (key, value) -> choices.put(key, value as String) }
-        return JSONObject().put("book", book).put("choices", choices)
+        val order = JSONObject()
+        val orderStore = orderPrefs(book)
+        Direction.entries.forEach { dir ->
+            val dirKey = dir.name.lowercase()
+            val raw = orderStore.getString(dirKey, null)
+            if (!raw.isNullOrBlank()) {
+                runCatching { JSONArray(raw) }.getOrNull()?.let { order.put(dirKey, it) }
+            }
+        }
+        return JSONObject().put("book", book).put("choices", choices).put("order", order)
+    }
+
+    @Synchronized
+    fun saveOrder(book: String, direction: Direction, orderedNames: List<String>) {
+        val clean = orderedNames.map { it.trim() }.filter { it.isNotEmpty() }.distinct()
+        val arr = JSONArray(clean).toString()
+        check(orderPrefs(book).edit().putString(direction.name.lowercase(), arr).commit()) {
+            "分类排序保存失败"
+        }
     }
 
     fun isBundledIcon(id: String) = id in library
@@ -81,8 +136,67 @@ internal class CategoryIcons(private val context: Context) {
             val file = photoFile(book, reference.removePrefix(PHOTO_PREFIX))
             return file.takeIf(File::isFile)?.inputStream()?.use { Drawable.createFromStream(it, file.name) }
         }
-        val path = "$ASSETS/$reference.png"
-        return context.assets.open(path).use { Drawable.createFromStream(it, path) }
+        val themeId = net.ankio.ledger.ui.theme.AppAppearance.current(context).id
+        if (themeId in namedCategoryThemes) {
+            val path = "web/themes/$themeId/assets/category-icons/$reference.png"
+            return net.ankio.ledger.ui.theme.ThemePackManager.openThemeStream(context, path).use { Drawable.createFromStream(it, path) }
+        }
+        if (themeId == "theme-27") {
+            val path = "${net.ankio.ledger.ui.theme.twentyseventh.PeanutVaultArt.CATEGORY_DIR}/$reference.webp"
+            return net.ankio.ledger.ui.theme.ThemePackManager.openThemeStream(context, path).use { Drawable.createFromStream(it, path) }
+        }
+        if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-28") {
+            val path = "${net.ankio.ledger.ui.theme.twentyeighth.PawpsicleStandArt.CATEGORY_DIR}/$reference.webp"
+            return net.ankio.ledger.ui.theme.ThemePackManager.openThemeStream(context, path).use { Drawable.createFromStream(it, path) }
+        }
+        if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-42") {
+            val path = "${net.ankio.ledger.ui.theme.fortysecond.NyankoArt.CATEGORY_DIR}/$reference.png"
+            return net.ankio.ledger.ui.theme.ThemePackManager.openThemeStream(context, path).use { Drawable.createFromStream(it, path) }
+        }
+        val cheeseVault = net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-26"
+        if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-33") {
+            val path = "${net.ankio.ledger.ui.theme.thirtythird.VillageTillArt.CATEGORY_DIR}/$reference.png"
+            return net.ankio.ledger.ui.theme.ThemePackManager.openThemeStream(context, path).use { Drawable.createFromStream(it, path) }
+        }
+        if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-36") {
+            val path = "${net.ankio.ledger.ui.theme.thirtysixth.StarryArt.CATEGORY_DIR}/$reference.png"
+            return net.ankio.ledger.ui.theme.ThemePackManager.openThemeStream(context, path).use { Drawable.createFromStream(it, path) }
+        }
+        if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-35") {
+            val path = "${net.ankio.ledger.ui.theme.thirtyfifth.CourtArt.CATEGORY_DIR}/$reference.png"
+            return net.ankio.ledger.ui.theme.ThemePackManager.openThemeStream(context, path).use { Drawable.createFromStream(it, path) }
+        }
+        if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-38") {
+            val path = "${net.ankio.ledger.ui.theme.grassland.GrasslandArt.CATEGORY_DIR}/$reference.png"
+            return net.ankio.ledger.ui.theme.ThemePackManager.openThemeStream(context, path).use { Drawable.createFromStream(it, path) }
+        }
+        if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-32") {
+            val path = "${net.ankio.ledger.ui.theme.thirtysecond.MoonLabArt.CATEGORY_DIR}/$reference.png"
+            return net.ankio.ledger.ui.theme.ThemePackManager.openThemeStream(context, path).use { Drawable.createFromStream(it, path) }
+        }
+        if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-31") {
+            val path = "${net.ankio.ledger.ui.theme.thirtyfirst.BanchoArt.CATEGORY_DIR}/$reference.png"
+            return net.ankio.ledger.ui.theme.ThemePackManager.openThemeStream(context, path).use { Drawable.createFromStream(it, path) }
+        }
+        if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-39") {
+            val path = "${net.ankio.ledger.ui.theme.thirtyninth.MoominInk.CATEGORY_DIR}/$reference.png"
+            return net.ankio.ledger.ui.theme.ThemePackManager.openThemeStream(context, path).use { Drawable.createFromStream(it, path) }
+        }
+        if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-30") {
+            val path = "${net.ankio.ledger.ui.theme.thirtieth.KirbyMochiArt.CATEGORY_DIR}/$reference.webp"
+            return net.ankio.ledger.ui.theme.ThemePackManager.openThemeStream(context, path).use { Drawable.createFromStream(it, path) }
+        }
+        if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-25") {
+            val path = "${net.ankio.ledger.ui.theme.twentyfifth.ToyStoryArt.CATEGORY_DIR}/$reference.webp"
+            return net.ankio.ledger.ui.theme.ThemePackManager.openThemeStream(context, path).use { Drawable.createFromStream(it, path) }
+        }
+        if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-46") {
+            val path = "${net.ankio.ledger.ui.theme.fortysixth.KairoArt.CATEGORY_DIR}/$reference.png"
+            return net.ankio.ledger.ui.theme.ThemePackManager.openThemeStream(context, path).use { Drawable.createFromStream(it, path) }
+        }
+        val assetsDir = if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-54") net.ankio.ledger.ui.theme.fiftyfourth.ButterbearArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-57") net.ankio.ledger.ui.theme.fiftyseventh.SeineMenuArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-45") net.ankio.ledger.ui.theme.fortyfifth.BrickVaultArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-44") net.ankio.ledger.ui.theme.fortyfourth.CarrotArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-49") net.ankio.ledger.ui.theme.fortyninth.CampD20Art.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-52") net.ankio.ledger.ui.theme.fiftysecond.ShohokuArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-41") net.ankio.ledger.ui.theme.fortyfirst.TangerineArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-48") net.ankio.ledger.ui.theme.fortyeighth.ArendelleArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-34") net.ankio.ledger.ui.theme.thirtyfourth.JuxialouArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-37") net.ankio.ledger.ui.theme.thirtyseventh.EggyIslandArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-47") net.ankio.ledger.ui.theme.fortyseventh.ChuntianArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-43") net.ankio.ledger.ui.theme.fortythird.YorozuyaArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-40") net.ankio.ledger.ui.theme.fortieth.MendlArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-58") net.ankio.ledger.ui.theme.fiftyeighth.DunhuangArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-56") net.ankio.ledger.ui.theme.fiftysixth.WonkaArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-50") net.ankio.ledger.ui.theme.fiftieth.PixiuArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-53") net.ankio.ledger.ui.theme.fiftythird.SubwayBoardArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-51") net.ankio.ledger.ui.theme.fiftyfirst.UncleVaultArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-55") net.ankio.ledger.ui.theme.fiftyfifth.OnsenArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-29") net.ankio.ledger.ui.theme.twentyninth.SakuraJournalArt.CATEGORY_DIR else if (cheeseVault) net.ankio.ledger.ui.theme.twentysixth.CheeseVaultArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-22") net.ankio.ledger.ui.theme.twentysecond.MisaeArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-24") net.ankio.ledger.ui.theme.twentyfourth.MoleManorArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-23") net.ankio.ledger.ui.theme.twentythird.B612Art.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-19") net.ankio.ledger.ui.theme.nineteenth.EmeraldExchangeArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-21") net.ankio.ledger.ui.theme.twentyfirst.TopazArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-18") net.ankio.ledger.ui.theme.eighteenth.HyruleArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-16") net.ankio.ledger.ui.theme.sixteenth.PalaceArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-20") net.ankio.ledger.ui.theme.twentieth.WorldBankArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-17") net.ankio.ledger.ui.theme.seventeenth.BellsIslandArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-15") net.ankio.ledger.ui.theme.fifteenth.TongfuArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-14") net.ankio.ledger.ui.theme.fourteenth.MarigoldArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-11") net.ankio.ledger.ui.theme.eleventh.WeedingArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-12") net.ankio.ledger.ui.theme.twelfth.CloudPatisserieArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-13") net.ankio.ledger.ui.theme.thirteenth.PokemonCenterArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-10") net.ankio.ledger.ui.theme.tenth.MahjongArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-9") net.ankio.ledger.ui.theme.ninth.BeikaOfficeArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-7") net.ankio.ledger.ui.theme.seventh.JourneyWestArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-8") net.ankio.ledger.ui.theme.eighth.RiftShopArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-6") net.ankio.ledger.ui.theme.sixth.QqFarmArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-5") net.ankio.ledger.ui.theme.fifth.PocketFarmArt.CATEGORY_DIR else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-4") "web/themes/theme-4/assets/category-icons" else if (net.ankio.ledger.ui.theme.AppAppearance.current(context).id == "theme-3") ASSETS_THEME_THREE else ASSETS
+        val path = if (cheeseVault) "$assetsDir/$reference.webp" else "$assetsDir/$reference.png"
+        return net.ankio.ledger.ui.theme.ThemePackManager.openThemeStream(context, path).use { Drawable.createFromStream(it, path) }
     }
 
     fun preview(uri: Uri): String {

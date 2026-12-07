@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 81" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="metal" x1="0" x2=".12" y2="1"><stop stop-color="white"/><stop offset=".4" stop-color="#f6f8fc"/><stop offset="1" stop-color="#e0e9f2"/></linearGradient>
+    <linearGradient id="enamel" x2=".035" y2="1"><stop stop-color="#ff6363"/><stop offset=".38" stop-color="#da343d"/><stop offset="1" stop-color="#a92532"/></linearGradient>
+    <path id="rim" d="M1 84V46C1 21 22 4 43 4H176C193 4 199 10 203 24C207 41 221 52 240 52C259 52 273 41 277 24C281 10 287 4 304 4H437C458 4 479 22 479 46V84Z"/>
+    <linearGradient id="divide" x2="0" y2="1"><stop stop-color="#b7c3d1" stop-opacity="0"/><stop offset=".48" stop-color="#bfcdd8"/><stop offset="1" stop-color="#cfd9e3" stop-opacity="0"/></linearGradient>
+  </defs>
+  <use href="#rim" fill="url(#metal)" stroke="#701e2b" stroke-width="6.5"/><use href="#rim" fill="url(#metal)" stroke="url(#enamel)" stroke-width="4.7"/>
+  <path d="M4 48C4 24 24 8 43 8h133c15 0 20 6 24 19 5 18 22 30 40 30s35-12 40-30c4-13 9-19 24-19h133c20 0 39 17 39 40" fill="none" stroke="#b1bfcd" stroke-width="1.3"/>
+  <path d="M103 16v56m274-56v56" stroke="url(#divide)"/>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <!-- Ornate 9-slice Carved Gilded Oil-Painting Gallery Frame (slice = 36 on all 4 sides) -->
+  <defs>
+    <linearGradient id="gTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8b6220"/>
+      <stop offset="16%" stop-color="#e5be64"/>
+      <stop offset="34%" stop-color="#b7862e"/>
+      <stop offset="52%" stop-color="#f5d985"/>
+      <stop offset="72%" stop-color="#9c6e21"/>
+      <stop offset="88%" stop-color="#dfc06b"/>
+      <stop offset="100%" stop-color="#6e4b14"/>
+    </linearGradient>
+    <linearGradient id="gBot" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#5e3e0f"/>
+      <stop offset="18%" stop-color="#cba048"/>
+      <stop offset="38%" stop-color="#9c6e22"/>
+      <stop offset="56%" stop-color="#e8c56d"/>
+      <stop offset="76%" stop-color="#865b19"/>
+      <stop offset="90%" stop-color="#f2d680"/>
+      <stop offset="100%" stop-color="#7c5618"/>
+    </linearGradient>
+    <linearGradient id="gLeft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#845c1c"/>
+      <stop offset="18%" stop-color="#e3bc62"/>
+      <stop offset="36%" stop-color="#b2822b"/>
+      <stop offset="54%" stop-color="#f3d680"/>
+      <stop offset="74%" stop-color="#96691e"/>
+      <stop offset="89%" stop-color="#dec06b"/>
+      <stop offset="100%" stop-color="#6b4913"/>
+    </linearGradient>
+    <linearGradient id="gRight" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0%" stop-color="#624210"/>
+      <stop offset="18%" stop-color="#cca14a"/>
+      <stop offset="38%" stop-color="#9a6c21"/>
+      <stop offset="56%" stop-color="#eac76f"/>
+      <stop offset="76%" stop-color="#875c19"/>
+      <stop offset="90%" stop-color="#f0d37c"/>
+      <stop offset="100%" stop-color="#785317"/>
+    </linearGradient>
+    <linearGradient id="canvasFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbf6e9"/>
+      <stop offset="55%" stop-color="#f7efe0"/>
+      <stop offset="100%" stop-color="#f1e6d0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 4 Mitered Carved Gold Frame Trapezoids (outer: 2..238 x 2..178, inner sight edge: 32..208 x 32..148) -->
+  <polygon points="2,2 238,2 208,32 32,32" fill="url(#gTop)"/>
+  <polygon points="2,178 32,148 208,148 238,178" fill="url(#gBot)"/>
+  <polygon points="2,2 32,32 32,148 2,178" fill="url(#gLeft)"/>
+  <polygon points="238,2 238,178 208,148 208,32" fill="url(#gRight)"/>
+
+  <!-- Crisp miter joint bevel lines at all 4 corners -->
+  <g stroke="#5c3d0e" stroke-width="1.2" opacity="0.78">
+    <line x1="2" y1="2" x2="32" y2="32"/>
+    <line x1="238" y1="2" x2="208" y2="32"/>
+    <line x1="2" y1="178" x2="32" y2="148"/>
+    <line x1="238" y1="178" x2="208" y2="148"/>
+  </g>
+  <!-- Carved beading / flute rings -->
+  <rect x="2.5" y="2.5" width="235" height="175" rx="2" fill="none" stroke="#5b3d0e" stroke-width="1.5"/>
+  <rect x="9" y="9" width="222" height="162" fill="none" stroke="#fff0b8" stroke-width="0.9" opacity="0.55"/>
+  <rect x="19" y="19" width="202" height="142" fill="none" stroke="#6d4a13" stroke-width="1.1" opacity="0.65"/>
+  <rect x="27.5" y="27.5" width="185" height="125" fill="none" stroke="#fae49b" stroke-width="1" opacity="0.65"/>
+
+  <!-- Inner linen canvas sight area with subtle shadow lip -->
+  <rect x="31.5" y="31.5" width="177" height="117" fill="url(#canvasFill)" stroke="#704e16" stroke-width="1.4"/>
+  <rect x="33.5" y="33.5" width="173" height="113" fill="none" stroke="#dfd2b7" stroke-width="1.2"/>
+</svg>

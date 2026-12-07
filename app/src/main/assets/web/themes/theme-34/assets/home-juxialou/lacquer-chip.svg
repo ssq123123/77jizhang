@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 44" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="lc-red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c92b1d"/>
+      <stop offset="52%" stop-color="#9e190e"/>
+      <stop offset="100%" stop-color="#770f08"/>
+    </linearGradient>
+    <linearGradient id="lc-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fce39d"/>
+      <stop offset="55%" stop-color="#daa03e"/>
+      <stop offset="100%" stop-color="#a86f1a"/>
+    </linearGradient>
+  </defs>
+  <!-- Scalloped / cusped traditional Chinese lacquer plaque -->
+  <path d="M18 1.5 H198 C200 7.5, 206 11, 213.5 14 V30 C206 33, 200 36.5, 198 42.5 H18 C16 36.5, 10 33, 2.5 30 V14 C10 11, 16 7.5, 18 1.5 Z"
+        fill="url(#lc-red)" stroke="#5c0b05" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M20.5 4.8 H195.5 C197.5 10, 203 13.2, 209.8 16 V28 C203 30.8, 197.5 34, 195.5 39.2 H20.5 C18.5 34, 13 30.8, 6.2 28 V16 C13 13.2, 18.5 10, 20.5 4.8 Z"
+        fill="none" stroke="url(#lc-gold)" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Left & right gold diamond studs -->
+  <polygon points="14,22 17,19 20,22 17,25" fill="#f9dd93"/>
+  <polygon points="196,22 199,19 202,22 199,25" fill="#f9dd93"/>
+  <!-- Top lacquer sheen -->
+  <path d="M26 7.5 H190" stroke="#ffb3a3" stroke-width="1" stroke-linecap="round" opacity="0.35"/>
+</svg>

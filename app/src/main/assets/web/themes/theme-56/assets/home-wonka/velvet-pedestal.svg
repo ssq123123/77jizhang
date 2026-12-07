@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="172" viewBox="0 0 176 172">
+  <defs>
+    <radialGradient id="pedShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#07010f" stop-opacity="0.84"/>
+      <stop offset="70%" stop-color="#0d031b" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#0d031b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6b400a"/>
+      <stop offset="18%" stop-color="#dca63c"/>
+      <stop offset="35%" stop-color="#fff3b8"/>
+      <stop offset="52%" stop-color="#e8b548"/>
+      <stop offset="76%" stop-color="#b47b1b"/>
+      <stop offset="90%" stop-color="#efc662"/>
+      <stop offset="100%" stop-color="#5c3507"/>
+    </linearGradient>
+    <radialGradient id="stagePlate" cx="48%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#faeacc"/>
+      <stop offset="65%" stop-color="#dec08e"/>
+      <stop offset="90%" stop-color="#ae8344"/>
+      <stop offset="100%" stop-color="#7c5218"/>
+    </radialGradient>
+    <radialGradient id="propShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#260e04" stop-opacity="0.48"/>
+      <stop offset="68%" stop-color="#381608" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#381608" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="velvetBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#190528"/>
+      <stop offset="18%" stop-color="#3f1460"/>
+      <stop offset="38%" stop-color="#581f82"/>
+      <stop offset="56%" stop-color="#48186c"/>
+      <stop offset="80%" stop-color="#300d4b"/>
+      <stop offset="100%" stop-color="#160424"/>
+    </linearGradient>
+    <linearGradient id="velvetVignette" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#11021c" stop-opacity="0.58"/>
+      <stop offset="28%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="82%" stop-color="#10021b" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0b0113" stop-opacity="0.58"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ground shadow -->
+  <ellipse cx="88" cy="159" rx="84" ry="12" fill="url(#pedShadow)"/>
+
+  <!-- Subtle bottom purple-gold base trim -->
+  <path d="M10,148 A78,15 0 0,0 166,148 L166,153 A78,15.5 0 0,1 10,153 Z" fill="url(#goldRim)" opacity="0.85"/>
+
+  <!-- Rich Royal Purple Velvet Cylinder Body -->
+  <path d="M11,108 L11,148 A77,15 0 0,0 165,148 L165,108 Z" fill="url(#velvetBody)"/>
+  <path d="M11,108 L11,148 A77,15 0 0,0 165,148 L165,108 Z" fill="url(#velvetVignette)"/>
+
+  <!-- Sleek 3D Brushed 24K Gold Upper Collar Rim -->
+  <path d="M8,106 A80,17.5 0 0,0 168,106 L168,111.5 A80,18 0 0,1 8,111.5 Z" fill="url(#goldRim)"/>
+  <ellipse cx="88" cy="105.5" rx="80" ry="17.2" fill="url(#goldRim)" stroke="#fff6c7" stroke-width="0.85"/>
+
+  <!-- Champagne-Ivory Velvet Top Stage Plate -->
+  <ellipse cx="88" cy="104.8" rx="72" ry="13.8" fill="url(#stagePlate)" stroke="#7c4e10" stroke-width="0.9"/>
+  <ellipse cx="88" cy="105" rx="50" ry="9.5" fill="url(#propShadow)"/>
+</svg>

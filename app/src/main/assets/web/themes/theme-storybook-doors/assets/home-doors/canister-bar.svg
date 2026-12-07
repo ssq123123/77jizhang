@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 492 78" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="canYel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff07a"/>
+      <stop offset="22%" stop-color="#ffd82e"/>
+      <stop offset="72%" stop-color="#e8a50c"/>
+      <stop offset="100%" stop-color="#9e6804"/>
+    </linearGradient>
+    <linearGradient id="canRing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dde5ee"/>
+      <stop offset="35%" stop-color="#9aa6b4"/>
+      <stop offset="78%" stop-color="#616e7c"/>
+      <stop offset="100%" stop-color="#38424d"/>
+    </linearGradient>
+    <linearGradient id="glassDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4a3307"/>
+      <stop offset="50%" stop-color="#6b4b0c"/>
+      <stop offset="100%" stop-color="#3c2805"/>
+    </linearGradient>
+  </defs>
+  <!-- Left nozzle & dome cap -->
+  <rect x="0" y="27" width="12" height="24" rx="4" fill="url(#canRing)" stroke="#232b33" stroke-width="2"/>
+  <path d="M10,12 Q10,6 28,6 L42,6 L42,72 L28,72 Q10,72 10,66 Z" fill="url(#canYel)" stroke="#382705" stroke-width="2.2"/>
+  <!-- Main yellow cylinder body -->
+  <rect x="42" y="6" width="406" height="66" fill="url(#canYel)" stroke="#382705" stroke-width="2.2"/>
+  <!-- Top specular highlight along cylinder -->
+  <rect x="16" y="10" width="456" height="8" rx="4" fill="rgba(255,255,255,0.48)"/>
+  <!-- Right dome cap & nozzle -->
+  <path d="M448,6 L464,6 Q480,6 480,12 L480,66 Q480,72 464,72 L448,72 Z" fill="url(#canYel)" stroke="#382705" stroke-width="2.2"/>
+  <rect x="478" y="26" width="13" height="26" rx="4" fill="url(#canRing)" stroke="#232b33" stroke-width="2"/>
+  <!-- Left & Right riveted steel clamp bands -->
+  <rect x="38" y="3" width="12" height="72" rx="3" fill="url(#canRing)" stroke="#232b33" stroke-width="2"/>
+  <rect x="442" y="3" width="12" height="72" rx="3" fill="url(#canRing)" stroke="#232b33" stroke-width="2"/>
+  <!-- Recessed glass energy chamber (full width behind .hub-ruler-track and 90% FULL overlay) -->
+  <rect x="148" y="13" width="288" height="52" rx="12" fill="url(#glassDark)" stroke="#685322" stroke-width="3"/>
+  <rect x="150" y="15" width="284" height="48" rx="10" fill="none" stroke="rgba(255,244,180,0.42)" stroke-width="1.2"/>
+</svg>

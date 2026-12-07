@@ -1,0 +1,17 @@
+<resources>
+    <style name="BanchoTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#AC422B</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#ADE1E7</item>
+        <item name="android:navigationBarColor">#FFF9ED</item>
+        <item name="android:windowBackground">#FFF9ED</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="BanchoAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#AC422B</item>
+        <item name="android:colorBackground">#FFFCF5</item>
+        <item name="android:textColorPrimary">#29221F</item>
+    </style>
+</resources>

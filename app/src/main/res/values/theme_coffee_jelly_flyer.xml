@@ -1,0 +1,15 @@
+<resources>
+    <style name="CoffeeJellyFlyerTheme" parent="@style/ThemeTwoAppTheme">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#C0E4FC</item>
+        <item name="android:navigationBarColor">#F9E8EA</item>
+        <item name="android:windowBackground">#F9E8EA</item>
+        <item name="android:colorAccent">#176F59</item>
+    </style>
+    <style name="CoffeeJellyFlyerAlert" parent="@style/ThemeTwoAlertDialog">
+        <item name="android:colorBackground">#FFFCF7</item>
+        <item name="android:textColorPrimary">#342B30</item>
+        <item name="android:colorAccent">#176F59</item>
+    </style>
+</resources>

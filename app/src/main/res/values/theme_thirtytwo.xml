@@ -1,0 +1,17 @@
+<resources>
+    <style name="BananaMoonLabTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#245784</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#BEC9D6</item>
+        <item name="android:navigationBarColor">#F3F6F9</item>
+        <item name="android:windowBackground">#EEF2F6</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="BananaMoonLabAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#245784</item>
+        <item name="android:colorBackground">#FCFDFE</item>
+        <item name="android:textColorPrimary">#192735</item>
+    </style>
+</resources>

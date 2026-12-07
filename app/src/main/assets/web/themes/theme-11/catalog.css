@@ -1,0 +1,13 @@
+#theme-list .weed-catalog {
+  display:flex; align-items:center; justify-content:space-between; gap:.65rem;
+  position:relative; overflow:hidden; padding:1rem 1.2rem; min-height:8rem;
+  text-align:start; border:1px solid #d5dfb9; border-radius:1.1rem;
+  background:#fcfaf2 url('assets/meadow.svg') center bottom / 100% auto no-repeat;
+  box-shadow:inset 0 1px white,0 2px 5px #6b77501a; color:#372f29;
+}
+#theme-list .weed-catalog .weed-copy {display:grid;gap:.36rem;justify-items:start;font-size:.8rem}
+#theme-list .weed-catalog strong {font:750 1.12rem/1.35 system-ui,sans-serif;color:#372f29}
+#theme-list .weed-catalog b:not([hidden]) {display:inline-block;padding:.06rem .44rem;border-radius:.65rem;background:#e5efcf;color:#3f652f;font-size:.68rem}
+#theme-list .weed-catalog img {flex:none;width:30%;max-height:6.4rem;object-fit:contain;pointer-events:none}
+#theme-preview[data-preview-theme="theme-11"] .t2-stage-aura {background:#f6f8ed url('assets/meadow.svg') center bottom / 100% auto no-repeat}
+

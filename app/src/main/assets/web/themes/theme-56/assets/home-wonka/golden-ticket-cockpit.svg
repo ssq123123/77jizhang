@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="716" height="286" viewBox="0 0 716 286" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="crimsonRibbon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ba1e33"/>
+      <stop offset="48%" stop-color="#8b1020"/>
+      <stop offset="100%" stop-color="#4e0610"/>
+    </linearGradient>
+    <linearGradient id="crimsonFold" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#45040d"/>
+      <stop offset="55%" stop-color="#9b1426"/>
+      <stop offset="100%" stop-color="#cd293e"/>
+    </linearGradient>
+    <linearGradient id="ticketGold" x1="8%" y1="0%" x2="92%" y2="100%">
+      <stop offset="0%" stop-color="#fcf0be"/>
+      <stop offset="24%" stop-color="#ecd07d"/>
+      <stop offset="48%" stop-color="#fbf0bd"/>
+      <stop offset="74%" stop-color="#e2b95c"/>
+      <stop offset="100%" stop-color="#cca03f"/>
+    </linearGradient>
+    <linearGradient id="ticketSheen" x1="0%" y1="0%" x2="100%" y2="25%">
+      <stop offset="0%" stop-color="#c69635" stop-opacity="0.18"/>
+      <stop offset="32%" stop-color="#ffffff" stop-opacity="0.42"/>
+      <stop offset="60%" stop-color="#d8a847" stop-opacity="0.1"/>
+      <stop offset="86%" stop-color="#fff9d6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#b58325" stop-opacity="0.22"/>
+    </linearGradient>
+    <filter id="ticketSh" x="-3%" y="-4%" width="106%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4.5" flood-color="#0d0318" flood-opacity="0.62"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#ticketSh)">
+    <!-- Crimson velvet corner holder ribbons (matching reference corners) -->
+    <!-- Top-Left Ribbon -->
+    <polygon points="4,4 78,4 4,74" fill="url(#crimsonRibbon)" stroke="#d9a441" stroke-width="1"/>
+    <polygon points="4,48 48,4 66,4 4,64" fill="url(#crimsonFold)" opacity="0.82"/>
+    <!-- Top-Right Ribbon -->
+    <polygon points="712,4 638,4 712,74" fill="url(#crimsonRibbon)" stroke="#d9a441" stroke-width="1"/>
+    <polygon points="712,48 668,4 650,4 712,64" fill="url(#crimsonFold)" opacity="0.82"/>
+    <!-- Bottom-Left Ribbon -->
+    <polygon points="4,282 78,282 4,212" fill="url(#crimsonRibbon)" stroke="#d9a441" stroke-width="1"/>
+    <polygon points="4,238 48,282 66,282 4,222" fill="url(#crimsonFold)" opacity="0.82"/>
+    <!-- Bottom-Right Ribbon -->
+    <polygon points="712,282 638,282 712,212" fill="url(#crimsonRibbon)" stroke="#d9a441" stroke-width="1"/>
+    <polygon points="712,238 668,282 650,282 712,222" fill="url(#crimsonFold)" opacity="0.82"/>
+
+    <!-- Scalloped 24K Golden Ticket Silhouette -->
+    <path d="
+      M 38,10 H 678
+      A 26,26 0 0,0 704,36
+      V 62 A 9,9 0 0,0 704,80
+      V 96 A 9,9 0 0,0 704,114
+      V 130 A 9,9 0 0,0 704,148
+      V 164 A 9,9 0 0,0 704,182
+      V 198 A 9,9 0 0,0 704,216
+      V 250
+      A 26,26 0 0,0 678,276
+      H 38
+      A 26,26 0 0,0 12,250
+      V 216 A 9,9 0 0,0 12,198
+      V 182 A 9,9 0 0,0 12,164
+      V 148 A 9,9 0 0,0 12,130
+      V 114 A 9,9 0 0,0 12,96
+      V 80 A 9,9 0 0,0 12,62
+      V 36
+      A 26,26 0 0,0 38,10 Z"
+      fill="url(#ticketGold)" stroke="#8b5d15" stroke-width="1.6" stroke-linejoin="round"/>
+
+    <!-- Metallic specular sheen overlay -->
+    <path d="
+      M 38,10 H 678 A 26,26 0 0,0 704,36 V 250 A 26,26 0 0,0 678,276 H 38 A 26,26 0 0,0 12,250 V 36 A 26,26 0 0,0 38,10 Z"
+      fill="url(#ticketSheen)"/>
+
+    <!-- Engraved Double Hairline Ticket Frame -->
+    <path d="M 44,18 H 672 A 24,24 0 0,0 694,40 V 246 A 24,24 0 0,0 672,268 H 44 A 24,24 0 0,0 22,246 V 40 A 24,24 0 0,0 44,18 Z"
+      fill="none" stroke="#996b1f" stroke-width="1.2" stroke-opacity="0.82"/>
+    <path d="M 48,22.5 H 668 A 22,22 0 0,0 689.5,44 V 242 A 22,22 0 0,0 668,263.5 H 48 A 22,22 0 0,0 26.5,242 V 44 A 22,22 0 0,0 48,22.5 Z"
+      fill="none" stroke="#fff7cb" stroke-width="1" stroke-opacity="0.75"/>
+
+    <!-- Delicate Baroque Left-Side Filigree Ornament (matching reference ticket left margin) -->
+    <g transform="translate(45, 143)" fill="none" stroke="#9d6e21" stroke-width="1.35" stroke-linecap="round" opacity="0.78">
+      <!-- Central diamond & acanthus medallion -->
+      <polygon points="0,-14 10,0 0,14 -10,0" fill="#e6be62" fill-opacity="0.45"/>
+      <circle cx="0" cy="0" r="3.2" fill="#9d6e21"/>
+      <!-- Upper symmetrical baroque scrollwork -->
+      <path d="M0,-14 C-11,-26 -12,-46 0,-58 C9,-67 12,-54 4,-49 C-4,-44 -6,-62 4,-74 C11,-82 2,-92 -5,-85"/>
+      <path d="M0,-14 C11,-26 12,-46 0,-58 C-9,-67 -12,-54 -4,-49"/>
+      <path d="M-4,-34 C-14,-36 -14,-22 -5,-23 M4,-34 C14,-36 14,-22 5,-23"/>
+      <circle cx="0" cy="-78" r="2.2" fill="#9d6e21"/>
+      <!-- Lower symmetrical baroque scrollwork -->
+      <path d="M0,14 C-11,26 -12,46 0,58 C9,67 12,54 4,49 C-4,44 -6,62 4,74 C11,82 2,92 -5,85"/>
+      <path d="M0,14 C11,26 12,46 0,58 C-9,67 -12,54 -4,49"/>
+      <path d="M-4,34 C-14,36 -14,22 -5,23 M4,34 C14,36 14,22 5,23"/>
+      <circle cx="0" cy="78" r="2.2" fill="#9d6e21"/>
+    </g>
+
+    <!-- Corner ribbon overlap fold flaps in front of ticket corners for 3D depth -->
+    <polygon points="2,14 26,2 34,2 2,26" fill="url(#crimsonFold)" opacity="0.9"/>
+    <polygon points="714,14 690,2 682,2 714,26" fill="url(#crimsonFold)" opacity="0.9"/>
+    <polygon points="2,272 26,284 34,284 2,260" fill="url(#crimsonFold)" opacity="0.9"/>
+    <polygon points="714,272 690,284 682,284 714,260" fill="url(#crimsonFold)" opacity="0.9"/>
+  </g>
+</svg>

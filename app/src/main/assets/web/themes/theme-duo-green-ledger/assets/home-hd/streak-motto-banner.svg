@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 716 66" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="peachBg" x1="0" y1="33" x2="716" y2="33" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF2E6"/>
+      <stop offset="50%" stop-color="#FFE8D7"/>
+      <stop offset="100%" stop-color="#FFF2E6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft 3D peach banner pill -->
+  <rect x="2" y="4" width="712" height="59" rx="22" fill="#F2CCB3"/>
+  <rect x="2" y="2" width="712" height="59" rx="22" fill="url(#peachBg)" stroke="#FFD5BA" stroke-width="2"/>
+  <rect x="4" y="4" width="708" height="55" rx="20" stroke="#FFFFFF" stroke-width="1.5" opacity="0.75"/>
+
+  <!-- Left golden celebration rays -->
+  <path d="M21 18L34 31" stroke="#F5AC00" stroke-width="4" stroke-linecap="round"/>
+  <path d="M12 31L29 40" stroke="#F5AC00" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Right golden celebration rays -->
+  <path d="M695 18L682 31" stroke="#F5AC00" stroke-width="4" stroke-linecap="round"/>
+  <path d="M704 31L687 40" stroke="#F5AC00" stroke-width="4" stroke-linecap="round"/>
+</svg>

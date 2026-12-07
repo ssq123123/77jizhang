@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="732" height="92" viewBox="0 0 732 92" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="chocCanopy" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5c2b15"/>
+      <stop offset="42%" stop-color="#3c190a"/>
+      <stop offset="85%" stop-color="#250d04"/>
+      <stop offset="100%" stop-color="#190702"/>
+    </linearGradient>
+    <linearGradient id="goldCapsuleRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff6c4"/>
+      <stop offset="25%" stop-color="#e5b142"/>
+      <stop offset="50%" stop-color="#fff2b2"/>
+      <stop offset="76%" stop-color="#be841b"/>
+      <stop offset="100%" stop-color="#845208"/>
+    </linearGradient>
+    <linearGradient id="creamFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff9e6"/>
+      <stop offset="55%" stop-color="#fBEBC0"/>
+      <stop offset="100%" stop-color="#efd48f"/>
+    </linearGradient>
+    <filter id="dropSh" x="-3%" y="-6%" width="106%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#0b0214" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+
+  <!-- Connected bulbous melted dark-chocolate canopy & teardrop side drips -->
+  <g filter="url(#dropSh)">
+    <path d="
+      M 46,3 H 686
+      C 710,3 725,17 725,37
+      C 725,47 722,56 722,74
+      C 722,84 711,86 710,75
+      C 709,61 707,53 702,52
+      C 696,68 680,79 658,79
+      H 74
+      C 52,79 36,68 30,52
+      C 25,53 23,60 22,71
+      C 21,81 10,80 10,70
+      C 10,54 7,46 7,37
+      C 7,17 22,3 46,3 Z" fill="url(#chocCanopy)"/>
+  </g>
+
+  <!-- 24K Brushed Gold Capsule Frame -->
+  <rect x="24" y="13" width="684" height="62" rx="31" fill="url(#goldCapsuleRim)" stroke="#5c3605" stroke-width="1.2"/>
+  <rect x="28.5" y="17.5" width="675" height="53" rx="26.5" fill="url(#creamFill)" stroke="#fff8ce" stroke-width="1.1"/>
+
+  <!-- Glossy Melted Chocolate Top Wave Overhang -->
+  <path d="
+    M 24,30
+    C 36,16 58,15 88,18
+    C 118,21 142,13 176,15
+    C 210,17 234,24 264,18
+    C 298,12 338,14 374,18
+    C 410,22 444,13 484,15
+    C 524,17 556,23 592,17
+    C 628,11 672,14 708,30
+    C 701,14 685,6 662,6 H 70
+    C 47,6 31,14 24,30 Z" fill="url(#chocCanopy)"/>
+
+  <!-- Creamy Chocolate Specular Gloss Highlights -->
+  <path d="M 42,10 C 115,6 195,10 275,11 C 365,12 465,7 560,10 C 625,12 668,9 694,15"
+    fill="none" stroke="#f0b688" stroke-width="2.4" stroke-linecap="round" opacity="0.62"/>
+  <path d="M 14,32 C 12,44 14,58 15,69" fill="none" stroke="#f0b688" stroke-width="2.2" stroke-linecap="round" opacity="0.68"/>
+  <path d="M 718,32 C 720,46 718,61 717,73" fill="none" stroke="#f0b688" stroke-width="2.2" stroke-linecap="round" opacity="0.68"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56">
+  <defs>
+    <radialGradient id="jmGold" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#f5dc9c"/>
+      <stop offset="55%" stop-color="#c99c52"/>
+      <stop offset="100%" stop-color="#7d5822"/>
+    </radialGradient>
+    <radialGradient id="jmJade" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#9fd0b6"/>
+      <stop offset="55%" stop-color="#558d73"/>
+      <stop offset="100%" stop-color="#2b5542"/>
+    </radialGradient>
+  </defs>
+  <!-- Scalloped gold ruyi lotus rim -->
+  <circle cx="28" cy="28" r="25" fill="url(#jmGold)" stroke="#684619" stroke-width="1.6"/>
+  <circle cx="28" cy="28" r="21.5" fill="url(#jmJade)" stroke="#ebd08e" stroke-width="1.6"/>
+  <circle cx="28" cy="28" r="14" fill="none" stroke="#9fd0b8" stroke-width="1.2" stroke-dasharray="5 3"/>
+  <circle cx="28" cy="28" r="7.2" fill="url(#jmGold)" stroke="#4c310f" stroke-width="1.2"/>
+  <circle cx="26.5" cy="26.5" r="2.2" fill="#fff3c9" opacity=".85"/>
+</svg>

@@ -1,0 +1,17 @@
+<resources>
+    <style name="QqFarmAppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#38723C</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#F8FAEF</item>
+        <item name="android:navigationBarColor">#F8FAEF</item>
+        <item name="android:windowBackground">#F8FAEF</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="QqFarmAlertDialog" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#38723C</item>
+        <item name="android:colorBackground">#FFFEF7</item>
+        <item name="android:textColorPrimary">#262B1F</item>
+    </style>
+</resources>

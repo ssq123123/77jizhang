@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 44">
+  <defs>
+    <linearGradient id="kraftFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E4C89E"/>
+      <stop offset="52%" stop-color="#D7B585"/>
+      <stop offset="100%" stop-color="#C79F6B"/>
+    </linearGradient>
+    <radialGradient id="eyeletBrass" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#F6DA8B"/>
+      <stop offset="55%" stop-color="#AC7D2B"/>
+      <stop offset="100%" stop-color="#5B3D0E"/>
+    </radialGradient>
+  </defs>
+  <!-- Soft Tag Shadow -->
+  <path d="M17 15 L29 5 L217 5 Q224 5 224 12 L224 34 Q224 41 217 41 L29 41 L17 31 Z"
+        fill="#3E2A14" fill-opacity="0.22" transform="translate(0, 1.6)"/>
+  <!-- Kraft Cardstock Body -->
+  <path d="M17 14 L29 4 L217 4 Q224 4 224 11 L224 33 Q224 40 217 40 L29 40 L17 30 Z"
+        fill="url(#kraftFill)" stroke="#8F6B3E" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Inner Highlight & Subtle Dashed Edge -->
+  <path d="M19 15 L30 6 L216 6 Q221.5 6 221.5 11.5 L221.5 32.5 Q221.5 38 216 38 L30 38 L19 29 Z"
+        fill="none" stroke="#F6E5C8" stroke-width="0.9" stroke-opacity="0.55"/>
+  <!-- Reinforced Brass Eyelet -->
+  <circle cx="29" cy="22" r="5.3" fill="url(#eyeletBrass)" stroke="#4E330B" stroke-width="0.9"/>
+  <circle cx="29" cy="22" r="2.7" fill="#F3EDE0" stroke="#5A3E12" stroke-width="0.7"/>
+  <!-- Jute Twine Loop & Knot through Eyelet -->
+  <path d="M27.5 21.5 C19 17, 4 17, 3 23 C2 28.5, 16 28.5, 27.5 23"
+        fill="none" stroke="#7A5325" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M27.5 21.5 C19 17, 4 17, 3 23 C2 28.5, 16 28.5, 27.5 23"
+        fill="none" stroke="#CFA46B" stroke-width="1.6" stroke-dasharray="2.6 1.8" stroke-linecap="round"/>
+  <circle cx="24.5" cy="22.3" r="2.4" fill="#B58950" stroke="#6B461C" stroke-width="0.9"/>
+</svg>

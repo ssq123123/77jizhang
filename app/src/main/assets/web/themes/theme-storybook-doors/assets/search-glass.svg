@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28">
+  <defs><linearGradient id="enamel" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ff9961"/><stop offset=".5" stop-color="#ef532c"/><stop offset="1" stop-color="#b63621"/></linearGradient></defs>
+  <g fill="none" stroke-linecap="round"><circle cx="11.8" cy="12" r="7.7" stroke="#fbd3b9" stroke-width="4"/><path d="m17.9 18.2 6.2 6" stroke="url(#enamel)" stroke-width="3.7"/><circle cx="11.8" cy="11.7" r="7.6" stroke="url(#enamel)" stroke-width="3.4"/><path d="M6 10a6.5 6.5 0 0 1 5-4.5" stroke="#ffb48d" stroke-width=".9"/></g><path d="m21.6 2.2 1.1 2.2 2.1 1-2.1 1.1-1.1 2.1-1-2.1-2.3-1.1 2.3-1z" fill="#e45831"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 218 96" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="bubbleYellow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff164"/>
+      <stop offset="100%" stop-color="#ffe138"/>
+    </linearGradient>
+  </defs>
+  <!-- Shadow -->
+  <path d="M30,6 H198 Q212,6 212,20 V74 Q212,88 198,88 H30 Q16,88 16,74 V56 L4,47 L16,38 V20 Q16,6 30,6 Z"
+        fill="rgba(90,58,16,0.16)" transform="translate(1,2.5)"/>
+  <!-- Yellow speech-bubble plaque with left pointer tail -->
+  <path d="M30,5 H198 Q212,5 212,19 V75 Q212,89 198,89 H30 Q16,89 16,75 V56 L4,47 L16,38 V19 Q16,5 30,5 Z"
+        fill="url(#bubbleYellow)" stroke="#241b17" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Top warm highlight -->
+  <path d="M32,10 H196" stroke="#fffbe0" stroke-width="2.4" stroke-linecap="round" opacity="0.8"/>
+</svg>

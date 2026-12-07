@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 196 46" width="196" height="46" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="crownBirch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDFBF6"/>
+      <stop offset="55%" stop-color="#EFE4D1"/>
+      <stop offset="100%" stop-color="#D4C2A4"/>
+    </linearGradient>
+  </defs>
+  <path d="M12 3 L184 2 C191 2, 194 9, 192 22 C194 35, 190 43, 182 43 L14 44 C5 44, 2 36, 4 23 C2 10, 5 3, 12 3 Z"
+        fill="url(#crownBirch)" stroke="#6E583D" stroke-width="1.8"/>
+  <g stroke="#4A3A2B" stroke-width="2" stroke-linecap="round" opacity="0.65">
+    <line x1="10" y1="12" x2="24" y2="12"/>
+    <line x1="168" y1="35" x2="184" y2="35"/>
+  </g>
+  <circle cx="13" cy="23" r="2.6" fill="#7D5D36"/>
+  <circle cx="183" cy="23" r="2.6" fill="#7D5D36"/>
+</svg>

@@ -1,0 +1,1210 @@
+/* Theme 04 ("熊先生商会打工与金鲑鱼卵") — V2 Ultra-HD 3D Grizzco Industrial Harbor & Golden Egg Rebuild.
+   Matches theme-batch7-04-salmon-egg.jpg 1:1 with true AI-generated 3D raster plates, ink splatters,
+   riveted steel locker rack, pressurized ink-tube gauge, and bolted hazard dock.
+   Secondary pages (#ledger, #manual, #plans, #settings) remain in layout.css / ink.css / paperwork.css. */
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] {
+  --gu: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --gz-pier-bg: #161b20;
+  --gz-pier-panel: #1e232b;
+  --gz-pier-ivory: #f3f6fa;
+  --gz-pier-muted: #b2bcc9;
+  --gz-safety-orange: #ff7c24;
+  --gz-neon-lime: #b8f50e;
+  --gz-hazard-yellow: #f5c714;
+  --gz-pier-art: url("assets/home-hd/header-scene.webp");
+  --gz-nav-h: max(60px, calc(133 * var(--gu)));
+  --gz-mesh-deck:
+    repeating-linear-gradient(
+      45deg,
+      rgba(138, 150, 168, 0.14) 0px,
+      rgba(138, 150, 168, 0.14) 1px,
+      transparent 1px,
+      transparent 10px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(138, 150, 168, 0.14) 0px,
+      rgba(138, 150, 168, 0.14) 1px,
+      transparent 1px,
+      transparent 10px
+    ),
+    linear-gradient(180deg, #13171c 0%, #161b20 36%, #14191e 100%);
+}
+
+/* ---------- 1. Top Scenic Grizzco Harbor Pier Banner ---------- */
+html[data-ledger-theme="theme-grizzco-golden-egg"] .tab-window.home-window {
+  --hub-wash: var(--gz-pier-bg);
+  --home-status-tint: rgba(10, 15, 22, 0.18);
+  background:
+    var(--home-status-scrim),
+    var(--gz-pier-art) center top / min(100%, var(--native-page-max-width, 560px)) auto no-repeat,
+    var(--gz-pier-bg);
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home *,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home *::before,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home *::after {
+  box-sizing: border-box;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home {
+  --hub-edge: calc(24 * var(--gu));
+  --hub-gap: calc(14 * var(--gu));
+  --budget-nav-clearance: calc(var(--gz-nav-h) + 1.6rem + env(safe-area-inset-bottom, 0px));
+  background: var(--gz-mesh-deck);
+  color: var(--gz-pier-ivory);
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .gz-pier-banner {
+  display: block;
+  block-size: max(0px, calc(388 * var(--gu) - var(--home-status-inset, 0px)));
+  background:
+    linear-gradient(180deg, transparent 84%, rgba(20, 25, 30, 0.82) 96%, #14191e 100%),
+    var(--gz-pier-art) center calc(0px - var(--home-status-inset, 0px)) / 100% auto no-repeat;
+  pointer-events: none;
+}
+
+/* ---------- 2. Hazard-Stripe Search Bar + 3D Splashing Orange Ink Burst & Quick Rail ---------- */
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-search-zone {
+  position: relative;
+  z-index: 3;
+  padding: 0 calc(20 * var(--gu)) calc(10 * var(--gu));
+  gap: calc(10 * var(--gu));
+  background: linear-gradient(180deg, rgba(20, 25, 30, 0.92) 0%, rgba(22, 27, 32, 0.98) 55%, transparent 100%);
+  box-shadow: none;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-search-capsule {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  aspect-ratio: 1480 / 307;
+  min-height: max(54px, calc(146 * var(--gu)));
+  margin-block: calc(-20 * var(--gu)) calc(-14 * var(--gu));
+  padding: calc(18 * var(--gu)) calc(10 * var(--gu)) calc(6 * var(--gu)) calc(34 * var(--gu));
+  gap: calc(6 * var(--gu));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/search-hazard-bar.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 5px 12px rgba(0, 0, 0, 0.62));
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-omni-icon,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-rail-face svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-omni-copy {
+  flex: 1 1 0;
+  min-width: 0;
+  padding-right: calc(4 * var(--gu));
+  color: #e4eaf2;
+  font-size: max(10.5px, calc(23 * var(--gu)));
+  font-weight: 660;
+  letter-spacing: 0.005em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: left;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.92);
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-omni-copy b {
+  color: #ffffff;
+  font-size: inherit;
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-omni-cta {
+  position: relative;
+  z-index: 2;
+  flex: 0 0 25.5%;
+  min-width: 72px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  margin: 0;
+  padding: 0 calc(8 * var(--gu)) calc(4 * var(--gu)) 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #101216;
+  font-size: max(11.5px, calc(25.5 * var(--gu)));
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  text-shadow: 0 1px 0 rgba(255, 224, 170, 0.52);
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-quick-rail {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: calc(8 * var(--gu));
+  padding: calc(2 * var(--gu)) calc(4 * var(--gu)) 0;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-rail-label {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: max(50px, calc(114 * var(--gu)));
+  height: max(27px, calc(56 * var(--gu)));
+  margin: calc(-2 * var(--gu)) calc(2 * var(--gu)) calc(-2 * var(--gu)) 0;
+  padding: 0 calc(14 * var(--gu));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/rail-tape-badge.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.58));
+  transform: rotate(-2deg);
+  color: #111317;
+  font-size: max(12px, calc(28 * var(--gu)));
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-rail-label::first-letter {
+  letter-spacing: 0.02em;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-rail-chip {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: max(24px, calc(44 * var(--gu)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-rail-face {
+  width: 100%;
+  height: max(23px, calc(42 * var(--gu)));
+  padding: 0 calc(12 * var(--gu));
+  border: 1.3px solid rgba(154, 166, 182, 0.56);
+  border-radius: 999px;
+  background: linear-gradient(180deg, #323741 0%, #1e2229 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), 0 2px 6px rgba(0, 0, 0, 0.52);
+  color: #f0f4f9;
+  font-size: max(10px, calc(20.5 * var(--gu)));
+  font-weight: 720;
+  white-space: nowrap;
+  text-shadow: 0 1px 2px #07090d;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-rail-face > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ---------- 3. Four Primary 3D Grizzco Plates (Wood & Riveted Ink-Splashed Steel) ---------- */
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-primary {
+  padding: calc(6 * var(--gu)) var(--hub-edge) calc(12 * var(--gu));
+  gap: calc(13 * var(--gu));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-service {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-primary .hub-service {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  aspect-ratio: 480 / 460;
+  padding: calc(13 * var(--gu)) calc(6 * var(--gu)) 0;
+  border-radius: calc(16 * var(--gu));
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-primary .hub-icon {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: none;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-service .hub-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-primary .hub-icon img {
+  object-fit: fill;
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.64));
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-primary .hub-label {
+  position: relative;
+  z-index: 2;
+  display: block;
+  color: #0b0e13;
+  font-size: max(13px, calc(33 * var(--gu)));
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  text-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.88),
+    0 0 8px rgba(255, 255, 255, 0.52);
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-primary .hub-badge:not([hidden]) {
+  position: absolute;
+  z-index: 4;
+  top: calc(-6 * var(--gu));
+  right: calc(-4 * var(--gu));
+  left: auto;
+  min-width: max(16px, calc(28 * var(--gu)));
+  height: max(16px, calc(28 * var(--gu)));
+  padding: 0 calc(6 * var(--gu));
+  border: 1.5px solid #fff5e6;
+  background: linear-gradient(180deg, #ff621a, #c73208);
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+/* ---------- 4. Ten Secondary Services: 5x2 Riveted Steel Locker Board ---------- */
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-body {
+  min-height: 0;
+  padding: calc(4 * var(--gu)) var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-services {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  aspect-ratio: 760 / 262;
+  margin: 0 calc(-20 * var(--gu)) calc(18 * var(--gu));
+  padding: calc(19.5 * var(--gu)) calc(36.7 * var(--gu));
+  gap: calc(15.5 * var(--gu)) calc(11.8 * var(--gu));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/locker-grid-board.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 7px 16px rgba(0, 0, 0, 0.64));
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-services .hub-service {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  min-inline-size: 0;
+  min-block-size: 0;
+  height: 100%;
+  padding: calc(6 * var(--gu)) calc(2 * var(--gu)) calc(6 * var(--gu));
+  gap: calc(2 * var(--gu));
+  border: 0;
+  border-radius: calc(6 * var(--gu));
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-services .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 82%;
+  height: auto;
+  flex: 1 1 0;
+  min-height: 0;
+  background: none;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-services .hub-icon img {
+  filter: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.65));
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-services .hub-label {
+  display: block;
+  color: #f1f5fa;
+  font-size: clamp(9.5px, calc(19.5 * var(--gu)), 13px);
+  font-weight: 760;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  text-shadow: 0 1px 3px #05070a;
+}
+
+/* ---------- 5. Monthly Budget Cockpit: Weathered Riveted Steel Frame & Pressurized Ink Tube ---------- */
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-cockpit {
+  margin: 0 0 calc(14 * var(--gu));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home #hub-month-budget,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-cockpit-stage.is-over {
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/steel-cockpit-frame.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.66));
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-stage-btn {
+  position: relative;
+  padding: calc(22 * var(--gu)) calc(40 * var(--gu)) calc(24 * var(--gu));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--gz-pier-ivory);
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-stage-eyebrow {
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(8 * var(--gu));
+  min-height: calc(42 * var(--gu));
+  margin-bottom: calc(10 * var(--gu));
+  padding-inline: calc(6 * var(--gu));
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-eyebrow-left {
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: calc(10 * var(--gu));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-stage-title {
+  color: #f7f9fd;
+  font-size: max(13.5px, calc(29 * var(--gu)));
+  font-weight: 860;
+  white-space: nowrap;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.85);
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-status-chip {
+  height: max(20px, calc(36 * var(--gu)));
+  padding: 0 calc(14 * var(--gu));
+  gap: calc(6 * var(--gu));
+  border: 0;
+  border-radius: 999px;
+  font-size: max(10px, calc(20 * var(--gu)));
+  font-weight: 840;
+  white-space: nowrap;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-status-chip.is-mint {
+  background: linear-gradient(180deg, #c8ff1c 0%, #9ce600 100%);
+  color: #101507;
+  box-shadow: 0 0 12px rgba(176, 248, 12, 0.36);
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-status-chip.is-mint i {
+  inline-size: max(6px, calc(11 * var(--gu)));
+  block-size: max(6px, calc(11 * var(--gu)));
+  background: #121808;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-status-chip.is-butter {
+  background: #f5c718;
+  color: #14161c;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-status-chip.is-danger {
+  background: #eb4818;
+  color: #ffffff;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-stage-total {
+  margin-inline-start: auto;
+  padding: 0;
+  gap: calc(3 * var(--gu));
+  border: 0;
+  background: transparent;
+  color: #c8d0dc;
+  font-size: max(11px, calc(22 * var(--gu)));
+  font-weight: 640;
+  white-space: nowrap;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-stage-total b {
+  color: #f6f9fd;
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-stage-total svg {
+  width: calc(20 * var(--gu));
+  height: calc(20 * var(--gu));
+  color: #b4becb;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-cp-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(6 * var(--gu));
+  margin: 0 0 calc(14 * var(--gu));
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-hero-main {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-hero-caption {
+  margin-bottom: calc(5 * var(--gu));
+  color: #b8c2cf;
+  font-size: max(11px, calc(22 * var(--gu)));
+  font-weight: 640;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85);
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-hero-figure {
+  color: var(--gz-safety-orange);
+  line-height: 1.02;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.72), 0 0 14px rgba(255, 124, 36, 0.22);
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: #ff7e26;
+  font-size: max(21px, calc(50 * var(--gu)));
+  font-weight: 880;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-hero-figure.is-long .hub-fig-sym,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-hero-figure.is-long .hub-fig-int,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-hero-figure.is-long .hub-fig-dec {
+  font-size: max(17px, calc(38 * var(--gu)));
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-hero-figure.is-danger .hub-fig-sym,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-hero-figure.is-danger .hub-fig-int,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-hero-figure.is-danger .hub-fig-dec {
+  color: #ff5538;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-safe-cluster {
+  display: flex;
+  align-items: center;
+  gap: calc(6 * var(--gu));
+  flex: none;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-clay-art,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-unconf-art {
+  content: url("assets/home-hd/cockpit-hero.webp");
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-clay-art {
+  position: static;
+  display: block;
+  width: calc(184 * var(--gu));
+  height: calc(118 * var(--gu));
+  margin: calc(-14 * var(--gu)) calc(-6 * var(--gu)) calc(-10 * var(--gu));
+  object-fit: contain;
+  filter: drop-shadow(0 5px 10px rgba(0, 0, 0, 0.62));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-safe-plinth {
+  min-width: calc(192 * var(--gu));
+  padding: calc(14 * var(--gu)) calc(16 * var(--gu));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/hazard-safe-box.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.58));
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-safe-top {
+  justify-content: center;
+  gap: 0;
+  margin-bottom: calc(3 * var(--gu));
+  color: #f7df68;
+  font-size: max(10px, calc(19 * var(--gu)));
+  font-weight: 760;
+  white-space: nowrap;
+  text-shadow: 0 1px 2px #05070a;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-safe-top em.is-warn {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  font-style: normal;
+  background: none;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.1em;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-safe-val {
+  justify-content: center;
+  color: #ffffff;
+  line-height: 1.06;
+  text-shadow: 0 1px 3px #05070a;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #ffffff;
+  font-size: max(14.5px, calc(31.5 * var(--gu)));
+  font-weight: 860;
+  letter-spacing: -0.02em;
+}
+
+/* Pressurized Glass Ink-Tube Gauge (ink-tube-bar.webp) */
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .toy25-calendar-fill,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-ruler-ticks {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-ruler-block {
+  position: relative;
+  padding-top: calc(2 * var(--gu));
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-ruler-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1380 / 163;
+  min-height: max(26px, calc(64 * var(--gu)));
+  margin: 0 0 calc(10 * var(--gu));
+  background: transparent url("assets/home-hd/ink-tube-bar.webp") center / 100% 100% no-repeat;
+  filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.56));
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-ruler-wrap::before,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-ruler-wrap::after {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-ruler-track {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-ruler-pin {
+  position: absolute;
+  inset: 0 6.5% 0 78.3%;
+  left: 78.3% !important;
+  right: 6.5% !important;
+  z-index: 4;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  transform: none !important;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-pin-dot {
+  display: none;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-pin-tag {
+  position: static;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #f6f9fd;
+  font-size: max(9.5px, calc(19.5 * var(--gu)));
+  font-weight: 820;
+  line-height: 1;
+  white-space: nowrap;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.96);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-story-row {
+  justify-content: center;
+  gap: 0.1rem 0.28rem;
+  color: #bcc5d2;
+  font-size: max(10px, calc(20.5 * var(--gu)));
+  line-height: 1.26;
+  white-space: nowrap;
+  overflow: hidden;
+  flex-wrap: nowrap;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85);
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-story-row b {
+  color: #ff8c2c;
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-story-row .is-sky b {
+  color: #2ce8e0;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-story-row .is-coral b {
+  color: #b8f514;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-story-row small,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-story-sep {
+  color: #939ead;
+  font-size: inherit;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-env-strip {
+  border-top-color: rgba(255, 126, 38, 0.25);
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-env-cell {
+  border-left-color: rgba(255, 126, 38, 0.22);
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-env-txt { color: #b9c2cf; }
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-env-txt b { color: #f4f7fb; }
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-env-bar { background: #10141b; }
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-env-bar i { background: linear-gradient(90deg, #ff6b18, #b8f514); }
+
+/* Unconfigured Monthly Budget State */
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-stage-btn.is-unconfigured {
+  min-height: calc(196 * var(--gu));
+  padding: calc(24 * var(--gu)) calc(32 * var(--gu));
+  gap: calc(18 * var(--gu));
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-unconf-art {
+  display: block;
+  width: calc(144 * var(--gu));
+  height: calc(98 * var(--gu));
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-unconf-title {
+  color: #f5f8fc;
+  font-size: max(14px, calc(26 * var(--gu)));
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-unconf-sub {
+  color: #b4bdca;
+  font-size: max(11px, calc(20 * var(--gu)));
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-stage-btn.is-unconfigured .hub-micro-pill {
+  height: max(28px, calc(52 * var(--gu)));
+  padding: 0 calc(24 * var(--gu));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/rail-tape-badge.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: #111318;
+  font-weight: 860;
+}
+
+/* ---------- 6. Single-Row Active Hub Tabs + Kraft Egg Banner ---------- */
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-cockpit-seam {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-cockpit-dock {
+  margin: calc(12 * var(--gu)) calc(4 * var(--gu)) 0;
+  padding: calc(12 * var(--gu)) calc(18 * var(--gu));
+  border: 1.5px solid #454d5a;
+  border-radius: calc(10 * var(--gu));
+  background: linear-gradient(180deg, #242932, #1a1e25);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-dock-head,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-dock-row {
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-dock-title,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-dock-line1 strong,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-task-amt {
+  color: #f2f5f9;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-dock-summary,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-dock-line2,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-task-note {
+  color: #aeb7c4;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-dock-count {
+  background: #eb5514;
+  color: #ffffff;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-dock-enter {
+  background: rgba(255, 126, 38, 0.16);
+  border: 1px solid rgba(255, 126, 38, 0.55);
+  color: #ff9c47;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .home-ops-notice {
+  background: #232831;
+  border: 1px solid #4c5563;
+  color: #f2f5f9;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-channel {
+  margin: 0 0 calc(0px - var(--budget-nav-clearance));
+  padding: 0 0 calc(var(--budget-nav-clearance) + 1rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-crown-actions,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-seg-btn i {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-sticky-head {
+  position: static;
+  top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: calc(6 * var(--gu));
+  margin: 0 0 calc(12 * var(--gu));
+  padding: calc(2 * var(--gu)) calc(4 * var(--gu)) calc(6 * var(--gu));
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-crown,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-crown-main,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-seg-bar {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-seg-btn[data-hub-tab="all"] { order: 1; }
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-crown-title { order: 2; }
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-seg-btn[data-hub-tab="wish"] { order: 3; }
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-seg-btn[data-hub-tab="payment"] { order: 4; }
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-seg-btn[data-hub-tab="iou"] { order: 5; }
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-seg-btn[data-hub-tab="coolgear"] { order: 6; }
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-crown-title {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: max(26px, calc(50 * var(--gu)));
+  margin: 0;
+  padding: 0 calc(20 * var(--gu));
+  border: 2px solid #ff7d24;
+  border-radius: calc(13 * var(--gu));
+  background: linear-gradient(180deg, #21262f 0%, #171b22 100%);
+  box-shadow: 0 0 12px rgba(255, 125, 36, 0.22), inset 0 0 8px rgba(255, 125, 36, 0.14);
+  color: #ffffff;
+  font-size: max(11.5px, calc(24.5 * var(--gu)));
+  font-weight: 860;
+  line-height: 1;
+  white-space: nowrap;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85);
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-crown-title::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -5px;
+  width: 8px;
+  height: 8px;
+  background: #171b22;
+  border-right: 2px solid #ff7d24;
+  border-bottom: 2px solid #ff7d24;
+  transform: translateX(-50%) rotate(45deg);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-seg-btn,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  flex: 0 1 auto;
+  min-width: 0;
+  min-height: max(24px, calc(44 * var(--gu)));
+  height: auto;
+  padding: 0 calc(4 * var(--gu));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #a8b2c1;
+  font-size: max(11px, calc(23.5 * var(--gu)));
+  font-weight: 740;
+  white-space: nowrap;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85);
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-seg-btn[aria-pressed="true"]:not([data-hub-tab="all"]) {
+  color: #ff8e36;
+  font-weight: 860;
+}
+
+/* Kraft Cardboard + Golden Salmon Eggs Shift Motto Banner (#hub-feed::before) */
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-feed {
+  gap: calc(14 * var(--gu));
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-feed::before {
+  content: "周末双倍排班储蓄目标 · 每一颗金鲑鱼卵都颗粒归仓";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 1420 / 191;
+  min-height: max(38px, calc(94 * var(--gu)));
+  margin-bottom: calc(var(--gz-nav-h) + 14px);
+  padding: calc(4 * var(--gu)) 13.2%;
+  background: transparent url("assets/home-hd/kraft-egg-banner.webp") center / 100% 100% no-repeat;
+  color: #13151a;
+  font-size: max(10px, calc(21 * var(--gu)));
+  font-weight: 880;
+  letter-spacing: 0.005em;
+  white-space: nowrap;
+  text-align: center;
+  text-shadow: 0 1px 0 rgba(255, 242, 218, 0.58);
+  filter: drop-shadow(0 5px 12px rgba(0, 0, 0, 0.56));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-spotlight,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-ed-sheet,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-gauge-card,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-stage-hero,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-empty-stage {
+  border: 1.5px solid #3c4350;
+  border-radius: calc(12 * var(--gu));
+  background: linear-gradient(170deg, #252a34 0%, #1c2028 65%, #161920 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 4px 12px rgba(0, 0, 0, 0.45);
+  color: #f2f5f9;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-spot-name,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-ed-title,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-ed-amt,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-gauge-name,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-empty-copy h3,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-stage-amount,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-wish-figs b {
+  color: #f4f7fb;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-spot-figs strong,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-spot-pct,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-mini-pct {
+  color: #b8f514;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-spot-side,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-spot-figs,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-ed-meta,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-sheet-subhead,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-gauge-sub,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-empty-copy p,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-stage-kicker,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-stage-foot,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-wish-figs {
+  color: #aeb7c4;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-ed-item {
+  border-top-color: rgba(255, 255, 255, 0.09);
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-spot-orb,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-wish-ico,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-gauge-ico {
+  background: #2c323e;
+  border: 1px solid #4c5564;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-spot-bar,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-mini-track,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-dual-bar {
+  background: #10141a;
+  border: 1px solid #3c4350;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-spot-fill,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-mini-fill,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-seg-coral {
+  background: linear-gradient(90deg, #ff6414, #ffb014, #a8f514);
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-tag {
+  background: rgba(184, 245, 20, 0.15);
+  border: 1px solid rgba(184, 245, 20, 0.45);
+  color: #c8ff38;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-spot-cta-face,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-pill-face.is-peach,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-pill-face.is-jelly {
+  border: 1px solid #ff9d42;
+  background: linear-gradient(180deg, #ff7a1f, #d94608);
+  color: #ffffff;
+}
+
+/* ---------- 7. Hazard-Top Riveted Steel Bottom Navigation Dock (hazard-dock.webp) ---------- */
+html[data-ledger-theme="theme-grizzco-golden-egg"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.24fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: calc(var(--gz-nav-h) + env(safe-area-inset-bottom, 0px));
+  bottom: 0;
+  padding: 0 calc(6 * var(--gu)) env(safe-area-inset-bottom, 0px);
+  gap: 0;
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/hazard-dock.webp") center top / 100% 100% no-repeat;
+  box-shadow: 0 -6px 18px rgba(0, 0, 0, 0.64);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #primary-navigation .nav-item {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #ccd4e0;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #primary-navigation .nav-item[aria-current="page"],
+html[data-ledger-theme="theme-grizzco-golden-egg"] #primary-navigation .nav-item[aria-current] {
+  color: #ff862c;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-grizzco-golden-egg"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(3 * var(--gu));
+  width: 100%;
+  height: 100%;
+  min-inline-size: 0;
+  padding: calc(18 * var(--gu)) 0 calc(7 * var(--gu));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #primary-navigation .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(25px, calc(52 * var(--gu)));
+  height: max(25px, calc(52 * var(--gu)));
+  stroke: none;
+  fill: none;
+  filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.72));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #primary-navigation .nav-face > span {
+  position: static;
+  display: block;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: inherit;
+  font-size: max(10.5px, calc(22 * var(--gu)));
+  font-weight: 780;
+  line-height: 1.12;
+  text-shadow: 0 1px 3px #06080c;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #primary-navigation #manual-add {
+  z-index: 3;
+  overflow: visible;
+  color: #f5f8fc;
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #primary-navigation #manual-add .nav-face {
+  justify-content: flex-end;
+  padding: 0 0 calc(7 * var(--gu));
+  gap: calc(2 * var(--gu));
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(50px, calc(112 * var(--gu)));
+  height: max(50px, calc(112 * var(--gu)));
+  margin-top: calc(-44 * var(--gu));
+  filter: drop-shadow(0 5px 12px rgba(0, 0, 0, 0.72)) drop-shadow(0 0 14px rgba(255, 174, 24, 0.45));
+}
+
+html[data-ledger-theme="theme-grizzco-golden-egg"] #primary-navigation #manual-add:active .nav-face > svg {
+  transform: scale(0.95);
+}
+
+/* ---------- 8. Narrow 320px-360px Viewport Safeguards ---------- */
+@media (max-width: 375px) {
+  html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-story-row .is-sky,
+  html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-story-row .is-sky + .hub-story-sep {
+    display: none;
+  }
+}
+
+@media (max-width: 360px) {
+  html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-search-zone {
+    padding-inline: calc(14 * var(--gu));
+  }
+  html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-search-capsule {
+    min-height: 48px;
+    padding-inline: 12px 4px;
+  }
+  html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-omni-copy {
+    font-size: 10px;
+  }
+  html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-omni-cta {
+    flex: 0 0 26%;
+    min-width: 68px;
+    font-size: 11px;
+  }
+  html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-quick-rail {
+    gap: 4px;
+  }
+  html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-rail-label {
+    min-width: 42px;
+    height: 22px;
+    padding-inline: 6px;
+    font-size: 10.5px;
+  }
+  html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-rail-face {
+    height: 21px;
+    padding-inline: 6px;
+    font-size: 9px;
+  }
+  html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-primary {
+    gap: calc(9 * var(--gu));
+  }
+  html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-primary .hub-label {
+    font-size: 11.5px;
+  }
+  html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-services .hub-label {
+    font-size: 8.8px;
+    letter-spacing: -0.04em;
+  }
+  html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-stage-eyebrow {
+    flex-wrap: wrap;
+    padding-inline: 4px;
+  }
+  html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-stage-title {
+    font-size: 12px;
+  }
+  html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-stage-btn {
+    padding: 12px 18px 13px;
+  }
+  html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-clay-art {
+    display: none;
+  }
+  html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-safe-plinth {
+    min-width: 0;
+    padding-inline: 12px;
+  }
+  html[data-ledger-theme="theme-grizzco-golden-egg"] #home .hub-safe-top {
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-sticky-head {
+    gap: 3px;
+    padding-inline: 2px;
+  }
+  html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-crown-title {
+    padding-inline: 8px;
+    font-size: 10.5px;
+  }
+  html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-seg-btn,
+  html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+    padding-inline: 2px;
+    font-size: 9.8px;
+  }
+  html[data-ledger-theme="theme-grizzco-golden-egg"] #home.service-home .hub-feed::before {
+    font-size: 8.4px;
+    letter-spacing: -0.02em;
+    padding-inline: 12.6%;
+  }
+}

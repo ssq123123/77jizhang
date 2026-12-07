@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 46 134" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="shaft">
+      <stop stop-color="#2c1714"/><stop offset=".28" stop-color="#5d3b34"/>
+      <stop offset=".45" stop-color="#815b54"/><stop offset=".75" stop-color="#492b25"/>
+      <stop offset="1" stop-color="#2b1916"/>
+    </linearGradient>
+    <linearGradient id="gold">
+      <stop stop-color="#6d4925"/><stop offset=".35" stop-color="#e2bd65"/>
+      <stop offset=".5" stop-color="#fbe1a0"/><stop offset=".72" stop-color="#b68641"/>
+      <stop offset="1" stop-color="#5a3b26"/>
+    </linearGradient>
+    <linearGradient id="cord">
+      <stop stop-color="#76271d"/><stop offset=".45" stop-color="#b95738"/><stop offset="1" stop-color="#67201a"/>
+    </linearGradient>
+  </defs>
+  <path d="M10 21C0 43 11 55 15 69 13 85 3 94 7 115" fill="none" stroke="#532820" stroke-width="4.7" stroke-linecap="round"/>
+  <path d="M10 21C0 43 11 55 15 69 13 85 3 94 7 115" fill="none" stroke="url(#cord)" stroke-width="2.8" stroke-linecap="round"/>
+  <rect x="17" y="2" width="26" height="130" rx="8" fill="url(#shaft)" stroke="#322019" stroke-width="2"/>
+  <path d="M16 10q14-5 28 0v11q-14-4-28 0Zm0 104q14 4 28 0v10q-14 6-28 0Z" fill="url(#gold)" stroke="#3c281d" stroke-width="1.25"/>
+  <path d="M19 11q12-3 22 0m-22 111q11 4 22-1" fill="none" stroke="#ffe1a0" stroke-opacity=".68"/>
+  <path d="M19 64q12-4 23-1a3 3 0 0 1 0 5q3 2 0 4 3 2 0 4-12-4-25 1-3-2 0-4-3-2 0-4-2-3 2-5Z" fill="url(#cord)" stroke="#631e16" stroke-width="1.1"/>
+  <path d="M19 67q12-4 22-2m-22 6q12-4 22-1m-22 5q12-4 22-1" fill="none" stroke="#e59763" stroke-opacity=".65" stroke-dasharray="1.2 1.5"/>
+</svg>

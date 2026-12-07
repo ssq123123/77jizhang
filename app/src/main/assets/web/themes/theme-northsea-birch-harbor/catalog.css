@@ -1,0 +1,19 @@
+#theme-list .nb-harbor-card {
+  position:relative; isolation:isolate; overflow:hidden; display:flex; align-items:center; justify-content:space-between;
+  min-height:5.4rem; gap:.5rem; padding:.64rem .98rem; border-radius:1.15rem; border:1px solid #d3bc99;
+  color:#262a21; background:linear-gradient(96deg,#fff9ed 9%,#fff9efeb 42%,#fff9ef07 82%),
+    #e6ebdf url('assets/harbor.webp') 50% 64% / cover; box-shadow:inset 0 0 0 2px #fff9e0; text-align:start; cursor:pointer;
+}
+.nb-harbor-card>.nb-card-copy { display:grid; gap:.39rem; align-content:center; }
+.nb-harbor-card strong { font-size:1.03rem; line-height:1.35; }
+.nb-harbor-card .nb-card-copy b { display:inline-block; border:1px solid #b1cabc; padding:.12em .55em; border-radius:2em; background:#e7f4e7; color:#175a40; font-size:.72rem; }
+.nb-harbor-card .nb-card-copy b[hidden] { display:none; }
+.nb-harbor-card>img { width:22%; height:3.8rem; object-fit:contain; }
+.nb-harbor-card:focus-visible { outline:2px solid #186c53; outline-offset:2px; }
+#theme-preview[data-preview-theme="theme-northsea-birch-harbor"] { background:linear-gradient(145deg,#e4f0eb,#fbf6ed 53%,#e6dac5); }
+#theme-preview[data-preview-theme="theme-northsea-birch-harbor"] .account-add-header { grid-template-columns:minmax(3.65rem,max-content) minmax(0,1fr) minmax(3.65rem,max-content); }
+#theme-preview[data-preview-theme="theme-northsea-birch-harbor"] #theme-preview-title { font-size:clamp(.88rem,4.1vw,1.12rem); white-space:normal; }
+#t2-widget-wallpaper[data-preview-skin="northsea_birch_harbor"] :is(.t2-w-4x2,.t2-w-2x2,.t2-w-4x1) {
+  background:#fff7e8 url('assets/birch-grain.svg') center / 12rem; border:1px solid #c1a984; box-shadow:inset 0 0 0 2px #fffcf2;
+}
+#t2-widget-wallpaper[data-preview-skin="northsea_birch_harbor"] .t2-w-plus-orb { color:transparent; background:transparent url('assets/objects/widget-add.webp') center/contain no-repeat; box-shadow:none; }

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 50" width="56" height="50">
+  <!-- Crisp Miniature Nordic Sailboat Waypoint Pin -->
+  <g transform="translate(4, 2)">
+    <line x1="24" y1="2" x2="24" y2="35" stroke="#3E2613" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- Left Jib Sail (White & Navy Stripe) -->
+    <polygon points="22,5 6,32 22,32" fill="#FFFFFF" stroke="#15375E" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="22,13 11,32 16,32 22,21" fill="#1B4678"/>
+    <!-- Right Main Sail -->
+    <polygon points="26,4 43,32 26,32" fill="#1B4678" stroke="#102947" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="26,4 34,32 29,32" fill="#FFFFFF"/>
+    <!-- Curved Oak Hull -->
+    <path d="M4 34 H44 L38 43 H10 Z" fill="#7A4621" stroke="#2D1708" stroke-width="1.6" stroke-linejoin="round"/>
+    <line x1="7" y1="37" x2="41" y2="37" stroke="#E6B95C" stroke-width="1.5"/>
+  </g>
+</svg>

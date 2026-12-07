@@ -1,0 +1,389 @@
+/* A unit is one pixel of the 1024-wide illustrated master. Only the three
+   home surfaces inherit these values; a taller phone reveals more real feed. */
+html[data-ledger-theme="theme-marmalade-suitcase"] .tab-window.home-window, html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home, html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation {
+  --u: min(calc(100vw / 1024), calc(var(--native-page-max-width, 560px) / 1024));
+  --ms-ink: #101c35;
+  --ms-ivory: #fff0c8;
+  --ms-type: "Noto Serif CJK SC", "Songti SC", "SimSun", serif;
+  --ms-paper: url('/web/themes/theme-marmalade-suitcase/assets/home-paddington/wallpaper.webp');
+  --ms-chip: url('./assets/home-paddington/chip-paper.webp');
+  --ms-selected: url('./assets/home-paddington/chip-navy.webp');
+  --ms-nav-height: calc(180 * var(--u));
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] .tab-window.home-window {
+  --home-status-scene-content: none;
+  --home-status-scene: none;
+  --home-status-tint: transparent;
+  background: url('./assets/home-paddington/scene-header.webp') center top / min(100%,var(--native-page-max-width,560px)) auto no-repeat, var(--ms-paper) center top / min(100%,var(--native-page-max-width,560px)) auto;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] .tab-window.home-window::before { content: none; background: none; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home {
+  --hub-edge: 0px; --hub-gap: calc(8 * var(--u));
+  --hub-search-height: calc(132 * var(--u));
+  --budget-nav-clearance: calc(var(--ms-nav-height) + .65rem);
+  background: #f6e6c6 var(--ms-paper) center top / 100% auto;
+  color: var(--ms-ink); font-family: var(--ms-type);
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .ms-station-art {
+  width: 100%; height: max(0px,calc(320 * var(--u) - var(--home-status-inset,0px)));
+  display: block; object-fit: cover; object-position: center bottom;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-search-zone {
+  display: block; position: sticky; top: 0; z-index: 4;
+  margin-top: calc(-24 * var(--u)); padding: 0; background: none; box-shadow: none;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-search-capsule {
+  position: relative; isolation: isolate; display: flex; align-items: center;
+  width: 100%; height: calc(85 * var(--u)); min-height: 0; gap: 0;
+  padding: calc(4 * var(--u)) calc(30 * var(--u)) 0 calc(166 * var(--u));
+  border: 0; border-radius: 0; background: transparent; box-shadow: none;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-search-capsule::before {
+  content: ""; pointer-events: none; position: absolute; z-index: -1;
+  inset: calc(3 * var(--u)) calc(11 * var(--u)) auto; height: calc(100 * var(--u));
+  background: url('./assets/home-paddington/frame-search.webp') center / 100% auto no-repeat;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-omni-icon { display: none; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-omni-copy {
+  flex: 1; font: 700 calc(29 * var(--u))/1.05 var(--ms-type); color: var(--ms-ink);
+  text-align: left; letter-spacing: 0; word-spacing: -.29em; white-space: nowrap;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-omni-cta {
+  width: calc(153 * var(--u)); height: calc(54 * var(--u)); padding: 0; border: 0;
+  background: transparent; box-shadow: none; color: var(--ms-ivory);
+  font: 700 calc(32 * var(--u))/1 var(--ms-type);
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-quick-rail {
+  display: grid; grid-template-columns: 131fr 212fr 60fr 192fr 62fr 292fr;
+  gap: 0; height: calc(46 * var(--u)); padding: 0 calc(42 * var(--u)) 0 calc(35 * var(--u));
+  align-items: center; overflow: visible; background: var(--ms-paper) center / 100% auto;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-rail-label {
+  justify-self: center; margin: 0; color: var(--ms-ink); opacity: 1;
+  font: 700 calc(34 * var(--u))/1 var(--ms-type);
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-rail-chip { position: relative; width: 100%; min-height: 0; height: 100%; padding: 0; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-rail-chip:nth-child(3) { grid-column: 4; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-rail-chip:nth-child(4) { grid-column: 6; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-rail-face {
+  display: grid; place-items: center; width: 100%; height: calc(39 * var(--u)); padding: 0;
+  border: 0; border-radius: 0; background: transparent; box-shadow: none;
+  border-image: var(--ms-chip) 32 65 fill / calc(9 * var(--u)) calc(17 * var(--u));
+  color: var(--ms-ink); font: 700 calc(23.4 * var(--u))/1 var(--ms-type); white-space: nowrap;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-rail-chip + .hub-rail-chip::before, html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-seg-btn + .hub-seg-btn::before {
+  position: absolute; top: 50%; transform: translateY(-52%); content: "|";
+  color: #483421; pointer-events: none; font: 600 calc(25 * var(--u))/1 Georgia,serif;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-rail-chip + .hub-rail-chip::before { left: calc(-34 * var(--u)); }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-rail-face :is(svg,.hub-rail-dot) { display: none; }
+
+/* Four duffle pockets. Prop and lettering retain independent hit targets' content. */
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-primary {
+  display: grid; align-items: stretch; grid-template-columns: 262fr 241fr 238fr 249fr;
+  gap: calc(5 * var(--u)); height: calc(196 * var(--u)); box-sizing: border-box;
+  padding: calc(4 * var(--u)) calc(9 * var(--u)) 0; background: none;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-primary .hub-service {
+  display: block; position: relative; width: 100%; height: 100%; min-height: 0; padding: 0;
+  border: 0; border-radius: 0; box-shadow: none;
+  background: none;
+  border-image: url('./assets/home-paddington/plaque.webp') 100 140 fill / calc(26 * var(--u)) calc(36 * var(--u));
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-primary .hub-icon {
+  position: absolute; height: calc(124 * var(--u)); width: 83%;
+  inset: auto auto calc(67 * var(--u)) 50%; transform: translateX(-50%);
+  background: none; border: 0; border-radius: 0; box-shadow: none;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-primary [data-service="books"] .hub-icon { height: calc(116 * var(--u)); bottom: calc(70 * var(--u)); }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-primary [data-service="aa"] .hub-icon { width: 77%; bottom: calc(80 * var(--u)); }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-primary [data-service="reimburse"] .hub-icon { height: calc(133 * var(--u)); bottom: calc(70 * var(--u)); }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-primary [data-service="budget"] .hub-icon { height: calc(119 * var(--u)); bottom: calc(70 * var(--u)); }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-icon > img { width: 100%; height: 100%; object-fit: contain; object-position: center bottom; filter: none; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-primary .hub-label {
+  position: absolute; inset: auto 0 calc(13 * var(--u)); color: var(--ms-ivory);
+  font: 700 calc(37 * var(--u))/1 var(--ms-type); text-align: center;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-primary .hub-badge:not([hidden]) { top: 0; right: 0; left: auto; z-index: 2; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-body { min-height: 0; padding: 0 0 var(--budget-nav-clearance); border: 0; border-radius: 0; background: none; box-shadow: none; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-services {
+  display: grid; position: relative; align-items: stretch; box-sizing: border-box;
+  grid-template: repeat(2,minmax(0,1fr)) / repeat(5,minmax(0,1fr));
+  height: calc(342 * var(--u)); gap: 0; margin: calc(-2 * var(--u)) 0 0;
+  padding: calc(12 * var(--u)) calc(36 * var(--u)) calc(29 * var(--u));
+  background: url('./assets/home-paddington/board-services.webp') center top / 100% auto no-repeat;
+  border: 0; border-radius: 0; box-shadow: none;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-services .hub-service {
+  display: grid; grid-template: minmax(0,1fr) calc(36 * var(--u)) / minmax(0,1fr); place-items: end center;
+  position: relative; width: 100%; height: 100%; min-height: 0; padding: 0; gap: 0;
+  border: 0; background: transparent; box-shadow: none;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-services .hub-icon {
+  display: block; width: 94%; height: 100%; align-self: end;
+  background: none; box-shadow: none; border: 0; border-radius: 0;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-services .hub-icon img { object-position: center bottom; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-services .hub-service:nth-child(-n+5) .hub-icon { margin-bottom: calc(4 * var(--u)); }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-services [data-service="subscriptions"] .hub-icon { height: calc(133 * var(--u)); }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-services [data-service="wishes"] .hub-icon { height: calc(121 * var(--u)); }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-services [data-service="calendar"] .hub-icon { width: 79%; height: calc(103 * var(--u)); }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-services [data-service="cooling"] .hub-icon { width: 104%; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-services .hub-label {
+  align-self: center; margin: 0; padding: 0; color: #21180c; text-align: center;
+  font: 700 calc(24 * var(--u))/1.08 var(--ms-type); letter-spacing: 0; white-space: nowrap;
+}
+
+/* The stitched rim is nine-sliced so extra live rows grow the paper, not the hardware. */
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-cockpit {
+  position: relative; z-index: 1; margin: calc(-23 * var(--u)) 0 0; padding: 0;
+  border: 0; border-radius: 0; background: none; box-shadow: none;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home #hub-month-budget {
+  display: block; position: relative; overflow: visible; isolation: isolate;
+  margin: 0; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home #hub-month-budget::before {
+  content: ""; position: absolute; inset: calc(-9 * var(--u)) 0 0; z-index: -1; pointer-events: none;
+  border-image: url('./assets/home-paddington/frame-cockpit.webp') 125 145 110 fill /
+    calc(59 * var(--u)) calc(69 * var(--u)) calc(52 * var(--u));
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-stage-btn {
+  display: block; width: 100%; min-height: calc(324 * var(--u)); text-align: left;
+  padding: calc(32 * var(--u)) calc(50 * var(--u)) calc(16 * var(--u));
+  border: 0; border-radius: 0; background: transparent; color: var(--ms-ink);
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-stage-btn:not(.is-unconfigured)::after { content: none; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-stage-eyebrow {
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: nowrap; gap: 0;
+  min-height: calc(47 * var(--u)); margin: 0; padding: 0 calc(24 * var(--u)) calc(3 * var(--u));
+  border-bottom: max(.5px,calc(1 * var(--u))) solid #9273408a;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-eyebrow-left { display: flex; align-items: center; gap: calc(26 * var(--u)); flex-wrap: nowrap; min-width: 0; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-stage-title { font: 700 calc(41 * var(--u))/1.02 var(--ms-type); letter-spacing: .035em; color: var(--ms-ink); white-space: nowrap; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-status-chip {
+  flex: none; display: inline-flex; align-items: center; justify-content: center; gap: calc(6 * var(--u));
+  height: calc(36 * var(--u)); padding-inline: calc(18 * var(--u)); border: 0; border-radius: 0;
+  background: transparent; box-shadow: none; color: #281a0a;
+  border-image: url('./assets/home-paddington/chip-status.webp') 33 64 fill / calc(15 * var(--u)) calc(26 * var(--u));
+  font: 700 calc(22.5 * var(--u))/1 var(--ms-type); white-space: nowrap;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-status-chip i {
+  width: calc(16 * var(--u)); height: calc(16 * var(--u)); border: 0; box-shadow: none;
+  background: url('./assets/home-paddington/status-stud.webp') center / contain no-repeat;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-status-chip.is-danger, html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-status-chip.is-danger i { color: #972a1b; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-status-chip.is-butter { color: #75400e; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-stage-total {
+  display: inline-flex; align-items: center; gap: calc(7 * var(--u));
+  padding-left: calc(34 * var(--u)); margin-left: auto; border-left: 1px solid #493621;
+  color: var(--ms-ink); font: 700 calc(28 * var(--u))/1 var(--ms-type); white-space: nowrap;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-stage-total b { font: 700 calc(34 * var(--u))/.94 "Times New Roman",var(--ms-type); color: inherit; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-stage-total svg { width: calc(24 * var(--u)); height: calc(24 * var(--u)); color: var(--ms-ink); }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-cp-hero {
+  position: relative; display: grid; align-items: center; grid-template-columns: 37.6% 32.5% 29.9%;
+  min-height: calc(117 * var(--u)); margin: 0; padding: 0; gap: 0;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home #hub-month-budget:not(.is-over) .hub-cp-hero { margin-top: calc(-5 * var(--u)); }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home #hub-month-budget:not(.is-over) .hub-stage-btn:not(.is-unconfigured) { padding-bottom: calc(21 * var(--u)); }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-hero-main {
+  grid-column: 1; display: flex; flex-direction: column; align-items: start; justify-content: center;
+  min-width: 0; padding: 0 calc(8 * var(--u)) 0 calc(25 * var(--u)); border-right: max(.4px,calc(1 * var(--u))) dashed #866744;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-safe-cluster { display: contents; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-hero-main, html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-safe-plinth { container-type: inline-size; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-safe-plinth {
+  grid-column: 2; grid-row: 1; display: flex; flex-direction: column; align-items: start;
+  min-width: 0; margin: 0; padding: 0 0 0 calc(31 * var(--u)); border: 0; border-radius: 0;
+  background: transparent; box-shadow: none;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-hero-caption, html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-safe-top {
+  display: flex; align-items: baseline; gap: 0; margin: 0 0 calc(4 * var(--u));
+  color: var(--ms-ink); font: 700 calc(25 * var(--u))/1.02 var(--ms-type);
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-safe-top em { margin: 0; padding: 0; background: none; border: 0; font: inherit; color: inherit; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-safe-top em::before { content: "·"; margin-inline: .08em; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-hero-figure, html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-safe-val {
+  display: inline-flex; align-items: baseline; color: var(--ms-ink);
+  font: 700 calc(65 * var(--u))/.97 Cambria,"Noto Serif",Georgia,var(--ms-type); font-variant-numeric: lining-nums tabular-nums;
+  font-size: min(calc(65 * var(--u)),calc(188cqi / var(--ms-glyphs)));
+  white-space: nowrap;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-hero-figure.is-danger { color: #952f22; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home :is(.hub-hero-figure,.hub-safe-val) :is(.hub-fig-sym,.hub-fig-int,.hub-fig-dec) {
+  margin: 0; padding: 0; font: inherit; letter-spacing: -.025em; color: inherit;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-clay-art {
+  grid-column: 3; grid-row: 1; display: block; position: relative; justify-self: end;
+  width: calc(292 * var(--u)); max-width: none; height: calc(126 * var(--u));
+  margin: 0 calc(-23 * var(--u)) calc(-9 * var(--u)) 0;
+  object-fit: contain; object-position: right center; filter: none; pointer-events: none;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-ruler-block { display: block; position: relative; padding: 0; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-ruler-wrap {
+  position: relative; display: flex; align-items: center; height: calc(74 * var(--u));
+  margin: calc(-7 * var(--u)) calc(93 * var(--u)) 0 calc(62 * var(--u));
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-ruler-wrap::before, html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-ruler-wrap::after {
+  position: absolute; content: ""; top: 50%; transform: translateY(-50%);
+  height: calc(78 * var(--u)); width: calc(94 * var(--u)); pointer-events: none;
+  background: center / contain no-repeat; z-index: 3;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-ruler-wrap::before { left: calc(-63 * var(--u)); background-image: url('./assets/home-paddington/ruler-anchor.webp'); }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-ruler-wrap::after { right: calc(-89 * var(--u)); background-image: url('./assets/home-paddington/ruler-empty.webp'); }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-ruler-track {
+  position: relative; display: block; box-sizing: border-box; width: 100%; height: calc(39 * var(--u));
+  border: 0; overflow: visible; border-radius: 0; background: transparent; box-shadow: none;
+  border-image: url('./assets/home-paddington/ruler-track.webp') 21 72 fill / calc(9 * var(--u)) calc(32 * var(--u));
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .toy25-calendar-fill, html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-ruler-burn {
+  position: absolute; display: block; top: 9%; bottom: 8%; left: 0; height: auto;
+  border-radius: 999px;
+  background: url('./assets/home-paddington/ruler-fill.webp') left center / auto 100% repeat-x; box-shadow: none;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .toy25-calendar-fill { overflow: visible; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .toy25-calendar-fill::after {
+  content: ""; position: absolute; left: 100%; top: 47%; z-index: 2; transform: translate(-48%,-50%);
+  width: calc(106 * var(--u)); height: calc(50 * var(--u));
+  background: url('./assets/home-paddington/ruler-pin.webp') center / contain no-repeat;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-ruler-burn { opacity: .82; filter: saturate(1.15) brightness(.88); }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-ruler-reserved {
+  top: 17%; bottom: 17%; z-index: 1; box-shadow: none;
+  background: url('./assets/home-paddington/ruler-fill.webp') left center / auto 100% repeat-x;
+  filter: saturate(.55) hue-rotate(145deg);
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-ruler-pin { display: contents; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-pin-tag {
+  position: absolute; z-index: 2; top: 50%; left: 43%; transform: translate(-50%,-50%);
+  margin: 0; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none;
+  color: #201807; font: 700 calc(28 * var(--u))/1 var(--ms-type); white-space: nowrap; pointer-events: none;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-ruler-ticks, html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-pin-dot, html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-cockpit-seam { display: none; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-story-row {
+  justify-content: center; min-height: calc(39 * var(--u)); margin-top: calc(3 * var(--u));
+  padding: calc(5 * var(--u)) 0 0; gap: 0 .22em;
+  border-top: max(.5px,calc(1 * var(--u))) solid #94714493;
+  color: var(--ms-ink); font: 700 calc(25 * var(--u))/1.2 var(--ms-type);
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-story-row :is(b,small,.hub-story-sep) { font: inherit; color: inherit; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-story-row :is(b,small) { font-family: Cambria,var(--ms-type); }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-stage-btn.is-unconfigured {
+  display: flex; align-items: center; gap: calc(17 * var(--u));
+  padding: calc(55 * var(--u)) calc(66 * var(--u)); color: var(--ms-ink);
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-unconf-art {
+  content: normal; display: block; width: 21%; height: auto; object-fit: contain; filter: none;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-unconf-title { font: 700 max(.8rem,calc(30 * var(--u)))/1.2 var(--ms-type); color: inherit; text-wrap: balance; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-unconf-sub { color: #54402b; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-cockpit-dock {
+  margin: calc(5 * var(--u)) calc(14 * var(--u)); padding: calc(15 * var(--u)) calc(30 * var(--u));
+  border: 0; border-radius: 0; background: none; box-shadow: none;
+  border-image: var(--ms-chip) 25 45 fill / calc(12 * var(--u)) calc(18 * var(--u)); color: var(--ms-ink);
+}
+
+/* Working filters and their feed remain in document flow. Only the illustrated
+   two-row header sits above it; actions remain reachable below the cards. */
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-channel {
+  position: relative; isolation: isolate; margin: calc(-8 * var(--u)) 0 0; padding: 0 0 calc(14 * var(--u));
+  border: 0; border-radius: 0; background: transparent; box-shadow: none;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-channel::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none; inset: 0 0 auto;
+  width: 100%; aspect-ratio: 2163 / 278;
+  background: url('./assets/home-paddington/frame-ongoing.webp') center top / 100% auto no-repeat;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-sticky-head {
+  display: flex; position: relative; top: auto; z-index: 0; align-items: center; justify-content: space-between;
+  flex: none; gap: calc(10 * var(--u)); height: calc(61 * var(--u));
+  margin: 0; padding: calc(8 * var(--u)) calc(58 * var(--u)) 0 calc(71 * var(--u));
+  border: 0; border-radius: 0; background: none; box-shadow: none;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-crown { flex: none; min-height: 0; margin: 0; padding: 0; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-crown-title { color: var(--ms-ink); font: 700 calc(38 * var(--u))/1.1 var(--ms-type); letter-spacing: 0; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-seg-bar {
+  display: grid; grid-template-columns: 95fr 84fr 86fr 88fr 147fr; align-items: center;
+  width: calc(607 * var(--u)); gap: calc(27 * var(--u)); padding: 0;
+  border: 0; background: transparent; box-shadow: none;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-seg-btn, html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  position: relative; display: flex; align-items: center; justify-content: center; min-width: 0;
+  min-height: 0; height: calc(39 * var(--u)); padding: 0; gap: 0;
+  background: none; border: 0; border-radius: 0; box-shadow: none; color: var(--ms-ink);
+  border-image: var(--ms-chip) 30 58 fill / calc(9 * var(--u)) calc(16 * var(--u));
+  font: 700 calc(23 * var(--u))/1 var(--ms-type); white-space: nowrap;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  color: var(--ms-ivory); border-image: var(--ms-selected) 36 65 fill / calc(9 * var(--u)) calc(18 * var(--u));
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-seg-btn::before { content: none; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-seg-btn + .hub-seg-btn::before { left: calc(-16 * var(--u)); right: auto; bottom: auto; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-seg-btn::after, html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-seg-btn i { display: none; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-seg-btn::after, html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-rail-chip::after {
+  content: ""; position: absolute; display: block; inset: 50% 0 auto; transform: translateY(-50%);
+  height: max(100%,24px); background: none; border: 0;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .ms-motto {
+  display: grid; place-items: center; flex: none; position: relative;
+  width: 79.5%; min-height: calc(44 * var(--u)); margin: 0 auto calc(12 * var(--u)); padding: 0 calc(26 * var(--u));
+  box-sizing: border-box; background: url('./assets/home-paddington/motto-banner.webp') center / contain no-repeat;
+  color: var(--ms-ink); font: 700 calc(23.6 * var(--u))/1.15 var(--ms-type); text-align: center; white-space: nowrap;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-feed { margin-inline: calc(16 * var(--u)); gap: calc(10 * var(--u)); }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-crown-actions { flex-wrap: wrap; padding: calc(14 * var(--u)) calc(26 * var(--u)); }
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-feed .hub-spotlight, html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-feed .hub-ed-sheet, html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home .hub-feed .hub-empty-stage {
+  background: #fbedd2 var(--ms-paper) center / cover; color: var(--ms-ink);
+}
+
+/* Dock and all five hit regions stay anchored to the phone, not to the artwork. */
+html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation.budget-nav, html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation.budget-nav:not([hidden]) {
+  position: fixed; left: 0; right: 0; bottom: 0; top: auto; margin-inline: auto; transform: none;
+  grid-template-columns: repeat(5,minmax(0,1fr)); align-items: stretch;
+  width: min(100%,var(--native-page-max-width,560px)); max-width: none; height: var(--ms-nav-height);
+  box-sizing: border-box; padding: 0 calc(68 * var(--u)); gap: 0;
+  background: url('./assets/home-paddington/dock-nav.webp') center calc(100% + 4 * var(--u)) / 100% auto no-repeat;
+  border: 0; border-radius: 0; box-shadow: none; overflow: visible; contain: none;
+  -webkit-backdrop-filter: none; backdrop-filter: none;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation.budget-nav:not([hidden]) { display: grid; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation.budget-nav::before, html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation .nav-item[aria-current="page"]::before, html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation .nav-item .nav-face::before { content: none; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation .nav-item, html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation .nav-item[aria-current="page"] {
+  position: relative; display: block; min-height: 0; min-width: 0; height: 100%; padding: 0;
+  border: 0; border-radius: 0; color: var(--ms-ivory); background: none; box-shadow: none;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation .nav-item .nav-face, html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation #manual-add .nav-face {
+  display: flex; position: absolute; inset: auto 0 calc(10 * var(--u)); width: 100%; height: auto;
+  flex-direction: column; align-items: center; justify-content: end; gap: 0;
+  margin: 0; padding: 0; border: 0; background: transparent; transform: none;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation .nav-item .nav-face > svg {
+  display: block; flex: none; width: calc(var(--iw) * var(--u)); height: calc(var(--ih) * var(--u));
+  overflow: visible; fill: none; stroke: none; pointer-events: none; filter: none;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation [data-tab="home"] { --iw: 151; --ih: 108; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation [data-tab="ledger"] { --iw: 117; --ih: 112; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation [data-tab="plans"] { --iw: 72; --ih: 117; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation [data-tab="settings"] { --iw: 156; --ih: 106; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation #manual-add { --iw: 161; --ih: 125; z-index: 2; overflow: visible; }
+html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation #manual-add .nav-face > svg { width: calc(161 * var(--u)); height: calc(125 * var(--u)); }
+html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation .nav-item .nav-face > span,
+html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation .nav-item:not([aria-current]) .nav-face > span,
+html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+  position: static; display: grid; place-items: center; box-sizing: border-box; overflow: visible;
+  width: calc(139 * var(--u)); height: calc(44 * var(--u)); margin: 0; padding: 0;
+  clip-path: none; opacity: 1; color: var(--ms-ivory); background: transparent;
+  font: 700 calc(34 * var(--u))/1 var(--ms-type); white-space: nowrap; text-shadow: 0 1px 2px #482718;
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span, html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation #manual-add .nav-face > span {
+  border-image: url('./assets/home-paddington/nav-plate.webp') 70 85 fill / calc(21 * var(--u)) calc(26 * var(--u));
+  filter: drop-shadow(0 0 calc(2.4 * var(--u)) #ffc45e);
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation #manual-add .nav-face > span { width: calc(148 * var(--u)); }
+html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation .nav-item[aria-current="page"] .nav-face > svg, html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation #manual-add .nav-face > svg {
+  filter: drop-shadow(0 0 calc(6 * var(--u)) #ebaf55);
+}
+html[data-ledger-theme="theme-marmalade-suitcase"] #home.service-home :is(.hub-stage-title,.hub-crown-title,.hub-rail-label,.hub-label), html[data-ledger-theme="theme-marmalade-suitcase"] #primary-navigation .nav-face > span {
+  -webkit-text-stroke: calc(.4 * var(--u)) currentColor;
+}

@@ -1,0 +1,397 @@
+/* The 1024-wide printing master is the coordinate system. Art is fitted uniformly;
+   on taller handsets the extra space belongs to the scrollable ledger, not the art. */
+/* Preserve the pre-existing paper outside the home. A typed URL resolves at this
+   sheet, rather than relative to each consumer of the original background shorthand. */
+@property --ndt-original-paper-image {
+  syntax: "<url>";
+  inherits: true;
+  initial-value: url('./assets/paper.svg');
+}
+html[data-ledger-theme="theme-nadoutong-travel"], html[data-ledger-theme="theme-nadoutong-travel"] #first-use {
+  --ndt-original-paper-image: url('/web/themes/theme-nadoutong-travel/assets/paper.svg');
+  --ndt-paper: #fbf8ee var(--ndt-original-paper-image) repeat center / 3.3rem;
+  --t2-canvas: var(--ndt-paper);
+  --t2-coastal-canvas: var(--ndt-paper);
+  --t2-wallpaper-stage: var(--ndt-paper);
+}
+html[data-ledger-theme="theme-nadoutong-travel"] .tab-window.home-window, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home, html[data-ledger-theme="theme-nadoutong-travel"] #primary-navigation {
+  --u: min(calc(100vw / 1024), calc(var(--native-page-max-width, 560px) / 1024));
+  --ndt-nav: calc(151 * var(--u));
+  --budget-nav-clearance: calc(var(--ndt-nav) + env(safe-area-inset-bottom, 0px));
+  --ndt-ink: #191711;
+  --ndt-green: #10351b;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] .tab-window.home-window {
+  --home-status-scene-content: none;
+  --home-status-scene-depth: 0px;
+  --hub-wash: #a9957d;
+  background: #a9957d url('./assets/home-express/wallpaper.webp') center / cover;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] .tab-window.home-window::before, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home::before { content: none; }
+html.native-app[data-ledger-theme="theme-nadoutong-travel"] .home-window > #home.service-home { top: 0; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home {
+  --hub-edge: 0px;
+  --hub-gap: calc(12 * var(--u));
+  --hub-search-height: calc(151 * var(--u));
+  padding: 0;
+  color: var(--ndt-ink);
+  background: #a9957d url('./assets/home-express/wallpaper.webp') center top / 100% auto repeat-y;
+  scroll-padding-top: var(--hub-search-height);
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .ndt-depot-header {
+  display: block; inline-size: 100%; block-size: calc(240 * var(--u)); aspect-ratio: 1024 / 240;
+  object-fit: cover; object-position: 50% 58%; pointer-events: none;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-search-zone {
+  position: sticky; top: 0; z-index: 5;
+  display: block; margin: calc(-31 * var(--u)) 0 calc(-5 * var(--u)); padding: 0; background: transparent;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-search-capsule, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-quick-rail, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-rail-chip, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-rail-face,
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-primary, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-services, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-service, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-body {
+  border: 0; border-radius: 0; box-shadow: none;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-search-capsule {
+  position: relative; display: block; height: calc(93 * var(--u)); min-height: 0; padding: 0;
+  background: url('./assets/home-express/frame-search.webp') center bottom / 100% auto no-repeat;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-omni-icon, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-rail-dot, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-rail-face svg { display: none; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-omni-copy, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-omni-cta {
+  position: absolute; top: calc(33 * var(--u)); height: calc(42 * var(--u)); display: flex; align-items: center;
+  margin: 0; padding: 0; background: none; box-shadow: none; line-height: 1;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-omni-copy {
+  left: 29.3%; right: 17.4%; color: #322e2a; white-space: nowrap;
+  font-size: max(.48rem, calc(22 * var(--u))); font-weight: 640; letter-spacing: -.035em; overflow: visible;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-omni-cta {
+  inset-inline: 83.4% 3.4%; justify-content: center;
+  color: #fffdf2; font-size: max(.63rem, calc(29 * var(--u))); font-weight: 900;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-quick-rail {
+  position: relative; display: grid; grid-template-columns: 17.3% 22.4% 25.2% 34%;
+  justify-content: start; align-items: start; gap: 0; padding: 0; margin: calc(-1 * var(--u)) 0 0;
+  height: calc(61 * var(--u)); overflow: visible;
+  background: url('./assets/home-express/frame-rail.webp') center top / 100% auto no-repeat;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-rail-label, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-rail-chip, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-rail-face {
+  min-width: 0; min-height: 0; margin: 0; padding: 0; border: 0; background: none;
+  box-shadow: none; white-space: nowrap; color: var(--ndt-ink); line-height: 1;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-rail-label {
+  display: grid; place-items: center; padding-left: calc(18 * var(--u)); height: calc(53 * var(--u));
+  font-size: max(.65rem, calc(30 * var(--u))); font-weight: 900; transform: rotate(-2deg);
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-rail-chip { display: grid; align-items: center; height: calc(56 * var(--u)); width: 100%; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-rail-face {
+  display: flex; align-items: center; justify-content: flex-start; height: 100%;
+  padding-left: calc(55 * var(--u)); font-size: max(.46rem, calc(20.6 * var(--u))); font-weight: 800;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-rail-chip:nth-of-type(2) .hub-rail-face { padding-left: calc(101 * var(--u)); }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-rail-chip:nth-of-type(3) .hub-rail-face { padding-left: calc(98 * var(--u)); }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-primary {
+  position: relative; display: grid; grid-template-columns: repeat(4,minmax(0,1fr));
+  align-items: stretch; gap: calc(3 * var(--u)); margin: 0; padding: 0 calc(6 * var(--u)); height: calc(241 * var(--u));
+  background: url('./assets/home-express/plaque.webp') center / 100% auto no-repeat;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-service {
+  position: relative; display: block; width: 100%; height: 100%; min-height: 0;
+  padding: 0; margin: 0; overflow: visible; color: #14120f; background: transparent;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-service .hub-icon {
+  position: absolute; display: block; margin: 0; background: none; pointer-events: none;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-service .hub-icon > img {
+  display: block; width: 100%; height: 100%; max-width: none; object-fit: contain; object-position: center bottom;
+  filter: none;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-primary .hub-icon { left: 6%; bottom: calc(61 * var(--u)); width: 88%; height: calc(161 * var(--u)); }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-primary [data-service="aa"] .hub-icon { left: 5%; width: 92%; height: calc(159 * var(--u)); }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-primary [data-service="reimburse"] .hub-icon { left: 4%; width: 93%; height: calc(166 * var(--u)); }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-primary [data-service="budget"] .hub-icon { left: 2%; width: 96%; height: calc(160 * var(--u)); }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-label {
+  position: absolute; display: block; width: auto; max-width: none; margin: 0; padding: 0;
+  line-height: 1.12; white-space: nowrap; text-align: center; overflow: visible;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-primary .hub-label {
+  inset: auto 1% calc(21 * var(--u)) 3%; font-size: max(.8rem, calc(40 * var(--u))); font-weight: 900;
+  letter-spacing: .012em; -webkit-text-stroke: .018em currentColor;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-badge:not([hidden]) { left: auto; right: calc(9 * var(--u)); top: calc(7 * var(--u)); z-index: 1; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-body { min-height: 0; margin: 0; padding: 0; background: none; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-services {
+  position: relative; display: grid; grid-template: repeat(2,minmax(0,1fr)) / repeat(5,minmax(0,1fr));
+  align-items: stretch; gap: 0; height: calc(335 * var(--u)); padding: calc(49 * var(--u)) calc(48 * var(--u)) calc(12 * var(--u)) calc(51 * var(--u)); margin: calc(-4 * var(--u)) 0 calc(-12 * var(--u));
+  background: url('./assets/home-express/board-services.webp') center / contain no-repeat;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-services .hub-icon { inset: calc(-3 * var(--u)) 1% auto; width: 98%; height: calc(108 * var(--u)); }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-services .hub-service:nth-child(n+6) .hub-icon { top: 0; height: calc(101 * var(--u)); }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-services .hub-label {
+  inset: auto 0 calc(7 * var(--u)); font-size: max(.54rem, calc(23 * var(--u))); font-weight: 900;
+  letter-spacing: .015em; -webkit-text-stroke: .012em currentColor;
+}
+
+/* This is one real budget button. The optional envelopes, warnings and tasks stay
+   in flow; none of the amounts or the elapsed-month cursor are part of the print. */
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-cockpit, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home #hub-month-budget, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-stage-btn {
+  margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; background: none;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-cockpit { position: relative; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home #hub-month-budget { overflow: visible; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-stage-btn {
+  position: relative; display: block; min-height: calc(366 * var(--u)); width: 100%; padding: calc(25 * var(--u)) 0 calc(14 * var(--u));
+  isolation: isolate; text-align: start; color: var(--ndt-ink);
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-stage-btn::before {
+  content: ""; position: absolute; inset: 0 0 auto; z-index: -1; height: calc(366 * var(--u)); pointer-events: none;
+  background: url('./assets/home-express/frame-cockpit.webp') center / contain no-repeat;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-stage-eyebrow { display: block; margin: 0 0 0 calc(87 * var(--u)); padding: 0; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-eyebrow-left { display: flex; align-items: center; flex-wrap: nowrap; gap: calc(54 * var(--u)); height: calc(48 * var(--u)); }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-stage-title {
+  display: inline-flex; align-items: center; gap: calc(7 * var(--u)); color: var(--ndt-green);
+  font-size: max(.83rem, calc(40.5 * var(--u))); font-weight: 900; letter-spacing: .005em; line-height: 1; white-space: nowrap;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-stage-title::before {
+  content: ""; width: calc(56 * var(--u)); height: calc(36 * var(--u));
+  background: url('./assets/home-express/n-mark.webp') center / contain no-repeat;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-status-chip {
+  display: inline-flex; height: calc(40 * var(--u)); min-width: calc(221 * var(--u)); align-items: center; justify-content: center;
+  gap: calc(8 * var(--u)); margin: 0; padding: 0 calc(9 * var(--u)); border: 0; border-radius: 0;
+  background: url('./assets/home-express/stamp.webp') center / contain no-repeat;
+  color: #962116; box-shadow: none; font-size: max(.46rem, calc(19.5 * var(--u))); font-weight: 830; line-height: 1; white-space: nowrap;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-status-chip i { display: grid; place-items: center; width: calc(14 * var(--u)); height: 1em; background: none; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-status-chip i::after { content: "●"; font-size: .76em; line-height: 1; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-stage-total {
+  display: flex; align-items: center; justify-content: center; gap: calc(6 * var(--u)); width: fit-content;
+  min-width: calc(226 * var(--u)); height: calc(35 * var(--u)); margin: 0; padding: 0 calc(12 * var(--u)); border: 0; border-radius: 0;
+  background: url('./assets/home-express/budget-chip.webp') center / contain no-repeat;
+  color: #141b13; box-shadow: none; font-size: max(.5rem, calc(21 * var(--u))); font-weight: 780; line-height: 1;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-stage-total b { color: inherit; font-size: 1.1em; font-weight: 830; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-stage-total svg { color: inherit; width: calc(19 * var(--u)); height: calc(18 * var(--u)); }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-cp-hero {
+  display: grid; grid-template-columns: calc(291 * var(--u)) calc(253 * var(--u)); align-items: start; justify-content: start;
+  gap: 0; margin: calc(7 * var(--u)) 0 0 calc(111 * var(--u)); padding: 0; min-height: calc(89 * var(--u));
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-hero-main, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-safe-plinth {
+  display: flex; align-items: flex-start; flex-direction: column; justify-content: start;
+  min-width: 0; margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; background: none;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-safe-cluster { display: contents; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-clay-art {
+  display: block; position: absolute; top: calc(-1 * var(--u)); right: calc(2 * var(--u)); z-index: 1; width: calc(385 * var(--u)); height: calc(231 * var(--u));
+  margin: 0; max-width: none; object-fit: contain; object-position: right top; filter: none; pointer-events: none;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-safe-plinth { position: relative; padding-left: calc(29 * var(--u)); }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-safe-plinth::before {
+  content: ""; position: absolute; left: 0; top: calc(13 * var(--u)); bottom: calc(8 * var(--u));
+  border-left: 1px solid #73675d;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-hero-caption, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-safe-top {
+  display: flex; justify-content: flex-start; align-items: baseline; gap: 0; margin: 0; padding: 0;
+  color: #151811; font-size: max(.5rem, calc(21 * var(--u))); font-weight: 800; line-height: 1.2;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-safe-top em {
+  color: inherit; margin: 0; padding: 0; border: 0; background: none; font: inherit;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-safe-top em::before { content: "·"; margin-inline: .09em; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-hero-figure, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-safe-val {
+  display: inline-flex; align-items: baseline; justify-content: start; gap: 0; margin: calc(1 * var(--u)) 0 0;
+  color: #0c2e13; font-family: Arial, var(--t2-font-sans); font-size: calc(59 * var(--u));
+  font-weight: 900; line-height: 1.02; letter-spacing: -.042em; white-space: nowrap;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home :is(.hub-hero-figure,.hub-safe-val) :is(.hub-fig-int,.hub-fig-dec,.hub-fig-sym) {
+  color: inherit; margin: 0; font: inherit; letter-spacing: inherit;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home :is(.hub-hero-figure,.hub-safe-val) .hub-fig-sym { font-size: .78em; margin-right: .04em; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-hero-figure.is-danger { color: #a03221; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-hero-figure {
+  font-size: min(calc(59 * var(--u)), calc(533 * var(--u) / var(--ndt-characters, 9))); transform: scaleX(.92); transform-origin: left;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-safe-val {
+  font-size: min(calc(59 * var(--u)), calc(424 * var(--u) / var(--ndt-characters, 7))); transform: scaleX(.87); transform-origin: left;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-ruler-block { position: relative; display: block; margin: calc(1 * var(--u)) 0 0; padding: 0; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-ruler-block::before {
+  content: "快递包裹追踪路线"; position: absolute; top: calc(6 * var(--u)); left: calc(80 * var(--u)); display: grid;
+  place-items: center; width: calc(174 * var(--u)); height: calc(32 * var(--u)); padding: 0; color: #fffdf3;
+  background: url('./assets/home-express/ruler-label.webp') center / contain no-repeat;
+  font-size: max(.43rem, calc(17 * var(--u))); font-weight: 800; line-height: 1;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-ruler-wrap { display: block; position: relative; width: calc(530 * var(--u)); height: calc(105 * var(--u)); margin: 0 0 0 calc(280 * var(--u)); }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-ruler-track {
+  position: absolute; inset: calc(48 * var(--u)) 0 auto; height: calc(13 * var(--u)); border: 0; border-radius: 100vmax;
+  overflow: hidden; background: none; box-shadow: none;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-ruler-track::before, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .toy25-calendar-fill, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-ruler-burn, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-ruler-reserved {
+  position: absolute; inset: 0 auto 0 0; display: block; height: 100%; border: 0; border-radius: 0;
+  background: url('./assets/home-express/ruler-fill.webp') left center / auto 100% repeat-x;
+  box-shadow: none; opacity: 1;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-ruler-track::before { content: ""; width: 100%; filter: grayscale(1) brightness(.83); }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-ruler-burn { filter: brightness(.64); }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-ruler-reserved { filter: hue-rotate(93deg) saturate(.7); }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-ruler-ticks, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-pin-dot { display: none; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .ndt-stations {
+  position: absolute; top: calc(30 * var(--u)); left: calc(-25 * var(--u)); width: calc(497 * var(--u));
+  display: flex; justify-content: space-between; align-items: flex-start; pointer-events: none;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .ndt-stations > span {
+  display: grid; justify-items: center; align-content: start; row-gap: calc(1 * var(--u));
+  color: #121910; font-size: max(.46rem, calc(20 * var(--u))); font-weight: 850; line-height: 1.1;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .ndt-stations img { width: calc(52 * var(--u)); height: calc(50 * var(--u)); object-fit: contain; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-ruler-pin {
+  position: absolute; top: calc(12 * var(--u)); right: auto; margin-left: calc(15 * var(--u)); transform: none; pointer-events: none;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-pin-tag {
+  display: grid; place-items: center; width: calc(108 * var(--u)); height: calc(42 * var(--u)); padding: 0 0 calc(9 * var(--u)); margin: 0;
+  border: 0; border-radius: 0; color: #fff; box-shadow: none;
+  background: url('./assets/home-express/ruler-pin.webp') center / contain no-repeat;
+  font-size: max(.47rem, calc(20 * var(--u))); font-weight: 800; line-height: 1;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-story-row {
+  display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: calc(5 * var(--u)) calc(9 * var(--u));
+  min-height: calc(34 * var(--u)); margin-inline: 7% 10%; padding: 0; border: 0;
+  color: #211e1b; font-size: max(.47rem, calc(20 * var(--u))); font-weight: 690; line-height: 1.2;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-story-row b { color: inherit; font-size: 1.08em; font-weight: 820; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-story-row small { color: inherit; font: inherit; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-env-strip { margin: calc(15 * var(--u)) calc(64 * var(--u)) 0; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-stage-btn.is-unconfigured {
+  display: grid; grid-template-columns: minmax(0,1fr); gap: calc(16 * var(--u)); align-content: center; justify-items: start;
+  padding: calc(38 * var(--u)) calc(370 * var(--u)) calc(35 * var(--u)) calc(100 * var(--u)); min-height: calc(366 * var(--u));
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-stage-btn.is-unconfigured::before { height: 100%; background-size: contain; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-unconf-art { position: absolute; right: 3%; top: 10%; width: 32%; height: 80%; object-fit: contain; filter: none; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-unconf-copy { display: grid; gap: calc(9 * var(--u)); min-width: 0; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-unconf-title { color: var(--ndt-green); font-size: max(.76rem,calc(32 * var(--u))); line-height: 1.25; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-unconf-sub { font-size: max(.58rem,calc(21 * var(--u))); line-height: 1.35; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .is-unconfigured .hub-micro-pill {
+  min-width: calc(164 * var(--u)); color: #fff; box-shadow: none;
+  background: url('./assets/home-express/ruler-label.webp') center / contain no-repeat;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-cockpit-seam { display: none; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-cockpit-dock { margin: 0 calc(14 * var(--u)) calc(5 * var(--u)); }
+
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-channel {
+  margin: 0; padding: 0 0 calc(var(--budget-nav-clearance) + .75rem); border: 0;
+  border-radius: 0; box-shadow: none; background: transparent;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-sticky-head {
+  display: grid; grid-template-columns: 25.7% minmax(0,1fr); align-items: center;
+  position: sticky; top: var(--hub-search-height); z-index: 3; min-height: calc(52 * var(--u));
+  margin: calc(-2 * var(--u)) 0 0; padding: calc(4 * var(--u)) 1.8% 0 0; border: 0; border-radius: 0; box-shadow: none;
+  background: url('./assets/home-express/ongoing-strip.webp') center bottom / 100% auto no-repeat;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-crown, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-crown-main { display: grid; justify-content: stretch; margin: 0; padding: 0; gap: 0; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-crown-title {
+  margin: 0; padding-left: calc(36 * var(--u)); color: #13150e; text-align: center; white-space: nowrap;
+  font-size: max(.64rem, calc(28 * var(--u))); font-weight: 900; line-height: 1;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-live-pill, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-crown-actions { display: none; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-seg-bar {
+  display: grid; grid-template-columns: 12.4fr 13.2fr 13.5fr 13.3fr 20.1fr;
+  align-items: center; gap: 0; width: 100%; padding: 0; border-radius: 0; background: none;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-seg-btn, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  display: grid; place-items: center; min-width: 0; min-height: 0; height: calc(44 * var(--u));
+  margin: 0; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none;
+  color: #211d17; font-size: max(.46rem, calc(20 * var(--u))); font-weight: 650; line-height: 1; white-space: nowrap;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-seg-btn[aria-pressed="true"] { color: #171b11; font-weight: 850; text-decoration: underline; text-decoration-color: #4c7540; text-underline-offset: .17em; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-seg-btn::before, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-seg-btn i { display: none; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .ndt-dispatch {
+  position: relative; display: grid; align-items: center; height: calc(65 * var(--u));
+  background: url('./assets/home-express/motto-banner.webp') center calc(-3 * var(--u)) / 100% auto no-repeat;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .ndt-dispatch #hub-crown-more, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .ndt-dispatch-copy {
+  display: flex; align-items: center; margin: 0; padding: 0 7.6% calc(13 * var(--u)) 17%;
+  border: 0; min-height: 0; height: 100%; width: 100%; background: none; color: #1d1a15;
+  font-size: max(.46rem, calc(22 * var(--u))); font-weight: 720; line-height: 1; white-space: nowrap;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .ndt-dispatch #hub-crown-more[data-hub-more-nav="overview"] { color: transparent; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .ndt-dispatch-copy { position: absolute; inset: 0; pointer-events: none; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home #hub-crown-more:not([data-hub-more-nav="overview"]) + .ndt-dispatch-copy { display: none; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-feed { margin: calc(6 * var(--u)) calc(17 * var(--u)) 0; gap: calc(12 * var(--u)); }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-feed > :first-child { margin-top: 0; }
+/* Tall screens expose the next live record. Use the continuation sheet without
+   suppressing it, substituting the customer's cover photo, or moving the dock. */
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-spotlight {
+  border: 0; border-radius: 0; box-shadow: none;
+  background: url('./assets/home-express/feed-stock.webp') center / contain no-repeat;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-spot-open {
+  justify-content: center; gap: calc(12 * var(--u)); min-height: calc(270 * var(--u));
+  padding: calc(23 * var(--u)) 5.8% calc(26 * var(--u)) 8.5%;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-spot-clay { display: none; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-spot-orb {
+  width: calc(93 * var(--u)); height: calc(91 * var(--u)); background: none; box-shadow: none;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-spot-orb > :is(svg,img) { display: none; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home [data-card^="wish:"] .hub-spot-orb { background: url('./assets/home-express/wishes.webp') center / contain no-repeat; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home [data-card^="payment:"] .hub-spot-orb { background: url('./assets/home-express/calendar.webp') center / contain no-repeat; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home [data-card^="cooling:"] .hub-spot-orb { background: url('./assets/home-express/cooling.webp') center / contain no-repeat; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home [data-card^="iou:"] .hub-spot-orb { background: url('./assets/home-express/iou.webp') center / contain no-repeat; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-spot-open .hub-tag,
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-spot-pct,
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-spot-figs strong {
+  color: var(--ndt-green); background: transparent;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-spot-cta { right: 6%; top: 38%; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-spot-cta-face {
+  height: calc(52 * var(--u)); padding: 0 calc(19 * var(--u)); color: white;
+  background: url('./assets/home-express/ruler-label.webp') center / 100% auto no-repeat; box-shadow: none;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-spot-fill {
+  background: url('./assets/home-express/ruler-fill.webp') left center / auto 100% repeat-x;
+}
+
+html[data-ledger-theme="theme-nadoutong-travel"] #primary-navigation.bottom-nav.budget-nav {
+  bottom: 0; width: min(100%,var(--native-page-max-width,560px)); max-width: var(--native-page-max-width,560px);
+  height: calc(var(--ndt-nav) + env(safe-area-inset-bottom,0px)); min-height: 0;
+  grid-template-columns: 190fr 162fr 236fr 169fr 182fr; align-items: stretch; gap: 0;
+  padding: 0 calc(40 * var(--u)) env(safe-area-inset-bottom,0px) calc(45 * var(--u));
+  border: 0; border-top: calc(13 * var(--u)) solid transparent; border-radius: 0; box-shadow: none; overflow: visible; contain: none;
+  background: url('./assets/home-express/dock-nav.webp') center bottom env(safe-area-inset-bottom,0px) / 100% auto no-repeat border-box,
+              url('./assets/home-express/wallpaper.webp') center bottom / 100% auto no-repeat padding-box;
+  backdrop-filter: none; -webkit-backdrop-filter: none;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #primary-navigation.bottom-nav.budget-nav:not([hidden]) { display: grid; }
+html[data-ledger-theme="theme-nadoutong-travel"] #primary-navigation .nav-item, html[data-ledger-theme="theme-nadoutong-travel"] #primary-navigation .nav-item[aria-current="page"] {
+  position: relative; display: grid; place-items: center; min-width: 0; min-height: 0;
+  margin: 0; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; color: #fffef4;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #primary-navigation .nav-item::before, html[data-ledger-theme="theme-nadoutong-travel"] #primary-navigation .nav-item .nav-face::before { content: none; }
+html[data-ledger-theme="theme-nadoutong-travel"] #primary-navigation .nav-item .nav-face {
+  position: absolute; inset: auto 0 calc(15 * var(--u)); display: flex; flex-direction: column;
+  justify-content: end; align-items: center; gap: calc(2 * var(--u)); width: auto; height: auto;
+  padding: 0; margin: 0; transform: none; border: 0; border-radius: 0; background: none; box-shadow: none;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #primary-navigation .nav-item .nav-face > svg {
+  display: block; flex: none; width: calc(132 * var(--u)); height: calc(85 * var(--u)); max-width: none;
+  margin: 0; padding: 0; fill: none; stroke: none; filter: none; pointer-events: none;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #primary-navigation [data-tab="ledger"] .nav-face > svg { width: calc(104 * var(--u)); height: calc(86 * var(--u)); }
+html[data-ledger-theme="theme-nadoutong-travel"] #primary-navigation [data-tab="plans"] .nav-face > svg { width: calc(108 * var(--u)); height: calc(84 * var(--u)); }
+html[data-ledger-theme="theme-nadoutong-travel"] #primary-navigation [data-tab="settings"] .nav-face > svg { width: calc(132 * var(--u)); height: calc(86 * var(--u)); }
+html[data-ledger-theme="theme-nadoutong-travel"] #primary-navigation #manual-add { z-index: 1; overflow: visible; }
+html[data-ledger-theme="theme-nadoutong-travel"] #primary-navigation #manual-add .nav-face { bottom: calc(17 * var(--u)); gap: 0; }
+html[data-ledger-theme="theme-nadoutong-travel"] #primary-navigation #manual-add .nav-face > svg { width: calc(211 * var(--u)); height: calc(115 * var(--u)); margin-bottom: calc(-2 * var(--u)); overflow: visible; }
+html[data-ledger-theme="theme-nadoutong-travel"] #primary-navigation .nav-item .nav-face > span {
+  position: static; display: block; width: auto; height: auto; padding: 0; margin: 0;
+  opacity: 1; overflow: visible; clip-path: none; transform: none;
+  color: inherit; font-size: max(.62rem, calc(25 * var(--u))); font-weight: 820; line-height: 1.1;
+  white-space: nowrap; text-shadow: 0 1px 1px #13251b; pointer-events: none;
+}
+html[data-ledger-theme="theme-nadoutong-travel"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span { color: #ffdc69; font-weight: 900; }
+html[data-ledger-theme="theme-nadoutong-travel"] #primary-navigation #manual-add .nav-face > span { color: #20190e; font-weight: 900; text-shadow: none; }
+html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home button:focus-visible, html[data-ledger-theme="theme-nadoutong-travel"] #primary-navigation .nav-item:focus-visible { outline: 2px solid #ab6810; outline-offset: -2px; }
+@media (max-width: 350px) {
+  html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-omni-copy, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-rail-face, html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .ndt-dispatch-copy { letter-spacing: -.04em; }
+  html[data-ledger-theme="theme-nadoutong-travel"] #home.service-home .hub-services .hub-label { font-size: max(.48rem, calc(23 * var(--u))); }
+}
+

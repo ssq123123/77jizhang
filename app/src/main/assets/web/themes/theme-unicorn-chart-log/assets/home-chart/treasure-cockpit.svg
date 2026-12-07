@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 748 392" preserveAspectRatio="none" fill="none">
+  <defs>
+    <radialGradient id="mapParch" cx="374" cy="196" r="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBF4E1"/>
+      <stop offset="68%" stop-color="#F3E3BD"/>
+      <stop offset="100%" stop-color="#E4CB96"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Soft warm drop shadow -->
+  <path d="M12 10 L86 7 L94 14 L102 7.5 L218 8 L226 13.5 L234 7.5 L368 7 L375 13 L383 7.5 L516 8 L524 14 L532 8 L646 7.5 L654 13 L662 8 L736 10 L741 68 L734 76 L741 84 L740 198 L733 206 L741 215 L739 316 L733 324 L740 332 L736 382 L652 384 L644 377.5 L636 384 L498 384.5 L490 378 L482 384.5 L344 384 L336 377.5 L328 384 L186 384 L178 378 L170 384 L78 383.5 L70 377.5 L62 383.5 L11 381 L7 318 L14 310 L7 302 L7.5 188 L14.5 180 L7.5 172 L8 74 L14.5 66 L8 58 Z"
+        transform="translate(2, 4)" fill="#4D3518" opacity="0.18"/>
+
+  <!-- Torn antique treasure map parchment -->
+  <path d="M12 10 L86 7 L94 14 L102 7.5 L218 8 L226 13.5 L234 7.5 L368 7 L375 13 L383 7.5 L516 8 L524 14 L532 8 L646 7.5 L654 13 L662 8 L736 10 L741 68 L734 76 L741 84 L740 198 L733 206 L741 215 L739 316 L733 324 L740 332 L736 382 L652 384 L644 377.5 L636 384 L498 384.5 L490 378 L482 384.5 L344 384 L336 377.5 L328 384 L186 384 L178 378 L170 384 L78 383.5 L70 377.5 L62 383.5 L11 381 L7 318 L14 310 L7 302 L7.5 188 L14.5 180 L7.5 172 L8 74 L14.5 66 L8 58 Z"
+        fill="url(#mapParch)" stroke="#352412" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <!-- Inner double-line nautical chart frame -->
+  <rect x="20" y="19" width="708" height="354" rx="4" stroke="#B79A66" stroke-width="1" stroke-dasharray="14 6" opacity="0.58"/>
+
+  <!-- Subtle antique coastline & rhumb lines etched into parchment -->
+  <path d="M240 128 C272 118 308 134 328 160 C346 184 320 218 286 226 C252 234 226 208 232 178 Z"
+        fill="#EBD7A8" fill-opacity="0.45" stroke="#BA9B65" stroke-width="1.1" opacity="0.55"/>
+  <path d="M26 292 C58 278 96 294 114 326 L26 356 Z"
+        fill="#EBD7A8" fill-opacity="0.42" stroke="#BA9B65" stroke-width="1.1" opacity="0.5"/>
+  <path d="M642 78 C674 68 708 86 724 114 L724 176 C694 166 664 142 642 78 Z"
+        fill="#EBD7A8" fill-opacity="0.4" stroke="#BA9B65" stroke-width="1.1" opacity="0.48"/>
+
+  <!-- Hand-drawn cartographic mountain peaks -->
+  <g stroke="#9E7E4B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.55">
+    <path d="M38 336 L48 320 L58 336 M53 336 L64 318 L75 336"/>
+    <path d="M262 172 L272 156 L282 172 M277 172 L288 158 L298 172"/>
+    <path d="M674 118 L684 103 L694 118 M689 118 L700 105 L710 118"/>
+  </g>
+
+  <!-- Faint rhumb lines -->
+  <g stroke="#C2A570" stroke-width="0.9" stroke-dasharray="5 5" opacity="0.48">
+    <line x1="200" y1="88" x2="540" y2="310"/>
+    <line x1="180" y1="268" x2="520" y2="96"/>
+    <line x1="340" y1="44" x2="340" y2="348"/>
+  </g>
+</svg>

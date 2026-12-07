@@ -1,0 +1,80 @@
+html[data-ledger-theme="theme-17"],html[data-ledger-theme="theme-17"] #first-use {
+  color-scheme:light;accent-color:#377950;
+  --isle-ink:#312d27;--isle-fern:#286343;--isle-sand:#fffaf1;--isle-wood:#caa576;
+  --isle-leaf:linear-gradient(138deg,#5c9b4a,#337749 70%,#256740);
+  --isle-stitch:url('../assets/vip-damask.svg');
+  --t2-canvas-base:#fbfcf5;--t2-canvas-flat:#f8faf3;--t2-home-canvas:#f9f6ee;
+  --t2-canvas-glow-peach:#e1efdc;--t2-canvas-glow-cream:#fff2df;
+  --t2-canvas-wash:linear-gradient(160deg,#edf5e9,#fffbf3 53%,#f8f6ef);--t2-canvas:var(--t2-canvas-wash);
+  --t2-surface:#fffefa;--t2-surface-soft:#fffcf6;--t2-surface-peach:linear-gradient(130deg,#fffaec,#fff0db);
+  --t2-ink:var(--isle-ink);--t2-ink-2:#555244;--t2-muted:#6f6a5d;--t2-faint:#8b8879;
+  --t2-line:#e8e4d6;--t2-line-strong:#cfcdbb;--t2-grabber:#afc7ae;
+  --t2-well:#ecf1e5;--t2-well-soft:#f4f6ed;--t2-well-hover:#e4ecd9;--t2-well-active:#dbe6d0;--t2-track:#e4e7d9;
+  --t2-glass:#fffdf8f5;--t2-glass-border:#ffffffed;--t2-scrim:#283c3660;--t2-scrim-strong:#203a337e;
+  --t2-accent:#d6492d;--t2-accent-strong:#bb3d26;--t2-accent-deep:#a33523;
+  --t2-accent-soft:#ffeadf;--t2-accent-soft-2:#ffdfce;--t2-accent-border:#edb599;
+  --t2-cta:linear-gradient(115deg,#fc9250,#e45538 78%);--t2-cta-press:linear-gradient(110deg,#dd7842,#c6472d);
+  --t2-cta-shadow:inset 0 1px #ffd2a7,0 2px 5px #9b644337;--t2-cta-shadow-sm:inset 0 1px #ffcfaf,0 1px 3px #a06a4126;
+  --t2-mint-bg:#dcf1df;--t2-mint-soft:#eff8ed;--t2-mint-ink:#236943;--t2-mint-edge:#9dcda6;--t2-mint-cta:var(--isle-leaf);--t2-mint-shadow:0 2px 4px #548a5b32;
+  --t2-peach-bg:#ffe6db;--t2-peach-tint:#fff4e8;--t2-peach-ink:#aa4128;--t2-peach-edge:#efb89c;
+  --t2-sky-bg:#ddf1f4;--t2-sky-soft:#eef7f5;--t2-sky-ink:#286a80;--t2-sky-edge:#aad1d4;
+  --t2-butter-bg:#fff0c4;--t2-butter-soft:#fff7df;--t2-butter-ink:#78551d;--t2-butter-edge:#e8c87e;--t2-butter-fill:#e7b856;--t2-butter-cta:linear-gradient(115deg,#f8d67e,#e1ad50);
+  --t2-lavender-bg:#f1e9f2;--t2-lavender-ink:#745878;--t2-lavender-edge:#dac6d9;
+  --t2-danger:#cc4d37;--t2-danger-ink:#af3828;--t2-danger-soft:#ffebe3;--t2-danger-press:#983222;
+  --t2-shadow-card:0 1px 3px #65724d1b,0 4px 9px #5c703b11;--t2-shadow-soft:0 2px 5px #4d614223;
+  --t2-shadow-pill:inset 0 1px #fff,0 2px 4px #594d3725;--t2-shadow-modal:0 8px 30px #293f3540;--t2-focus-ring:0 0 0 3px #6aaf8180;
+  --hm-brand:var(--t2-accent);--hm-brand-tint:var(--t2-peach-tint);
+}
+html[data-ledger-theme="theme-17"] .tab-window:not(.home-window),#manual .manual-toolbar {background:var(--t2-canvas-wash)}
+html[data-ledger-theme="theme-17"] .ledger-window,#ledger .ledger-folder,#manual .manual-folder {
+  --folder-desk:#e4eee1;--folder-paper:#fffdf5;--folder-stock:#deecd9;--folder-backing-deep:#33714e;--folder-backing-mid:#77a981;--folder-tear-dash:#a0b49e;--folder-accent:#bf502e;
+}
+#ledger .ledger-scroll,#manual,#plans,#settings.profile-page {background:var(--t2-canvas-wash);color:var(--isle-ink)}
+#ledger .ledger-folder .summary,#manual .manual-card.manual-folder-paper {background:linear-gradient(125deg,#fffdf7f5,#fff8ede8),url('../assets/budget-paper.webp') center/cover}
+#ledger .ledger-leaf path,#manual .manual-leaf path {stroke:#97b298}
+#ledger #ledger-book-chip[data-book-icon="daily"] .book-chip-icon {background:transparent url('../assets/objects/notebook.webp') center/contain no-repeat}
+#ledger #ledger-book-chip[data-book-icon="daily"] .book-chip-icon > * {visibility:hidden}
+html[data-ledger-theme="theme-17"] .empty-state::before,#ledger .empty-state::before {content:"";background:transparent url('../assets/objects/map.webp') center/contain no-repeat;box-shadow:none}
+#manual .manual-hero-ring {background:var(--isle-stitch) center/2.25rem,#edf4e5;border-color:#bfceb6}
+#manual #manual-all .manual-all-orb {background:transparent url('../assets/objects/map.webp') center/contain no-repeat;box-shadow:none}
+#manual #manual-all .manual-all-dots {visibility:hidden}
+#manual .manual-keypad-dock {background:linear-gradient(135deg,#e0eee0e3,#ecf3e2ee),var(--isle-stitch) center/2.2rem,#e6f0de;border-color:#b6cbb3}
+#manual .manual-kp-key {background:linear-gradient(150deg,#fffef8,#fff6e3);color:var(--isle-ink);border:1px solid #dacfb5;border-radius:.8rem;box-shadow:inset 0 1px #fff,0 2px #b9bb9e;font-variant-numeric:tabular-nums}
+#manual .manual-kp-key.is-op,#manual[data-direction="income"] .manual-kp-key.is-op {background:#d4ead3;color:#205e3e}
+#manual .manual-kp-key.is-back,#manual[data-direction="income"] .manual-kp-key.is-back {background:#ffe5d9;color:#974229}
+#manual button.manual-kp-submit,#manual button.manual-kp-submit[data-kp-mode="equals"] {background:var(--isle-leaf);color:white;border:1px solid #3e764f;border-radius:.85rem;box-shadow:inset 0 1px #a3c998,0 2px #346846}
+#manual .manual-kp-key:active,#manual button.manual-kp-submit:active {box-shadow:inset 0 2px 3px #53604442}
+#manual .manual-figure,#manual .manual-amount-pretty {font-variant-numeric:tabular-nums}
+#plans .card,#settings .profile-section {background:var(--t2-surface);border-color:var(--t2-line)}
+#plans .plan-no-goals::before {content:"";display:inline-block;vertical-align:middle;margin-inline-end:.35em;width:1.8em;height:1.65em;background:url('../assets/objects/wishes.webp') center/contain no-repeat}
+#plans .plan-pill[onclick*="'rent'"] {--isle-preset:url('../assets/category-icons/rent.png')}
+#plans .plan-pill[onclick*="'utilities'"] {--isle-preset:url('../assets/category-icons/water-bill.png')}
+#plans .plan-pill[onclick*="'phone'"] {--isle-preset:url('../assets/category-icons/phone.png')}
+#plans .plan-pill[onclick*="'internet'"] {--isle-preset:url('../assets/category-icons/internet.png')}
+#plans .plan-pill[onclick*="'subscription'"] {--isle-preset:url('../assets/category-icons/subscription.png')}
+#plans .plan-presets .plan-pill span[aria-hidden] {display:inline-block;width:1.2rem;height:1.2rem;vertical-align:middle;font-size:0;background:transparent var(--isle-preset) center/contain no-repeat}
+#settings .profile-account {background:linear-gradient(100deg,#f9fcf2 40%,#ecf5e5db 78%,#e4efd8c2),var(--isle-stitch) right center/2.4rem;border:1px solid #d7e4cf}
+#settings .profile-avatar[src$="/profile-avatar.webp"] {background:transparent;object-fit:contain}
+#settings #profile-recognition-entry {--isle-menu:url('../assets/objects/reimburse.webp')}
+#settings #profile-invite-entry {--isle-menu:url('../assets/objects/gift.webp')}
+#settings #profile-memory-lane {--isle-menu:url('../assets/objects/notebook.webp')}
+#settings #backup {--isle-menu:url('../assets/objects/budget.webp')}
+#settings #profile-theme {--isle-menu:url('../assets/objects/house.webp')}
+#settings #profile-theme {grid-template-columns:var(--profile-icon-col) max-content minmax(0,1fr)}
+#settings #profile-theme .profile-tool-tail {justify-self:stretch;justify-content:flex-end}
+#settings #profile-theme-name {min-inline-size:0;line-height:1.25}
+#settings #profile-app-lock,#settings #profile-privacy {--isle-menu:url('../assets/objects/iou.webp')}
+#settings #profile-feedback {--isle-menu:url('../assets/objects/aa.webp')}
+#settings #profile-about {--isle-menu:url('../assets/objects/isabelle.webp')}
+#settings :is(#profile-recognition-entry,#profile-invite-entry,#profile-memory-lane,#backup,#profile-theme,#profile-app-lock,#profile-privacy,#profile-feedback,#profile-about) > .profile-icon {background:transparent var(--isle-menu) center/contain no-repeat;box-shadow:none}
+#settings :is(#profile-recognition-entry,#profile-invite-entry,#profile-memory-lane,#backup,#profile-theme,#profile-app-lock,#profile-privacy,#profile-feedback,#profile-about) > .profile-icon > * {visibility:hidden}
+#account-profile .account-profile-membership {background-image:var(--isle-stitch),linear-gradient(120deg,#e7f3dc,#fff1cf)}
+#sheet,#record[open],.sheet-card,.modal-card {background-color:var(--t2-surface);border-color:#d9e1ce}
+#sheet .sheet-close {background:var(--t2-well);color:var(--isle-fern)}
+#sheet .month-grid-cell.is-selected {background:var(--isle-leaf);color:white}
+#sheet .month-grid-cell.is-selected :is(strong,b,span) {color:inherit}
+body.native-app .toast {background:#2d563f;color:#fffdf3;border:1px solid #a2c8a3}
+.bells-dot {background:linear-gradient(140deg,#599c66 42%,#fbd080 43% 75%,#9bd4e3 76%)}
+#t2-widget-wallpaper[data-preview-skin="bells_island"] {background:#dcebd9 url('../assets/budget-window.webp') center/cover}
+#t2-widget-wallpaper[data-preview-skin="bells_island"] :is(.t2-w-4x2,.t2-w-2x2) {background:linear-gradient(125deg,#fffcf1,#eff5e6);border-color:#c2d3b9;box-shadow:inset 0 -2px #dbe7ca}
+#t2-widget-wallpaper[data-preview-skin="bells_island"] .t2-w-plus-orb {color:transparent;background:transparent url('../assets/objects/plus.webp') center/contain no-repeat;box-shadow:none}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 44" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="purpSwallow" x1="0" y1="4" x2="320" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#AA55FF"/>
+      <stop offset="55%" stop-color="#8D36EB"/>
+      <stop offset="100%" stop-color="#7421CF"/>
+    </linearGradient>
+  </defs>
+  <path d="M4 6H317L303 23L317 40H4V6Z" fill="#5712A3" transform="translate(0 2.5)"/>
+  <path d="M4 4H317L303 21.5L317 39H4V4Z" fill="url(#purpSwallow)" stroke="#F4E3FF" stroke-width="1.6" stroke-linejoin="round"/>
+  <line x1="8" y1="7" x2="309" y2="7" stroke="#DFB8FF" stroke-width="1.6" opacity="0.65"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 44">
+  <!-- Billionaire cursive signature + square vermilion seal -->
+  <g fill="none" stroke="#1e2420" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 28 C20 10, 28 10, 24 27 C22 35, 32 16, 40 22 C46 27, 50 14, 58 24 C65 32, 76 18, 88 23 C98 27, 112 22, 126 20" stroke-width="2.1"/>
+    <path d="M18 35 C46 31, 84 30, 128 32" stroke-width="1.1" opacity="0.65"/>
+    <circle cx="46" cy="11" r="1.4" fill="#1e2420" stroke="none"/>
+  </g>
+  <!-- Square Vermilion Chop Seal on Right -->
+  <g transform="translate(140 4)">
+    <rect x="1" y="1" width="34" height="34" rx="2.5" fill="#fbf2ee" stroke="#b02a24" stroke-width="2.2"/>
+    <rect x="4" y="4" width="28" height="28" rx="1" fill="none" stroke="#b02a24" stroke-width="0.9"/>
+    <!-- Crisp seal-script style strokes inside chop -->
+    <path d="M9 11 H27 M18 7 V16 M10 16 H26 V27 H10 Z M15 16 V27 M21 16 V27 M10 21.5 H26" fill="none" stroke="#b02a24" stroke-width="1.55"/>
+  </g>
+</svg>

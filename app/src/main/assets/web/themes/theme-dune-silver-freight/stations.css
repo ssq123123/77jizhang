@@ -1,0 +1,187 @@
+/* Manifest pad: the scorers, dates, switches and status badges come from the shared controllers. */
+html[data-ledger-theme="theme-dune-silver-freight"] :is(.ledger-window,.manual-folder,.ledger-folder) {
+  --folder-desk:#f0e8df;--folder-paper:#fffdfa;--folder-stock:#e1d8cd;--folder-backing-deep:#716a61;
+  --folder-backing-mid:#a79e93;--folder-tear-dash:#c8b9a8;--folder-accent:var(--ds-orange);
+}
+#ledger .ledger-scroll,#manual,#plans,#settings.profile-page {background:var(--t2-canvas)}
+#ledger .ledger-paper {
+  background:linear-gradient(90deg,#b3a79b 0 2px,#faf3e9 2px 5px,transparent 5px),#fffdf9;
+  box-shadow:0 .16rem .48rem #594a3923;
+}
+#ledger .ledger-masthead-wrap {
+  background:var(--ds-mark) left 1rem top .2rem/3.6rem .13rem no-repeat,
+    linear-gradient(100deg,#fffbf4 46%,#fffbf2df 67%,#fff8eea0),url("assets/objects/manifest.webp") right .35rem bottom/auto 84% no-repeat,#f4e9dd;
+  border-bottom:1px solid var(--ds-rule);
+}
+#ledger .ledger-day,#ledger .transaction.entry {border-color:var(--ds-rule);font-variant-numeric:tabular-nums}
+#ledger :is(.month-stepper-capsule,.book-switcher-pill,.ledger-batch-trigger),#ledger .ledger-title .detail-back {color:var(--ds-ink);background:var(--ds-metal);border:1px solid var(--ds-metal-edge);box-shadow:var(--ds-machined)}
+#ledger .ledger-leaf {stroke:#ab9e90}
+#ledger .ledger-mini-bars i.is-hi {background:#c46228}
+#record-panel.record-page,#import,#screenshot-review {--record-paper:#fffcf7;--record-rule:#d3c6b7;--record-muted:#675d53;--record-action:var(--ds-orange)}
+#record-panel :is(.voucher-card,.record-paper,.record-check),#import .voucher-card,#screenshot-review .shot-summary {
+  background:var(--ds-mark) left .75rem top .25rem/2.3rem .14rem no-repeat,var(--ds-panel);
+  border-color:var(--ds-rule);box-shadow:var(--ds-machined);
+}
+#record-panel .voucher-amount-stage,#import .voucher-amount-stage {
+  background:linear-gradient(100deg,#fffaf1 50%,#faf2e7e6 73%,#f4e8debd),url("assets/objects/receipt.webp") right .5rem center/auto 78% no-repeat;
+  border-block-end:1px dashed #d0bca9;
+}
+#manual .manual-folder-paper,#manual .manual-card {
+  background:var(--ds-mark) left .8rem top .2rem/2.9rem .14rem no-repeat,var(--ds-panel);
+  border-color:#cabdb0;box-shadow:var(--ds-machined);
+}
+#manual .manual-hero-ring {
+  background:radial-gradient(ellipse at 32% 18%,#fffdf8,#e8dfd3 70%,#c6b9ab);
+  border:1px solid #c0b2a2;box-shadow:inset 0 1px white,0 1px 2px #68574833;
+}
+#manual #manual-all .manual-all-orb {background:transparent url("assets/objects/bearing.webp") center/contain no-repeat;box-shadow:none}
+#manual #manual-all .manual-all-dots {visibility:hidden}
+#manual :is(.manual-kp-chip,.manual-hero-swap-chip) {background:var(--ds-metal);color:#7e451e;border:1px solid #d7c7b6}
+#manual .manual-keypad-dock {
+  background:var(--ds-mark) left .86rem top .16rem/3.1rem .16rem no-repeat,
+    linear-gradient(112deg,#dfd9d2,#eeebe5 53%,#d6cfc6);
+  border-block-start:1px solid #b6a89b;box-shadow:inset 0 1px #fffcf5,0 -.14rem .32rem #4f403125;
+}
+#manual .manual-kp-key {
+  color:#302923;border:1px solid #bfb3a6;border-radius:.62rem;background:var(--ds-metal);
+  box-shadow:var(--ds-key);font-variant-numeric:tabular-nums;
+}
+#manual .manual-kp-key:is(.is-op,.is-back) {color:#82401e;background:linear-gradient(150deg,#fff1e0,#f0dac2);border-color:#d2ad89}
+#manual .manual-kp-submit,#manual .manual-kp-submit[data-kp-mode="equals"] {
+  border:1px solid #aa4d1e;border-radius:.67rem;color:white;background:var(--t2-cta);
+  box-shadow:inset 0 1px #ffc591,inset 0 -.13rem #a13e11,0 .1rem .18rem #513e2c35;
+}
+#manual[data-direction=income] .manual-kp-submit {background:var(--t2-mint-cta);border-color:#47765b;box-shadow:inset 0 1px #a1bca6,inset 0 -.13rem #285d41}
+#manual .manual-kp-key:active,#manual button.manual-kp-submit:active {box-shadow:inset 0 .13rem .2rem #49362448}
+#manual :is(.manual-category-tile,.quick-tag-chip),#record-panel .t2-qc-item {border-color:var(--ds-rule)}
+#sheet .t2-qc-item.is-active,#manual .manual-category-tile[aria-pressed=true] {background-color:#ffead7;border-color:#c06d3c}
+
+/* Survey instruments keep the real chart series, line fills and axes intact. */
+:is(#stats,#trend,#expense-category,#monthly-review,#assets,#asset-checkup) :is(.stats-card,.trend-card,.expense-category-summary,.assets-trend-panel,.asset-checkup-queue-card,.mr2-ticket-card) {
+  background:var(--ds-mark) left .82rem top .2rem/2.8rem .13rem no-repeat,var(--ds-panel);
+  border:1px solid var(--ds-rule);box-shadow:var(--ds-machined);
+}
+#stats .stats-overview-window,#expense-category .expense-category-chart-stage,#trend .trend-month-panel,#assets .assets-stage {
+  background:linear-gradient(110deg,#fbf6ef,#f2ece3);border-color:var(--ds-rule);
+}
+#stats .stats-filters,#trend .trend-header,#expense-category .expense-category-header {border-color:var(--ds-rule)}
+:is(#assets,#asset-checkup,#account-add,#asset-review-editor) :is(.assets-header,.asset-checkup-card,.account-add-card,.account-add-balance-card,.crypto-sync-card,.voucher-card) {
+  border-color:var(--ds-rule);background:var(--ds-panel);box-shadow:var(--ds-machined);
+}
+#assets .assets-stage,#asset-checkup .asset-checkup-card {
+  background:linear-gradient(96deg,#fffcf6 46%,#fffcf3ef 74%,#fffcf3a0),url("assets/objects/scale.webp") right .55rem bottom .25rem/auto 76% no-repeat,#f1e9dd;
+}
+#plans :is(#plan-wishes,#plan-payments) {padding:.55rem;border:1px solid var(--ds-rule);border-radius:1rem;background:var(--ds-panel);box-shadow:var(--ds-machined)}
+#plans :is(.budget-heading,.plan-heading-actions) {flex-wrap:wrap;gap:.24rem .36rem}
+#plans :is(#plan-wishes-title,#plan-payments-title)::before {
+  display:inline-block;content:"";width:1.44em;height:1.15em;margin-inline-end:.22em;vertical-align:-.16em;
+  background:transparent url("assets/objects/safe.webp") center/contain no-repeat;
+}
+#plans #plan-payments-title::before {background-image:url("assets/entries/calendar.webp")}
+#plans [onclick*="'rent'"],[data-pp-preset=rent] {--ds-preset:url("assets/category-icons/rent.png")}
+#plans [onclick*="'utilities'"] {--ds-preset:url("assets/category-icons/water-bill.png")}
+#plans [onclick*="'phone'"] {--ds-preset:url("assets/category-icons/phone.png")}
+#plans [onclick*="'internet'"] {--ds-preset:url("assets/category-icons/internet.png")}
+#plans [onclick*="'subscription'"],[data-pp-preset=subscription] {--ds-preset:url("assets/category-icons/subscription.png")}
+[data-pp-preset=property] {--ds-preset:url("assets/category-icons/property.png")}
+[data-pp-preset=salary] {--ds-preset:url("assets/category-icons/salary.png")}
+[data-pp-preset=investment] {--ds-preset:url("assets/category-icons/investing.png")}
+#plans .plan-presets .plan-pill>span[aria-hidden=true],.pp-preset-chip[data-pp-preset]>span[aria-hidden=true] {
+  display:inline-block;width:1.26rem;height:1.13rem;vertical-align:middle;font-size:0;background:var(--ds-preset) center/contain no-repeat;
+}
+#settings :is(.profile-section,.profile-recognition-card),#account-profile .account-profile-card {
+  background:var(--ds-panel);border:1px solid var(--ds-rule);box-shadow:var(--ds-machined);
+}
+#settings .profile-account {
+  background:linear-gradient(100deg,#fff6e9 9%,#fffaefd9 47%,#f3e2cc78 75%,#fff1de5e),url("assets/port-2x.webp") center 55%/cover;
+  border:1px solid #c9b9a8;box-shadow:var(--ds-machined);color:#2e241d;
+}
+#settings .profile-account .profile-identity>span {color:#4f4237}
+#settings .profile-account-link {color:#382d24;background:#fffcf5e8;border-radius:2em;padding:.2em .47em}
+#settings .profile-icon.freight-fitting {background:linear-gradient(140deg,#fffaf3,#eee6dc);border:1px solid #ded4c8;box-shadow:inset 0 1px white}
+#settings .freight-fitting img {width:90%;height:88%;object-fit:contain}
+#settings #profile-theme {grid-template-columns:var(--profile-icon-col) max-content minmax(0,1fr)}
+#settings #profile-theme .profile-tool-tail {justify-self:end;min-width:0;max-width:100%}
+#settings #profile-theme-name {min-width:0;white-space:normal;text-align:end;font-size:clamp(.74rem,3.05vw,.89rem)}
+#account-profile .account-profile-membership,#vip-benefits .vip-hero,#vip-plans .vip-plan-card {
+  background:linear-gradient(112deg,#fff9ee 36%,#f6e6d2e6),url("assets/vip-damask.svg") right center/auto 100% no-repeat;
+  border-color:#cbae8b;
+}
+#data-privacy .dp-hero-card,#privacy-lock .privacy-hero-card,#backup-center .backup-hero-card {
+  background:var(--ds-mark) left .8rem top .25rem/3.2rem .15rem no-repeat,var(--ds-metal);
+  border:1px solid var(--ds-metal-edge);box-shadow:var(--ds-machined);
+}
+
+/* Fittings for the business screens inserted after the shell, not alternate pages. */
+html[data-ledger-theme="theme-dune-silver-freight"] :is(
+  .plan-card,.wish-postcard,.wish-gal-card,.wish-editor-stage,.payment-editor-card,.ws-vault-summary,.ws-stage,
+  .pp-cockpit-card,.bc-hero-card,.bc-entry-card,.rb-stage-section,.aa-stage-sheet,.ia-summary-panel,.sl-summary-panel,
+  .gs-summary-panel,.cp-cockpit-stage,.ah-pano-hero,.ph-stage,.cc-dock-panel,.cc-stage-card,.cc-wallet-card,
+  .lb-detail-card,.ledger-book-card,.cp-onboard-hero,.ab-hero-stage,.ab-chapter-card,.ab-release-card,.ab-sheet-card,
+  .sc-hero-card,.sc-showcase-stage,.hf-hero-card,.hf-white-card,.hf-detail-summary,.ml-ticket-card,.t2-ms-hero,
+  .ih-redeemed-banner,.se-input-stage,.se-parsed-hero,.bs-ask-hero,.gs-ask-stage,.import-hero-stage,.mr2-editorial-card,
+  .pf-safe-spend-card,.ng-sentinel-banner,.ng-stats-wrapped-banner,.ar-hero,.t2-keepsake-stage,.t2-ms-spot-stage) {
+  background:var(--ds-mark) left .8rem top .19rem/2.75rem .14rem no-repeat,var(--ds-panel);
+  border-color:var(--ds-rule);box-shadow:var(--ds-machined);
+}
+.screen[data-freight-station] :is(.wish-editor-stage,.pp-cockpit-stage,.bc-hero-card,.rb-stage-section,.aa-stage-sheet,.ia-summary-panel,.sl-summary-panel,.gs-summary-panel,.cc-dock-panel,.lb-detail-hero-card,.se-input-stage) {
+  background:var(--ds-mark) left 1rem top .23rem/2.65rem .14rem no-repeat,
+    linear-gradient(102deg,#fffaf2 48%,#fffaf2ed 71%,#fffaf2ac),var(--ds-object) right .7rem bottom .3rem/auto 72% no-repeat,#f4e8db;
+}
+#payment-plans {--ds-object:url("assets/entries/subscriptions.webp")}
+#reimbursements {--ds-object:url("assets/objects/receipt.webp")}
+#shared-aa {--ds-object:url("assets/entries/aa.webp")}
+#gear-studio {--ds-object:url("assets/entries/gear.webp")}
+#installments {--ds-object:url("assets/entries/installment.webp")}
+#cashflow-calendar {--ds-object:url("assets/entries/calendar.webp")}
+#credit-cycles {--ds-object:url("assets/entries/credit.webp")}
+#ledger-books {--ds-object:url("assets/entries/books.webp")}
+
+html[data-ledger-theme="theme-dune-silver-freight"] :is(#sheet,#theme-two-picker,#detailDialog)[open] {
+  background:var(--ds-panel);color:var(--ds-ink);border-color:var(--ds-metal-edge);
+}
+html[data-ledger-theme="theme-dune-silver-freight"] dialog::backdrop {background:var(--t2-scrim);backdrop-filter:none;-webkit-backdrop-filter:none}
+#sheet .sheet-heading,#theme-two-picker .t2-picker-head,.pf-dlg-header {
+  background:var(--ds-mark) left .8rem bottom .12rem/2.65rem .14rem no-repeat,var(--ds-metal);border-bottom:1px solid var(--ds-rule);
+}
+#sheet :is(.alm-stage,.t2-time-hero,.catmgr-head-stage,.t2-picker-head),#sheet .confirm-card {
+  background:var(--ds-mark) left .9rem top .17rem/2.65rem .13rem no-repeat,var(--ds-metal);
+  border:1px solid var(--ds-metal-edge);box-shadow:var(--ds-machined);
+}
+#sheet .month-grid-picker {--mp-ink:var(--ds-ink);--mp-muted:var(--ds-sub);--mp-line:#d7cbbc;--mp-accent:var(--ds-orange)}
+#sheet .month-grid-picker .alm-stage {
+  background:linear-gradient(102deg,#fff6ea 57%,#f7ece2e8 76%,#f4e6d7aa),url("assets/entries/calendar.webp") right .75rem bottom/auto 66% no-repeat;
+}
+#sheet .month-grid-cell {border-radius:.58rem;border-color:#d4cbc2;background:var(--ds-metal)}
+#sheet .month-grid-cell.is-selected {background:linear-gradient(130deg,#c76427,#a34416);color:#fff;border-color:#994015;box-shadow:inset 0 1px #edb68c}
+#sheet .month-grid-cell.is-selected :is(.mc-mid,.mc-top b,.mc-cnt) {color:#fff}
+#sheet :is(.alm-step-btn,.t2-picker-trigger),#theme-two-picker .t2-picker-close {background:var(--ds-metal);color:#7b431e;box-shadow:var(--ds-machined)}
+#theme-two-picker :is(.t2-choice-row,.t2-grid-cell,.t2-ym-cell).is-selected,#sheet :is(.category-icon-tile[aria-pressed=true],.selection-option[aria-selected=true]) {
+  border-color:#cb7844;background:#fff0df;color:#793a16;box-shadow:inset .15rem 0 #c86325;
+}
+html[data-ledger-theme="theme-dune-silver-freight"] .empty-state::before,html[data-ledger-theme="theme-dune-silver-freight"] #ledger .empty-state::before {
+  content:"";display:block;position:static;width:4.75rem;height:3.5rem;border:0;border-radius:0;margin:0 auto .42rem;
+  background:transparent url("assets/empty.webp") center/contain no-repeat;
+  background-image:image-set(url("assets/empty.webp") 1x,url("assets/empty-2x.webp") 2x);box-shadow:none;pointer-events:none;
+}
+.hub-error,.screen :is(.bc-error-card,.mr2-error-card,.cc-day-error,.ia-error,.plan-error,.trend-month-error,.shot-error),
+#expense-category-error,#record-panel [role=alert]:not(:empty) {
+  border-inline-start:.18rem solid #b3572e;border-color:#d3ab93;color:#8b381c;background-color:#fff1e7;
+}
+html[data-ledger-theme="theme-dune-silver-freight"] .toast {color:#fffcf6;background:#39312a;border:1px solid #a89a88}
+.freight-posted {width:1.45em;height:1.45em;object-fit:contain;vertical-align:middle;margin-inline-end:.4em}
+
+/* Replace only the illustrations: uploaded covers, earned emblems and live progress rings stay on top. */
+#goal-postcard-cover .wish-cover-scene {
+  background:linear-gradient(90deg,#f9ebd54d,transparent 70%),url("assets/port-2x.webp") center 55%/cover no-repeat;
+}
+#goal-postcard-cover .wish-cover-scene>* {visibility:hidden}
+:is(#profile-milestone-shelf,#milestones,#sheet) svg[viewBox="-2 -2 84 86"] {
+  background:url("assets/objects/bearing.webp") center 48%/80% 80% no-repeat;
+}
+:is(#profile-milestone-shelf,#milestones,#sheet) svg[viewBox="-2 -2 84 86"]>:is(defs+path,defs+rect,[fill^="url(#ms-"],[fill^="rgba(155, 138"],ellipse) {
+  visibility:hidden;
+}
+:is(#profile-milestone-shelf,#milestones,#sheet) svg[viewBox="-2 -2 84 86"]>:is(circle[r="21.8"],circle[r="21.5"]) {fill:#f6f0e8;stroke:#9c8e80}
+:is(#profile-milestone-shelf,#milestones,#sheet) svg[viewBox="-2 -2 84 86"]>circle[r="38.5"][stroke-dasharray] {stroke:#c55b20}
+

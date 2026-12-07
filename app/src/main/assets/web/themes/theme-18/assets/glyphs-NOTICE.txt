@@ -1,0 +1,7 @@
+The engraved secondary category, savings, payment, and membership pictograms
+adapt Font Awesome Free 6.5.2 icons by Fonticons, Inc. They have been reframed
+and colored for this theme. The original icons are licensed under CC BY 4.0.
+
+https://fontawesome.com/
+https://creativecommons.org/licenses/by/4.0/
+The bundled Font Awesome license is in web/vendor/LICENSE.txt.

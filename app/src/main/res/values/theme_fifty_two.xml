@@ -1,0 +1,17 @@
+<resources>
+    <style name="ShohokuCourtTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#BD392C</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#EDF4F3</item>
+        <item name="android:navigationBarColor">#FAF9F4</item>
+        <item name="android:windowBackground">#FAF9F4</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="ShohokuCourtAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#A6382A</item>
+        <item name="android:colorBackground">#FFFDF6</item>
+        <item name="android:textColorPrimary">#262724</item>
+    </style>
+</resources>

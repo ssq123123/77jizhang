@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 192" fill="none">
+  <defs>
+    <radialGradient id="hexCore" cx="50%" cy="40%" r="64%">
+      <stop offset="0%" stop-color="#FFFBE4"/>
+      <stop offset="58%" stop-color="#FDE593"/>
+      <stop offset="88%" stop-color="#F7C750"/>
+      <stop offset="100%" stop-color="#ECB02E"/>
+    </radialGradient>
+    <linearGradient id="waxRim" x1="20" y1="6" x2="160" y2="186" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE686"/>
+      <stop offset="45%" stop-color="#F4B632"/>
+      <stop offset="100%" stop-color="#CE8616"/>
+    </linearGradient>
+    <linearGradient id="innerRidge" x1="90" y1="16" x2="90" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF0"/>
+      <stop offset="55%" stop-color="#FCE080"/>
+      <stop offset="100%" stop-color="#E5A224"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer pointy-top golden beeswax hexagon -->
+  <polygon points="90,4 175,47 175,145 90,188 5,145 5,47"
+           fill="url(#waxRim)" stroke="#B77312" stroke-width="2.4" stroke-linejoin="round"/>
+
+  <!-- Translucent honeycomb 3D beveled facets -->
+  <polygon points="90,6 90,18 16,55 7,47" fill="#FFF6C9" opacity="0.9"/>
+  <polygon points="90,6 173,47 164,55 90,18" fill="#FDE07D" opacity="0.82"/>
+  <polygon points="7,47 16,55 16,139 7,145" fill="#FEE99A" opacity="0.78"/>
+  <polygon points="173,47 173,145 164,139 164,55" fill="#ECAA29" opacity="0.72"/>
+  <polygon points="7,145 16,139 90,175 90,186" fill="#F2B938" opacity="0.78"/>
+  <polygon points="173,145 90,186 90,175 164,139" fill="#DA9219" opacity="0.78"/>
+
+  <!-- Wider inner glowing honey chamber so 5-character labels sit comfortably inside vertical walls -->
+  <polygon points="90,18 164,55 164,139 90,175 16,139 16,55"
+           fill="url(#hexCore)" stroke="url(#innerRidge)" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- Glossy liquid honey specular glint on upper-left bevel -->
+  <path d="M26 52 L85 22" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+  <circle cx="22" cy="61" r="2.3" fill="#FFFFFF" opacity="0.72"/>
+</svg>

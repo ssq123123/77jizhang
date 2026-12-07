@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 192" width="768" height="192">
+  <defs>
+    <linearGradient id="pw1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7F4EE"/><stop offset="88%" stop-color="#ECE6DC"/><stop offset="100%" stop-color="#D7CEC0"/>
+    </linearGradient>
+    <linearGradient id="pw2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F4EFE7"/><stop offset="88%" stop-color="#E8E0D4"/><stop offset="100%" stop-color="#D3C9BA"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="768" height="64" fill="url(#pw1)"/>
+  <rect x="0" y="64" width="768" height="64" fill="url(#pw2)"/>
+  <rect x="0" y="128" width="768" height="64" fill="url(#pw1)"/>
+  <g stroke="#B8AC9B" stroke-width="1.4" opacity="0.65">
+    <line x1="0" y1="64" x2="768" y2="64"/>
+    <line x1="0" y1="128" x2="768" y2="128"/>
+    <line x1="0" y1="191.3" x2="768" y2="191.3"/>
+  </g>
+  <g stroke="#FFFFFF" stroke-width="1" opacity="0.75">
+    <line x1="0" y1="1" x2="768" y2="1"/>
+    <line x1="0" y1="65" x2="768" y2="65"/>
+    <line x1="0" y1="129" x2="768" y2="129"/>
+  </g>
+  <!-- Subtle Whitewashed Birch Lenticels & Wood Grain -->
+  <g stroke="#9D8E7B" stroke-linecap="round" opacity="0.24" fill="none">
+    <path d="M18 22 Q94 18 182 23 T360 21" stroke-width="1.2"/>
+    <path d="M430 42 Q530 38 640 43 T750 40" stroke-width="1.2"/>
+    <path d="M40 88 Q160 83 280 89 T490 86" stroke-width="1.2"/>
+    <path d="M210 154 Q340 149 480 155 T710 152" stroke-width="1.2"/>
+  </g>
+  <g stroke="#5C5246" stroke-linecap="round" opacity="0.28">
+    <line x1="26" y1="36" x2="54" y2="36" stroke-width="2.2"/>
+    <line x1="712" y1="24" x2="746" y2="24" stroke-width="2.4"/>
+    <line x1="14" y1="104" x2="42" y2="104" stroke-width="2.2"/>
+    <line x1="698" y1="96" x2="732" y2="96" stroke-width="2"/>
+    <line x1="34" y1="168" x2="68" y2="168" stroke-width="2.4"/>
+    <line x1="720" y1="172" x2="754" y2="172" stroke-width="2.2"/>
+  </g>
+</svg>

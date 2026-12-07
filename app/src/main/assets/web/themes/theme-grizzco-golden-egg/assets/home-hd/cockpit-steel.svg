@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 724 316" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="cpOuter" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#525a67"/>
+      <stop offset="35%" stop-color="#3a332e"/>
+      <stop offset="70%" stop-color="#4b3525"/>
+      <stop offset="100%" stop-color="#2a2e36"/>
+    </linearGradient>
+    <linearGradient id="cpFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#282d37"/>
+      <stop offset="45%" stop-color="#1e222a"/>
+      <stop offset="100%" stop-color="#161920"/>
+    </linearGradient>
+    <radialGradient id="cpRustTR" cx="92%" cy="10%" r="32%">
+      <stop offset="0%" stop-color="#7d4320" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#7d4320" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cpRustBL" cx="10%" cy="92%" r="30%">
+      <stop offset="0%" stop-color="#753e1e" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#753e1e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="cpHz" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="rotate(42)">
+      <rect width="20" height="20" fill="#ecc014"/>
+      <rect width="10" height="20" fill="#15181e"/>
+    </pattern>
+    <radialGradient id="cpBolt" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#bcc5d0"/>
+      <stop offset="55%" stop-color="#6e7784"/>
+      <stop offset="100%" stop-color="#323740"/>
+    </radialGradient>
+    <clipPath id="cpClip">
+      <rect x="9" y="9" width="706" height="298" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <!-- Heavy rusted-edge steel outer casing -->
+  <rect x="2" y="2" width="720" height="312" rx="17" fill="url(#cpOuter)" stroke="#0d0f14" stroke-width="3"/>
+  <rect x="4" y="4" width="716" height="308" rx="15" fill="none" stroke="#788292" stroke-opacity="0.35" stroke-width="1.2"/>
+
+  <!-- Recessed dark steel cockpit plate -->
+  <rect x="9" y="9" width="706" height="298" rx="12" fill="url(#cpFace)" stroke="#0e1015" stroke-width="2"/>
+  <rect x="9" y="9" width="706" height="298" rx="12" fill="url(#cpRustTR)"/>
+  <rect x="9" y="9" width="706" height="298" rx="12" fill="url(#cpRustBL)"/>
+
+  <!-- Corner diagonal hazard gussets (bottom-left & bottom-right like concept sheet) -->
+  <g clip-path="url(#cpClip)">
+    <polygon points="9,264 56,307 9,307" fill="url(#cpHz)" opacity="0.92"/>
+    <line x1="9" y1="264" x2="56" y2="307" stroke="#0e1116" stroke-width="2"/>
+    <polygon points="715,264 668,307 715,307" fill="url(#cpHz)" opacity="0.92"/>
+    <line x1="715" y1="264" x2="668" y2="307" stroke="#0e1116" stroke-width="2"/>
+  </g>
+
+  <!-- Top inner highlight -->
+  <line x1="28" y1="11.5" x2="696" y2="11.5" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2"/>
+
+  <!-- 4 Heavy Corner Hex Bolts -->
+  <g stroke="#12151b" stroke-width="1.5">
+    <polygon points="23,16 29,19.5 29,26.5 23,30 17,26.5 17,19.5" fill="url(#cpBolt)"/>
+    <circle cx="23" cy="23" r="2.4" fill="#252a32" stroke="none"/>
+    <polygon points="701,16 707,19.5 707,26.5 701,30 695,26.5 695,19.5" fill="url(#cpBolt)"/>
+    <circle cx="701" cy="23" r="2.4" fill="#252a32" stroke="none"/>
+    <polygon points="23,286 29,289.5 29,296.5 23,300 17,296.5 17,289.5" fill="url(#cpBolt)"/>
+    <circle cx="23" cy="293" r="2.4" fill="#252a32" stroke="none"/>
+    <polygon points="701,286 707,289.5 707,296.5 701,300 695,296.5 695,289.5" fill="url(#cpBolt)"/>
+    <circle cx="701" cy="293" r="2.4" fill="#252a32" stroke="none"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" fill="none">
+  <defs>
+    <linearGradient id="redRib" x1="110" y1="6" x2="110" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF5952"/>
+      <stop offset="55%" stop-color="#E62E28"/>
+      <stop offset="100%" stop-color="#BE1B16"/>
+    </linearGradient>
+  </defs>
+  <!-- Left & right ribbon tails -->
+  <path d="M4 22L24 14L22 46L4 48L12 34L4 22Z" fill="#9E1410"/>
+  <path d="M216 22L196 14L198 46L216 48L208 34L216 22Z" fill="#9E1410"/>
+  <!-- Main arched ribbon -->
+  <path d="M16 13C78 6 142 6 204 13L198 41C140 35 80 35 22 41L16 13Z" fill="url(#redRib)" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+  <text x="110" y="31.5" text-anchor="middle" fill="#FFFFFF" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="21.5" font-weight="900" letter-spacing="-0.3">23:59催打卡!</text>
+</svg>

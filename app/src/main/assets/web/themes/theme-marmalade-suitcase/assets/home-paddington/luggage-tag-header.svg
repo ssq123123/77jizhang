@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 116" fill="none">
+  <defs>
+    <linearGradient id="tagPaper" x1="0" y1="0" x2="220" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FCF0D7"/>
+      <stop offset="0.55" stop-color="#F3DFB9"/>
+      <stop offset="1" stop-color="#E5C896"/>
+    </linearGradient>
+    <linearGradient id="tagEdge" x1="0" y1="0" x2="0" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#B88E58"/>
+      <stop offset="1" stop-color="#7B532B"/>
+    </linearGradient>
+    <radialGradient id="eyeletBrass" cx="0.35" cy="0.3" r="0.7">
+      <stop offset="0" stop-color="#FFF3C4"/>
+      <stop offset="0.45" stop-color="#DBA850"/>
+      <stop offset="0.82" stop-color="#8C5D25"/>
+      <stop offset="1" stop-color="#523312"/>
+    </radialGradient>
+    <filter id="tagDrop" x="-8%" y="-10%" width="118%" height="126%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#261306" flood-opacity="0.46"/>
+    </filter>
+  </defs>
+  <g filter="url(#tagDrop)">
+    <path d="M16 8 H178 L216 36 V80 L178 108 H16 C9.4 108 4 102.6 4 96 V20 C4 13.4 9.4 8 16 8 Z" fill="url(#tagPaper)" stroke="url(#tagEdge)" stroke-width="3"/>
+    <path d="M18 15 H174 L207 40 V76 L174 101 H18 C14.1 101 11 97.9 11 94 V22 C11 18.1 14.1 15 18 15 Z" stroke="#9C7343" stroke-width="1.6" stroke-dasharray="5.5 4" stroke-linecap="round"/>
+    <path d="M170 28 L198 49 L198 67 L170 88" stroke="#D1B07E" stroke-width="1" opacity="0.65"/>
+    <!-- Brass Eyelet -->
+    <circle cx="192" cy="58" r="11.5" fill="url(#eyeletBrass)" stroke="#5B3916" stroke-width="1.4"/>
+    <circle cx="192" cy="58" r="5.6" fill="#3B210E" stroke="#F8DF9E" stroke-width="1"/>
+    <!-- Knotted Twine Loop -->
+    <path d="M196 55 C209 47 222 33 233 16" stroke="#6B4423" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M196 55 C209 47 222 33 233 16" stroke="#D7B37C" stroke-width="2.4" stroke-dasharray="4 3" stroke-linecap="round"/>
+    <path d="M197 61 C212 56 224 44 234 26" stroke="#8C5E34" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M197 61 C212 56 224 44 234 26" stroke="#E8CA99" stroke-width="1.8" stroke-dasharray="3.5 3" stroke-linecap="round"/>
+  </g>
+</svg>

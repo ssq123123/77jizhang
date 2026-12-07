@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 112" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="pd-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbfdff"/>
+      <stop offset="55%" stop-color="#f1f6fd"/>
+      <stop offset="100%" stop-color="#e3eefb"/>
+    </linearGradient>
+    <g id="pd-side">
+      <path d="M0 6 H30 C22 24, 22 88, 30 112 H0 Z" fill="#dbe9fa" opacity="0.65"/>
+      <path d="M14 14 C6 34, 22 54, 14 74 C6 90, 18 102, 14 110" fill="none" stroke="#1f4d8f" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="14" cy="44" r="6" fill="#235399"/><circle cx="14" cy="44" r="2.6" fill="#eef5fe"/>
+      <path d="M14 34 C18 37,18 40,14 41 C10 40,10 37,14 34 Z" fill="#2c62ad"/>
+      <path d="M14 54 C18 51,18 48,14 47 C10 48,10 51,14 54 Z" fill="#2c62ad"/>
+      <circle cx="14" cy="86" r="5.5" fill="#235399"/><circle cx="14" cy="86" r="2.4" fill="#eef5fe"/>
+      <path d="M14 64 C22 61, 24 68, 17 71 Z" fill="#4c7ec4"/>
+      <path d="M14 22 C21 19, 23 26, 17 29 Z" fill="#4c7ec4"/>
+    </g>
+  </defs>
+  <rect x="0" y="2" width="768" height="110" fill="url(#pd-bg)"/>
+  <use href="#pd-side"/>
+  <use href="#pd-side" transform="translate(768,0) scale(-1,1)"/>
+  <!-- Crisp double cobalt top border -->
+  <line x1="0" y1="1.5" x2="768" y2="1.5" stroke="#1a417b" stroke-width="2.6"/>
+  <line x1="0" y1="5.5" x2="768" y2="5.5" stroke="#6c96cf" stroke-width="1.2"/>
+</svg>

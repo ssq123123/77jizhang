@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 41" preserveAspectRatio="none">
+<defs><linearGradient id="wood" x2="0" y2="1"><stop stop-color="#b87938"/><stop offset=".17" stop-color="#fbd796"/><stop offset=".38" stop-color="#d79755"/><stop offset=".84" stop-color="#ae6a36"/><stop offset="1" stop-color="#835735"/></linearGradient><linearGradient id="card" x2="0" y2="1"><stop stop-color="#fff5dc"/><stop offset="1" stop-color="#f6dcaf"/></linearGradient></defs>
+<path fill="url(#wood)" stroke="#916041" stroke-width="1.6" d="M7 2h156l4 5-2 6h-3v18l5 3v5H3v-5l5-3V13H4L3 7z"/>
+<path fill="url(#card)" stroke="#ab7e4f" d="M19 7h132l5 4v18l-6 5H19l-5-4V12z"/>
+<path fill="none" stroke="#fff8e9" d="M24 9h120M17 14v13"/><path fill="none" stroke="#845c36" d="M5 36h21m123 0h14"/>
+</svg>

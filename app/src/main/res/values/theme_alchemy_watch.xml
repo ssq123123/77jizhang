@@ -1,0 +1,15 @@
+<resources>
+    <style name="AlchemyWatchTheme" parent="@style/ThemeTwoAppTheme">
+        <item name="android:colorAccent">#A83624</item>
+        <item name="android:statusBarColor">#BDDFF0</item>
+        <item name="android:navigationBarColor">#F8F5EE</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">#F8F5EE</item>
+    </style>
+    <style name="AlchemyWatchAlert" parent="@style/ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#295E78</item>
+        <item name="android:colorBackground">#FFFBF3</item>
+        <item name="android:textColorPrimary">#2A2926</item>
+    </style>
+</resources>

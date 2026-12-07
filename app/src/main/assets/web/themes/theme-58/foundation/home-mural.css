@@ -1,0 +1,945 @@
+/* Theme 58 ("敦煌藻井流金与丝路驼铃") — Home & Bottom Navigation @3x HD Rebuild.
+   Coordinates follow the 768x1376 Dunhuang Mural master; non-home pages in mural.css remain intact. */
+
+html[data-ledger-theme="theme-58"] {
+  --ru: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --dh-silk-bg: #f8efdc;
+  --dh-silk-card: #fbf4e4;
+  --dh-lapis: #1a3952;
+  --dh-malachite: #2c786c;
+  --dh-celadon: #cde0d9;
+  --dh-cinnabar: #b4452f;
+  --dh-gold-line: #c99842;
+  --dh-mural-ink: #221911;
+  --dh-mural-sub: #473728;
+  --dh-oasis-art: url('../assets/home-mural/dunhuang-oasis.webp');
+  --dh-nav-h: max(58px, calc(124 * var(--ru)));
+  --budget-nav-clearance: calc(var(--dh-nav-h) + 1.5rem);
+}
+
+/* ---------- 1. Top Scenic Dunhuang Oasis & Caisson Ceiling Header ---------- */
+html[data-ledger-theme="theme-58"] .tab-window.home-window {
+  --hub-wash: var(--dh-silk-bg);
+  --home-status-tint: rgba(20, 47, 71, 0.22);
+  background:
+    var(--home-status-scrim),
+    var(--dh-oasis-art) center top / min(100%, var(--native-page-max-width, 560px)) auto no-repeat,
+    var(--dh-silk-bg);
+}
+
+html[data-ledger-theme="theme-58"] #home.service-home {
+  --hub-edge: calc(26 * var(--ru));
+  --hub-gap: calc(14 * var(--ru));
+  background:
+    var(--dh-oasis-art) center calc(0px - var(--home-status-inset, 0px)) / 100% auto no-repeat,
+    var(--dh-silk-bg);
+  color: var(--dh-mural-ink);
+}
+
+html[data-ledger-theme="theme-58"] #home.service-home::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-58"] #home .dh-mural-header {
+  display: block;
+  block-size: max(0px, calc(158 * var(--ru) - var(--home-status-inset, 0px)));
+  background: transparent;
+  pointer-events: none;
+}
+
+/* ---------- 2. Caisson Scroll Search Capsule & Bamboo Plaque Quick Rail ---------- */
+html[data-ledger-theme="theme-58"] #home .hub-search-zone {
+  padding: 0 var(--hub-edge) calc(8 * var(--ru));
+  gap: calc(13 * var(--ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-search-capsule {
+  position: relative;
+  min-height: max(38px, calc(76 * var(--ru)));
+  padding: calc(10 * var(--ru)) calc(22 * var(--ru)) calc(10 * var(--ru)) calc(34 * var(--ru));
+  gap: calc(10 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-mural/caisson-search.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 3px 6px rgba(84, 56, 20, 0.16));
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-omni-icon {
+  inline-size: max(16px, calc(31 * var(--ru)));
+  block-size: max(16px, calc(31 * var(--ru)));
+  border-radius: 0;
+  background: transparent;
+  color: #b58946;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-omni-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-omni-icon svg path:last-child,
+html[data-ledger-theme="theme-58"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-58"] #home .hub-rail-face svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-58"] #home .hub-omni-copy b {
+  color: var(--dh-mural-ink);
+  font-size: max(11.5px, calc(24.5 * var(--ru)));
+  font-weight: 640;
+  letter-spacing: -0.01em;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-omni-cta {
+  height: max(25px, calc(48 * var(--ru)));
+  padding: 0 calc(24 * var(--ru));
+  border: 1.5px solid #963722;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #c15438 0%, #a53c25 100%);
+  box-shadow: inset 0 0 0 1.5px #eab875, 0 2px 4px rgba(130, 52, 28, 0.24);
+  color: #fffaf0;
+  font-size: max(11px, calc(23 * var(--ru)));
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-quick-rail {
+  justify-content: space-between;
+  align-items: center;
+  gap: calc(10 * var(--ru));
+  padding: 0 calc(6 * var(--ru));
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-rail-label {
+  margin: 0 calc(2 * var(--ru)) 0 calc(6 * var(--ru));
+  color: var(--dh-mural-ink);
+  font-size: max(12px, calc(25.5 * var(--ru)));
+  font-weight: 760;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-rail-chip {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: max(24px, calc(43 * var(--ru)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-rail-face {
+  width: 100%;
+  justify-content: center;
+  height: max(23px, calc(42 * var(--ru)));
+  padding: 0 calc(16 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-mural/bamboo-plaque.svg') center / 100% 100% no-repeat;
+  box-shadow: 0 2px 4px rgba(96, 66, 24, 0.14);
+  color: #261b12;
+  font-size: max(10.5px, calc(22 * var(--ru)));
+  font-weight: 660;
+  white-space: nowrap;
+}
+
+/* ---------- 3. Four Primary Services in Cusped Ogee Lotus-Arch Niches ---------- */
+html[data-ledger-theme="theme-58"] #home .hub-primary {
+  padding: calc(2 * var(--ru)) calc(22 * var(--ru)) calc(7 * var(--ru));
+  gap: calc(6 * var(--ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-service {
+  min-height: 0;
+  padding: 0;
+  border-radius: calc(8 * var(--ru));
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-primary .hub-service {
+  gap: calc(2 * var(--ru));
+  color: var(--dh-mural-ink);
+  font-size: max(12.5px, calc(27 * var(--ru)));
+  font-weight: 760;
+  line-height: 1.15;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-primary .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 184 / 138;
+  padding: calc(12 * var(--ru)) calc(12 * var(--ru)) calc(2 * var(--ru));
+  background: transparent url('../assets/home-mural/lotus-niche.svg') center top / 100% 100% no-repeat;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-primary .hub-icon img {
+  width: 90%;
+  height: 94%;
+  object-fit: contain;
+  transform: translateY(calc(3 * var(--ru)));
+  filter: drop-shadow(0 2px 3px rgba(68, 42, 14, 0.22));
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-primary .hub-label {
+  margin-top: calc(-2 * var(--ru));
+  color: var(--dh-mural-ink);
+  font-size: max(12.5px, calc(27 * var(--ru)));
+  font-weight: 760;
+  letter-spacing: 0.01em;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-badge:not([hidden]) {
+  z-index: 3;
+  top: 6%;
+  left: auto;
+  right: 8%;
+  min-width: max(16px, calc(28 * var(--ru)));
+  height: max(16px, calc(28 * var(--ru)));
+  padding: 0 calc(6 * var(--ru));
+  border: 1.5px solid #f7df9c;
+  background: linear-gradient(180deg, #c64832, #912c1b);
+  color: #fff8eb;
+  box-shadow: 0 2px 4px rgba(58, 24, 12, 0.35);
+}
+
+/* ---------- 4. Ten Secondary Services: 5x2 Mineral-Pigment Coffered Grid ---------- */
+html[data-ledger-theme="theme-58"] #home .hub-body {
+  min-height: 0;
+  padding: calc(2 * var(--ru)) var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: var(--dh-silk-bg);
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-services {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  aspect-ratio: 716 / 282;
+  margin: 0 0 calc(13 * var(--ru));
+  padding: calc(13 / 716 * 100%);
+  column-gap: calc(10 / 716 * 100%);
+  row-gap: calc(10 / 288 * 100%);
+  background: transparent url('../assets/home-mural/coffered-grid.svg') center / 100% 100% no-repeat;
+  border: 0;
+  box-shadow: 0 4px 10px rgba(84, 56, 20, 0.14);
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-services .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: calc(4 * var(--ru)) calc(2 * var(--ru)) calc(7 * var(--ru));
+  gap: calc(1 * var(--ru));
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-services .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 92%;
+  height: auto;
+  flex: 1 1 auto;
+  min-height: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-services .hub-icon img {
+  width: 96%;
+  height: 96%;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 3px rgba(72, 46, 16, 0.18));
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-services .hub-label {
+  flex: none;
+  color: var(--dh-mural-ink);
+  font-size: clamp(10px, calc(20.5 * var(--ru)), 13.5px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+/* ---------- 5. Monthly Budget Cockpit: Dunhuang Coffered Cloud Frame ---------- */
+html[data-ledger-theme="theme-58"] #home .hub-cockpit {
+  margin: 0 0 calc(12 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-58"] #home #hub-month-budget,
+html[data-ledger-theme="theme-58"] #home .hub-cockpit-stage,
+html[data-ledger-theme="theme-58"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-58"] #home .hub-cockpit-stage.is-over {
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-mural/caisson-cockpit.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 5px 12px rgba(78, 52, 18, 0.16));
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-stage-btn {
+  position: relative;
+  padding: calc(25 * var(--ru)) calc(38 * var(--ru)) calc(23 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--dh-mural-ink);
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-stage-eyebrow {
+  gap: calc(8 * var(--ru));
+  min-height: calc(40 * var(--ru));
+  margin-bottom: calc(10 * var(--ru));
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-eyebrow-left {
+  gap: calc(10 * var(--ru));
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-stage-title {
+  color: var(--dh-mural-ink);
+  font-size: max(14px, calc(31 * var(--ru)));
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-status-chip {
+  height: max(19px, calc(35 * var(--ru)));
+  padding: 0 calc(14 * var(--ru));
+  gap: calc(7 * var(--ru));
+  border-radius: 999px;
+  font-size: max(10.5px, calc(20.5 * var(--ru)));
+  font-weight: 660;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-status-chip.is-mint {
+  background: #388172;
+  border: 0;
+  color: #fffaf0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-status-chip.is-mint i {
+  inline-size: max(6px, calc(11 * var(--ru)));
+  block-size: max(6px, calc(11 * var(--ru)));
+  background: #f5e5c2;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-status-chip.is-butter {
+  background: #b88332;
+  border: 0;
+  color: #fff9eb;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-status-chip.is-danger {
+  background: #b4422d;
+  border: 0;
+  color: #fff8ed;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-stage-total {
+  gap: calc(3 * var(--ru));
+  color: #2f2318;
+  font-size: max(11.5px, calc(23.5 * var(--ru)));
+  font-weight: 620;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-stage-total b {
+  color: var(--dh-mural-ink);
+  font-weight: 720;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-stage-total svg {
+  width: calc(21 * var(--ru));
+  height: calc(21 * var(--ru));
+  color: #3a2b1e;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-cp-hero {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr) max-content;
+  align-items: center;
+  column-gap: calc(4 * var(--ru));
+  margin-bottom: calc(6 * var(--ru));
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-hero-main {
+  grid-area: 1 / 1;
+  padding-inline-start: calc(2 * var(--ru));
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-hero-caption {
+  margin-bottom: calc(6 * var(--ru));
+  color: #2e2217;
+  font-size: max(11.5px, calc(23.5 * var(--ru)));
+  font-weight: 620;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-hero-figure {
+  color: var(--dh-mural-ink);
+  line-height: 1.02;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-58"] #home .hub-hero-figure .hub-fig-int {
+  margin: 0;
+  color: var(--dh-mural-ink);
+  font-size: max(24px, calc(58 * var(--ru)));
+  font-weight: 820;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: var(--dh-mural-ink);
+  font-size: max(17px, calc(41 * var(--ru)));
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-hero-figure.is-long .hub-fig-sym,
+html[data-ledger-theme="theme-58"] #home .hub-hero-figure.is-long .hub-fig-int,
+html[data-ledger-theme="theme-58"] #home .hub-hero-figure.is-long .hub-fig-dec {
+  font-size: max(18px, calc(40 * var(--ru)));
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-hero-figure.is-danger .hub-fig-sym,
+html[data-ledger-theme="theme-58"] #home .hub-hero-figure.is-danger .hub-fig-int,
+html[data-ledger-theme="theme-58"] #home .hub-hero-figure.is-danger .hub-fig-dec {
+  color: #b43b28;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-clay-art,
+html[data-ledger-theme="theme-58"] #home .hub-unconf-art {
+  content: url('../assets/home-mural/nine-deer.webp');
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-clay-art {
+  position: relative;
+  z-index: 2;
+  grid-area: 1 / 2;
+  justify-self: end;
+  width: calc(206 * var(--ru));
+  max-width: none;
+  height: calc(162 * var(--ru));
+  margin: calc(-26 * var(--ru)) calc(-8 * var(--ru)) calc(-38 * var(--ru)) calc(-24 * var(--ru));
+  object-fit: contain;
+  filter: drop-shadow(0 2px 4px rgba(82, 54, 18, 0.16));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-safe-plinth {
+  position: relative;
+  z-index: 3;
+  grid-area: 1 / 3;
+  min-width: calc(182 * var(--ru));
+  padding: calc(14 * var(--ru)) calc(18 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-mural/silk-scroll.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 5px rgba(72, 48, 16, 0.16));
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-safe-top {
+  justify-content: center;
+  gap: 0;
+  margin-bottom: calc(3 * var(--ru));
+  color: #3a2b1c;
+  font-size: max(9.5px, calc(18.5 * var(--ru)));
+  font-weight: 640;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-58"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-58"] #home .hub-safe-top em.is-warn {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.08em;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-safe-val {
+  justify-content: center;
+  color: var(--dh-mural-ink);
+  line-height: 1.08;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-58"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-58"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: var(--dh-mural-ink);
+  font-size: max(13.5px, calc(28.5 * var(--ru)));
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+/* Flowing Celestial Silk Ribbon Progress Bar & Blooming Golden Lotus Pin */
+html[data-ledger-theme="theme-58"] #home .toy25-calendar-fill,
+html[data-ledger-theme="theme-58"] #home .hub-ruler-ticks {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-ruler-block {
+  position: relative;
+  padding-top: calc(6 * var(--ru));
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-ruler-wrap {
+  position: relative;
+  height: max(22px, calc(44 * var(--ru)));
+  margin: 0 0 calc(6 * var(--ru));
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-ruler-track {
+  position: relative;
+  z-index: 1;
+  width: calc(100% - 118 * var(--ru));
+  height: 100%;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  background: transparent url('../assets/home-mural/celestial-ribbon.svg') left center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-ruler-burn,
+html[data-ledger-theme="theme-58"] #home .hub-ruler-reserved {
+  opacity: 0;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-ruler-pin {
+  position: absolute;
+  z-index: 3;
+  top: 0;
+  bottom: 0;
+  left: auto !important;
+  right: calc(4 * var(--ru));
+  width: calc(112 * var(--ru));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform: none;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-pin-dot {
+  position: absolute;
+  top: calc(-14 * var(--ru));
+  left: 50%;
+  transform: translateX(-50%);
+  width: max(40px, calc(84 * var(--ru)));
+  height: max(26px, calc(54 * var(--ru)));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-mural/lotus-pin.svg') center / contain no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-pin-tag {
+  position: absolute;
+  top: calc(40 * var(--ru));
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--dh-mural-ink);
+  font-size: max(11px, calc(22.5 * var(--ru)));
+  font-weight: 700;
+  white-space: nowrap;
+  line-height: 1.2;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-story-row {
+  padding-right: max(62px, calc(126 * var(--ru)));
+  gap: 0.12rem 0.28rem;
+  color: var(--dh-mural-ink);
+  font-size: max(10.5px, calc(22 * var(--ru)));
+  font-weight: 600;
+  line-height: 1.28;
+  white-space: nowrap;
+  overflow: hidden;
+  flex-wrap: nowrap;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-story-row b,
+html[data-ledger-theme="theme-58"] #home .hub-story-row .is-sky b,
+html[data-ledger-theme="theme-58"] #home .hub-story-row .is-coral b {
+  color: var(--dh-mural-ink);
+  font-weight: 740;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-story-row small,
+html[data-ledger-theme="theme-58"] #home .hub-story-sep {
+  color: #4a3a2a;
+  font-size: inherit;
+}
+
+/* Unconfigured Monthly Budget State */
+html[data-ledger-theme="theme-58"] #home .hub-stage-btn.is-unconfigured {
+  min-height: calc(196 * var(--ru));
+  padding: calc(28 * var(--ru)) calc(38 * var(--ru));
+  gap: calc(16 * var(--ru));
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-unconf-art {
+  width: calc(132 * var(--ru));
+  height: calc(104 * var(--ru));
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-unconf-title {
+  color: var(--dh-mural-ink);
+  font-size: max(14px, calc(26 * var(--ru)));
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-unconf-sub {
+  color: var(--dh-mural-sub);
+  font-size: max(11px, calc(20 * var(--ru)));
+}
+
+/* ---------- 6. Ongoing Accounts (#hub-channel) & Auspicious Cloud Scroll Banner ---------- */
+html[data-ledger-theme="theme-58"] #home .hub-cockpit-seam {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-cockpit-dock {
+  margin: calc(12 * var(--ru)) calc(4 * var(--ru)) 0;
+  padding: calc(12 * var(--ru)) calc(18 * var(--ru));
+  border: 1.5px solid #c99b49;
+  border-radius: calc(12 * var(--ru));
+  background: var(--dh-silk-card);
+  box-shadow: 0 3px 8px rgba(84, 56, 20, 0.12);
+}
+
+html[data-ledger-theme="theme-58"] #home.service-home .hub-channel {
+  margin: 0 0 calc(0px - var(--budget-nav-clearance));
+  padding: 0 0 calc(var(--budget-nav-clearance) + 1rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-58"] #home.service-home .hub-sticky-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(12 * var(--ru));
+  margin: 0 0 calc(14 * var(--ru));
+  padding: calc(2 * var(--ru)) 0;
+  border-radius: 0;
+  background: var(--dh-silk-bg);
+}
+
+html[data-ledger-theme="theme-58"] #home.service-home .hub-crown {
+  flex: none;
+  padding: 0;
+  margin: 0;
+}
+
+html[data-ledger-theme="theme-58"] #home.service-home .hub-crown-title {
+  color: var(--dh-mural-ink);
+  font-size: max(15.5px, calc(33.5 * var(--ru)));
+  font-weight: 820;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-58"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-58"] #home.service-home .hub-crown-actions {
+  display: none;
+}
+
+html[data-ledger-theme="theme-58"] #home.service-home .hub-seg-bar {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(9 * var(--ru));
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-58"] #home.service-home .hub-seg-btn {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: max(27px, calc(48 * var(--ru)));
+  height: max(27px, calc(48 * var(--ru)));
+  padding: 0 calc(12 * var(--ru));
+  border: 0;
+  border-radius: 999px;
+  background: var(--dh-celadon);
+  box-shadow: none;
+  color: #1f332d;
+  font-size: max(11px, calc(22.5 * var(--ru)));
+  font-weight: 660;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-58"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  background: var(--dh-malachite);
+  box-shadow: 0 2px 5px rgba(34, 98, 86, 0.26);
+  color: #ffffff;
+  font-weight: 740;
+}
+
+html[data-ledger-theme="theme-58"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+html[data-ledger-theme="theme-58"] #home.service-home .hub-feed {
+  gap: calc(14 * var(--ru));
+}
+
+html[data-ledger-theme="theme-58"] #home.service-home .hub-feed::before {
+  content: "敦煌西行心愿旅费 · 驼铃声声稳攒盘缠";
+  display: flex;
+  align-items: center;
+  min-height: max(36px, calc(70 * var(--ru)));
+  padding: calc(10 * var(--ru)) calc(32 * var(--ru));
+  border: 0;
+  border-radius: calc(14 * var(--ru));
+  background: transparent url('../assets/home-mural/cloud-banner.svg') center / 100% 100% no-repeat;
+  box-shadow: 0 3px 8px rgba(92, 62, 22, 0.12);
+  color: var(--dh-mural-ink);
+  font-size: max(12.5px, calc(26.5 * var(--ru)));
+  font-weight: 780;
+  letter-spacing: 0.01em;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-spotlight,
+html[data-ledger-theme="theme-58"] #home .hub-ed-sheet,
+html[data-ledger-theme="theme-58"] #home .hub-gauge-card,
+html[data-ledger-theme="theme-58"] #home .hub-stage-hero,
+html[data-ledger-theme="theme-58"] #home .hub-empty-stage {
+  border: 1.5px solid #cfa355;
+  border-radius: calc(14 * var(--ru));
+  background: linear-gradient(180deg, #fdf7ea 0%, #f7ebd4 100%);
+  box-shadow: inset 0 1px 0 #fffdf7, 0 3px 9px rgba(84, 56, 20, 0.12);
+  color: var(--dh-mural-ink);
+}
+
+html[data-ledger-theme="theme-58"] #home .hub-spot-fill,
+html[data-ledger-theme="theme-58"] #home .hub-mini-fill {
+  background: linear-gradient(90deg, #24685c, #3b9686);
+}
+
+/* ---------- 7. Deep Lapis Lazuli Double-Gold-Trimmed Bottom Navigation Dock ---------- */
+html[data-ledger-theme="theme-58"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.26fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--dh-nav-h);
+  bottom: 0;
+  padding: 0 calc(8 * var(--ru));
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-mural/mural-dock.svg') center bottom / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 -3px 10px rgba(14, 30, 46, 0.3));
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-58"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-58"] #primary-navigation .nav-item {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #f3ead7;
+}
+
+html[data-ledger-theme="theme-58"] #primary-navigation .nav-item[aria-current="page"],
+html[data-ledger-theme="theme-58"] #primary-navigation .nav-item[aria-current] {
+  color: #fffaf0;
+}
+
+html[data-ledger-theme="theme-58"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-58"] #primary-navigation .nav-item .nav-face::before,
+html[data-ledger-theme="theme-58"] #primary-navigation [data-tab="settings"][aria-current="page"] .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-58"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(3 * var(--ru));
+  width: 100%;
+  height: 100%;
+  padding: calc(26 * var(--ru)) 0 calc(8 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-58"] #primary-navigation .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(28px, calc(62 * var(--ru)));
+  height: max(28px, calc(62 * var(--ru)));
+  stroke: none;
+  fill: none;
+  filter: drop-shadow(0 2px 3px rgba(8, 20, 32, 0.45));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-58"] #primary-navigation .nav-face > span,
+html[data-ledger-theme="theme-58"] #primary-navigation [aria-current="page"] .nav-face > span {
+  position: static;
+  display: block;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: inherit;
+  font-size: max(11px, calc(23.5 * var(--ru)));
+  font-weight: 660;
+  line-height: 1.15;
+  text-shadow: 0 1px 2px rgba(7, 18, 28, 0.65);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-58"] #primary-navigation [aria-current] .nav-face > span,
+html[data-ledger-theme="theme-58"] #primary-navigation #manual-add .nav-face > span {
+  color: #fffaf0;
+  font-weight: 740;
+}
+
+html[data-ledger-theme="theme-58"] #primary-navigation #manual-add {
+  z-index: 2;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-58"] #primary-navigation #manual-add .nav-face {
+  justify-content: flex-end;
+  padding-top: 0;
+  padding-bottom: calc(8 * var(--ru));
+  gap: calc(3 * var(--ru));
+}
+
+html[data-ledger-theme="theme-58"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(48px, calc(104 * var(--ru)));
+  height: max(48px, calc(104 * var(--ru)));
+  margin-top: calc(-24 * var(--ru));
+  overflow: visible;
+  transform: none;
+  filter: drop-shadow(0 3px 7px rgba(8, 18, 29, 0.55));
+}
+
+html[data-ledger-theme="theme-58"] #primary-navigation #manual-add:active .nav-face > svg {
+  transform: scale(0.95);
+}
+
+/* ---------- 8. Narrow 320px Viewport Adaptations ---------- */
+@media (max-width: 380px) {
+  html[data-ledger-theme="theme-58"] #home.service-home .hub-sticky-head {
+    flex-wrap: wrap;
+    gap: calc(8 * var(--ru));
+  }
+  html[data-ledger-theme="theme-58"] #home.service-home .hub-seg-bar {
+    width: 100%;
+    flex-basis: 100%;
+  }
+  html[data-ledger-theme="theme-58"] #home .hub-story-row .is-sky,
+  html[data-ledger-theme="theme-58"] #home .hub-story-row .is-sky + .hub-story-sep {
+    display: none;
+  }
+}
+
+@media (max-width: 360px) {
+  html[data-ledger-theme="theme-58"] #home .hub-search-zone {
+    padding-inline: calc(18 * var(--ru));
+  }
+  html[data-ledger-theme="theme-58"] #home .hub-search-capsule {
+    padding-inline: calc(24 * var(--ru)) calc(14 * var(--ru));
+  }
+  html[data-ledger-theme="theme-58"] #home .hub-omni-cta {
+    padding-inline: calc(14 * var(--ru));
+  }
+  html[data-ledger-theme="theme-58"] #home .hub-rail-face {
+    padding-inline: calc(10 * var(--ru));
+    font-size: 10px;
+  }
+  html[data-ledger-theme="theme-58"] #home .hub-body {
+    padding-inline: calc(18 * var(--ru));
+  }
+  html[data-ledger-theme="theme-58"] #home .hub-services .hub-label {
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-58"] #home .hub-stage-btn {
+    padding-inline: calc(24 * var(--ru));
+  }
+  html[data-ledger-theme="theme-58"] #home .hub-clay-art {
+    width: calc(154 * var(--ru));
+    height: calc(122 * var(--ru));
+  }
+  html[data-ledger-theme="theme-58"] #home .hub-safe-plinth {
+    min-width: calc(150 * var(--ru));
+    padding-inline: calc(12 * var(--ru));
+  }
+  html[data-ledger-theme="theme-58"] #home.service-home .hub-seg-bar {
+    gap: calc(5 * var(--ru));
+  }
+  html[data-ledger-theme="theme-58"] #home.service-home .hub-seg-btn {
+    padding-inline: calc(6 * var(--ru));
+    font-size: 10px;
+  }
+}

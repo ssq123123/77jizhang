@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 42" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="ta-red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cc2d1f"/>
+      <stop offset="55%" stop-color="#9e1a0f"/>
+      <stop offset="100%" stop-color="#781008"/>
+    </linearGradient>
+    <linearGradient id="ta-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbe29c"/>
+      <stop offset="100%" stop-color="#c88c2c"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.2" y="1.2" width="97.6" height="39.6" rx="19.8" fill="url(#ta-red)" stroke="#610c06" stroke-width="1.6"/>
+  <rect x="3.8" y="3.8" width="92.4" height="34.4" rx="17.2" fill="none" stroke="url(#ta-gold)" stroke-width="1.5"/>
+</svg>

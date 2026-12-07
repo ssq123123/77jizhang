@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 712 270" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wb-hud-outer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef3f9"/>
+      <stop offset=".5" stop-color="#e3eaf3"/>
+      <stop offset="1" stop-color="#d5dfec"/>
+    </linearGradient>
+    <linearGradient id="wb-hud-screen" x1="0" y1="0" x2=".3" y2="1">
+      <stop offset="0" stop-color="#f7f9fc"/>
+      <stop offset=".6" stop-color="#eef3f9"/>
+      <stop offset="1" stop-color="#e6edf6"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer rounded-chamfered HUD armor casing -->
+  <rect x="2" y="2" width="708" height="266" rx="18" fill="url(#wb-hud-outer)" stroke="#1b2330" stroke-width="2.8"/>
+
+  <!-- 4 Federation Red & Yellow Corner Armor Gussets -->
+  <!-- Top-Left -->
+  <path d="M2 20 A18 18 0 0 1 20 2 H38 L2 38 Z" fill="#d1322a"/>
+  <path d="M38 2 H53 L2 53 V38 Z" fill="#f3b227"/>
+  <path d="M2 38 L38 2 M2 53 L53 2" fill="none" stroke="#1b2330" stroke-width="2.2"/>
+  <!-- Top-Right -->
+  <path d="M710 20 A18 18 0 0 0 692 2 H674 L710 38 Z" fill="#d1322a"/>
+  <path d="M674 2 H659 L710 53 V38 Z" fill="#f3b227"/>
+  <path d="M710 38 L674 2 M710 53 L659 2" fill="none" stroke="#1b2330" stroke-width="2.2"/>
+  <!-- Bottom-Left -->
+  <path d="M2 250 A18 18 0 0 0 20 268 H38 L2 232 Z" fill="#d1322a"/>
+  <path d="M38 268 H53 L2 217 V232 Z" fill="#f3b227"/>
+  <path d="M2 232 L38 268 M2 217 L53 268" fill="none" stroke="#1b2330" stroke-width="2.2"/>
+  <!-- Bottom-Right -->
+  <path d="M710 250 A18 18 0 0 1 692 268 H674 L710 232 Z" fill="#d1322a"/>
+  <path d="M674 268 H659 L710 217 V232 Z" fill="#f3b227"/>
+  <path d="M710 232 L674 268 M710 217 L659 268" fill="none" stroke="#1b2330" stroke-width="2.2"/>
+
+  <!-- Re-stroke outer border cleanly over corner gussets -->
+  <rect x="2" y="2" width="708" height="266" rx="18" fill="none" stroke="#1b2330" stroke-width="2.8"/>
+
+  <!-- Diagonal Cooling Vents (////) on all 4 corners -->
+  <g fill="#6b7788">
+    <!-- TL vents -->
+    <polygon points="60,13 65,6 68,6 63,13"/>
+    <polygon points="66,13 71,6 74,6 69,13"/>
+    <polygon points="72,13 77,6 80,6 75,13"/>
+    <polygon points="78,13 83,6 86,6 81,13"/>
+    <!-- TR vents -->
+    <polygon points="652,13 647,6 644,6 649,13"/>
+    <polygon points="646,13 641,6 638,6 643,13"/>
+    <polygon points="640,13 635,6 632,6 637,13"/>
+    <polygon points="634,13 629,6 626,6 631,13"/>
+    <!-- BL vents -->
+    <polygon points="60,257 65,264 68,264 63,257"/>
+    <polygon points="66,257 71,264 74,264 69,257"/>
+    <polygon points="72,257 77,264 80,264 75,257"/>
+    <polygon points="78,257 83,264 86,264 81,257"/>
+    <!-- BR vents -->
+    <polygon points="652,257 647,264 644,264 649,257"/>
+    <polygon points="646,257 641,264 638,264 643,257"/>
+    <polygon points="640,257 635,264 632,264 637,257"/>
+    <polygon points="634,257 629,264 626,264 631,257"/>
+  </g>
+
+  <!-- Inner Cockpit HUD Screen Plate -->
+  <path d="M36 17 H676 L695 36 V96 L685 106 V174 L695 184 V234 L676 253 H36 L17 234 V184 L27 174 V106 L17 96 V36 Z" fill="url(#wb-hud-screen)" stroke="#aab6c6" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Subtle horizontal divider below header row -->
+  <line x1="32" y1="62" x2="680" y2="62" stroke="#d4dde9" stroke-width="1.2"/>
+
+  <!-- Left & Right mid-side bracket rivets -->
+  <g fill="#738092" stroke="#252e3b" stroke-width="1.3">
+    <circle cx="11" cy="112" r="3.3"/>
+    <circle cx="11" cy="168" r="3.3"/>
+    <circle cx="701" cy="112" r="3.3"/>
+    <circle cx="701" cy="168" r="3.3"/>
+  </g>
+</svg>

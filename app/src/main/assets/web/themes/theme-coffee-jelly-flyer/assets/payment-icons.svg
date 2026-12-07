@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg"><symbol id="rent" viewBox="0 0 92 92"><defs><linearGradient id="rentpaper" x2=".85" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff5f5"/><stop offset=".52" stop-color="#fff5f5"/><stop offset="1" stop-color="#fbd1de"/></linearGradient></defs><g transform="rotate(-7 46 48)">
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" transform="translate(1 4)" fill="#c15277" opacity=".27"/>
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" fill="url(#rentpaper)" stroke="#c15277" stroke-width="2"/>
+      <path d="M14 32v-9h60M16 68h49" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M67 20v51" fill="none" stroke="#c15277" stroke-dasharray="3 2" stroke-width="1.4"/>
+      <path d="M71 24h7v7h-7z" fill="#ee83a0"/><path d="M71 53h7m-7 3h5m-5 3h7m-7 4h6m-6 3h7" stroke="#c15277" stroke-width="1.6"/>
+      <ellipse cx="40" cy="45" rx="21" ry="19" fill="#fbd1de"/><g transform="translate(21 24) scale(1.55)" fill="none" stroke="#792e4b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" />
+  <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></g>
+    </g></symbol><symbol id="utilities" viewBox="0 0 92 92"><defs><linearGradient id="utilitiespaper" x2=".85" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f1faff"/><stop offset=".52" stop-color="#f1faff"/><stop offset="1" stop-color="#d1e8f1"/></linearGradient></defs><g transform="rotate(-7 46 48)">
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" transform="translate(1 4)" fill="#5d91a6" opacity=".27"/>
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" fill="url(#utilitiespaper)" stroke="#5d91a6" stroke-width="2"/>
+      <path d="M14 32v-9h60M16 68h49" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M67 20v51" fill="none" stroke="#5d91a6" stroke-dasharray="3 2" stroke-width="1.4"/>
+      <path d="M71 24h7v7h-7z" fill="#8dc1d3"/><path d="M71 53h7m-7 3h5m-5 3h7m-7 4h6m-6 3h7" stroke="#5d91a6" stroke-width="1.6"/>
+      <ellipse cx="40" cy="45" rx="21" ry="19" fill="#d1e8f1"/><g transform="translate(21 24) scale(1.55)" fill="none" stroke="#30596c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z" />
+  <path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97" /></g>
+    </g></symbol><symbol id="phone" viewBox="0 0 92 92"><defs><linearGradient id="phonepaper" x2=".85" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#effbf3"/><stop offset=".52" stop-color="#effbf3"/><stop offset="1" stop-color="#c7ead9"/></linearGradient></defs><g transform="rotate(-7 46 48)">
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" transform="translate(1 4)" fill="#428f76" opacity=".27"/>
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" fill="url(#phonepaper)" stroke="#428f76" stroke-width="2"/>
+      <path d="M14 32v-9h60M16 68h49" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M67 20v51" fill="none" stroke="#428f76" stroke-dasharray="3 2" stroke-width="1.4"/>
+      <path d="M71 24h7v7h-7z" fill="#76caaa"/><path d="M71 53h7m-7 3h5m-5 3h7m-7 4h6m-6 3h7" stroke="#428f76" stroke-width="1.6"/>
+      <ellipse cx="40" cy="45" rx="21" ry="19" fill="#c7ead9"/><g transform="translate(21 24) scale(1.55)" fill="none" stroke="#205d4d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2" ry="2" />
+  <path d="M12 18h.01" /></g>
+    </g></symbol><symbol id="internet" viewBox="0 0 92 92"><defs><linearGradient id="internetpaper" x2=".85" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#effbf3"/><stop offset=".52" stop-color="#effbf3"/><stop offset="1" stop-color="#c7ead9"/></linearGradient></defs><g transform="rotate(-7 46 48)">
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" transform="translate(1 4)" fill="#428f76" opacity=".27"/>
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" fill="url(#internetpaper)" stroke="#428f76" stroke-width="2"/>
+      <path d="M14 32v-9h60M16 68h49" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M67 20v51" fill="none" stroke="#428f76" stroke-dasharray="3 2" stroke-width="1.4"/>
+      <path d="M71 24h7v7h-7z" fill="#76caaa"/><path d="M71 53h7m-7 3h5m-5 3h7m-7 4h6m-6 3h7" stroke="#428f76" stroke-width="1.6"/>
+      <ellipse cx="40" cy="45" rx="21" ry="19" fill="#c7ead9"/><g transform="translate(21 24) scale(1.55)" fill="none" stroke="#205d4d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="8" x="2" y="14" rx="2" />
+  <path d="M6.01 18H6" />
+  <path d="M10.01 18H10" />
+  <path d="M15 10v4" />
+  <path d="M17.84 7.17a4 4 0 0 0-5.66 0" />
+  <path d="M20.66 4.34a8 8 0 0 0-11.31 0" /></g>
+    </g></symbol><symbol id="mortgage" viewBox="0 0 92 92"><defs><linearGradient id="mortgagepaper" x2=".85" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff5f5"/><stop offset=".52" stop-color="#fff5f5"/><stop offset="1" stop-color="#fbd1de"/></linearGradient></defs><g transform="rotate(-7 46 48)">
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" transform="translate(1 4)" fill="#c15277" opacity=".27"/>
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" fill="url(#mortgagepaper)" stroke="#c15277" stroke-width="2"/>
+      <path d="M14 32v-9h60M16 68h49" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M67 20v51" fill="none" stroke="#c15277" stroke-dasharray="3 2" stroke-width="1.4"/>
+      <path d="M71 24h7v7h-7z" fill="#ee83a0"/><path d="M71 53h7m-7 3h5m-5 3h7m-7 4h6m-6 3h7" stroke="#c15277" stroke-width="1.6"/>
+      <ellipse cx="40" cy="45" rx="21" ry="19" fill="#fbd1de"/><g transform="translate(21 24) scale(1.55)" fill="none" stroke="#792e4b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+  <path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></g>
+    </g></symbol><symbol id="subscription" viewBox="0 0 92 92"><defs><linearGradient id="subscriptionpaper" x2=".85" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f7f2fc"/><stop offset=".52" stop-color="#f7f2fc"/><stop offset="1" stop-color="#e4d6ef"/></linearGradient></defs><g transform="rotate(-7 46 48)">
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" transform="translate(1 4)" fill="#8966a0" opacity=".27"/>
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" fill="url(#subscriptionpaper)" stroke="#8966a0" stroke-width="2"/>
+      <path d="M14 32v-9h60M16 68h49" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M67 20v51" fill="none" stroke="#8966a0" stroke-dasharray="3 2" stroke-width="1.4"/>
+      <path d="M71 24h7v7h-7z" fill="#bb98ce"/><path d="M71 53h7m-7 3h5m-5 3h7m-7 4h6m-6 3h7" stroke="#8966a0" stroke-width="1.6"/>
+      <ellipse cx="40" cy="45" rx="21" ry="19" fill="#e4d6ef"/><g transform="translate(21 24) scale(1.55)" fill="none" stroke="#58406a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 2v3" />
+  <path d="M17 15.5v1.7l1 .625" />
+  <path d="M21 8.936V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h3.935" />
+  <path d="M3 9h9.873" />
+  <path d="M8 2v3" />
+  <circle cx="17" cy="17" r="5" /></g>
+    </g></symbol><symbol id="membership" viewBox="0 0 92 92"><defs><linearGradient id="membershippaper" x2=".85" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff7ea"/><stop offset=".52" stop-color="#fff7ea"/><stop offset="1" stop-color="#ffdcaf"/></linearGradient></defs><g transform="rotate(-7 46 48)">
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" transform="translate(1 4)" fill="#ac7446" opacity=".27"/>
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" fill="url(#membershippaper)" stroke="#ac7446" stroke-width="2"/>
+      <path d="M14 32v-9h60M16 68h49" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M67 20v51" fill="none" stroke="#ac7446" stroke-dasharray="3 2" stroke-width="1.4"/>
+      <path d="M71 24h7v7h-7z" fill="#e49d58"/><path d="M71 53h7m-7 3h5m-5 3h7m-7 4h6m-6 3h7" stroke="#ac7446" stroke-width="1.6"/>
+      <ellipse cx="40" cy="45" rx="21" ry="19" fill="#ffdcaf"/><g transform="translate(21 24) scale(1.55)" fill="none" stroke="#704323" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+  <path d="m16 9-5.5 5.5L8 12" /></g>
+    </g></symbol><symbol id="salary" viewBox="0 0 92 92"><defs><linearGradient id="salarypaper" x2=".85" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#effbf3"/><stop offset=".52" stop-color="#effbf3"/><stop offset="1" stop-color="#c7ead9"/></linearGradient></defs><g transform="rotate(-7 46 48)">
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" transform="translate(1 4)" fill="#428f76" opacity=".27"/>
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" fill="url(#salarypaper)" stroke="#428f76" stroke-width="2"/>
+      <path d="M14 32v-9h60M16 68h49" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M67 20v51" fill="none" stroke="#428f76" stroke-dasharray="3 2" stroke-width="1.4"/>
+      <path d="M71 24h7v7h-7z" fill="#76caaa"/><path d="M71 53h7m-7 3h5m-5 3h7m-7 4h6m-6 3h7" stroke="#428f76" stroke-width="1.6"/>
+      <ellipse cx="40" cy="45" rx="21" ry="19" fill="#c7ead9"/><g transform="translate(21 24) scale(1.55)" fill="none" stroke="#205d4d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h3.75a2 2 0 0 1 1.6.8l.45.6a4 4 0 0 0 6.4 0l.45-.6a2 2 0 0 1 1.6-.8H21" />
+  <path d="M3 7h18" />
+  <rect x="3" y="3" width="18" height="18" rx="2" /></g>
+    </g></symbol><symbol id="property" viewBox="0 0 92 92"><defs><linearGradient id="propertypaper" x2=".85" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f1faff"/><stop offset=".52" stop-color="#f1faff"/><stop offset="1" stop-color="#d1e8f1"/></linearGradient></defs><g transform="rotate(-7 46 48)">
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" transform="translate(1 4)" fill="#5d91a6" opacity=".27"/>
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" fill="url(#propertypaper)" stroke="#5d91a6" stroke-width="2"/>
+      <path d="M14 32v-9h60M16 68h49" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M67 20v51" fill="none" stroke="#5d91a6" stroke-dasharray="3 2" stroke-width="1.4"/>
+      <path d="M71 24h7v7h-7z" fill="#8dc1d3"/><path d="M71 53h7m-7 3h5m-5 3h7m-7 4h6m-6 3h7" stroke="#5d91a6" stroke-width="1.6"/>
+      <ellipse cx="40" cy="45" rx="21" ry="19" fill="#d1e8f1"/><g transform="translate(21 24) scale(1.55)" fill="none" stroke="#30596c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 12h4" />
+  <path d="M10 8h4" />
+  <path d="M14 21v-3a2 2 0 0 0-4 0v3" />
+  <path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2" />
+  <path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" /></g>
+    </g></symbol><symbol id="investment" viewBox="0 0 92 92"><defs><linearGradient id="investmentpaper" x2=".85" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#effbf3"/><stop offset=".52" stop-color="#effbf3"/><stop offset="1" stop-color="#c7ead9"/></linearGradient></defs><g transform="rotate(-7 46 48)">
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" transform="translate(1 4)" fill="#428f76" opacity=".27"/>
+      <path d="M15 17H78Q83 17 83 22V38C76 38 76 49 83 49V69Q83 74 78 74H14Q9 74 9 69V52C15 51 15 41 9 40V23Q9 17 15 17Z" fill="url(#investmentpaper)" stroke="#428f76" stroke-width="2"/>
+      <path d="M14 32v-9h60M16 68h49" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M67 20v51" fill="none" stroke="#428f76" stroke-dasharray="3 2" stroke-width="1.4"/>
+      <path d="M71 24h7v7h-7z" fill="#76caaa"/><path d="M71 53h7m-7 3h5m-5 3h7m-7 4h6m-6 3h7" stroke="#428f76" stroke-width="1.6"/>
+      <ellipse cx="40" cy="45" rx="21" ry="19" fill="#c7ead9"/><g transform="translate(21 24) scale(1.55)" fill="none" stroke="#205d4d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16v5" />
+  <path d="M16 14.639V21" />
+  <path d="M20 10.656V21" />
+  <path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15" />
+  <path d="M4 18.463V21" />
+  <path d="M8 14.656V21" /></g>
+    </g></symbol></svg>

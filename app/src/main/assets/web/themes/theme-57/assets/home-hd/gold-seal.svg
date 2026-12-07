@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 112">
+  <defs>
+    <radialGradient id="waxRim" cx="0.35" cy="0.26" r="0.72">
+      <stop offset="0%" stop-color="#fff6c7"/>
+      <stop offset="32%" stop-color="#e8c367"/>
+      <stop offset="68%" stop-color="#bf9134"/>
+      <stop offset="92%" stop-color="#8b6218"/>
+      <stop offset="100%" stop-color="#68460d"/>
+    </radialGradient>
+    <linearGradient id="sealGroove" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c5615"/>
+      <stop offset="50%" stop-color="#b98b31"/>
+      <stop offset="100%" stop-color="#fae9af"/>
+    </linearGradient>
+    <radialGradient id="sealFace" cx="0.38" cy="0.3" r="0.68">
+      <stop offset="0%" stop-color="#faecc0"/>
+      <stop offset="48%" stop-color="#e2ba62"/>
+      <stop offset="88%" stop-color="#c39438"/>
+      <stop offset="100%" stop-color="#a87a24"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Organic Molten-Gold Wax Seal Outer Rim -->
+  <path d="M56,4 C64,3 71,7 79,10 C87,13 95,18 99,26 C103,34 108,43 108,53 C108,63 104,72 100,80 C95,88 89,96 80,101 C71,106 63,109 54,108 C44,108 35,105 27,99 C19,93 12,86 8,77 C4,68 3,58 5,48 C6,38 10,29 16,21 C23,13 31,9 39,6 C45,4 50,4 56,4 Z"
+        fill="url(#waxRim)" stroke="#5b3c0b" stroke-width="1.6"/>
+
+  <!-- Subtle Molten Rim Specular Highlight -->
+  <path d="M23,24 C32,13 46,9 62,10 C75,11 87,18 94,29"
+        fill="none" stroke="#fff9d9" stroke-width="2.2" stroke-linecap="round" opacity="0.72"/>
+
+  <!-- Recessed Stamped Ring -->
+  <circle cx="56" cy="56" r="41.5" fill="url(#sealGroove)" stroke="#6c4910" stroke-width="1.2"/>
+  <circle cx="56" cy="56" r="37.5" fill="url(#sealFace)" stroke="#fff3c2" stroke-width="1" stroke-opacity="0.75"/>
+
+  <!-- Fine Beaded Michelin Medallion Inner Ring -->
+  <circle cx="56" cy="56" r="33.5" fill="none" stroke="#8a6118" stroke-width="1.1" stroke-dasharray="2 2.4" opacity="0.75"/>
+
+  <!-- Tiny Top & Bottom Embossed Stars -->
+  <path d="M56,25.5 L57.4,28.5 L60.6,28.9 L58.2,31.1 L58.8,34.3 L56,32.7 L53.2,34.3 L53.8,31.1 L51.4,28.9 L54.6,28.5 Z" fill="#8f6519" opacity="0.65"/>
+  <path d="M56,78.5 L57.2,81 L60,81.4 L57.9,83.3 L58.4,86 L56,84.7 L53.6,86 L54.1,83.3 L52,81.4 L54.8,81 Z" fill="#8f6519" opacity="0.65"/>
+</svg>

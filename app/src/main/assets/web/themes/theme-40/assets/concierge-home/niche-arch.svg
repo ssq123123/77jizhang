@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 214">
+  <defs>
+    <linearGradient id="archBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b7cfe9"/>
+      <stop offset="55%" stop-color="#9db8dc"/>
+      <stop offset="100%" stop-color="#8ba8cf"/>
+    </linearGradient>
+    <linearGradient id="nichePink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3c6d1"/>
+      <stop offset="28%" stop-color="#f9dce2"/>
+      <stop offset="100%" stop-color="#f7d5dc"/>
+    </linearGradient>
+    <linearGradient id="sillTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cde0f4"/>
+      <stop offset="100%" stop-color="#adc6e5"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer stone arch -->
+  <path d="M12 190 V88 A76 76 0 0 1 164 88 V190 Z" fill="url(#archBlue)" stroke="#211118" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Inner recessed pink niche -->
+  <path d="M23 186 V90 A65 65 0 0 1 153 90 V186 Z" fill="url(#nichePink)" stroke="#211118" stroke-width="2.1" stroke-linejoin="round"/>
+  <!-- Subtle inner depth shadow arc -->
+  <path d="M26 92 A62 62 0 0 1 150 92" fill="none" stroke="#e5b0bd" stroke-width="3.5" opacity="0.65"/>
+  <!-- Classical keystone at apex -->
+  <polygon points="77,3 99,3 95,21 81,21" fill="#c4daf1" stroke="#211118" stroke-width="2.1" stroke-linejoin="round"/>
+  <!-- Perspective sloped blue-grey counter sill -->
+  <polygon points="4,193 23,172 153,172 172,193" fill="url(#sillTop)" stroke="#211118" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Stepped front plinth -->
+  <rect x="4" y="193" width="168" height="18" rx="1.5" fill="#95b2d6" stroke="#211118" stroke-width="2.2"/>
+  <line x1="6" y1="198" x2="170" y2="198" stroke="#bfd5ee" stroke-width="1.5"/>
+</svg>

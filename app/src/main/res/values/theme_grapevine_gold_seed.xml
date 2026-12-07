@@ -1,0 +1,16 @@
+<resources>
+    <style name="GrapevineGoldSeedTheme" parent="@style/ThemeTwoAppTheme">
+        <item name="android:colorAccent">#A73C21</item>
+        <item name="android:statusBarColor">#AED4E1</item>
+        <item name="android:navigationBarColor">#E4BE91</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">#F7E8D1</item>
+    </style>
+    <style name="GrapevineGoldSeedAlert" parent="@style/ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#92401F</item>
+        <item name="android:colorBackground">#FFF3DE</item>
+        <item name="android:textColorPrimary">#312419</item>
+        <item name="android:textColorSecondary">#654D3B</item>
+    </style>
+</resources>

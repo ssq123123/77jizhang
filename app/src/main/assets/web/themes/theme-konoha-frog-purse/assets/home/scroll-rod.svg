@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 124" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="shaft">
+      <stop stop-color="#271712"/><stop offset=".21" stop-color="#614236"/>
+      <stop offset=".4" stop-color="#835a47"/><stop offset=".76" stop-color="#482b23"/>
+      <stop offset="1" stop-color="#2b1916"/>
+    </linearGradient>
+    <linearGradient id="gold">
+      <stop stop-color="#553421"/><stop offset=".22" stop-color="#b28345"/>
+      <stop offset=".43" stop-color="#f2ce7d"/><stop offset=".62" stop-color="#d4a552"/>
+      <stop offset="1" stop-color="#73502a"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="2" width="22" height="120" rx="8" fill="url(#shaft)" stroke="#362219" stroke-width="2"/>
+  <path d="M5 11q12-5 24 0v11q-12-4-24 0ZM5 102q12 4 24 0v11q-12 6-24 0Z" fill="url(#gold)" stroke="#3c281d" stroke-width="1.2"/>
+  <path d="M7 12q10-4 20 0m-20 99q10 5 20 0" fill="none" stroke="#ffe1a0" stroke-opacity=".68" stroke-width="1"/>
+  <path d="M12 26v70m10-70v70" fill="none" stroke="#bc8d75" stroke-opacity=".22" stroke-width="1.2"/>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 68" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="bannerParch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbf1dc"/>
+      <stop offset="55%" stop-color="#f3dfc0"/>
+      <stop offset="100%" stop-color="#e3c696"/>
+    </linearGradient>
+  </defs>
+  <!-- Scroll Ribbon Shadow -->
+  <rect x="8" y="8" width="728" height="56" rx="8" fill="#1c0c04" opacity="0.28"/>
+  <!-- Rolled Ribbon Ends -->
+  <path d="M4 12 H22 V58 H4 L11 35 Z" fill="#cfa66d" stroke="#44250e" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M740 12 H722 V58 H740 L733 35 Z" fill="#cfa66d" stroke="#44250e" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Main Parchment Strip -->
+  <rect x="14" y="5" width="716" height="56" rx="6" fill="url(#bannerParch)" stroke="#4a2910" stroke-width="2"/>
+  <rect x="19" y="9.5" width="706" height="47" rx="3.5" fill="none" stroke="#cfb07e" stroke-width="1"/>
+
+  <!-- Left Sepia Town & Hills Miniature Sketch -->
+  <g stroke="#6e4a26" stroke-width="1.25" fill="#dfbe8b" opacity="0.72" stroke-linejoin="round">
+    <path d="M20 55 Q48 43 86 55 Z" fill="#e5c899"/>
+    <!-- Church spire & timber roofs -->
+    <rect x="44" y="37" width="11" height="15" fill="#f3dfc0"/>
+    <path d="M43 37 L49.5 29 L56 37 Z" fill="#c78852"/>
+    <rect x="57" y="33" width="8" height="19" fill="#f6e6cb"/>
+    <path d="M56 33 L61 17 L66 33 Z" fill="#b87343"/>
+    <rect x="67" y="40" width="12" height="12" fill="#f3dfc0"/>
+    <path d="M66 40 L73 33 L80 40 Z" fill="#c78852"/>
+    <path d="M24 54 C38 49, 72 50, 106 55" fill="none"/>
+  </g>
+
+  <!-- Right Sepia Rolling Hills & Wheat Road Miniature Sketch -->
+  <g stroke="#6e4a26" stroke-width="1.25" fill="none" opacity="0.68" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M636 55 Q668 38 702 49 Q714 43 724 55" fill="#e5c899"/>
+    <path d="M656 55 Q684 44 722 55" fill="#d9b67e"/>
+    <path d="M674 44 L681 35 L689 45 M692 45 L700 33 L709 45"/>
+  </g>
+</svg>

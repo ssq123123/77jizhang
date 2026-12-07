@@ -1,0 +1,17 @@
+<resources>
+    <style name="EggyIslandTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#B74421</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#B3DBFF</item>
+        <item name="android:navigationBarColor">#FFFDFB</item>
+        <item name="android:windowBackground">#FFFDFB</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="EggyIslandAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#B74421</item>
+        <item name="android:colorBackground">#FFFDFB</item>
+        <item name="android:textColorPrimary">#312738</item>
+    </style>
+</resources>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 188 44" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="crownYel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffed69"/>
+      <stop offset="25%" stop-color="#ffd429"/>
+      <stop offset="85%" stop-color="#e3a40d"/>
+      <stop offset="100%" stop-color="#be8206"/>
+    </linearGradient>
+  </defs>
+  <polygon points="10,2 178,2 186,10 186,34 178,42 10,42 2,34 2,10" fill="url(#crownYel)" stroke="#3a2a07" stroke-width="2.4" stroke-linejoin="round"/>
+  <polygon points="11,5 177,5 183,11 183,33 177,39 11,39 5,33 5,11" fill="none" stroke="rgba(255,255,255,0.58)" stroke-width="1.2"/>
+  <circle cx="10" cy="22" r="2.2" fill="#bd850c" stroke="#3a2a07" stroke-width="0.9"/>
+  <circle cx="178" cy="22" r="2.2" fill="#bd850c" stroke="#3a2a07" stroke-width="0.9"/>
+</svg>

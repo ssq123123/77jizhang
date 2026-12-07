@@ -1,0 +1,15 @@
+<resources>
+    <style name="NorthseaBirchHarborTheme" parent="@style/ThemeTwoAppTheme">
+        <item name="android:colorAccent">#17694F</item>
+        <item name="android:windowBackground">#FBF7F1</item>
+        <item name="android:statusBarColor">#D4E9F4</item>
+        <item name="android:navigationBarColor">#F7F0E5</item>
+    </style>
+    <style name="NorthseaBirchHarborAlert" parent="@style/ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#17694F</item>
+        <item name="android:colorBackground">#FFFBF4</item>
+        <item name="android:windowBackground">@drawable/northsea_birch_chart_frame</item>
+        <item name="android:textColorPrimary">#28271F</item>
+        <item name="android:textColorSecondary">#62584B</item>
+    </style>
+</resources>

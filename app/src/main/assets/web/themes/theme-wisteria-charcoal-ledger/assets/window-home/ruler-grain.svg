@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="16" viewBox="0 0 380 16" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#90ccd0"/>
+      <stop offset=".2" stop-color="#398298"/>
+      <stop offset=".55" stop-color="#236787"/>
+      <stop offset="1" stop-color="#15394c"/>
+    </linearGradient>
+    <linearGradient id="fire" x2="0" y2="1">
+      <stop stop-color="#f2ae65"/>
+      <stop offset=".22" stop-color="#a34728"/>
+      <stop offset=".7" stop-color="#984327"/>
+      <stop offset="1" stop-color="#572f25"/>
+    </linearGradient>
+    <linearGradient id="streak">
+      <stop stop-color="#ffa54c" stop-opacity=".25"/>
+      <stop offset=".52" stop-color="#ffaf4c"/>
+      <stop offset=".76" stop-color="#ffe898"/>
+      <stop offset="1" stop-color="#ffc262" stop-opacity=".3"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#fire)" d="M0 0h380v16H0z"/>
+  <path fill="url(#water)" d="M0 0h188.5L173 16H0z"/>
+  <path fill="none" stroke="#bef2eb" stroke-width="1.05" opacity=".76" d="M0 6c28-4 41 2 69 3 19 1 36-4 64-4 12 0 26 1 39 1m-54 5c14-2 25-1.2 40-2m-96 4c23 .6 29-.9 42-2"/>
+  <path fill="none" stroke="#7ec4d6" stroke-width=".85" opacity=".73" d="M19 13c31 1 50-5 76-6m43 6c10 0 24-2 29-4"/>
+  <path fill="none" stroke="#edc998" stroke-width="1.6" d="m189 0-15.5 16"/>
+  <path fill="none" stroke="#f1a157" stroke-width=".87" opacity=".68" d="M193 4c20-1 31 4 41 3s18-4 25-4m-47 10c14 .5 25-4.5 41-6 8-1 14-.5 24 2m49 4c11-.5 19-3.8 30-7"/>
+  <path fill="none" stroke="url(#streak)" stroke-linecap="round" stroke-width="1.7" d="M239 10c13 0 19-4 32-4 11 0 18 5 31 5 11 0 21-4 29-7 7-2.4 17-1.1 24 .6"/>
+  <path fill="none" stroke="#ffd589" stroke-linecap="round" stroke-width=".76" opacity=".85" d="M277 7c11 -.4 13 4.2 24 4.5 7 .2 13-1.1 18-3.3m15-4.3c5-1 11-.5 16 1.2"/>
+  <path fill="none" stroke="#fff2c9" stroke-width=".68" opacity=".64" d="M1 1.5h377"/>
+  <path fill="none" stroke="#211911" stroke-width=".76" opacity=".64" d="M1 14.5h377"/>
+</svg>

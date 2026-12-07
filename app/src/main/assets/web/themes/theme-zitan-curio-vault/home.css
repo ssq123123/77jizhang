@@ -1,0 +1,1055 @@
+/* Imperial Forbidden City Hall of Supreme Harmony & Carved Zitan Curio Cabinet (768-unit grid) */
+html[data-ledger-theme="theme-zitan-curio-vault"] {
+  --zu: min(.13020833vw, calc(var(--native-page-max-width, 560px) / 768));
+  --zt-palace-h: calc(226 * var(--zu));
+  --zt-zitan-deep: #1b0f0a;
+  --zt-zitan-mid: #2c1910;
+  --zt-zitan-rail: #3e2416;
+  --zt-zitan-line: #5b3823;
+  --zt-gold-bright: #f4dfba;
+  --zt-gold-warm: #d4ad6a;
+  --zt-silk-ink: #1f140d;
+  --budget-nav-height: max(3.4rem, calc(104 * var(--zu)));
+  --budget-nav-lift: 0px;
+  --budget-nav-clearance: calc(var(--budget-nav-height) + .9rem);
+}
+
+html[data-ledger-theme="theme-zitan-curio-vault"] .tab-window.home-window {
+  --hub-wash: var(--zt-zitan-deep);
+  background:
+    url("assets/zitan-home/palace-header.webp") center top / min(100%, var(--native-page-max-width)) var(--zt-palace-h) no-repeat,
+    var(--zt-zitan-deep);
+}
+
+#home.service-home {
+  --hub-edge: calc(22 * var(--zu));
+  --hub-gap: calc(14 * var(--zu));
+  --zt-terrace-rem: max(0px, calc(var(--zt-palace-h) - var(--home-status-inset, 0px)));
+  color: var(--zt-gold-bright);
+  background:
+    linear-gradient(90deg,
+      #140a06 0,
+      #3a2215 calc(10 * var(--zu)),
+      #22130c calc(18 * var(--zu)),
+      #4e301e calc(21 * var(--zu)),
+      transparent calc(22 * var(--zu)),
+      transparent calc(100% - 22 * var(--zu)),
+      #4e301e calc(100% - 21 * var(--zu)),
+      #22130c calc(100% - 18 * var(--zu)),
+      #3a2215 calc(100% - 10 * var(--zu)),
+      #140a06 100%),
+    var(--zt-zitan-deep);
+}
+
+/* ---------- Palace Terrace & Ruyi Carved Search Frieze ---------- */
+#home .hub-search-zone {
+  position: sticky;
+  top: calc(0px - var(--zt-terrace-rem));
+  z-index: 6;
+  gap: 0;
+  padding: var(--zt-terrace-rem) 0 calc(4 * var(--zu));
+  background:
+    url("assets/zitan-home/palace-header.webp") center calc(0px - var(--home-status-inset, 0px)) / 100% var(--zt-palace-h) no-repeat,
+    var(--zt-zitan-deep);
+}
+
+#home .zt-search-frieze {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(78 * var(--zu));
+  min-height: 2.65rem;
+  padding: 0 calc(92 * var(--zu));
+  background: url("assets/zitan-home/search-frieze.svg") center / 100% 100% no-repeat;
+  box-shadow: 0 calc(3 * var(--zu)) calc(8 * var(--zu)) rgba(0, 0, 0, .55);
+}
+
+#home .hub-search-capsule {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: calc(6 * var(--zu));
+  width: 100%;
+  height: calc(56 * var(--zu));
+  min-height: 2.2rem;
+  padding: 0 calc(6 * var(--zu)) 0 max(2.05rem, calc(54 * var(--zu)));
+  border: calc(2.5 * var(--zu)) solid #7ea992;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fcf5e3 0%, #f3e5c6 100%);
+  box-shadow:
+    0 0 0 calc(1.5 * var(--zu)) #c7a263,
+    inset 0 1px 0 #fffdf6,
+    inset 0 -1px 2px rgba(126, 92, 46, .28),
+    0 calc(3 * var(--zu)) calc(8 * var(--zu)) rgba(12, 6, 3, .55);
+}
+
+#home .hub-omni-icon {
+  position: absolute;
+  left: calc(-12 * var(--zu));
+  top: 50%;
+  transform: translateY(-50%);
+  width: calc(62 * var(--zu));
+  height: calc(62 * var(--zu));
+  min-width: 1.95rem;
+  min-height: 1.95rem;
+  border-radius: 0;
+  background: transparent url("assets/zitan-home/jade-ring.svg") center / contain no-repeat;
+  box-shadow: none;
+  pointer-events: none;
+}
+
+#home .hub-omni-icon svg {
+  display: none;
+}
+
+#home .hub-omni-copy,
+#home .hub-omni-copy b {
+  color: #1f140d;
+  font-size: max(.66rem, calc(19.5 * var(--zu)));
+  font-weight: 720;
+  letter-spacing: -.02em;
+}
+
+#home .hub-omni-cta {
+  height: calc(44 * var(--zu));
+  min-height: 1.68rem;
+  padding: 0 calc(18 * var(--zu));
+  border: 1px solid #e3bd80;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #c64832 0%, #922616 100%);
+  color: #fff6e5;
+  font-size: max(.66rem, calc(19 * var(--zu)));
+  font-weight: 760;
+  box-shadow: inset 0 1px 0 #ef9b7c, 0 1px 3px rgba(32, 10, 5, .45);
+}
+
+/* Hanging Jade & Ivory Chime Plaques on Top Cabinet Beam */
+#home .hub-quick-rail {
+  position: relative;
+  justify-content: center;
+  gap: calc(12 * var(--zu));
+  padding: calc(4 * var(--zu)) calc(26 * var(--zu)) calc(6 * var(--zu));
+  background:
+    linear-gradient(180deg, #2b180f 0%, #1d100a 100%);
+  border-bottom: calc(2 * var(--zu)) solid #4b2d1c;
+  overflow-x: auto;
+}
+
+#home .hub-quick-rail::before {
+  content: "";
+  position: absolute;
+  left: 14%;
+  right: 14%;
+  top: 46%;
+  height: calc(2.5 * var(--zu));
+  background: linear-gradient(90deg, transparent, #d4a855 12%, #f1cf82 50%, #d4a855 88%, transparent);
+  pointer-events: none;
+}
+
+#home .hub-rail-label,
+#home .hub-rail-face svg,
+#home .hub-rail-dot {
+  display: none;
+}
+
+#home .hub-rail-chip {
+  position: relative;
+  z-index: 1;
+  min-height: calc(44 * var(--zu));
+  padding: calc(2 * var(--zu)) 0;
+}
+
+#home .hub-rail-face {
+  height: calc(40 * var(--zu));
+  min-height: 1.52rem;
+  padding: 0 calc(16 * var(--zu));
+  border: calc(2 * var(--zu)) solid #cbb082;
+  border-radius: calc(12 * var(--zu));
+  background: linear-gradient(180deg, #f8efd9 0%, #e7d7b6 100%);
+  color: #25180f;
+  font-size: max(.63rem, calc(17.5 * var(--zu)));
+  font-weight: 720;
+  box-shadow:
+    inset 0 0 0 1px #fff9ea,
+    0 calc(3 * var(--zu)) calc(6 * var(--zu)) rgba(0, 0, 0, .52);
+}
+
+#home .hub-rail-chip:nth-of-type(2) .hub-rail-face {
+  border: calc(3.5 * var(--zu)) solid #578870;
+  background: linear-gradient(180deg, #eef3e5 0%, #dce5d1 100%);
+  box-shadow:
+    inset 0 0 0 1px #b8cfb8,
+    0 calc(3 * var(--zu)) calc(6 * var(--zu)) rgba(0, 0, 0, .55);
+}
+
+/* ---------- Primary 4 Curio Cabinet Alcoves ---------- */
+#home .hub-primary {
+  position: relative;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: calc(6 * var(--zu));
+  margin: 0 var(--hub-edge);
+  padding: calc(6 * var(--zu)) calc(6 * var(--zu)) calc(8 * var(--zu));
+  background: #1a0e09;
+  border: calc(2 * var(--zu)) solid #4b2d1c;
+  border-bottom: calc(4 * var(--zu)) solid #3a2215;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, .75);
+}
+
+#home .hub-primary .hub-service {
+  position: relative;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  justify-items: center;
+  align-items: end;
+  gap: calc(4 * var(--zu));
+  min-height: calc(196 * var(--zu));
+  padding: calc(14 * var(--zu)) calc(6 * var(--zu)) calc(6 * var(--zu));
+  border: 1px solid #482b1b;
+  border-radius: calc(4 * var(--zu));
+  background:
+    radial-gradient(ellipse 78% 62% at 50% 24%, rgba(208, 148, 72, .58) 0%, rgba(116, 74, 34, .38) 48%, rgba(28, 15, 9, .96) 90%),
+    linear-gradient(180deg, #2a170e 0%, #1d100a 82%, #2f1b11 100%);
+  box-shadow:
+    inset 0 calc(2 * var(--zu)) calc(8 * var(--zu)) rgba(0, 0, 0, .65),
+    inset 0 calc(-28 * var(--zu)) 0 #23140c;
+}
+
+/* Museum spotlight fixture at top of each primary alcove */
+#home .hub-primary .hub-service::before {
+  content: "";
+  position: absolute;
+  top: calc(2 * var(--zu));
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(22 * var(--zu));
+  height: calc(5 * var(--zu));
+  border-radius: 999px;
+  background: radial-gradient(circle, #fff8dc 25%, #e5ad55 75%, transparent 100%);
+  box-shadow: 0 calc(2 * var(--zu)) calc(10 * var(--zu)) #f5be67;
+  pointer-events: none;
+}
+
+#home .hub-primary .hub-icon {
+  width: 92%;
+  height: calc(136 * var(--zu));
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  min-height: 0;
+}
+
+#home .hub-service .hub-icon > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  object-fit: contain;
+  object-position: center bottom;
+  filter: drop-shadow(0 calc(4 * var(--zu)) calc(5 * var(--zu)) rgba(10, 5, 2, .68));
+  pointer-events: none;
+}
+
+#home .hub-primary .hub-label {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 78%;
+  max-width: 100%;
+  padding: calc(3 * var(--zu)) calc(10 * var(--zu));
+  border: 1px solid #6b452a;
+  border-radius: calc(5 * var(--zu));
+  background: linear-gradient(180deg, #3c2316 0%, #24140c 100%);
+  color: #f6e5c3;
+  font-family: var(--zt-display);
+  font-size: max(.72rem, calc(21 * var(--zu)));
+  font-weight: 700;
+  line-height: 1.22;
+  text-shadow: 0 1px 2px #0d0603;
+  box-shadow: inset 0 1px 0 rgba(235, 192, 130, .24), 0 1px 2px rgba(0, 0, 0, .6);
+}
+
+/* Hanging Jade & Gold Silk Tassels on the 3 Vertical Dividers */
+#home .zt-cabinet-tassels {
+  position: absolute;
+  inset: 0 calc(6 * var(--zu));
+  pointer-events: none;
+  z-index: 3;
+}
+
+#home .zt-tassel {
+  position: absolute;
+  top: calc(-4 * var(--zu));
+  width: calc(32 * var(--zu));
+  height: calc(116 * var(--zu));
+  transform: translateX(-50%);
+  background: center top / contain no-repeat;
+  filter: drop-shadow(0 calc(3 * var(--zu)) calc(4 * var(--zu)) rgba(0, 0, 0, .68));
+}
+
+#home .zt-tassel.is-1 { left: 25%; background-image: url("assets/zitan-home/tassel-1.svg"); }
+#home .zt-tassel.is-2 { left: 50%; background-image: url("assets/zitan-home/tassel-2.svg"); }
+#home .zt-tassel.is-3 { left: 75%; background-image: url("assets/zitan-home/tassel-3.svg"); }
+
+#home .hub-badge {
+  top: 0;
+  left: auto;
+  right: 6%;
+  z-index: 4;
+  color: #fff9ee;
+  background: #b93622;
+  border-color: #f2d59e;
+}
+
+/* ---------- Cabinet Body & 2x5 Curio Cubbies ---------- */
+#home .hub-body {
+  padding: 0 var(--hub-edge) var(--budget-nav-clearance);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#home .hub-services {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: calc(5 * var(--zu));
+  margin: 0 0 calc(12 * var(--zu));
+  padding: calc(6 * var(--zu));
+  border: calc(2 * var(--zu)) solid #4b2d1c;
+  border-top: 0;
+  border-radius: 0 0 calc(6 * var(--zu)) calc(6 * var(--zu));
+  background: #1a0e09;
+  box-shadow:
+    inset 0 2px 6px rgba(0, 0, 0, .72),
+    0 calc(4 * var(--zu)) calc(10 * var(--zu)) rgba(0, 0, 0, .48);
+}
+
+#home .hub-services .hub-service {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  justify-items: center;
+  align-items: end;
+  gap: calc(3 * var(--zu));
+  min-height: calc(138 * var(--zu));
+  padding: calc(8 * var(--zu)) calc(3 * var(--zu)) calc(5 * var(--zu));
+  border: 1px solid #45291a;
+  border-radius: calc(3 * var(--zu));
+  background:
+    radial-gradient(ellipse 76% 58% at 50% 28%, rgba(192, 134, 62, .5) 0%, rgba(102, 64, 30, .34) 50%, rgba(28, 15, 9, .96) 90%),
+    linear-gradient(180deg, #27150d 0%, #1c0f09 80%, #2a170e 100%);
+  box-shadow: inset 0 calc(-24 * var(--zu)) 0 #21120b;
+}
+
+#home .hub-services .hub-icon {
+  width: 88%;
+  height: calc(96 * var(--zu));
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  min-height: 0;
+}
+
+#home .hub-services .hub-label {
+  color: #f4e3c3;
+  font-family: var(--zt-display);
+  font-size: max(.62rem, calc(18 * var(--zu)));
+  font-weight: 700;
+  line-height: 1.22;
+  white-space: nowrap;
+  text-shadow: 0 1px 2px #0d0603;
+}
+
+/* ---------- Imperial Silk Scroll & Key-Fret (回纹) Monthly Cockpit ---------- */
+#home .hub-cockpit {
+  margin: 0 0 calc(12 * var(--zu));
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#home .hub-cockpit-stage,
+#home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+  border-style: solid;
+  border-width: calc(18 * var(--zu));
+  border-image: url("assets/zitan-home/key-fret-border.svg") 24 fill / calc(18 * var(--zu)) stretch;
+  border-radius: calc(14 * var(--zu));
+  background: transparent;
+  box-shadow: 0 calc(6 * var(--zu)) calc(14 * var(--zu)) rgba(0, 0, 0, .55);
+}
+
+#home .hub-cockpit-stage.is-over {
+  filter: saturate(1.04);
+}
+
+#home .hub-stage-btn {
+  padding: calc(4 * var(--zu)) calc(10 * var(--zu)) calc(2 * var(--zu));
+  color: var(--zt-silk-ink);
+  text-align: start;
+}
+
+#home .hub-stage-eyebrow {
+  flex-wrap: wrap;
+  gap: calc(4 * var(--zu)) calc(8 * var(--zu));
+  margin-bottom: calc(6 * var(--zu));
+}
+
+#home .hub-eyebrow-left {
+  gap: calc(8 * var(--zu));
+  flex-wrap: wrap;
+}
+
+/* Square Cinnabar Imperial Seal (御宝宝印) */
+#home .hub-eyebrow-left::before {
+  content: "";
+  width: calc(38 * var(--zu));
+  height: calc(38 * var(--zu));
+  min-width: 1.35rem;
+  min-height: 1.35rem;
+  flex: none;
+  background: url("assets/zitan-home/imperial-seal.svg") center / contain no-repeat;
+}
+
+#home .hub-stage-title {
+  color: #1c110a;
+  font-family: var(--zt-font-sans, system-ui, sans-serif);
+  font-size: max(.88rem, calc(28 * var(--zu)));
+  font-weight: 820;
+  letter-spacing: -.02em;
+}
+
+#home .hub-status-chip {
+  height: calc(32 * var(--zu));
+  min-height: 1.24rem;
+  padding: 0 calc(12 * var(--zu));
+  border-radius: 999px;
+  font-size: max(.62rem, calc(17.5 * var(--zu)));
+  font-weight: 740;
+}
+
+#home .hub-status-chip.is-mint {
+  border: 1px solid #c7a261;
+  background: linear-gradient(180deg, #3c7163 0%, #275046 100%);
+  color: #fff8e7;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .24);
+}
+
+#home .hub-status-chip.is-mint i {
+  width: calc(10 * var(--zu));
+  height: calc(10 * var(--zu));
+  background: #efd08b;
+}
+
+#home .hub-status-chip.is-butter {
+  border: 1px solid #c49545;
+  background: #f6e4bc;
+  color: #6b4414;
+}
+
+#home .hub-status-chip.is-danger {
+  border: 1px solid #b84a39;
+  background: #fae2dc;
+  color: #96281b;
+}
+
+#home .hub-stage-total {
+  margin-inline-start: auto;
+  color: #26180f;
+  font-size: max(.7rem, calc(20 * var(--zu)));
+  font-weight: 680;
+}
+
+#home .hub-stage-total b {
+  color: #1a1009;
+  font-weight: 780;
+}
+
+#home .hub-stage-total svg {
+  color: #3d281a;
+}
+
+/* Hero Metric + Golden Chalice & Cabbage + Palace Lantern Plaque */
+#home .hub-cp-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: calc(6 * var(--zu));
+  margin: calc(2 * var(--zu)) 0 calc(6 * var(--zu));
+}
+
+#home .hub-safe-cluster {
+  display: contents;
+}
+
+#home .hub-hero-main {
+  min-width: 0;
+}
+
+#home .hub-hero-caption {
+  margin-bottom: calc(2 * var(--zu));
+  color: #2b1c12;
+  font-size: max(.68rem, calc(20 * var(--zu)));
+  font-weight: 680;
+}
+
+#home .hub-hero-figure {
+  color: #1b1009;
+  white-space: nowrap;
+}
+
+#home .hub-hero-figure .hub-fig-sym,
+#home .hub-hero-figure .hub-fig-int,
+#home .hub-hero-figure .hub-fig-dec {
+  color: #1b1009;
+  font-size: max(1.22rem, calc(42 * var(--zu)));
+  font-weight: 820;
+  letter-spacing: -.03em;
+  margin: 0;
+}
+
+#home .hub-hero-figure.is-long :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  font-size: max(1rem, calc(31 * var(--zu)));
+}
+
+#home .hub-hero-figure.is-danger :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  color: #9e291b;
+}
+
+#home .hub-clay-art {
+  position: static;
+  content: url("assets/zitan-home/chalice-cabbage.webp");
+  width: calc(116 * var(--zu));
+  height: calc(88 * var(--zu));
+  min-width: 2.8rem;
+  margin: 0;
+  object-fit: contain;
+  filter: drop-shadow(0 calc(3 * var(--zu)) calc(5 * var(--zu)) rgba(64, 40, 16, .24));
+}
+
+#home .hub-safe-plinth {
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  min-width: calc(196 * var(--zu));
+  min-height: calc(76 * var(--zu));
+  padding: calc(6 * var(--zu)) calc(10 * var(--zu)) calc(6 * var(--zu)) calc(50 * var(--zu));
+  border: calc(2.5 * var(--zu)) solid #482b18;
+  border-radius: calc(8 * var(--zu));
+  background: linear-gradient(180deg, #fcf5e3 0%, #efe1c2 100%);
+  box-shadow:
+    inset 0 0 0 calc(2 * var(--zu)) #c6a162,
+    0 calc(2 * var(--zu)) calc(5 * var(--zu)) rgba(58, 35, 16, .22);
+}
+
+#home .hub-safe-plinth::before {
+  content: "";
+  position: absolute;
+  left: calc(8 * var(--zu));
+  top: calc(5 * var(--zu));
+  width: calc(38 * var(--zu));
+  height: calc(82 * var(--zu));
+  background: url("assets/zitan-home/lantern.svg") center top / contain no-repeat;
+  pointer-events: none;
+}
+
+#home .hub-safe-top {
+  justify-content: center;
+  gap: .15em;
+  margin-bottom: calc(2 * var(--zu));
+  color: #291a10;
+  font-size: max(.58rem, calc(16.5 * var(--zu)));
+  font-weight: 700;
+}
+
+#home .hub-safe-top em {
+  color: #291a10;
+  font-size: inherit;
+  font-weight: 700;
+}
+
+#home .hub-safe-top em::before {
+  content: "·";
+  margin-right: .12em;
+}
+
+#home .hub-safe-val,
+#home .hub-safe-val :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  color: #1b1009;
+  font-size: max(.86rem, calc(24 * var(--zu)));
+  font-weight: 820;
+  margin: 0;
+  white-space: nowrap;
+}
+
+/* Celadon Jade Sceptre Progress Bar */
+#home .hub-ruler-block {
+  padding-top: calc(4 * var(--zu));
+}
+
+#home .hub-ruler-wrap {
+  display: flex;
+  align-items: center;
+  gap: calc(10 * var(--zu));
+  margin: 0 0 calc(6 * var(--zu));
+  padding-left: calc(16 * var(--zu));
+  min-height: calc(38 * var(--zu));
+}
+
+#home .hub-ruler-track {
+  position: relative;
+  isolation: isolate;
+  flex: 1 1 0;
+  height: calc(16 * var(--zu));
+  min-height: .55rem;
+  overflow: visible;
+  border: 1px solid #8a642c;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #b88b48 0%, #e7c98f 48%, #9b7034 100%);
+  box-shadow: inset 0 1px 2px rgba(64, 40, 12, .38);
+}
+
+/* Left Carved Jade & Gold Medallion */
+#home .hub-ruler-track::before {
+  content: "";
+  position: absolute;
+  left: calc(-18 * var(--zu));
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  width: calc(40 * var(--zu));
+  height: calc(40 * var(--zu));
+  min-width: 1.38rem;
+  min-height: 1.38rem;
+  background: url("assets/zitan-home/jade-medallion.svg") center / contain no-repeat;
+  filter: drop-shadow(0 2px 3px rgba(38, 22, 10, .35));
+}
+
+#home .hub-ruler-ticks {
+  display: none;
+}
+
+/* Celadon-Jade Sceptre Time Fill + Jade Ring Slider */
+#home .hub-ruler-track .toy25-calendar-fill {
+  position: absolute;
+  inset: -1px auto -1px 0;
+  z-index: 1;
+  display: block;
+  border: 1px solid #264d3b;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #86ba9f 0%, #498067 52%, #2c5744 100%);
+  box-shadow: inset 0 1px 0 rgba(226, 248, 236, .55);
+}
+
+#home .hub-ruler-track .toy25-calendar-fill::after {
+  content: "";
+  position: absolute;
+  right: calc(-16 * var(--zu));
+  top: 50%;
+  transform: translateY(-50%);
+  width: calc(34 * var(--zu));
+  height: calc(34 * var(--zu));
+  min-width: 1.16rem;
+  min-height: 1.16rem;
+  background: url("assets/zitan-home/jade-pin.svg") center / contain no-repeat;
+  filter: drop-shadow(0 1px 2px rgba(20, 12, 6, .38));
+}
+
+#home .hub-ruler-burn {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(134, 186, 159, .38), rgba(44, 87, 68, .38));
+}
+
+#home .hub-ruler-reserved {
+  display: none;
+}
+
+#home .hub-ruler-pin {
+  position: static;
+  transform: none;
+  flex: none;
+}
+
+#home .hub-pin-dot {
+  display: none;
+}
+
+#home .hub-pin-tag {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  color: #1e130b;
+  font-size: max(.7rem, calc(21 * var(--zu)));
+  font-weight: 780;
+}
+
+#home .hub-story-row {
+  justify-content: center;
+  color: #24160e;
+  font-size: max(.65rem, calc(19 * var(--zu)));
+  font-weight: 660;
+}
+
+#home .hub-story-row b,
+#home .hub-story-row small {
+  color: #1b1009;
+  font-size: inherit;
+}
+
+/* Unconfigured & Dock States */
+#home .hub-stage-btn.is-unconfigured {
+  display: flex;
+  align-items: center;
+  gap: calc(12 * var(--zu));
+  padding: calc(10 * var(--zu)) calc(12 * var(--zu));
+}
+
+#home .hub-unconf-art {
+  content: url("assets/zitan-home/chalice-cabbage.webp");
+  width: calc(96 * var(--zu));
+  height: calc(74 * var(--zu));
+  min-width: 2.8rem;
+  object-fit: contain;
+  filter: none;
+}
+
+#home .hub-unconf-title {
+  color: #1c110a;
+  font-family: var(--zt-display);
+  font-size: max(.84rem, calc(22 * var(--zu)));
+}
+
+#home .hub-unconf-sub {
+  color: #4b3626;
+  font-size: max(.66rem, calc(16.5 * var(--zu)));
+}
+
+#home .is-unconfigured .hub-micro-pill {
+  border: 1px solid #dfc088;
+  background: linear-gradient(180deg, #c64832, #912616);
+  color: #fff7e6;
+}
+
+#home .hub-cockpit-seam {
+  display: none;
+}
+
+#home .hub-cockpit-dock {
+  margin-top: calc(10 * var(--zu));
+  padding: calc(10 * var(--zu)) calc(18 * var(--zu));
+  border: calc(2 * var(--zu)) solid #ab8549;
+  border-radius: calc(12 * var(--zu));
+  background: linear-gradient(180deg, #fbf4e3 0%, #f1e3c4 100%);
+  box-shadow: inset 0 0 0 2px #3b2315, 0 calc(4 * var(--zu)) calc(10 * var(--zu)) rgba(0, 0, 0, .48);
+  color: #21150d;
+}
+
+#home .hub-dock-title { color: #1f130b; }
+#home .hub-dock-summary, #home .hub-dock-line2 { color: #563e2c; }
+#home .hub-dock-line1 strong { color: #1f130b; }
+#home .hub-dock-enter {
+  border: 1px solid #caa463;
+  background: linear-gradient(180deg, #c34630, #902516);
+  color: #fff6e5;
+}
+
+/* ---------- Active Hub (#hub-channel) Zitan Cabinet Drawer ---------- */
+#home.service-home .hub-channel {
+  margin: 0;
+  padding: calc(12 * var(--zu)) calc(14 * var(--zu)) calc(16 * var(--zu));
+  border: calc(2 * var(--zu)) solid #4e2f1d;
+  border-radius: calc(14 * var(--zu));
+  background: linear-gradient(180deg, #29170f 0%, #1c100a 100%);
+  box-shadow:
+    inset 0 0 0 2px #140a06,
+    inset 0 0 0 3px #3d2416,
+    0 calc(4 * var(--zu)) calc(12 * var(--zu)) rgba(0, 0, 0, .52);
+}
+
+#home.service-home .hub-sticky-head {
+  position: static;
+  margin: 0 0 calc(12 * var(--zu));
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+#home.service-home .hub-crown {
+  margin-bottom: calc(10 * var(--zu));
+  padding: 0 calc(4 * var(--zu));
+}
+
+#home.service-home .hub-crown-title {
+  color: #f6e6c5;
+  font-family: var(--zt-display);
+  font-size: max(.92rem, calc(26 * var(--zu)));
+  font-weight: 780;
+  text-shadow: 0 1px 2px #0d0603;
+}
+
+#home.service-home .hub-live-pill {
+  border: 1px solid #6b9983;
+  background: #244b3e;
+  color: #e7f6ee;
+}
+
+#home.service-home .hub-live-pill .hub-live-dot {
+  background: #7cf5c2;
+  box-shadow: 0 0 4px rgba(124, 245, 194, .65);
+}
+
+#home.service-home .hub-crown-actions {
+  gap: calc(10 * var(--zu));
+}
+
+#home.service-home .hub-crown-chip-face {
+  height: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #f0d8ab;
+  font-size: max(.74rem, calc(21 * var(--zu)));
+  font-weight: 720;
+}
+
+#home.service-home .hub-crown-link {
+  padding-inline: 0;
+  color: #f0d8ab;
+  font-size: max(.74rem, calc(21 * var(--zu)));
+  font-weight: 720;
+}
+
+#home.service-home .hub-crown-link::before {
+  content: "";
+  height: .9em;
+  margin-right: calc(10 * var(--zu));
+  border-left: 1px solid #6e4a31;
+}
+
+/* 5 Jade & Ivory Mini Scroll Plaque Tabs */
+#home.service-home .hub-seg-bar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 1.34fr);
+  gap: calc(8 * var(--zu));
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+}
+
+#home.service-home .hub-seg-btn {
+  min-height: calc(44 * var(--zu));
+  height: auto;
+  padding: calc(4 * var(--zu)) calc(4 * var(--zu));
+  border-top: 1px solid #8c7b5c;
+  border-bottom: 1px solid #5c4b34;
+  border-left: calc(6 * var(--zu)) solid #7a5133;
+  border-right: calc(6 * var(--zu)) solid #7a5133;
+  border-radius: calc(4 * var(--zu));
+  background: linear-gradient(180deg, #c6d2bc 0%, #a5b59b 100%);
+  color: #1d150e;
+  font-size: max(.66rem, calc(19.5 * var(--zu)));
+  font-weight: 740;
+  box-shadow: 0 calc(2 * var(--zu)) calc(4 * var(--zu)) rgba(0, 0, 0, .48);
+}
+
+#home.service-home .hub-seg-btn[aria-pressed="true"] {
+  border-top-color: #d6b271;
+  border-bottom-color: #a98342;
+  border-left-color: #8c5e3c;
+  border-right-color: #8c5e3c;
+  background: linear-gradient(180deg, #3c7565 0%, #244f43 100%);
+  color: #fff8e7;
+  box-shadow:
+    inset 0 0 0 1px #d6b271,
+    0 calc(2 * var(--zu)) calc(5 * var(--zu)) rgba(0, 0, 0, .55);
+}
+
+/* Silk Handscroll Feed Cards */
+#home .hub-feed :is(.hub-spotlight, .hub-ed-sheet, .hub-gauge-card, .hub-empty-stage) {
+  border-top: 1px solid #cbb183;
+  border-bottom: 1px solid #a98b5b;
+  border-left: calc(10 * var(--zu)) solid #dfd5be;
+  border-right: calc(10 * var(--zu)) solid #dfd5be;
+  border-radius: calc(6 * var(--zu));
+  background: linear-gradient(180deg, #faf3e1 0%, #efe2c4 100%);
+  box-shadow:
+    inset 0 0 0 1px #dcc396,
+    0 calc(4 * var(--zu)) calc(10 * var(--zu)) rgba(0, 0, 0, .48);
+  color: #21150d;
+}
+
+#home .hub-spot-name,
+#home .hub-ed-title,
+#home .hub-empty-title {
+  color: #1e120b;
+}
+
+#home .hub-spot-side,
+#home .hub-spot-figs,
+#home .hub-ed-meta,
+#home .hub-empty-sub {
+  color: #553e2d;
+}
+
+#home .hub-spot-figs strong {
+  color: #9e2d1d;
+}
+
+#home .hub-spot-cta-face {
+  border: 1px solid #deb87a;
+  background: linear-gradient(180deg, #c34630 0%, #8f2516 100%);
+  color: #fff7e6;
+}
+
+#home .hub-spot-bar {
+  background: #dfd0b2;
+}
+
+#home .hub-spot-fill {
+  background: linear-gradient(90deg, #4b846b, #2f604b);
+}
+
+#home .hub-spot-clay[src$="/wish-jar-clay.webp"] {
+  content: url("assets/zitan-home/svc-wishes.webp");
+}
+
+/* ---------- Bottom Carved Zitan Palace Plinth Navigation ---------- */
+.native-app #primary-navigation.budget-nav:not([hidden]),
+#primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: stretch;
+  inset-inline: 0;
+  bottom: 0;
+  margin-inline: auto;
+  transform: none;
+  width: min(100%, var(--native-page-max-width));
+  max-width: var(--native-page-max-width);
+  height: var(--budget-nav-height);
+  padding: 0 calc(8 * var(--zu));
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  background: #1e100a url("assets/zitan-home/nav-plinth.svg") center / 100% 100% no-repeat;
+  box-shadow: 0 -3px 12px rgba(0, 0, 0, .62);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+#primary-navigation.budget-nav .nav-item {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #eedab6;
+}
+
+#primary-navigation.budget-nav .nav-item[aria-current="page"] {
+  color: #fff6df;
+  text-shadow: 0 1px 3px #120804;
+}
+
+#primary-navigation.budget-nav .nav-item[aria-current="page"]::after {
+  display: none;
+}
+
+#primary-navigation.budget-nav .nav-face,
+#primary-navigation.budget-nav #manual-add .nav-face {
+  position: absolute;
+  inset: auto 0 calc(6 * var(--zu)) 0;
+  left: 0;
+  top: auto;
+  transform: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(3 * var(--zu));
+  width: 100%;
+  height: auto;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#primary-navigation .nav-face > span {
+  display: block;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: inherit;
+  font-size: max(.68rem, calc(20 * var(--zu)));
+  font-weight: 720;
+  line-height: 1.2;
+  white-space: nowrap;
+  text-shadow: 0 1px 2px #0e0603;
+}
+
+#primary-navigation [data-tab="settings"] .nav-face::before,
+#primary-navigation [data-tab="settings"][aria-current="page"] .nav-face::before {
+  content: none;
+  display: none;
+}
+
+#primary-navigation .nav-item .budget-icon {
+  display: block;
+  width: auto;
+  height: calc(68 * var(--zu));
+  min-height: 2.05rem;
+  max-width: 92%;
+  background: none;
+  fill: none;
+  stroke: none;
+  filter: drop-shadow(0 calc(3 * var(--zu)) calc(4 * var(--zu)) rgba(0, 0, 0, .62));
+}
+
+#primary-navigation #manual-add .budget-icon {
+  width: auto;
+  height: calc(80 * var(--zu));
+  min-height: 2.45rem;
+  max-width: 96%;
+  background: none;
+}
+
+#primary-navigation .nav-item:focus-visible {
+  outline: 2px solid #f4d699;
+  outline-offset: -3px;
+}
+
+/* ---------- Narrow 320px Viewport Safeguards ---------- */
+@media (max-width: 355px) {
+  #home .zt-search-frieze {
+    padding-inline: calc(52 * var(--zu));
+  }
+  #home .hub-search-capsule {
+    padding-left: max(1.9rem, calc(48 * var(--zu)));
+  }
+  #home .hub-quick-rail {
+    justify-content: flex-start;
+    padding-inline: calc(14 * var(--zu));
+  }
+  #home .hub-cp-hero {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  #home .hub-clay-art {
+    display: none;
+  }
+  #home .hub-safe-plinth {
+    min-width: 0;
+    padding-right: calc(8 * var(--zu));
+  }
+  #home .hub-services .hub-label {
+    font-size: .58rem;
+    letter-spacing: -.03em;
+  }
+}

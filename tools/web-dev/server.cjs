@@ -81,7 +81,9 @@ async function request(request, response) {
       response.writeHead(404).end('Not found');
       return;
     }
-    const relative = decodeURIComponent(url.pathname.slice('/web/'.length));
+    const requested = decodeURIComponent(url.pathname.slice('/web/'.length));
+    const relative = requested.startsWith('themes/theme-25/assets/category-icons/') && requested.endsWith('.png')
+      ? requested.slice(0, -4) + '.webp' : requested;
     file = path.resolve(root, relative);
     if (!file.startsWith(root + path.sep)) {
       response.writeHead(403).end('Forbidden');

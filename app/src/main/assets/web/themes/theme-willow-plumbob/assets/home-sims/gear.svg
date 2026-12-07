@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <filter id="gearSh" x="-16%" y="-14%" width="132%" height="136%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6.5" flood-color="#2c4e6b" flood-opacity="0.22"/>
+    </filter>
+    <linearGradient id="steelG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c4d3e2"/>
+      <stop offset="45%" stop-color="#7c91a6"/>
+      <stop offset="100%" stop-color="#45586b"/>
+    </linearGradient>
+    <linearGradient id="handleWood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#edb579"/>
+      <stop offset="55%" stop-color="#c98443"/>
+      <stop offset="100%" stop-color="#94561e"/>
+    </linearGradient>
+    <linearGradient id="chairSeat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7cfa0"/>
+      <stop offset="100%" stop-color="#cf9151"/>
+    </linearGradient>
+    <linearGradient id="chairWood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e3a668"/>
+      <stop offset="100%" stop-color="#a6682e"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#gearSh)">
+    <!-- Sims Build Mode Claw Hammer (Left, Rich Brushed Steel Contrast) -->
+    <g transform="translate(88 122) rotate(-32)">
+      <!-- Wooden Handle -->
+      <rect x="-11" y="-16" width="22" height="118" rx="10" fill="url(#handleWood)" stroke="#b36d2e" stroke-width="1.4"/>
+      <rect x="-6" y="-10" width="6" height="104" rx="3" fill="#f7d3a8" opacity="0.45"/>
+      <!-- Steel Claw Head -->
+      <path d="M-44 -36 L18 -36 C26 -36 32 -30 32 -22 L32 -12 C32 -8 28 -6 24 -6 L-8 -6 C-22 -6 -35 1 -46 13 C-44 -6 -45 -24 -44 -36 Z" fill="url(#steelG)" stroke="#3e5063" stroke-width="1.8" stroke-linejoin="round"/>
+      <!-- Steel Specular Highlight -->
+      <path d="M-38 -30 L18 -30" fill="none" stroke="#eef6fc" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+      <!-- Hammer Strike Face -->
+      <rect x="24" y="-40" width="17" height="36" rx="5" fill="url(#steelG)" stroke="#3e5063" stroke-width="1.8"/>
+      <rect x="27" y="-36" width="5" height="28" rx="2.5" fill="#eef6fc" opacity="0.7"/>
+    </g>
+
+    <!-- Crafted Isometric Wooden Dining Chair (Right) -->
+    <g transform="translate(116 56)">
+      <rect x="54" y="6" width="11" height="148" rx="5" fill="#9c5e25"/>
+      <rect x="92" y="18" width="11" height="146" rx="5" fill="url(#chairWood)"/>
+      <path d="M56 12 L101 24 L101 42 L56 30 Z" fill="url(#chairSeat)" stroke="#b87837" stroke-width="1"/>
+      <path d="M56 44 L101 56 L101 70 L56 58 Z" fill="url(#chairSeat)" stroke="#b87837" stroke-width="1"/>
+      <rect x="14" y="96" width="11" height="66" rx="5" fill="url(#chairWood)"/>
+      <rect x="52" y="108" width="11" height="68" rx="5" fill="url(#chairWood)"/>
+      <polygon points="14,96 58,110 102,92 58,78" fill="#8f531d"/>
+      <polygon points="14,96 58,110 58,120 14,106" fill="#ab6a2f"/>
+      <polygon points="58,110 102,92 102,102 58,120" fill="#8c501b"/>
+      <polygon points="10,92 58,108 106,88 58,74" fill="url(#chairSeat)" stroke="#fae0be" stroke-width="1.8" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

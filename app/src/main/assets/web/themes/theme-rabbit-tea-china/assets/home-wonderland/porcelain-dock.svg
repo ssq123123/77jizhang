@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 134" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="pd_jasper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B2CCE6"/>
+      <stop offset="42%" stop-color="#7EA2C6"/>
+      <stop offset="100%" stop-color="#4F7399"/>
+    </linearGradient>
+    <linearGradient id="pd_gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5C12"/>
+      <stop offset="22%" stop-color="#FFF4BE"/>
+      <stop offset="50%" stop-color="#DAA540"/>
+      <stop offset="78%" stop-color="#FFF4BE"/>
+      <stop offset="100%" stop-color="#8B5C12"/>
+    </linearGradient>
+  </defs>
+  <!-- Scalloped Powder-Blue & Gold Rococo Porcelain Navigation Dock -->
+  <path d="M0 34
+           C10 14, 34 8, 66 12 C96 16, 128 8, 162 12
+           C196 16, 228 8, 262 12 C288 15, 306 10, 322 4
+           L446 4 C462 10, 480 15, 506 12
+           C540 8, 572 16, 606 12 C640 8, 672 16, 702 12
+           C734 8, 758 14, 768 34
+           L768 134 L0 134 Z"
+        fill="url(#pd_jasper)" stroke="url(#pd_gold)" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Inner White Filigree & Gold Trim Line -->
+  <path d="M12 38
+           C22 22, 42 17, 68 20 C98 23, 128 16, 162 20
+           C196 23, 228 16, 262 20 C292 22, 312 16, 330 11
+           L438 11 C456 16, 476 22, 506 20
+           C540 16, 572 23, 606 20 C640 16, 670 23, 700 20
+           C726 17, 746 22, 756 38
+           L756 126 L12 126 Z"
+        fill="none" stroke="#FFF6CA" stroke-width="1.4" opacity="0.76"/>
+  <!-- White Relief Acanthus Flourishes Between Tabs -->
+  <g fill="#FFFDF9" opacity="0.82">
+    <circle cx="154" cy="24" r="3.5"/><circle cx="298" cy="22" r="3.5"/>
+    <circle cx="470" cy="22" r="3.5"/><circle cx="614" cy="24" r="3.5"/>
+  </g>
+</svg>

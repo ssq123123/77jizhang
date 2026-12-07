@@ -1,0 +1,17 @@
+#theme-list .toy25-catalog {
+  position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:flex-end;
+  min-height:8.6rem;border-radius:1.25rem;border:1px solid #d5e6ec;padding:.85rem .9rem;
+  background:url('assets/objects/cloud.webp') 19% 8% / 32% auto no-repeat,
+    url('assets/objects/cloud.webp') 92% 14% / 22% auto no-repeat,
+    linear-gradient(175deg,#56a8e8 0%,#85cbea 54%,#fff2d9 55%,#fffdf8 95%);
+  box-shadow:inset 0 1px white,0 3px 9px #66493222;text-align:start
+}
+#theme-list .toy25-catalog .toy25-title {position:relative;z-index:1;display:grid;gap:.32rem;align-content:center;
+  max-width:65%;padding:.45rem .6rem;border:1px dashed #c9ad86;border-radius:.7rem;background:#fffdf8;color:#332524}
+.toy25-title strong {font:750 1rem/1.24 system-ui,sans-serif;text-wrap:balance}
+.toy25-title b:not([hidden]) {display:inline-block;background:#ffdf82;border-radius:1rem;color:#624018;padding:.09rem .44rem;font-size:.66rem}
+#theme-list .toy25-catalog > img {position:absolute;right:1%;bottom:1%;width:35%;height:86%;object-fit:contain;object-position:center bottom;pointer-events:none}
+#theme-preview[data-preview-theme="theme-25"] .t2-stage-aura {background:#a1d8f1 url('assets/objects/cloud.webp') 85% 15% / 38% auto no-repeat}
+.t2-w-skin-dot.toy25-swatch {background:linear-gradient(135deg,#56a8e8 35%,#ffedb4 36% 65%,#ed9aa8 66%)}
+#t2-widget-wallpaper[data-preview-skin="hamm_cloud_bank"] :is(.t2-w-4x2,.t2-w-2x2) {background:url('assets/objects/cloud.webp') right 12% top / 19% auto no-repeat,linear-gradient(#88c9ed 0 .6rem,#fffdf8 .63rem,#fff4dc);border:1px solid #d6bd9a}
+#t2-widget-wallpaper[data-preview-skin="hamm_cloud_bank"] .t2-w-plus-orb {background:transparent url('assets/objects/plus.webp') center/contain no-repeat;color:transparent;box-shadow:none}

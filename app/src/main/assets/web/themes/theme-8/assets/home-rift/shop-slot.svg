@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 122 94">
+  <defs>
+    <radialGradient id="slotVig" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#152b3b"/>
+      <stop offset="68%" stop-color="#0d1d28"/>
+      <stop offset="100%" stop-color="#08121a"/>
+    </radialGradient>
+    <linearGradient id="slotBrass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dec186"/>
+      <stop offset="48%" stop-color="#b38d49"/>
+      <stop offset="100%" stop-color="#795c2b"/>
+    </linearGradient>
+  </defs>
+  <polygon points="9,2 113,2 120,9 120,85 113,92 9,92 2,85 2,9" fill="url(#slotVig)" stroke="url(#slotBrass)" stroke-width="2.5" stroke-linejoin="miter"/>
+  <polygon points="11.5,5.5 110.5,5.5 116.5,11.5 116.5,82.5 110.5,88.5 11.5,88.5 5.5,82.5 5.5,11.5" fill="none" stroke="#856834" stroke-opacity="0.45" stroke-width="1"/>
+</svg>

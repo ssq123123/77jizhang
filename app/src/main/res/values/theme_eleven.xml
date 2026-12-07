@@ -1,0 +1,18 @@
+<resources>
+    <style name="WeedingTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#537E39</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#FCF9F1</item>
+        <item name="android:navigationBarColor">#FCF9F1</item>
+        <item name="android:windowBackground">#FCFAF4</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="WeedingAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#537E39</item>
+        <item name="android:colorBackground">#FFFEF9</item>
+        <item name="android:textColorPrimary">#382E29</item>
+    </style>
+</resources>
+

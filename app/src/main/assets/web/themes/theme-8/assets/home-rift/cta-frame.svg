@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 48" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="crimsonFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ad4132"/>
+      <stop offset="48%" stop-color="#872c21"/>
+      <stop offset="100%" stop-color="#5c1b13"/>
+    </linearGradient>
+    <linearGradient id="ctaGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0d596"/>
+      <stop offset="55%" stop-color="#d4a853"/>
+      <stop offset="100%" stop-color="#8b672b"/>
+    </linearGradient>
+  </defs>
+  <polygon points="16,2 120,2 134,24 120,46 16,46 2,24" fill="url(#crimsonFill)" stroke="url(#ctaGold)" stroke-width="2.2"/>
+  <polygon points="18.5,6 117.5,6 129,24 117.5,42 18.5,42 7,24" fill="none" stroke="#ffcf9e" stroke-opacity="0.32" stroke-width="1"/>
+</svg>

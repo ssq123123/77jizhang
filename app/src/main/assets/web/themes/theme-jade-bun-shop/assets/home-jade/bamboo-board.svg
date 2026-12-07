@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 716 338" fill="none">
+  <defs>
+    <!-- Authentic crisp diagonal herringbone woven golden bamboo mat pattern -->
+    <pattern id="bb-weave" width="32" height="32" patternUnits="userSpaceOnUse">
+      <rect width="32" height="32" fill="#F2D7A4"/>
+      <!-- Diagonal bamboo strips / -->
+      <path d="M-8 16 L16 -8 L24 0 L0 24 Z" fill="#F9E5BA" stroke="#C99E57" stroke-width="0.9"/>
+      <path d="M8 32 L32 8 L40 16 L16 40 Z" fill="#F9E5BA" stroke="#C99E57" stroke-width="0.9"/>
+      <!-- Interlocking perpendicular bamboo strips \ -->
+      <path d="M8 -8 L32 16 L24 24 L0 0 Z" fill="#E6C382" stroke="#BD9048" stroke-width="0.9"/>
+      <path d="M-8 8 L16 32 L8 40 L-16 16 Z" fill="#E6C382" stroke="#BD9048" stroke-width="0.9"/>
+      <!-- Subtle woven highlight grain -->
+      <path d="M2 14 L14 2 M18 30 L30 18" stroke="#FFF3D6" stroke-width="1" stroke-opacity="0.7"/>
+      <path d="M10 2 L22 14 M-6 18 L6 30" stroke="#F6DDA9" stroke-width="0.9" stroke-opacity="0.6"/>
+    </pattern>
+
+    <linearGradient id="bb-lacquer-v" x1="0" y1="8" x2="0" y2="332" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#D6412B"/>
+      <stop offset="0.3" stop-color="#A82414"/>
+      <stop offset="0.75" stop-color="#87190C"/>
+      <stop offset="1" stop-color="#691006"/>
+    </linearGradient>
+    <linearGradient id="bb-lacquer-h" x1="0" y1="0" x2="716" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9A1F10"/>
+      <stop offset="0.2" stop-color="#C93823"/>
+      <stop offset="0.5" stop-color="#B02817"/>
+      <stop offset="0.8" stop-color="#C93823"/>
+      <stop offset="1" stop-color="#8E1B0E"/>
+    </linearGradient>
+    <linearGradient id="bb-gold" x1="0" y1="8" x2="716" y2="332" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FCE498"/>
+      <stop offset="0.35" stop-color="#D79E3B"/>
+      <stop offset="0.7" stop-color="#F5D074"/>
+      <stop offset="1" stop-color="#A6711E"/>
+    </linearGradient>
+    <radialGradient id="bb-vignette" cx="50%" cy="50%" r="65%">
+      <stop offset="0.7" stop-color="#FFF8E6" stop-opacity="0"/>
+      <stop offset="1" stop-color="#9B6722" stop-opacity="0.22"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Carved cinnabar-red lacquer outer board -->
+  <rect x="8" y="10" width="700" height="322" rx="26" fill="url(#bb-lacquer-v)" stroke="#5A0E05" stroke-width="2"/>
+  <rect x="11" y="13" width="694" height="316" rx="23" fill="url(#bb-lacquer-h)" stroke="#F06A52" stroke-width="1.2" stroke-opacity="0.55"/>
+
+  <!-- Inner woven golden bamboo mat with gilded bezel -->
+  <rect x="21" y="22" width="674" height="298" rx="16" fill="url(#bb-weave)" stroke="url(#bb-gold)" stroke-width="3"/>
+  <rect x="21" y="22" width="674" height="298" rx="16" fill="url(#bb-vignette)"/>
+  <!-- Subtle horizontal divider shadow between Row 1 and Row 2 -->
+  <line x1="36" y1="171" x2="680" y2="171" stroke="#C5984E" stroke-width="1.2" stroke-opacity="0.42" stroke-dasharray="4 4"/>
+
+  <!-- 4 ornate sculpted cinnabar & gilt ruyi-cloud corner brackets -->
+  <!-- Top-Left Corner -->
+  <g>
+    <path d="M6 48 C4 24 18 8 46 8 C46 18 38 24 28 24 C24 34 18 44 6 48 Z" fill="#C93520" stroke="url(#bb-gold)" stroke-width="2.2"/>
+    <circle cx="22" cy="22" r="5.5" fill="#B22514" stroke="#FAD982" stroke-width="1.8"/>
+  </g>
+  <!-- Top-Right Corner -->
+  <g transform="translate(716,0) scale(-1,1)">
+    <path d="M6 48 C4 24 18 8 46 8 C46 18 38 24 28 24 C24 34 18 44 6 48 Z" fill="#C93520" stroke="url(#bb-gold)" stroke-width="2.2"/>
+    <circle cx="22" cy="22" r="5.5" fill="#B22514" stroke="#FAD982" stroke-width="1.8"/>
+  </g>
+  <!-- Bottom-Left Corner -->
+  <g transform="translate(0,342) scale(1,-1)">
+    <path d="M6 48 C4 24 18 8 46 8 C46 18 38 24 28 24 C24 34 18 44 6 48 Z" fill="#A62111" stroke="url(#bb-gold)" stroke-width="2.2"/>
+    <circle cx="22" cy="22" r="5.5" fill="#8F1A0C" stroke="#FAD982" stroke-width="1.8"/>
+  </g>
+  <!-- Bottom-Right Corner -->
+  <g transform="translate(716,342) scale(-1,-1)">
+    <path d="M6 48 C4 24 18 8 46 8 C46 18 38 24 28 24 C24 34 18 44 6 48 Z" fill="#A62111" stroke="url(#bb-gold)" stroke-width="2.2"/>
+    <circle cx="22" cy="22" r="5.5" fill="#8F1A0C" stroke="#FAD982" stroke-width="1.8"/>
+  </g>
+
+  <!-- 4 crimson silk hanging cord loops along the top bar -->
+  <g>
+    <rect x="92" y="2" width="10" height="19" rx="5" fill="#C92418" stroke="#F8D274" stroke-width="1.4"/>
+    <rect x="266" y="2" width="10" height="19" rx="5" fill="#C92418" stroke="#F8D274" stroke-width="1.4"/>
+    <rect x="440" y="2" width="10" height="19" rx="5" fill="#C92418" stroke="#F8D274" stroke-width="1.4"/>
+    <rect x="614" y="2" width="10" height="19" rx="5" fill="#C92418" stroke="#F8D274" stroke-width="1.4"/>
+  </g>
+</svg>

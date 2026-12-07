@@ -1,0 +1,17 @@
+<resources>
+    <style name="B612RoseTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#BE4937</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#E7E5F0</item>
+        <item name="android:navigationBarColor">#F8F4F5</item>
+        <item name="android:windowBackground">#F8F4F5</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="B612RoseAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#BE4937</item>
+        <item name="android:colorBackground">#FFFBF8</item>
+        <item name="android:textColorPrimary">#332E30</item>
+    </style>
+</resources>

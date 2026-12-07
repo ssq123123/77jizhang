@@ -1,0 +1,15 @@
+<resources>
+    <style name="BagendArkenstoneTheme" parent="@style/ThemeTwoAppTheme">
+        <item name="android:colorAccent">#456644</item>
+        <item name="android:statusBarColor">#F5E7CB</item>
+        <item name="android:navigationBarColor">#F6E8CD</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">#F6E8CD</item>
+    </style>
+    <style name="BagendArkenstoneAlert" parent="@style/ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#365738</item>
+        <item name="android:colorBackground">#FFF3DC</item>
+        <item name="android:textColorPrimary">#34291E</item>
+    </style>
+</resources>

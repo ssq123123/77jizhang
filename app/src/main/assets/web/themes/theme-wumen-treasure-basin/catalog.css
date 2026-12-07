@@ -1,0 +1,17 @@
+#theme-list .wmt-catalog {
+  display:flex;align-items:center;justify-content:space-between;gap:.5rem;isolation:isolate;position:relative;overflow:hidden;
+  padding:.65rem .85rem .65rem 1.08rem;text-align:start;cursor:pointer;color:#302c24;
+  border:1px solid #c9b99e;border-radius:.84rem;
+  background:linear-gradient(90deg,#fcf4e7 4%,#fcf4e7ed 48%,#f9efdf66),url('assets/scenes/canal.webp') center 52% / cover;
+  box-shadow:inset .16rem 0 #3e6557,inset .26rem 0 #e3c691;
+}
+.wmt-card-copy {min-width:0;display:grid;gap:.4rem}
+.wmt-card-copy strong {font:700 1.05rem/1.3 "Noto Serif CJK SC","Songti SC",serif}
+.wmt-card-copy b {display:inline-block;padding:.14em .55em;font-size:.7rem;font-weight:650;color:#8c3926;background:#f6e5d4;border:1px solid #d8b8a1;border-radius:.3rem}
+.wmt-card-copy b[hidden] {display:none}
+.wmt-catalog>img {width:31%;height:4rem;object-fit:contain;pointer-events:none}
+.wmt-catalog:focus-visible {outline:2px solid #396953;outline-offset:2px}
+#theme-preview[data-preview-theme="theme-wumen-treasure-basin"] {background:#fbf3e8 url('assets/budget-paper.webp') repeat}
+#theme-preview[data-preview-theme="theme-wumen-treasure-basin"] .t2-ts-topbar {grid-template-columns:minmax(3.2rem,max-content) minmax(0,1fr) minmax(3.2rem,max-content)}
+#theme-preview[data-preview-theme="theme-wumen-treasure-basin"] #theme-preview-title {white-space:normal;font-size:clamp(.86rem,3.6vw,1.04rem);line-height:1.26}
+

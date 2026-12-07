@@ -1,0 +1,786 @@
+/* Theme Attic Tandem Savings ("阁楼合账工坊") — Home (#home) & Bottom Navigation (#primary-navigation) @3x 1:1 HD Rebuild.
+   Strictly scoped to html[data-ledger-theme="theme-attic-tandem-savings"]; non-home pages in workshop.css remain intact. */
+
+html[data-ledger-theme="theme-attic-tandem-savings"] {
+  --ru: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --at9-ink: #1e120a;
+  --at9-nav-h: max(62px, calc(134 * var(--ru)));
+  --at9-ongoing-h: calc(166 * var(--ru));
+  --budget-nav-clearance: calc(var(--at9-nav-h) + 0.5rem);
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] .tab-window.home-window {
+  --hub-wash: #9e6535;
+  --home-status-tint: rgba(255, 238, 212, 0.16);
+  background: var(--home-status-scrim), #9e6535;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home.service-home {
+  --hub-edge: 0px;
+  --hub-gap: 0px;
+  padding: 0;
+  background: #9e6535;
+  color: var(--at9-ink);
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home.service-home::before,
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .attic-skylight {
+  content: none !important;
+  display: none !important;
+}
+
+/* ---------- Zone 1: Sunlit Attic Rafters & Tandem Piggy Bank Scenic Header (238ru) ---------- */
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .attic-scenic-header {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: calc(238 * var(--ru));
+  margin: 0;
+  background: url('assets/home-attic/scenic-header.webp') center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+/* ---------- Zone 2: 3D Pine Workbench Search & Stitched Fabric Quick Rail (150ru) ---------- */
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-search-zone {
+  position: relative;
+  top: auto;
+  width: 100%;
+  height: calc(150 * var(--ru));
+  margin: 0;
+  padding: calc(10 * var(--ru)) 0 calc(8 * var(--ru));
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0;
+  background: url('assets/home-attic/search-zone-bg.webp') center / 100% 100% no-repeat;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-search-capsule {
+  width: 100%;
+  min-height: 0;
+  height: calc(64 * var(--ru));
+  margin: 0;
+  padding: 0 2.5% 0 6.8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(8 * var(--ru));
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-omni-icon {
+  flex: none;
+  inline-size: max(14px, calc(26 * var(--ru)));
+  block-size: max(14px, calc(26 * var(--ru)));
+  background: transparent;
+  color: #482e1a;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-omni-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-omni-icon svg path:last-child {
+  display: none;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-omni-copy b {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: left;
+  color: #24160d;
+  font-size: clamp(10px, calc(21 * var(--ru)), 14.5px);
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-omni-cta {
+  flex: none;
+  width: 16.5%;
+  min-width: max(46px, calc(96 * var(--ru)));
+  height: calc(48 * var(--ru));
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #ffffff;
+  font-size: clamp(10.5px, calc(21.5 * var(--ru)), 14.5px);
+  font-weight: 880;
+  text-shadow: 0 1px 2px rgba(48, 12, 8, 0.72);
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-quick-rail {
+  width: 100%;
+  height: calc(50 * var(--ru));
+  padding: 0 4.5% 0 4.5%;
+  display: grid;
+  grid-template-columns: 11.2% 1fr 1fr 1.14fr;
+  align-items: center;
+  column-gap: 3%;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-rail-label {
+  margin: 0;
+  color: #211208;
+  font-size: clamp(10.5px, calc(22.5 * var(--ru)), 15px);
+  font-weight: 900;
+  text-align: center;
+  text-shadow: 0 1px 0 rgba(255, 224, 182, 0.55);
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-rail-face svg {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-rail-chip {
+  min-width: 0;
+  min-height: 0;
+  height: calc(44 * var(--ru));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-rail-face {
+  width: 100%;
+  height: 100%;
+  padding: 0 calc(6 * var(--ru)) 0 calc(16 * var(--ru));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #1f140c;
+  font-size: clamp(8.5px, calc(18.5 * var(--ru)), 12.5px);
+  font-weight: 860;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+/* ---------- Zone 3: Four Riveted Indigo-Denim & Crimson-Leather Jigsaw Plaques (226ru) ---------- */
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-primary {
+  width: 100%;
+  height: calc(226 * var(--ru));
+  margin: 0;
+  padding: calc(10 * var(--ru)) 1.5% calc(14 * var(--ru));
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 1.2%;
+  background: url('assets/home-attic/primary-bg.webp') center / 100% 100% no-repeat;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-service {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-primary .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: calc(8 * var(--ru)) calc(6 * var(--ru)) calc(18 * var(--ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-primary .hub-icon {
+  position: relative;
+  width: 92%;
+  height: calc(136 * var(--ru));
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-primary .hub-icon > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  clip-path: none;
+  filter: drop-shadow(0 4px 7px rgba(18, 8, 4, 0.45));
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-primary .hub-label {
+  margin: 0;
+  padding: 0 calc(4 * var(--ru));
+  color: #ffffff;
+  font-size: clamp(11px, calc(24 * var(--ru)), 16px);
+  font-weight: 900;
+  line-height: 1.1;
+  text-shadow: 0 2px 4px rgba(18, 8, 4, 0.88);
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-badge:not([hidden]) {
+  z-index: 3;
+  top: 6%;
+  left: auto;
+  right: 6%;
+  min-width: max(16px, calc(28 * var(--ru)));
+  height: max(16px, calc(28 * var(--ru)));
+  padding: 0 calc(6 * var(--ru));
+  border: 1.5px solid #ffffff;
+  background: linear-gradient(180deg, #d1382c, #991e17);
+  color: #ffffff;
+}
+
+/* ---------- Zone 4: Ten Craft Props Hanging on 3D Drilled Pine Pegboard (394ru) ---------- */
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-body {
+  min-height: 0;
+  margin: 0;
+  padding: 0 0 var(--budget-nav-clearance);
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-services {
+  position: relative;
+  width: 100%;
+  height: calc(394 * var(--ru));
+  margin: 0;
+  padding: calc(14 * var(--ru)) calc(22 * var(--ru)) calc(20 * var(--ru));
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: 1fr 1fr;
+  align-items: end;
+  column-gap: calc(6 * var(--ru));
+  row-gap: calc(8 * var(--ru));
+  border: 0;
+  background: url('assets/home-attic/services-bg.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-services .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(2 * var(--ru));
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-services .hub-icon {
+  position: relative;
+  width: 100%;
+  height: calc(136 * var(--ru));
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-services .hub-icon > img {
+  width: 96%;
+  height: 96%;
+  object-fit: contain;
+  clip-path: none;
+  filter: drop-shadow(0 3px 5px rgba(48, 22, 6, 0.34));
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-services .hub-label {
+  padding: calc(2 * var(--ru)) calc(8 * var(--ru));
+  border-radius: calc(8 * var(--ru));
+  border: 1.2px dashed #9d7955;
+  background: linear-gradient(180deg, #fcf6ea 0%, #efe0c6 100%);
+  box-shadow: 0 2px 4px rgba(58, 28, 8, 0.25);
+  color: #21140c;
+  font-size: clamp(8.5px, calc(18.5 * var(--ru)), 12.5px);
+  font-weight: 860;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  white-space: nowrap;
+}
+
+/* ---------- Zone 5: 3D Maple Workbench, Center Magnet Piggy & Steel Measuring Tape (350ru) ---------- */
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-cockpit {
+  margin: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home #hub-cockpit #hub-month-budget,
+html[data-ledger-theme="theme-attic-tandem-savings"] #home #hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-attic-tandem-savings"] #home #hub-cockpit .hub-cockpit-stage.is-over {
+  position: relative;
+  width: 100%;
+  min-height: calc(350 * var(--ru));
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: url('assets/home-attic/cockpit-bg.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home #hub-month-budget::before,
+html[data-ledger-theme="theme-attic-tandem-savings"] #home #hub-month-budget::after {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-stage-btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: calc(350 * var(--ru));
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--at9-ink);
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-stage-btn:not(.is-unconfigured) .hub-clay-art {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-unconf-art {
+  content: url('assets/home-attic/cockpit-hero.webp');
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-stage-eyebrow,
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-eyebrow-left,
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-cp-hero,
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-safe-cluster,
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-ruler-block {
+  display: contents;
+}
+
+/* Title left (x=5%..32%, y=8%..22%) */
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-stage-title {
+  position: absolute;
+  left: 5%;
+  top: 8.5%;
+  height: 14%;
+  display: flex;
+  align-items: center;
+  color: #1e120a;
+  font-size: clamp(13.5px, calc(30 * var(--ru)), 20px);
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+/* Status chip inside painted stitched pill (x=33%..59%, y=8.5%..23%) */
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-status-chip {
+  position: absolute;
+  left: 33%;
+  width: 26%;
+  top: 8.5%;
+  height: 14.5%;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(5 * var(--ru));
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #24160d;
+  font-size: clamp(8.5px, calc(18 * var(--ru)), 12px);
+  font-weight: 880;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-status-chip.is-mint i {
+  inline-size: max(6px, calc(10 * var(--ru)));
+  block-size: max(6px, calc(10 * var(--ru)));
+  background: #c52a24;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-stage-total {
+  position: absolute;
+  right: 5%;
+  top: 9%;
+  height: 14%;
+  display: flex;
+  align-items: center;
+  gap: calc(2 * var(--ru));
+  color: #3a2516;
+  font-size: clamp(9.5px, calc(20 * var(--ru)), 13.5px);
+  font-weight: 840;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-stage-total b {
+  color: #1c1009;
+  font-weight: 900;
+}
+
+/* 3-Column Hero: Left Remaining (x=6.5%..34%) | Center Magnet Piggy | Right Safe (x=67.5%..94.5%) */
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-hero-main {
+  position: absolute;
+  left: 6.5%;
+  width: 27.5%;
+  top: 26%;
+  height: 30%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-safe-plinth {
+  position: absolute;
+  left: 67.5%;
+  width: 27%;
+  top: 26%;
+  height: 30%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-hero-caption,
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-safe-top {
+  justify-content: flex-start;
+  gap: 0;
+  margin-bottom: calc(2 * var(--ru));
+  color: #342012;
+  font-size: clamp(9px, calc(19.5 * var(--ru)), 13px);
+  font-weight: 840;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-safe-top em {
+  background: transparent;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-safe-top em::before {
+  content: " · ";
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: #190f08;
+  font-size: clamp(15px, calc(37 * var(--ru)), 25px);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #190f08;
+  font-size: clamp(14.5px, calc(35 * var(--ru)), 23.5px);
+  font-weight: 900;
+  letter-spacing: -0.025em;
+}
+
+/* 3D Steel Measuring Tape (y=61%..78%): Today% centered on yellow blade */
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-pin-dot,
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-ruler-wrap::before,
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-ruler-wrap::after {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-ruler-wrap {
+  position: absolute;
+  left: 10%;
+  right: 16%;
+  top: 64.5%;
+  height: 14%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-ruler-track {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-ruler-pin {
+  position: static !important;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-pin-tag {
+  position: static;
+  padding: 0 calc(8 * var(--ru));
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #190f08;
+  font-size: clamp(9.5px, calc(21 * var(--ru)), 14px);
+  font-weight: 900;
+  text-shadow: 0 1px 0 rgba(255, 250, 170, 0.92);
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-story-row {
+  position: absolute;
+  left: 14%;
+  right: 14%;
+  bottom: 6%;
+  height: 11%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.14rem 0.26rem;
+  color: #24160d;
+  font-size: clamp(8.5px, calc(18.5 * var(--ru)), 12.5px);
+  font-weight: 840;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+/* ---------- Zone 6: Riveted Crimson Plaque & Twin Heart-Coin Canvas Banner (168ru) ---------- */
+html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-cockpit-seam,
+html[data-ledger-theme="theme-attic-tandem-savings"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-attic-tandem-savings"] #home.service-home .hub-crown-actions,
+html[data-ledger-theme="theme-attic-tandem-savings"] #home.service-home .hub-seg-btn i {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home.service-home .hub-channel {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: url('assets/home-attic/ongoing-bg.webp') center top / 100% var(--at9-ongoing-h) no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home.service-home .hub-sticky-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2%;
+  height: calc(74 * var(--ru));
+  margin: 0;
+  padding: calc(4 * var(--ru)) 4.2% 0 3.5%;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home.service-home .hub-crown {
+  flex: none;
+  width: 25.5%;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home.service-home .hub-crown-title {
+  height: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #ffffff;
+  font-size: clamp(11px, calc(23.5 * var(--ru)), 16px);
+  font-weight: 900;
+  white-space: nowrap;
+  text-shadow: 0 1px 2px rgba(42, 10, 6, 0.72);
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home.service-home .hub-seg-bar {
+  flex: 1 1 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1.54fr;
+  gap: 2%;
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home.service-home .hub-seg-btn {
+  min-width: 0;
+  min-height: 0;
+  height: calc(44 * var(--ru));
+  padding: 0 calc(2 * var(--ru));
+  border: 0;
+  border-radius: calc(8 * var(--ru));
+  background: transparent;
+  box-shadow: none;
+  color: #24160d;
+  font-size: clamp(8.5px, calc(18.5 * var(--ru)), 12.5px);
+  font-weight: 860;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  color: #160c06;
+  font-weight: 900;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home.service-home .hub-feed::before {
+  content: "双人周年旅行共同心愿猪 · 你存一半我存一半携手达成";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(92 * var(--ru));
+  padding: 0 7% calc(10 * var(--ru)) 21%;
+  background: transparent;
+  color: #1e120a;
+  font-size: clamp(9.5px, calc(20 * var(--ru)), 13.5px);
+  font-weight: 880;
+  white-space: nowrap;
+  text-align: center;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #home.service-home .hub-feed > * {
+  margin: calc(16 * var(--ru)) calc(20 * var(--ru)) 0;
+  border: 1.5px dashed #9a7450 !important;
+  border-radius: calc(16 * var(--ru)) !important;
+  background: linear-gradient(180deg, #fcf5e8 0%, #ede0c6 100%) !important;
+}
+
+/* ---------- Zone 7: Brass-Cornered Walnut Timber Beam Bottom Dock (134ru) ---------- */
+html[data-ledger-theme="theme-attic-tandem-savings"] #primary-navigation.bottom-nav.budget-nav,
+html[data-ledger-theme="theme-attic-tandem-savings"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.32fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--at9-nav-h);
+  bottom: 0;
+  padding: 0 calc(14 * var(--ru));
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: url('assets/home-attic/dock-bg.webp') center top / 100% 100% no-repeat;
+  box-shadow: 0 -4px 14px rgba(44, 20, 6, 0.42);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #primary-navigation .nav-item,
+html[data-ledger-theme="theme-attic-tandem-savings"] #primary-navigation .nav-item[aria-current] {
+  position: relative;
+  display: flex;
+  flex-grow: 1;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #21140b;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-attic-tandem-savings"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  inset: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(1.5 * var(--ru));
+  width: 100%;
+  height: 100%;
+  padding: calc(2 * var(--ru)) 0 calc(5 * var(--ru));
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #primary-navigation .nav-face > svg,
+html[data-ledger-theme="theme-attic-tandem-savings"] #primary-navigation .nav-item[aria-current="page"] .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(38px, calc(80 * var(--ru)));
+  height: max(36px, calc(74 * var(--ru)));
+  margin-top: calc(-16 * var(--ru));
+  transform: none;
+  filter: drop-shadow(0 3px 5px rgba(38, 18, 6, 0.4));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #primary-navigation .nav-face > span,
+html[data-ledger-theme="theme-attic-tandem-savings"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+  position: static;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: calc(1.5 * var(--ru)) calc(14 * var(--ru));
+  border-radius: calc(10 * var(--ru));
+  border: 1.2px dashed #9a7450;
+  background: linear-gradient(180deg, #fcf5e8 0%, #ecddc2 100%);
+  opacity: 1;
+  clip-path: none;
+  color: #21140b;
+  font-size: clamp(9.5px, calc(19.5 * var(--ru)), 13px);
+  font-weight: 880;
+  line-height: 1.15;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+  border: 1.3px dashed rgba(235, 244, 255, 0.9);
+  background: linear-gradient(180deg, #2e6096 0%, #1d4066 100%);
+  color: #ffffff;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #primary-navigation #manual-add {
+  z-index: 2;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-attic-tandem-savings"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(56px, calc(118 * var(--ru)));
+  height: max(52px, calc(108 * var(--ru)));
+  margin-top: calc(-42 * var(--ru));
+  overflow: visible;
+}
+
+@media (max-width: 365px) {
+  html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-services {
+    padding-inline: 10px;
+    column-gap: 3px;
+  }
+  html[data-ledger-theme="theme-attic-tandem-savings"] #home .hub-services .hub-label {
+    padding-inline: 4px;
+    font-size: 8px;
+  }
+}

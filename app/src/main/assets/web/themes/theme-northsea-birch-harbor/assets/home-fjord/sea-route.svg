@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 62" width="430" height="62">
+  <!-- Start & End Navy Waypoint Dots + Undulating Dashed Sea-Route Curve -->
+  <path d="M14 48 C82 54, 146 40, 214 48 C268 54, 314 42, 358 48"
+        fill="none" stroke="#143A66" stroke-width="3" stroke-dasharray="7 5" stroke-linecap="round"/>
+  <circle cx="12" cy="48" r="5.5" fill="#143A66" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="358" cy="48" r="5" fill="#143A66" stroke="#FFFFFF" stroke-width="1.5"/>
+
+  <!-- Miniature Red-and-White Striped Coastal Lighthouse on Rocky Reef (Destination) -->
+  <g transform="translate(362, 4)">
+    <!-- Rocky Reef -->
+    <polygon points="-4,50 10,38 28,36 46,40 60,50" fill="#788492" stroke="#36404C" stroke-width="1.4" stroke-linejoin="round"/>
+    <polygon points="10,38 28,36 24,50 -4,50" fill="#9CA8B6"/>
+    <!-- Lighthouse Tower -->
+    <polygon points="21,14 35,14 38,40 18,40" fill="#FFFFFF" stroke="#2B3642" stroke-width="1.4"/>
+    <polygon points="21,14 35,14 36,22 20,22" fill="#C6322A"/>
+    <polygon points="19.5,29 36.5,29 37.5,37 18.5,37" fill="#C6322A"/>
+    <!-- Lantern & Red Dome -->
+    <rect x="23" y="8" width="10" height="6" fill="#FFF3A8" stroke="#2B3642" stroke-width="1.2"/>
+    <path d="M21 8 C23 2, 33 2, 35 8 Z" fill="#C6322A" stroke="#2B3642" stroke-width="1.2"/>
+    <path d="M-8 51 Q12 47 28 51 T64 51" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+</svg>

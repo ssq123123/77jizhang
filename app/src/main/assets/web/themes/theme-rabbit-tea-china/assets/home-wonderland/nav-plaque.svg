@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 156 44" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="np_cream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="65%" stop-color="#FAF0DC"/>
+      <stop offset="100%" stop-color="#E7D4B2"/>
+    </linearGradient>
+    <linearGradient id="np_gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF5C2"/>
+      <stop offset="45%" stop-color="#D7A23E"/>
+      <stop offset="100%" stop-color="#835610"/>
+    </linearGradient>
+  </defs>
+  <path d="M22 3 L134 3 C144 3, 150 12, 154 22 C150 32, 144 41, 134 41 L22 41 C12 41, 6 32, 2 22 C6 12, 12 3, 22 3 Z"
+        fill="url(#np_cream)" stroke="url(#np_gold)" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M24 7.5 L132 7.5 C139 7.5, 144 14, 148 22 C144 30, 139 36.5, 132 36.5 L24 36.5 C17 36.5, 12 30, 8 22 C12 14, 17 7.5, 24 7.5 Z"
+        fill="none" stroke="#DCC7A0" stroke-width="1"/>
+</svg>

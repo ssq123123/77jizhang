@@ -1,0 +1,822 @@
+/* Theme 54 ("黄油小熊 · 开心果烘焙甜品车") — Home (#home) & Bottom Navigation (#primary-navigation) @3x 1:1 HD Rebuild.
+   Strictly scoped to html[data-ledger-theme="theme-54"]; non-home pages in bakery.css remain intact. */
+
+html[data-ledger-theme="theme-54"] {
+  --ru: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --bb54-roast: #301c0e;
+  --bb54-nav-h: max(62px, calc(134 * var(--ru)));
+  --bb54-ongoing-h: calc(164 * var(--ru));
+  --budget-nav-clearance: calc(var(--bb54-nav-h) + 0.5rem);
+}
+
+html[data-ledger-theme="theme-54"] .tab-window.home-window {
+  --hub-wash: #f5ead6;
+  --home-status-tint: rgba(255, 248, 234, 0.16);
+  background: var(--home-status-scrim), #f5ead6;
+}
+
+html[data-ledger-theme="theme-54"] #home.service-home {
+  --hub-edge: 0px;
+  --hub-gap: 0px;
+  padding: 0;
+  background: #f5ead6;
+  color: var(--bb54-roast);
+}
+
+html[data-ledger-theme="theme-54"] #home.service-home::before,
+html[data-ledger-theme="theme-54"] #home .hub-services .hub-icon::before,
+html[data-ledger-theme="theme-54"] #primary-navigation::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* ---------- Zone 1: Pistachio Bakery Van & Waving Butterbear Scenic Header (244ru) ---------- */
+html[data-ledger-theme="theme-54"] #home .bb54-scenic-header {
+  position: relative;
+  width: 100%;
+  height: calc(244 * var(--ru));
+  margin: 0;
+  background: url('../assets/home-bakery/scenic-header.webp') center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-54"] #home .bb54-marquee-plaque {
+  position: absolute;
+  left: 28.5%;
+  right: 27%;
+  top: 10%;
+  height: 25%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-54"] #home .bb54-marquee-plaque b {
+  color: #321d0f;
+  font-size: clamp(10px, calc(21.5 * var(--ru)), 15px);
+  font-weight: 900;
+  white-space: nowrap;
+  text-shadow: 0 1px 0 #ffffff;
+}
+
+/* ---------- Zone 2: Sculpted Cream Search & Biscuit Tag Quick Rail (148ru) ---------- */
+html[data-ledger-theme="theme-54"] #home .hub-search-zone {
+  position: relative;
+  width: 100%;
+  height: calc(148 * var(--ru));
+  margin: 0;
+  padding: calc(8 * var(--ru)) 0 calc(8 * var(--ru));
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0;
+  background: url('../assets/home-bakery/search-zone-bg.webp') center / 100% 100% no-repeat;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-search-capsule {
+  width: 100%;
+  min-height: 0;
+  height: calc(64 * var(--ru));
+  margin: 0;
+  padding: 0 3.8% 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(8 * var(--ru));
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-omni-icon {
+  flex: none;
+  inline-size: max(14px, calc(26 * var(--ru)));
+  block-size: max(14px, calc(26 * var(--ru)));
+  background: transparent;
+  color: #7c5b3b;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-omni-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-omni-icon svg path:last-child {
+  display: none;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-54"] #home .hub-omni-copy b {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: left;
+  color: #362011;
+  font-size: clamp(10px, calc(21 * var(--ru)), 14.5px);
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-omni-cta {
+  flex: none;
+  width: 15.8%;
+  min-width: max(46px, calc(96 * var(--ru)));
+  height: calc(48 * var(--ru));
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #fffdf6;
+  font-size: clamp(10.5px, calc(21.5 * var(--ru)), 14.5px);
+  font-weight: 880;
+  text-shadow: 0 1px 2px rgba(48, 66, 18, 0.55);
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-quick-rail {
+  width: 100%;
+  height: calc(50 * var(--ru));
+  padding: 0 3.2% 0 3%;
+  display: grid;
+  grid-template-columns: 10.5% 1fr 1fr 1.12fr;
+  align-items: center;
+  column-gap: 2.2%;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-rail-label {
+  margin: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #311c0e;
+  font-size: clamp(10px, calc(21 * var(--ru)), 14px);
+  font-weight: 880;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-54"] #home .hub-rail-face svg {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-rail-chip {
+  min-width: 0;
+  min-height: 0;
+  height: calc(44 * var(--ru));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-rail-face {
+  width: 100%;
+  height: 100%;
+  padding: 0 calc(6 * var(--ru));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(5 * var(--ru));
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #352010;
+  font-size: clamp(8.2px, calc(18 * var(--ru)), 12.5px);
+  font-weight: 820;
+  letter-spacing: -0.025em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-rail-chip .hub-rail-face::before {
+  content: "";
+  flex: none;
+  width: calc(22 * var(--ru));
+  height: calc(22 * var(--ru));
+  background: center / contain no-repeat;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-rail-chip:nth-of-type(1) .hub-rail-face::before {
+  background-image: url('../assets/home-bakery/mini-pill.webp');
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-rail-chip:nth-of-type(2) .hub-rail-face::before {
+  background-image: url('../assets/home-bakery/mini-wechat.webp');
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-rail-chip:nth-of-type(3) .hub-rail-face::before {
+  background-image: url('../assets/home-bakery/mini-croissant.webp');
+}
+
+/* ---------- Zone 3: Four Flaky Square Puff-Pastry Tart Baskets (232ru) ---------- */
+html[data-ledger-theme="theme-54"] #home .hub-primary {
+  width: 100%;
+  height: calc(232 * var(--ru));
+  margin: 0;
+  padding: calc(4 * var(--ru)) calc(18 * var(--ru)) calc(8 * var(--ru));
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: center;
+  gap: calc(6 * var(--ru));
+  background: url('../assets/home-bakery/primary-bg.webp') center / 100% 100% no-repeat;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-service {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-primary .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-primary .hub-icon {
+  position: relative;
+  width: 100%;
+  height: calc(188 * var(--ru));
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-primary .hub-icon > img {
+  width: 104%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 5px 9px rgba(116, 76, 32, 0.26));
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-primary .hub-label {
+  position: relative;
+  z-index: 2;
+  margin-top: calc(-26 * var(--ru));
+  padding: calc(3 * var(--ru)) calc(20 * var(--ru));
+  border-radius: 999px;
+  border: 1.5px solid #d7ae72;
+  background: linear-gradient(180deg, #fffdf8 0%, #f8ebd3 100%);
+  box-shadow: inset 0 1px 0 #ffffff, 0 2px 5px rgba(112, 74, 30, 0.22);
+  color: #301c0d;
+  font-size: clamp(10.5px, calc(22.5 * var(--ru)), 15px);
+  font-weight: 880;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-badge:not([hidden]) {
+  z-index: 3;
+  top: 4%;
+  left: auto;
+  right: 8%;
+  min-width: max(16px, calc(28 * var(--ru)));
+  height: max(16px, calc(28 * var(--ru)));
+  padding: 0 calc(6 * var(--ru));
+  border: 1.5px solid #ffffff;
+  background: linear-gradient(180deg, #d85636, #b1381d);
+  color: #ffffff;
+}
+
+/* ---------- Zone 4: Ten Bakery Props on 3D Brushed-Gold Wire Cooling Rack (394ru) ---------- */
+html[data-ledger-theme="theme-54"] #home .hub-body {
+  min-height: 0;
+  margin: 0;
+  padding: 0 0 var(--budget-nav-clearance);
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-services {
+  position: relative;
+  width: 100%;
+  height: calc(394 * var(--ru));
+  margin: 0;
+  padding: calc(20 * var(--ru)) calc(30 * var(--ru)) calc(24 * var(--ru));
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: 1fr 1fr;
+  align-items: end;
+  column-gap: calc(6 * var(--ru));
+  row-gap: calc(10 * var(--ru));
+  border: 0;
+  background: url('../assets/home-bakery/services-bg.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-services .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(2 * var(--ru));
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-services .hub-icon {
+  position: relative;
+  width: 100%;
+  height: calc(130 * var(--ru));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-services .hub-icon > img {
+  width: 96%;
+  height: 96%;
+  object-fit: contain;
+  filter: drop-shadow(0 3px 5px rgba(102, 68, 28, 0.26));
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-services .hub-label {
+  padding: calc(2 * var(--ru)) calc(9 * var(--ru));
+  border-radius: 999px;
+  border: 1.2px solid #dab882;
+  background: linear-gradient(180deg, #fffdf8 0%, #f8ead1 100%);
+  box-shadow: inset 0 1px 0 #ffffff, 0 1.5px 3px rgba(112, 76, 32, 0.16);
+  color: #301c0e;
+  font-size: clamp(8.5px, calc(18.5 * var(--ru)), 12.5px);
+  font-weight: 860;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  white-space: nowrap;
+}
+
+/* ---------- Zone 5: 3D Oak Café Chalkboard, Torn Parchment & Butterbear (340ru) ---------- */
+html[data-ledger-theme="theme-54"] #home .hub-cockpit {
+  margin: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-54"] #home #hub-month-budget,
+html[data-ledger-theme="theme-54"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-54"] #home .hub-cockpit-stage.is-over {
+  position: relative;
+  width: 100%;
+  min-height: calc(340 * var(--ru));
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: url('../assets/home-bakery/cockpit-bg.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-54"] #home #hub-month-budget::before,
+html[data-ledger-theme="theme-54"] #home #hub-month-budget::after {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-stage-btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: calc(340 * var(--ru));
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--bb54-roast);
+  text-align: left;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-stage-btn:not(.is-unconfigured) .hub-clay-art {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-unconf-art {
+  content: url('../assets/home-bakery/cockpit-hero.webp');
+}
+
+/* Chalkboard top header (y=6%..23%, x=7%..93%) */
+html[data-ledger-theme="theme-54"] #home .hub-stage-eyebrow {
+  position: absolute;
+  left: 7%;
+  right: 7%;
+  top: 7%;
+  height: 15%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(8 * var(--ru));
+  margin: 0;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-eyebrow-left {
+  display: flex;
+  align-items: center;
+  gap: calc(10 * var(--ru));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-stage-title {
+  color: #fffdf6;
+  font-size: clamp(13.5px, calc(30 * var(--ru)), 20px);
+  font-weight: 900;
+  white-space: nowrap;
+  text-shadow: 0 1px 2px rgba(16, 28, 12, 0.55);
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-status-chip {
+  height: max(18px, calc(34 * var(--ru)));
+  padding: 0 calc(14 * var(--ru));
+  gap: calc(6 * var(--ru));
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fffdf7 0%, #f6ead2 100%);
+  border: 1.2px solid #dec191;
+  color: #342010;
+  font-size: clamp(8.5px, calc(18 * var(--ru)), 12px);
+  font-weight: 860;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-status-chip.is-mint i {
+  inline-size: max(6px, calc(10 * var(--ru)));
+  block-size: max(6px, calc(10 * var(--ru)));
+  background: #82a43e;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-stage-total {
+  gap: calc(2 * var(--ru));
+  color: #f3f7ec;
+  font-size: clamp(9.5px, calc(20 * var(--ru)), 13.5px);
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-stage-total b,
+html[data-ledger-theme="theme-54"] #home .hub-stage-total svg {
+  color: #fffdf6;
+  font-weight: 900;
+}
+
+/* Torn Parchment Body (y=28%..59%, x=8%..68%) */
+html[data-ledger-theme="theme-54"] #home .hub-cp-hero {
+  position: absolute;
+  left: 8%;
+  right: 31%;
+  top: 29%;
+  height: 30%;
+  display: grid;
+  grid-template-columns: max-content max-content;
+  align-items: center;
+  column-gap: calc(22 * var(--ru));
+  margin: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-hero-main {
+  padding-right: calc(20 * var(--ru));
+  border-right: 1.5px dashed #cbb18a;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-safe-plinth {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  align-items: flex-start;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-hero-caption,
+html[data-ledger-theme="theme-54"] #home .hub-safe-top {
+  justify-content: flex-start;
+  gap: 0;
+  margin-bottom: calc(3 * var(--ru));
+  color: #553922;
+  font-size: clamp(9px, calc(19.5 * var(--ru)), 13px);
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-safe-top em {
+  background: transparent;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-safe-top em::before {
+  content: " · ";
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-54"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-54"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: #321d0f;
+  font-size: clamp(17px, calc(41 * var(--ru)), 27px);
+  font-weight: 900;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-54"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-54"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #321d0f;
+  font-size: clamp(15.5px, calc(36 * var(--ru)), 24px);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-54"] #home .hub-pin-dot {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-ruler-block {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-ruler-wrap {
+  position: absolute;
+  left: 6.5%;
+  right: 29.5%;
+  top: 63%;
+  height: 14%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin: 0;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-ruler-track {
+  flex: 1 1 auto;
+  height: 100%;
+  opacity: 0;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-ruler-pin {
+  position: static !important;
+  flex: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-pin-tag {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  height: max(18px, calc(32 * var(--ru)));
+  padding: 0 calc(12 * var(--ru));
+  border-radius: 999px;
+  border: 1.2px solid #dfcaa6;
+  background: #fdf6e7;
+  color: #301c0e;
+  font-size: clamp(8.5px, calc(18.5 * var(--ru)), 12.5px);
+  font-weight: 880;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-54"] #home .hub-story-row {
+  position: absolute;
+  left: 11%;
+  right: 36%;
+  bottom: 8%;
+  height: 11%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.14rem 0.26rem;
+  color: #3a2212;
+  font-size: clamp(8.5px, calc(18.5 * var(--ru)), 12.5px);
+  font-weight: 800;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+/* ---------- Zone 6: Brass-Hooked Curled Kraft Parchment Banner (166ru) ---------- */
+html[data-ledger-theme="theme-54"] #home .hub-cockpit-seam,
+html[data-ledger-theme="theme-54"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-54"] #home.service-home .hub-crown-actions,
+html[data-ledger-theme="theme-54"] #home.service-home .hub-seg-btn i {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-54"] #home.service-home .hub-channel {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: url('../assets/home-bakery/ongoing-bg.webp') center top / 100% var(--bb54-ongoing-h) no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-54"] #home.service-home .hub-sticky-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(8 * var(--ru));
+  height: calc(78 * var(--ru));
+  margin: 0;
+  padding: calc(10 * var(--ru)) 7.5% 0 8.5%;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-54"] #home.service-home .hub-crown {
+  flex: none;
+  margin: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-54"] #home.service-home .hub-crown-title {
+  color: #2f1b0d;
+  font-size: clamp(12px, calc(26 * var(--ru)), 17.5px);
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-54"] #home.service-home .hub-seg-bar {
+  flex: 1 1 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1.48fr;
+  gap: calc(4 * var(--ru));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-54"] #home.service-home .hub-seg-btn {
+  min-width: 0;
+  min-height: 0;
+  height: max(20px, calc(38 * var(--ru)));
+  padding: 0 calc(4 * var(--ru));
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #462c18;
+  font-size: clamp(9px, calc(19 * var(--ru)), 12.5px);
+  font-weight: 820;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-54"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  border: 1.5px solid #526c24;
+  background: linear-gradient(180deg, #86a449 0%, #688532 100%);
+  color: #fffdf6;
+  font-weight: 880;
+}
+
+html[data-ledger-theme="theme-54"] #home.service-home .hub-feed::before {
+  content: "家用厨师机与周末烘焙基金 · 把日子过得像黄油吐司一样香甜";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(86 * var(--ru));
+  padding: 0 10.5% calc(14 * var(--ru)) 11.5%;
+  background: transparent;
+  color: #321d0f;
+  font-size: clamp(8.6px, calc(18.8 * var(--ru)), 12.5px);
+  font-weight: 860;
+  white-space: nowrap;
+  text-align: center;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-54"] #home.service-home .hub-feed > * {
+  margin: calc(16 * var(--ru)) calc(20 * var(--ru)) 0;
+  border: 1.5px solid #dab882 !important;
+  border-radius: calc(18 * var(--ru)) !important;
+  background: #fffdf8 !important;
+}
+
+/* ---------- Zone 7: Molded Pistachio Bakery Van Dashboard Dock (134ru) ---------- */
+html[data-ledger-theme="theme-54"] #primary-navigation.bottom-nav.budget-nav,
+html[data-ledger-theme="theme-54"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.32fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--bb54-nav-h);
+  bottom: 0;
+  padding: 0 calc(10 * var(--ru));
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: url('../assets/home-bakery/dock-bg.webp') center top / 100% 100% no-repeat;
+  box-shadow: 0 -4px 12px rgba(74, 88, 38, 0.24);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-54"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-54"] #primary-navigation .nav-item,
+html[data-ledger-theme="theme-54"] #primary-navigation .nav-item[aria-current] {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #301c0e;
+}
+
+html[data-ledger-theme="theme-54"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-54"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-54"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  inset: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(1.5 * var(--ru));
+  width: 100%;
+  height: 100%;
+  padding: calc(2 * var(--ru)) 0 calc(5 * var(--ru));
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-54"] #primary-navigation .nav-face > svg,
+html[data-ledger-theme="theme-54"] #primary-navigation .nav-item[aria-current="page"] .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(38px, calc(80 * var(--ru)));
+  height: max(36px, calc(74 * var(--ru)));
+  margin-top: calc(-14 * var(--ru));
+  transform: none;
+  filter: drop-shadow(0 3px 5px rgba(58, 66, 24, 0.3));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-54"] #primary-navigation .nav-face > span,
+html[data-ledger-theme="theme-54"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+  position: static;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: calc(1.5 * var(--ru)) calc(14 * var(--ru));
+  border-radius: 999px;
+  border: 1.2px solid #d5b47c;
+  background: linear-gradient(180deg, #fffdf8 0%, #f6e7cb 100%);
+  opacity: 1;
+  clip-path: none;
+  color: #301c0e;
+  font-size: clamp(9.5px, calc(19.5 * var(--ru)), 13px);
+  font-weight: 860;
+  line-height: 1.15;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-54"] #primary-navigation #manual-add {
+  z-index: 2;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-54"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(56px, calc(118 * var(--ru)));
+  height: max(52px, calc(108 * var(--ru)));
+  margin-top: calc(-44 * var(--ru));
+  overflow: visible;
+}
+
+@media (max-width: 365px) {
+  html[data-ledger-theme="theme-54"] #home .hub-rail-chip .hub-rail-face::before {
+    display: none;
+  }
+  html[data-ledger-theme="theme-54"] #home .hub-cp-hero {
+    column-gap: 8px;
+  }
+  html[data-ledger-theme="theme-54"] #home .hub-hero-main {
+    padding-right: 8px;
+  }
+  html[data-ledger-theme="theme-54"] #home .hub-services {
+    padding-inline: 12px;
+    column-gap: 3px;
+  }
+  html[data-ledger-theme="theme-54"] #home .hub-services .hub-label {
+    padding-inline: 4px;
+    font-size: 8px;
+  }
+}

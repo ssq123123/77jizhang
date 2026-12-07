@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 84" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="leatherRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9e5327"/>
+      <stop offset="30%" stop-color="#7c3c19"/>
+      <stop offset="80%" stop-color="#612c11"/>
+      <stop offset="100%" stop-color="#471d0a"/>
+    </linearGradient>
+    <linearGradient id="parchWell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ebd5ad"/>
+      <stop offset="16%" stop-color="#fbf2de"/>
+      <stop offset="86%" stop-color="#f7e8ca"/>
+      <stop offset="100%" stop-color="#e8d0a4"/>
+    </linearGradient>
+    <linearGradient id="wheatGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffeb9e"/>
+      <stop offset="55%" stop-color="#e8ad3d"/>
+      <stop offset="100%" stop-color="#ad6d16"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left flanking golden wheat ear -->
+  <g stroke="#2c1406" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="url(#wheatGold)">
+    <path d="M28 74 C10 58, 6 32, 22 10" fill="none" stroke-width="2.1"/>
+    <path d="M21 11 L15 3 M24 14 L23 4 M14 20 L6 13" fill="none"/>
+    <path d="M22 66 C12 63, 9 55, 16 50 C22 54, 24 61, 22 66 Z"/>
+    <path d="M16 53 C7 49, 6 40, 14 36 C19 41, 20 48, 16 53 Z"/>
+    <path d="M15 39 C7 34, 8 25, 16 22 C20 28, 19 34, 15 39 Z"/>
+    <path d="M18 25 C12 19, 14 11, 22 10 C24 16, 22 22, 18 25 Z"/>
+    <path d="M27 61 C28 53, 24 47, 18 49 C18 56, 22 60, 27 61 Z"/>
+    <path d="M23 46 C25 38, 22 32, 16 34 C16 41, 19 45, 23 46 Z"/>
+  </g>
+
+  <!-- Right flanking golden wheat ear -->
+  <g transform="translate(760,0) scale(-1,1)" stroke="#2c1406" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="url(#wheatGold)">
+    <path d="M28 74 C10 58, 6 32, 22 10" fill="none" stroke-width="2.1"/>
+    <path d="M21 11 L15 3 M24 14 L23 4 M14 20 L6 13" fill="none"/>
+    <path d="M22 66 C12 63, 9 55, 16 50 C22 54, 24 61, 22 66 Z"/>
+    <path d="M16 53 C7 49, 6 40, 14 36 C19 41, 20 48, 16 53 Z"/>
+    <path d="M15 39 C7 34, 8 25, 16 22 C20 28, 19 34, 15 39 Z"/>
+    <path d="M18 25 C12 19, 14 11, 22 10 C24 16, 22 22, 18 25 Z"/>
+    <path d="M27 61 C28 53, 24 47, 18 49 C18 56, 22 60, 27 61 Z"/>
+    <path d="M23 46 C25 38, 22 32, 16 34 C16 41, 19 45, 23 46 Z"/>
+  </g>
+
+  <!-- Stitched saddle-leather outer capsule -->
+  <rect x="20" y="5" width="720" height="74" rx="37" fill="url(#leatherRim)" stroke="#281105" stroke-width="2.6"/>
+  <rect x="25.5" y="10.5" width="709" height="63" rx="31.5" fill="none" stroke="#f3d5a0" stroke-width="1.5" stroke-dasharray="5 4" stroke-linecap="round" opacity="0.88"/>
+
+  <!-- Parchment recessed interior -->
+  <rect x="31" y="14" width="698" height="56" rx="28" fill="url(#parchWell)" stroke="#4a240e" stroke-width="1.8"/>
+  <rect x="34" y="16.5" width="692" height="51" rx="25.5" fill="none" stroke="#fffaf0" stroke-width="1.2" opacity="0.7"/>
+</svg>

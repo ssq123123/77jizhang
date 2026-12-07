@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56">
+  <defs>
+    <linearGradient id="dTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffef9"/>
+      <stop offset="100%" stop-color="#efe6cf"/>
+    </linearGradient>
+    <linearGradient id="dLeft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3ead4"/>
+      <stop offset="100%" stop-color="#d8cbb0"/>
+    </linearGradient>
+    <linearGradient id="dRight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e5dac0"/>
+      <stop offset="100%" stop-color="#c3b496"/>
+    </linearGradient>
+  </defs>
+  <!-- Isometric 3D rounded bone die -->
+  <path d="M28,4 L50,15.5 L50,39.5 L28,52 L6,39.5 L6,15.5 Z" fill="#dfd3b8" stroke="#3c3022" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Top face (big crimson 1-pip!) -->
+  <polygon points="28,5.2 48.6,16 28,26.8 7.4,16" fill="url(#dTop)"/>
+  <ellipse cx="28" cy="16" rx="5.2" ry="3.4" fill="#c1281f"/>
+  <ellipse cx="26.8" cy="15.2" rx="1.6" ry="0.9" fill="#f38d84" opacity=".65"/>
+  <!-- Left face (4 crimson pips) -->
+  <polygon points="7,16.8 27.2,27.5 27.2,50.6 7,39" fill="url(#dLeft)"/>
+  <g fill="#b8251d">
+    <ellipse cx="13" cy="26" rx="2.3" ry="2.8" transform="rotate(-15 13 26)"/>
+    <ellipse cx="21.5" cy="30.5" rx="2.3" ry="2.8" transform="rotate(-15 21.5 30.5)"/>
+    <ellipse cx="13" cy="36" rx="2.3" ry="2.8" transform="rotate(-15 13 36)"/>
+    <ellipse cx="21.5" cy="40.5" rx="2.3" ry="2.8" transform="rotate(-15 21.5 40.5)"/>
+  </g>
+  <!-- Right face (3 dark navy/emerald pips) -->
+  <polygon points="28.8,27.5 49,16.8 49,39 28.8,50.6" fill="url(#dRight)"/>
+  <g fill="#193b2d">
+    <ellipse cx="34.5" cy="39.5" rx="2.2" ry="2.7" transform="rotate(15 34.5 39.5)"/>
+    <ellipse cx="39" cy="33.5" rx="2.2" ry="2.7" transform="rotate(15 39 33.5)"/>
+    <ellipse cx="43.5" cy="27.5" rx="2.2" ry="2.7" transform="rotate(15 43.5 27.5)"/>
+  </g>
+  <!-- Subtle ridge highlights -->
+  <polyline points="7.5,16.2 28,27 48.5,16.2" fill="none" stroke="#ffffff" stroke-width="1.2" opacity=".8"/>
+  <line x1="28" y1="27" x2="28" y2="50.5" stroke="#ffffff" stroke-width="1" opacity=".55"/>
+</svg>

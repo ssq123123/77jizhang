@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 46" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="ropeStrand" x1="0" y1="14" x2="0" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF5CF"/>
+      <stop offset="50%" stop-color="#E4B24A"/>
+      <stop offset="100%" stop-color="#8F5C13"/>
+    </linearGradient>
+    <linearGradient id="kobanGold" x1="0" y1="12" x2="0" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF9DC"/>
+      <stop offset="45%" stop-color="#F6CA56"/>
+      <stop offset="100%" stop-color="#B67B18"/>
+    </linearGradient>
+    <linearGradient id="magaCyan" x1="0" y1="8" x2="0" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E8FDFF"/>
+      <stop offset="45%" stop-color="#3CD2FF"/>
+      <stop offset="100%" stop-color="#0B6FD4"/>
+    </linearGradient>
+    <radialGradient id="magaGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5CE1FF" stop-opacity="0.9"/>
+      <stop offset="60%" stop-color="#1CA4F2" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#1CA4F2" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Recessed Midnight Track -->
+  <rect x="4" y="14" width="532" height="18" rx="9" fill="#0B142E" stroke="#6B82B8" stroke-opacity="0.55" stroke-width="1.5"/>
+
+  <!-- Braided Golden Shimenawa Rope Segments (up to 88% = x:478) -->
+  <g fill="url(#ropeStrand)" stroke="#5B3809" stroke-width="1.1">
+    <rect x="8" y="17" width="24" height="12" rx="6" transform="rotate(-8 20 23)"/>
+    <rect x="28" y="17" width="24" height="12" rx="6" transform="rotate(-8 40 23)"/>
+    <rect x="50" y="17" width="24" height="12" rx="6" transform="rotate(-8 62 23)"/>
+    <rect x="72" y="17" width="24" height="12" rx="6" transform="rotate(-8 84 23)"/>
+    <rect x="94" y="17" width="24" height="12" rx="6" transform="rotate(-8 106 23)"/>
+    <rect x="116" y="17" width="24" height="12" rx="6" transform="rotate(-8 128 23)"/>
+    <rect x="138" y="17" width="24" height="12" rx="6" transform="rotate(-8 150 23)"/>
+    <rect x="160" y="17" width="24" height="12" rx="6" transform="rotate(-8 172 23)"/>
+    <rect x="182" y="17" width="24" height="12" rx="6" transform="rotate(-8 194 23)"/>
+    <rect x="204" y="17" width="24" height="12" rx="6" transform="rotate(-8 216 23)"/>
+    <rect x="226" y="17" width="24" height="12" rx="6" transform="rotate(-8 238 23)"/>
+    <rect x="248" y="17" width="24" height="12" rx="6" transform="rotate(-8 260 23)"/>
+    <rect x="270" y="17" width="24" height="12" rx="6" transform="rotate(-8 282 23)"/>
+    <rect x="292" y="17" width="24" height="12" rx="6" transform="rotate(-8 304 23)"/>
+    <rect x="314" y="17" width="24" height="12" rx="6" transform="rotate(-8 326 23)"/>
+    <rect x="336" y="17" width="24" height="12" rx="6" transform="rotate(-8 348 23)"/>
+    <rect x="358" y="17" width="24" height="12" rx="6" transform="rotate(-8 370 23)"/>
+    <rect x="380" y="17" width="24" height="12" rx="6" transform="rotate(-8 392 23)"/>
+    <rect x="402" y="17" width="24" height="12" rx="6" transform="rotate(-8 414 23)"/>
+    <rect x="424" y="17" width="24" height="12" rx="6" transform="rotate(-8 436 23)"/>
+    <rect x="446" y="17" width="24" height="12" rx="6" transform="rotate(-8 458 23)"/>
+  </g>
+
+  <!-- 6 Oval Gold Koban Coins along the rope -->
+  <g fill="url(#kobanGold)" stroke="#68410B" stroke-width="1.2">
+    <ellipse cx="32" cy="23" rx="11" ry="8" transform="rotate(-22 32 23)"/>
+    <ellipse cx="118" cy="23" rx="11" ry="8" transform="rotate(-22 118 23)"/>
+    <ellipse cx="204" cy="23" rx="11" ry="8" transform="rotate(-22 204 23)"/>
+    <ellipse cx="290" cy="23" rx="11" ry="8" transform="rotate(-22 290 23)"/>
+    <ellipse cx="376" cy="23" rx="11" ry="8" transform="rotate(-22 376 23)"/>
+    <ellipse cx="462" cy="23" rx="11" ry="8" transform="rotate(-22 462 23)"/>
+  </g>
+
+  <!-- 5 Glowing Cyan-Blue Magatama Beads -->
+  <g>
+    <!-- Bead 1 -->
+    <circle cx="75" cy="23" r="20" fill="url(#magaGlow)"/>
+    <path d="M75 9 C83 9 88 15 86 24 C84 32 76 37 68 35 C73 33 75 28 73 24 C70 22 65 20 66 14 C67 10 71 9 75 9 Z" fill="url(#magaCyan)" stroke="#BCEFFF" stroke-width="1.1"/>
+    <circle cx="75" cy="15" r="2.2" fill="#FFF"/>
+    <!-- Bead 2 -->
+    <circle cx="161" cy="23" r="20" fill="url(#magaGlow)"/>
+    <path d="M161 9 C169 9 174 15 172 24 C170 32 162 37 154 35 C159 33 161 28 159 24 C156 22 151 20 152 14 C153 10 157 9 161 9 Z" fill="url(#magaCyan)" stroke="#BCEFFF" stroke-width="1.1"/>
+    <circle cx="161" cy="15" r="2.2" fill="#FFF"/>
+    <!-- Bead 3 -->
+    <circle cx="247" cy="23" r="20" fill="url(#magaGlow)"/>
+    <path d="M247 9 C255 9 260 15 258 24 C256 32 248 37 240 35 C245 33 247 28 245 24 C242 22 237 20 238 14 C239 10 243 9 247 9 Z" fill="url(#magaCyan)" stroke="#BCEFFF" stroke-width="1.1"/>
+    <circle cx="247" cy="15" r="2.2" fill="#FFF"/>
+    <!-- Bead 4 -->
+    <circle cx="333" cy="23" r="20" fill="url(#magaGlow)"/>
+    <path d="M333 9 C341 9 346 15 344 24 C342 32 334 37 326 35 C331 33 333 28 331 24 C328 22 323 20 324 14 C325 10 329 9 333 9 Z" fill="url(#magaCyan)" stroke="#BCEFFF" stroke-width="1.1"/>
+    <circle cx="333" cy="15" r="2.2" fill="#FFF"/>
+    <!-- Bead 5 -->
+    <circle cx="419" cy="23" r="20" fill="url(#magaGlow)"/>
+    <path d="M419 9 C427 9 432 15 430 24 C428 32 420 37 412 35 C417 33 419 28 417 24 C414 22 409 20 410 14 C411 10 415 9 419 9 Z" fill="url(#magaCyan)" stroke="#BCEFFF" stroke-width="1.1"/>
+    <circle cx="419" cy="15" r="2.2" fill="#FFF"/>
+  </g>
+</svg>

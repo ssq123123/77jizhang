@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 146" preserveAspectRatio="none">
+  <!-- Soft warm paper drop shadow -->
+  <rect x="6" y="7" width="170" height="135" rx="4" fill="#59442d" opacity=".18"/>
+  <!-- Crisp White-Cream Postcard Cardstock -->
+  <rect x="4" y="4" width="172" height="136" rx="3.5" fill="#fffdf7" stroke="#624b35" stroke-width="2.2"/>
+  <!-- Inner Photo Window Frame Rule -->
+  <rect x="12.5" y="12.5" width="155" height="119" rx="1.8" fill="#eef6ee" stroke="#cbbba0" stroke-width="1.2"/>
+</svg>

@@ -1,0 +1,17 @@
+<resources>
+    <style name="KirbyMochiTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#AC4068</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#B8E6FE</item>
+        <item name="android:navigationBarColor">#FFFBFD</item>
+        <item name="android:windowBackground">#FFFBFD</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="KirbyMochiAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#943859</item>
+        <item name="android:colorBackground">#FFFBFD</item>
+        <item name="android:textColorPrimary">#352935</item>
+    </style>
+</resources>

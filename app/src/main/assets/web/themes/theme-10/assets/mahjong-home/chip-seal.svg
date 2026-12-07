@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56">
+  <defs>
+    <radialGradient id="jadeChip" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#3a8f63"/>
+      <stop offset="60%" stop-color="#1e6642"/>
+      <stop offset="100%" stop-color="#11442b"/>
+    </radialGradient>
+  </defs>
+  <circle cx="28" cy="28" r="26" fill="url(#jadeChip)" stroke="#0d3822" stroke-width="2"/>
+  <circle cx="28" cy="28" r="21.5" fill="none" stroke="#bee5ca" stroke-width="1.5" opacity=".88"/>
+  <rect x="15" y="15" width="26" height="26" rx="4" fill="none" stroke="#d9f2e0" stroke-width="1.1" opacity=".75"/>
+  <g fill="#f2fbf4" font-family="'Noto Serif CJK SC','Songti SC',serif" font-weight="900" font-size="12.5" text-anchor="middle">
+    <text x="28" y="26.5">記</text>
+    <text x="28" y="39.5">賬</text>
+  </g>
+</svg>

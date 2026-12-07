@@ -1,0 +1,839 @@
+/* Tournament Jade-Green Baize Mahjong Table & Green-Backed Tile Wall (768-unit grid) */
+html[data-ledger-theme="theme-10"] {
+  --mu: min(.13020833vw, calc(var(--native-page-max-width, 560px) / 768));
+  --mj-hdr-h: calc(200 * var(--mu));
+  --mj-rim-h: calc(56 * var(--mu));
+  --mj-rail-w: calc(34 * var(--mu));
+  --mj-felt-mid: #0d4b33;
+  --mj-felt-deep: #073523;
+  --mj-cream: #f8efd8;
+  --mj-gold-cream: #f6dfa4;
+  --budget-nav-height: max(3.45rem, calc(114 * var(--mu)));
+  --budget-nav-lift: 0px;
+  --budget-nav-clearance: calc(var(--budget-nav-height) + .9rem);
+  --mj-table-rails: linear-gradient(90deg,
+    #3d1a13 0,
+    #6c3225 calc(12 * var(--mu)),
+    #52241a calc(26 * var(--mu)),
+    #240d08 calc(32 * var(--mu)),
+    rgba(3, 20, 12, .52) calc(34 * var(--mu)),
+    rgba(3, 20, 12, 0) calc(48 * var(--mu)),
+    rgba(3, 20, 12, 0) calc(100% - 48 * var(--mu)),
+    rgba(3, 20, 12, .52) calc(100% - 34 * var(--mu)),
+    #240d08 calc(100% - 32 * var(--mu)),
+    #52241a calc(100% - 26 * var(--mu)),
+    #6c3225 calc(100% - 12 * var(--mu)),
+    #3d1a13 100%);
+}
+
+html[data-ledger-theme="theme-10"] .tab-window.home-window {
+  --hub-wash: var(--mj-felt-mid);
+  --home-status-tint: transparent;
+  background:
+    url("../assets/mahjong-home/table-top-rim.svg") center top / min(100%, var(--native-page-max-width)) var(--mj-rim-h) no-repeat,
+    var(--mj-table-rails),
+    url("../assets/mahjong-home/table-header.webp") center top / min(100%, var(--native-page-max-width)) var(--mj-hdr-h) no-repeat,
+    radial-gradient(ellipse 85% 55% at 50% 35%, #135a3d 0%, var(--mj-felt-mid) 58%, var(--mj-felt-deep) 100%);
+}
+
+#home.service-home {
+  --hub-edge: calc(54 * var(--mu));
+  --hub-gap: calc(14 * var(--mu));
+  --mj-wall-rem: max(0px, calc(var(--mj-hdr-h) - var(--home-status-inset, 0px)));
+  color: var(--mj-cream);
+  background:
+    var(--mj-table-rails),
+    radial-gradient(ellipse 86% 48% at 50% 32%, #135a3d 0%, var(--mj-felt-mid) 60%, var(--mj-felt-deep) 100%);
+}
+
+/* ---------- Green-Backed Tile Wall Header & Bone-Ivory Search Plaque ---------- */
+#home .hub-search-zone {
+  position: sticky;
+  top: calc(0px - var(--mj-wall-rem));
+  z-index: 6;
+  gap: calc(12 * var(--mu));
+  padding: var(--mj-wall-rem) calc(66 * var(--mu)) calc(8 * var(--mu));
+  background:
+    url("../assets/mahjong-home/table-top-rim.svg") center calc(0px - var(--home-status-inset, 0px)) / 100% var(--mj-rim-h) no-repeat,
+    var(--mj-table-rails),
+    url("../assets/mahjong-home/table-header.webp") center calc(0px - var(--home-status-inset, 0px)) / 100% var(--mj-hdr-h) no-repeat,
+    var(--mj-felt-mid);
+}
+
+#home .hub-search-capsule {
+  gap: calc(8 * var(--mu));
+  min-height: calc(68 * var(--mu));
+  padding: calc(6 * var(--mu)) calc(18 * var(--mu)) calc(6 * var(--mu)) calc(34 * var(--mu));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("../assets/mahjong-home/search-plaque.svg") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 calc(4 * var(--mu)) calc(7 * var(--mu)) rgba(3, 20, 12, .52));
+}
+
+#home .hub-omni-icon {
+  display: none;
+}
+
+#home .hub-omni-copy,
+#home .hub-omni-copy b {
+  color: #1f1c14;
+  font-size: max(.66rem, calc(20 * var(--mu)));
+  font-weight: 730;
+  letter-spacing: -.02em;
+}
+
+#home .hub-omni-cta {
+  height: calc(46 * var(--mu));
+  min-height: 1.7rem;
+  padding: 0 calc(20 * var(--mu));
+  border: 1px solid #e07a67;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #cb3c2b 0%, #9b2015 100%);
+  color: #fffaf0;
+  font-size: max(.68rem, calc(20 * var(--mu)));
+  font-weight: 780;
+  box-shadow: inset 0 1px 0 #f29d8b, 0 2px 4px rgba(42, 10, 6, .35);
+}
+
+/* 3D Ivory Bone-Tile Quick Search Chips */
+#home .hub-quick-rail {
+  gap: calc(10 * var(--mu));
+  padding: 0 calc(6 * var(--mu)) calc(4 * var(--mu));
+  align-items: center;
+}
+
+#home .hub-rail-label {
+  margin-right: calc(4 * var(--mu));
+  color: var(--mj-gold-cream);
+  opacity: 1;
+  font-size: max(.74rem, calc(23 * var(--mu)));
+  font-weight: 800;
+  text-shadow: 0 1px 3px rgba(3, 20, 12, .68);
+}
+
+#home .hub-rail-face svg,
+#home .hub-rail-dot {
+  display: none;
+}
+
+#home .hub-rail-chip {
+  min-height: calc(46 * var(--mu));
+  padding: calc(2 * var(--mu)) 0 calc(5 * var(--mu));
+}
+
+#home .hub-rail-face {
+  height: calc(40 * var(--mu));
+  min-height: 1.5rem;
+  padding: 0 calc(16 * var(--mu));
+  border: 1px solid #dfd3b5;
+  border-radius: calc(11 * var(--mu));
+  background: linear-gradient(180deg, #fcf8ec 0%, #ede3ca 100%);
+  color: #1f1b13;
+  font-size: max(.64rem, calc(18.5 * var(--mu)));
+  font-weight: 730;
+  box-shadow:
+    inset 0 1px 0 #ffffff,
+    0 calc(2.5 * var(--mu)) 0 #cfc19e,
+    0 calc(4.5 * var(--mu)) 0 #216846,
+    0 calc(6 * var(--mu)) calc(8 * var(--mu)) rgba(3, 20, 12, .45);
+}
+
+/* ---------- Primary 4 Standing Jumbo 3D Mahjong Tiles ---------- */
+#home .hub-primary {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: calc(14 * var(--mu));
+  padding: calc(6 * var(--mu)) calc(68 * var(--mu)) calc(14 * var(--mu));
+  background: none;
+}
+
+#home .hub-primary .hub-service {
+  gap: calc(8 * var(--mu));
+  min-height: 0;
+  padding: 0;
+}
+
+#home .hub-primary .hub-icon {
+  width: 100%;
+  max-width: calc(124 * var(--mu));
+  height: auto;
+  aspect-ratio: 216 / 281;
+  display: grid;
+  place-items: center;
+}
+
+#home .hub-service .hub-icon > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 calc(6 * var(--mu)) calc(8 * var(--mu)) rgba(3, 20, 12, .52));
+  pointer-events: none;
+}
+
+#home .hub-primary .hub-label {
+  color: var(--mj-gold-cream);
+  font-size: max(.78rem, calc(23 * var(--mu)));
+  font-weight: 780;
+  line-height: 1.2;
+  text-shadow: 0 1px 3px rgba(3, 18, 11, .78);
+}
+
+#home .hub-badge {
+  top: calc(-4 * var(--mu));
+  left: auto;
+  right: 2%;
+  z-index: 2;
+  background: #c53324;
+  border-color: #fff8ea;
+  color: #fff;
+}
+
+/* ---------- Table Body & 10 Carved 3D Ivory Mahjong Tiles ---------- */
+#home .hub-body {
+  padding: 0 var(--hub-edge) var(--budget-nav-clearance);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#home .hub-services {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  column-gap: calc(12 * var(--mu));
+  row-gap: calc(14 * var(--mu));
+  margin: 0 0 calc(18 * var(--mu));
+  padding: calc(2 * var(--mu)) calc(14 * var(--mu));
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+#home .hub-services .hub-service {
+  gap: calc(6 * var(--mu));
+  min-height: 0;
+  padding: 0;
+}
+
+#home .hub-services .hub-icon {
+  width: calc(80 * var(--mu));
+  max-width: 86%;
+  height: auto;
+  aspect-ratio: 234 / 306;
+  display: grid;
+  place-items: center;
+}
+
+#home .hub-services .hub-label {
+  color: #f6eed8;
+  font-size: max(.63rem, calc(18.5 * var(--mu)));
+  font-weight: 720;
+  line-height: 1.22;
+  white-space: nowrap;
+  text-shadow: 0 1px 3px rgba(3, 18, 11, .78);
+}
+
+/* ---------- Brass-Framed Ivory Parchment Scoreboard (#hub-month-budget) ---------- */
+#home .hub-cockpit {
+  margin: 0 0 calc(16 * var(--mu));
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#home .hub-cockpit-stage,
+#home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+  border-style: solid;
+  border-width: calc(16 * var(--mu));
+  border-image: url("../assets/mahjong-home/scoreboard-frame.svg") 28 fill / calc(20 * var(--mu)) stretch;
+  border-radius: calc(16 * var(--mu));
+  background: transparent;
+  box-shadow: 0 calc(8 * var(--mu)) calc(16 * var(--mu)) rgba(3, 18, 11, .52);
+}
+
+/* Override legacy corner pseudo-elements from foundation/mahjong.css */
+#home .hub-cockpit-stage::before,
+#home .hub-cockpit-stage::after {
+  content: none;
+  display: none;
+}
+
+#home .hub-stage-btn {
+  padding: calc(4 * var(--mu)) calc(10 * var(--mu)) calc(2 * var(--mu));
+  color: #1f1c14;
+  text-align: start;
+}
+
+#home .hub-stage-eyebrow {
+  flex-wrap: wrap;
+  gap: calc(4 * var(--mu)) calc(8 * var(--mu));
+  padding-bottom: calc(8 * var(--mu));
+  margin-bottom: calc(8 * var(--mu));
+  border-bottom: 1px solid #dfd3b5;
+}
+
+#home .hub-eyebrow-left {
+  gap: calc(8 * var(--mu));
+  flex-wrap: wrap;
+}
+
+/* Round Green 記賬 Mahjong Chip */
+#home .hub-eyebrow-left::before {
+  content: "";
+  width: calc(36 * var(--mu));
+  height: calc(36 * var(--mu));
+  min-width: 1.28rem;
+  min-height: 1.28rem;
+  flex: none;
+  background: url("../assets/mahjong-home/chip-seal.svg") center / contain no-repeat;
+}
+
+#home .hub-stage-title {
+  color: #1c1912;
+  font-size: max(.86rem, calc(26 * var(--mu)));
+  font-weight: 820;
+}
+
+#home .hub-status-chip {
+  height: calc(32 * var(--mu));
+  min-height: 1.22rem;
+  padding: 0 calc(12 * var(--mu));
+  border-radius: 999px;
+  font-size: max(.6rem, calc(17 * var(--mu)));
+  font-weight: 740;
+}
+
+#home .hub-status-chip.is-mint {
+  border: 1px solid #1d5d3d;
+  background: linear-gradient(180deg, #328258 0%, #1f6240 100%);
+  color: #f6fbf7;
+}
+
+#home .hub-status-chip.is-mint i {
+  width: calc(9 * var(--mu));
+  height: calc(9 * var(--mu));
+  background: #9ef0be;
+}
+
+#home .hub-stage-total {
+  margin-inline-start: auto;
+  color: #262219;
+  font-size: max(.68rem, calc(20 * var(--mu)));
+  font-weight: 680;
+}
+
+#home .hub-stage-total b {
+  color: #191610;
+  font-weight: 780;
+}
+
+/* Hero Metric + Three Dragon Tiles (中發白) + Engraved Brass Plaque */
+#home .hub-cp-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: calc(6 * var(--mu));
+  margin: 0 0 calc(8 * var(--mu));
+}
+
+#home .hub-safe-cluster {
+  display: contents;
+}
+
+#home .hub-hero-caption {
+  margin-bottom: calc(2 * var(--mu));
+  color: #2b261c;
+  font-size: max(.66rem, calc(19.5 * var(--mu)));
+  font-weight: 680;
+}
+
+#home .hub-hero-figure {
+  color: #1c1811;
+  white-space: nowrap;
+}
+
+#home .hub-hero-figure .hub-fig-sym {
+  color: #1c1811;
+  font-size: max(.95rem, calc(29 * var(--mu)));
+  font-weight: 800;
+}
+
+#home .hub-hero-figure .hub-fig-int {
+  color: #1c1811;
+  font-size: max(1.28rem, calc(42 * var(--mu)));
+  font-weight: 840;
+}
+
+#home .hub-hero-figure .hub-fig-dec {
+  color: #2b251b;
+  font-size: max(.88rem, calc(28 * var(--mu)));
+  font-weight: 780;
+}
+
+#home .hub-hero-figure.is-danger :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  color: #b42d1f;
+}
+
+#home .hub-clay-art {
+  position: static;
+  content: url("../assets/mahjong-home/dragons-rack.webp");
+  width: calc(176 * var(--mu));
+  height: calc(88 * var(--mu));
+  min-width: 3.4rem;
+  margin: 0;
+  object-fit: contain;
+  filter: none;
+}
+
+#home .hub-safe-plinth {
+  align-items: center;
+  justify-content: center;
+  min-width: calc(174 * var(--mu));
+  min-height: calc(76 * var(--mu));
+  padding: calc(8 * var(--mu)) calc(14 * var(--mu));
+  border: 0;
+  border-radius: calc(8 * var(--mu));
+  background: transparent url("../assets/mahjong-home/brass-plaque.svg") center / 100% 100% no-repeat;
+  box-shadow: 0 calc(2 * var(--mu)) calc(5 * var(--mu)) rgba(66, 46, 16, .22);
+}
+
+#home .hub-safe-top {
+  justify-content: center;
+  gap: .15em;
+  margin-bottom: calc(2 * var(--mu));
+  color: #2d200e;
+  font-size: max(.58rem, calc(16.5 * var(--mu)));
+  font-weight: 720;
+}
+
+#home .hub-safe-top em {
+  color: #2d200e;
+  font-size: inherit;
+  font-weight: 720;
+}
+
+#home .hub-safe-top em::before {
+  content: "·";
+  margin-right: .12em;
+}
+
+#home .hub-safe-val,
+#home .hub-safe-val :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  color: #1f1508;
+  font-size: max(.88rem, calc(25 * var(--mu)));
+  font-weight: 820;
+  margin: 0;
+  white-space: nowrap;
+}
+
+/* Recessed Dark-Green Slot with 3 Ivory Counting Sticks (点棒) & 3D Die */
+#home .hub-ruler-block {
+  padding-top: calc(2 * var(--mu));
+}
+
+#home .hub-ruler-wrap {
+  display: flex;
+  align-items: center;
+  gap: calc(10 * var(--mu));
+  min-height: calc(46 * var(--mu));
+  margin: 0 0 calc(8 * var(--mu));
+  padding: calc(5 * var(--mu)) calc(16 * var(--mu)) calc(5 * var(--mu)) calc(14 * var(--mu));
+  border: 1.5px solid #2b6f50;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #093926 0%, #115137 100%);
+  box-shadow: inset 0 calc(2.5 * var(--mu)) calc(6 * var(--mu)) rgba(0, 0, 0, .58);
+}
+
+#home .hub-ruler-track {
+  position: relative;
+  flex: 1 1 0;
+  height: calc(30 * var(--mu));
+  min-height: 1.05rem;
+  border-radius: calc(8 * var(--mu));
+  background: url("../assets/mahjong-home/counting-sticks.svg") left center / contain no-repeat;
+  box-shadow: none;
+  overflow: hidden;
+}
+
+#home .hub-ruler-ticks,
+#home .hub-ruler-track .toy25-calendar-fill {
+  display: none;
+}
+
+#home .hub-ruler-burn,
+#home .hub-ruler-reserved {
+  position: absolute;
+  inset: auto auto 0 0;
+  height: calc(3 * var(--mu));
+  border-radius: 999px;
+  background: linear-gradient(90deg, #8df0b8, #efc86b);
+  box-shadow: none;
+  opacity: .85;
+}
+
+#home .hub-ruler-pin {
+  position: static;
+  transform: none;
+  flex: none;
+}
+
+#home .hub-pin-dot {
+  display: none;
+}
+
+#home .hub-pin-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(5 * var(--mu));
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  color: #fbf4e1;
+  font-size: max(.7rem, calc(21 * var(--mu)));
+  font-weight: 780;
+}
+
+#home .mj-pin-die {
+  display: inline-block;
+  width: calc(32 * var(--mu));
+  height: calc(32 * var(--mu));
+  min-width: 1.1rem;
+  min-height: 1.1rem;
+  background: url("../assets/mahjong-home/dice-pin.svg") center / contain no-repeat;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, .48));
+}
+
+#home .hub-story-row {
+  justify-content: center;
+  color: #242017;
+  font-size: max(.65rem, calc(19 * var(--mu)));
+  font-weight: 660;
+}
+
+#home .hub-story-row b,
+#home .hub-story-row small {
+  color: #191610;
+  font-size: inherit;
+}
+
+/* Unconfigured & Dock States */
+#home .hub-stage-btn.is-unconfigured {
+  display: flex;
+  align-items: center;
+  gap: calc(12 * var(--mu));
+  padding: calc(10 * var(--mu)) calc(12 * var(--mu));
+}
+
+#home .hub-unconf-art {
+  content: url("../assets/mahjong-home/dragons-rack.webp");
+  width: calc(116 * var(--mu));
+  height: calc(68 * var(--mu));
+  min-width: 3.1rem;
+  object-fit: contain;
+}
+
+#home .hub-unconf-title {
+  color: #1c1912;
+  font-size: max(.84rem, calc(22 * var(--mu)));
+}
+
+#home .hub-unconf-sub {
+  color: #4d4534;
+}
+
+#home .is-unconfigured .hub-micro-pill {
+  border: 1px solid #e07a67;
+  background: linear-gradient(180deg, #cb3c2b, #9b2015);
+  color: #fffaf0;
+}
+
+#home .hub-cockpit-seam {
+  display: none;
+}
+
+#home .hub-cockpit-dock {
+  margin-top: calc(10 * var(--mu));
+  padding: calc(10 * var(--mu)) calc(18 * var(--mu));
+  border: calc(2 * var(--mu)) solid #c4a464;
+  border-radius: calc(14 * var(--mu));
+  background: linear-gradient(180deg, #fbf7ea 0%, #efe6ce 100%);
+  box-shadow: 0 calc(5 * var(--mu)) calc(12 * var(--mu)) rgba(3, 18, 11, .45);
+  color: #1f1b13;
+}
+
+#home .hub-dock-title, #home .hub-dock-line1 strong { color: #1c1810; }
+#home .hub-dock-summary, #home .hub-dock-line2 { color: #544b39; }
+#home .hub-dock-enter {
+  border: 1px solid #1e6240;
+  background: linear-gradient(180deg, #328258, #1f6240);
+  color: #fff;
+}
+
+/* ---------- Active Hub (#hub-channel) on Green Baize Felt ---------- */
+#home.service-home .hub-channel {
+  margin: 0;
+  padding: 0 0 calc(14 * var(--mu));
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#home.service-home .hub-sticky-head {
+  position: static;
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+#home.service-home .hub-crown {
+  margin-bottom: calc(10 * var(--mu));
+  padding: 0 calc(4 * var(--mu));
+}
+
+#home.service-home .hub-crown-title {
+  color: var(--mj-gold-cream);
+  font-size: max(.92rem, calc(26 * var(--mu)));
+  font-weight: 820;
+  text-shadow: 0 1px 3px rgba(3, 18, 11, .75);
+}
+
+#home.service-home .hub-live-pill {
+  border: 1px solid #86d3a6;
+  background: #175c3d;
+  color: #f2fcf5;
+}
+
+#home.service-home .hub-live-pill .hub-live-dot {
+  background: #84f7be;
+  box-shadow: 0 0 4px rgba(132, 247, 190, .65);
+}
+
+#home.service-home .hub-crown-actions {
+  gap: calc(12 * var(--mu));
+}
+
+#home.service-home .hub-crown-chip-face,
+#home.service-home .hub-crown-link {
+  height: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #f6ecd2;
+  font-size: max(.74rem, calc(21 * var(--mu)));
+  font-weight: 740;
+  text-shadow: 0 1px 2px rgba(3, 18, 11, .7);
+}
+
+/* 5 Standing Mini Mahjong Tile Tabs */
+#home.service-home .hub-seg-bar {
+  display: flex;
+  align-items: stretch;
+  gap: calc(6 * var(--mu));
+  padding: 0 calc(6 * var(--mu));
+  background: transparent;
+  border-radius: 0;
+}
+
+#home.service-home .hub-seg-btn {
+  flex: 0 1 auto;
+  min-height: calc(38 * var(--mu));
+  height: auto;
+  padding: calc(6 * var(--mu)) calc(14 * var(--mu));
+  border: 1px solid #d5c7a3;
+  border-bottom: 0;
+  border-radius: calc(10 * var(--mu)) calc(10 * var(--mu)) 0 0;
+  background: linear-gradient(180deg, #fbf7ea 0%, #e7dec4 100%);
+  color: #1f1b13;
+  font-size: max(.66rem, calc(19 * var(--mu)));
+  font-weight: 740;
+  box-shadow: inset 0 1px 0 #ffffff;
+}
+
+#home.service-home .hub-seg-btn[aria-pressed="true"] {
+  border-color: #77c698;
+  background: linear-gradient(180deg, #2d875b 0%, #1c6340 100%);
+  color: #ffffff;
+  font-weight: 800;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .32);
+}
+
+/* Ivory Score-Slip Feed Cards */
+#home .hub-feed :is(.hub-spotlight, .hub-ed-sheet, .hub-gauge-card, .hub-empty-stage) {
+  border: calc(1.5 * var(--mu)) solid #cbb88b;
+  border-radius: calc(12 * var(--mu));
+  background: linear-gradient(180deg, #fbf7ea 0%, #f1e8d0 100%);
+  box-shadow:
+    inset 0 0 0 2px #fffdf5,
+    0 calc(5 * var(--mu)) calc(12 * var(--mu)) rgba(3, 18, 11, .48);
+  color: #1f1b13;
+}
+
+#home .hub-spot-name,
+#home .hub-ed-title,
+#home .hub-empty-title {
+  color: #1b1710;
+}
+
+#home .hub-spot-side,
+#home .hub-spot-figs,
+#home .hub-ed-meta,
+#home .hub-empty-sub {
+  color: #544a38;
+}
+
+#home .hub-spot-figs strong {
+  color: #1e6c46;
+}
+
+#home .hub-spot-cta-face {
+  border: 1px solid #1e6240;
+  background: linear-gradient(180deg, #328258 0%, #1e6240 100%);
+  color: #ffffff;
+}
+
+#home .hub-spot-clay[src$="/wish-jar-clay.webp"] {
+  content: url("../assets/mahjong-home/svc-wishes.webp");
+}
+
+/* ---------- Rosewood Mahjong Tile Rack Bottom Navigation ---------- */
+.native-app #primary-navigation.budget-nav:not([hidden]),
+#primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: stretch;
+  inset-inline: 0;
+  bottom: 0;
+  margin-inline: auto;
+  transform: none;
+  width: min(100%, var(--native-page-max-width));
+  max-width: var(--native-page-max-width);
+  height: var(--budget-nav-height);
+  padding: 0 calc(20 * var(--mu));
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  background: #3b1911 url("../assets/mahjong-home/nav-rack.svg") center / 100% 100% no-repeat;
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, .55);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+#primary-navigation .nav-item {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #f7ead0;
+}
+
+#primary-navigation .nav-item[aria-current]::before {
+  display: none;
+}
+
+#primary-navigation .nav-item[aria-current="page"] {
+  color: #fff6dc;
+}
+
+#primary-navigation .nav-item .nav-face,
+#primary-navigation #manual-add .nav-face {
+  position: absolute;
+  inset: auto 0 calc(6 * var(--mu)) 0;
+  left: 0;
+  top: auto;
+  transform: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(4 * var(--mu));
+  width: 100%;
+  height: auto;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#primary-navigation .nav-face > span {
+  display: block;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: inherit;
+  font-size: max(.68rem, calc(20 * var(--mu)));
+  font-weight: 740;
+  line-height: 1.2;
+  white-space: nowrap;
+  text-shadow: 0 1px 2px #1c0905;
+}
+
+#primary-navigation [data-tab="settings"] .nav-face::before,
+#primary-navigation [data-tab="settings"][aria-current="page"] .nav-face::before {
+  content: none;
+  display: none;
+}
+
+#primary-navigation .budget-icon {
+  display: block;
+  width: auto;
+  height: calc(74 * var(--mu));
+  min-height: 2.2rem;
+  max-width: 88%;
+  transform: none;
+  filter: drop-shadow(0 calc(3 * var(--mu)) calc(4 * var(--mu)) rgba(16, 6, 3, .62));
+}
+
+#primary-navigation #manual-add .nav-face > svg.budget-icon {
+  width: auto;
+  height: calc(96 * var(--mu));
+  min-height: 2.85rem;
+  max-width: 96%;
+  transform: none;
+}
+
+#primary-navigation [data-tab="settings"] .budget-icon {
+  height: calc(98 * var(--mu));
+  min-height: 2.9rem;
+}
+
+/* ---------- Narrow 320px Viewport Safeguards ---------- */
+@media (max-width: 355px) {
+  #home.service-home {
+    --hub-edge: calc(40 * var(--mu));
+  }
+  #home .hub-search-zone {
+    padding-inline: calc(44 * var(--mu));
+  }
+  #home .hub-primary {
+    padding-inline: calc(46 * var(--mu));
+    gap: calc(8 * var(--mu));
+  }
+  #home .hub-cp-hero {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  #home .hub-clay-art {
+    display: none;
+  }
+  #home .hub-safe-plinth {
+    min-width: 0;
+    padding-inline: calc(10 * var(--mu));
+  }
+  #home.service-home .hub-seg-bar {
+    gap: calc(3 * var(--mu));
+    padding-inline: calc(2 * var(--mu));
+  }
+  #home.service-home .hub-seg-btn {
+    padding-inline: calc(8 * var(--mu));
+    font-size: .62rem;
+  }
+  #home .hub-services .hub-label {
+    font-size: .58rem;
+    letter-spacing: -.03em;
+  }
+}

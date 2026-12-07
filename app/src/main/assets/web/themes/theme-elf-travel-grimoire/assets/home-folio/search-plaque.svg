@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="37" viewBox="0 0 94 37" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#b68c4f"/><stop offset=".24" stop-color="#f7e2a7"/><stop offset=".67" stop-color="#d7b778"/><stop offset="1" stop-color="#886032"/></linearGradient>
+    <linearGradient id="wax" x2="0" y2="1"><stop stop-color="#aa79b6"/><stop offset=".48" stop-color="#75477c"/><stop offset="1" stop-color="#56335d"/></linearGradient>
+  </defs>
+  <path d="M17 1.5h64c8 0 11 6 11 17s-3 17-11 17H17c-4 0-7-3-8-6L2 18.5 9 7c2-3 5-5.5 8-5.5Z" fill="url(#gold)" stroke="#77532e" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M16 5h65c5 0 7 5 7 13.5S86 32 81 32H16c-2.5 0-4-1.7-5-4L5 18.5l6-9.3c1-2.3 3.2-4.2 5-4.2Z" fill="url(#wax)" stroke="#67405c" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="m9 18.5 6-9h65m-65 19h65" fill="none" stroke="#d7adc8" stroke-opacity=".75" stroke-width="1.1" stroke-linecap="round"/>
+</svg>

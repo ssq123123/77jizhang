@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 68" fill="none">
+  <defs>
+    <linearGradient id="wingGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="68%" stop-color="#fff8fa"/>
+      <stop offset="100%" stop-color="#f6dce4"/>
+    </linearGradient>
+    <linearGradient id="wingShade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#edd0da"/>
+    </linearGradient>
+    <linearGradient id="bowLoopL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f66384"/>
+      <stop offset="45%" stop-color="#d82b53"/>
+      <stop offset="100%" stop-color="#9c1636"/>
+    </linearGradient>
+    <linearGradient id="bowLoopR" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f66384"/>
+      <stop offset="45%" stop-color="#d82b53"/>
+      <stop offset="100%" stop-color="#9c1636"/>
+    </linearGradient>
+    <linearGradient id="bowKnot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f97492"/>
+      <stop offset="55%" stop-color="#cf264d"/>
+      <stop offset="100%" stop-color="#8f1431"/>
+    </linearGradient>
+    <g id="crestWing">
+      <!-- Outer Long Primary Feather -->
+      <path d="M114 36 C82 26 38 14 8 8 C5 8 5 13 11 19 C22 28 42 35 62 39 C36 36 18 32 16 36 C15 40 29 47 52 50 C34 49 26 51 28 55 C30 59 46 61 68 58 C56 61 52 64 56 66 C64 68 88 62 114 50 Z"
+            fill="url(#wingGrad)" stroke="#754529" stroke-width="2" stroke-linejoin="round"/>
+      <!-- Inner Covert Feather Layer -->
+      <path d="M116 38 C94 31 68 23 48 21 C45 21 47 26 55 31 C65 36 78 40 90 42 C72 40 60 39 60 43 C60 47 72 51 88 51 C78 52 74 55 78 57 C84 60 100 56 116 48 Z"
+            fill="url(#wingShade)" stroke="#8b5a3c" stroke-width="1.4" stroke-linejoin="round"/>
+    </g>
+  </defs>
+
+  <!-- Left & Right Spread Angel Wings -->
+  <use href="#crestWing" x="0" y="0"/>
+  <g transform="translate(320, 0) scale(-1, 1)">
+    <use href="#crestWing" x="0" y="0"/>
+  </g>
+
+  <!-- Sculpted Crimson Satin Ribbon Bow -->
+  <g stroke="#5e1426" stroke-width="2" stroke-linejoin="round">
+    <!-- Inner Dark Ribbon Hollows -->
+    <path d="M100 44 C112 52 138 51 152 44 L152 36 L102 36 Z" fill="#771028"/>
+    <path d="M220 44 C208 52 182 51 168 44 L168 36 L218 36 Z" fill="#771028"/>
+    <!-- Left Bow Loop -->
+    <path d="M153 31 C138 16 112 8 99 12 C94 14 94 36 99 43 C106 37 132 39 153 43 Z" fill="url(#bowLoopL)"/>
+    <!-- Right Bow Loop -->
+    <path d="M167 31 C182 16 208 8 221 12 C226 14 226 36 221 43 C214 37 188 39 167 43 Z" fill="url(#bowLoopR)"/>
+    <!-- Satin Crease Lines & Highlights -->
+    <path d="M106 16 C118 15 134 22 147 32" stroke="#ffa6bc" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+    <path d="M214 16 C202 15 186 22 173 32" stroke="#ffa6bc" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+    <path d="M132 33 L149 36 M188 33 L171 36" stroke="#6e1127" stroke-width="1.6" stroke-linecap="round"/>
+    <!-- Center Knot -->
+    <rect x="149" y="27" width="22" height="19" rx="5" fill="url(#bowKnot)"/>
+    <path d="M153 30 H167" stroke="#ff9db5" stroke-width="1.4" stroke-linecap="round" opacity="0.7"/>
+  </g>
+</svg>

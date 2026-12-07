@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 122" width="768" height="122" fill="none" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="mahogany" x1="0" y1="10" x2="0" y2="122" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a26839"/>
+      <stop offset="48%" stop-color="#865127"/>
+      <stop offset="100%" stop-color="#6b3e1b"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="0" y1="0" x2="0" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e5be87"/>
+      <stop offset="55%" stop-color="#caa06a"/>
+      <stop offset="100%" stop-color="#ad7c46"/>
+    </linearGradient>
+    <radialGradient id="well" cx="50%" cy="32%" r="55%">
+      <stop offset="0%" stop-color="#583014" stop-opacity=".68"/>
+      <stop offset="72%" stop-color="#6b3d1b" stop-opacity=".28"/>
+      <stop offset="100%" stop-color="#6b3d1b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Main mahogany deck body with arched center cradle -->
+  <path d="M0 16 Q0 10 10 10 H298 Q312 10 322 3 H446 Q456 10 470 10 H758 Q768 10 768 16 V122 H0 Z" fill="url(#mahogany)"/>
+  <!-- Subtle vertical ship-deck plank seams -->
+  <g stroke="#5a3214" stroke-opacity=".42" stroke-width="1.8">
+    <path d="M154 18 V122 M304 18 V122 M464 18 V122 M614 18 V122"/>
+  </g>
+  <g stroke="#bb814e" stroke-opacity=".22" stroke-width="1.2">
+    <path d="M156 18 V122 M306 18 V122 M466 18 V122 M616 18 V122"/>
+    <path d="M18 48 H290 M478 48 H750 M24 88 H300 M468 88 H744"/>
+  </g>
+  <!-- Center recessed cradle shadow under helm wheel -->
+  <ellipse cx="384" cy="48" rx="76" ry="44" fill="url(#well)"/>
+  <!-- Top brass/teak cap rail -->
+  <path d="M0 16 Q0 10 10 10 H298 Q312 10 322 3 H446 Q456 10 470 10 H758 Q768 10 768 16 V21 H468 Q454 21 444 13 H324 Q314 21 300 21 H0 Z" fill="url(#rail)" stroke="#3e220d" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M4 13.5 H298 Q312 13.5 323 6.2 H445 Q456 13.5 470 13.5 H764" stroke="#fff1d0" stroke-opacity=".55" stroke-width="1.3"/>
+</svg>

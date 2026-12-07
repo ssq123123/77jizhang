@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 46">
+  <defs>
+    <linearGradient id="bpRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff2c2"/>
+      <stop offset="50%" stop-color="#c99135"/>
+      <stop offset="100%" stop-color="#6b3f0b"/>
+    </linearGradient>
+    <linearGradient id="bpFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbf0c6"/>
+      <stop offset="42%" stop-color="#ecc777"/>
+      <stop offset="82%" stop-color="#d4a248"/>
+      <stop offset="100%" stop-color="#bc862d"/>
+    </linearGradient>
+    <radialGradient id="bpRivet" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fffbe0"/>
+      <stop offset="50%" stop-color="#dead4f"/>
+      <stop offset="100%" stop-color="#693e0a"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="156" height="42" rx="21" fill="url(#bpRim)" stroke="#462805" stroke-width="1.8"/>
+  <rect x="5.5" y="5.5" width="149" height="35" rx="17.5" fill="url(#bpFace)" stroke="#fff7d6" stroke-width="1" stroke-opacity="0.75"/>
+  <circle cx="13.5" cy="23" r="2.7" fill="url(#bpRivet)" stroke="#5c3608" stroke-width="0.75"/>
+  <circle cx="146.5" cy="23" r="2.7" fill="url(#bpRivet)" stroke="#5c3608" stroke-width="0.75"/>
+</svg>

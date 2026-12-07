@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 716 312" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="goldLip" x1="0" y1="0" x2="716" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C87E04"/>
+      <stop offset="50%" stop-color="#DC920A"/>
+      <stop offset="100%" stop-color="#BA7200"/>
+    </linearGradient>
+    <linearGradient id="goldBorder" x1="358" y1="2" x2="358" y2="302" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE67C"/>
+      <stop offset="45%" stop-color="#F6BE2B"/>
+      <stop offset="100%" stop-color="#E09608"/>
+    </linearGradient>
+    <linearGradient id="creamStage" x1="358" y1="58" x2="358" y2="298" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF5"/>
+      <stop offset="68%" stop-color="#FFF7DF"/>
+      <stop offset="100%" stop-color="#FFEFBF"/>
+    </linearGradient>
+    <linearGradient id="headerBand" x1="12" y1="34" x2="708" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7C238"/>
+      <stop offset="38%" stop-color="#FDE284"/>
+      <stop offset="75%" stop-color="#FCE48D"/>
+      <stop offset="100%" stop-color="#F8CB4A"/>
+    </linearGradient>
+    <linearGradient id="laurelGold" x1="0" y1="260" x2="110" y2="306" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE469"/>
+      <stop offset="100%" stop-color="#E59C06"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left folded 3D golden ribbon tail protruding from header -->
+  <path d="M16 26L1 40L11 54L2 72L22 76L22 26Z" fill="#D98B05" stroke="#B36E00" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M12 62L22 54L22 76Z" fill="#9E5E00"/>
+
+  <!-- Chunky 3D metallic gold bottom bevel -->
+  <rect x="12" y="10" width="700" height="298" rx="30" fill="url(#goldLip)"/>
+
+  <!-- Outer golden frame -->
+  <rect x="12" y="3" width="700" height="297" rx="30" fill="url(#goldBorder)"/>
+
+  <!-- Inner warm cream stage -->
+  <rect x="16" y="7" width="692" height="289" rx="26" fill="url(#creamStage)"/>
+
+  <!-- Golden League Top Header Ribbon Band -->
+  <path d="M16 33C16 18.64 27.64 7 42 7H682C696.36 7 708 18.64 708 33V65H16V33Z" fill="url(#headerBand)"/>
+  <line x1="16" y1="65" x2="708" y2="65" stroke="#EAC052" stroke-width="2"/>
+  <line x1="16" y1="67" x2="708" y2="67" stroke="#FFFFFF" stroke-width="1.6"/>
+
+  <!-- Inner white specular rim -->
+  <rect x="17.5" y="8.5" width="689" height="286" rx="24.5" stroke="#FFFFFF" stroke-width="1.8" opacity="0.82"/>
+
+  <!-- Bottom-left golden laurel sprigs -->
+  <g fill="url(#laurelGold)" stroke="#C78102" stroke-width="1.1">
+    <path d="M22 270C32 268 42 274 46 285C34 287 24 281 22 270Z"/>
+    <path d="M38 278C50 274 62 279 68 290C55 294 43 289 38 278Z"/>
+    <path d="M58 284C70 280 82 284 88 294C76 298 64 294 58 284Z"/>
+  </g>
+
+  <!-- Bottom-right golden laurel sprigs -->
+  <g fill="url(#laurelGold)" stroke="#C78102" stroke-width="1.1">
+    <path d="M702 270C692 268 682 274 678 285C690 287 700 281 702 270Z"/>
+    <path d="M686 278C674 274 662 279 656 290C669 294 681 289 686 278Z"/>
+    <path d="M666 284C654 280 642 284 636 294C648 298 660 294 666 284Z"/>
+  </g>
+</svg>

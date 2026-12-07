@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 186" fill="none">
+  <defs>
+    <linearGradient id="hg-gold" x1="0" y1="0" x2="0" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF6C4"/>
+      <stop offset="0.25" stop-color="#ECC05B"/>
+      <stop offset="0.55" stop-color="#B97D1E"/>
+      <stop offset="0.82" stop-color="#F6CE72"/>
+      <stop offset="1" stop-color="#7D4E0D"/>
+    </linearGradient>
+    <linearGradient id="hg-gold-inner" x1="20" y1="14" x2="160" y2="160" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF0AA"/>
+      <stop offset="0.5" stop-color="#C88B28"/>
+      <stop offset="1" stop-color="#FFE694"/>
+    </linearGradient>
+    <radialGradient id="hg-chamber" cx="0.5" cy="0.46" r="0.56">
+      <stop offset="0" stop-color="#52231E"/>
+      <stop offset="0.52" stop-color="#281216"/>
+      <stop offset="1" stop-color="#12090D"/>
+    </radialGradient>
+    <linearGradient id="hg-plaque" x1="0" y1="140" x2="0" y2="182" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#791F27"/>
+      <stop offset="0.5" stop-color="#4F1117"/>
+      <stop offset="1" stop-color="#31080C"/>
+    </linearGradient>
+    <linearGradient id="hg-plaque-rim" x1="0" y1="139" x2="0" y2="183" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF4B8"/>
+      <stop offset="0.48" stop-color="#DCA23D"/>
+      <stop offset="1" stop-color="#8A5710"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer dark bronze silhouette -->
+  <path d="M90 3L171 41V134L90 171L9 134V41L90 3Z" fill="#3B2006"/>
+
+  <!-- Main sculpted gilt-gold hexagon -->
+  <path d="M90 5.5L168.5 42.2V132.8L90 168.5L11.5 132.8V42.2L90 5.5Z" fill="url(#hg-gold)" stroke="#FFF5BE" stroke-width="1.2"/>
+
+  <!-- Recessed bevel groove -->
+  <path d="M90 11.5L162.5 45.5V129.5L90 162.5L17.5 129.5V45.5L90 11.5Z" fill="#59350A"/>
+
+  <!-- Inner glowing chamber -->
+  <path d="M90 14.5L159.5 47V128L90 159.5L20.5 128V47L90 14.5Z" fill="url(#hg-chamber)" stroke="url(#hg-gold-inner)" stroke-width="1.8"/>
+
+  <!-- Subtle corner filigree inside chamber -->
+  <path d="M90 19L154 49.5V125.5L90 155L26 125.5V49.5L90 19Z" stroke="#FFD97D" stroke-opacity="0.24" stroke-width="1"/>
+
+  <!-- Top apex crown stud & side armor clasps -->
+  <path d="M90 2L99 11L90 18L81 11L90 2Z" fill="url(#hg-gold)" stroke="#5A3508" stroke-width="1"/>
+  <circle cx="90" cy="10.5" r="2.5" fill="#FFF9D6"/>
+  <path d="M6 76L15 82V94L6 100V76Z" fill="url(#hg-gold)" stroke="#5A3508" stroke-width="0.9"/>
+  <path d="M174 76L165 82V94L174 100V76Z" fill="url(#hg-gold)" stroke="#5A3508" stroke-width="0.9"/>
+
+  <!-- Bottom beveled crimson-gold nameplate plaque -->
+  <path d="M32 140H148L162 161L148 182H32L18 161L32 140Z" fill="url(#hg-plaque)" stroke="url(#hg-plaque-rim)" stroke-width="2.6"/>
+  <path d="M35 144H145L156.5 161L145 178H35L23.5 161L35 144Z" stroke="#FFEAA0" stroke-opacity="0.42" stroke-width="0.9"/>
+  <circle cx="25.5" cy="161" r="2" fill="#FFEAA0"/>
+  <circle cx="154.5" cy="161" r="2" fill="#FFEAA0"/>
+</svg>

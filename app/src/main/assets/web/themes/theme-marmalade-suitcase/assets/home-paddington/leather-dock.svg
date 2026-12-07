@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 134" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="dockLeather" x1="0" y1="0" x2="0" y2="134" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9A562E"/>
+      <stop offset="0.14" stop-color="#7E4220"/>
+      <stop offset="0.62" stop-color="#633217"/>
+      <stop offset="1" stop-color="#48220D"/>
+    </linearGradient>
+    <linearGradient id="strapLeather" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5B2C13"/>
+      <stop offset="0.5" stop-color="#8B4B26"/>
+      <stop offset="1" stop-color="#532710"/>
+    </linearGradient>
+    <linearGradient id="dockBrass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF5C8"/>
+      <stop offset="0.35" stop-color="#E6B85C"/>
+      <stop offset="0.72" stop-color="#9E6B24"/>
+      <stop offset="1" stop-color="#644011"/>
+    </linearGradient>
+  </defs>
+  <!-- Main Leather Suitcase Dock Base -->
+  <path d="M18 4 H750 C759 4 766 11 766 20 V134 H2 V20 C2 11 9 4 18 4 Z" fill="url(#dockLeather)" stroke="#351707" stroke-width="3"/>
+  <!-- Top Bevel Highlight -->
+  <path d="M18 7 H750" stroke="#D79E63" stroke-width="2" opacity="0.72"/>
+  <!-- Top & Bottom Tan Saddle-Stitching -->
+  <line x1="52" y1="13" x2="716" y2="13" stroke="#ECC68B" stroke-width="1.8" stroke-dasharray="7 5" stroke-linecap="round"/>
+  <line x1="52" y1="126" x2="716" y2="126" stroke="#D9AF72" stroke-width="1.6" stroke-dasharray="7 5" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Left Vertical Suitcase Strap & Brass Roller Buckle -->
+  <g>
+    <rect x="10" y="2" width="32" height="132" rx="4" fill="url(#strapLeather)" stroke="#331606" stroke-width="2"/>
+    <line x1="15" y1="6" x2="15" y2="130" stroke="#E5BC80" stroke-width="1.3" stroke-dasharray="5 4"/>
+    <line x1="37" y1="6" x2="37" y2="130" stroke="#E5BC80" stroke-width="1.3" stroke-dasharray="5 4"/>
+    <circle cx="26" cy="24" r="2.6" fill="#2C1205" stroke="#C58B52" stroke-width="0.8"/>
+    <circle cx="26" cy="112" r="2.6" fill="#2C1205" stroke="#C58B52" stroke-width="0.8"/>
+    <!-- Brass Buckle -->
+    <rect x="6" y="46" width="40" height="44" rx="7" fill="url(#dockBrass)" stroke="#492B09" stroke-width="1.8"/>
+    <rect x="13" y="53" width="26" height="30" rx="3.5" fill="#6D391B" stroke="#FFF0BA" stroke-width="1.1"/>
+    <line x1="26" y1="49" x2="26" y2="72" stroke="url(#dockBrass)" stroke-width="3.6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Right Vertical Suitcase Strap & Brass Roller Buckle -->
+  <g>
+    <rect x="726" y="2" width="32" height="132" rx="4" fill="url(#strapLeather)" stroke="#331606" stroke-width="2"/>
+    <line x1="731" y1="6" x2="731" y2="130" stroke="#E5BC80" stroke-width="1.3" stroke-dasharray="5 4"/>
+    <line x1="753" y1="6" x2="753" y2="130" stroke="#E5BC80" stroke-width="1.3" stroke-dasharray="5 4"/>
+    <circle cx="742" cy="24" r="2.6" fill="#2C1205" stroke="#C58B52" stroke-width="0.8"/>
+    <circle cx="742" cy="112" r="2.6" fill="#2C1205" stroke="#C58B52" stroke-width="0.8"/>
+    <!-- Brass Buckle -->
+    <rect x="722" y="46" width="40" height="44" rx="7" fill="url(#dockBrass)" stroke="#492B09" stroke-width="1.8"/>
+    <rect x="729" y="53" width="26" height="30" rx="3.5" fill="#6D391B" stroke="#FFF0BA" stroke-width="1.1"/>
+    <line x1="742" y1="49" x2="742" y2="72" stroke="url(#dockBrass)" stroke-width="3.6" stroke-linecap="round"/>
+  </g>
+</svg>

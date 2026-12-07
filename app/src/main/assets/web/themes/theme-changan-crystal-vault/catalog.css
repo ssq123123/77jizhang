@@ -1,0 +1,23 @@
+#theme-list .ccv-catalog-card {
+  position: relative; isolation: isolate; display: flex; align-items: center; justify-content: space-between;
+  inline-size: 100%; min-inline-size: 0; padding: .76rem 1rem; gap: .4rem;
+  overflow: hidden; border: 1px solid #c59b60; border-radius: 1.05rem;
+  background: linear-gradient(90deg,#fffbf7 5%,#fffbf7f5 42%,#fff3f179 83%),
+    url("assets/market-sky.webp") 65% 50% / cover;
+  box-shadow: inset 0 0 0 2px #fff9e8,inset 0 0 0 3px #edcf9d,0 2px 5px #6c44601a;
+  color: #372733; text-align: start; cursor: pointer;
+}
+.ccv-catalog-card .ccv-card-copy { display: grid; gap: .35rem; min-width: 0; }
+.ccv-card-copy strong { font-size: 1.06rem; line-height: 1.32; text-wrap: balance; }
+.ccv-card-copy b { display: inline-block; padding: .12em .65em; border: 1px solid #d7b6b5; border-radius: 1em; background: #fff7f0; color: #853a56; font-size: .7rem; }
+.ccv-card-copy [data-theme-current] { background: #e6f4ed; color: #28664e; border-color: #b2d8bc; }
+.ccv-card-copy [hidden] { display: none; }
+.ccv-catalog-card > img { width: min(34%,6.2rem); height: 4.4rem; object-fit: contain; }
+.ccv-catalog-card::after { position: absolute; right: .75rem; bottom: .55rem; width: 1.1rem; height: 1.1rem; content: ""; background: url("assets/objects/market-coin.svg") center/contain no-repeat; transform: rotate(-18deg); pointer-events: none; }
+#theme-list .ccv-catalog-card:focus-visible { outline: 2px solid #934b91; outline-offset: 2px; }
+#theme-preview[data-preview-theme="theme-changan-crystal-vault"] { background: linear-gradient(160deg,#ecf2fc,#fffbf8 43%,#f8e9f3); }
+#theme-preview[data-preview-theme="theme-changan-crystal-vault"] #theme-preview-title { color: #58334c; }
+#t2-widget-wallpaper[data-preview-skin="changan_crystal_vault"] [data-pin-widget] {
+  background: linear-gradient(95deg,#fffaf7 53%,#fff6f388),url("assets/objects/widget-mark.webp") right .12rem center / auto 76% no-repeat,#fbefee;
+  border-color: #d2b181;
+}

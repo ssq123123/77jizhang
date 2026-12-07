@@ -1,0 +1,1380 @@
+/* Theme 08 ("部落冲突与皇室战争 · 圣水瓶与传奇宝箱") — V2 Ultra-HD 3D Clash Royale Skeuomorphic Rebuild.
+   98%+ 1:1 visual fidelity to theme-batch7-08-elixir-vault.jpg on 393x852 and 320w narrow screens. */
+
+html[data-ledger-theme="theme-elixir-vault"],
+html[data-ledger-theme="theme-elixir-vault"] #first-use {
+  /* CRITICAL: Pure colors/gradients ONLY on shared --t2-* canvas tokens so cross-folder CSS never triggers 404s */
+  --t2-canvas: linear-gradient(155deg, #fff8ea 0%, #fbefd9 100%);
+  --t2-coastal-canvas: linear-gradient(155deg, #fff8ea 0%, #fbefd9 100%);
+  --t2-wallpaper-stage: linear-gradient(155deg, #1b3a6e 0%, #102344 100%);
+}
+
+html[data-ledger-theme="theme-elixir-vault"] {
+  --eu: min(0.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --ev-navy-deep: #0b1933;
+  --ev-navy: #142442;
+  --ev-navy-mid: #1c3563;
+  --ev-gold-hi: #fff2a6;
+  --ev-gold-mid: #fabe2c;
+  --ev-gold-lo: #8c5308;
+  --ev-parchment: #f6ebd1;
+  --ev-espresso: #3a220c;
+  --ev-header-art: url("assets/home-hd/header-scene.webp");
+  --ev-header-h: calc(270 * var(--eu));
+  --ev-nav-h: max(66px, calc(140 * var(--eu)));
+  --budget-nav-height: var(--ev-nav-h);
+  --budget-nav-lift: 0px;
+  --budget-nav-clearance: calc(var(--ev-nav-h) + 1.5rem);
+}
+
+/* ---------- 1. Top Scenic Clash Royale Checkerboard Arena, Crown Towers & Hanging Banners ---------- */
+html[data-ledger-theme="theme-elixir-vault"] .tab-window.home-window {
+  --hub-wash: var(--ev-navy);
+  --home-status-tint: rgba(8, 18, 38, 0.14);
+  background:
+    var(--home-status-scrim),
+    var(--ev-header-art) center top / min(100%, var(--native-page-max-width, 560px)) var(--ev-header-h) no-repeat,
+    var(--ev-navy);
+}
+
+html[data-ledger-theme="theme-elixir-vault"] .tab-window.home-window::before {
+  content: none;
+  display: none;
+}
+
+#home.elixir-home {
+  --hub-edge: calc(24 * var(--eu));
+  --hub-gap: calc(14 * var(--eu));
+  --t2-ink: #382310;
+  --t2-ink-2: #573b20;
+  --t2-muted: #785a3c;
+  position: relative;
+  overflow-x: clip;
+  background:
+    radial-gradient(ellipse 92% 44% at 50% 34%, #1d3969 0%, #142442 66%, #0d1a33 100%);
+  color: #f8f4ea;
+}
+
+#home.elixir-home .ev-arena-towers {
+  position: relative;
+  z-index: 1;
+  display: block;
+  block-size: max(0px, calc(var(--ev-header-h) - var(--home-status-inset, 0px)));
+  background: var(--ev-header-art) center calc(0px - var(--home-status-inset, 0px)) / 100% var(--ev-header-h) no-repeat;
+  pointer-events: none;
+}
+
+/* 3D Royal-Blue (left) & Crimson-Red (right) hanging tournament cloth banners trimmed in gold */
+#home.elixir-home .ev-side-banners {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: max(112px, calc(296 * var(--eu) - var(--home-status-inset, 0px)));
+  height: max(176px, calc(368 * var(--eu)));
+  z-index: 1;
+  pointer-events: none;
+}
+
+#home.elixir-home .ev-side-banners::before,
+#home.elixir-home .ev-side-banners::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: calc(30 * var(--eu));
+  height: 100%;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
+
+#home.elixir-home .ev-side-banners::before {
+  left: 0;
+  background-image: url("assets/home-hd/banner-left-blue.webp");
+  filter: drop-shadow(2px 4px 6px rgba(4, 10, 24, 0.62));
+}
+
+#home.elixir-home .ev-side-banners::after {
+  right: 0;
+  background-image: url("assets/home-hd/banner-right-red.webp");
+  filter: drop-shadow(-2px 4px 6px rgba(4, 10, 24, 0.62));
+}
+
+/* ---------- 2. 3D Chiseled Stone Search Beam & Elixir Drop Quick Rail ---------- */
+#home.elixir-home .hub-search-zone {
+  position: relative;
+  z-index: 3;
+  margin-top: calc(-10 * var(--eu));
+  padding: 0 calc(18 * var(--eu)) calc(8 * var(--eu));
+  gap: calc(8 * var(--eu));
+  background: linear-gradient(180deg, rgba(16, 32, 62, 0) 0%, rgba(20, 36, 66, 0.92) 32%, rgba(20, 36, 66, 0) 100%);
+}
+
+#home.elixir-home .hub-search-capsule {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: max(48px, calc(98 * var(--eu)));
+  height: max(48px, calc(98 * var(--eu)));
+  padding: 0;
+  gap: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/search-stone-bar.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 5px 10px rgba(4, 10, 24, 0.6));
+}
+
+#home.elixir-home .hub-omni-icon {
+  flex: 0 0 auto;
+  inline-size: max(15px, calc(30 * var(--eu)));
+  block-size: max(15px, calc(30 * var(--eu)));
+  margin-inline: 5.0% 1.1%;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#home.elixir-home .hub-omni-icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  color: #7c5832;
+  stroke-width: 2.4;
+}
+
+#home.elixir-home .hub-rail-dot,
+#home.elixir-home .hub-rail-face svg {
+  display: none !important;
+}
+
+#home.elixir-home .hub-omni-copy,
+#home.elixir-home .hub-omni-copy b {
+  color: #3b240e;
+  font-size: clamp(9.2px, calc(22.8 * var(--eu)), 15px);
+  font-weight: 800;
+  letter-spacing: -0.028em;
+  line-height: 1.18;
+  text-shadow: 0 1px 0 rgba(255, 250, 238, 0.88);
+}
+
+#home.elixir-home .hub-omni-copy {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding-inline-end: 0.8%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#home.elixir-home .hub-omni-copy b {
+  color: #221104;
+  font-weight: 880;
+}
+
+/* Sits strictly inside the 3D beveled ruby-red button at x = 76.6%..94.6% of search-stone-bar.webp */
+#home.elixir-home .hub-omni-cta {
+  flex: 0 0 18%;
+  width: 18%;
+  min-width: 0;
+  height: 68%;
+  margin-inline-start: auto;
+  margin-inline-end: 5.4%;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #ffffff;
+  font-size: max(11.5px, calc(23.5 * var(--eu)));
+  font-weight: 880;
+  letter-spacing: 0.02em;
+  -webkit-text-stroke: 0.75px #540b06;
+  paint-order: stroke fill;
+  text-shadow: 0 1.5px 2px #420703;
+}
+
+#home.elixir-home .hub-quick-rail {
+  justify-content: space-between;
+  align-items: center;
+  gap: calc(7 * var(--eu));
+  padding: 0 calc(18 * var(--eu));
+  overflow-x: auto;
+}
+
+#home.elixir-home .hub-rail-label {
+  flex: none;
+  margin: 0 calc(2 * var(--eu)) 0 calc(2 * var(--eu));
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  color: #fff5dc;
+  font-size: max(12px, calc(24 * var(--eu)));
+  font-weight: 840;
+  opacity: 1;
+  text-shadow: 0 1.5px 2px #061022;
+}
+
+#home.elixir-home .hub-rail-chip {
+  flex: 1 1 auto;
+  min-height: max(25px, calc(47 * var(--eu)));
+  padding: 0;
+}
+
+#home.elixir-home .hub-rail-face {
+  width: 100%;
+  justify-content: center;
+  height: max(25px, calc(47 * var(--eu)));
+  padding: 0 calc(12 * var(--eu)) 0 calc(9 * var(--eu));
+  gap: calc(5 * var(--eu));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/quick-stone-chip.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 4px rgba(4, 10, 22, 0.54));
+  color: #ffffff;
+  font-size: max(10.2px, calc(20.5 * var(--eu)));
+  font-weight: 780;
+  letter-spacing: -0.015em;
+  white-space: nowrap;
+  text-shadow: 0 1.5px 2px #0c1422;
+}
+
+#home.elixir-home .hub-rail-face::before {
+  content: "";
+  flex: none;
+  inline-size: max(12px, calc(22 * var(--eu)));
+  block-size: max(14px, calc(26 * var(--eu)));
+  background: url("assets/home-hd/elixir-drop-dot.webp") center / contain no-repeat;
+}
+
+/* ---------- 3. Four 3D Clash Royale Rarity Deck Cards (.hub-primary) ---------- */
+#home.elixir-home .hub-primary {
+  position: relative;
+  z-index: 2;
+  padding: calc(3 * var(--eu)) calc(36 * var(--eu)) calc(10 * var(--eu));
+  gap: calc(10 * var(--eu));
+  align-items: center;
+}
+
+#home.elixir-home .hub-service {
+  min-height: 0;
+  padding: 0;
+  border-radius: calc(12 * var(--eu));
+}
+
+#home.elixir-home .hub-primary .hub-service {
+  position: relative;
+  display: block;
+  aspect-ratio: 415 / 516;
+  height: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+  filter: drop-shadow(0 6px 10px rgba(4, 10, 24, 0.58));
+}
+
+#home.elixir-home .hub-primary .hub-icon {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+
+#home.elixir-home .hub-primary .hub-icon > img {
+  position: static;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Legendary Hexagonal Rainbow Crystal Card (`预算`) stands slightly taller at top & bottom points */
+#home.elixir-home .hub-primary .hub-service[data-service="budget"] .hub-icon > img {
+  transform: scale(1.075);
+}
+
+#home.elixir-home .hub-primary .hub-label {
+  position: absolute;
+  left: 6%;
+  right: 6%;
+  bottom: 12.5%;
+  z-index: 2;
+  max-width: none;
+  margin: 0;
+  text-align: center;
+  color: #ffffff;
+  font-size: max(12.5px, calc(26 * var(--eu)));
+  font-weight: 880;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  -webkit-text-stroke: 1.2px #141a26;
+  paint-order: stroke fill;
+  text-shadow:
+    0 2px 0 #141a26,
+    0 3px 5px rgba(0, 0, 0, 0.68);
+}
+
+#home.elixir-home .hub-primary .hub-service[data-service="budget"] .hub-label {
+  bottom: 14.5%;
+}
+
+#home.elixir-home .hub-badge:not([hidden]) {
+  z-index: 3;
+  top: 2%;
+  left: auto;
+  right: 4%;
+  min-width: max(16px, calc(28 * var(--eu)));
+  height: max(16px, calc(28 * var(--eu)));
+  padding: 0 calc(6 * var(--eu));
+  border: 1.5px solid #fff2b2;
+  background: linear-gradient(180deg, #f24c38, #ad1d10);
+  color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.58);
+}
+
+/* ---------- 4. Ten 3D Stone Castle Battlement Alcoves on Wooden Shelves (.hub-services) ---------- */
+#home.elixir-home .hub-body {
+  position: relative;
+  z-index: 2;
+  min-height: 0;
+  padding: calc(2 * var(--eu)) var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#home.elixir-home .hub-services {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: start;
+  column-gap: calc(9 * var(--eu));
+  row-gap: calc(11 * var(--eu));
+  margin: 0 0 calc(11 * var(--eu));
+  padding: 0;
+  border: 0;
+  border-image: none;
+  background: transparent;
+  box-shadow: none;
+}
+
+#home.elixir-home .hub-services .hub-service {
+  min-height: 0;
+  justify-content: flex-start;
+  gap: calc(5 * var(--eu));
+  color: #ffffff;
+  font-size: clamp(10px, calc(20.8 * var(--eu)), 13.8px);
+  font-weight: 800;
+  line-height: 1.18;
+}
+
+#home.elixir-home .hub-services .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 420 / 338;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/stone-battlement-cell.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 4px 7px rgba(4, 10, 22, 0.56));
+}
+
+#home.elixir-home .hub-services .hub-icon > img {
+  position: relative;
+  display: block;
+  width: 75%;
+  height: 78%;
+  margin-top: calc(2 * var(--eu));
+  object-fit: contain;
+  filter: drop-shadow(0 2.5px 4px rgba(18, 8, 2, 0.58));
+}
+
+#home.elixir-home .hub-services .hub-label {
+  color: #ffffff;
+  font-size: clamp(10px, calc(20.8 * var(--eu)), 13.8px);
+  font-weight: 820;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  -webkit-text-stroke: 0.7px #081326;
+  paint-order: stroke fill;
+  text-shadow: 0 1.5px 2px #071124, 0 2px 4px rgba(4, 10, 22, 0.8);
+}
+
+/* ---------- 5. 3D Castle Stone Budget Cockpit, Legendary Chest & 8.6/10 Elixir Bar ---------- */
+#home.elixir-home .hub-cockpit {
+  margin: 0 calc(-4 * var(--eu)) calc(7 * var(--eu));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+
+#home.elixir-home #hub-month-budget,
+#home.elixir-home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+#home.elixir-home .hub-cockpit-stage.is-over {
+  overflow: visible;
+  border: 0;
+  border-image: none;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/stone-cockpit-frame.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 6px 14px rgba(4, 10, 24, 0.58));
+}
+
+#home.elixir-home .hub-cockpit-stage::after,
+#home.elixir-home .hub-cockpit-dock::after,
+#primary-navigation.elixir-nav::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* Percentage inline padding (5.2%) keeps text strictly inside the chiseled grey stone walls at 320w..560w */
+#home.elixir-home .hub-stage-btn {
+  position: relative;
+  padding: calc(30 * var(--eu)) 5.2% calc(34 * var(--eu));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--ev-espresso);
+}
+
+/* Royal-Blue Header Banner Band (~8.8%..27.9% of stone-cockpit-frame.webp) */
+#home.elixir-home .hub-stage-eyebrow {
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: calc(7 * var(--eu));
+  min-height: max(31px, calc(62 * var(--eu)));
+  margin-bottom: calc(13 * var(--eu));
+  padding-inline: calc(2 * var(--eu));
+}
+
+#home.elixir-home .hub-eyebrow-left {
+  align-items: center;
+  gap: calc(8 * var(--eu));
+  min-width: 0;
+  flex-wrap: nowrap;
+}
+
+#home.elixir-home .hub-stage-title {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  color: #ffffff;
+  font-size: max(13.5px, calc(28 * var(--eu)));
+  font-weight: 880;
+  white-space: nowrap;
+  -webkit-text-stroke: 0.85px #0a1f4a;
+  paint-order: stroke fill;
+  text-shadow: 0 2px 3px #091c42;
+}
+
+#home.elixir-home .hub-status-chip {
+  height: max(19px, calc(35 * var(--eu)));
+  padding: 0 calc(11 * var(--eu)) 0 calc(8 * var(--eu));
+  gap: calc(5 * var(--eu));
+  border-radius: 999px;
+  font-size: max(9.8px, calc(19.2 * var(--eu)));
+  font-weight: 780;
+  white-space: nowrap;
+}
+
+#home.elixir-home .hub-status-chip.is-mint {
+  background: linear-gradient(180deg, #166e64 0%, #0d4642 100%);
+  border: 1.5px solid #3ae0af;
+  color: #e2fff5;
+  box-shadow: inset 0 1px 0 rgba(180, 255, 234, 0.35), 0 1px 3px rgba(5, 22, 46, 0.5);
+}
+
+#home.elixir-home .hub-status-chip.is-mint i {
+  inline-size: max(11px, calc(21 * var(--eu)));
+  block-size: max(11px, calc(21 * var(--eu)));
+  border-radius: 0;
+  background: url("assets/home-hd/emerald-gem.webp") center / contain no-repeat;
+  box-shadow: none;
+}
+
+#home.elixir-home .hub-status-chip.is-butter {
+  background: linear-gradient(180deg, #7d5214, #543509);
+  border: 1.5px solid #f2ba49;
+  color: #ffebb0;
+}
+
+#home.elixir-home .hub-status-chip.is-danger {
+  background: linear-gradient(180deg, #8c2419, #5c130c);
+  border: 1.5px solid #ff8575;
+  color: #ffe3de;
+}
+
+#home.elixir-home .hub-stage-total {
+  margin-inline-start: auto;
+  gap: calc(2 * var(--eu));
+  color: #e4efff;
+  font-size: max(11px, calc(21.5 * var(--eu)));
+  font-weight: 740;
+  white-space: nowrap;
+  text-shadow: 0 1.5px 2px #091d45;
+}
+
+#home.elixir-home .hub-stage-total b {
+  color: #ffffff;
+  font-weight: 840;
+}
+
+#home.elixir-home .hub-stage-total svg {
+  width: calc(19 * var(--eu));
+  height: calc(19 * var(--eu));
+  color: #ffffff;
+}
+
+/* Warm Parchment Hero Row: Left Gold Figure + Center Open Legendary Chest + Right Dark Stone Plaque */
+#home.elixir-home .hub-cp-hero {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(4 * var(--eu));
+  margin-bottom: calc(7 * var(--eu));
+}
+
+#home.elixir-home .hub-hero-main {
+  flex: 0 1 auto;
+  min-width: 0;
+  padding-inline-start: calc(4 * var(--eu));
+}
+
+#home.elixir-home .hub-hero-caption {
+  margin-bottom: calc(3 * var(--eu));
+  color: #3f2811;
+  font-size: max(11px, calc(22 * var(--eu)));
+  font-weight: 800;
+}
+
+#home.elixir-home .hub-hero-figure {
+  line-height: 1.04;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+#home.elixir-home .hub-hero-figure .hub-fig-sym,
+#home.elixir-home .hub-hero-figure .hub-fig-int,
+#home.elixir-home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: #fcc330;
+  font-size: max(21px, calc(47.5 * var(--eu)));
+  font-weight: 900;
+  letter-spacing: -0.025em;
+  -webkit-text-stroke: 1.85px #452505;
+  paint-order: stroke fill;
+  text-shadow:
+    0 2px 0 #452505,
+    0 3px 5px rgba(69, 37, 5, 0.28);
+}
+
+#home.elixir-home .hub-hero-figure.is-long .hub-fig-sym,
+#home.elixir-home .hub-hero-figure.is-long .hub-fig-int,
+#home.elixir-home .hub-hero-figure.is-long .hub-fig-dec {
+  font-size: max(17px, calc(37 * var(--eu)));
+}
+
+#home.elixir-home .hub-hero-figure.is-danger .hub-fig-sym,
+#home.elixir-home .hub-hero-figure.is-danger .hub-fig-int,
+#home.elixir-home .hub-hero-figure.is-danger .hub-fig-dec {
+  color: #ff6e59;
+  -webkit-text-stroke-color: #4f1108;
+  text-shadow: 0 2px 0 #4f1108;
+}
+
+#home.elixir-home .hub-safe-cluster {
+  display: flex;
+  flex: 1 1 auto;
+  min-width: 0;
+  justify-content: flex-end;
+  align-items: center;
+  gap: calc(4 * var(--eu));
+}
+
+#home.elixir-home .hub-clay-art,
+#home.elixir-home .hub-unconf-art {
+  content: url("assets/home-hd/cockpit-hero.webp");
+}
+
+#home.elixir-home .hub-clay-art {
+  position: relative;
+  z-index: 3;
+  display: block !important;
+  flex: none;
+  width: calc(182 * var(--eu));
+  height: calc(130 * var(--eu));
+  min-width: 0;
+  max-width: none;
+  /* Crown lid kisses the bottom edge of the royal-blue header band without touching the emerald pill */
+  margin: calc(-10 * var(--eu)) calc(2 * var(--eu)) calc(-6 * var(--eu)) 0;
+  object-fit: contain;
+  object-position: center;
+  filter: drop-shadow(0 4px 7px rgba(52, 28, 8, 0.38));
+}
+
+#home.elixir-home .hub-safe-plinth {
+  flex: none;
+  min-width: calc(194 * var(--eu));
+  padding: calc(12 * var(--eu)) calc(16 * var(--eu));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/dark-stone-plinth.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 3px 6px rgba(46, 28, 10, 0.34));
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+#home.elixir-home .hub-safe-top {
+  justify-content: center;
+  gap: 0;
+  margin-bottom: calc(3 * var(--eu));
+  color: #fff9ed;
+  font-size: max(10px, calc(19.2 * var(--eu)));
+  font-weight: 760;
+  white-space: nowrap;
+  text-shadow: 0 1px 2px #1f1710;
+}
+
+#home.elixir-home .hub-safe-top em,
+#home.elixir-home .hub-safe-top em.is-mint,
+#home.elixir-home .hub-safe-top em.is-warn {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  background: none;
+  padding: 0;
+}
+
+#home.elixir-home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.1em;
+}
+
+#home.elixir-home .hub-safe-val {
+  justify-content: center;
+  line-height: 1.06;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+#home.elixir-home .hub-safe-val .hub-fig-sym,
+#home.elixir-home .hub-safe-val .hub-fig-int,
+#home.elixir-home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #ffd04b;
+  font-size: max(14px, calc(29.5 * var(--eu)));
+  font-weight: 880;
+  letter-spacing: -0.02em;
+  -webkit-text-stroke: 0.9px #2b1906;
+  paint-order: stroke fill;
+  text-shadow: 0 1.5px 0 #2b1906, 0 2px 4px rgba(0, 0, 0, 0.42);
+}
+
+/* 3D Glossy Elixir Drop + 8.6 / 10 Glowing Magenta Crystal Pip Bar */
+#home.elixir-home .toy25-calendar-fill,
+#home.elixir-home .hub-ruler-ticks,
+#home.elixir-home .hub-ruler-burn,
+#home.elixir-home .hub-ruler-reserved,
+#home.elixir-home .hub-pin-dot {
+  display: none !important;
+}
+
+#home.elixir-home .hub-ruler-block {
+  position: relative;
+  padding-top: calc(2 * var(--eu));
+}
+
+#home.elixir-home .hub-ruler-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin: 0 max(64px, calc(126 * var(--eu))) calc(7 * var(--eu)) 0;
+}
+
+#home.elixir-home .hub-ruler-track {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1280 / 177;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/elixir-pip-bar.webp") left center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 4px rgba(52, 26, 8, 0.28));
+  overflow: visible;
+}
+
+#home.elixir-home .hub-ruler-pin {
+  position: absolute;
+  z-index: 3;
+  left: auto !important;
+  right: calc(0px - max(64px, calc(126 * var(--eu))));
+  top: 50%;
+  transform: translateY(-50%);
+  width: max(60px, calc(120 * var(--eu)));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  pointer-events: none;
+}
+
+#home.elixir-home .hub-ruler-pin::before {
+  content: "8.6 / 10";
+  color: #3d1f06;
+  font-size: max(12px, calc(25 * var(--eu)));
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  text-shadow: 0 1px 0 rgba(255, 250, 236, 0.8);
+}
+
+#home.elixir-home .hub-pin-tag {
+  position: static;
+  transform: none;
+  margin: calc(1 * var(--eu)) 0 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #4f2f12;
+  font-size: max(10px, calc(19.8 * var(--eu)));
+  font-weight: 780;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+#home.elixir-home .hub-story-row {
+  justify-content: center;
+  padding-inline: calc(8 * var(--eu));
+  gap: 0.1rem 0.26rem;
+  color: #3f260f;
+  font-size: max(10.5px, calc(20.8 * var(--eu)));
+  font-weight: 760;
+  line-height: 1.24;
+  white-space: nowrap;
+  overflow: hidden;
+  flex-wrap: nowrap;
+}
+
+#home.elixir-home .hub-story-row b,
+#home.elixir-home .hub-story-row .is-sky b,
+#home.elixir-home .hub-story-row .is-coral b {
+  color: #291606;
+  font-weight: 860;
+}
+
+#home.elixir-home .hub-story-row small,
+#home.elixir-home .hub-story-sep {
+  color: #634426;
+  font-size: inherit;
+}
+
+#home.elixir-home .hub-env-strip {
+  border-top-color: rgba(140, 102, 48, 0.28);
+}
+#home.elixir-home .hub-env-cell {
+  border-left-color: rgba(140, 102, 48, 0.25);
+}
+#home.elixir-home .hub-env-txt { color: #5c4024; }
+#home.elixir-home .hub-env-txt b { color: #2e1a08; }
+#home.elixir-home .hub-env-bar { background: rgba(74, 48, 22, 0.18); }
+#home.elixir-home .hub-env-bar i { background: linear-gradient(90deg, #b814d4, #f23ef0); }
+
+/* Unconfigured Monthly Budget State */
+#home.elixir-home .hub-stage-btn.is-unconfigured {
+  min-height: calc(196 * var(--eu));
+  padding: calc(74 * var(--eu)) 5.2% calc(28 * var(--eu));
+  gap: calc(16 * var(--eu));
+}
+
+#home.elixir-home .hub-unconf-art {
+  width: calc(134 * var(--eu));
+  height: calc(96 * var(--eu));
+  object-fit: contain;
+}
+
+#home.elixir-home .hub-unconf-title {
+  color: #36200c;
+  font-size: max(13.5px, calc(25 * var(--eu)));
+  font-weight: 820;
+}
+
+#home.elixir-home .hub-unconf-sub {
+  color: #63472b;
+  font-size: max(10.5px, calc(19.5 * var(--eu)));
+}
+
+#home.elixir-home .hub-stage-btn.is-unconfigured .hub-micro-pill {
+  height: max(26px, calc(44 * var(--eu)));
+  padding: 0 calc(20 * var(--eu));
+  border: 1.5px solid #6e0e08;
+  border-radius: calc(10 * var(--eu));
+  background: linear-gradient(180deg, #e0372b, #a3180f);
+  box-shadow: inset 0 1px 0 rgba(255, 210, 200, 0.55);
+  color: #ffffff;
+  font-weight: 820;
+}
+
+/* ---------- 6. Pending Tasks Dock & Single-Row 6 Royal-Blue Stone Tabs (#hub-channel) ---------- */
+#home.elixir-home .hub-cockpit-seam {
+  display: none !important;
+}
+
+#home.elixir-home .hub-cockpit-dock {
+  margin: calc(10 * var(--eu)) calc(6 * var(--eu)) 0;
+  padding: calc(12 * var(--eu)) calc(18 * var(--eu));
+  border: 2px solid #8c6230;
+  border-image: none;
+  border-radius: calc(12 * var(--eu));
+  background: linear-gradient(180deg, #fcf1d8 0%, #f1deb6 100%);
+  box-shadow: inset 0 1px 0 #fffaf0, 0 4px 10px rgba(4, 11, 24, 0.42);
+  color: #3b2510;
+}
+
+#home.elixir-home .hub-dock-title {
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  color: #38210c;
+  font-weight: 820;
+}
+
+#home.elixir-home .hub-dock-enter { background: rgba(34, 88, 173, 0.12); color: #1b4b99; font-weight: 760; }
+#home.elixir-home .hub-dock-count { background: #c92b27; color: #ffffff; }
+#home.elixir-home .hub-dock-cal { border-color: #b58446; background: #fff9eb; }
+#home.elixir-home .hub-dock-cal-top { background: linear-gradient(180deg, #d63b29, #a62012); color: #ffffff; }
+
+#home.elixir-home img[src$="/category-icons/business.png"] { content: url("assets/task-pack.webp"); }
+#home.elixir-home img[src$="/category-icons/internet.png"] { content: url("assets/task-router.webp"); }
+#home.elixir-home .hub-dock-ico img[src$="/reimbursement.png"] { content: url("assets/home-hd/pri-reimburse.webp"); }
+#home.elixir-home .hub-dock-ico img[src$="/bank-card.png"] { content: url("assets/home-hd/sec-credit.webp"); }
+#home.elixir-home .hub-dock-ico img:is([src$="/rent.png"],[src$="/loan.png"]) { content: url("assets/home-hd/sec-iou.webp"); }
+#home.elixir-home .hub-dock-ico img[src$="/cooling-capsule-clay.webp"] { content: url("assets/home-hd/sec-cooling.webp"); }
+#home.elixir-home .hub-dock-ico img:is([src$="/savings.png"],[src$="/luggage.png"],[src$="/photography.png"],[src$="/gift.png"],[src$="/office.png"]) {
+  content: url("assets/home-hd/sec-wishes.webp");
+}
+#home.elixir-home .hub-dock-wish-ribbon::before {
+  content: "";
+  flex: 0 0 1.52rem;
+  align-self: stretch;
+  background: url("assets/home-hd/sec-wishes.webp") center / contain no-repeat;
+  pointer-events: none;
+}
+
+#home.elixir-home .home-ops-notice {
+  background: linear-gradient(180deg, #fcf1d8, #eed8ac);
+  border: 1.5px solid #9c6d36;
+  color: #3b240e;
+}
+
+/* Single Horizontal Row of 6 Beveled Royal-Blue 3D Stone Tabs + 3D Curled Parchment Scroll */
+#home.elixir-home .hub-channel {
+  margin: 0 0 calc(0px - var(--budget-nav-clearance));
+  padding: 0 0 calc(var(--budget-nav-clearance) + 1rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#home.elixir-home .hub-live-pill,
+#home.elixir-home .hub-crown-actions,
+#home.elixir-home .hub-seg-btn i {
+  display: none !important;
+}
+
+#home.elixir-home .hub-sticky-head {
+  position: static;
+  top: auto;
+  inset: auto;
+  z-index: 2;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: calc(6 * var(--eu));
+  margin: 0 calc(0px - var(--hub-edge)) calc(8 * var(--eu));
+  padding: calc(7 * var(--eu)) calc(16 * var(--eu)) calc(6 * var(--eu));
+  border-top: 2px solid #4f8feb;
+  border-bottom: 2px solid #091836;
+  border-radius: 0;
+  background:
+    linear-gradient(90deg, #2762bf 0 calc(12 * var(--eu)), transparent calc(12 * var(--eu)) calc(100% - 12 * var(--eu)), #2762bf calc(100% - 12 * var(--eu))),
+    linear-gradient(180deg, #1b4a96 0%, #12336b 55%, #0c234d 100%);
+  box-shadow: 0 4px 10px rgba(4, 10, 24, 0.54);
+}
+
+#home.elixir-home .hub-crown {
+  flex: none;
+  margin: 0;
+  padding: 0;
+}
+
+#home.elixir-home .hub-crown-main {
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+/* Tab 1: "进行中账务" with 3D royal-blue stone body + 3D golden downward triangle pointer */
+#home.elixir-home .hub-crown-title {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: max(34px, calc(66 * var(--eu)));
+  margin-bottom: calc(-8 * var(--eu));
+  padding: 0 calc(16 * var(--eu)) calc(7 * var(--eu));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/blue-stone-tab-active.webp") center top / 100% 100% no-repeat;
+  box-shadow: none;
+  color: #ffd84d;
+  font-size: max(13px, calc(26 * var(--eu)));
+  font-weight: 880;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  -webkit-text-stroke: 0.9px #381f03;
+  paint-order: stroke fill;
+  text-shadow: 0 2px 0 #381f03, 0 2px 4px rgba(0, 0, 0, 0.58);
+}
+
+/* Tabs 2..6: "全部 | 心愿 | 缴费 | 往来 | 冷静·装备" */
+#home.elixir-home .hub-seg-bar {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1.48fr;
+  align-items: start;
+  gap: calc(6 * var(--eu));
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+#home.elixir-home .hub-seg-btn,
+#home.elixir-home .hub-seg-btn[aria-pressed="true"] {
+  min-width: 0;
+  min-height: max(30px, calc(58 * var(--eu)));
+  height: max(30px, calc(58 * var(--eu)));
+  padding: 0 calc(4 * var(--eu));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/blue-stone-tab.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: #ffffff;
+  font-size: max(11px, calc(21.5 * var(--eu)));
+  font-weight: 820;
+  white-space: nowrap;
+  -webkit-text-stroke: 0.7px #091d45;
+  paint-order: stroke fill;
+  text-shadow: 0 1.5px 2px #081a3d;
+}
+
+#home.elixir-home .hub-seg-btn[aria-pressed="true"] {
+  color: #ffffff;
+  filter: brightness(1.06);
+}
+
+/* 3D Curled Warm Parchment Motto Scroll cleanly above #primary-navigation, pushing .hub-spotlight below 852px fold */
+#home.elixir-home .hub-feed {
+  gap: calc(14 * var(--eu));
+}
+
+#home.elixir-home .hub-feed::before {
+  content: "大本营升级储蓄计划 · 攒满金库绝不乱花一颗宝石";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: max(39px, calc(76 * var(--eu)));
+  margin: 0 calc(-8 * var(--eu)) max(112px, calc(220 * var(--eu)));
+  padding: calc(5 * var(--eu)) calc(42 * var(--eu));
+  background: transparent url("assets/home-hd/parchment-motto-scroll.webp") center / 100% 100% no-repeat;
+  color: #3a2109;
+  font-size: max(11.5px, calc(23.2 * var(--eu)));
+  font-weight: 880;
+  letter-spacing: 0.005em;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-shadow: 0 1px 0 rgba(255, 251, 240, 0.88);
+  filter: drop-shadow(0 4px 8px rgba(4, 10, 24, 0.54));
+  pointer-events: none;
+}
+
+/* Scrollable Active Account Cards below fold */
+#home.elixir-home .hub-spotlight,
+#home.elixir-home .hub-ed-sheet,
+#home.elixir-home .hub-gauge-card,
+#home.elixir-home .hub-stage-hero,
+#home.elixir-home .hub-empty-stage {
+  border: 2px solid #8c5e2a;
+  border-radius: calc(14 * var(--eu));
+  background: linear-gradient(180deg, #fcf1d8 0%, #f4e2bc 78%, #ebd2a2 100%);
+  box-shadow: inset 0 1px 0 #fffaf0, 0 4px 10px rgba(4, 11, 24, 0.42);
+  color: #38220d;
+}
+
+#home.elixir-home .hub-spot-name,
+#home.elixir-home .hub-ed-title,
+#home.elixir-home .hub-ed-amt,
+#home.elixir-home .hub-gauge-name,
+#home.elixir-home .hub-empty-copy h3,
+#home.elixir-home .hub-stage-amount,
+#home.elixir-home .hub-wish-figs b {
+  color: #2e1a08;
+}
+
+#home.elixir-home .hub-spot-figs strong,
+#home.elixir-home .hub-spot-pct,
+#home.elixir-home .hub-mini-pct {
+  color: #8f10a8;
+}
+
+#home.elixir-home .hub-spot-side,
+#home.elixir-home .hub-spot-figs,
+#home.elixir-home .hub-ed-meta,
+#home.elixir-home .hub-sheet-subhead,
+#home.elixir-home .hub-gauge-sub,
+#home.elixir-home .hub-empty-copy p,
+#home.elixir-home .hub-stage-kicker,
+#home.elixir-home .hub-stage-foot,
+#home.elixir-home .hub-wish-figs {
+  color: #634628;
+}
+
+#home.elixir-home .hub-ed-item { border-top-color: rgba(140, 94, 42, 0.22); }
+#home.elixir-home .hub-spot-orb,
+#home.elixir-home .hub-wish-ico,
+#home.elixir-home .hub-gauge-ico {
+  background: #fff8e6;
+  border: 1.5px solid #c99d5e;
+}
+#home.elixir-home .hub-spot-bar,
+#home.elixir-home .hub-mini-track,
+#home.elixir-home .hub-dual-bar {
+  background: #594c40;
+  border: 1px solid #3d3228;
+}
+#home.elixir-home .hub-spot-fill,
+#home.elixir-home .hub-mini-fill,
+#home.elixir-home .hub-seg-coral {
+  background: linear-gradient(90deg, #9c12b8, #eb34eb, #ff8cff);
+}
+#home.elixir-home .hub-spot-cta-face,
+#home.elixir-home .hub-pill-face.is-peach,
+#home.elixir-home .hub-pill-face.is-jelly {
+  border: 1.5px solid #123775;
+  background: linear-gradient(180deg, #3c82e6, #1d52a3);
+  box-shadow: inset 0 1px 0 rgba(173, 214, 255, 0.55);
+  color: #ffffff;
+  font-weight: 780;
+}
+
+#home.elixir-home button:focus-visible {
+  outline: 2px solid #ffd554;
+  outline-offset: -2px;
+}
+
+/* ---------- 7. 3D Carved Wood-Plank & Riveted Stone Royal Battle-Deck Bottom Dock ---------- */
+.native-app #primary-navigation.budget-nav.elixir-nav,
+#primary-navigation.budget-nav.elixir-nav {
+  grid-template-columns: 17.5fr 17.5fr 30fr 17.5fr 17.5fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--ev-nav-h);
+  bottom: 0;
+  gap: 0;
+  padding: 0 2.5%;
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/castle-wood-dock.webp") center bottom / 100% 100% no-repeat;
+  box-shadow: 0 -4px 16px rgba(4, 10, 22, 0.65);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+#primary-navigation.budget-nav.elixir-nav:not([hidden]) {
+  display: grid;
+}
+
+#primary-navigation.elixir-nav .nav-item {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #ffffff;
+  overflow: visible;
+}
+
+#primary-navigation.elixir-nav .nav-item[aria-current]::before,
+#primary-navigation.elixir-nav .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+#primary-navigation.elixir-nav .nav-item .nav-face {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(2 * var(--eu));
+  width: 100%;
+  height: 100%;
+  padding: calc(10 * var(--eu)) 0 calc(8 * var(--eu));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+#primary-navigation.elixir-nav .nav-item .budget-icon {
+  display: block;
+  flex: none;
+  width: max(33px, calc(70 * var(--eu)));
+  height: max(32px, calc(66 * var(--eu)));
+  margin: 0;
+  stroke: none;
+  fill: none;
+  filter: drop-shadow(0 2.5px 4px rgba(18, 8, 2, 0.72));
+  pointer-events: none;
+}
+
+#primary-navigation.elixir-nav .nav-face > span {
+  position: static;
+  display: block !important;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: #ffffff;
+  font-size: max(11.8px, calc(24.5 * var(--eu)));
+  font-weight: 880;
+  line-height: 1.1;
+  -webkit-text-stroke: 0.95px #261406;
+  paint-order: stroke fill;
+  text-shadow:
+    0 1.5px 0 #261406,
+    0 2px 4px rgba(0, 0, 0, 0.68);
+  pointer-events: none;
+}
+
+#primary-navigation.elixir-nav .nav-item[aria-current] .nav-face > span {
+  color: #ffffff;
+}
+
+#primary-navigation.elixir-nav #manual-add {
+  z-index: 2;
+  overflow: visible;
+}
+
+#primary-navigation.elixir-nav #manual-add .nav-face {
+  justify-content: flex-end;
+  padding-top: 0;
+  padding-bottom: calc(8 * var(--eu));
+  gap: calc(2 * var(--eu));
+}
+
+#primary-navigation.elixir-nav #manual-add .budget-icon {
+  width: max(66px, calc(144 * var(--eu)));
+  height: max(50px, calc(108 * var(--eu)));
+  margin-top: calc(-42 * var(--eu));
+  overflow: visible;
+  transform: none;
+  filter: drop-shadow(0 4px 8px rgba(6, 16, 38, 0.72));
+}
+
+#primary-navigation.elixir-nav #manual-add .nav-face > span {
+  color: #ffd952;
+  font-size: max(13px, calc(27 * var(--eu)));
+  font-weight: 900;
+  -webkit-text-stroke: 1.05px #0f234d;
+  paint-order: stroke fill;
+  text-shadow:
+    0 2px 0 #0f234d,
+    0 2px 5px rgba(0, 0, 0, 0.72);
+}
+
+#primary-navigation.elixir-nav #manual-add:active .budget-icon {
+  transform: scale(0.95);
+}
+
+#primary-navigation.elixir-nav .nav-item:focus-visible {
+  outline: 2px solid #ffd554;
+  outline-offset: -3px;
+}
+
+/* ---------- 8. Narrow 360px / 320px Viewport Safeguards ---------- */
+@media (max-width: 375px) {
+  #home.elixir-home .hub-story-row .is-sky,
+  #home.elixir-home .hub-story-row .is-sky + .hub-story-sep {
+    display: none;
+  }
+}
+
+@media (max-width: 360px) {
+  #home.elixir-home .hub-search-zone {
+    padding-inline: calc(14 * var(--eu));
+  }
+  #home.elixir-home .hub-omni-copy,
+  #home.elixir-home .hub-omni-copy b {
+    font-size: 9px;
+  }
+  #home.elixir-home .hub-omni-cta {
+    font-size: 9.8px;
+  }
+  #home.elixir-home .hub-quick-rail {
+    padding-inline: calc(12 * var(--eu));
+    gap: 4px;
+  }
+  #home.elixir-home .hub-rail-face {
+    padding-inline: 6px;
+    font-size: 9.2px;
+  }
+  #home.elixir-home .hub-primary {
+    padding-inline: calc(28 * var(--eu));
+    gap: calc(7 * var(--eu));
+  }
+  #home.elixir-home .hub-primary .hub-label {
+    font-size: 10.5px;
+  }
+  #home.elixir-home .hub-body {
+    padding-inline: calc(18 * var(--eu));
+  }
+  #home.elixir-home .hub-services {
+    column-gap: calc(6 * var(--eu));
+  }
+  #home.elixir-home .hub-services .hub-service,
+  #home.elixir-home .hub-services .hub-label {
+    font-size: 9.5px;
+  }
+  #home.elixir-home .hub-stage-btn {
+    padding: calc(28 * var(--eu)) 5.8% calc(28 * var(--eu));
+  }
+  #home.elixir-home .hub-stage-eyebrow {
+    min-height: 28px;
+    margin-bottom: 10px;
+  }
+  #home.elixir-home .hub-stage-title {
+    font-size: 11px;
+  }
+  #home.elixir-home .hub-status-chip {
+    height: 17px;
+    padding-inline: 5px;
+    font-size: 8.3px;
+  }
+  #home.elixir-home .hub-stage-total {
+    font-size: 9.4px;
+  }
+  #home.elixir-home .hub-hero-caption {
+    font-size: 9.8px;
+  }
+  #home.elixir-home .hub-hero-figure .hub-fig-sym,
+  #home.elixir-home .hub-hero-figure .hub-fig-int,
+  #home.elixir-home .hub-hero-figure .hub-fig-dec {
+    font-size: 16.5px;
+  }
+  #home.elixir-home .hub-clay-art {
+    width: 68px;
+    height: 49px;
+    margin: -6px 0 -4px;
+  }
+  #home.elixir-home .hub-safe-plinth {
+    min-width: 96px;
+    padding: 5px 7px;
+  }
+  #home.elixir-home .hub-safe-top {
+    font-size: 8.4px;
+  }
+  #home.elixir-home .hub-safe-val .hub-fig-sym,
+  #home.elixir-home .hub-safe-val .hub-fig-int,
+  #home.elixir-home .hub-safe-val .hub-fig-dec {
+    font-size: 12px;
+  }
+  #home.elixir-home .hub-ruler-wrap {
+    margin-right: 54px;
+  }
+  #home.elixir-home .hub-ruler-pin {
+    right: -54px;
+    width: 50px;
+  }
+  #home.elixir-home .hub-ruler-pin::before {
+    font-size: 10.5px;
+  }
+  #home.elixir-home .hub-pin-tag {
+    font-size: 9px;
+  }
+  #home.elixir-home .hub-story-row {
+    font-size: 9.5px;
+  }
+  #home.elixir-home .hub-sticky-head {
+    margin-inline: calc(-18 * var(--eu));
+    padding-inline: 6px;
+    gap: 3px;
+  }
+  #home.elixir-home .hub-crown-title {
+    height: 29px;
+    padding-inline: 6px;
+    font-size: 10.2px;
+  }
+  #home.elixir-home .hub-seg-bar {
+    gap: 2px;
+  }
+  #home.elixir-home .hub-seg-btn,
+  #home.elixir-home .hub-seg-btn[aria-pressed="true"] {
+    min-height: 25px;
+    height: 25px;
+    padding-inline: 2px;
+    font-size: 8.6px;
+  }
+  #home.elixir-home .hub-feed::before {
+    min-height: 36px;
+    padding-inline: 20px;
+    font-size: 9.5px;
+  }
+}

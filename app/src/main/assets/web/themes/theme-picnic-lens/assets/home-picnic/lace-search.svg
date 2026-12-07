@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 76" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="lsCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffdf8"/>
+      <stop offset="55%" stop-color="#faf0e1"/>
+      <stop offset="100%" stop-color="#efe0cb"/>
+    </linearGradient>
+    <pattern id="lsScallopTop" width="20" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="9" r="8" fill="#fffaf3" stroke="#dbc3ae" stroke-width="1.4"/>
+      <circle cx="10" cy="6" r="1.8" fill="#a8846e" opacity="0.45"/>
+    </pattern>
+    <pattern id="lsScallopBot" width="20" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="1" r="8" fill="#fffaf3" stroke="#dbc3ae" stroke-width="1.4"/>
+      <circle cx="10" cy="4" r="1.8" fill="#a8846e" opacity="0.45"/>
+    </pattern>
+    <pattern id="lsWeave" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 4 H8 M4 0 V8" stroke="#cbb098" stroke-width="0.6" opacity="0.22"/>
+    </pattern>
+  </defs>
+
+  <!-- Top & bottom crochet lace strips -->
+  <rect x="28" y="0" width="524" height="10" fill="url(#lsScallopTop)"/>
+  <rect x="28" y="66" width="524" height="10" fill="url(#lsScallopBot)"/>
+
+  <!-- Main cream-linen search pill -->
+  <rect x="4" y="6" width="572" height="64" rx="32" fill="url(#lsCream)" stroke="#cfb298" stroke-width="2"/>
+  <rect x="4" y="6" width="572" height="64" rx="32" fill="url(#lsWeave)"/>
+
+  <!-- Stitched inner thread line -->
+  <rect x="11" y="13" width="558" height="50" rx="25" fill="none" stroke="#c8967e" stroke-width="1.7" stroke-dasharray="6 4.5"/>
+</svg>

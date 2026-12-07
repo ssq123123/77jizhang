@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 134" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="ncGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fae098"/>
+      <stop offset="48%" stop-color="#d89836"/>
+      <stop offset="100%" stop-color="#8a5414"/>
+    </linearGradient>
+    <radialGradient id="ncTeal" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#22a9b0"/>
+      <stop offset="58%" stop-color="#0f747d"/>
+      <stop offset="100%" stop-color="#084852"/>
+    </radialGradient>
+  </defs>
+  <!-- Tall cusped ogee central arch rising from top of dock -->
+  <path d="M86 2 C64 11, 48 20, 34 28 C16 39, 6 57, 6 80 V120 Q6 128 14 128 H158 Q166 128 166 120 V80 C166 57, 156 39, 138 28 C124 20, 108 11, 86 2 Z" fill="url(#ncGold)" stroke="#532e09" stroke-width="2"/>
+  <path d="M86 8 C66 17, 51 25, 38 33 C22 43, 13 59, 13 80 V118 Q13 122 18 122 H154 Q159 122 159 118 V80 C159 59, 150 43, 134 33 C121 25, 106 17, 86 8 Z" fill="url(#ncTeal)" stroke="#fae19c" stroke-width="1.3"/>
+  <path d="M86 14 C68 22, 54 30, 42 37 C28 46, 20 61, 20 80 V116 H152 V80 C152 61, 144 46, 130 37 C118 30, 104 22, 86 14 Z" fill="none" stroke="#6ee3db" stroke-opacity="0.35" stroke-width="1.1"/>
+</svg>

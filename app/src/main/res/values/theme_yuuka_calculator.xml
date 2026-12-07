@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="YuukaCalculatorTheme" parent="ThemeTwoAppTheme">
+        <item name="android:colorAccent">#355EBF</item>
+        <item name="android:windowBackground">#ECF5FF</item>
+        <item name="android:statusBarColor">#C2DCF7</item>
+        <item name="android:navigationBarColor">#ECF5FF</item>
+    </style>
+    <style name="YuukaCalculatorAlert" parent="ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#355EBF</item>
+        <item name="android:colorBackground">#F8FBFF</item>
+        <item name="android:textColorPrimary">#18294D</item>
+        <item name="android:textColorSecondary">#405579</item>
+        <item name="android:windowBackground">@drawable/yuuka_calculator_alert</item>
+    </style>
+</resources>
+

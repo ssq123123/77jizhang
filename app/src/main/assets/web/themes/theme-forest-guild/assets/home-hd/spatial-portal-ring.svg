@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 156">
+  <defs>
+    <radialGradient id="spAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f2fffa"/>
+      <stop offset="48%" stop-color="#b9f7e8"/>
+      <stop offset="76%" stop-color="#6ce2cc" stop-opacity="0.88"/>
+      <stop offset="92%" stop-color="#8bf0dc" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#8bf0dc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="spRing1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#48c4ae"/>
+      <stop offset="50%" stop-color="#8cf1dd"/>
+      <stop offset="100%" stop-color="#35a992"/>
+    </linearGradient>
+    <linearGradient id="spRing2" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#a5f7e6"/>
+      <stop offset="100%" stop-color="#53ceb7"/>
+    </linearGradient>
+    <linearGradient id="spLeaf1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#96df73"/>
+      <stop offset="60%" stop-color="#53af52"/>
+      <stop offset="100%" stop-color="#2c7538"/>
+    </linearGradient>
+    <linearGradient id="spLeaf2" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3d9346"/>
+      <stop offset="100%" stop-color="#8bd86b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft Cyan-Aqua Spatial Portal Glow -->
+  <circle cx="92" cy="78" r="71" fill="url(#spAura)"/>
+
+  <!-- Swirling Spatial Portal Rings (Luo Xiaohei Space-Domain Style) -->
+  <circle cx="92" cy="78" r="59" fill="#d9fcf3" stroke="url(#spRing1)" stroke-width="4.5"/>
+  <circle cx="92" cy="78" r="50" fill="none" stroke="url(#spRing2)" stroke-width="3.2" stroke-dasharray="92 18 68 14" stroke-linecap="round"/>
+  <circle cx="92" cy="78" r="41" fill="#ecfff9" stroke="#6adbc6" stroke-width="2.2" stroke-dasharray="56 14 48 12" stroke-linecap="round"/>
+  <path d="M40,56 A58,58 0 0,1 136,38" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" opacity="0.85"/>
+  <path d="M144,98 A58,58 0 0,1 52,122" fill="none" stroke="#3bb59e" stroke-width="2.4" stroke-linecap="round" opacity="0.78"/>
+
+  <!-- Floating Spirit Dew Sparkles -->
+  <circle cx="28" cy="48" r="2.6" fill="#7ce5cf"/>
+  <circle cx="156" cy="42" r="2.2" fill="#90ebd7"/>
+  <circle cx="151" cy="118" r="2.8" fill="#7ce5cf"/>
+
+  <!-- Bottom-Left Fresh Bamboo Leaves -->
+  <g stroke="#21552b" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M35,112 C20,108 10,113 6,121 C16,123 27,121 37,116 Z" fill="url(#spLeaf2)"/>
+    <path d="M39,117 C27,124 22,135 23,145 C32,140 39,130 43,120 Z" fill="url(#spLeaf1)"/>
+    <path d="M30,104 C21,95 18,84 21,76 C28,83 33,93 34,103 Z" fill="url(#spLeaf1)"/>
+  </g>
+  <path d="M36,115 C24,115 16,117 9,120 M40,119 C34,128 29,135 25,142" fill="none" stroke="#21552b" stroke-width="1.1" stroke-linecap="round"/>
+
+  <!-- Right-Side Fresh Bamboo Leaves -->
+  <g stroke="#21552b" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M149,88 C161,79 172,77 178,82 C171,89 160,93 149,93 Z" fill="url(#spLeaf1)"/>
+    <path d="M147,95 C159,98 168,106 171,115 C161,113 152,106 146,98 Z" fill="url(#spLeaf2)"/>
+  </g>
+  <path d="M150,91 C160,86 168,84 175,83" fill="none" stroke="#21552b" stroke-width="1.1" stroke-linecap="round"/>
+</svg>

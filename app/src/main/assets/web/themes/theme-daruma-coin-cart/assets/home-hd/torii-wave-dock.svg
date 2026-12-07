@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 144" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="dockIndigo" x1="384" y1="24" x2="384" y2="144" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#132145"/>
+      <stop offset="55%" stop-color="#1B2F5E"/>
+      <stop offset="100%" stop-color="#101B38"/>
+    </linearGradient>
+    <linearGradient id="toriiRed" x1="0" y1="10" x2="0" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D4382A"/>
+      <stop offset="65%" stop-color="#9E2118"/>
+      <stop offset="100%" stop-color="#6F140E"/>
+    </linearGradient>
+    <linearGradient id="cloudCushion" x1="0" y1="90" x2="0" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF8E2"/>
+      <stop offset="52%" stop-color="#F2D391"/>
+      <stop offset="100%" stop-color="#C78E2E"/>
+    </linearGradient>
+    <linearGradient id="centerPlaque" x1="0" y1="96" x2="0" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D63B2C"/>
+      <stop offset="60%" stop-color="#A52218"/>
+      <stop offset="100%" stop-color="#7B160F"/>
+    </linearGradient>
+    <pattern id="seigaiha" width="64" height="32" patternUnits="userSpaceOnUse">
+      <g stroke="#4E6BA6" stroke-width="1.1" stroke-opacity="0.38" fill="none">
+        <circle cx="32" cy="32" r="28"/><circle cx="32" cy="32" r="20"/><circle cx="32" cy="32" r="12"/>
+        <circle cx="0" cy="16" r="28"/><circle cx="0" cy="16" r="20"/><circle cx="0" cy="16" r="12"/>
+        <circle cx="64" cy="16" r="28"/><circle cx="64" cy="16" r="20"/><circle cx="64" cy="16" r="12"/>
+      </g>
+    </pattern>
+  </defs>
+
+  <!-- Midnight-Indigo Seigaiha Wave Base -->
+  <rect x="0" y="24" width="768" height="120" fill="url(#dockIndigo)"/>
+  <rect x="0" y="26" width="768" height="118" fill="url(#seigaiha)"/>
+
+  <!-- Left & Right Vermilion Torii Edge Pillars (tucked cleanly at outer edges) -->
+  <rect x="0" y="22" width="16" height="122" fill="#9E2118" stroke="#530E09" stroke-width="1.4"/>
+  <rect x="752" y="22" width="16" height="122" fill="#9E2118" stroke="#530E09" stroke-width="1.4"/>
+
+  <!-- Top Curved Vermilion Torii Lintel (Kasagi & Shimaki) -->
+  <path d="M0 14 Q384 23 768 14 L768 30 Q384 38 0 30 Z" fill="url(#toriiRed)" stroke="#4E0F0A" stroke-width="1.6"/>
+  <path d="M0 9 Q384 19 768 9 L768 16 Q384 25 0 16 Z" fill="#231B2E" stroke="#E5B655" stroke-width="1.2"/>
+  <line x1="0" y1="30" x2="768" y2="30" stroke="#E5B655" stroke-width="1.5" opacity="0.85"/>
+
+  <!-- 4 Golden Auspicious Cloud Cushions for Nav Tabs 1, 2, 4, 5 -->
+  <!-- Col 1 center = 79.5 -->
+  <path d="M32 110 C36 100 49 97 59 101 C66 94 82 94 90 100 C101 96 116 99 122 109 C131 111 135 119 132 127 C129 134 120 138 109 137 C98 141 62 141 50 137 C38 138 29 134 27 126 C25 119 27 112 32 110 Z"
+        fill="url(#cloudCushion)" stroke="#633F0E" stroke-width="1.8"/>
+  <!-- Col 2 center = 222.5 -->
+  <path d="M175 110 C179 100 192 97 202 101 C209 94 225 94 233 100 C244 96 259 99 265 109 C274 111 278 119 275 127 C272 134 263 138 252 137 C241 141 205 141 193 137 C181 138 172 134 170 126 C168 119 170 112 175 110 Z"
+        fill="url(#cloudCushion)" stroke="#633F0E" stroke-width="1.8"/>
+  <!-- Col 4 center = 545.5 -->
+  <path d="M498 110 C502 100 515 97 525 101 C532 94 548 94 556 100 C567 96 582 99 588 109 C597 111 601 119 598 127 C595 134 586 138 575 137 C564 141 528 141 516 137 C504 138 495 134 493 126 C491 119 493 112 498 110 Z"
+        fill="url(#cloudCushion)" stroke="#633F0E" stroke-width="1.8"/>
+  <!-- Col 5 center = 688.5 -->
+  <path d="M641 110 C645 100 658 97 668 101 C675 94 691 94 699 100 C710 96 725 99 731 109 C740 111 744 119 741 127 C738 134 729 138 718 137 C707 141 671 141 659 137 C647 138 638 134 636 126 C634 119 636 112 641 110 Z"
+        fill="url(#cloudCushion)" stroke="#633F0E" stroke-width="1.8"/>
+
+  <!-- Center Col 3 (384.0) Grand Golden Cloud Wings + Vermilion Capsule for 记一笔 -->
+  <path d="M292 102 C298 90 316 86 330 92 C346 82 422 82 438 92 C452 86 470 90 476 102 C488 104 494 114 490 125 C486 135 472 140 456 138 C434 142 334 142 312 138 C296 140 282 135 278 125 C274 114 280 104 292 102 Z"
+        fill="url(#cloudCushion)" stroke="#633F0E" stroke-width="2"/>
+  <rect x="316" y="98" width="136" height="36" rx="18" fill="url(#centerPlaque)" stroke="#FCE29F" stroke-width="2.2"/>
+
+  <!-- Bottom Corner Pink Sakura Blossoms -->
+  <g fill="#FFB2C8">
+    <circle cx="14" cy="138" r="7"/><circle cx="28" cy="141" r="5.5"/><circle cx="5" cy="126" r="5.5"/>
+    <circle cx="754" cy="138" r="7"/><circle cx="740" cy="141" r="5.5"/><circle cx="763" cy="126" r="5.5"/>
+  </g>
+</svg>

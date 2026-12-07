@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 58">
+  <defs>
+    <linearGradient id="mottoMetal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fcf8ef"/>
+      <stop offset="35%" stop-color="#f0e7d6"/>
+      <stop offset="85%" stop-color="#dfd2bc"/>
+      <stop offset="100%" stop-color="#cab99f"/>
+    </linearGradient>
+  </defs>
+  <polygon points="14,2 730,2 742,14 742,44 730,56 14,56 2,44 2,14" fill="url(#mottoMetal)" stroke="#473d31" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="15,5 729,5 739,15 739,43 729,53 15,53 5,43 5,15" fill="none" stroke="rgba(255,255,255,0.78)" stroke-width="1.3"/>
+  <!-- Rivets -->
+  <circle cx="17" cy="29" r="3" fill="#9d8e78" stroke="#473d31" stroke-width="1.1"/>
+  <circle cx="727" cy="29" r="3" fill="#9d8e78" stroke="#473d31" stroke-width="1.1"/>
+  <!-- Left Boo's Door Pink Flower Sprig -->
+  <g transform="translate(64,29)">
+    <ellipse cx="-16" cy="5" rx="9" ry="4.5" transform="rotate(-24 -16 5)" fill="#7cb356"/>
+    <ellipse cx="15" cy="7" rx="8.5" ry="4.2" transform="rotate(20 15 7)" fill="#7cb356"/>
+    <circle cx="-24" cy="-3" r="3.5" fill="#f58ab0"/>
+    <circle cx="24" cy="3" r="3.2" fill="#f58ab0"/>
+    <g fill="#f47da8">
+      <ellipse cx="0" cy="-10" rx="5.5" ry="8"/>
+      <ellipse cx="9.5" cy="-3" rx="5.5" ry="8" transform="rotate(72 9.5 -3)"/>
+      <ellipse cx="6" cy="8.5" rx="5.5" ry="8" transform="rotate(144 6 8.5)"/>
+      <ellipse cx="-6" cy="8.5" rx="5.5" ry="8" transform="rotate(216 -6 8.5)"/>
+      <ellipse cx="-9.5" cy="-3" rx="5.5" ry="8" transform="rotate(288 -9.5 -3)"/>
+    </g>
+    <circle cx="0" cy="0" r="4.8" fill="#ffd23f"/>
+  </g>
+  <!-- Right Boo's Door Pink Flower Sprig -->
+  <g transform="translate(680,29)">
+    <ellipse cx="-15" cy="7" rx="8.5" ry="4.2" transform="rotate(-20 -15 7)" fill="#7cb356"/>
+    <ellipse cx="16" cy="5" rx="9" ry="4.5" transform="rotate(24 16 5)" fill="#7cb356"/>
+    <circle cx="-24" cy="3" r="3.2" fill="#f58ab0"/>
+    <circle cx="24" cy="-3" r="3.5" fill="#f58ab0"/>
+    <g fill="#f47da8">
+      <ellipse cx="0" cy="-10" rx="5.5" ry="8"/>
+      <ellipse cx="9.5" cy="-3" rx="5.5" ry="8" transform="rotate(72 9.5 -3)"/>
+      <ellipse cx="6" cy="8.5" rx="5.5" ry="8" transform="rotate(144 6 8.5)"/>
+      <ellipse cx="-6" cy="8.5" rx="5.5" ry="8" transform="rotate(216 -6 8.5)"/>
+      <ellipse cx="-9.5" cy="-3" rx="5.5" ry="8" transform="rotate(288 -9.5 -3)"/>
+    </g>
+    <circle cx="0" cy="0" r="4.8" fill="#ffd23f"/>
+  </g>
+</svg>

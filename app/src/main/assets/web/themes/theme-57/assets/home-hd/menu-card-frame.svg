@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180">
+  <defs>
+    <linearGradient id="menuParchment" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdfaf2"/>
+      <stop offset="52%" stop-color="#fbf6ec"/>
+      <stop offset="100%" stop-color="#f3ead8"/>
+    </linearGradient>
+    <linearGradient id="filigreeGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ecd086"/>
+      <stop offset="48%" stop-color="#c39841"/>
+      <stop offset="100%" stop-color="#8c641c"/>
+    </linearGradient>
+    <!-- Single Top-Left Corner Filigree (strictly within 0..44 x 0..44 for crisp 9-slice border-image) -->
+    <g id="cornerFlourish">
+      <!-- Outer Corner Acanthus Leaf & Volute -->
+      <path d="M9,39 V20 A11,11 0 0 1 20,9 H39" fill="none" stroke="url(#filigreeGold)" stroke-width="2.1" stroke-linecap="round"/>
+      <path d="M13.5,41 V22 A8.5,8.5 0 0 1 22,13.5 H41" fill="none" stroke="#cfa958" stroke-width="1.05" stroke-linecap="round"/>
+      <!-- Corner Fleur Acanthus Petal -->
+      <path d="M10,10 L19,14 L15,19 L10,10 Z" fill="url(#filigreeGold)"/>
+      <!-- Delicate S-Scroll Volutes Inside 44px Corner -->
+      <path d="M20,9 C27,9 31,14 29,19 C27,23 22,22 22,18 C22,15 25,15 26,17" fill="none" stroke="url(#filigreeGold)" stroke-width="1.45" stroke-linecap="round"/>
+      <path d="M9,20 C9,27 14,31 19,29 C23,27 22,22 18,22 C15,22 15,25 17,26" fill="none" stroke="url(#filigreeGold)" stroke-width="1.45" stroke-linecap="round"/>
+      <!-- Diagonal Inner Tendril & Gold Pearl -->
+      <path d="M16,16 C22,20 25,22 28,28" fill="none" stroke="#c39841" stroke-width="1.2" stroke-linecap="round"/>
+      <circle cx="30.5" cy="30.5" r="1.7" fill="#c39841"/>
+      <circle cx="36" cy="13.5" r="1.4" fill="#c39841"/>
+      <circle cx="13.5" cy="36" r="1.4" fill="#c39841"/>
+    </g>
+  </defs>
+
+  <!-- Cream French Michelin Menu Card Base -->
+  <rect x="2" y="2" width="176" height="176" rx="18" fill="url(#menuParchment)" stroke="#d9c396" stroke-width="1.5"/>
+  <rect x="4" y="4" width="172" height="172" rx="16" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.85"/>
+
+  <!-- Double Gold Hairline Menu Border Connecting the 4 Corners -->
+  <rect x="9" y="9" width="162" height="162" rx="11" fill="none" stroke="#c19743" stroke-width="1.5"/>
+  <rect x="13.5" y="13.5" width="153" height="153" rx="8" fill="none" stroke="#dbc089" stroke-width="0.95"/>
+
+  <!-- 4 Symmetrical Baroque Gold Corner Flourishes (Inside 44x44 Slice Zones) -->
+  <use href="#cornerFlourish"/>
+  <use href="#cornerFlourish" transform="translate(180,0) scale(-1,1)"/>
+  <use href="#cornerFlourish" transform="translate(0,180) scale(1,-1)"/>
+  <use href="#cornerFlourish" transform="translate(180,180) scale(-1,-1)"/>
+</svg>

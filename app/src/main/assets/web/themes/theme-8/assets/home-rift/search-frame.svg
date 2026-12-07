@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 716 68" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="goldOuter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ebd197"/>
+      <stop offset="48%" stop-color="#c89b3c"/>
+      <stop offset="100%" stop-color="#785a28"/>
+    </linearGradient>
+    <linearGradient id="goldInner" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9e7b3b"/>
+      <stop offset="50%" stop-color="#694e22"/>
+      <stop offset="100%" stop-color="#b58d43"/>
+    </linearGradient>
+    <linearGradient id="glassFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#132634"/>
+      <stop offset="50%" stop-color="#0b1c26"/>
+      <stop offset="100%" stop-color="#091620"/>
+    </linearGradient>
+    <radialGradient id="gemGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#b8ffff"/>
+      <stop offset="55%" stop-color="#1ce6dc"/>
+      <stop offset="100%" stop-color="#0b7a8a"/>
+    </radialGradient>
+  </defs>
+  <!-- Main angled hexagonal bar -->
+  <polygon points="18,34 38,4 690,4 712,34 690,64 38,64" fill="url(#glassFill)" stroke="url(#goldOuter)" stroke-width="2.6" stroke-linejoin="miter"/>
+  <!-- Inner dark trench + subtle inner gold hairline -->
+  <polygon points="24,34 41,9 687,9 706,34 687,59 41,59" fill="none" stroke="url(#goldInner)" stroke-width="1.2"/>
+  <!-- Left Hextech diamond ornament with glowing cyan crystal -->
+  <polygon points="3,34 15,23 27,34 15,45" fill="#10222e" stroke="url(#goldOuter)" stroke-width="2"/>
+  <polygon points="8,34 15,27.5 22,34 15,40.5" fill="url(#gemGlow)"/>
+</svg>

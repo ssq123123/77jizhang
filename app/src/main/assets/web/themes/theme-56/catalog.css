@@ -1,0 +1,18 @@
+#theme-list .wk56-card {
+  position:relative; display:flex; align-items:center; justify-content:space-between; gap:.65rem;
+  padding:.72rem 1.35rem; text-align:start; background:transparent url('assets/gold-ticket.webp') center/100% 100% no-repeat;
+  color:#381d22; border:0; border-radius:0; box-shadow:none; cursor:pointer;
+}
+.wk56-card-copy {display:grid; gap:.28rem; min-width:0}
+.wk56-card-copy strong {font-size:1.06rem; line-height:1.38}
+.wk56-card-copy b {display:inline-block; padding:.15em .65em; border-radius:2em; color:#fff7e9; background:#6e2d53; font-size:.72rem}
+.wk56-card-copy [hidden] {display:none}
+.wk56-card>img {width:28%; height:4.35rem; object-fit:contain}
+.wk56-card:focus-visible {outline:2px solid #8d2c51;outline-offset:2px}
+.wk56-skin-dot {background:linear-gradient(130deg,#63244d 32%,#edc477 33% 65%,#b62a4a 66%)}
+#theme-preview[data-preview-theme="theme-56"] {background:linear-gradient(155deg,#f6e6ed,#fffaf3 48%,#f8ebdc)}
+#t2-widget-wallpaper[data-preview-skin="wonka_ticket"] :is(.t2-w-4x2,.t2-w-2x2,.t2-w-4x1) {
+  color:#3e252e; background:#fff8e6 url('assets/gold-ticket.webp') center/100% 100% no-repeat;
+  border:1px solid #e1c28d;box-shadow:0 .14rem .4rem #613e3824
+}
+#t2-widget-wallpaper[data-preview-skin="wonka_ticket"] .t2-w-plus-orb {color:transparent;background:transparent url('assets/objects/plus.webp') center/contain no-repeat;box-shadow:none}

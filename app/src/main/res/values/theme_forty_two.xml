@@ -1,0 +1,17 @@
+<resources>
+    <style name="NyankoWashiTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#AB432E</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#E4EAD2</item>
+        <item name="android:navigationBarColor">#FCF9F1</item>
+        <item name="android:windowBackground">#FCF9F1</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="NyankoWashiAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#AB432E</item>
+        <item name="android:colorBackground">#FFFDF7</item>
+        <item name="android:textColorPrimary">#302C25</item>
+    </style>
+</resources>

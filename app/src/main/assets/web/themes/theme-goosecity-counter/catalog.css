@@ -1,0 +1,14 @@
+#theme-list .gc-catalog {
+  display: flex; align-items: center; justify-content: space-between; gap: .5rem;
+  padding: .6rem .9rem; border: 1px solid #bc945c; border-radius: .88rem;
+  color: #322c24; text-align: start;
+  background: linear-gradient(90deg,#fff5e6 14%,#fff3deeb 44%,#fff1d700 80%), url('assets/city-gate.webp') center / cover;
+  box-shadow: inset 0 0 0 2px #fff2d68f;
+}
+.gc-catalog > div { display: grid; gap: .32rem; }
+.gc-catalog strong { font-size: 1.05rem; line-height: 1.3; }
+.gc-catalog b { padding: .1rem .47rem; margin-inline-end: .2rem; border: 1px solid #ab8354; border-radius: .4rem; background: #fff2d9; color: #613d27; font-size: .7rem; }
+.gc-catalog img { width: 26%; max-inline-size: 6.6rem; block-size: 4.4rem; object-fit: contain; }
+.gc-catalog [hidden] { display: none; }
+.gc-catalog:focus-visible { outline: 2px solid #294755; outline-offset: 2px; }
+

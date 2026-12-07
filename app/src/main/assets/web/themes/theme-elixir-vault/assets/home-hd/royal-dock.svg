@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 136" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="rdWoodSlot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9e6637"/>
+      <stop offset="22%" stop-color="#824f26"/>
+      <stop offset="80%" stop-color="#613818"/>
+      <stop offset="100%" stop-color="#45250d"/>
+    </linearGradient>
+    <linearGradient id="rdWoodRail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cf965a"/>
+      <stop offset="48%" stop-color="#a36b37"/>
+      <stop offset="100%" stop-color="#6b411c"/>
+    </linearGradient>
+    <linearGradient id="rdStone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b4bfd0"/>
+      <stop offset="18%" stop-color="#8793a6"/>
+      <stop offset="82%" stop-color="#5d6778"/>
+      <stop offset="100%" stop-color="#3f4754"/>
+    </linearGradient>
+    <linearGradient id="rdRoyal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3373cf"/>
+      <stop offset="52%" stop-color="#1e4b94"/>
+      <stop offset="100%" stop-color="#122f63"/>
+    </linearGradient>
+    <radialGradient id="rdRivet" cx="36%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#fff4ba"/>
+      <stop offset="48%" stop-color="#e3af42"/>
+      <stop offset="100%" stop-color="#6e4710"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Main Carved Wooden Battle-Deck Body (starts at y=20 so center pedestal rises 18px higher!) -->
+  <rect x="0" y="20" width="768" height="116" fill="url(#rdWoodSlot)"/>
+  <!-- Continuous Top Wooden Rail -->
+  <rect x="0" y="18" width="768" height="12" fill="url(#rdWoodRail)" stroke="#2b1608" stroke-width="2"/>
+  <line x1="18" y1="21" x2="750" y2="21" stroke="#f5c68c" stroke-width="1.8" opacity="0.75"/>
+
+  <!-- Subtle Horizontal Wood Grain Planks & 4 Recessed Deck Card Slots -->
+  <rect x="24" y="34" width="122" height="94" rx="6" fill="#522e13" fill-opacity="0.38" stroke="#3b1f0b" stroke-width="2"/>
+  <rect x="154" y="34" width="122" height="94" rx="6" fill="#522e13" fill-opacity="0.38" stroke="#3b1f0b" stroke-width="2"/>
+  <rect x="492" y="34" width="122" height="94" rx="6" fill="#522e13" fill-opacity="0.38" stroke="#3b1f0b" stroke-width="2"/>
+  <rect x="622" y="34" width="122" height="94" rx="6" fill="#522e13" fill-opacity="0.38" stroke="#3b1f0b" stroke-width="2"/>
+  <!-- Slot Dividers -->
+  <line x1="150" y1="28" x2="150" y2="136" stroke="#331a08" stroke-width="3"/>
+  <line x1="618" y1="28" x2="618" y2="136" stroke="#331a08" stroke-width="3"/>
+
+  <!-- Left & Right Riveted Stone End Pillars -->
+  <rect x="0" y="16" width="18" height="120" rx="3" fill="url(#rdStone)" stroke="#1e2530" stroke-width="2.2"/>
+  <rect x="750" y="16" width="18" height="120" rx="3" fill="url(#rdStone)" stroke="#1e2530" stroke-width="2.2"/>
+  <circle cx="9" cy="34" r="4" fill="url(#rdRivet)" stroke="#3b2608" stroke-width="1"/>
+  <circle cx="9" cy="116" r="4" fill="url(#rdRivet)" stroke="#3b2608" stroke-width="1"/>
+  <circle cx="759" cy="34" r="4" fill="url(#rdRivet)" stroke="#3b2608" stroke-width="1"/>
+  <circle cx="759" cy="116" r="4" fill="url(#rdRivet)" stroke="#3b2608" stroke-width="1"/>
+
+  <!-- Center Raised Riveted Stone Pedestal for #manual-add (x=282..486, y=3..136) -->
+  <path d="M298,3 L470,3 Q486,3 486,19 L486,136 L282,136 L282,19 Q282,3 298,3 Z"
+        fill="url(#rdStone)" stroke="#1a212c" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M300,7.5 L468,7.5 Q481,7.5 481,20 L481,134 M287,134 L287,20 Q287,7.5 300,7.5"
+        fill="none" stroke="#d0daea" stroke-width="2" opacity="0.72"/>
+  <!-- Recessed Royal-Blue Shield Well inside Center Stone Pedestal -->
+  <rect x="304" y="17" width="160" height="111" rx="12" fill="url(#rdRoyal)" stroke="#0f254d" stroke-width="2.8"/>
+  <rect x="307" y="20" width="154" height="105" rx="9.5" fill="none" stroke="#63a0ff" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- 4 Gleaming Brass Rivets on Center Stone Pedestal Piers -->
+  <circle cx="293" cy="26" r="4.6" fill="url(#rdRivet)" stroke="#3b2608" stroke-width="1.1"/>
+  <circle cx="293" cy="114" r="4.6" fill="url(#rdRivet)" stroke="#3b2608" stroke-width="1.1"/>
+  <circle cx="475" cy="26" r="4.6" fill="url(#rdRivet)" stroke="#3b2608" stroke-width="1.1"/>
+  <circle cx="475" cy="114" r="4.6" fill="url(#rdRivet)" stroke="#3b2608" stroke-width="1.1"/>
+</svg>

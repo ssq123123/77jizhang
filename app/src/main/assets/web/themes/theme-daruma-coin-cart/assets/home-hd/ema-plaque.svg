@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 156" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="roofWood" x1="90" y1="6" x2="90" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DF9E52"/>
+      <stop offset="100%" stop-color="#8C5119"/>
+    </linearGradient>
+    <linearGradient id="hinokiFace" x1="90" y1="14" x2="90" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF0D2"/>
+      <stop offset="55%" stop-color="#F2D7A7"/>
+      <stop offset="100%" stop-color="#DFBA7E"/>
+    </linearGradient>
+    <linearGradient id="cloudPlate" x1="90" y1="108" x2="90" y2="152" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF7DF"/>
+      <stop offset="52%" stop-color="#F2CC78"/>
+      <stop offset="100%" stop-color="#C88E2E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Hanging vermilion cord at top -->
+  <path d="M86 0 L86 20 M94 0 L94 20" stroke="#B8291E" stroke-width="3.2" stroke-linecap="round"/>
+
+  <!-- Beveled wooden Ema roof & body -->
+  <path d="M12 49 L90 7 L168 49 L160 128 L20 128 Z" fill="url(#roofWood)" stroke="#4E2A0B" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M18 52 L90 14 L162 52 L155 125 L25 125 Z" fill="url(#hinokiFace)" stroke="#FFF8E8" stroke-width="1.2" stroke-linejoin="round"/>
+
+  <!-- Subtle hinoki woodgrain -->
+  <g stroke="#CFA468" stroke-width="1" opacity="0.38">
+    <path d="M30 66 Q90 62 150 66"/>
+    <path d="M27 84 Q90 80 153 84"/>
+    <path d="M26 102 Q90 99 154 102"/>
+  </g>
+
+  <!-- Apex hole & red cord knot -->
+  <circle cx="90" cy="25" r="5.5" fill="#1C1524" stroke="#B8833D" stroke-width="1.8"/>
+  <path d="M90 22 C83 14 78 18 85 24 M90 22 C97 14 102 18 95 24" stroke="#D93829" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- Tiny sakura petals on upper-left roof -->
+  <g transform="translate(36,34) scale(0.75)">
+    <circle cx="0" cy="-6" r="4.5" fill="#FFB2C8"/>
+    <circle cx="5.8" cy="-1.8" r="4.5" fill="#FFB2C8"/>
+    <circle cx="3.6" cy="4.9" r="4.5" fill="#FFB2C8"/>
+    <circle cx="-3.6" cy="4.9" r="4.5" fill="#FFB2C8"/>
+    <circle cx="-5.8" cy="-1.8" r="4.5" fill="#FFB2C8"/>
+    <circle cx="0" cy="0" r="2.2" fill="#FFE082"/>
+  </g>
+
+  <!-- Golden auspicious-cloud bottom nameplate -->
+  <path d="M24 114 C31 108 45 108 54 112 C64 107 80 107 90 111 C100 107 116 107 126 112 C135 108 149 108 156 114 C166 115 173 122 172 131 C171 140 163 146 152 146 C143 151 128 151 119 147 C109 152 98 152 90 149 C82 152 71 152 61 147 C52 151 37 151 28 146 C17 146 9 140 8 131 C7 122 14 115 24 114 Z"
+        fill="url(#cloudPlate)" stroke="#68420F" stroke-width="2"/>
+  <path d="M22 122 C16 122 14 128 18 133 M158 122 C164 122 166 128 162 133 M34 115 C52 111 128 111 146 115"
+        stroke="#FFFDF4" stroke-width="1.5" stroke-linecap="round" opacity="0.82"/>
+</svg>

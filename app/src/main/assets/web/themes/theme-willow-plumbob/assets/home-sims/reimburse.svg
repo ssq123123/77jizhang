@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <filter id="mbSh" x="-18%" y="-15%" width="136%" height="140%">
+      <feDropShadow dx="0" dy="9" stdDeviation="7" flood-color="#245378" flood-opacity="0.22"/>
+    </filter>
+    <linearGradient id="woodPost" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e3a86b"/>
+      <stop offset="52%" stop-color="#c48143"/>
+      <stop offset="100%" stop-color="#965a25"/>
+    </linearGradient>
+    <linearGradient id="boxBody" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="48%" stop-color="#e3eef8"/>
+      <stop offset="100%" stop-color="#b7cde2"/>
+    </linearGradient>
+    <linearGradient id="boxFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#758ca3"/>
+      <stop offset="100%" stop-color="#485d73"/>
+    </linearGradient>
+    <linearGradient id="envG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#edfff2"/>
+      <stop offset="60%" stop-color="#c2f7d1"/>
+      <stop offset="100%" stop-color="#8be6a8"/>
+    </linearGradient>
+    <linearGradient id="flagRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff5e52"/>
+      <stop offset="100%" stop-color="#d61f1f"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#mbSh)">
+    <!-- Wooden Post -->
+    <path d="M132 142 L158 134 L158 222 C158 226 152 229 145 229 C138 229 132 226 132 222 Z" fill="url(#woodPost)"/>
+    <path d="M118 148 L170 132 L170 144 L118 160 Z" fill="#a8672e"/>
+    <!-- Mailbox Curved 3D Body -->
+    <path d="M68 96 C68 65 92 48 118 46 L186 34 C208 31 224 48 224 76 L224 122 L116 154 L68 138 Z" fill="url(#boxBody)" stroke="#ffffff" stroke-width="2"/>
+    <!-- Specular roof highlight -->
+    <path d="M98 54 L186 38 C196 37 205 42 210 50 L118 68 C108 62 102 58 98 54 Z" fill="#ffffff" opacity="0.72"/>
+    <!-- Mailbox Open Cavity (Left Front) -->
+    <path d="M68 98 C68 70 88 54 108 58 C124 62 132 82 132 108 L132 148 L68 134 Z" fill="url(#boxFront)" stroke="#dcebf7" stroke-width="3"/>
+    <!-- Lowered Mailbox Door Shelf -->
+    <path d="M40 150 L106 164 L132 148 L68 134 Z" fill="#dbe9f6" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Crisp Green Check Envelope Sticking Out -->
+    <g transform="translate(88 114) rotate(-11)">
+      <rect x="-44" y="-26" width="82" height="54" rx="6" fill="url(#envG)" stroke="#3ac959" stroke-width="2.2"/>
+      <polyline points="-41,-23 -3,5 35,-23" fill="none" stroke="#62d97c" stroke-width="2" opacity="0.8"/>
+      <polyline points="-18,2 -4,15 21,-11" fill="none" stroke="#169e35" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- Red Suburban Mailbox Flag Raised Up -->
+    <g>
+      <path d="M160 44 L182 39 L182 64 L168 68 L168 108 L160 110 Z" fill="url(#flagRed)" stroke="#ff9e96" stroke-width="1"/>
+      <circle cx="164" cy="108" r="6.5" fill="#9fb4c9" stroke="#ffffff" stroke-width="1.5"/>
+    </g>
+  </g>
+</svg>

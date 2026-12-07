@@ -1,0 +1,35 @@
+/* White Base paint and anodised fittings. The layout sheet supplies only the existing shell geometry. */
+html[data-ledger-theme="theme-whitebase-haro"], html[data-ledger-theme="theme-whitebase-haro"] #first-use {
+  color-scheme:light;accent-color:#285b9e;
+  --wb-ink:#20252c;--wb-secondary:#475360;--wb-blue:#244d87;--wb-red:#b63325;--wb-green:#206440;
+  --wb-edge:#b3bbc5;--wb-metal:linear-gradient(128deg,#fffefc,#f1f0f2 51%,#e5e8ef);
+  --wb-skin:#f3f2f4 url("assets/armor.svg") center/cover;
+  --wb-key:inset 0 1px 0 white,inset 1px 0 0 white,inset 0 -3px 0 #aab2bd,0 2px 2px #2936493b;
+  --wb-rim:inset 0 0 0 1px #fff,inset 0 -2px #bfc4ce,0 .12rem .23rem #2d394b24;
+  --wb-seam:linear-gradient(90deg,#315897 0 1.05rem,#dde0e6 1.05rem 1.18rem,#c24737 1.18rem 1.5rem,transparent 1.5rem);
+  --t2-canvas-base:#e7e9ed;--t2-home-canvas:#e9eaef;--t2-canvas-flat:#f4f4f6;--t2-canvas-glow-peach:#e0e4eb;--t2-canvas-glow-cream:#f4f2ef;
+  --t2-canvas-wash:linear-gradient(145deg,#e3e7ee,#f6f5f5 54%,#e4e6ed);--t2-canvas:var(--t2-canvas-wash);
+  --t2-coastal-canvas:var(--t2-canvas-wash);--t2-coastal-card:var(--wb-metal);--t2-coastal-stage:linear-gradient(145deg,#d5dce7,#eef0f2);
+  --t2-coastal-pill-bg:#e1e9f3;--t2-coastal-pill-ink:#2e507b;--t2-coastal-muted:#526273;
+  --t2-surface:#faf9fa;--t2-surface-soft:#f1f2f5;--t2-surface-peach:var(--wb-metal);
+  --t2-well:#e6e9ef;--t2-well-soft:#f0f1f4;--t2-well-hover:#e0e4eb;--t2-well-active:#d3dce9;--t2-track:#e0e3e9;
+  --t2-glass:#fbfbfcf5;--t2-glass-border:#c6cbd3;--t2-grabber:#9ca6b3;
+  --t2-ink:var(--wb-ink);--t2-ink-2:var(--wb-secondary);--t2-muted:#58616e;--t2-faint:#717b86;--t2-line:#d5d8df;--t2-line-strong:#acb4bf;
+  --t2-accent:#b73828;--t2-accent-strong:#a52d20;--t2-accent-deep:#8f271e;--t2-accent-soft:#f8e6e2;--t2-accent-soft-2:#f3d9d3;--t2-accent-border:#d9a69a;
+  --t2-cta:linear-gradient(155deg,#d64b34,#be3025 64%,#a12820);--t2-cta-press:linear-gradient(140deg,#ac2d21,#8f271e);
+  --t2-cta-shadow:inset 0 1px #ffafa1,inset 0 -.14rem #992b20,0 .16rem .28rem #323e4d38;--t2-cta-shadow-sm:inset 0 1px #ffa99a,0 .1rem #92251e;
+  --t2-peach-bg:#f7e2df;--t2-peach-tint:#fdf0ec;--t2-peach-ink:var(--wb-red);--t2-peach-edge:#dfb0a9;
+  --t2-mint-bg:#e1efe2;--t2-mint-soft:#edf5ec;--t2-mint-ink:var(--wb-green);--t2-mint-edge:#a9c6ac;--t2-mint-cta:linear-gradient(135deg,#42815a,#236445);
+  --t2-sky-bg:#e3ebf6;--t2-sky-soft:#eff4fa;--t2-sky-ink:var(--wb-blue);--t2-sky-edge:#aebed6;
+  --t2-butter-bg:#f8edc9;--t2-butter-soft:#faf4db;--t2-butter-ink:#71501a;--t2-butter-edge:#d4bd7d;
+  --t2-lavender-bg:#e9eaf3;--t2-lavender-ink:#4b4d72;--t2-lavender-edge:#bec0d1;
+  --t2-danger:#b73526;--t2-danger-ink:#9e3024;--t2-danger-soft:#fae6e2;
+  --t2-scrim:rgb(24 32 45 / .45);--t2-scrim-strong:rgb(23 32 45 / .55);
+  --t2-shadow-card:0 .14rem .38rem #373e5127;--t2-shadow-soft:0 .1rem .26rem #27374924;
+  --t2-focus-ring:0 0 0 3px #365e8957;--t2-r-sm:.35rem;--t2-r-md:.51rem;--t2-r-lg:.75rem;--t2-r-card:.85rem;
+  --t2-font-sans:system-ui,"Noto Sans SC","Microsoft Yahei",sans-serif;
+}
+.wb-posted {width:1.55em;height:1.55em;object-fit:contain;vertical-align:-.38em;margin-inline-end:.28em;pointer-events:none}
+#settings .wb-instrument {background:none;box-shadow:none;border:none}
+#settings .wb-instrument img {width:100%;height:100%;object-fit:contain}
+.toast {background:#23364b;color:#fff;border:1px solid #98a7ba;box-shadow:0 2px 5px #161c2c46}

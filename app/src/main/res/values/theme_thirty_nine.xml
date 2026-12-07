@@ -1,0 +1,17 @@
+<resources>
+    <style name="MoominHandbagTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#45644B</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#EEF2EB</item>
+        <item name="android:navigationBarColor">#FBFAF6</item>
+        <item name="android:windowBackground">#FBFAF6</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="MoominHandbagAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#45644B</item>
+        <item name="android:colorBackground">#FBFAF6</item>
+        <item name="android:textColorPrimary">#292E28</item>
+    </style>
+</resources>

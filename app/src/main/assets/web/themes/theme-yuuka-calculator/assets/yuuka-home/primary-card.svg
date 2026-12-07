@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 148" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d2f3fc"/>
+      <stop offset="48%" stop-color="#ecfbff"/>
+      <stop offset="100%" stop-color="#d8f3fc"/>
+    </linearGradient>
+    <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06bdf2"/>
+      <stop offset="55%" stop-color="#1994f5"/>
+      <stop offset="100%" stop-color="#1e72f0"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <path d="M12 1.5 H148 A10.5 10.5 0 0 1 158.5 12 V124 L136 146.5 H12 A10.5 10.5 0 0 1 1.5 136 V12 A10.5 10.5 0 0 1 12 1.5 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect width="160" height="148" fill="url(#bg)"/>
+    <path d="M95 148 L160 83 L160 148 Z" fill="#c7eefb" opacity="0.45"/>
+    <rect x="0" y="0" width="160" height="7.5" fill="url(#topBar)"/>
+    <line x1="0" y1="8.2" x2="160" y2="8.2" stroke="#ffffff" stroke-width="1.2" opacity="0.85"/>
+  </g>
+  <path d="M12 1.5 H148 A10.5 10.5 0 0 1 158.5 12 V124 L136 146.5 H12 A10.5 10.5 0 0 1 1.5 136 V12 A10.5 10.5 0 0 1 12 1.5 Z"
+        fill="none" stroke="#9ad8f0" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+</svg>

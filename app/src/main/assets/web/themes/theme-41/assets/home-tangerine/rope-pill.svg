@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80" width="120" height="80" fill="none">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fdf6e6"/>
+      <stop offset="68%" stop-color="#f9ebd0"/>
+      <stop offset="100%" stop-color="#efdbb4"/>
+    </linearGradient>
+    <pattern id="ropeH" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#cb8f4d"/>
+      <path d="M-3 12 L7 -2 M5 14 L15 0" stroke="#fbe0ab" stroke-width="3.4" stroke-linecap="round"/>
+      <path d="M1 13 L11 -1 M9 13 L19 -1" stroke="#7c471b" stroke-width="2" stroke-linecap="round"/>
+    </pattern>
+  </defs>
+  <rect x="2" y="2" width="116" height="76" rx="38" fill="#46270f"/>
+  <rect x="4" y="4" width="112" height="72" rx="36" fill="url(#ropeH)"/>
+  <rect x="11.5" y="11.5" width="97" height="57" rx="28.5" fill="url(#paper)" stroke="#75451d" stroke-width="1.8"/>
+  <rect x="13.2" y="13.2" width="93.6" height="53.6" rx="26.8" stroke="#fffaf0" stroke-width="1.2"/>
+</svg>

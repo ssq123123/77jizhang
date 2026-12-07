@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 732 214" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="mahogOuter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c462b"/>
+      <stop offset="18%" stop-color="#63341f"/>
+      <stop offset="82%" stop-color="#522917"/>
+      <stop offset="100%" stop-color="#3c1b0d"/>
+    </linearGradient>
+    <linearGradient id="parchBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbf7ed"/>
+      <stop offset="72%" stop-color="#faf5e8"/>
+      <stop offset="73%" stop-color="#f2ecdc"/>
+      <stop offset="100%" stop-color="#efe7d5"/>
+    </linearGradient>
+  </defs>
+  <!-- Carved Mahogany Outer Frame -->
+  <rect x="2" y="2" width="728" height="210" rx="14" fill="url(#mahogOuter)" stroke="#1e0a03" stroke-width="3"/>
+  <!-- Inner Wood Bevel Highlight -->
+  <rect x="6" y="6" width="720" height="202" rx="11" fill="none" stroke="#965c3e" stroke-opacity="0.55" stroke-width="1.5"/>
+  <!-- Cream Courtroom Parchment Interior -->
+  <rect x="12" y="12" width="708" height="190" rx="7" fill="url(#parchBody)" stroke="#381b0e" stroke-width="2"/>
+  <!-- Eyebrow Divider & Footer Strip Divider -->
+  <line x1="24" y1="58" x2="708" y2="58" stroke="#e4dccb" stroke-width="1.4"/>
+  <line x1="14" y1="156" x2="718" y2="156" stroke="#ded4c0" stroke-width="1.4"/>
+  <!-- 4 Brass Corner Pins -->
+  <circle cx="7.5" cy="14" r="2.3" fill="#e8c872" stroke="#241005" stroke-width="1"/>
+  <circle cx="724.5" cy="14" r="2.3" fill="#e8c872" stroke="#241005" stroke-width="1"/>
+  <circle cx="7.5" cy="200" r="2.3" fill="#e8c872" stroke="#241005" stroke-width="1"/>
+  <circle cx="724.5" cy="200" r="2.3" fill="#e8c872" stroke="#241005" stroke-width="1"/>
+</svg>

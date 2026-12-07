@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 144" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="lawnGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d3e4a4"/>
+      <stop offset="42%" stop-color="#bed689"/>
+      <stop offset="100%" stop-color="#a7c470"/>
+    </linearGradient>
+    <linearGradient id="bambooH" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c3d48d"/>
+      <stop offset="55%" stop-color="#a1b869"/>
+      <stop offset="100%" stop-color="#7f964c"/>
+    </linearGradient>
+    <linearGradient id="bambooV" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#bfd189"/>
+      <stop offset="55%" stop-color="#9db566"/>
+      <stop offset="100%" stop-color="#7d944b"/>
+    </linearGradient>
+    <linearGradient id="plinthStoneUpper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d6d9cc"/>
+      <stop offset="65%" stop-color="#b9beb0"/>
+      <stop offset="100%" stop-color="#9ea494"/>
+    </linearGradient>
+    <linearGradient id="plinthStoneLower" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dce0d3"/>
+      <stop offset="55%" stop-color="#ccd1c2"/>
+      <stop offset="100%" stop-color="#b8beb0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Lush Clover Lawn Backdrop -->
+  <path d="M0 24 Q192 18 384 22 Q576 26 768 20 L768 144 L0 144 Z" fill="url(#lawnGrad)"/>
+
+  <!-- Vertical Bamboo Fence Stakes -->
+  <g fill="url(#bambooV)" stroke="#443822" stroke-width="1.8" stroke-linejoin="round">
+    <rect x="24" y="4" width="14" height="40" rx="3"/>
+    <rect x="156" y="5" width="14" height="39" rx="3"/>
+    <rect x="286" y="4" width="14" height="40" rx="3"/>
+    <rect x="468" y="4" width="14" height="40" rx="3"/>
+    <rect x="598" y="5" width="14" height="39" rx="3"/>
+    <rect x="730" y="4" width="14" height="40" rx="3"/>
+  </g>
+
+  <!-- Horizontal Woven Bamboo Rails (Upper & Lower) -->
+  <g stroke="#443822" stroke-width="1.8" stroke-linejoin="round">
+    <rect x="-6" y="11" width="780" height="10" rx="3" fill="url(#bambooH)"/>
+    <rect x="-6" y="26" width="780" height="9" rx="2.8" fill="url(#bambooH)"/>
+    <!-- Bamboo node rings -->
+    <path d="M96 11 v10 M226 11 v10 M358 11 v10 M536 11 v10 M668 11 v10 M112 26 v9 M248 26 v9 M518 26 v9 M652 26 v9"
+          fill="none" stroke="#5b6e34" stroke-width="1.5"/>
+  </g>
+
+  <!-- Dark Twine Cross Lashings on Fence Posts -->
+  <g stroke="#3d2919" stroke-width="2.1" stroke-linecap="round">
+    <path d="M23 11 L39 21 M39 11 L23 21 M23 26 L39 35 M39 26 L23 35"/>
+    <path d="M155 11 L171 21 M171 11 L155 21 M155 26 L171 35 M171 26 L155 35"/>
+    <path d="M285 11 L301 21 M301 11 L285 21 M285 26 L301 35 M301 26 L285 35"/>
+    <path d="M467 11 L483 21 M483 11 L467 21 M467 26 L483 35 M483 26 L467 35"/>
+    <path d="M597 11 L613 21 M613 11 L597 21 M597 26 L613 35 M613 26 L597 35"/>
+    <path d="M729 11 L745 21 M745 11 L729 21 M729 26 L745 35 M745 26 L729 35"/>
+  </g>
+
+  <!-- Soft grass tufts & lawn clovers positioned strictly in inter-tab gaps (never behind text labels!) -->
+  <g stroke="#3f5929" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 44 l-4 -7 m4 7 l1 -8 m3 8 l4 -6" fill="none"/>
+    <path d="M184 43 l-3 -6 m3 6 l2 -7 m3 7 l4 -5" fill="none"/>
+    <path d="M578 43 l-3 -6 m3 6 l2 -7 m3 7 l4 -5" fill="none"/>
+    <path d="M748 44 l-4 -7 m4 7 l1 -8 m3 8 l4 -6" fill="none"/>
+    <!-- Clovers placed cleanly between tabs: ~158 (between 1 & 2), ~284 (between 2 & 3), ~484 (between 3 & 4), ~612 (between 4 & 5) -->
+    <g fill="#79ae52" stroke="#3f5929" stroke-width="1.2">
+      <circle cx="154" cy="106" r="4.4"/><circle cx="162" cy="106" r="4.4"/><circle cx="158" cy="112" r="4.4"/>
+      <circle cx="280" cy="92" r="4.1"/><circle cx="287" cy="92" r="4.1"/><circle cx="283.5" cy="98" r="4.1"/>
+      <circle cx="482" cy="96" r="4.3"/><circle cx="490" cy="96" r="4.3"/><circle cx="486" cy="102" r="4.3"/>
+      <circle cx="608" cy="108" r="4.4"/><circle cx="616" cy="108" r="4.4"/><circle cx="612" cy="114" r="4.4"/>
+    </g>
+  </g>
+
+  <!-- Central Flat Garden Stepping-Stone Plinth:
+       Lower slab extends cleanly past y=144 so '记一笔' (y≈114..138) sits fully on smooth pale stone
+       with ZERO horizontal stroke behind the label, while upper step finishes cleanly at y=98 above the label! -->
+  <g stroke="#4a4031" stroke-width="1.9" stroke-linejoin="round">
+    <path d="M266 146 C264 114, 306 96, 384 96 C462 96, 504 114, 502 146 Z"
+          fill="url(#plinthStoneLower)"/>
+    <path d="M292 108 Q384 99 476 108" fill="none" stroke="#eef1e6" stroke-width="1.5" opacity=".82"/>
+    <!-- Upper stone step right under the woven bamboo clover tray (finishes at y=96, well above '记一笔') -->
+    <path d="M306 79 C306 67, 341 61, 384 61 C427 61, 462 67, 462 79 C462 90, 427 96, 384 96 C341 96, 306 90, 306 79 Z"
+          fill="url(#plinthStoneUpper)"/>
+  </g>
+</svg>

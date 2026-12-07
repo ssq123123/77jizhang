@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 276" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="imperialGold" x1="0" y1="0" x2="704" y2="276" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f3d683"/>
+      <stop offset="30%" stop-color="#cfa144"/>
+      <stop offset="70%" stop-color="#e5be62"/>
+      <stop offset="100%" stop-color="#b4852b"/>
+    </linearGradient>
+    <linearGradient id="ebonyBar" x1="0" y1="0" x2="0" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#252a32"/>
+      <stop offset="100%" stop-color="#171b20"/>
+    </linearGradient>
+    <linearGradient id="creamVault" x1="0" y1="60" x2="0" y2="266" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fcf8ee"/>
+      <stop offset="65%" stop-color="#f9f3e3"/>
+      <stop offset="100%" stop-color="#f3ead5"/>
+    </linearGradient>
+    <g id="cornerRosette">
+      <circle cx="0" cy="0" r="6.8" fill="#181c21" stroke="#dfb557" stroke-width="1.5"/>
+      <path d="M0 -5.2 L1.4 -1.6 L4.9 -2.7 L2.3 0 L4.9 2.7 L1.4 1.6 L0 5.2 L-1.4 1.6 L-4.9 2.7 L-2.3 0 L-4.9 -2.7 L-1.4 -1.6 Z" fill="#efd07a"/>
+      <circle cx="0" cy="0" r="1.6" fill="#9e711f"/>
+    </g>
+  </defs>
+
+  <!-- Outer charcoal-black Imperial Scholar frame -->
+  <rect x="2" y="2" width="700" height="272" rx="22" fill="#181c21" stroke="#111317" stroke-width="3"/>
+  <rect x="6.5" y="6.5" width="691" height="263" rx="18" fill="none" stroke="url(#imperialGold)" stroke-width="2.4"/>
+
+  <!-- Top dark ebony header band -->
+  <path d="M13 23 C13 17.5 17.5 13 23 13 H681 C686.5 13 691 17.5 691 23 V60 H13 V23 Z" fill="url(#ebonyBar)"/>
+
+  <!-- Cream parchment body interior -->
+  <path d="M13 60 H691 V253 C691 258.5 686.5 263 681 263 H23 C17.5 263 13 258.5 13 253 V60 Z" fill="url(#creamVault)"/>
+
+  <!-- Horizontal gold Imperial divider under header -->
+  <line x1="11" y1="60" x2="693" y2="60" stroke="url(#imperialGold)" stroke-width="3"/>
+  <line x1="13" y1="63" x2="691" y2="63" stroke="#cbb584" stroke-width="1"/>
+
+  <!-- Inner parchment double rule border -->
+  <rect x="13" y="13" width="678" height="250" rx="11" fill="none" stroke="#c89e46" stroke-width="1.4"/>
+  <rect x="18" y="66" width="668" height="191" rx="7" fill="none" stroke="#dfd0ae" stroke-width="1"/>
+
+  <!-- Four dainty corner Imperial Scholar gold rosettes tucked into the outer corner frame -->
+  <use href="#cornerRosette" x="15" y="15"/>
+  <use href="#cornerRosette" x="689" y="15"/>
+  <use href="#cornerRosette" x="15" y="261"/>
+  <use href="#cornerRosette" x="689" y="261"/>
+</svg>

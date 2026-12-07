@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 216" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="shieldBrass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6de9c"/>
+      <stop offset="35%" stop-color="#cfa252"/>
+      <stop offset="72%" stop-color="#9b6e29"/>
+      <stop offset="100%" stop-color="#704c18"/>
+    </linearGradient>
+    <linearGradient id="shieldVellum" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fcf5e3"/>
+      <stop offset="58%" stop-color="#f3e4c4"/>
+      <stop offset="100%" stop-color="#e3cba0"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Ornate Brass Heraldic Shield -->
+  <path d="M24,10 C46,15 66,6 86,6 C106,6 126,15 148,10 L165,24 C161,40 163,68 161,98 C159,138 136,176 86,208 C36,176 13,138 11,98 C9,68 11,40 7,24 Z"
+        fill="url(#shieldBrass)" stroke="#190e08" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Inner Aged Vellum Parchment Face -->
+  <path d="M28,18 C48,22 67,14 86,14 C105,14 124,22 144,18 L156,29 C153,44 155,70 153,98 C151,134 130,168 86,198 C42,168 21,134 19,98 C17,70 19,44 16,29 Z"
+        fill="url(#shieldVellum)" stroke="#2c190e" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Delicate Inner Heraldic Hairline -->
+  <path d="M33,24 C51,27 68,20 86,20 C104,20 121,27 139,24 L149,33 C147,47 148,71 147,97 C145,130 126,161 86,189 C46,161 27,130 25,97 C24,71 25,47 23,33 Z"
+        fill="none" stroke="#bfa171" stroke-width="1.2" stroke-linejoin="round"/>
+  <!-- Corner Brass Rivets -->
+  <g fill="#f9e4a8" stroke="#3b2310" stroke-width="1.2">
+    <circle cx="23" cy="20" r="2.6"/>
+    <circle cx="149" cy="20" r="2.6"/>
+    <circle cx="16" cy="96" r="2.3"/>
+    <circle cx="156" cy="96" r="2.3"/>
+  </g>
+</svg>

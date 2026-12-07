@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 264" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="pp-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbfdff"/>
+      <stop offset="55%" stop-color="#f4f8fe"/>
+      <stop offset="100%" stop-color="#eaf1fb"/>
+    </linearGradient>
+    <linearGradient id="pp-band" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e3eefb"/>
+      <stop offset="50%" stop-color="#f3f8fe"/>
+      <stop offset="100%" stop-color="#ddeaf9"/>
+    </linearGradient>
+    <clipPath id="pp-clip">
+      <rect x="5" y="5" width="694" height="254" rx="17"/>
+    </clipPath>
+    <!-- Vertical Jingdezhen cobalt floral vine strip (width 24, height 264) -->
+    <g id="pp-vine">
+      <rect x="5" y="5" width="23" height="254" fill="url(#pp-band)"/>
+      <line x1="28" y1="6" x2="28" y2="258" stroke="#285699" stroke-width="1.3"/>
+      <line x1="25" y1="10" x2="25" y2="254" stroke="#8ab0e0" stroke-width="0.8"/>
+      <!-- Continuous sinusoidal cobalt stem -->
+      <path d="M16 14 C9 34, 23 54, 16 74 C9 94, 23 114, 16 134 C9 154, 23 174, 16 194 C9 214, 23 234, 16 250"
+            fill="none" stroke="#1f4d8f" stroke-width="1.6" stroke-linecap="round"/>
+      <!-- Blossoms along the vertical vine -->
+      <g fill="#235399">
+        <circle cx="16" cy="44" r="5.2"/><circle cx="16" cy="44" r="2.3" fill="#eef5fe"/>
+        <path d="M16 35 C19 38,19 41,16 42 C13 41,13 38,16 35 Z"/>
+        <path d="M16 53 C19 50,19 47,16 46 C13 47,13 50,16 53 Z"/>
+        <path d="M8 44 C11 41,13 41,14 44 C13 47,11 47,8 44 Z"/>
+        <path d="M24 44 C21 41,19 41,18 44 C19 47,21 47,24 44 Z"/>
+
+        <circle cx="16" cy="104" r="5.2"/><circle cx="16" cy="104" r="2.3" fill="#eef5fe"/>
+        <path d="M16 95 C19 98,19 101,16 102 C13 101,13 98,16 95 Z"/>
+        <path d="M16 113 C19 110,19 107,16 106 C13 107,13 110,16 113 Z"/>
+
+        <circle cx="16" cy="160" r="5.5"/><circle cx="16" cy="160" r="2.4" fill="#eef5fe"/>
+        <path d="M8 160 C11 157,13 157,14 160 C13 163,11 163,8 160 Z"/>
+        <path d="M24 160 C21 157,19 157,18 160 C19 163,21 163,24 160 Z"/>
+
+        <circle cx="16" cy="220" r="5.2"/><circle cx="16" cy="220" r="2.3" fill="#eef5fe"/>
+        <path d="M16 211 C19 214,19 217,16 218 C13 217,13 214,16 211 Z"/>
+        <path d="M16 229 C19 226,19 223,16 222 C13 223,13 226,16 229 Z"/>
+      </g>
+      <!-- Cobalt leaves -->
+      <g fill="#4c7ec4">
+        <path d="M16 24 C22 22, 24 27, 18 30 Z"/>
+        <path d="M16 74 C9 72, 8 78, 14 80 Z"/>
+        <path d="M16 132 C22 130, 24 136, 18 138 Z"/>
+        <path d="M16 190 C9 188, 8 194, 14 196 Z"/>
+        <path d="M16 242 C22 240, 24 245, 18 248 Z"/>
+      </g>
+    </g>
+  </defs>
+
+  <!-- Outer & inner porcelain borders -->
+  <rect x="1.5" y="1.5" width="701" height="261" rx="20.5" fill="#ffffff" stroke="#183d75" stroke-width="2.6"/>
+  <rect x="5" y="5" width="694" height="254" rx="17" fill="url(#pp-bg)"/>
+
+  <g clip-path="url(#pp-clip)">
+    <use href="#pp-vine"/>
+    <use href="#pp-vine" transform="translate(704,0) scale(-1,1)"/>
+  </g>
+
+  <rect x="5" y="5" width="694" height="254" rx="17" fill="none" stroke="#2a589c" stroke-width="1.5"/>
+  <!-- Corner cobalt ruyi brackets -->
+  <path d="M33 10 H48 M33 10 V22" stroke="#5b89c9" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  <path d="M671 10 H656 M671 10 V22" stroke="#5b89c9" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  <path d="M33 254 H48 M33 254 V242" stroke="#5b89c9" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  <path d="M671 254 H656 M671 254 V242" stroke="#5b89c9" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+</svg>

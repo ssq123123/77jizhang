@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 724 72" width="724" height="72" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="bsBark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDFBF7"/>
+      <stop offset="52%" stop-color="#EFE6D8"/>
+      <stop offset="100%" stop-color="#D7C8B2"/>
+    </linearGradient>
+    <linearGradient id="bsSlot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6EFE2"/>
+      <stop offset="35%" stop-color="#FCF8F0"/>
+      <stop offset="100%" stop-color="#EFE4D0"/>
+    </linearGradient>
+  </defs>
+  <!-- Carved White Birch-Bark Plank Base -->
+  <path d="M18 3 L196 2 L204 5 L214 2 L512 2 L520 5 L528 2 L706 3 C716 3, 722 14, 722 36 C722 58, 716 69, 706 69 L442 70 L434 67 L426 70 L18 69 C7 69, 2 58, 2 36 C2 14, 7 3, 18 3 Z"
+        fill="url(#bsBark)" stroke="#8B765B" stroke-width="2"/>
+  <path d="M18 5.5 H706" stroke="#FFFFFF" stroke-width="1.5" opacity="0.85"/>
+  <!-- Birch Lenticel Marks Along Bark Rim -->
+  <g stroke="#4D3E30" stroke-linecap="round" opacity="0.58">
+    <line x1="12" y1="16" x2="26" y2="16" stroke-width="2.2"/>
+    <line x1="8" y1="52" x2="22" y2="52" stroke-width="2"/>
+    <line x1="310" y1="6" x2="338" y2="6" stroke-width="2"/>
+    <line x1="556" y1="66" x2="584" y2="66" stroke-width="2.2"/>
+    <line x1="700" y1="18" x2="715" y2="18" stroke-width="2"/>
+  </g>
+  <!-- Recessed Warm Parchment Search Well (Left ~78%) -->
+  <rect x="14" y="9" width="546" height="54" rx="27" fill="url(#bsSlot)" stroke="#BFA889" stroke-width="1.8"/>
+  <rect x="16" y="11" width="542" height="50" rx="25" fill="none" stroke="#FFFFFF" stroke-width="1.2" opacity="0.75"/>
+</svg>

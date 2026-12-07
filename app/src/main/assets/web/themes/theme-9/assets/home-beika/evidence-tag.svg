@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 56" fill="none">
+  <defs>
+    <linearGradient id="kraftFill" x1="0" y1="0" x2="0" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#eedbb7"/>
+      <stop offset="55%" stop-color="#e5cb9f"/>
+      <stop offset="100%" stop-color="#dab987"/>
+    </linearGradient>
+    <linearGradient id="kraftRim" x1="0" y1="0" x2="0" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#cfb080"/>
+      <stop offset="100%" stop-color="#b48f5c"/>
+    </linearGradient>
+  </defs>
+  <path d="M19.5 2.5H216C221.247 2.5 225.5 6.753 225.5 12V44C225.5 49.247 221.247 53.5 216 53.5H19.5C17.2 53.5 15.02 52.48 13.55 50.71L3.38 38.48C1.24 35.91 1.24 20.09 3.38 17.52L13.55 5.29C15.02 3.52 17.2 2.5 19.5 2.5Z" fill="url(#kraftFill)" stroke="url(#kraftRim)" stroke-width="2"/>
+  <path d="M20 4.5H215.5C219.8 4.5 223.5 8 223.5 12.2V16" stroke="#fbf0dc" stroke-width="1.2" stroke-opacity="0.72" stroke-linecap="round"/>
+  <circle cx="15.5" cy="28" r="5.2" fill="#c39c67"/>
+  <circle cx="15.5" cy="28" r="3.2" fill="#f5f0e5" stroke="#9e7847" stroke-width="1"/>
+</svg>

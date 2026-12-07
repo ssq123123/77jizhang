@@ -1,0 +1,963 @@
+/* Theme 08 ("米花侦探事务所" / theme-9) — Home & Bottom Navigation Ultra-HD Rebuild.
+   All selectors are strictly scoped to html[data-ledger-theme="theme-9"]; foundation/beika.css remains untouched. */
+
+html[data-ledger-theme="theme-9"] {
+  --bu: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --beika-brick-dark: #27110a;
+  --beika-parchment: #f6f0e2;
+  --beika-parchment-2: #efe7d5;
+  --beika-dossier: #faf5ea;
+  --beika-ink: #1a1715;
+  --beika-ink-soft: #433a32;
+  --beika-crimson: #c92c2c;
+  --beika-emerald: #19a968;
+  --beika-navy-dock: #172331;
+  --beika-gold-trim: #cfa968;
+  --beika-header-art: url('../assets/home-beika/agency-keyhole.webp');
+  --beika-nav-h: max(56px, calc(108 * var(--bu)));
+  --budget-nav-clearance: calc(var(--beika-nav-h) + 1.8rem);
+}
+
+/* ---------- 1. Scenic Brick-Arch & Keyhole Venetian-Blind Window Header ---------- */
+html[data-ledger-theme="theme-9"] .tab-window.home-window {
+  --hub-wash: var(--beika-parchment);
+  --home-status-tint: rgba(24, 10, 6, 0.34);
+  background:
+    var(--home-status-scrim),
+    var(--beika-header-art) center top / min(100%, var(--native-page-max-width, 560px)) auto no-repeat,
+    var(--beika-brick-dark);
+}
+
+html[data-ledger-theme="theme-9"] #home.service-home {
+  --hub-edge: calc(26 * var(--bu));
+  --hub-gap: calc(14 * var(--bu));
+  background: var(--beika-parchment);
+  color: var(--beika-ink);
+}
+
+html[data-ledger-theme="theme-9"] #home .beika-keyhole-header {
+  display: block;
+  block-size: max(0px, calc(238 * var(--bu) - var(--home-status-inset, 0px)));
+  background: var(--beika-header-art) center calc(-10 * var(--bu) - var(--home-status-inset, 0px)) / 100% auto no-repeat;
+  pointer-events: none;
+}
+
+/* ---------- 2. Dark Slate-Charcoal Search Capsule & Kraft Evidence Tag Quick Rail ---------- */
+html[data-ledger-theme="theme-9"] #home .hub-search-zone {
+  padding: calc(2 * var(--bu)) var(--hub-edge) calc(6 * var(--bu));
+  gap: calc(11 * var(--bu));
+  background:
+    linear-gradient(
+      180deg,
+      #2a140c 0 calc(34 * var(--bu)),
+      #59371f calc(34 * var(--bu)) calc(38 * var(--bu)),
+      var(--beika-parchment) calc(38 * var(--bu)) 100%
+    );
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-search-capsule {
+  min-height: max(36px, calc(66 * var(--bu)));
+  padding: calc(6 * var(--bu)) calc(12 * var(--bu)) calc(6 * var(--bu)) calc(18 * var(--bu));
+  gap: calc(10 * var(--bu));
+  border: 2px solid #534338;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #282d35 0%, #23272e 52%, #1b1f25 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 4px 10px rgba(28, 18, 12, 0.28);
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-omni-icon {
+  inline-size: max(22px, calc(46 * var(--bu)));
+  block-size: max(22px, calc(46 * var(--bu)));
+  border-radius: 50%;
+  background: transparent url('../assets/home-beika/crosshair.svg') center / contain no-repeat;
+  filter: drop-shadow(0 0 4px rgba(59, 244, 137, 0.48));
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-omni-icon svg,
+html[data-ledger-theme="theme-9"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-9"] #home .hub-rail-face svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-9"] #home .hub-omni-copy b {
+  color: #c2c9d2;
+  font-size: max(10.5px, calc(21.5 * var(--bu)));
+  font-weight: 560;
+  letter-spacing: 0.01em;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-omni-cta {
+  height: max(25px, calc(48 * var(--bu)));
+  padding: 0 calc(24 * var(--bu));
+  border: 1px solid #ef6d68;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #de3b37 0%, #c92c2c 55%, #a81f1f 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 210, 206, 0.45), 0 2px 5px rgba(0, 0, 0, 0.38);
+  color: #ffffff;
+  font-size: max(11px, calc(22.5 * var(--bu)));
+  font-weight: 760;
+  letter-spacing: 0.02em;
+  text-shadow: 0 1px 2px rgba(72, 10, 10, 0.6);
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-quick-rail {
+  justify-content: space-between;
+  gap: calc(8 * var(--bu));
+  padding: 0 calc(4 * var(--bu));
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-rail-label {
+  margin: 0 calc(2 * var(--bu)) 0 calc(8 * var(--bu));
+  color: #1f1915;
+  font-size: max(11.5px, calc(23.5 * var(--bu)));
+  font-weight: 780;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-rail-chip {
+  min-height: max(23px, calc(42 * var(--bu)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-rail-face {
+  height: max(22px, calc(40 * var(--bu)));
+  padding: 0 calc(16 * var(--bu)) 0 calc(25 * var(--bu));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-beika/evidence-tag.svg') left center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 3px rgba(65, 42, 18, 0.14));
+  color: #201812;
+  font-size: max(10.5px, calc(20.5 * var(--bu)));
+  font-weight: 680;
+}
+
+/* ---------- 3. Four Primary Services: Tilted Polaroid Instant Photos + Red Pushpins ---------- */
+html[data-ledger-theme="theme-9"] #home .hub-primary {
+  padding: calc(11 * var(--bu)) var(--hub-edge) calc(11 * var(--bu));
+  gap: calc(16 * var(--bu));
+  background: var(--beika-parchment);
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-service {
+  min-height: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-primary .hub-service {
+  position: relative;
+  gap: calc(7 * var(--bu));
+  padding: calc(9 * var(--bu)) calc(9 * var(--bu)) calc(9 * var(--bu));
+  border: 1px solid #dfd9cd;
+  border-radius: calc(4 * var(--bu));
+  background: linear-gradient(180deg, #ffffff 0%, #faf8f4 100%);
+  box-shadow:
+    0 6px 13px rgba(45, 30, 16, 0.17),
+    0 1px 3px rgba(45, 30, 16, 0.1);
+  color: #1c1815;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-primary .hub-service:nth-child(1) { transform: rotate(-2deg); }
+html[data-ledger-theme="theme-9"] #home .hub-primary .hub-service:nth-child(2) { transform: rotate(1.5deg); }
+html[data-ledger-theme="theme-9"] #home .hub-primary .hub-service:nth-child(3) { transform: rotate(-1.6deg); }
+html[data-ledger-theme="theme-9"] #home .hub-primary .hub-service:nth-child(4) { transform: rotate(1.5deg); }
+
+html[data-ledger-theme="theme-9"] #home .hub-primary .hub-service::before {
+  content: "";
+  position: absolute;
+  z-index: 3;
+  top: calc(-14 * var(--bu));
+  left: 50%;
+  transform: translateX(-42%);
+  inline-size: max(16px, calc(31 * var(--bu)));
+  block-size: max(16px, calc(31 * var(--bu)));
+  background: url('../assets/home-beika/pushpin.svg') center / contain no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-primary .hub-icon {
+  position: relative;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 0.81;
+  border: 1px solid #2e1f15;
+  border-radius: calc(2 * var(--bu));
+  background: radial-gradient(circle at 50% 42%, #6e503a 0%, #4e3829 62%, #362519 100%);
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.45);
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-primary .hub-icon img {
+  width: 88%;
+  height: 88%;
+  object-fit: contain;
+  transform: none;
+  filter: drop-shadow(0 3px 5px rgba(18, 10, 5, 0.52));
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-primary .hub-label {
+  color: #1c1815;
+  font-size: max(12px, calc(23.5 * var(--bu)));
+  font-weight: 760;
+  line-height: 1.15;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-badge:not([hidden]) {
+  z-index: 4;
+  top: calc(-6 * var(--bu));
+  left: auto;
+  right: calc(-6 * var(--bu));
+  min-width: max(16px, calc(28 * var(--bu)));
+  height: max(16px, calc(28 * var(--bu)));
+  padding: 0 calc(6 * var(--bu));
+  border: 1.5px solid #ffffff;
+  background: linear-gradient(180deg, #df3631, #ab1d1a);
+  color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.35);
+}
+
+/* ---------- 4. Ten Secondary Services: Wooden Corkboard + Pinned Clue Cards + Red Yarn ---------- */
+html[data-ledger-theme="theme-9"] #home .hub-body {
+  min-height: 0;
+  padding: calc(2 * var(--bu)) var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: var(--beika-parchment);
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-services {
+  position: relative;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: stretch;
+  column-gap: calc(14 * var(--bu));
+  row-gap: calc(18 * var(--bu));
+  margin: 0 0 calc(12 * var(--bu));
+  padding: calc(24 * var(--bu)) calc(24 * var(--bu)) calc(20 * var(--bu));
+  border: 0;
+  border-radius: calc(20 * var(--bu));
+  background: transparent url('../assets/home-beika/corkboard-frame.svg') center / 100% 100% no-repeat;
+  box-shadow: 0 5px 14px rgba(52, 32, 15, 0.22);
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-services::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  background: url('../assets/home-beika/corkboard-threads.svg') center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-services .hub-service {
+  position: relative;
+  z-index: 1;
+  justify-content: space-between;
+  gap: calc(3 * var(--bu));
+  height: calc(112 * var(--bu));
+  padding: calc(10 * var(--bu)) calc(4 * var(--bu)) calc(7 * var(--bu));
+  border: 1px solid #d9d0c1;
+  border-radius: calc(3.5 * var(--bu));
+  background: linear-gradient(180deg, #ffffff 0%, #f8f5ed 100%);
+  box-shadow: 0 3px 6px rgba(42, 24, 9, 0.28);
+  color: #1c1815;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-services .hub-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 calc(65 * var(--bu));
+  width: 100%;
+  height: calc(65 * var(--bu));
+  min-height: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-services .hub-icon img {
+  width: calc(64 * var(--bu));
+  height: calc(64 * var(--bu));
+  max-width: 90%;
+  max-height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 1.5px 2px rgba(28, 18, 10, 0.2));
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-services .hub-label {
+  flex: none;
+  color: #1c1815;
+  font-size: clamp(9.5px, calc(18.5 * var(--bu)), 12.5px);
+  font-weight: 760;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  white-space: nowrap;
+}
+
+/* ---------- 5. Monthly Budget Cockpit: Cream Case Report + Conan Mascot + Radar Crosshair ---------- */
+html[data-ledger-theme="theme-9"] #home .hub-cockpit {
+  margin: 0 0 calc(12 * var(--bu));
+  border: 0;
+  border-radius: calc(20 * var(--bu));
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-9"] #home #hub-month-budget,
+html[data-ledger-theme="theme-9"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-9"] #home .hub-cockpit-stage.is-over {
+  overflow: visible;
+  border: 1.5px solid #d5c7ad;
+  border-radius: calc(20 * var(--bu));
+  background: var(--beika-dossier);
+  box-shadow:
+    inset 0 0 0 calc(5 * var(--bu)) var(--beika-dossier),
+    inset 0 0 0 calc(6.5 * var(--bu)) #dfd3bb,
+    0 5px 14px rgba(52, 36, 18, 0.12);
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-stage-btn {
+  position: relative;
+  padding: calc(14 * var(--bu)) calc(24 * var(--bu)) calc(14 * var(--bu));
+  outline: none;
+  border: 0;
+  background: transparent;
+  color: var(--beika-ink);
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-stage-eyebrow {
+  gap: calc(8 * var(--bu));
+  margin-bottom: calc(10 * var(--bu));
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-eyebrow-left {
+  gap: calc(10 * var(--bu));
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-stage-title {
+  color: #16181c;
+  font-size: max(14px, calc(28.5 * var(--bu)));
+  font-weight: 820;
+  letter-spacing: -0.015em;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-status-chip {
+  height: max(18px, calc(34 * var(--bu)));
+  padding: 0 calc(14 * var(--bu));
+  gap: calc(7 * var(--bu));
+  border-radius: 999px;
+  font-size: max(10px, calc(19.5 * var(--bu)));
+  font-weight: 720;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-status-chip.is-mint {
+  border: 1px solid #15945b;
+  background: linear-gradient(180deg, #22bc79 0%, #15995f 100%);
+  color: #ffffff;
+  box-shadow: 0 2px 5px rgba(21, 153, 95, 0.25);
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-status-chip.is-mint i {
+  inline-size: max(6px, calc(10 * var(--bu)));
+  block-size: max(6px, calc(10 * var(--bu)));
+  background: #ffffff;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-status-chip.is-butter {
+  border: 1px solid #c99738;
+  background: #fdf0cf;
+  color: #7d5310;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-status-chip.is-danger {
+  border: 1px solid #cf423c;
+  background: #ffe8e6;
+  color: #ab221e;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-stage-total {
+  gap: calc(3 * var(--bu));
+  color: #2c2620;
+  font-size: max(11px, calc(22 * var(--bu)));
+  font-weight: 600;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-stage-total b {
+  color: #16181c;
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-stage-total svg {
+  width: calc(20 * var(--bu));
+  height: calc(20 * var(--bu));
+  color: #3a322a;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-cp-hero {
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: calc(6 * var(--bu));
+  margin-bottom: calc(10 * var(--bu));
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-hero-caption {
+  margin-bottom: calc(6 * var(--bu));
+  color: #2f2a24;
+  font-size: max(11px, calc(22.5 * var(--bu)));
+  font-weight: 600;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-hero-figure {
+  color: #14171c;
+  line-height: 1.02;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-9"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-9"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: #14171c;
+  font-size: max(22px, calc(53 * var(--bu)));
+  font-weight: 840;
+  letter-spacing: -0.03em;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-hero-figure.is-long .hub-fig-sym,
+html[data-ledger-theme="theme-9"] #home .hub-hero-figure.is-long .hub-fig-int,
+html[data-ledger-theme="theme-9"] #home .hub-hero-figure.is-long .hub-fig-dec {
+  font-size: max(18px, calc(40 * var(--bu)));
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-hero-figure.is-danger .hub-fig-sym,
+html[data-ledger-theme="theme-9"] #home .hub-hero-figure.is-danger .hub-fig-int,
+html[data-ledger-theme="theme-9"] #home .hub-hero-figure.is-danger .hub-fig-dec {
+  color: #b8231f;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-safe-cluster {
+  padding-top: 0;
+  gap: calc(4 * var(--bu));
+  align-items: flex-end;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-clay-art,
+html[data-ledger-theme="theme-9"] #home .hub-stage-btn.is-unconfigured .hub-unconf-art {
+  content: url('../assets/home-beika/conan-coins.webp');
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-clay-art {
+  width: calc(164 * var(--bu));
+  height: calc(128 * var(--bu));
+  margin: calc(-20 * var(--bu)) calc(2 * var(--bu)) calc(-10 * var(--bu)) 0;
+  transform: none;
+  object-fit: contain;
+  filter: drop-shadow(0 3px 6px rgba(32, 22, 12, 0.22));
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-safe-plinth {
+  min-width: calc(184 * var(--bu));
+  padding: calc(16 * var(--bu)) calc(16 * var(--bu)) calc(11 * var(--bu));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-beika/safe-folder.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 5px rgba(56, 38, 16, 0.14));
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-safe-top {
+  justify-content: center;
+  gap: 0;
+  margin-bottom: calc(3 * var(--bu));
+  color: #2f261c;
+  font-size: max(10px, calc(19 * var(--bu)));
+  font-weight: 660;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-9"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-9"] #home .hub-safe-top em.is-warn {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.08em;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-safe-val {
+  justify-content: center;
+  color: #161514;
+  line-height: 1.08;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-9"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-9"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #161514;
+  font-size: max(14px, calc(28.5 * var(--bu)));
+  font-weight: 820;
+  letter-spacing: -0.02em;
+}
+
+/* Dark Radar Progress Bar + Emerald Scan + Glowing Tracking Crosshair Pin */
+html[data-ledger-theme="theme-9"] #home .hub-ruler-ticks {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-ruler-block {
+  position: relative;
+  padding-top: calc(4 * var(--bu));
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-ruler-wrap {
+  container-type: inline-size;
+  position: relative;
+  height: max(18px, calc(34 * var(--bu)));
+  margin: 0 0 calc(11 * var(--bu));
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-ruler-track {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  border: 1.5px solid #48525e;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #1a2027 0%, #262f39 100%);
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.72), 0 1px 0 rgba(255, 255, 255, 0.65);
+}
+
+html[data-ledger-theme="theme-9"] #home .toy25-calendar-fill {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  display: block;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    rgba(18, 76, 46, 0.25) 0%,
+    rgba(28, 166, 94, 0.56) 72%,
+    rgba(64, 245, 142, 0.88) 100%
+  );
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-ruler-burn {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(24, 152, 86, 0.35), rgba(56, 236, 134, 0.65));
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-ruler-reserved {
+  background: repeating-linear-gradient(-45deg, rgba(44, 138, 198, 0.36) 0 3px, rgba(84, 184, 242, 0.36) 3px 6px);
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-ruler-pin {
+  position: absolute;
+  z-index: 3;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  display: block;
+  transform: none;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-pin-dot {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: max(25px, calc(48 * var(--bu)));
+  height: max(25px, calc(48 * var(--bu)));
+  border: 0;
+  border-radius: 50%;
+  background: transparent url('../assets/home-beika/crosshair.svg') center / contain no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 0 6px rgba(59, 244, 137, 0.72));
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-pin-tag {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 100cqw;
+  margin: 0;
+  padding: 0 0 0 calc(22 * var(--bu));
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  border-radius: 0;
+  background: transparent;
+  color: #7bf5b0;
+  font-size: max(10.5px, calc(21 * var(--bu)));
+  font-weight: 740;
+  letter-spacing: 0.01em;
+  text-shadow: 0 1px 2px rgba(8, 15, 22, 0.9);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-story-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: calc(6 * var(--bu));
+  color: #241f1a;
+  font-size: max(10.5px, calc(21 * var(--bu)));
+  font-weight: 600;
+  line-height: 1.28;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-story-row > span:first-child {
+  display: inline-flex;
+  align-items: baseline;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-story-row > span:first-child > b:first-child {
+  margin-left: auto;
+  margin-right: 0.22em;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-story-row b,
+html[data-ledger-theme="theme-9"] #home .hub-story-row .is-sky b,
+html[data-ledger-theme="theme-9"] #home .hub-story-row .is-coral b {
+  color: #161412;
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-story-row small,
+html[data-ledger-theme="theme-9"] #home .hub-story-sep {
+  color: #3f372e;
+  font-size: inherit;
+}
+
+/* ---------- 6. Ongoing Accounts: Manilla Case Dossier Tabs & Pinned Clue Card ---------- */
+html[data-ledger-theme="theme-9"] #home .hub-cockpit-dock {
+  margin-top: calc(10 * var(--bu));
+  border: 1.5px solid #d5c7ad;
+  border-radius: calc(16 * var(--bu));
+  background: var(--beika-dossier);
+}
+
+html[data-ledger-theme="theme-9"] #home.service-home .hub-channel {
+  margin: 0 calc(-6 * var(--bu)) calc(0px - var(--budget-nav-clearance));
+  padding: 0 0 calc(var(--budget-nav-clearance) + 1rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-9"] #home.service-home .hub-sticky-head {
+  position: relative;
+  top: auto;
+  z-index: 2;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: calc(8 * var(--bu));
+  margin: 0 calc(8 * var(--bu)) calc(-2 * var(--bu));
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-9"] #home.service-home .hub-crown {
+  flex: none;
+  margin: 0;
+  padding: 0 0 calc(6 * var(--bu)) calc(8 * var(--bu));
+}
+
+html[data-ledger-theme="theme-9"] #home.service-home .hub-crown-title {
+  color: #181512;
+  font-size: max(14px, calc(28.5 * var(--bu)));
+  font-weight: 840;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-9"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-9"] #home.service-home .hub-crown-actions {
+  display: none;
+}
+
+html[data-ledger-theme="theme-9"] #home.service-home .hub-seg-bar {
+  flex: 1 1 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1.48fr;
+  gap: calc(3 * var(--bu));
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-9"] #home.service-home .hub-seg-btn {
+  min-width: 0;
+  min-height: max(24px, calc(43 * var(--bu)));
+  height: max(24px, calc(43 * var(--bu)));
+  padding: calc(3 * var(--bu)) calc(6 * var(--bu)) 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-beika/dossier-tab.svg') center bottom / 100% 100% no-repeat;
+  color: #2b2218;
+  font-size: max(10px, calc(20.5 * var(--bu)));
+  font-weight: 720;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-9"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  z-index: 2;
+  background: transparent url('../assets/home-beika/dossier-tab-active.svg') center bottom / 100% 100% no-repeat;
+  box-shadow: none;
+  color: #15110d;
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-9"] #home.service-home .hub-seg-btn[aria-pressed="true"]::after,
+html[data-ledger-theme="theme-9"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+html[data-ledger-theme="theme-9"] #home.service-home .hub-feed {
+  position: relative;
+  z-index: 1;
+  padding: calc(16 * var(--bu)) calc(18 * var(--bu)) calc(22 * var(--bu));
+  gap: calc(14 * var(--bu));
+  border: 1.5px solid #b69460;
+  border-radius: calc(16 * var(--bu));
+  background: linear-gradient(180deg, #e7d4af 0%, #dec69a 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 249, 236, 0.72), 0 4px 12px rgba(52, 34, 14, 0.14);
+}
+
+html[data-ledger-theme="theme-9"] #home.service-home .hub-feed::before {
+  content: "伦敦旅行心愿委托案 · 持续追踪近期扣款线索";
+  position: relative;
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  min-height: max(34px, calc(62 * var(--bu)));
+  padding: calc(10 * var(--bu)) calc(22 * var(--bu)) calc(10 * var(--bu)) calc(74 * var(--bu));
+  border: 1px solid #d5ccb8;
+  border-radius: calc(10 * var(--bu));
+  background:
+    url('../assets/home-beika/feed-clue-pin.svg') calc(4 * var(--bu)) calc(-2 * var(--bu)) / calc(66 * var(--bu)) auto no-repeat,
+    linear-gradient(180deg, #fcfbf8 0%, #f5f1e7 100%);
+  box-shadow: 0 3px 8px rgba(45, 30, 14, 0.14);
+  color: #191614;
+  font-size: max(11.5px, calc(23.5 * var(--bu)));
+  font-weight: 780;
+  letter-spacing: 0.01em;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-9"] #home .hub-spotlight,
+html[data-ledger-theme="theme-9"] #home .hub-ed-sheet,
+html[data-ledger-theme="theme-9"] #home .hub-gauge-card,
+html[data-ledger-theme="theme-9"] #home .hub-card {
+  border: 1px solid #cdb892;
+  border-radius: calc(12 * var(--bu));
+  background: #fcfaf4;
+  box-shadow: 0 2px 6px rgba(48, 32, 14, 0.1);
+}
+
+/* ---------- 7. Midnight-Navy Gold-Trimmed Detective Bottom Navigation Dock ---------- */
+html[data-ledger-theme="theme-9"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.28fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--beika-nav-h);
+  bottom: 0;
+  padding: 0 calc(8 * var(--bu));
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-top: 2px solid var(--beika-gold-trim);
+  border-radius: calc(22 * var(--bu)) calc(22 * var(--bu)) 0 0;
+  background: linear-gradient(180deg, #1b2939 0%, #172331 52%, #111b26 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 236, 190, 0.34),
+    0 -5px 18px rgba(10, 16, 24, 0.45);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-9"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-9"] #primary-navigation .nav-item {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #dfd0b0;
+}
+
+html[data-ledger-theme="theme-9"] #primary-navigation .nav-item[aria-current="page"],
+html[data-ledger-theme="theme-9"] #primary-navigation .nav-item[aria-current] {
+  color: #faeac6;
+}
+
+html[data-ledger-theme="theme-9"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-9"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-9"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(3 * var(--bu));
+  width: 100%;
+  height: 100%;
+  padding: calc(5 * var(--bu)) 0 calc(8 * var(--bu));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-9"] #primary-navigation .nav-item .budget-icon {
+  display: block;
+  flex: none;
+  width: max(26px, calc(58 * var(--bu)));
+  height: max(25px, calc(55 * var(--bu)));
+  stroke: none;
+  fill: none;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.55));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-9"] #primary-navigation [data-tab="settings"] .budget-icon {
+  width: max(29px, calc(64 * var(--bu)));
+  height: max(25px, calc(56 * var(--bu)));
+}
+
+html[data-ledger-theme="theme-9"] #primary-navigation .nav-face > span {
+  position: static;
+  display: block;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: inherit;
+  font-size: max(11px, calc(22.5 * var(--bu)));
+  font-weight: 680;
+  line-height: 1.15;
+  text-shadow: 0 1px 2px rgba(4, 8, 14, 0.85);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-9"] #primary-navigation [aria-current] .nav-face > span,
+html[data-ledger-theme="theme-9"] #primary-navigation #manual-add .nav-face > span {
+  color: #fff0cd;
+  font-weight: 760;
+}
+
+html[data-ledger-theme="theme-9"] #primary-navigation #manual-add {
+  z-index: 2;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-9"] #primary-navigation #manual-add .nav-face {
+  justify-content: flex-end;
+  padding-bottom: calc(8 * var(--bu));
+  gap: calc(1 * var(--bu));
+}
+
+html[data-ledger-theme="theme-9"] #primary-navigation #manual-add .budget-icon {
+  width: max(62px, calc(140 * var(--bu)));
+  height: max(48px, calc(104 * var(--bu)));
+  margin-top: calc(-48 * var(--bu));
+  transform: none;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.6));
+}
+
+html[data-ledger-theme="theme-9"] #primary-navigation #manual-add:active .budget-icon {
+  transform: scale(0.95);
+}
+
+/* ---------- 8. Narrow 320px Viewport Adaptations ---------- */
+@media (max-width: 375px) {
+  html[data-ledger-theme="theme-9"] #home .hub-story-row .is-sky,
+  html[data-ledger-theme="theme-9"] #home .hub-story-row .is-sky + .hub-story-sep {
+    display: none;
+  }
+}
+
+@media (max-width: 365px) {
+  html[data-ledger-theme="theme-9"] #home .hub-search-zone {
+    padding-inline: calc(16 * var(--bu));
+  }
+  html[data-ledger-theme="theme-9"] #home .hub-rail-face {
+    padding-inline: calc(20 * var(--bu)) calc(10 * var(--bu));
+  }
+  html[data-ledger-theme="theme-9"] #home .hub-primary {
+    padding-inline: calc(16 * var(--bu));
+    gap: calc(10 * var(--bu));
+  }
+  html[data-ledger-theme="theme-9"] #home .hub-body {
+    padding-inline: calc(16 * var(--bu));
+  }
+  html[data-ledger-theme="theme-9"] #home .hub-services {
+    padding-inline: calc(16 * var(--bu));
+    column-gap: calc(8 * var(--bu));
+  }
+  html[data-ledger-theme="theme-9"] #home .hub-services .hub-label {
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-9"] #home .hub-stage-btn {
+    padding-inline: calc(18 * var(--bu));
+  }
+  html[data-ledger-theme="theme-9"] #home .hub-clay-art {
+    display: block;
+    width: calc(122 * var(--bu));
+    height: calc(96 * var(--bu));
+  }
+  html[data-ledger-theme="theme-9"] #home .hub-safe-plinth {
+    min-width: calc(152 * var(--bu));
+    padding-inline: calc(10 * var(--bu));
+  }
+  html[data-ledger-theme="theme-9"] #home.service-home .hub-sticky-head {
+    flex-direction: column;
+    align-items: stretch;
+    gap: calc(6 * var(--bu));
+  }
+  html[data-ledger-theme="theme-9"] #home.service-home .hub-crown {
+    padding-bottom: 0;
+  }
+  html[data-ledger-theme="theme-9"] #home.service-home .hub-seg-btn {
+    padding-inline: calc(3 * var(--bu));
+    font-size: 10px;
+  }
+}

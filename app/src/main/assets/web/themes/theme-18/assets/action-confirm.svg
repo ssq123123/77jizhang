@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <linearGradient id="sand" x2=".85" y2="1"><stop stop-color="#fffdf3"/><stop offset=".68" stop-color="#f2ddac"/><stop offset="1" stop-color="#d8bc80"/></linearGradient>
+    <linearGradient id="slate" x2=".85" y2="1"><stop stop-color="#75949b"/><stop offset=".5" stop-color="#49656a"/><stop offset="1" stop-color="#30454b"/></linearGradient>
+    <linearGradient id="gem" x2="1" y2=".3"><stop stop-color="#92c858"/><stop offset="1" stop-color="#318557"/></linearGradient>
+    <g id="paper"><path d="m22 18 52-2 4 4 1 58-53 5-4-4z" fill="#c49f65" stroke="#785b36" stroke-width="2.5"/><path d="m19 13 53-2 4 5 1 58-53 5-4-4z" fill="url(#sand)" stroke="#785b36" stroke-width="2.3"/><path d="m27 20 38-2m-37 46 20-1m-19-7 29-2" fill="none" stroke="#a48751" stroke-width="2"/><g fill="#bb934d"><path d="m47 23 7 11H40zm-8 12 7 11H32zm16 0 7 11H48z"/></g></g>
+    <g id="stone"><path d="m31 70 3-48 9-11 27 3 10 9-2 54-11 8-31-4z" fill="url(#slate)" stroke="#384f4f" stroke-width="2.5"/><path d="m38 68 2-43 6-5 18 1 7 6-2 42" fill="none" stroke="#e1b86d" stroke-width="2"/><path d="M42 43q12-14 24 0-12 13-24 0Z" fill="none" stroke="#84d8d3" stroke-width="2.4"/><circle cx="54" cy="42" r="3.7" fill="#9ae1dc"/><path d="m52 50 3 6 3-6" fill="#6dc8c7"/></g>
+  </defs>
+  <symbol id="delete" viewBox="0 0 112 112">
+    <path d="M7 73q-4-33 21-51 22-15 52-5 26 10 24 45-3 31-37 36-43 6-60-25Z" fill="#faeadd"/>
+    <g transform="rotate(-9 52 50)"><use href="#paper"/></g>
+    <path d="m61 62 28 1-3 28-7 5-13-4Z" fill="#bd5945" stroke="#7f4134" stroke-width="2.5"/><path d="m59 58 33 2m-24-3 1-6 12 1 1 6m-10 12 0 14m7-14-1 14" fill="none" stroke="#874833" stroke-width="3"/><path d="m62 61 24 2" stroke="#ffe5bd" stroke-width="2"/>
+  </symbol>
+  <symbol id="duplicate" viewBox="0 0 112 112">
+    <path d="M7 64Q7 20 52 16q38-3 49 31 12 41-31 51-51 9-63-34Z" fill="#f9efcf"/>
+    <g transform="translate(19 10) rotate(10 51 48) scale(.91)"><use href="#paper"/></g><g transform="translate(0 7) rotate(-12 46 44) scale(.87)"><use href="#paper"/></g>
+    <path d="m74 65 17 22-14 9-17-13Z" fill="#edc461" stroke="#926a2c" stroke-width="2"/><path d="m75 72 3 9m1 4 1 2" stroke="#654925" stroke-width="3"/>
+  </symbol>
+  <symbol id="refund" viewBox="0 0 112 112">
+    <path d="M7 67q-2-38 34-48 39-13 57 18 21 36-14 56-52 21-77-26Z" fill="#e0efd8"/>
+    <g stroke="#366b40" stroke-width="2.3"><path d="m57 13 17 14v31L57 76 39 60V27Z" fill="url(#gem)"/><path d="m57 16 9 14v26l-9 16-9-16V30Z" fill="#91d37a"/><path d="m40 27 8 3m18 0 8-3m-26 29-9 4m27-4 8 2" fill="none"/></g>
+    <path d="M86 63Q86 87 53 88l-9-1 1 8-22-15 21-15v9q28 6 42-11Z" fill="#d7af53" stroke="#89682b" stroke-width="2.7"/>
+  </symbol>
+  <symbol id="logout" viewBox="0 0 112 112">
+    <path d="M9 63q-4-36 28-46 44-12 63 22 17 33-14 52-52 24-77-28Z" fill="#dfedf0"/>
+    <g transform="translate(-12 2) rotate(-6 53 51)"><use href="#stone"/></g>
+    <path d="M61 64h15V53l21 17-21 18v-11H56Z" fill="#efbd5f" stroke="#89682b" stroke-width="2.7"/><path d="m63 68 14-1" fill="none" stroke="#ffe8a4" stroke-width="2"/>
+  </symbol>
+</svg>

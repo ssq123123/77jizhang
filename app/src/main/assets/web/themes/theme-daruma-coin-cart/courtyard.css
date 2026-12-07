@@ -1,0 +1,93 @@
+html[data-ledger-theme="theme-daruma-coin-cart"] .tab-window.home-window {
+  --hub-wash:#fff8ed;
+  --dcc-scene-box:clamp(10rem,49vw,18rem);
+  --dcc-scene-top:min(0px,calc(var(--home-status-inset,0px) - var(--dcc-scene-box) * .18));
+  --dcc-courtyard:url('/web/themes/theme-daruma-coin-cart/assets/courtyard.webp');
+  --home-status-scene-content:"";--home-status-scene-width:var(--native-page-max-width);
+  --home-status-scene-depth:calc(var(--dcc-scene-box) - var(--home-status-inset,0px));
+  --home-status-scene:var(--dcc-courtyard) center 48%/cover no-repeat;
+  --home-status-scrim:linear-gradient(rgb(247 243 253 / 42%) 0 72%,transparent)
+    center calc(0px - var(--dcc-scene-top))/100% var(--home-status-inset,0px) no-repeat;
+  background:#c2e0f1;
+}
+@supports (background-image:image-set(url('') 1x)) {
+  html[data-ledger-theme="theme-daruma-coin-cart"] .tab-window.home-window {
+    --dcc-courtyard:image-set(url('/web/themes/theme-daruma-coin-cart/assets/courtyard-small.webp') 1x,url('/web/themes/theme-daruma-coin-cart/assets/courtyard.webp') 2x);
+  }
+}
+html[data-ledger-theme="theme-daruma-coin-cart"] .tab-window.home-window::before {inset-block-start:var(--dcc-scene-top)}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home.service-home {--hub-edge:clamp(.48rem,2.4vw,.95rem);--budget-nav-clearance:calc(clamp(3.85rem,18vw,5.3rem) + .9rem);background:var(--dcc-paper);isolation:isolate}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .dcc-scenery {position:relative;height:clamp(1.6rem,7.6vw,2.6rem);z-index:-1;pointer-events:none}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .dcc-scenery img {
+  position:absolute;inset:0 0 auto;width:100%;height:var(--dcc-scene-box);object-fit:cover;object-position:center 48%;
+  transform:translateY(calc(var(--dcc-scene-top) + var(--home-status-offset)));mask-image:linear-gradient(#000 50%,#000c 74%,transparent);
+}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-search-zone {background:transparent;padding:.05rem var(--hub-edge) .1rem}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-search-capsule {background:#fffbf6f5;border:1px solid #fff5e7;box-shadow:inset 0 0 0 1px #fff,0 .14rem .4rem #723e342c}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-omni-copy {color:var(--dcc-ink);font-weight:640}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-omni-icon {background:#fae3dc;color:#b5362b}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-omni-cta {background:linear-gradient(125deg,#de5337,#bd3329);color:#fff;box-shadow:inset 0 1px #ffa882}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-rail-label {color:#9d2922;opacity:1;text-shadow:0 1px #fff8ee}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-rail-face {color:#422d24;background:#fffaf2f4;border-color:#efcabe;box-shadow:inset 0 1px #fff,0 1px 2px #934e3d24}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-primary {gap:.12rem;padding:.24rem var(--hub-edge) .3rem}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-primary .hub-service {min-height:clamp(4.3rem,21.3vw,6.15rem);gap:.08rem;justify-content:center}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-primary .hub-icon {position:relative;width:96%;height:clamp(2.9rem,15.4vw,4.6rem)}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-service .hub-icon {position:relative;display:block;flex:none}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-icon>img {position:absolute;inset:0;width:100%;height:100%;min-width:0;min-height:0;object-fit:contain;filter:drop-shadow(0 1px 1px #754b301c)}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-primary .hub-badge:not([hidden]) {top:-.02rem;right:0;left:auto;z-index:1;background:#c03628;color:white;border-color:#fff9ec}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-label {font-weight:690;line-height:1.22;color:#32231f;text-shadow:0 1px 2px #fffbf2,1px 0 2px #fffbf2}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-body {border:0;border-radius:0;padding-top:.1rem;background:transparent;box-shadow:none}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-services {gap:.24rem .08rem;margin:0 0 .56rem}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-services .hub-service {min-height:clamp(3.55rem,17.4vw,5.4rem);justify-content:center;gap:.18rem}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-services .hub-icon {position:relative;isolation:isolate;width:85%;height:clamp(2rem,11.9vw,3.6rem)}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-services .hub-icon::before {content:"";position:absolute;inset:0;margin:auto;z-index:-1;width:94%;height:99%;border-radius:50%;background:radial-gradient(ellipse,#f9ddc688,#fae8ce70 68%,transparent 71%);pointer-events:none}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-services .hub-service:nth-child(3n) .hub-icon::before {background:radial-gradient(ellipse,#edd1ce80,#f9e2dc77 68%,transparent 71%)}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-cockpit {background:transparent;border-radius:0;box-shadow:none}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home :is(.hub-cockpit-stage,.hub-cockpit-dock), html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage {
+  border:1px solid var(--dcc-edge);border-radius:1.24rem;background:var(--dcc-card);box-shadow:var(--dcc-rim)
+}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-cockpit-stage {background:url("assets/gold-clouds.svg") center bottom/100% 37% no-repeat,var(--dcc-card)}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-cockpit-stage.is-over {background:url("assets/gold-clouds.svg") center bottom/100% 37% no-repeat,linear-gradient(135deg,#fffbf1,#fff0e6)}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-stage-btn {padding:.82rem clamp(.78rem,4vw,1.32rem) .64rem}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home :is(.hub-stage-eyebrow,.hub-eyebrow-left) {flex-wrap:wrap;gap:.24rem .4rem}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-stage-total {margin-inline-start:auto}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-cp-hero {display:flex;align-items:center;flex-wrap:wrap;gap:.15rem .28rem;margin:.14rem 0 .56rem}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-hero-main {flex:0 1 auto;max-width:100%}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-safe-cluster {display:contents}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-clay-art {display:block;position:static;flex:1 1 14%;width:20%;min-width:0;max-width:31%;height:clamp(3.2rem,17vw,5.55rem);object-fit:contain;object-position:center bottom;filter:none;margin:0}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-safe-plinth {flex:0 1 auto;min-width:0;margin-inline-start:auto;padding:.33rem .48rem;background:#fffdf8e8;border:1px solid #eddcc5;border-radius:.9rem;box-shadow:0 .12rem .26rem #a8744a22}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home :is(.hub-hero-caption,.hub-safe-top) {color:#6c584a}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-safe-val {color:var(--dcc-ink)}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-unconf-art {width:clamp(3.8rem,18vw,5rem);height:3.8rem}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-ruler-track {background:#fffdf7;box-shadow:inset 0 1px 3px #a98d714a}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-ruler-burn {background:linear-gradient(90deg,#ec8050,#cf4433)}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-ruler-reserved {background:repeating-linear-gradient(126deg,#aacae8 0 3px,#e5f2ff 3px 6px);box-shadow:inset 0 0 0 1px #97b7d5}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home :is(.hub-pin-tag,.hub-pin-dot) {background:#30231e}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-pin-tag {color:white}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-story-row {position:relative;box-sizing:border-box;padding-inline-end:clamp(4.35rem,28%,8.1rem);min-height:clamp(3.4rem,15vw,5.3rem);align-content:center;color:#654e40}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-story-row::after {content:"";position:absolute;pointer-events:none;inset:auto -.5rem -.5rem auto;width:32%;height:110%;background:url("assets/objects/coin-cart.webp") right bottom/contain no-repeat}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-cockpit-seam {height:.32rem;background:transparent}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-cockpit-seam>* {visibility:hidden}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home :is(.hub-dock-head,.hub-dock-row) {border-color:#ebdecd}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-dock-enter {color:#a43026}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-sticky-head {background:var(--dcc-paper)}
+html[data-ledger-theme="theme-daruma-coin-cart"] #home :is(.hub-crown-chip-face,.hub-seg-btn[aria-pressed="true"]) {background:var(--t2-accent-soft);color:var(--t2-accent-strong);border-color:var(--t2-accent-border)}
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation.budget-nav {
+  --nav-icon-size:clamp(1.3rem,6.1vw,1.9rem);bottom:0;width:min(100%,40rem);max-width:100%;height:clamp(3.85rem,18vw,5.3rem);
+  padding:.35rem .35rem .18rem;border:0;border-radius:0;box-shadow:none;background:url("assets/folding-fans.svg") center bottom/100% 100% no-repeat,linear-gradient(180deg,#fff8ed00,#fff8ed .55rem,#fff6e7);
+  -webkit-backdrop-filter:none;backdrop-filter:none
+}
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation.budget-nav:not([hidden]) {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:stretch}
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation .nav-item {min-width:0;min-height:2.75rem;align-self:stretch;padding:0;background:transparent;border:0;box-shadow:none;border-radius:1rem;color:#442f27}
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation .nav-face {top:55%;left:50%;display:flex;flex-direction:column;justify-content:center;gap:.06rem;transform:translate(-50%,-50%)}
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation .nav-face>span {margin:0;line-height:1.1;font-size:.68rem;font-weight:690}
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation .nav-item:not([aria-current="page"]) .nav-face>span {height:0;overflow:hidden}
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation .nav-item[aria-current="page"] {color:#9d2b25}
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation .nav-item[aria-current="page"] .nav-face {padding:.3rem .58rem;border-radius:46%;background:#fffcf1dd;box-shadow:0 0 0 1px #eed6a983}
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation #manual-add .nav-face {inset:0;width:100%;height:100%;transform:none;display:grid;place-items:center}
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation #manual-add svg {width:125%;max-width:none;height:100%;pointer-events:none;overflow:visible}
+@media(max-width:360px) {
+  html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-safe-plinth {padding:.26rem .3rem}
+  html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-stage-btn {padding-inline:.7rem}
+  html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-services .hub-label {letter-spacing:-.02em}
+}

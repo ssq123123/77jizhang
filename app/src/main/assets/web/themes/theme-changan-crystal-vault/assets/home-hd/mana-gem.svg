@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 48" fill="none">
+  <defs>
+    <linearGradient id="mg-gold" x1="0" y1="0" x2="0" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF6C4"/>
+      <stop offset="0.4" stop-color="#E6B048"/>
+      <stop offset="0.8" stop-color="#9A6212"/>
+      <stop offset="1" stop-color="#FFE394"/>
+    </linearGradient>
+    <linearGradient id="mg-c1" x1="8" y1="4" x2="36" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#B8FFFF"/>
+      <stop offset="0.45" stop-color="#35DCFF"/>
+      <stop offset="1" stop-color="#6A5BFF"/>
+    </linearGradient>
+    <linearGradient id="mg-c2" x1="24" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F6BFFF"/>
+      <stop offset="0.5" stop-color="#9A6BFF"/>
+      <stop offset="1" stop-color="#2296FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M26 2L48 14L39 24L48 34L26 46L3 24L26 2Z" fill="url(#mg-gold)" stroke="#573307" stroke-width="1.3"/>
+  <path d="M25 5L41 24L25 43L9 24L25 5Z" fill="url(#mg-c1)"/>
+  <path d="M25 5L41 24H25V5Z" fill="#E0FFFF" fill-opacity="0.88"/>
+  <path d="M25 24H41L25 43V24Z" fill="url(#mg-c2)"/>
+  <path d="M25 11L34 24L25 37L16 24L25 11Z" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="1"/>
+</svg>

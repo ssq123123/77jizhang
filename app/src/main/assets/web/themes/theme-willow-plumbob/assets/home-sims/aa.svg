@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <filter id="aaSh" x="-18%" y="-15%" width="136%" height="140%">
+      <feDropShadow dx="0" dy="9" stdDeviation="7" flood-color="#1e5a7a" flood-opacity="0.22"/>
+    </filter>
+    <linearGradient id="gemCrown" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dcff94"/>
+      <stop offset="50%" stop-color="#5cf24a"/>
+      <stop offset="100%" stop-color="#1ec742"/>
+    </linearGradient>
+    <linearGradient id="gemPavL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#69f756"/>
+      <stop offset="100%" stop-color="#19b33c"/>
+    </linearGradient>
+    <linearGradient id="gemPavC" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#3fe349"/>
+      <stop offset="100%" stop-color="#0f8f2f"/>
+    </linearGradient>
+    <linearGradient id="gemPavR" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#21bd3d"/>
+      <stop offset="100%" stop-color="#0a6b24"/>
+    </linearGradient>
+    <linearGradient id="coinRim" x1="0.15" y1="0.1" x2="0.85" y2="0.9">
+      <stop offset="0%" stop-color="#fff394"/>
+      <stop offset="45%" stop-color="#ffca28"/>
+      <stop offset="100%" stop-color="#d98207"/>
+    </linearGradient>
+    <linearGradient id="coinFace" x1="0.2" y1="0.1" x2="0.8" y2="0.9">
+      <stop offset="0%" stop-color="#ffe769"/>
+      <stop offset="55%" stop-color="#f7b416"/>
+      <stop offset="100%" stop-color="#d48308"/>
+    </linearGradient>
+    <linearGradient id="coinEdge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e08d0b"/>
+      <stop offset="100%" stop-color="#9e5500"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#aaSh)">
+    <!-- Small top-right floating emerald gem -->
+    <g transform="translate(166 64) rotate(14)">
+      <polygon points="-22,-14 22,-14 34,2 -34,2" fill="url(#gemCrown)"/>
+      <polygon points="-34,2 -12,2 0,34" fill="url(#gemPavL)"/>
+      <polygon points="-12,2 12,2 0,34" fill="url(#gemPavC)"/>
+      <polygon points="12,2 34,2 0,34" fill="url(#gemPavR)"/>
+      <polygon points="-22,-14 -8,-14 -12,2 -34,2" fill="#eaffb3" opacity="0.8"/>
+      <line x1="-34" y1="2" x2="34" y2="2" stroke="#eeffc2" stroke-width="1.5"/>
+    </g>
+    <!-- Large left faceted emerald diamond -->
+    <g transform="translate(96 106) rotate(-14)">
+      <polygon points="-40,-26 40,-26 62,4 -62,4" fill="url(#gemCrown)"/>
+      <polygon points="-40,-26 -14,-26 -22,4 -62,4" fill="#e8ffad"/>
+      <polygon points="-14,-26 16,-26 22,4 -22,4" fill="#92fb64"/>
+      <polygon points="16,-26 40,-26 62,4 22,4" fill="#3ad944"/>
+      <polygon points="-62,4 -22,4 0,62" fill="url(#gemPavL)"/>
+      <polygon points="-22,4 22,4 0,62" fill="url(#gemPavC)"/>
+      <polygon points="22,4 62,4 0,62" fill="url(#gemPavR)"/>
+      <polyline points="-62,4 -22,4 22,4 62,4" fill="none" stroke="#f2ffd1" stroke-width="2"/>
+      <polygon points="-40,-26 40,-26 62,4 0,62 -62,4" fill="none" stroke="#baff82" stroke-width="1.8" stroke-linejoin="round"/>
+    </g>
+    <!-- Crisp 4-point sparkles -->
+    <path d="M52 54 L56 64 L66 68 L56 72 L52 82 L48 72 L38 68 L48 64 Z" fill="#ffffff"/>
+    <path d="M208 88 L211 95 L218 98 L211 101 L208 108 L205 101 L198 98 L205 95 Z" fill="#ffffff"/>
+    <!-- 3D Golden Simoleon Coin (§) -->
+    <g transform="translate(160 158) rotate(12)">
+      <!-- 3D gold thickness rim -->
+      <ellipse cx="5" cy="8" rx="54" ry="52" fill="url(#coinEdge)"/>
+      <!-- Front gold coin rim -->
+      <ellipse cx="0" cy="0" rx="54" ry="52" fill="url(#coinRim)" stroke="#fff7b8" stroke-width="2"/>
+      <!-- Recessed inner gold coin face -->
+      <ellipse cx="0" cy="0" rx="41" ry="39.5" fill="url(#coinFace)" stroke="#c77704" stroke-width="2.2"/>
+      <path d="M-32 -22 A40 38 0 0 1 28 -25" fill="none" stroke="#fff9c7" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+      <!-- Embossed Simoleon § symbol -->
+      <text x="1" y="19" text-anchor="middle" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-size="54" font-weight="900" fill="#a85c00" opacity="0.65">§</text>
+      <text x="-1" y="17" text-anchor="middle" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-size="54" font-weight="900" fill="#fff6b0" stroke="#d47f00" stroke-width="1.5">§</text>
+    </g>
+  </g>
+</svg>

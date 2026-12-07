@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 58">
+  <defs>
+    <linearGradient id="ebTrough" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e463e"/>
+      <stop offset="35%" stop-color="#695f55"/>
+      <stop offset="100%" stop-color="#7c7166"/>
+    </linearGradient>
+    <linearGradient id="ebRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8b7d6b"/>
+      <stop offset="100%" stop-color="#fff7e2"/>
+    </linearGradient>
+    <radialGradient id="ebDrop" cx="36%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffa6ff"/>
+      <stop offset="28%" stop-color="#f535f0"/>
+      <stop offset="68%" stop-color="#b00ec9"/>
+      <stop offset="94%" stop-color="#6b0587"/>
+      <stop offset="100%" stop-color="#47025c"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer Recessed Capsule Trough for 10 Elixir Pips (x=42..534, y=12..48) -->
+  <rect x="40" y="11" width="496" height="37" rx="18.5" fill="url(#ebRim)"/>
+  <rect x="42" y="13" width="492" height="33" rx="16.5" fill="url(#ebTrough)" stroke="#383029" stroke-width="2"/>
+  <!-- 9 Subtle Pip Slot Divider Grooves in the empty trough (every 48px from x=90) -->
+  <g stroke="#3d352e" stroke-width="2" opacity="0.65">
+    <line x1="92" y1="15" x2="92" y2="44"/>
+    <line x1="140" y1="15" x2="140" y2="44"/>
+    <line x1="188" y1="15" x2="188" y2="44"/>
+    <line x1="236" y1="15" x2="236" y2="44"/>
+    <line x1="284" y1="15" x2="284" y2="44"/>
+    <line x1="332" y1="15" x2="332" y2="44"/>
+    <line x1="380" y1="15" x2="380" y2="44"/>
+    <line x1="428" y1="15" x2="428" y2="44"/>
+    <line x1="476" y1="15" x2="476" y2="44"/>
+  </g>
+
+  <!-- Left Giant Glossy 3D Purple Elixir Drop Emblem -->
+  <path d="M28,3 C33.5,13.5 48,25.5 48,37.8 C48,48.5 39.2,55.2 28,55.2 C16.8,55.2 8,48.5 8,37.8 C8,25.5 22.5,13.5 28,3 Z"
+        fill="url(#ebDrop)" stroke="#320245" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M18,43.5 C21.5,49 34.5,49 38,43.5" fill="none" stroke="#ff7aff" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+  <path d="M23,17.5 C19,23.5 16,30 16.4,35.6" fill="none" stroke="#ffffff" stroke-width="4.2" stroke-linecap="round" opacity="0.92"/>
+  <circle cx="17.5" cy="41.2" r="2" fill="#ffffff" opacity="0.85"/>
+</svg>

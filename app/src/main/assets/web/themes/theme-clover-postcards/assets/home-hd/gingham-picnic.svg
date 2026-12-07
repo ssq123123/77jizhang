@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 728 348" preserveAspectRatio="none">
+  <defs>
+    <pattern id="gingham" width="44" height="44" patternUnits="userSpaceOnUse">
+      <rect width="44" height="44" fill="#fbf6e8"/>
+      <rect x="0" y="0" width="22" height="44" fill="#9fc089" fill-opacity=".32"/>
+      <rect x="0" y="0" width="44" height="22" fill="#9fc089" fill-opacity=".32"/>
+      <rect x="0" y="0" width="22" height="22" fill="#7ea668" fill-opacity=".26"/>
+    </pattern>
+    <linearGradient id="knotCloth" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e5eed9"/>
+      <stop offset="55%" stop-color="#c6dab3"/>
+      <stop offset="100%" stop-color="#a8c392"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft shadow beneath picnic blanket -->
+  <path d="M36 28 Q364 21 692 28 Q700 176 692 324 Q364 331 36 324 Q28 176 36 28 Z"
+        fill="#594730" opacity=".15" transform="translate(0, 5)"/>
+
+  <!-- 4 Tied Fabric Corner Ears (Behind & Overlapping Blanket Corners) -->
+  <!-- Top-Left Knot -->
+  <g stroke="#4a3826" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M38 32 C16 24, 5 10, 8 4 C16 2, 31 12, 43 26 Z" fill="url(#knotCloth)"/>
+    <path d="M44 28 C33 12, 26 3, 33 2 C41 3, 49 14, 52 27 Z" fill="#eff5e6"/>
+    <ellipse cx="42" cy="31" rx="11" ry="8" transform="rotate(-35 42 31)" fill="#bed4a8"/>
+  </g>
+  <!-- Top-Right Knot -->
+  <g stroke="#4a3826" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M690 32 C712 24, 723 10, 720 4 C712 2, 697 12, 685 26 Z" fill="url(#knotCloth)"/>
+    <path d="M684 28 C695 12, 702 3, 695 2 C687 3, 679 14, 676 27 Z" fill="#eff5e6"/>
+    <ellipse cx="686" cy="31" rx="11" ry="8" transform="rotate(35 686 31)" fill="#bed4a8"/>
+  </g>
+  <!-- Bottom-Left Knot -->
+  <g stroke="#4a3826" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M38 316 C16 324, 5 338, 8 344 C16 346, 31 336, 43 322 Z" fill="url(#knotCloth)"/>
+    <path d="M44 320 C33 336, 26 345, 33 346 C41 345, 49 334, 52 321 Z" fill="#eff5e6"/>
+    <ellipse cx="42" cy="317" rx="11" ry="8" transform="rotate(35 42 317)" fill="#bed4a8"/>
+  </g>
+  <!-- Bottom-Right Knot -->
+  <g stroke="#4a3826" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M690 316 C712 324, 723 338, 720 344 C712 346, 697 336, 685 322 Z" fill="url(#knotCloth)"/>
+    <path d="M684 320 C695 336, 702 345, 695 346 C687 345, 679 334, 676 321 Z" fill="#eff5e6"/>
+    <ellipse cx="686" cy="317" rx="11" ry="8" transform="rotate(-35 686 317)" fill="#bed4a8"/>
+  </g>
+
+  <!-- Main Woven Gingham Picnic Cloth -->
+  <path d="M36 26 Q364 19 692 26 Q700 174 692 322 Q364 329 36 322 Q28 174 36 26 Z"
+        fill="url(#gingham)" stroke="#4c3a28" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <!-- Subtle Linen Hem Stitching -->
+  <path d="M46 35 Q364 29 682 35 Q689 174 682 313 Q364 319 46 313 Q39 174 46 35 Z"
+        fill="none" stroke="#7d956c" stroke-width="1.2" stroke-dasharray="5 4" opacity=".65"/>
+
+  <!-- Gather Pleat Lines radiating from the 4 tied corners -->
+  <g fill="none" stroke="#5a4732" stroke-width="1.4" stroke-linecap="round" opacity=".62">
+    <path d="M44 34 Q64 46 82 52 M40 40 Q54 60 62 76"/>
+    <path d="M684 34 Q664 46 646 52 M688 40 Q674 60 666 76"/>
+    <path d="M44 314 Q64 302 82 296 M40 308 Q54 288 62 272"/>
+    <path d="M684 314 Q664 302 646 296 M688 308 Q674 288 666 272"/>
+  </g>
+</svg>

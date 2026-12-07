@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 316" preserveAspectRatio="none">
+  <defs>
+    <!-- Yellow Hex-A-Gone Tile -->
+    <linearGradient id="yRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff49c"/>
+      <stop offset="45%" stop-color="#ffd324"/>
+      <stop offset="100%" stop-color="#c98500"/>
+    </linearGradient>
+    <linearGradient id="yFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff28a"/>
+      <stop offset="60%" stop-color="#ffda30"/>
+      <stop offset="100%" stop-color="#f2ba0c"/>
+    </linearGradient>
+    <!-- Cyan Hex-A-Gone Tile -->
+    <linearGradient id="cRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9efbff"/>
+      <stop offset="45%" stop-color="#22e2ff"/>
+      <stop offset="100%" stop-color="#0794bf"/>
+    </linearGradient>
+    <linearGradient id="cFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8cfaff"/>
+      <stop offset="60%" stop-color="#2ce5ff"/>
+      <stop offset="100%" stop-color="#11c5ed"/>
+    </linearGradient>
+    <!-- Hot-Pink Hex-A-Gone Tile -->
+    <linearGradient id="pRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff9cd8"/>
+      <stop offset="45%" stop-color="#ff3ea5"/>
+      <stop offset="100%" stop-color="#b80d67"/>
+    </linearGradient>
+    <linearGradient id="pFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff8bd0"/>
+      <stop offset="60%" stop-color="#ff49ab"/>
+      <stop offset="100%" stop-color="#e81e89"/>
+    </linearGradient>
+
+    <g id="hexY">
+      <!-- 3D Drop base -->
+      <polygon points="0,-73 67,-41 67,43 0,76 -67,43 -67,-41" transform="translate(0,5)" fill="#b06f00" opacity="0.88"/>
+      <!-- Beveled outer hexagon -->
+      <polygon points="0,-74 68,-41 68,41 0,74 -68,41 -68,-41" fill="url(#yRim)" stroke="#bf7b00" stroke-width="1.6" stroke-linejoin="round"/>
+      <!-- Recessed top face -->
+      <polygon points="0,-63 58,-35 58,35 0,63 -58,35 -58,-35" fill="url(#yFace)" stroke="#fff7b8" stroke-width="1.6" stroke-linejoin="round"/>
+      <!-- Glossy top-left bevel highlight -->
+      <polyline points="-56,-34 0,-62 56,-34" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" opacity="0.72"/>
+    </g>
+
+    <g id="hexC">
+      <polygon points="0,-73 67,-41 67,43 0,76 -67,43 -67,-41" transform="translate(0,5)" fill="#06799e" opacity="0.88"/>
+      <polygon points="0,-74 68,-41 68,41 0,74 -68,41 -68,-41" fill="url(#cRim)" stroke="#0787b0" stroke-width="1.6" stroke-linejoin="round"/>
+      <polygon points="0,-63 58,-35 58,35 0,63 -58,35 -58,-35" fill="url(#cFace)" stroke="#baffff" stroke-width="1.6" stroke-linejoin="round"/>
+      <polyline points="-56,-34 0,-62 56,-34" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" opacity="0.76"/>
+    </g>
+
+    <g id="hexP">
+      <polygon points="0,-73 67,-41 67,43 0,76 -67,43 -67,-41" transform="translate(0,5)" fill="#9e0956" opacity="0.88"/>
+      <polygon points="0,-74 68,-41 68,41 0,74 -68,41 -68,-41" fill="url(#pRim)" stroke="#ad0b5f" stroke-width="1.6" stroke-linejoin="round"/>
+      <polygon points="0,-63 58,-35 58,35 0,63 -58,35 -58,-35" fill="url(#pFace)" stroke="#ffb5e2" stroke-width="1.6" stroke-linejoin="round"/>
+      <polyline points="-56,-34 0,-62 56,-34" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" opacity="0.72"/>
+    </g>
+  </defs>
+
+  <!-- Soft candy obstacle platform under honeycomb -->
+  <rect x="6" y="18" width="728" height="284" rx="34" fill="#f77bc3" opacity="0.32"/>
+
+  <!-- Row 1: Yellow, Cyan, Hot-Pink, Yellow, Cyan -->
+  <use href="#hexY" x="74"  y="80"/>
+  <use href="#hexC" x="222" y="80"/>
+  <use href="#hexP" x="370" y="80"/>
+  <use href="#hexY" x="518" y="80"/>
+  <use href="#hexC" x="666" y="80"/>
+
+  <!-- Row 2: Hot-Pink, Yellow, Cyan, Hot-Pink, Yellow -->
+  <use href="#hexP" x="74"  y="234"/>
+  <use href="#hexY" x="222" y="234"/>
+  <use href="#hexC" x="370" y="234"/>
+  <use href="#hexP" x="518" y="234"/>
+  <use href="#hexY" x="666" y="234"/>
+</svg>

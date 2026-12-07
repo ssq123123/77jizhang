@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 712 256" fill="none">
+  <defs>
+    <filter id="cBlue" x="-6%" y="-10%" width="112%" height="120%">
+      <feGaussianBlur stdDeviation="3.8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="cGold" x="-6%" y="-10%" width="112%" height="120%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="cFill" x1="0" y1="12" x2="0" y2="244" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#11172B"/>
+      <stop offset="55%" stop-color="#0C1122"/>
+      <stop offset="100%" stop-color="#090E1C"/>
+    </linearGradient>
+  </defs>
+  <rect x="3.5" y="3.5" width="705" height="249" rx="18" fill="#070B18"/>
+  <g filter="url(#cBlue)">
+    <rect x="3.5" y="3.5" width="705" height="249" rx="18" stroke="#2D6EFF" stroke-width="2.8"/>
+    <rect x="9.5" y="9.5" width="693" height="237" rx="13" stroke="#4CA2FF" stroke-width="1.4" opacity="0.85"/>
+  </g>
+  <rect x="16" y="16" width="680" height="224" rx="10" fill="url(#cFill)"/>
+  <g filter="url(#cGold)">
+    <rect x="16" y="16" width="680" height="224" rx="10" stroke="#FFD230" stroke-width="2.3"/>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+#theme-list .cjf-catalog {
+  position:relative; isolation:isolate; overflow:hidden; display:flex; align-items:center; justify-content:space-between;
+  min-width:0; padding:.58rem .9rem; gap:.3rem; text-align:start; cursor:pointer;
+  border:1px solid #bc8c96; border-radius:.95rem;
+  background:linear-gradient(109deg,#fffaf6 40%,#fff7f3e8 66%,#fbe2ea77),url("assets/coupon-stock.svg") center/8.5rem;
+  color:#342b30; box-shadow:inset 0 0 0 2px #fff,0 2px 3px #75384923;
+}
+#theme-list .cjf-catalog::before {
+  content:""; position:absolute; inset:0 auto 0 0; width:.34rem;
+  background:repeating-linear-gradient(-40deg,#c85d7d 0 3px,#f7bcce 3px 6px,#b4e2ce 6px 9px); pointer-events:none;
+}
+#theme-list .cjf-catalog>div {display:grid;gap:.23rem;min-width:0}
+#theme-list .cjf-catalog strong {color:#422c35;font-size:1rem;line-height:1.28}
+#theme-list .cjf-catalog b {display:inline-block;padding:.08em .54em;border:1px dashed #c9979f;border-radius:.36em;color:#873650;background:#ffedf1;font-size:.72rem}
+#theme-list .cjf-catalog [data-theme-current] {color:#155a48;border-color:#6bac91;background:#e0f4e8}
+#theme-list .cjf-catalog [hidden] {display:none}
+#theme-list .cjf-catalog>img {width:24%;max-width:5.4rem;height:4.25rem;object-fit:contain}
+#theme-list .cjf-catalog:focus-visible {outline:2px solid #176b57;outline-offset:1px}
+#theme-preview[data-preview-theme="theme-coffee-jelly-flyer"] {background:linear-gradient(#fff8f9dc,#fdf4ecf2),url("assets/coupon-stock.svg") center/8rem}
+#theme-preview[data-preview-theme="theme-coffee-jelly-flyer"] #theme-preview-title {color:#55303f}
+#t2-widget-wallpaper[data-preview-skin="coffee_jelly_flyer"] [data-pin-widget] {
+  background:linear-gradient(95deg,#fffaf5 35%,#fff7f5e8 70%,#ffe9ef80),url("assets/objects/widget-mark.webp") right .4rem center/auto 78% no-repeat,#fff5f6;
+  border:1px dashed #b87e8e;color:#423238;
+}

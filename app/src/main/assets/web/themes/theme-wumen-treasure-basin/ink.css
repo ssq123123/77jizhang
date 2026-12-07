@@ -1,0 +1,49 @@
+/* Warm xuan stock, a celadon bowl and a vermilion accountant's seal. */
+html[data-ledger-theme="theme-wumen-treasure-basin"],
+html[data-ledger-theme="theme-wumen-treasure-basin"] #first-use {
+  color-scheme:light;accent-color:#a5412a;
+  --wu-ink:#241e16;--wu-sub:#655c4f;--wu-paper:#f5efe2;--wu-leaf:#fffaf1;--wu-line:#dfd2bf;--wu-rule:#c5b49a;
+  --wu-red:#a5412a;--wu-celadon:#365f50;--wu-indigo:#415b68;--wu-gilt:#a27f4b;
+  --wu-type:"Noto Serif CJK SC","Noto Serif SC","Songti SC","STSong",serif;
+  --wu-pulp:none;--wu-stock:linear-gradient(180deg,#f6f0e3 0%,#f4ede0 100%);
+  --t2-canvas-base:var(--wu-paper);--t2-canvas-flat:#fcf6ed;--t2-home-canvas:var(--wu-paper);
+  --t2-canvas:linear-gradient(180deg,#f6f0e3 0%,#f4ede0 100%);--t2-canvas-wash:linear-gradient(135deg,#f6f0e3,#f2e9d8);
+  --t2-canvas-glow-peach:#efdfcd;--t2-canvas-glow-cream:#fbf5e7;
+  --t2-surface:var(--wu-leaf);--t2-surface-soft:#fbf5eb;--t2-surface-peach:linear-gradient(112deg,#fffaf2,#f7ecdd);
+  --t2-well:#f1e9dc;--t2-well-soft:#f9f3e8;--t2-well-hover:#ede2d1;--t2-well-active:#e6d9c7;--t2-track:#e9dfd0;
+  --t2-glass:#fffaf3f4;--t2-glass-border:#dfd4c2;--t2-scrim:#352e264f;--t2-scrim-strong:#302c2487;
+  --t2-ink:var(--wu-ink);--t2-ink-2:var(--wu-sub);--t2-muted:#74695b;--t2-faint:#8b7e6c;
+  --t2-line:var(--wu-line);--t2-line-strong:var(--wu-rule);
+  --t2-accent:var(--wu-red);--t2-accent-strong:#983e29;--t2-accent-deep:#813321;--t2-accent-soft:#f8e5d7;--t2-accent-soft-2:#f3d5c3;--t2-accent-border:#d7ac94;
+  --t2-cta:linear-gradient(115deg,#bc5433,#a43e28);--t2-cta-press:linear-gradient(115deg,#a3462c,#8b3422);
+  --t2-cta-shadow:inset 0 1px #eac1a1,0 .14rem .32rem #80412a25;--t2-cta-shadow-sm:inset 0 1px #ebc9b0,0 .08rem .18rem #80412a26;--t2-focus-ring:0 0 0 3px #39695355;
+  --t2-peach-bg:#f7e1d4;--t2-peach-tint:#fcf2e9;--t2-peach-ink:#943c29;--t2-peach-edge:#d7b29b;
+  --t2-mint-bg:#e1ebdf;--t2-mint-soft:#eff3e9;--t2-mint-ink:#32614e;--t2-mint-edge:#a6bfab;--t2-mint-cta:linear-gradient(110deg,#48745b,#315b49);--t2-mint-shadow:0 .12rem .3rem #41665329;
+  --t2-sky-bg:#e3ebea;--t2-sky-soft:#eff3f1;--t2-sky-ink:#3f5b6a;--t2-sky-edge:#afc3c5;
+  --t2-butter-bg:#f7ebcd;--t2-butter-soft:#faf3e0;--t2-butter-ink:#7e5b29;--t2-butter-edge:#d7c395;--t2-butter-fill:#dfb765;--t2-butter-cta:linear-gradient(115deg,#eaca88,#dbb268);
+  --t2-lavender-bg:#eee4e4;--t2-lavender-edge:#cab5bd;--t2-lavender-ink:#765668;
+  --t2-danger:#b3442e;--t2-danger-press:#993722;--t2-danger-soft:#f9e6dc;--t2-danger-ink:#983923;
+  --t2-shadow-card:0 .16rem .42rem #493a2812;--t2-shadow-soft:0 .12rem .32rem #493a281a;
+  --t2-shadow-pill:inset 0 1px #fffdf6,0 .08rem .22rem #493a281c;--t2-shadow-modal:0 .4rem 1.15rem #382b232e;
+  --t2-coastal-canvas:var(--t2-canvas-wash);--t2-coastal-card:linear-gradient(130deg,#fcf7eb,#f0e5d5);
+  --t2-coastal-stage:linear-gradient(120deg,#e4eadc,#f6e9d7);--t2-coastal-pill-bg:#e1ebdf;--t2-coastal-pill-ink:var(--wu-celadon);
+  --hm-bg:var(--wu-paper);--hm-card:var(--wu-leaf);--hm-text:var(--wu-ink);--hm-muted:var(--wu-sub);--hm-accent:var(--wu-red);
+}
+html[data-ledger-theme="theme-wumen-treasure-basin"] :is(.tab-window,.screen.app,#record-panel,#manual-panel) {background-color:var(--wu-paper);color:var(--wu-ink)}
+html[data-ledger-theme="theme-wumen-treasure-basin"] :is(.tab-window,#ledger .ledger-scroll,#manual,#plans,#settings.profile-page) {background:var(--wu-stock)}
+html[data-ledger-theme="theme-wumen-treasure-basin"] :is(.ledger-window,.ledger-folder,.manual-folder) {
+  --folder-desk:#ede6d6;--folder-paper:var(--wu-leaf);--folder-stock:#ded1b4;--folder-backing-deep:#3c5761;--folder-backing-mid:#738880;
+  --folder-date-ink:#4f5b4b;--folder-ink:var(--wu-ink);--folder-muted:var(--wu-sub);--folder-accent:var(--wu-red);--folder-accent-strong:#913b29;
+  --folder-income:var(--wu-celadon);--folder-tear-dash:#b6a285;--folder-row-rule:#e4d9c8;--folder-day-rule:#c5b49b;--folder-hero-wash:linear-gradient(120deg,#fcf6eb,#f2e6d6);
+}
+html[data-ledger-theme="theme-wumen-treasure-basin"] dialog::backdrop {background:var(--t2-scrim);backdrop-filter:none;-webkit-backdrop-filter:none}
+html[data-ledger-theme="theme-wumen-treasure-basin"] :is(.sheet-body,.sheet-panel,.sheet-heading,.record-panel-content) {background-color:var(--wu-leaf);color:var(--wu-ink)}
+html[data-ledger-theme="theme-wumen-treasure-basin"] :is(button,[tabindex="0"]):focus-visible {outline:2px solid var(--wu-celadon);outline-offset:2px}
+html[data-ledger-theme="theme-wumen-treasure-basin"] :is(.empty-state,#ledger .empty-state)::before {
+  content:"";display:block;position:static;width:5rem;height:3.45rem;margin:0 auto .35rem;border:0;border-radius:0;box-shadow:none;
+  background:transparent url('assets/objects/journal.webp') center/contain no-repeat;pointer-events:none
+}
+html[data-ledger-theme="theme-wumen-treasure-basin"] :is(.hub-error,.stats-read-error,.plan-read-error,.hf-error-card) {border-inline-start:.19rem solid #aa5339;background:#fff2e9;color:#853f2c}
+html[data-ledger-theme="theme-wumen-treasure-basin"] .toast {background:#354f43;border:1px solid #9cad96;color:#fffbed}
+.wmt-posted {inline-size:1.55em;block-size:1.45em;object-fit:contain;margin-inline-end:.32em;vertical-align:middle}
+

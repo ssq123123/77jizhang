@@ -1,0 +1,995 @@
+/* Theme 06 ("春田花花冰室与马尔代夫存钱猪 · theme-47") — Ultra-HD Home & Bottom Navigation Rebuild.
+   Strictly scoped under html[data-ledger-theme="theme-47"] targeting ONLY .tab-window.home-window,
+   #home, and #primary-navigation so ledger, manual, plans, and settings stay untouched. */
+
+html[data-ledger-theme="theme-47"] {
+  --ic-ru: min(0.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --ic-canvas: #e9f3ec;
+  --ic-ink: #101811;
+  --ic-ink-soft: #3d4d42;
+  --ic-nav-h: max(54px, calc(122 * var(--ic-ru)));
+}
+
+/* ---------- 1. Retro HK Cha Chaan Teng Interior & Neon Signboard Header ---------- */
+html[data-ledger-theme="theme-47"] .tab-window.home-window {
+  --hub-wash: var(--ic-canvas);
+  --home-status-tint: rgba(238, 231, 214, 0.55);
+  background: linear-gradient(180deg, #eee7d6 0, #eee7d6 4rem, var(--ic-canvas) 12rem);
+}
+
+html[data-ledger-theme="theme-47"] .tab-window.home-window::after,
+html[data-ledger-theme="theme-47"] .home-window::after {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-47"] #home.service-home {
+  --hub-edge: calc(25 * var(--ic-ru));
+  --hub-gap: calc(14 * var(--ic-ru));
+  --budget-nav-clearance: calc(var(--ic-nav-h) + 1.55rem);
+  padding-top: 0;
+  background: var(--ic-canvas);
+  color: var(--ic-ink);
+}
+
+html[data-ledger-theme="theme-47"] #home .cafe47-iceroom-header {
+  display: block;
+  width: 100%;
+  height: calc(190 * var(--ic-ru));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-47"] #home .cafe47-iceroom-header > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+/* ---------- 2. Mint-Jade Cafe Search Capsule & Mahogany Green-Vinyl Booth Quick Rail ---------- */
+html[data-ledger-theme="theme-47"] #home .hub-search-zone {
+  padding: 0;
+  gap: 0;
+  background:
+    url("../assets/home-iceroom/iceroom-wall-strip.webp") center top / 100% calc(82 * var(--ic-ru)) no-repeat,
+    var(--ic-canvas);
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-search-capsule {
+  box-sizing: border-box;
+  width: calc(100% - 108 * var(--ic-ru));
+  margin: 0 auto;
+  min-height: max(36px, calc(68 * var(--ic-ru)));
+  padding: calc(6 * var(--ic-ru)) calc(10 * var(--ic-ru)) calc(7 * var(--ic-ru)) calc(24 * var(--ic-ru));
+  gap: calc(10 * var(--ic-ru));
+  border: calc(2 * var(--ic-ru)) solid #294236;
+  border-radius: calc(16 * var(--ic-ru));
+  background: linear-gradient(#fafff8df, #fafff8df), url("../assets/home-iceroom/search-paper.webp") center / cover;
+  box-shadow: inset 0 0 0 calc(5 * var(--ic-ru)) #afd0ba, inset 0 0 0 calc(7 * var(--ic-ru)) #405346, 0 1px 2px #243a3026;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-omni-icon {
+  display: none;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-47"] #home .hub-omni-copy b {
+  color: #19221c;
+  font-size: max(11px, calc(24 * var(--ic-ru)));
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-omni-cta {
+  height: max(24px, calc(50 * var(--ic-ru)));
+  padding: 0 calc(11 * var(--ic-ru));
+  border: 0;
+  border-radius: calc(8 * var(--ic-ru));
+  background: transparent url("../assets/home-iceroom/cta-stamp.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: #fffdf8;
+  font-size: max(11px, calc(26 * var(--ic-ru)));
+  font-weight: 550;
+  letter-spacing: 0.03em;
+  text-shadow: 0 1px 1px rgba(78, 18, 10, 0.45);
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-quick-rail {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: max(30px, calc(64 * var(--ic-ru)));
+  justify-content: space-between;
+  align-items: center;
+  gap: calc(8 * var(--ic-ru));
+  padding: calc(2 * var(--ic-ru)) calc(74 * var(--ic-ru));
+  background: url("../assets/home-iceroom/booth-rail.webp") center / 100% 100% no-repeat;
+  overflow-x: auto;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-rail-label {
+  margin: 0 calc(2 * var(--ic-ru)) 0 0;
+  color: #fffaf0;
+  font-size: max(12px, calc(25 * var(--ic-ru)));
+  font-weight: 550;
+  opacity: 1;
+  text-shadow: 0 1px 2px rgba(24, 12, 6, 0.6);
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-47"] #home .hub-rail-face svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-rail-chip {
+  min-height: max(20px, calc(45 * var(--ic-ru)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-rail-face {
+  height: max(20px, calc(45 * var(--ic-ru)));
+  padding: 0 calc(10 * var(--ic-ru));
+  border: 0;
+  border-radius: calc(3 * var(--ic-ru));
+  background: url("../assets/home-iceroom/rail-ticket.webp") center / 100% 100% no-repeat;
+  box-shadow: 0 1px 2px rgba(28, 16, 10, 0.18);
+  color: #1a241a;
+  font-size: max(10.5px, calc(22.8 * var(--ic-ru)));
+  font-weight: 500;
+}
+
+/* ---------- 3. Four Primary Glossy Cream Ceramic Plates ---------- */
+html[data-ledger-theme="theme-47"] #home .hub-primary {
+  padding: calc(9 * var(--ic-ru)) calc(26 * var(--ic-ru)) calc(5 * var(--ic-ru));
+  gap: calc(10 * var(--ic-ru));
+  background: var(--ic-canvas);
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-primary .hub-service {
+  min-height: 0;
+  padding: 0;
+  gap: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-primary .hub-icon {
+  box-sizing: border-box;
+  position: relative;
+  width: calc(144 * var(--ic-ru));
+  max-width: 100%;
+  height: calc(134 * var(--ic-ru));
+  padding: calc(7 * var(--ic-ru));
+  border: 0;
+  border-radius: 50%;
+  background: transparent url("../assets/home-iceroom/ceramic-plate.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-primary .hub-icon > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-primary .hub-label {
+  position: relative;
+  z-index: 2;
+  margin-top: calc(-14 * var(--ic-ru));
+  color: var(--ic-ink);
+  font-size: max(12.5px, calc(26 * var(--ic-ru)));
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-badge:not([hidden]) {
+  z-index: 3;
+  top: calc(4 * var(--ic-ru));
+  left: auto;
+  right: calc(6 * var(--ic-ru));
+  min-width: max(16px, calc(28 * var(--ic-ru)));
+  height: max(16px, calc(28 * var(--ic-ru)));
+  padding: 0 calc(6 * var(--ic-ru));
+  border: 1.5px solid #fffdf7;
+  background: #c9402b;
+  color: #ffffff;
+  box-shadow: 0 2px 4px rgba(38, 28, 22, 0.28);
+}
+
+/* ---------- 4. Ten Secondary Services: Mint-Green Mosaic Framed Cafe Menu Board ---------- */
+html[data-ledger-theme="theme-47"] #home .hub-body {
+  min-height: 0;
+  padding: calc(6 * var(--ic-ru)) var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: var(--ic-canvas);
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-services {
+  box-sizing: border-box;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: start;
+  margin: 0 0 calc(12 * var(--ic-ru));
+  padding: calc(6 * var(--ic-ru)) calc(7 * var(--ic-ru)) calc(9 * var(--ic-ru));
+  column-gap: calc(6 * var(--ic-ru));
+  row-gap: calc(5 * var(--ic-ru));
+  border: calc(11 * var(--ic-ru)) solid transparent;
+  border-radius: calc(10 * var(--ic-ru));
+  background: linear-gradient(#f5f9f0, #f5f9f0) padding-box, url("../assets/home-iceroom/mosaic-tiles.webp") border-box;
+  background-size: auto, calc(24 * var(--ic-ru)) calc(24 * var(--ic-ru));
+  box-shadow: 0 0 0 calc(1.4 * var(--ic-ru)) #324a3b;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-services .hub-service {
+  min-height: 0;
+  padding: 0;
+  gap: calc(12 * var(--ic-ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-services .hub-icon {
+  width: calc(104 * var(--ic-ru));
+  max-width: 100%;
+  height: calc(86 * var(--ic-ru));
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-services .hub-icon > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-services .hub-label {
+  color: var(--ic-ink);
+  font-size: clamp(10px, calc(23 * var(--ic-ru)), 15.5px);
+  font-weight: 600;
+  line-height: 1.16;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+/* ---------- 5. Monthly Budget Cockpit: Mint-Mosaic Maldives Sunny Beach Postcard ---------- */
+html[data-ledger-theme="theme-47"] #home .hub-cockpit {
+  margin: 0 0 calc(14 * var(--ic-ru));
+  border: 0;
+  border-radius: calc(26 * var(--ic-ru));
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-cockpit-seam,
+html[data-ledger-theme="theme-47"] #home .hub-cockpit[data-has-dock="false"]:not([hidden])::after {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-47"] #home #hub-month-budget,
+html[data-ledger-theme="theme-47"] #home .hub-cockpit-stage,
+html[data-ledger-theme="theme-47"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-47"] #home .hub-cockpit-stage.is-over {
+  position: relative;
+  overflow: visible;
+  border: 0;
+  border-radius: calc(36 * var(--ic-ru));
+  background: transparent url("../assets/home-iceroom/maldives-cockpit-bg.webp") center / 100% 100% no-repeat;
+  box-shadow: 0 calc(4 * var(--ic-ru)) calc(7 * var(--ic-ru)) #304a3e26;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-stage-btn {
+  box-sizing: border-box;
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: calc(22 * var(--ic-ru)) calc(40 * var(--ic-ru)) calc(18 * var(--ic-ru));
+  border: 0;
+  background: transparent;
+  color: #10211d;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-stage-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: calc(8 * var(--ic-ru));
+  margin-bottom: calc(8 * var(--ic-ru));
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-eyebrow-left {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: calc(10 * var(--ic-ru));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-stage-title {
+  color: #10211d;
+  font-size: calc(30 * var(--ic-ru));
+  font-weight: 650;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-status-chip {
+  height: max(18px, calc(34 * var(--ic-ru)));
+  padding: 0 calc(11 * var(--ic-ru));
+  gap: calc(7 * var(--ic-ru));
+  border-radius: 999px;
+  font-size: max(10px, calc(21.8 * var(--ic-ru)));
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-status-chip.is-mint {
+  background: linear-gradient(180deg, #439890 0%, #348179 100%);
+  border: 1.4px solid #276962;
+  color: #ffffff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-status-chip.is-mint i {
+  inline-size: max(6px, calc(11 * var(--ic-ru)));
+  block-size: max(6px, calc(11 * var(--ic-ru)));
+  border-radius: 50%;
+  background: #ffffff;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-status-chip.is-butter {
+  background: #fff0c2;
+  border: 1.4px solid #d4a64a;
+  color: #6b4910;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-status-chip.is-danger {
+  background: #ffe5e0;
+  border: 1.4px solid #d66858;
+  color: #982b20;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-stage-total {
+  gap: calc(3 * var(--ic-ru));
+  color: #10211d;
+  font-size: max(11px, calc(22 * var(--ic-ru)));
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-stage-total b {
+  color: #10211d;
+  font-weight: 650;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-stage-total svg {
+  width: calc(20 * var(--ic-ru));
+  height: calc(20 * var(--ic-ru));
+  color: #10211d;
+}
+
+/* Cockpit Hero Row: Left Remaining Figure + Center Beach McDull Trio + Right Palm-Shadow Postcard Box */
+html[data-ledger-theme="theme-47"] #home .hub-cp-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  align-items: start;
+  min-height: calc(128 * var(--ic-ru));
+  column-gap: calc(4 * var(--ic-ru));
+  margin: calc(2 * var(--ic-ru)) 0 calc(6 * var(--ic-ru));
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-hero-main {
+  position: relative;
+  z-index: 2;
+  padding-block: calc(10 * var(--ic-ru)) calc(6 * var(--ic-ru));
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-hero-caption {
+  margin-bottom: calc(5 * var(--ic-ru));
+  color: #152823;
+  font-size: max(11px, calc(23 * var(--ic-ru)));
+  font-weight: 500;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-hero-figure {
+  color: #0e1a17;
+  line-height: 1.02;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-47"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-47"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: #0e1a17;
+  font-size: max(22px, calc(49.5 * var(--ic-ru)));
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-hero-figure .hub-fig-sym {
+  margin-right: 0.03em;
+  font-size: max(20px, calc(38 * var(--ic-ru)));
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-hero-figure.is-long .hub-fig-sym,
+html[data-ledger-theme="theme-47"] #home .hub-hero-figure.is-long .hub-fig-int,
+html[data-ledger-theme="theme-47"] #home .hub-hero-figure.is-long .hub-fig-dec {
+  font-size: max(18px, calc(39 * var(--ic-ru)));
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-hero-figure.is-danger .hub-fig-sym,
+html[data-ledger-theme="theme-47"] #home .hub-hero-figure.is-danger .hub-fig-int,
+html[data-ledger-theme="theme-47"] #home .hub-hero-figure.is-danger .hub-fig-dec {
+  color: #b83324;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-clay-art,
+html[data-ledger-theme="theme-47"] #home .hub-unconf-art {
+  content: url("../assets/home-iceroom/mcdull-beach-pigs.webp");
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-clay-art {
+  position: absolute;
+  z-index: 3;
+  left: calc(296 * var(--ic-ru));
+  top: calc(-6 * var(--ic-ru));
+  width: calc(220 * var(--ic-ru));
+  max-width: none;
+  height: calc(154 * var(--ic-ru));
+  margin: 0;
+  object-fit: contain;
+  object-position: center bottom;
+  filter: none;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-safe-plinth {
+  box-sizing: border-box;
+  position: relative;
+  z-index: 2;
+  min-width: calc(166 * var(--ic-ru));
+  margin-top: calc(10 * var(--ic-ru));
+  padding: calc(8 * var(--ic-ru)) calc(10 * var(--ic-ru));
+  border: 0;
+  border-radius: calc(13 * var(--ic-ru));
+  background: transparent url("../assets/home-iceroom/palm-plinth.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-safe-top {
+  justify-content: center;
+  gap: 0;
+  margin-bottom: calc(3 * var(--ic-ru));
+  color: #1c2c27;
+  font-size: max(9.5px, calc(18.5 * var(--ic-ru)));
+  font-weight: 550;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-47"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-47"] #home .hub-safe-top em.is-warn {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.08em;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-safe-val {
+  justify-content: center;
+  line-height: 1.08;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-47"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-47"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #0e1a17;
+  font-size: max(13.5px, calc(28.5 * var(--ic-ru)));
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Turquoise Lagoon Flight Ruler: Paper Airplane + Curved Dashed Track + Palm Island Pin */
+html[data-ledger-theme="theme-47"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-47"] #home .hub-ruler-burn,
+html[data-ledger-theme="theme-47"] #home .hub-ruler-reserved,
+html[data-ledger-theme="theme-47"] #home .toy25-calendar-fill {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-ruler-block {
+  position: relative;
+  padding-top: calc(2 * var(--ic-ru));
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-ruler-wrap {
+  position: relative;
+  z-index: 3;
+  height: max(22px, calc(44 * var(--ic-ru)));
+  margin: 0 0 calc(6 * var(--ic-ru));
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-ruler-track {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: none;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-ruler-track::after {
+  content: "";
+  position: absolute;
+  left: calc(192 * var(--ic-ru));
+  top: calc(-8 * var(--ic-ru));
+  width: calc(372 * var(--ic-ru));
+  height: calc(64 * var(--ic-ru));
+  background: url("../assets/home-iceroom/flight-track.svg") center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-ruler-track::before {
+  content: "";
+  position: absolute;
+  left: calc(130 * var(--ic-ru));
+  top: calc(-2 * var(--ic-ru));
+  transform: translateY(-50%);
+  width: calc(66 * var(--ic-ru));
+  height: calc(38 * var(--ic-ru));
+  background: url("../assets/home-iceroom/paper-plane.webp") center / contain no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-ruler-pin {
+  position: absolute;
+  z-index: 4;
+  inset: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  top: 0 !important;
+  bottom: 0 !important;
+  transform: none !important;
+  display: block;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-pin-dot {
+  position: absolute;
+  right: calc(8 * var(--ic-ru));
+  bottom: calc(5 * var(--ic-ru));
+  top: auto;
+  left: auto;
+  transform: none;
+  width: calc(78 * var(--ic-ru));
+  height: calc(68 * var(--ic-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("../assets/home-iceroom/palm-island-pin.webp") center bottom / contain no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-pin-tag {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6 * var(--ic-ru));
+  left: auto;
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #10211d;
+  font-size: max(10.5px, calc(21.5 * var(--ic-ru)));
+  font-weight: 600;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-story-row {
+  padding-right: calc(108 * var(--ic-ru));
+  gap: 0.1rem 0.24rem;
+  color: #10211d;
+  font-size: max(10.5px, calc(23 * var(--ic-ru)));
+  font-weight: 500;
+  line-height: 1.25;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-story-row b,
+html[data-ledger-theme="theme-47"] #home .hub-story-row .is-sky b,
+html[data-ledger-theme="theme-47"] #home .hub-story-row .is-coral b {
+  color: #0e1c19;
+  font-weight: 600;
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-story-row small,
+html[data-ledger-theme="theme-47"] #home .hub-story-sep {
+  color: #1f3832;
+  font-size: inherit;
+}
+
+/* Unconfigured Budget & Pending Dock Harmonization */
+html[data-ledger-theme="theme-47"] #home .hub-stage-btn.is-unconfigured {
+  min-height: calc(190 * var(--ic-ru));
+  padding: calc(26 * var(--ic-ru)) calc(30 * var(--ic-ru));
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-unconf-art {
+  width: calc(156 * var(--ic-ru));
+  height: calc(104 * var(--ic-ru));
+}
+
+html[data-ledger-theme="theme-47"] #home .hub-cockpit-dock {
+  margin-top: calc(10 * var(--ic-ru));
+  padding: calc(12 * var(--ic-ru)) calc(16 * var(--ic-ru));
+  border: 2px solid #2c3831;
+  border-radius: calc(18 * var(--ic-ru));
+  background: #faf6eb;
+}
+
+/* ---------- 6. Active Accounts (#hub-channel): Retro Dark-Slate Cafe Chalkboard ---------- */
+html[data-ledger-theme="theme-47"] #home.service-home .hub-channel {
+  box-sizing: border-box;
+  margin: 0 0 calc(0px - var(--budget-nav-clearance));
+  padding: calc(10 * var(--ic-ru)) calc(15 * var(--ic-ru)) calc(var(--budget-nav-clearance) + 1rem);
+  border: calc(14 * var(--ic-ru)) solid transparent;
+  border-bottom: 0;
+  border-radius: calc(20 * var(--ic-ru)) calc(20 * var(--ic-ru)) 0 0;
+  background: #2d3330;
+  border-image: url("../assets/home-iceroom/chalkboard-frame.webp") 30 fill / calc(14 * var(--ic-ru)) stretch;
+  box-shadow:
+    0 1px 3px rgba(32, 42, 36, 0.22);
+}
+
+html[data-ledger-theme="theme-47"] #home.service-home .hub-sticky-head {
+  position: relative;
+  top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(10 * var(--ic-ru));
+  margin: 0 0 calc(11 * var(--ic-ru));
+  padding: calc(1 * var(--ic-ru)) calc(2 * var(--ic-ru)) 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-47"] #home.service-home .hub-crown {
+  flex: none;
+  margin: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-47"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-47"] #home.service-home .hub-crown-actions {
+  display: none;
+}
+
+html[data-ledger-theme="theme-47"] #home.service-home .hub-crown-title {
+  color: #ffffff;
+  font-size: max(15px, calc(32 * var(--ic-ru)));
+  font-weight: 650;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+}
+
+html[data-ledger-theme="theme-47"] #home.service-home .hub-seg-bar {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(8 * var(--ic-ru));
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-47"] #home.service-home .hub-seg-btn {
+  flex: 0 1 auto;
+  min-width: 0;
+  min-height: max(23px, calc(42 * var(--ic-ru)));
+  height: max(23px, calc(42 * var(--ic-ru)));
+  padding: 0 calc(14 * var(--ic-ru));
+  border: 1.5px solid #c9bba0;
+  border-radius: calc(9 * var(--ic-ru));
+  background: #f6efe0;
+  box-shadow: inset 0 1px 0 #ffffff, 0 1px 2px rgba(0, 0, 0, 0.28);
+  color: #1f241f;
+  font-size: max(10.5px, calc(21 * var(--ic-ru)));
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-47"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  border: 1.6px solid #e7f2e5;
+  background: linear-gradient(180deg, #52987d 0%, #3d7b63 100%);
+  box-shadow: 0 0 0 1px #1d2420, inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+html[data-ledger-theme="theme-47"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+html[data-ledger-theme="theme-47"] #home.service-home .hub-feed {
+  gap: calc(36 * var(--ic-ru));
+}
+
+html[data-ledger-theme="theme-47"] #home.service-home #hub-feed::before {
+  content: "马尔代夫蓝天白云心愿储蓄 · 一分一毫慢慢攒出大梦想";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: max(36px, calc(72 * var(--ic-ru)));
+  padding: calc(8 * var(--ic-ru)) calc(18 * var(--ic-ru));
+  border: 1.8px solid #1c221f;
+  border-radius: calc(12 * var(--ic-ru));
+  background: linear-gradient(180deg, #faf7ee 0%, #f3ede0 100%);
+  box-shadow: inset 0 1.5px 0 #ffffff, 0 2px 5px rgba(0, 0, 0, 0.25);
+  color: #1a211c;
+  font-size: max(11.5px, calc(24 * var(--ic-ru)));
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: none;
+}
+
+/* Chalkboard Feed Cards Harmonization */
+html[data-ledger-theme="theme-47"] #home :is(.hub-spotlight, .hub-ed-sheet, .hub-gauge-card, .hub-stage-hero, .hub-empty-stage) {
+  border: 1.8px solid #1c221f;
+  border-radius: calc(14 * var(--ic-ru));
+  background: #faf6eb;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22);
+  color: var(--ic-ink);
+}
+
+html[data-ledger-theme="theme-47"] #home :is(.hub-spot-fill, .hub-mini-fill) {
+  background: linear-gradient(90deg, #4b9c82, #3c9189);
+}
+
+html[data-ledger-theme="theme-47"] #home :is(.hub-spot-cta-face, .hub-pill-face.is-peach, .hub-pill-face.is-jelly) {
+  border: 1.5px solid #7d2517;
+  background: linear-gradient(180deg, #d8543d 0%, #b83b27 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  color: #fffdf8;
+  font-weight: 780;
+}
+
+/* ---------- 7. Bottom Navigation: Mint-Mosaic Counter Dock & Raised Pineapple-Bun Saucer ---------- */
+html[data-ledger-theme="theme-47"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.32fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--ic-nav-h);
+  bottom: 0;
+  padding: 0 calc(18 * var(--ic-ru));
+  gap: 0;
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: url("../assets/home-iceroom/counter-rail.webp") center top / 100% calc(18 * var(--ic-ru)) no-repeat, url("../assets/home-iceroom/mosaic-tiles.webp") center top / calc(40 * var(--ic-ru)) calc(40 * var(--ic-ru)) repeat;
+  box-shadow: 0 -3px 12px rgba(32, 46, 38, 0.16);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-47"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-47"] #primary-navigation.budget-nav::after {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-47"] #primary-navigation .nav-item {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-inline-size: 0;
+  min-block-size: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--ic-ink);
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-47"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-47"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-47"] #primary-navigation .nav-item .nav-face {
+  position: relative;
+  z-index: 1;
+  inset: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(2 * var(--ic-ru));
+  width: 100%;
+  height: 100%;
+  padding: 0 0 calc(7 * var(--ic-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-47"] #primary-navigation .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(36px, calc(84 * var(--ic-ru)));
+  height: max(34px, calc(80 * var(--ic-ru)));
+  margin-top: calc(-26 * var(--ic-ru));
+  stroke: none;
+  fill: none;
+  filter: drop-shadow(0 2px 3px rgba(32, 42, 36, 0.14));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-47"] #primary-navigation .nav-face > span {
+  position: static;
+  display: block !important;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: #17211b;
+  font-size: max(11px, calc(27 * var(--ic-ru)));
+  font-weight: 650;
+  line-height: 1.12;
+  white-space: nowrap;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.72);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-47"] #primary-navigation #manual-add {
+  z-index: 3;
+  overflow: visible;
+}
+
+/* Raised Round Ceramic Saucer framing both Pineapple Bun (+) and 记一笔 */
+html[data-ledger-theme="theme-47"] #primary-navigation #manual-add::before {
+  content: "" !important;
+  display: block !important;
+  position: absolute;
+  left: 50%;
+  bottom: calc(1 * var(--ic-ru));
+  transform: translateX(-50%);
+  width: max(76px, calc(152 * var(--ic-ru)));
+  height: max(76px, calc(152 * var(--ic-ru)));
+  border-radius: 50%;
+  background: url("../assets/home-iceroom/manual-saucer.webp") center / contain no-repeat;
+  z-index: 0;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-47"] #primary-navigation #manual-add .nav-face {
+  justify-content: flex-end;
+  padding-bottom: calc(20 * var(--ic-ru));
+  gap: calc(2 * var(--ic-ru));
+}
+
+html[data-ledger-theme="theme-47"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(46px, calc(140 * var(--ic-ru)));
+  height: max(41px, calc(126 * var(--ic-ru)));
+  transform: translateY(calc(20 * var(--ic-ru)));
+  margin-top: calc(-42 * var(--ic-ru));
+  filter: drop-shadow(0 2px 4px rgba(48, 30, 18, 0.18));
+}
+
+html[data-ledger-theme="theme-47"] #primary-navigation #manual-add .nav-face > span {
+  color: #16201a;
+  font-size: max(11.5px, calc(27 * var(--ic-ru)));
+  font-weight: 650;
+}
+
+/* Match the reference's medium ink weight without replacing the app's font family. */
+html[data-ledger-theme="theme-47"] #home :is(.hub-rail-face, .hub-omni-copy, .hub-hero-caption, .hub-story-row) {
+  -webkit-text-stroke: calc(0.35 * var(--ic-ru)) currentColor;
+}
+
+/* ---------- 8. Narrow 320px Viewport Safeguards ---------- */
+@media (max-width: 365px) {
+  html[data-ledger-theme="theme-47"] #home .hub-search-capsule {
+    width: calc(100% - 56 * var(--ic-ru));
+    padding-inline: calc(16 * var(--ic-ru)) calc(12 * var(--ic-ru));
+  }
+  html[data-ledger-theme="theme-47"] #home .hub-omni-cta {
+    padding-inline: calc(14 * var(--ic-ru));
+  }
+  html[data-ledger-theme="theme-47"] #home .hub-quick-rail {
+    padding-inline: calc(58 * var(--ic-ru));
+    gap: calc(5 * var(--ic-ru));
+  }
+  html[data-ledger-theme="theme-47"] #home .hub-rail-face {
+    padding-inline: calc(10 * var(--ic-ru));
+    font-size: 10px;
+  }
+  html[data-ledger-theme="theme-47"] #home .hub-body {
+    padding-inline: calc(18 * var(--ic-ru));
+  }
+  html[data-ledger-theme="theme-47"] #home .hub-services {
+    padding-inline: calc(14 * var(--ic-ru));
+  }
+  html[data-ledger-theme="theme-47"] #home .hub-services .hub-label {
+    font-size: 9.5px;
+    letter-spacing: -0.04em;
+  }
+  html[data-ledger-theme="theme-47"] #home .hub-stage-btn {
+    padding-inline: calc(20 * var(--ic-ru));
+  }
+  html[data-ledger-theme="theme-47"] #home .hub-stage-eyebrow {
+    gap: calc(4 * var(--ic-ru));
+  }
+  html[data-ledger-theme="theme-47"] #home .hub-status-chip {
+    padding-inline: calc(8 * var(--ic-ru));
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-47"] #home .hub-clay-art {
+    left: calc(304 * var(--ic-ru));
+    top: calc(40 * var(--ic-ru));
+    width: calc(192 * var(--ic-ru));
+    height: calc(132 * var(--ic-ru));
+  }
+  html[data-ledger-theme="theme-47"] #home .hub-safe-plinth {
+    min-width: calc(142 * var(--ic-ru));
+    padding-inline: calc(8 * var(--ic-ru));
+  }
+  html[data-ledger-theme="theme-47"] #home.service-home .hub-sticky-head {
+    gap: calc(6 * var(--ic-ru));
+  }
+  html[data-ledger-theme="theme-47"] #home.service-home .hub-crown-title {
+    font-size: 13px;
+  }
+  html[data-ledger-theme="theme-47"] #home.service-home .hub-seg-bar {
+    gap: calc(4 * var(--ic-ru));
+  }
+  html[data-ledger-theme="theme-47"] #home.service-home .hub-seg-btn {
+    padding-inline: 5px;
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-47"] #home.service-home #hub-feed::before {
+    font-size: 10.5px;
+    padding-inline: 10px;
+  }
+}

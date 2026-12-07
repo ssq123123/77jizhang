@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 38" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="chipBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde5ea"/>
+      <stop offset="100%" stop-color="#f8ced8"/>
+    </linearGradient>
+  </defs>
+  <!-- Golden Ribbon Scroll Ears on Left & Right -->
+  <g fill="#f3d28b" stroke="#996436" stroke-width="1.3" stroke-linejoin="round" vector-effect="non-scaling-stroke">
+    <path d="M12 10 L3 13 L8 19 L3 25 L12 28 Z"/>
+    <path d="M172 10 L181 13 L176 19 L181 25 L172 28 Z"/>
+  </g>
+  <!-- Warm Blush Capsule -->
+  <rect x="9" y="3" width="166" height="32" rx="16" fill="url(#chipBg)" stroke="#b37756" stroke-width="1.4" vector-effect="non-scaling-stroke"/>
+  <rect x="11.5" y="5.5" width="161" height="27" rx="13.5" fill="none" stroke="#fff7f9" stroke-width="1" opacity="0.8" vector-effect="non-scaling-stroke"/>
+</svg>

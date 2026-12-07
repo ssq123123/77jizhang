@@ -1,0 +1,33 @@
+#theme-list .lab32-card {
+  position:relative; box-sizing:border-box; display:grid; grid-template-columns:minmax(0,1fr) 28%; align-items:center;
+  padding:.85rem 1.1rem; border:1px solid #a9b4c4; border-radius:1.25rem; text-align:start; cursor:pointer;
+  background:linear-gradient(95deg,#f7f9fc 5%,#f2f5faed 53%,#cfd9e11a),#aebacc url('assets/workshop.webp') right center/cover;
+  color:#14263d; box-shadow:inset 0 1px white,0 .14rem .3rem #36445926;
+}
+.lab32-card-copy {display:grid;gap:.26rem}
+.lab32-card-copy small {color:#435973;font-weight:650;font-size:.72rem}
+.lab32-card-copy strong {font-size:1.05rem;line-height:1.3}
+.lab32-card-copy b {color:#fff;background:#233f62;border-radius:1rem;padding:.15em .65em;font-size:.72rem}
+.lab32-card-copy [hidden] {display:none}
+.lab32-card>img {inline-size:100%;block-size:4.5rem;object-fit:contain;filter:drop-shadow(0 .15rem .13rem #1d304c42)}
+.lab32-card:focus-visible {outline:2px solid #215c99;outline-offset:2px}
+#theme-preview[data-preview-theme="theme-32"] {background:linear-gradient(162deg,#e2e9f0,#f9fbfc 48%,#fff3d6)}
+#theme-preview[data-preview-theme="theme-32"] .t2-device-frame:has(#theme-preview-image[src*="theme-32/previews/home.webp"]) {
+  aspect-ratio:473/1000;
+}
+#theme-preview[data-preview-theme="theme-32"] .t2-device-screen:has(#theme-preview-image[src*="theme-32/previews/home.webp"]) {
+  grid-template-rows:minmax(0,1fr);
+}
+#theme-preview #theme-preview-image[src*="theme-32/previews/home.webp"] {
+  block-size:100%;min-block-size:0;object-fit:contain;
+}
+#theme-preview[data-preview-theme="theme-32"] .t2-device-frame:has(#theme-preview-image[src*="theme-32/previews/home.webp"]) .t2-preview-mascot-badge {
+  inset-inline-start:100%;inset-inline-end:auto;margin-inline-start:.12rem;
+}
+.lab32-swatch {background:linear-gradient(125deg,#ffcd3b 0 37%,#345d8b 38% 69%,#c5d0dc 70%)}
+#t2-widget-wallpaper[data-preview-skin="banana_moon_lab"] :is(.t2-w-4x2,.t2-w-2x2) {
+  background:linear-gradient(128deg,#fff,#edf3fa 70%,#ffecb4);border:1px solid #bdc8d4;box-shadow:inset 0 1px white,0 .15rem .35rem #2b405527;
+}
+#t2-widget-wallpaper[data-preview-skin="banana_moon_lab"] .t2-w-plus-orb {
+  background:transparent url('assets/objects/plus.webp') center/contain no-repeat;color:transparent;box-shadow:none;
+}

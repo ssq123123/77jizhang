@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 716 60" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="barGold" x1="0" y1="0" x2="0" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF3CE"/>
+      <stop offset="50%" stop-color="#E2B252"/>
+      <stop offset="100%" stop-color="#9E6A1A"/>
+    </linearGradient>
+    <linearGradient id="barIndigo" x1="0" y1="4" x2="716" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#121F43"/>
+      <stop offset="50%" stop-color="#1B2E5D"/>
+      <stop offset="100%" stop-color="#121F43"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M24 4 L692 4 C698 14 704 18 712 22 L712 38 C704 42 698 46 692 56 L24 56 C18 46 12 42 4 38 L4 22 C12 18 18 14 24 4 Z"
+        fill="url(#barIndigo)" stroke="url(#barGold)" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M28 9 L688 9 C693 17 699 21 706 24 L706 36 C699 39 693 43 688 51 L28 51 C23 43 17 39 10 36 L10 24 C17 21 23 17 28 9 Z"
+        stroke="#FBE5A8" stroke-width="1" stroke-opacity="0.72"/>
+
+  <!-- Left & Right Golden Sakura Crests -->
+  <g transform="translate(28,30) scale(0.78)" fill="#F5CB70">
+    <circle cx="0" cy="-6.5" r="4.3"/><circle cx="6.2" cy="-2" r="4.3"/><circle cx="3.8" cy="5.2" r="4.3"/><circle cx="-3.8" cy="5.2" r="4.3"/><circle cx="-6.2" cy="-2" r="4.3"/>
+    <circle cx="0" cy="0" r="2" fill="#7D4D10"/>
+  </g>
+  <g transform="translate(688,30) scale(0.78)" fill="#F5CB70">
+    <circle cx="0" cy="-6.5" r="4.3"/><circle cx="6.2" cy="-2" r="4.3"/><circle cx="3.8" cy="5.2" r="4.3"/><circle cx="-3.8" cy="5.2" r="4.3"/><circle cx="-6.2" cy="-2" r="4.3"/>
+    <circle cx="0" cy="0" r="2" fill="#7D4D10"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<resources>
+    <style name="BridgeWalletCareTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#BC4937</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#FDF8F6</item>
+        <item name="android:navigationBarColor">#FFF5F2</item>
+        <item name="android:windowBackground">#FFF5F2</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="BridgeWalletCareAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#A83E30</item>
+        <item name="android:colorBackground">#FFFDFB</item>
+        <item name="android:textColorPrimary">#302C2A</item>
+    </style>
+</resources>

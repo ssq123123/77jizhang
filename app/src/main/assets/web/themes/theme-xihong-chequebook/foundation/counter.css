@@ -1,0 +1,120 @@
+/* The ledger and entry form are two faces of the same perforated cheque pad. */
+html[data-ledger-theme="theme-xihong-chequebook"] :is(.ledger-window,.manual-window,.ledger-folder,#manual .manual-folder) {
+  --folder-desk:#f0e3c3;--folder-paper:#fffaea;--folder-stock:#f4dd9f;--folder-backing-deep:#285037;
+  --folder-backing-mid:#53805a;--folder-tear-dash:#b38d47;--folder-accent:#a83d1e
+}
+#ledger .ledger-scroll,#manual,#plans,#settings.profile-page {background:var(--t2-canvas)}
+#ledger .ledger-paper,#manual .manual-card.manual-folder-paper {
+  background-color:#fffbed;border-color:var(--xh-fine);box-shadow:inset .21rem 0 #d8b366,inset .27rem 0 #fff6d8,0 .16rem .5rem #66512a20
+}
+#ledger .ledger-masthead-wrap {
+  background:url('../assets/objects/pen-stubs.webp') right .6rem bottom .38rem/18% auto no-repeat,
+    linear-gradient(90deg,#fff8e7,#fff8e7ed 55%,#fff7e778),var(--xh-field) right center/auto 91% no-repeat,var(--xh-paper);
+  border-block-end:1px dashed var(--xh-fine)
+}
+#ledger :is(.ledger-title,.balance-title,.ledger-day) {color:var(--xh-green-deep)}
+#ledger .transaction.entry {border-color:var(--t2-line);font-variant-numeric:tabular-nums}
+#ledger .month-stepper-capsule {border-color:#c9ad6d}
+:is(#stats,#trend,#expense-category) :is(.stats-habit-card,.stats-merchants-card,.stats-panel,.trend-card,.expense-category-summary) {
+  border-color:var(--xh-fine);background-color:var(--xh-card)
+}
+#stats-habit-insights-card,#stats-merchants-card,#pf-stats-cal-banner,#stats-wrapped-banner {border:1px solid #d8c79d;background-color:var(--xh-card)}
+#stats-wrapped-banner {background:linear-gradient(100deg,#f5e9c7de,#fff9ede8),var(--xh-field) right/auto 100% no-repeat}
+#manual .manual-folder::before {background-color:#356846}
+#manual .manual-hero-ring {border:1px solid #bda26e;background:radial-gradient(ellipse at 38% 28%,#fffef6,#f1dc9b 78%,#b59044);box-shadow:inset 0 0 0 2px #fff9db}
+#manual #manual-all .manual-all-orb {background:transparent url('../assets/objects/pen-stubs.webp') center/contain no-repeat;box-shadow:none}
+#manual #manual-all .manual-all-dots {visibility:hidden}
+#manual .manual-keypad-dock {
+  background:linear-gradient(120deg,#e4d2a8,#f6ecd0 52%,#dfd1a9);border-top:1px solid #b89854;box-shadow:inset 0 1px #fff3ce
+}
+#manual .manual-kp-key {
+  border:1px solid #c5ae78;border-radius:.58rem;background:linear-gradient(155deg,#fffdf3,#fff4d8 80%,#f1daa4);
+  color:var(--xh-ink);box-shadow:inset 0 1px #fffef7,0 .12rem #bca373;font-variant-numeric:tabular-nums
+}
+#manual :is(.manual-kp-key.is-op,.manual-kp-key.is-back) {background:linear-gradient(#eaf0d9,#dce8cf);border-color:#abbc92;color:#285734}
+#manual button.manual-kp-submit,#manual button.manual-kp-submit[data-kp-mode="equals"] {
+  border:1px solid #a08139;border-radius:.64rem;background:linear-gradient(135deg,#447446,#245235);color:#fffbed;
+  box-shadow:inset 0 0 0 1px #b3b77b,0 .12rem #8a754f
+}
+#manual :is(.manual-kp-key,.manual-kp-submit):active:not(:disabled) {box-shadow:inset 0 .15rem .19rem #65431936}
+#manual :is(.manual-folder-pulse,.manual-hero-swap-chip),#manual .manual-sub-pill.is-active {border-color:#b9a468}
+#record-panel.record-page,#record-panel.record-check {background:var(--t2-canvas-wash)}
+#record-panel :is(.record-page-summary,.record-hero,#record-page-summary,#pf-record-split-box) {border-color:var(--xh-fine);background-color:var(--xh-card)}
+#record-panel .record-page-header {background:linear-gradient(105deg,#fff9e8,#faeccc);border-bottom:1px solid #ddc99e}
+#record-panel #record-page-summary:not(:empty) {border-inline-start:.22rem solid #ad8b49}
+#record-split-card,#pf-record-actions-box,#pf-safe-spend-card,#pf-assets-toolkit-grid {border-color:#d9c59a;color:var(--t2-ink)}
+/* Ticket stock: the original chart, amount, selection state and date handlers stay on top. */
+#sheet[open]:has(> #sheet-content>.month-grid-picker) {--mp-paper:#fff9e9;border:1px solid #b9a064;border-block-end:0}
+#sheet .almanac-canopy {
+  border:1px solid var(--xh-fine);background:linear-gradient(114deg,#fff7e4ee,#fff7e4d4),var(--xh-field) right center/auto 86% no-repeat,#f5e7c2
+}
+#sheet .alm-matrix-wrap {border-block-start:1px dashed #c3ab7a}
+#sheet .month-grid-cell {border-radius:.55rem;border-color:#e0cda4}
+#sheet .month-grid-cell.is-selected {outline:2px solid var(--xh-green);outline-offset:-2px;background-color:#e8efd9}
+#sheet .alm-step-btn {border-color:#d4b77c;color:#375433;background:#fffae9}
+#sheet :is(.sky-fill.selected,.mc-dot.mint) {background:var(--xh-green)}
+html[data-ledger-theme="theme-xihong-chequebook"] :is(#sheet,.pf-dialog,.ng-dialog) {background-color:var(--xh-card);color:var(--xh-ink)}
+#sheet .sheet-heading,.pf-dialog .pf-dlg-header,.ng-dialog .ng-dlg-header {
+  background:linear-gradient(105deg,#fffaf0,#f5e8c3);border-block-end:1px solid #dfcdaa
+}
+#sheet .sheet-row,#sheet .category-picker {border-color:var(--t2-line)}
+#sheet .sheet-row[aria-selected="true"],#sheet .record-picker-item.is-active {background-color:#e7efdd;color:#244e34}
+#plans .plan-section {
+  padding:.58rem clamp(.48rem,2.3vw,.8rem) .55rem;border:1px solid #d4bb85;border-radius:.95rem;
+  background:linear-gradient(115deg,#fff9e9e8,#fff9e9ed),var(--xh-engraving),var(--xh-card);box-shadow:var(--xh-hairline)
+}
+#plans :is(#plan-wishes-title,#plan-payments-title)::before {content:"";display:inline-block;width:1.36em;height:1.36em;margin-inline-end:.22em;vertical-align:-.29em;background:url('../assets/objects/wishes.webp') center/contain no-repeat}
+#plans #plan-payments-title::before {background-image:url('../assets/objects/subscriptions.webp')}
+#plans .budget-heading {align-items:center;flex-wrap:wrap;gap:.18rem .4rem;border-block-end:1px dashed #d5bd88;padding-block-end:.38rem}
+#plans .plan-heading-actions {min-width:0;max-width:100%;flex-wrap:wrap;gap:.18rem .38rem;margin-inline-start:auto}
+#plans .plan-presets [onclick*="'rent'"],[data-pp-preset="rent"] {--xh-preset:url('../assets/category-icons/rent.png')}
+#plans .plan-presets [onclick*="'utilities'"],[data-pp-preset="utilities"] {--xh-preset:url('../assets/category-icons/water-bill.png')}
+#plans .plan-presets [onclick*="'phone'"],[data-pp-preset="phone"] {--xh-preset:url('../assets/category-icons/phone.png')}
+#plans .plan-presets [onclick*="'internet'"],[data-pp-preset="internet"] {--xh-preset:url('../assets/category-icons/internet.png')}
+#plans .plan-presets [onclick*="'subscription'"],[data-pp-preset="subscription"] {--xh-preset:url('../assets/category-icons/subscription.png')}
+[data-pp-preset="property"] {--xh-preset:url('../assets/category-icons/property.png')}
+[data-pp-preset="investment"] {--xh-preset:url('../assets/category-icons/investing.png')}
+[data-pp-preset="salary"] {--xh-preset:url('../assets/category-icons/salary.png')}
+#plans .plan-presets .plan-pill>span[aria-hidden],.pp-preset-chip[data-pp-preset]>span[aria-hidden] {
+  display:inline-block;width:1.13rem;height:1.13rem;font-size:0;vertical-align:middle;background:var(--xh-preset) center/contain no-repeat
+}
+#settings .profile-account {
+  background:linear-gradient(100deg,#f9efcfd9,#fff7e1ab 58%,#e1e1b4bb),var(--xh-field) right center/auto 90% no-repeat,#f6eccc;
+  border:1px solid #b39758;box-shadow:var(--xh-hairline)
+}
+#settings .profile-avatar {border:2px solid #ebcf88;box-shadow:0 0 0 1px #987743}
+#settings .profile-section {border-color:#dac598;background:var(--xh-card)}
+#settings .profile-account-link {color:#2f5635}
+#settings .xh-profile-object {background:transparent;box-shadow:none;border:none}
+.xh-profile-object img {width:100%;height:100%;object-fit:contain}
+#settings #profile-theme {grid-template-columns:var(--profile-icon-col) max-content minmax(0,1fr)}
+#settings #profile-theme .profile-tool-tail {max-width:100%;min-width:0;justify-self:end}
+#settings #profile-theme-name {font-size:clamp(.73rem,3.1vw,.89rem);white-space:normal;line-height:1.22;text-align:end}
+#vip-benefits .vip-hero,#vip-plans .vip-hero {background-image:var(--xh-engraving),linear-gradient(130deg,#234c31,#4b7146);color:#fff6dc}
+#privacy-lock .privacy-hero-card,#data-privacy .dp-hero-card {border:1px solid #acb599;background-color:#f1f2df}
+#assets .assets-stage-upper,#asset-checkup .asset-checkup-deck-stage,#account-add .account-add-balance-head {
+  background:linear-gradient(100deg,#f4ebceef,#f7f0dacc),var(--xh-field) right center/auto 96% no-repeat,#e6e6c8;border-color:#baaa72
+}
+#budget-center .bc-hero-card,#monthly-review .mr2-ticket-card,#pending-hub .ph-stage,#active-hub .ah-pano-hero,
+#global-search .gs-ask-stage,#bill-search .bs-ask-hero,#recognition-settings .sc-hero-card,#help-feedback .hf-hero-card,
+#cashflow-calendar .cc-stage-hero,#cooling-pool .cp-onboard-hero,#credit-cycles .cc-stage-card,
+#invite-hub .ih-ticket,#milestones .t2-ms-hero,#about-app .ab-hero-stage,#ledger-books .lb-detail-hero-card,
+#shared-aa .aa-stage-sheet,#shared-aa .aa-hero-sheet {
+  background-color:var(--xh-card);border:1px solid #ceb986;box-shadow:var(--xh-hairline),var(--t2-shadow-soft)
+}
+#shared-aa .aa-ticket-front {background:#245237 var(--xh-engraving) repeat;color:#fff8d9;border-color:#bc9b51}
+#shared-aa .aa-ticket-stage {background:var(--xh-field) right center/88% auto no-repeat}
+#shared-aa .aa-error-art img,#shared-aa .aa-ticket-stage img[src$="/split.png"] {content:url('../assets/objects/aa.webp')}
+#gear-studio .gs-empty-stage .gs-solo-sticker {content:url('../assets/objects/gear.webp')}
+#installments .ia-cluster-main {content:url('../assets/objects/installment.webp')}
+#reimbursements .rb-cluster-main {content:url('../assets/objects/reimburse.webp')}
+#pending-hub .ph-clay-hero {content:url('../assets/objects/approval-stamp.webp')}
+#reimbursements .rb-folio-head,#gear-studio .gs-summary-head,#installments .ia-summary-head,#social-ledger .sl-summary-head {
+  border-block-end:1px dashed var(--xh-fine)
+}
+html[data-ledger-theme="theme-xihong-chequebook"] :is(.empty-state,#ledger .empty-state):not(:has(img,svg))::before {
+  content:"";display:block;position:static;width:5.1rem;height:3.25rem;margin:.08rem auto .36rem;
+  background:transparent url('../assets/empty-small.webp') center/contain no-repeat;border:0;border-radius:0;box-shadow:none
+}
+:is(#hub-data-error,#plans-error,.rb-error-card,.ia-error,.cc-error-card,.aa-error-card,.mr2-error-card) {color:var(--t2-danger-ink)}
+

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="175" viewBox="0 0 480 175" preserveAspectRatio="none">
+<defs>
+ <linearGradient id="light"><stop stop-color="#f1dcb1"/><stop offset=".56" stop-color="#eed5a5"/><stop offset="1" stop-color="#e8cfa0"/></linearGradient>
+ <pattern id="wall" width="39" height="160" patternUnits="userSpaceOnUse"><path fill="#f7eacc" d="M0 0h39v160H0z"/><path fill="url(#light)" d="M14 0h21v160H14z"/><path stroke="#fff1d3" opacity=".76" d="M35.5 0v160"/></pattern>
+ <linearGradient id="wood" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ad7555"/><stop offset=".18" stop-color="#795039"/><stop offset=".28" stop-color="#824b32"/><stop offset=".72" stop-color="#713d28"/><stop offset=".84" stop-color="#855036"/><stop offset="1" stop-color="#69412c"/></linearGradient>
+ <linearGradient id="floor" x2=".1" y2="1"><stop stop-color="#cd9c68"/><stop offset="1" stop-color="#f7e5c7"/></linearGradient>
+ <linearGradient id="jamb"><stop stop-color="#c5b39a"/><stop offset=".22" stop-color="#efdfc5"/><stop offset=".75" stop-color="#e6d8bf"/><stop offset="1" stop-color="#99846a"/></linearGradient>
+ <linearGradient id="door"><stop stop-color="#b4a18b"/><stop offset="1" stop-color="#d9c6ad"/></linearGradient>
+ <linearGradient id="hole" x2=".8" y2="1"><stop stop-color="#1c130f"/><stop offset="1" stop-color="#342018"/></linearGradient>
+</defs>
+<path fill="url(#wall)" d="M0 0h480v175H0z"/>
+<path fill="url(#floor)" d="M0 152h480v23H0z"/>
+<path fill="url(#wood)" stroke="#382019" stroke-width="1.6" d="M-1 136.8H391v26H-1z"/>
+<path fill="none" stroke="#543222" d="M0 141.5h388M0 157.5h389M0 159.5c97-2 207 1 389-1"/><path fill="none" stroke="#be8c62" stroke-width=".9" d="M0 138.9h390"/>
+<path fill="#3d302d" d="M409 0h70v152l-69 11z"/><path fill="#634b3e" d="M407 149l43-7 30 8v12l-66 6z"/>
+<path fill="url(#jamb)" stroke="#3b2c22" stroke-width="1.7" d="M378-1h37v163l-9 3h-28z"/>
+<path d="M384-1v164m18-164v164" stroke="#a0886f"/><path d="M386-1v164m20-164v164" stroke="#f3e5d1"/><path d="M407 0v164" stroke="#695540"/>
+<path fill="url(#door)" stroke="#392a21" stroke-width="1.8" d="M444-1h37v159l-37-7z"/><path fill="#c1ad97" stroke="#85725c" stroke-width="1.2" d="M460-1h22v138l-22-4z"/><path fill="none" stroke="#e4d2bc" stroke-width="1.8" d="M463-1v131l18 3"/>
+</svg>

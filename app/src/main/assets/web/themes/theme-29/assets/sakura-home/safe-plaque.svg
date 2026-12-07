@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 78">
+  <defs>
+    <linearGradient id="plqGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f6df9e"/>
+      <stop offset="100%" stop-color="#ddb160"/>
+    </linearGradient>
+    <linearGradient id="plqCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#fdf0f4"/>
+    </linearGradient>
+    <g id="miniWing">
+      <path d="M30 32 C18 22 7 15 3 18 C0 21 6 31 15 37 C7 35 2 37 4 42 C6 46 14 48 21 48 C14 49 11 53 14 57 C18 61 27 59 34 54 Z"
+            fill="#ffffff" stroke="#8a5a24" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M15 37 C20 39 25 40 29 40 M21 48 C25 48 28 47 31 46" fill="none" stroke="#bfa08e" stroke-width="1.1" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <!-- Left & Right Angel Mini-Wings -->
+  <use href="#miniWing" x="0" y="2"/>
+  <g transform="translate(228, 2) scale(-1, 1)">
+    <use href="#miniWing" x="0" y="0"/>
+  </g>
+  <!-- Central Gold-Rimmed Cream Plaque -->
+  <rect x="26" y="4" width="176" height="70" rx="14" fill="url(#plqGold)" stroke="#8a5a24" stroke-width="1.6"/>
+  <rect x="30.5" y="8.5" width="167" height="61" rx="10.5" fill="url(#plqCream)" stroke="#b3833e" stroke-width="1.1"/>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 44">
+  <!-- "True Jedi" 11-Stud Metallic Gold, Silver & Amethyst-Purple Progress Bar -->
+  <defs>
+    <linearGradient id="purpBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9e5de0"/>
+      <stop offset="50%" stop-color="#7635ba"/>
+      <stop offset="100%" stop-color="#511e8a"/>
+    </linearGradient>
+    <radialGradient id="goldOuter" cx="34%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#fff4ad"/>
+      <stop offset="38%" stop-color="#f4c43b"/>
+      <stop offset="78%" stop-color="#c68914"/>
+      <stop offset="100%" stop-color="#8b5905"/>
+    </radialGradient>
+    <linearGradient id="goldInner" x1="0.2" y1="0.1" x2="0.85" y2="0.9">
+      <stop offset="0%" stop-color="#fff8c9"/>
+      <stop offset="48%" stop-color="#f3c132"/>
+      <stop offset="100%" stop-color="#b57a0d"/>
+    </linearGradient>
+    <radialGradient id="silverOuter" cx="34%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="42%" stop-color="#d4dae4"/>
+      <stop offset="80%" stop-color="#949ead"/>
+      <stop offset="100%" stop-color="#646d7c"/>
+    </radialGradient>
+    <linearGradient id="silverInner" x1="0.2" y1="0.1" x2="0.85" y2="0.9">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#cfd6e2"/>
+      <stop offset="100%" stop-color="#8892a2"/>
+    </linearGradient>
+    <radialGradient id="purpOuter" cx="34%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#f5e6ff"/>
+      <stop offset="42%" stop-color="#c99bf5"/>
+      <stop offset="80%" stop-color="#8b4fd1"/>
+      <stop offset="100%" stop-color="#582399"/>
+    </radialGradient>
+    <linearGradient id="purpInner" x1="0.2" y1="0.1" x2="0.85" y2="0.9">
+      <stop offset="0%" stop-color="#faeeff"/>
+      <stop offset="50%" stop-color="#bf8cf0"/>
+      <stop offset="100%" stop-color="#7c3ec4"/>
+    </linearGradient>
+
+    <g id="gCoin">
+      <circle cx="0.8" cy="1.6" r="17.8" fill="#321159" opacity="0.48"/>
+      <circle cx="0" cy="0" r="17.5" fill="url(#goldOuter)" stroke="#7c4e04" stroke-width="0.8"/>
+      <circle cx="0.6" cy="1.2" r="10.8" fill="#7d4f04" opacity="0.35"/>
+      <circle cx="0" cy="-0.4" r="10.4" fill="url(#goldInner)" stroke="#9c6609" stroke-width="0.7"/>
+      <path d="M-7.4,-5.4 A8.8,8.8 0 0 1 6.2,-6.8" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" opacity="0.85"/>
+    </g>
+    <g id="sCoin">
+      <circle cx="0.8" cy="1.6" r="17.8" fill="#321159" opacity="0.45"/>
+      <circle cx="0" cy="0" r="17.5" fill="url(#silverOuter)" stroke="#5c6574" stroke-width="0.8"/>
+      <circle cx="0.6" cy="1.2" r="10.8" fill="#525a68" opacity="0.32"/>
+      <circle cx="0" cy="-0.4" r="10.4" fill="url(#silverInner)" stroke="#727c8c" stroke-width="0.7"/>
+      <path d="M-7.4,-5.4 A8.8,8.8 0 0 1 6.2,-6.8" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" opacity="0.9"/>
+    </g>
+    <g id="pCoin">
+      <circle cx="0.8" cy="1.6" r="17.8" fill="#2c0e50" opacity="0.45"/>
+      <circle cx="0" cy="0" r="17.5" fill="url(#purpOuter)" stroke="#552295" stroke-width="0.8"/>
+      <circle cx="0.6" cy="1.2" r="10.8" fill="#4c1c88" opacity="0.32"/>
+      <circle cx="0" cy="-0.4" r="10.4" fill="url(#purpInner)" stroke="#6e32b5" stroke-width="0.7"/>
+      <path d="M-7.4,-5.4 A8.8,8.8 0 0 1 6.2,-6.8" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" opacity="0.9"/>
+    </g>
+  </defs>
+
+  <!-- Purple capsule stud holder base -->
+  <rect x="2" y="2" width="464" height="40" rx="20" fill="url(#purpBar)" stroke="#4a1a80" stroke-width="1.2"/>
+  <path d="M22,4.2 H446" fill="none" stroke="#cfa6ff" stroke-width="1.4" stroke-linecap="round" opacity="0.65"/>
+
+  <!-- 11 Gleaming 3D 1x1 Stud Coins (8 Gold + 2 Silver + 1 Amethyst Purple) -->
+  <use href="#gCoin" x="24" y="22"/>
+  <use href="#gCoin" x="66" y="22"/>
+  <use href="#gCoin" x="108" y="22"/>
+  <use href="#gCoin" x="150" y="22"/>
+  <use href="#gCoin" x="192" y="22"/>
+  <use href="#gCoin" x="234" y="22"/>
+  <use href="#gCoin" x="276" y="22"/>
+  <use href="#gCoin" x="318" y="22"/>
+  <use href="#sCoin" x="360" y="22"/>
+  <use href="#sCoin" x="402" y="22"/>
+  <use href="#pCoin" x="444" y="22"/>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 124" fill="none">
+  <defs>
+    <linearGradient id="pd-gold" x1="0" y1="0" x2="768" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A86E16"/>
+      <stop offset="0.18" stop-color="#FFF4BD"/>
+      <stop offset="0.5" stop-color="#DDA43E"/>
+      <stop offset="0.82" stop-color="#FFF4BD"/>
+      <stop offset="1" stop-color="#A86E16"/>
+    </linearGradient>
+    <linearGradient id="pd-gold-v" x1="0" y1="0" x2="0" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF5C2"/>
+      <stop offset="0.35" stop-color="#E4AF48"/>
+      <stop offset="0.75" stop-color="#9A6312"/>
+      <stop offset="1" stop-color="#FFE08C"/>
+    </linearGradient>
+    <linearGradient id="pd-jade" x1="0" y1="12" x2="0" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#112D38"/>
+      <stop offset="0.45" stop-color="#0B1F28"/>
+      <stop offset="1" stop-color="#061218"/>
+    </linearGradient>
+    <radialGradient id="pd-center-glow" cx="0.5" cy="0.35" r="0.38">
+      <stop offset="0" stop-color="#286B78" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#061218" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Main dark-jade palace dock silhouette with raised central arch -->
+  <path d="M0 24C0 17.4 5.4 12 12 12H292C312 12 324 2 384 2C444 2 456 12 476 12H756C762.6 12 768 17.4 768 24V124H0V24Z" fill="url(#pd-jade)"/>
+  <path d="M0 24C0 17.4 5.4 12 12 12H292C312 12 324 2 384 2C444 2 456 12 476 12H756C762.6 12 768 17.4 768 24V124H0V24Z" fill="url(#pd-center-glow)"/>
+
+  <!-- Double Tang gilt-bronze top cornice -->
+  <path d="M2 24C2 17.4 7.4 12 14 12H292C312 12 324 2 384 2C444 2 456 12 476 12H754C760.6 12 766 17.4 766 24" stroke="url(#pd-gold)" stroke-width="3.6"/>
+  <path d="M10 27C10 21.5 14.5 17 20 17H295C315 17 327 7.5 384 7.5C441 7.5 453 17 473 17H748C753.5 17 758 21.5 758 27" stroke="#FFEAA0" stroke-opacity="0.42" stroke-width="1.1"/>
+
+  <!-- Subtle bottom golden base rail & central cauldron plinth -->
+  <line x1="0" y1="121.5" x2="768" y2="121.5" stroke="url(#pd-gold)" stroke-width="2.5"/>
+  <path d="M300 122L314 108H454L468 122H300Z" fill="url(#pd-gold-v)" fill-opacity="0.32" stroke="#E6B24E" stroke-opacity="0.65" stroke-width="1.1"/>
+
+  <!-- Sculpted Tang Ruyi Cloud-Scrolls at left & right palace corners -->
+  <path d="M0 54C8 34 22 22 44 16C30 24 22 34 20 48C28 42 38 44 40 54C42 64 32 72 22 68C14 65 12 58 14 52C6 60 4 74 8 90C12 104 26 112 48 116L36 123H0V54Z" fill="url(#pd-gold-v)" stroke="#5A3508" stroke-width="1"/>
+  <path d="M768 54C760 34 746 22 724 16C738 24 746 34 748 48C740 42 730 44 728 54C726 64 736 72 746 68C754 65 756 58 754 52C762 60 764 74 760 90C756 104 742 112 720 116L732 123H768V54Z" fill="url(#pd-gold-v)" stroke="#5A3508" stroke-width="1"/>
+</svg>

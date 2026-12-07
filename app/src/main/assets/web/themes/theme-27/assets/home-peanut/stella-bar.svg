@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 64" fill="none">
+  <defs>
+    <filter id="starDrop" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="2" stdDeviation="1.6" flood-color="#140e04" flood-opacity="0.72"/>
+    </filter>
+    <!-- Large plump 3D 10-facet Stella Star centered at (0,0), radius 29 -->
+    <g id="stellaStar" filter="url(#starDrop)">
+      <polygon points="0,0 0,-29 7.8,-10.7" fill="#dc9f24"/>
+      <polygon points="0,0 7.8,-10.7 27.6,-9" fill="#ffec94"/>
+      <polygon points="0,0 27.6,-9 12.6,4.1" fill="#c58718"/>
+      <polygon points="0,0 12.6,4.1 17.1,23.5" fill="#f5c648"/>
+      <polygon points="0,0 17.1,23.5 0,13.2" fill="#a66c0e"/>
+      <polygon points="0,0 0,13.2 -17.1,23.5" fill="#e2ad30"/>
+      <polygon points="0,0 -17.1,23.5 -12.6,4.1" fill="#b77b13"/>
+      <polygon points="0,0 -12.6,4.1 -27.6,-9" fill="#fad868"/>
+      <polygon points="0,0 -27.6,-9 -7.8,-10.7" fill="#d39620"/>
+      <polygon points="0,0 -7.8,-10.7 0,-29" fill="#fff5b2"/>
+      <polygon points="0,-29 7.8,-10.7 27.6,-9 12.6,4.1 17.1,23.5 0,13.2 -17.1,23.5 -12.6,4.1 -27.6,-9 -7.8,-10.7"
+               fill="none" stroke="#2a1b06" stroke-width="2.4" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <!-- 8 large, shoulder-to-shoulder 3D golden Stella Stars -->
+  <use href="#stellaStar" x="32" y="32"/>
+  <use href="#stellaStar" x="93.5" y="32"/>
+  <use href="#stellaStar" x="155" y="32"/>
+  <use href="#stellaStar" x="216.5" y="32"/>
+  <use href="#stellaStar" x="278" y="32"/>
+  <use href="#stellaStar" x="339.5" y="32"/>
+  <use href="#stellaStar" x="401" y="32"/>
+  <use href="#stellaStar" x="462.5" y="32"/>
+</svg>

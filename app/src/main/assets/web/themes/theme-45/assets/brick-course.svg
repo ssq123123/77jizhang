@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 25" width="192" height="25">
+  <defs>
+    <linearGradient id="shine" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".64"/><stop offset=".15" stop-color="#fff" stop-opacity=".12"/><stop offset=".7" stop-color="#222" stop-opacity="0"/><stop offset="1" stop-opacity=".28"/></linearGradient>
+    <pattern id="studs" patternUnits="userSpaceOnUse" width="24" height="25"><ellipse cx="12" cy="13" rx="7" ry="6" fill="#000" opacity=".17"/><ellipse cx="11.7" cy="11" rx="7" ry="5.7" fill="#fff" opacity=".27"/><path d="M6 10q2-4 7-3.8" stroke="#fff" fill="none" opacity=".68" stroke-linecap="round"/></pattern>
+  </defs>
+  <path fill="#dd3927" d="M0 0h48v25H0z"/><path fill="#ffbc16" d="M48 0h48v25H48z"/><path fill="#27945b" d="M96 0h24v25H96z"/><path fill="#1e77bf" d="M120 0h48v25h-48z"/><path fill="#8848af" d="M168 0h24v25h-24z"/>
+  <path fill="url(#shine)" d="M0 0h192v25H0z"/><path fill="url(#studs)" d="M0 0h192v25H0z"/><path d="M.5 0v25m48-25v25m48-25v25m24-25v25m48-25v25" stroke="#532e31" opacity=".27"/>
+</svg>

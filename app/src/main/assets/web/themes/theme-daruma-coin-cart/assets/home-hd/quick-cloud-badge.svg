@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 118 50" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="qcGold" x1="0" y1="3" x2="0" y2="47" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF8E3"/>
+      <stop offset="48%" stop-color="#F2D492"/>
+      <stop offset="100%" stop-color="#CA9335"/>
+    </linearGradient>
+  </defs>
+  <path d="M26 10 C31 4 44 3 52 8 C58 3 72 3 78 9 C87 5 98 9 101 18 C110 19 115 25 114 32 C113 39 106 43 97 43 C91 47 79 47 72 44 C64 48 51 48 44 44 C35 47 23 46 19 41 C9 41 3 36 4 28 C4 21 11 16 19 16 C20 12 23 10 26 10 Z"
+        fill="url(#qcGold)" stroke="#684310" stroke-width="2"/>
+  <path d="M24 16 C32 10 46 10 54 14 M68 13 C77 9 90 12 95 19 M16 28 C12 25 14 20 20 20 M98 36 C104 36 107 32 104 27"
+        stroke="#FFFDF4" stroke-width="1.6" stroke-linecap="round" opacity="0.8"/>
+</svg>

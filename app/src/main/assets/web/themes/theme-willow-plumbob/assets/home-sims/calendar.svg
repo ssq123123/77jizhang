@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <filter id="calSh" x="-16%" y="-14%" width="132%" height="136%">
+      <feDropShadow dx="0" dy="9" stdDeviation="7" flood-color="#22567a" flood-opacity="0.2"/>
+    </filter>
+    <linearGradient id="q1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9ad9ff"/>
+      <stop offset="100%" stop-color="#5ab8fa"/>
+    </linearGradient>
+    <linearGradient id="q2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9bf257"/>
+      <stop offset="100%" stop-color="#4ccf38"/>
+    </linearGradient>
+    <linearGradient id="q3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#bce6ff"/>
+      <stop offset="100%" stop-color="#7dc3f5"/>
+    </linearGradient>
+    <linearGradient id="q4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e5f2fc"/>
+    </linearGradient>
+    <clipPath id="boardClip">
+      <rect x="28" y="28" width="200" height="200" rx="34"/>
+    </clipPath>
+  </defs>
+  <g filter="url(#calSh)">
+    <!-- 3D White-Blue Rounded Base -->
+    <rect x="28" y="34" width="200" height="200" rx="34" fill="#b4d4ec"/>
+    <g clip-path="url(#boardClip)">
+      <!-- Top-Left: Spring Sun & Fluffy Cloud -->
+      <rect x="28" y="28" width="100" height="100" fill="url(#q1)"/>
+      <circle cx="67" cy="67" r="18" fill="#ffd93b"/>
+      <g stroke="#ffe76b" stroke-width="4" stroke-linecap="round">
+        <line x1="67" y1="41" x2="67" y2="45"/><line x1="67" y1="89" x2="67" y2="93"/>
+        <line x1="41" y1="67" x2="45" y2="67"/><line x1="89" y1="67" x2="93" y2="67"/>
+        <line x1="49" y1="49" x2="52" y2="52"/><line x1="82" y1="82" x2="85" y2="85"/>
+      </g>
+      <path d="M62 102 C53 102 47 96 47 88 C47 81 52 75 59 75 C62 67 70 62 79 62 C90 62 99 70 99 81 C105 82 110 87 110 93 C110 98 105 102 99 102 Z" fill="#ffffff"/>
+
+      <!-- Top-Right: Summer Radiant Sun -->
+      <rect x="128" y="28" width="100" height="100" fill="url(#q2)"/>
+      <circle cx="178" cy="78" r="22" fill="#ffd426" stroke="#fff394" stroke-width="3"/>
+      <g stroke="#ffe869" stroke-width="5" stroke-linecap="round">
+        <line x1="178" y1="43" x2="178" y2="49"/><line x1="178" y1="107" x2="178" y2="113"/>
+        <line x1="143" y1="78" x2="149" y2="78"/><line x1="207" y1="78" x2="213" y2="78"/>
+        <line x1="153" y1="53" x2="158" y2="58"/><line x1="198" y1="98" x2="203" y2="103"/>
+        <line x1="203" y1="53" x2="198" y2="58"/><line x1="158" y1="98" x2="153" y2="103"/>
+      </g>
+
+      <!-- Bottom-Left: Winter Snowflake & Autumn Maple Accent -->
+      <rect x="28" y="128" width="100" height="100" fill="url(#q3)"/>
+      <g stroke="#ffffff" stroke-width="4.5" stroke-linecap="round">
+        <line x1="68" y1="152" x2="68" y2="200"/>
+        <line x1="47" y1="164" x2="89" y2="188"/>
+        <line x1="89" y1="164" x2="47" y2="188"/>
+      </g>
+      <!-- Warm coral-orange autumn leaf on top-right of snow tile -->
+      <path d="M96 144 C108 144 114 154 108 166 C102 174 90 172 86 164 C84 154 88 144 96 144 Z" fill="#ff7043"/>
+      <line x1="88" y1="166" x2="104" y2="150" stroke="#ffe0b2" stroke-width="2.4" stroke-linecap="round"/>
+
+      <!-- Bottom-Right: Mini Calendar Grid -->
+      <rect x="128" y="128" width="100" height="100" fill="url(#q4)"/>
+      <rect x="140" y="140" width="76" height="16" rx="6" fill="#ff6d59"/>
+      <g fill="#64a8e8">
+        <rect x="143" y="164" width="13" height="11" rx="3"/>
+        <rect x="162" y="164" width="13" height="11" rx="3"/>
+        <rect x="181" y="164" width="13" height="11" rx="3" fill="#2cc947"/>
+        <rect x="200" y="164" width="13" height="11" rx="3"/>
+        <rect x="143" y="181" width="13" height="11" rx="3"/>
+        <rect x="162" y="181" width="13" height="11" rx="3" fill="#ff8f3d"/>
+        <rect x="181" y="181" width="13" height="11" rx="3"/>
+        <rect x="200" y="181" width="13" height="11" rx="3"/>
+        <rect x="143" y="198" width="13" height="11" rx="3"/>
+        <rect x="162" y="198" width="13" height="11" rx="3"/>
+        <rect x="181" y="198" width="13" height="11" rx="3" fill="#2cc947"/>
+      </g>
+
+      <!-- Clean white cross divider & outer gloss frame -->
+      <line x1="128" y1="28" x2="128" y2="228" stroke="#ffffff" stroke-width="5"/>
+      <line x1="28" y1="128" x2="228" y2="128" stroke="#ffffff" stroke-width="5"/>
+    </g>
+    <rect x="28" y="28" width="200" height="200" rx="34" fill="none" stroke="#ffffff" stroke-width="5"/>
+  </g>
+</svg>

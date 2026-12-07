@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 50" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="cta-red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#db3826"/>
+      <stop offset="48%" stop-color="#b11f13"/>
+      <stop offset="100%" stop-color="#7c1109"/>
+    </linearGradient>
+    <linearGradient id="cta-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbe29c"/>
+      <stop offset="50%" stop-color="#d99f3c"/>
+      <stop offset="100%" stop-color="#9c6718"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="134" height="48" rx="24" fill="url(#cta-red)" stroke="#630d06" stroke-width="1.8"/>
+  <rect x="3.8" y="3.8" width="128.4" height="42.4" rx="21.2" fill="none" stroke="url(#cta-gold)" stroke-width="1.8"/>
+  <path d="M22 7.5 H114" stroke="#ffaea0" stroke-width="1.4" stroke-linecap="round" opacity="0.45"/>
+</svg>

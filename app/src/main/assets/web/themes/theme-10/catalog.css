@@ -1,0 +1,11 @@
+#theme-list .mj-catalog {
+  position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;
+  box-sizing:border-box;min-height:8.1rem;padding:1rem 1.2rem;color:#fffbed;
+  background:linear-gradient(90deg,#173828f2,#214633da 49%,#264b3830),url('assets/table-small.webp') center/cover;
+  border:1px solid #a9925b;border-radius:1rem;box-shadow:inset 0 0 0 2px #e1c88b67;text-align:start;
+}
+.mj-catalog .mj-catalog-copy {position:relative;z-index:1;max-width:62%;display:grid;gap:.42rem;justify-items:start;color:#fffbe9;font-size:.8rem}
+.mj-catalog strong {font:750 1.22rem/1.3 system-ui,sans-serif}
+.mj-catalog b:not([hidden]) {display:inline-block;padding:.07rem .42rem;border-radius:.35rem;background:#ffefc7;color:#284a33;font-size:.68rem}
+#theme-list .mj-catalog img {position:absolute;inset:auto 2.8% 3% auto;width:35%;max-height:91%;object-fit:contain;pointer-events:none;filter:drop-shadow(0 2px 3px #18291e88)}
+#theme-preview[data-preview-theme="theme-10"] .t2-stage-aura {background:#245039 url('assets/table-small.webp') center/cover}

@@ -1,0 +1,415 @@
+/* The unit is one pixel of the approved 1024-wide painting. Art always scales uniformly. */
+html[data-ledger-theme="theme-northsea-birch-harbor"] {
+  --u: min(calc(100vw / 1024), calc(var(--native-page-max-width, 560px) / 1024));
+  --nb-fjord-ink: #121c28;
+  --nb-type: "Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif;
+  --nb-print: "Noto Serif CJK SC", "Songti SC", SimSun, serif;
+  --nb-wall: url('./assets/home-fjord/wallpaper.webp');
+  --budget-nav-height: calc(146 * var(--u));
+  --budget-nav-lift: 0px;
+  --budget-nav-clearance: calc(var(--budget-nav-height) + 1rem);
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] .tab-window.home-window {
+  --home-status-scene-content: none; --home-status-tint: transparent;
+  background: url('./assets/home-fjord/scene-header.webp') center top / min(100%, var(--native-page-max-width, 560px)) auto no-repeat, #f2eee8;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] .tab-window.home-window::before, html[data-ledger-theme="theme-northsea-birch-harbor"] .tab-window.home-window::after, html[data-ledger-theme="theme-northsea-birch-harbor"].native-app .tab-live .tab-window.home-window::after,
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home.service-home::before { content: none; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] .tab-window.home-window > #home.service-home {
+  --hub-edge: 0px; --hub-gap: calc(16 * var(--u));
+  box-sizing: border-box; padding: 0; color: var(--nb-fjord-ink); font-family: var(--nb-type);
+  top: 0; background: #eee9e2 var(--nb-wall) center top / 100% auto repeat-y;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .nb-fjord-header {
+  display: block; inline-size: 100%; block-size: calc(258 * var(--u));
+  max-inline-size: none; object-fit: cover; object-position: 50% 56%;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-search-zone {
+  position: relative; top: auto; z-index: 1; display: block; padding: 0; background: none;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-search-capsule {
+  position: relative; display: grid; grid-template-columns: minmax(0,1fr) 22%; align-items: center;
+  inline-size: 100%; block-size: calc(85 * var(--u)); min-block-size: 0;
+  box-sizing: border-box; padding: 0 2.7% 0 12.1%; gap: 0; isolation: isolate;
+  border: 0; border-radius: 0; box-shadow: none;
+  background: none;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-search-capsule::before {
+  content: ''; position: absolute; inset: -4% 0; z-index: -1; pointer-events: none;
+  background: url('./assets/home-fjord/frame-search.webp') center / 100% auto no-repeat;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-omni-icon { display: none; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-omni-copy {
+  min-inline-size: 0; padding: 0; color: #28241e;
+  font: 720 calc(26 * var(--u))/1.15 var(--nb-type); letter-spacing: 0; white-space: nowrap;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-omni-cta {
+  display: grid; place-items: center; padding: 0; margin: 0;
+  height: auto; border: 0; box-shadow: none; background: none; color: #fffdf8;
+  font: 780 calc(31 * var(--u))/1 var(--nb-type); letter-spacing: .04em;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-quick-rail {
+  display: grid; grid-template-columns: 78fr 249fr 250fr 326fr;
+  align-items: center; gap: calc(15 * var(--u)); padding: 0 3.3% 0 3.85%;
+  block-size: calc(51 * var(--u)); overflow: visible;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-rail-label {
+  margin: 0; color: #211e1b; opacity: 1; font: 800 calc(29 * var(--u))/1 var(--nb-type);
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-rail-chip {
+  display: grid; position: relative; isolation: isolate; place-items: center; inline-size: 100%; min-inline-size: 0;
+  block-size: 100%; min-block-size: 0; padding: 0; background: none;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-rail-face {
+  --tag: url('./assets/home-fjord/rail-capsule.webp');
+  position: relative; display: flex; align-items: center; justify-content: center;
+  box-sizing: border-box; inline-size: 100%; block-size: 100%;
+  padding: 0 7.5% 0 25%; gap: 0; border: 0; border-radius: 0; box-shadow: none;
+  background: var(--tag) center / contain no-repeat; color: #1c1915;
+  font: 750 calc(20.5 * var(--u))/1 var(--nb-type); letter-spacing: -.025em;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-rail-chip:nth-of-type(2) .hub-rail-face { --tag: url('./assets/home-fjord/rail-import.webp'); }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-rail-chip:nth-of-type(3) .hub-rail-face { --tag: url('./assets/home-fjord/rail-voyage.webp'); padding-inline: 24% 6%; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-rail-face :is(svg,.hub-rail-dot) { display: none; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-rail-chip:first-of-type::before, html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-rail-chip:last-of-type::before {
+  content: ''; position: absolute; z-index: -1; pointer-events: none;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-rail-chip:first-of-type::before {
+  left: calc(-34 * var(--u)); top: 31%; width: calc(56 * var(--u)); height: calc(28 * var(--u));
+  background: url('./assets/home-fjord/rail-knot.webp') center / contain no-repeat;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-rail-chip:last-of-type::before {
+  right: calc(-32 * var(--u)); top: 43%; width: calc(50 * var(--u)); height: calc(15 * var(--u));
+  background: url('./assets/home-fjord/rail-tail.webp') center / contain no-repeat;
+}
+
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-primary {
+  z-index: 1; display: grid; grid-template-columns: repeat(4,minmax(0,1fr));
+  align-items: stretch; box-sizing: border-box; gap: calc(11 * var(--u));
+  block-size: calc(216 * var(--u)); padding: 0 2.9%; background: transparent;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-primary .hub-service {
+  display: grid; grid-template: minmax(0,1fr) calc(41 * var(--u)) / minmax(0,1fr);
+  justify-items: center; align-items: end; gap: 0; min-height: 0; height: 100%;
+  padding: calc(11 * var(--u)) 0 calc(18 * var(--u)); border: 0; border-radius: 0;
+  isolation: isolate; background: none;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-primary .hub-service::before {
+  content: ''; position: absolute; inset: calc(-4 * var(--u)) 0; z-index: -1; pointer-events: none;
+  background: url('./assets/home-fjord/plaque.webp') center / contain no-repeat;
+  transform: rotate(var(--cut-roll,0deg));
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-primary .hub-service .hub-icon, html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-services .hub-service .hub-icon {
+  display: block; position: relative; justify-self: center; align-self: end;
+  width: min(100%,calc(var(--w) * var(--u))); height: calc(var(--h) * var(--u));
+  padding: 0; margin: 0; aspect-ratio: auto; border: 0; border-radius: 0; box-shadow: none; background: transparent;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-service .hub-icon > img {
+  position: absolute; inset: 0; display: block; min-width: 0; min-height: 0;
+  width: 100%; height: 100%; object-fit: contain; object-position: center bottom;
+  filter: drop-shadow(calc(1 * var(--u)) calc(2.5 * var(--u)) calc(2 * var(--u)) rgb(55 41 24 / .22));
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home [data-service="books"] { --w: 153; --h: 137; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home [data-service="books"] .hub-icon > img { transform: rotate(-8deg); }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home [data-service="aa"] { --w: 173; --h: 138; --cut-roll: -3deg; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home [data-service="reimburse"] { --w: 161; --h: 139; --cut-roll: 4deg; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home [data-service="reimburse"] .hub-icon > img { transform: rotate(-5deg); }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home [data-service="budget"] { --w: 163; --h: 139; --cut-roll: -2deg; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-primary .hub-service .hub-label, html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-services .hub-service .hub-label {
+  align-self: start; max-width: 100%; min-width: 0; margin: 0; padding: 0;
+  border: 0; border-radius: 0; color: #191b1a; background: none; text-align: center; white-space: nowrap;
+  font: 780 calc(32 * var(--u))/1.18 var(--nb-type); letter-spacing: .015em;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-primary .hub-service .hub-label { align-self: center; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-service .hub-badge:not([hidden]) { top: 0; right: 0; left: auto; z-index: 1; }
+
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-body {
+  position: relative; margin: 0; padding: 0 0 var(--budget-nav-clearance);
+  min-height: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-services {
+  position: relative; z-index: 1; isolation: isolate; box-sizing: border-box;
+  display: grid; grid-template: repeat(2,minmax(0,1fr)) / repeat(5,minmax(0,1fr));
+  align-items: stretch; gap: 0; height: calc(320 * var(--u));
+  margin: calc(-7 * var(--u)) 0 0; padding: calc(12 * var(--u)) 4.65% calc(20 * var(--u));
+  border: 0; border-radius: 0; box-shadow: none;
+  background: none;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-services::before {
+  content: ''; position: absolute; inset: calc(-5 * var(--u)) 0; z-index: -1; pointer-events: none;
+  background: url('./assets/home-fjord/board-services.webp') center / 99.5% auto no-repeat;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-services .hub-service {
+  display: grid; grid-template: minmax(0,1fr) calc(32 * var(--u)) / minmax(0,1fr); align-items: end; justify-items: center;
+  gap: 0; min-height: 0; height: 100%; padding: 0; border: 0; border-radius: 0; background: transparent;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-services .hub-service .hub-label { font-size: calc(25 * var(--u)); line-height: 1.18; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-services .hub-service:nth-child(n+6) { padding-bottom: calc(6 * var(--u)); }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home [data-service="iou"] { --w: 133; --h: 98; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home [data-service="installment"] { --w: 157; --h: 98; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home [data-service="subscriptions"] { --w: 143; --h: 111; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home [data-service="wishes"] { --w: 93; --h: 113; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home [data-service="calendar"] { --w: 136; --h: 115; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home [data-service="gift"] { --w: 172; --h: 99; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home [data-service="gear"] { --w: 158; --h: 98; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home [data-service="stats"] { --w: 152; --h: 110; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home [data-service="credit"] { --w: 126; --h: 83; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home [data-service="cooling"] { --w: 158; --h: 104; }
+
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-cockpit {
+  margin: calc(-18 * var(--u)) 0 0; border: 0; border-radius: 0; box-shadow: none; background: none;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home #hub-month-budget:not([hidden]) { display: block; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home #hub-month-budget, html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-cockpit[data-has-dock] #hub-month-budget {
+  position: relative; overflow: visible; z-index: 0;
+  border: 0; border-radius: 0; background: none; box-shadow: none;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-cockpit::after, html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-cockpit-stage::after, html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-cockpit-seam { display: none; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-stage-btn {
+  display: grid; position: relative; isolation: isolate; width: 100%; padding: 0;
+  grid-template-columns: minmax(0,1fr); grid-template-rows: calc(87 * var(--u)) calc(98 * var(--u)) auto;
+  gap: 0; min-height: calc(340 * var(--u)); border: 0; text-align: start; color: var(--nb-fjord-ink);
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-stage-btn::before {
+  content: ''; position: absolute; z-index: -1; inset: 0 0 auto; height: calc(341 * var(--u));
+  background: url('./assets/home-fjord/frame-cockpit.webp') center top / contain no-repeat; pointer-events: none;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-stage-eyebrow {
+  display: flex; align-self: center; align-items: center; justify-content: space-between;
+  min-width: 0; margin: calc(12 * var(--u)) 0 0; padding: 0 6.6% 0 10%; gap: calc(12 * var(--u));
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-eyebrow-left { display: flex; align-items: center; gap: calc(26 * var(--u)); }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-stage-title { color: #14202a; font: 850 calc(37 * var(--u))/1.07 var(--nb-print); white-space: nowrap; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-status-chip[class] {
+  display: inline-flex; align-items: center; justify-content: center; gap: calc(7 * var(--u));
+  height: calc(39 * var(--u)); padding: 0 calc(20 * var(--u)); box-sizing: border-box;
+  border: 0; border-radius: 0; color: #201e1a; box-shadow: none;
+  background: url('./assets/home-fjord/status-plaque.webp') center / contain no-repeat;
+  font: 740 calc(19 * var(--u))/1 var(--nb-type);
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-status-chip i { width: calc(13 * var(--u)); height: calc(13 * var(--u)); background: #167445; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-status-chip.is-danger i { background: #a52e29; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-status-chip.is-butter i { background: #b87f28; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-stage-total {
+  display: inline-flex; align-items: center; gap: calc(11 * var(--u)); margin-inline-start: auto;
+  color: #191b1e; font: 740 calc(25 * var(--u))/1 var(--nb-type); white-space: nowrap;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-stage-total b { color: inherit; font: 780 calc(30 * var(--u))/1 Arial, sans-serif; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-stage-total svg { width: calc(23 * var(--u)); height: calc(23 * var(--u)); color: inherit; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-cp-hero, html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-cp-hero:has(.hub-hero-figure.is-long) {
+  position: static; display: grid; grid-template-columns: 30.5% 29% minmax(0,1fr);
+  align-items: start; gap: 0; margin: 0; padding: calc(4 * var(--u)) 0 0 8%; min-width: 0;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-hero-main {
+  grid-area: 1/1; min-width: 0; align-self: start; position: relative;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-hero-main::after {
+  content: ''; position: absolute; right: 0; top: 18%; height: 75%;
+  border-inline-end: max(1px,calc(1.2 * var(--u))) solid #968e82;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-safe-cluster { display: contents; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-safe-plinth {
+  grid-area: 1/2; min-width: 0; align-items: flex-start; justify-content: flex-start;
+  align-self: start; margin: 0; padding: 0 0 0 calc(32 * var(--u));
+  border: 0; border-radius: 0; box-shadow: none; background: none;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-hero-caption, html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-safe-top {
+  display: flex; align-items: baseline; justify-content: flex-start; gap: 0;
+  color: #182027; margin: 0 0 calc(4 * var(--u)); font: 760 calc(24 * var(--u))/1.18 var(--nb-type);
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-safe-top em { color: inherit; font: inherit; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-hero-caption { padding-inline-start: calc(11 * var(--u)); }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-safe-top em::before { content: '·'; margin-inline: .05em; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-hero-figure, html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-safe-val {
+  display: inline-flex; align-items: baseline; color: #101b2a;
+  font: 790 calc(59 * var(--u))/1 Arial, sans-serif; letter-spacing: -.003em; white-space: nowrap;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-safe-val { font-size: calc(51 * var(--u)); }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-hero-figure.is-long { font-size: calc(40 * var(--u)); }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-hero-figure :is(.hub-fig-int,.hub-fig-dec,.hub-fig-sym),
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-safe-val :is(.hub-fig-int,.hub-fig-dec,.hub-fig-sym) {
+  margin: 0; padding: 0; font: inherit; color: inherit; letter-spacing: inherit;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-hero-figure .hub-fig-sym, html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-safe-val .hub-fig-sym { font-size: .83em; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-hero-figure.is-danger { color: #9d3128; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .is-over .hub-hero-caption {
+  align-items: center; min-height: calc(28 * var(--u)); padding-inline-start: 0;
+  font-size: calc(20 * var(--u)); letter-spacing: -.025em;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-cp-hero .hub-clay-art, html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-cp-hero:has(.hub-hero-figure.is-long) .hub-clay-art {
+  display: block; position: absolute; grid-area: auto; z-index: 0; inset: auto 4.55% auto auto;
+  top: calc(69 * var(--u)); width: 34.5%; max-width: none; height: calc(208 * var(--u));
+  object-fit: contain; object-position: right bottom; margin: 0; filter: none; pointer-events: none;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-ruler-block {
+  position: relative; display: block; min-width: 0; padding: 0 0 calc(13 * var(--u));
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-ruler-wrap {
+  position: relative; width: 37.3%; height: calc(89 * var(--u)); margin: 0 0 0 8.8%;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-ruler-track {
+  position: absolute; inset: auto auto calc(14 * var(--u)) 0;
+  width: calc(443 * var(--u)); height: calc(18 * var(--u)); overflow: visible;
+  border: 0; border-radius: 0; box-shadow: none;
+  background:
+    url('./assets/home-fjord/ruler-dot.webp') left center / calc(15 * var(--u)) auto no-repeat,
+    url('./assets/home-fjord/ruler-dot.webp') right center / calc(15 * var(--u)) auto no-repeat,
+    url('./assets/home-fjord/ruler-fill.webp') center / calc(100% - 16 * var(--u)) auto no-repeat;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-ruler-track::after {
+  content: ''; position: absolute; left: 94.5%; bottom: calc(-5 * var(--u));
+  width: calc(105 * var(--u)); height: calc(76 * var(--u));
+  background: url('./assets/home-fjord/ruler-anchor.webp') left bottom / contain no-repeat;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-ruler-track > :is(.hub-ruler-ticks,.toy25-calendar-fill) { display: none; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-ruler-burn {
+  display: block; position: absolute; overflow: hidden; height: 100%;
+  border: 0; border-radius: 0; box-shadow: none; background: none;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-ruler-burn::before {
+  content: ''; position: absolute; inset: 0 auto 0 calc(8 * var(--u)); width: calc(427 * var(--u));
+  background: url('./assets/home-fjord/ruler-fill.webp') center / 100% auto no-repeat; filter: saturate(1.25);
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-ruler-reserved { top: 100%; height: 2px; background: #966f41; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-ruler-pin {
+  inset-block: auto calc(13 * var(--u)); display: flex; align-items: center;
+  gap: 0; transform: translateX(-50%);
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-pin-tag {
+  display: grid; place-items: center; min-width: calc(111 * var(--u)); height: calc(38 * var(--u));
+  box-sizing: border-box; padding: 0 calc(9 * var(--u)) calc(6 * var(--u)); margin: 0;
+  border: 0; box-shadow: none; border-radius: 0; color: #fff;
+  background: url('./assets/home-fjord/today-tag.webp') center / contain no-repeat;
+  font: 680 calc(19 * var(--u))/1 var(--nb-type); white-space: nowrap;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-pin-dot {
+  width: calc(47 * var(--u)); height: calc(39 * var(--u)); margin-top: calc(-2 * var(--u));
+  border: 0; border-radius: 0; box-shadow: none;
+  background: url('./assets/home-fjord/ruler-pin.webp') center / contain no-repeat;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-story-row {
+  display: flex; align-items: center; justify-content: center; flex-wrap: wrap;
+  box-sizing: border-box; min-height: calc(51 * var(--u)); margin-inline: 7.5%; padding: calc(4 * var(--u)) 0 0;
+  gap: 0 .28em; color: #1b1b1b; font: 740 calc(23 * var(--u))/1.2 var(--nb-type);
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-story-row :is(b,small,.hub-story-sep) { font: inherit; color: inherit; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-stage-btn:has(.hub-env-strip) .hub-env-strip { grid-column: 1/-1; margin: calc(6 * var(--u)) 4% 0; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-stage-btn.is-unconfigured {
+  display: grid; grid-template: calc(87 * var(--u)) calc(186 * var(--u)) calc(53 * var(--u)) / minmax(0,1fr);
+  align-items: center; gap: 0; padding: 0 8% calc(14 * var(--u)); box-sizing: border-box;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-unconf-copy { display: contents; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-unconf-title {
+  grid-area: 1/1; margin: calc(9 * var(--u)) 0 0 2%; color: var(--nb-fjord-ink);
+  font: 800 calc(30 * var(--u))/1.15 var(--nb-type);
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-unconf-sub {
+  grid-area: 2/1; align-self: start; max-width: 59%; margin-top: calc(22 * var(--u));
+  color: #1b2c39; font: 620 max(.68rem,calc(24 * var(--u)))/1.46 var(--nb-type);
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-unconf-art {
+  position: absolute; grid-area: auto; top: calc(70 * var(--u)); right: 4.55%;
+  width: 34.5%; height: calc(208 * var(--u)); object-fit: contain; object-position: right bottom;
+  margin: 0; filter: none; pointer-events: none;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .is-unconfigured .hub-micro-pill {
+  grid-area: 3/1; justify-self: center; height: auto; padding: 0; gap: .3em;
+  background: none; color: #153b58; border: 0; box-shadow: none;
+  font: 750 calc(25 * var(--u))/1.2 var(--nb-type);
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-cockpit-dock { margin: calc(4 * var(--u)) 3% calc(12 * var(--u)); background: #f4efe5 var(--nb-wall) center / cover; }
+
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home.service-home .hub-channel {
+  display: block; box-sizing: border-box; padding: 0; margin: 0;
+  border: 0; border-radius: 0; background: none; box-shadow: none;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home.service-home .hub-sticky-head {
+  --bar-h: calc(71 * var(--u));
+  display: grid; grid-template-columns: 26.5% minmax(0,1fr); align-items: center;
+  position: sticky; top: var(--home-status-inset, 0px); z-index: 3;
+  box-sizing: border-box; min-height: var(--bar-h); margin: 0; padding: 0 3.2% 0 0;
+  border: 0; border-radius: 0; box-shadow: none;
+  background: #203349 url('./assets/home-fjord/channel-rail.webp') center / 100% auto no-repeat;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home.service-home .hub-crown { display: grid; grid-template-columns: minmax(0,1fr); place-items: center; margin: 0; padding: 0 0 0 8%; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home.service-home .hub-crown-title { color: #101b28; font: 850 calc(32 * var(--u))/1.2 var(--nb-print); }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home :is(.hub-stage-title,.hub-crown-title,.nb-motto) { -webkit-text-stroke: calc(.55 * var(--u)) currentColor; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home.service-home .hub-seg-bar {
+  display: grid; grid-template-columns: 1fr 1fr 1fr 1fr 1.46fr; align-items: center;
+  gap: 0; padding: 0; border: 0; border-radius: 0; background: none;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home.service-home .hub-seg-btn {
+  position: relative; display: grid; place-items: center; gap: 0;
+  height: var(--bar-h); min-height: 0; padding: 0; color: #faf8f0;
+  border: 0; border-radius: 0; box-shadow: none; background: none; font: 720 calc(24 * var(--u))/1.2 var(--nb-type);
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home.service-home .hub-seg-btn::before {
+  content: ''; position: absolute; left: 0; right: auto; top: 32%; bottom: 32%; border-left: 1px solid #d8d3c5;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home.service-home .hub-seg-btn[aria-pressed="true"] { color: #fff; background: none; box-shadow: none; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home.service-home .hub-seg-btn[aria-pressed="true"]::after {
+  content: ''; position: absolute; inset: auto 22% 13%; height: calc(5 * var(--u)); border-radius: 99px; background: #f2d89f;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home.service-home .hub-seg-btn i { display: none; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home.service-home .nb-motto {
+  display: flex; align-items: center; position: relative; isolation: isolate; box-sizing: border-box; min-height: calc(84 * var(--u));
+  margin: 0; padding: 0 4% calc(12 * var(--u)) 23.2%; color: #131d26;
+  font: 800 calc(24 * var(--u))/1.15 var(--nb-print); white-space: nowrap;
+  background: #183246;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home.service-home .nb-motto::before {
+  content: ''; position: absolute; z-index: -1; inset: calc(-6 * var(--u)) 0 calc(5 * var(--u)); pointer-events: none;
+  background: url('./assets/home-fjord/motto-banner.webp') center / 97% auto no-repeat;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home.service-home .hub-feed { margin: 0; padding: calc(14 * var(--u)) 3%; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #home .nb-channel-tools { display: flex; align-items: center; justify-content: space-between; gap: .5rem; padding: .4rem 4%; }
+
+html[data-ledger-theme="theme-northsea-birch-harbor"] #primary-navigation.budget-nav {
+  display: none; position: fixed; inset: auto 0 0; margin-inline: auto; max-width: none;
+  box-sizing: border-box; width: min(100%,var(--native-page-max-width,560px)); height: var(--budget-nav-height);
+  padding: 0 calc(22 * var(--u)); gap: 0; align-items: stretch; grid-template-columns: repeat(5,minmax(0,1fr));
+  transform: none; overflow: visible; contain: none; border: 0; border-radius: 0; box-shadow: none;
+  background: url('./assets/home-fjord/dock-nav.webp') center bottom / 100% auto no-repeat,
+    var(--nb-wall) center bottom / 100% auto no-repeat;
+  -webkit-backdrop-filter: none; backdrop-filter: none;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #primary-navigation.budget-nav:not([hidden]) { display: grid; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #primary-navigation .nav-item, html[data-ledger-theme="theme-northsea-birch-harbor"] #primary-navigation .nav-item[aria-current="page"] {
+  position: relative; display: block; align-self: stretch; min-width: 0; min-height: 0;
+  margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; background: none; color: #16202b;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #primary-navigation .nav-item .nav-face {
+  position: absolute; inset: auto 0 calc(9 * var(--u)); width: auto; height: auto;
+  display: flex; align-items: center; justify-content: end; flex-direction: column; gap: calc(2 * var(--u));
+  padding: 0; margin: 0; opacity: 1; transform: none; background: none; border: 0; box-shadow: none;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #primary-navigation .nav-item .nav-face > span, html[data-ledger-theme="theme-northsea-birch-harbor"] #primary-navigation .nav-item[aria-current] .nav-face > span {
+  display: block; position: static; clip-path: none; opacity: 1; height: auto;
+  margin: 0; padding: 0; text-shadow: none; color: inherit;
+  font: 800 calc(30 * var(--u))/1.06 var(--nb-type); letter-spacing: .06em; white-space: nowrap;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #primary-navigation .nav-item .nav-face > svg {
+  display: block; flex: none; width: calc(var(--iw,125) * var(--u)); height: calc(var(--ih,90) * var(--u));
+  max-width: 100%; margin: 0; padding: 0; overflow: visible; background: none; box-shadow: none; filter: none;
+  fill: none; stroke: none; pointer-events: none;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #primary-navigation [data-tab="home"] { --iw: 138; --ih: 91; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #primary-navigation [data-tab="ledger"] { --iw: 124; --ih: 90; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #primary-navigation [data-tab="plans"] { --iw: 104; --ih: 90; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #primary-navigation [data-tab="settings"] { --iw: 112; --ih: 94; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #primary-navigation #manual-add { z-index: 1; overflow: visible; }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #primary-navigation #manual-add .nav-face > svg { width: calc(166 * var(--u)); height: calc(128 * var(--u)); }
+html[data-ledger-theme="theme-northsea-birch-harbor"] #primary-navigation #manual-add::before {
+  content: ''; position: absolute; inset: calc(-24 * var(--u)) 8% 0; background: none; border: 0; box-shadow: none;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #primary-navigation .nav-item[aria-current="page"]::after {
+  content: ''; position: absolute; left: 30%; right: 30%; bottom: calc(2 * var(--u));
+  height: calc(6 * var(--u)); border-radius: 99px; background: #153e61; pointer-events: none;
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] #primary-navigation .nav-item[aria-current]::before, html[data-ledger-theme="theme-northsea-birch-harbor"] #primary-navigation [data-tab="settings"] .nav-face::before { content: none; }
+@media (max-width: 350px) {
+  html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-omni-copy { font-size: max(8.5px,calc(26 * var(--u))); }
+  html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-rail-face { font-size: max(7.3px,calc(20 * var(--u))); }
+  html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-services .hub-service .hub-label { font-size: max(8.1px,calc(25 * var(--u))); }
+  html[data-ledger-theme="theme-northsea-birch-harbor"] #home .hub-story-row { font-size: max(7.5px,calc(23 * var(--u))); }
+}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 170">
+  <defs>
+    <radialGradient id="cookieDough" cx="46%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#f7ca76"/>
+      <stop offset="52%" stop-color="#eab055"/>
+      <stop offset="84%" stop-color="#d58d33"/>
+      <stop offset="100%" stop-color="#ad6619"/>
+    </radialGradient>
+    <radialGradient id="chipDark" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#6b3d24"/>
+      <stop offset="45%" stop-color="#3f2112"/>
+      <stop offset="100%" stop-color="#261208"/>
+    </radialGradient>
+  </defs>
+  <!-- Soft warm drop shadow -->
+  <path d="M52 14 C62 5,78 5,86 12 C95 5,111 5,120 14 C132 7,149 11,155 23 C168 25,177 38,173 51 C182 62,182 78,174 88 C182 99,181 116,171 126 C175 139,165 153,151 154 C144 165,127 168,116 160 C106 168,89 168,80 160 C68 168,51 165,44 154 C30 153,20 139,24 126 C14 116,13 99,21 88 C13 78,13 62,22 51 C18 38,27 25,40 23 C45 12,48 16,52 14 Z"
+        transform="translate(-4, 4)" fill="#2a1106" fill-opacity="0.34"/>
+  <!-- Scalloped golden baked chocolate-chip cookie medallion -->
+  <path d="M50 12 C60 3,77 3,86 11 C95 3,112 3,122 12 C135 6,152 11,158 24 C171 27,179 41,174 54 C183 65,183 82,174 92 C183 103,181 120,171 130 C175 143,164 156,150 157 C142 167,125 169,114 161 C104 169,88 169,78 161 C67 169,50 167,42 157 C28 156,17 143,21 130 C11 120,9 103,18 92 C9 82,9 65,18 54 C13 41,21 27,34 24 C40 11,43 16,50 12 Z"
+        fill="url(#cookieDough)" stroke="#975513" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Inner warm highlight ring -->
+  <path d="M54 18 C63 10,77 10,86 17 C95 10,109 10,118 18 C130 13,145 17,151 28 C162 31,170 43,166 55 C174 65,174 80,166 90 C174 100,172 115,163 124 C167 136,157 148,145 149 C138 158,123 160,113 153 C104 160,88 160,79 153 C69 160,54 158,47 149 C35 148,25 136,29 124 C20 115,18 100,26 90 C18 80,18 65,26 55 C22 43,30 31,41 28 C46 17,49 21,54 18 Z"
+        fill="none" stroke="#fbe09d" stroke-opacity="0.45" stroke-width="1.6"/>
+  <!-- Subtle baked crumb dimples -->
+  <g fill="#b56c1b" fill-opacity="0.32">
+    <circle cx="44" cy="48" r="2.2"/>
+    <circle cx="144" cy="44" r="2.4"/>
+    <circle cx="32" cy="96" r="2.1"/>
+    <circle cx="154" cy="98" r="2.5"/>
+    <circle cx="48" cy="134" r="2.0"/>
+    <circle cx="140" cy="132" r="2.2"/>
+  </g>
+  <!-- Rich chocolate chips arranged around outer scalloped rim -->
+  <g>
+    <ellipse cx="36" cy="36" rx="5.6" ry="4.8" transform="rotate(-18 36 36)" fill="url(#chipDark)"/>
+    <ellipse cx="146" cy="34" rx="5.8" ry="4.9" transform="rotate(22 146 34)" fill="url(#chipDark)"/>
+    <ellipse cx="24" cy="73" rx="5.5" ry="4.7" transform="rotate(-28 24 73)" fill="url(#chipDark)"/>
+    <ellipse cx="162" cy="72" rx="5.6" ry="4.8" transform="rotate(16 162 72)" fill="url(#chipDark)"/>
+    <ellipse cx="26" cy="116" rx="5.7" ry="4.8" transform="rotate(24 26 116)" fill="url(#chipDark)"/>
+    <ellipse cx="158" cy="115" rx="5.5" ry="4.7" transform="rotate(-20 158 115)" fill="url(#chipDark)"/>
+    <ellipse cx="68" cy="20" rx="4.6" ry="4.0" transform="rotate(12 68 20)" fill="url(#chipDark)"/>
+    <ellipse cx="118" cy="21" rx="4.7" ry="4.0" transform="rotate(-14 118 21)" fill="url(#chipDark)"/>
+  </g>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 716 82" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="goldOuter" x1="0" y1="0" x2="0" y2="82" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF5D6"/>
+      <stop offset="38%" stop-color="#ECC165"/>
+      <stop offset="78%" stop-color="#C38B2C"/>
+      <stop offset="100%" stop-color="#8B5B15"/>
+    </linearGradient>
+    <linearGradient id="goldInner" x1="0" y1="8" x2="716" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7DF9E"/>
+      <stop offset="50%" stop-color="#FFF4D2"/>
+      <stop offset="100%" stop-color="#D6A243"/>
+    </linearGradient>
+    <linearGradient id="indigoBar" x1="20" y1="10" x2="696" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111C3D"/>
+      <stop offset="50%" stop-color="#1B2E5E"/>
+      <stop offset="100%" stop-color="#132147"/>
+    </linearGradient>
+    <radialGradient id="sakuraPink" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF2F6"/>
+      <stop offset="65%" stop-color="#FFA7C0"/>
+      <stop offset="100%" stop-color="#E56B8F"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer sculpted golden auspicious cloud silhouette -->
+  <path d="M44 8 C28 8 18 17 18 28 C8 29 2 35 2 41 C2 48 8 53 18 54 C18 65 28 74 44 74 L672 74 C688 74 698 65 698 54 C708 53 714 48 714 41 C714 35 708 29 698 28 C698 17 688 8 672 8 Z"
+        fill="url(#goldOuter)" stroke="#53330B" stroke-width="2"/>
+
+  <!-- Left & right cloud scroll curls -->
+  <path d="M30 22 C19 22 13 29 15 37 C17 43 24 45 29 41 C25 48 16 50 12 44 M686 22 C697 22 703 29 701 37 C699 43 692 45 687 41 C691 48 700 50 704 44"
+        stroke="#FFF4D4" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="38" cy="8" r="5" fill="url(#goldOuter)" stroke="#53330B" stroke-width="1.4"/>
+  <circle cx="678" cy="8" r="5" fill="url(#goldOuter)" stroke="#53330B" stroke-width="1.4"/>
+  <circle cx="38" cy="74" r="5" fill="url(#goldOuter)" stroke="#53330B" stroke-width="1.4"/>
+  <circle cx="678" cy="74" r="5" fill="url(#goldOuter)" stroke="#53330B" stroke-width="1.4"/>
+
+  <!-- Midnight-indigo Heian lacquer capsule -->
+  <rect x="24" y="12" width="668" height="58" rx="29" fill="url(#indigoBar)" stroke="#634012" stroke-width="1.6"/>
+  <rect x="28" y="16" width="660" height="50" rx="25" stroke="url(#goldInner)" stroke-width="1.4" opacity="0.88"/>
+
+  <!-- Subtle starry gold-dust mist inside indigo lacquer -->
+  <g fill="#F8E2A6" opacity="0.32">
+    <circle cx="128" cy="24" r="1.2"/>
+    <circle cx="246" cy="60" r="1.1"/>
+    <circle cx="382" cy="22" r="1.4"/>
+    <circle cx="496" cy="58" r="1.2"/>
+    <circle cx="564" cy="26" r="1"/>
+  </g>
+
+  <!-- Corner sakura blossoms -->
+  <g transform="translate(21,17) scale(0.78)">
+    <circle cx="0" cy="-7" r="5" fill="url(#sakuraPink)"/>
+    <circle cx="6.6" cy="-2.1" r="5" fill="url(#sakuraPink)"/>
+    <circle cx="4.1" cy="5.6" r="5" fill="url(#sakuraPink)"/>
+    <circle cx="-4.1" cy="5.6" r="5" fill="url(#sakuraPink)"/>
+    <circle cx="-6.6" cy="-2.1" r="5" fill="url(#sakuraPink)"/>
+    <circle cx="0" cy="0" r="2.6" fill="#FFE082"/>
+  </g>
+  <g transform="translate(695,65) scale(0.78)">
+    <circle cx="0" cy="-7" r="5" fill="url(#sakuraPink)"/>
+    <circle cx="6.6" cy="-2.1" r="5" fill="url(#sakuraPink)"/>
+    <circle cx="4.1" cy="5.6" r="5" fill="url(#sakuraPink)"/>
+    <circle cx="-4.1" cy="5.6" r="5" fill="url(#sakuraPink)"/>
+    <circle cx="-6.6" cy="-2.1" r="5" fill="url(#sakuraPink)"/>
+    <circle cx="0" cy="0" r="2.6" fill="#FFE082"/>
+  </g>
+</svg>

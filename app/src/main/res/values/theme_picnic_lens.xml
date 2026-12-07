@@ -1,0 +1,13 @@
+<resources>
+    <style name="PicnicLensAppTheme" parent="@style/ThemeTwoAppTheme">
+        <item name="android:colorAccent">#98516C</item>
+        <item name="android:windowBackground">#FFEFEA</item>
+        <item name="android:statusBarColor">#FFF2ED</item>
+        <item name="android:navigationBarColor">#FFEFEA</item>
+    </style>
+    <style name="PicnicLensAlert" parent="@style/ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#98516C</item>
+        <item name="android:colorBackground">#FFF9F2</item>
+        <item name="android:textColorPrimary">#3E2A2D</item>
+    </style>
+</resources>

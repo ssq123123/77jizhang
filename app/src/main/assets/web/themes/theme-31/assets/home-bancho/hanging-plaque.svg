@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="plaqueBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7e2be"/>
+      <stop offset="48%" stop-color="#edd0a1"/>
+      <stop offset="100%" stop-color="#dfb77e"/>
+    </linearGradient>
+    <linearGradient id="plaqueRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9e6b3b"/>
+      <stop offset="100%" stop-color="#6e4520"/>
+    </linearGradient>
+    <linearGradient id="ironStrap" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4e3d30"/>
+      <stop offset="45%" stop-color="#8b735f"/>
+      <stop offset="100%" stop-color="#3b2c21"/>
+    </linearGradient>
+  </defs>
+  <!-- Left & right hanging iron straps + rings -->
+  <g>
+    <rect x="27" y="0" width="5.5" height="15" rx="2" fill="url(#ironStrap)"/>
+    <rect x="187.5" y="0" width="5.5" height="15" rx="2" fill="url(#ironStrap)"/>
+  </g>
+  <!-- Plaque drop shadow -->
+  <rect x="3" y="13" width="214" height="42" rx="8" fill="#4a2b10" opacity="0.24"/>
+  <!-- Outer bevelled cedar plaque -->
+  <rect x="2" y="10" width="216" height="42" rx="7.5" fill="url(#plaqueBody)" stroke="url(#plaqueRim)" stroke-width="2"/>
+  <!-- Top inner highlight & bottom bevel -->
+  <rect x="4" y="12" width="212" height="38" rx="6" fill="none" stroke="#fff5df" stroke-width="1.2" opacity="0.8"/>
+  <path d="M8 49.5 H212" stroke="#b9864e" stroke-width="1.4" opacity="0.7"/>
+  <!-- Subtle horizontal wood grain -->
+  <path d="M10 21 Q65 19.5 120 21.5 T210 20.5 M12 33 Q80 34.8 145 32.5 T208 34 M14 43 Q75 41.5 150 43.5 T206 42.5" fill="none" stroke="#cfa068" stroke-width="0.9" opacity="0.42"/>
+  <!-- Iron ring grommets on plaque top -->
+  <circle cx="29.75" cy="14.8" r="3.1" fill="#3a2b20" stroke="#fff2d9" stroke-width="0.7"/>
+  <circle cx="29.75" cy="14.2" r="1.3" fill="#7d6754"/>
+  <circle cx="190.25" cy="14.8" r="3.1" fill="#3a2b20" stroke="#fff2d9" stroke-width="0.7"/>
+  <circle cx="190.25" cy="14.2" r="1.3" fill="#7d6754"/>
+</svg>

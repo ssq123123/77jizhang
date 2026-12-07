@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 712 300" preserveAspectRatio="none">
+  <!-- Colorful hand-drawn wax-crayon 5x2 grid dividers aligned to 20%, 40%, 60%, 80% X and 50% Y -->
+  <!-- Horizontal multi-color wax crayon divider at Y=150 -->
+  <g stroke-linecap="round">
+    <!-- Segment 1: Coral Peach -->
+    <path d="M8,150.4 Q76,149.4 142.4,150.2" fill="none" stroke="#eb7b62" stroke-width="3.6" opacity="0.88"/>
+    <path d="M12,149.1 Q78,151.1 140,149.5" fill="none" stroke="#f5a28c" stroke-width="1.6" opacity="0.65"/>
+    <!-- Segment 2 & 3: Mint Teal -->
+    <path d="M142.4,150.2 Q284.8,149.2 427.2,150.5" fill="none" stroke="#6ec2a8" stroke-width="3.6" opacity="0.88"/>
+    <path d="M146,151.3 Q285,148.6 424,149.4" fill="none" stroke="#9ee0cb" stroke-width="1.6" opacity="0.65"/>
+    <!-- Segment 4: Sunny Butter Yellow -->
+    <path d="M427.2,150.5 Q498,151.2 569.6,149.8" fill="none" stroke="#edc847" stroke-width="3.8" opacity="0.92"/>
+    <path d="M430,149.2 Q500,150.2 566,151.0" fill="none" stroke="#fae27a" stroke-width="1.6" opacity="0.65"/>
+    <!-- Segment 5: Coral Rose -->
+    <path d="M569.6,149.8 Q640,149.1 704,150.4" fill="none" stroke="#e8685c" stroke-width="3.6" opacity="0.88"/>
+    <path d="M573,151.1 Q642,150.5 700,149.2" fill="none" stroke="#f6988e" stroke-width="1.6" opacity="0.65"/>
+  </g>
+
+  <!-- Vertical 1 (20% = 142.4): Coral Red Crayon -->
+  <g stroke-linecap="round">
+    <path d="M142.4,8 Q141.6,150 142.7,292" fill="none" stroke="#e35346" stroke-width="3.6" opacity="0.9"/>
+    <path d="M143.6,14 Q142.8,152 141.5,287" fill="none" stroke="#f48b80" stroke-width="1.5" opacity="0.62"/>
+  </g>
+
+  <!-- Vertical 2 (40% = 284.8): Turquoise Teal Crayon -->
+  <g stroke-linecap="round">
+    <path d="M284.8,8 Q285.5,150 284.4,292" fill="none" stroke="#5dbbc2" stroke-width="3.6" opacity="0.9"/>
+    <path d="M283.6,13 Q284.3,148 285.6,288" fill="none" stroke="#95dde2" stroke-width="1.5" opacity="0.62"/>
+  </g>
+
+  <!-- Vertical 3 (60% = 427.2): Golden Yellow Crayon -->
+  <g stroke-linecap="round">
+    <path d="M427.2,8 Q426.5,150 427.6,292" fill="none" stroke="#efc63e" stroke-width="3.8" opacity="0.92"/>
+    <path d="M428.5,14 Q427.8,152 426.4,287" fill="none" stroke="#fbe178" stroke-width="1.5" opacity="0.65"/>
+  </g>
+
+  <!-- Vertical 4 (80% = 569.6): Coral Red Crayon -->
+  <g stroke-linecap="round">
+    <path d="M569.6,8 Q570.4,150 569.3,292" fill="none" stroke="#e4584b" stroke-width="3.6" opacity="0.9"/>
+    <path d="M568.4,13 Q569.2,148 570.5,288" fill="none" stroke="#f59086" stroke-width="1.5" opacity="0.62"/>
+  </g>
+</svg>

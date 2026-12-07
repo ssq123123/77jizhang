@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="foil" x2="1" y2="1"><stop stop-color="#b4732d"/><stop offset=".24" stop-color="#ffdfa0"/><stop offset=".5" stop-color="#946129"/><stop offset=".73" stop-color="#e6bb69"/><stop offset="1" stop-color="#9d662a"/></linearGradient>
+    <g id="sprig" stroke="url(#foil)" fill="none" stroke-linecap="round">
+      <path d="M3 34V13Q3 3 13 3H34M6 27Q7 10 26 6M6 19Q2 7 14 7Q21 8 17 13Q12 17 10 12Q8 6 16 4M7 27q4-5 9-6m-1 0q1-6 6-8q0 7-6 8Zm8-10q3-5 9-4q-3 5-9 4Z" stroke-width="1.7"/>
+      <path d="M5 5l7 2-5 5Z" fill="#e9bd6b" stroke-width=".6"/>
+    </g>
+  </defs>
+  <rect x="1" y="1" width="118" height="118" rx="11" fill="none" stroke="url(#foil)" stroke-width="2"/>
+  <rect x="4" y="4" width="112" height="112" rx="9" fill="none" stroke="#c08a43" stroke-width=".8"/>
+  <use href="#sprig"/><use href="#sprig" transform="translate(120) scale(-1 1)"/><use href="#sprig" transform="translate(0 120) scale(1 -1)"/><use href="#sprig" transform="translate(120 120) scale(-1)"/>
+</svg>

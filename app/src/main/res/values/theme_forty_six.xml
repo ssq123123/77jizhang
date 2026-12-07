@@ -1,0 +1,18 @@
+<resources>
+    <style name="KairoOnsenTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#456346</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#FFDDCC</item>
+        <item name="android:navigationBarColor">#F7F5E9</item>
+        <item name="android:windowBackground">#F3F3E7</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="KairoOnsenAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#456346</item>
+        <item name="android:colorBackground">#FFFBef</item>
+        <item name="android:textColorPrimary">#302E28</item>
+    </style>
+</resources>
+

@@ -1,0 +1,1066 @@
+/* Theme 07 ("黄金豆走廊与四幽灵 · theme-pellet-maze") — Dark Neon Arcade Home & Bottom Nav HD Rebuild.
+   Every rule is strictly scoped under html[data-ledger-theme="theme-pellet-maze"] and targets only
+   #home, .tab-window.home-window, and #primary-navigation so ledger/manual/plans/settings stay untouched. */
+
+html[data-ledger-theme="theme-pellet-maze"] {
+  --pm-ru: min(0.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --pm-bg-deep: #060914;
+  --pm-bg-navy: #080d1e;
+  --pm-bg-panel: #0b1228;
+  --pm-neon-blue: #2d6eff;
+  --pm-neon-cyan: #2cf0ff;
+  --pm-neon-gold: #ffd42a;
+  --pm-neon-pink: #ff38cc;
+  --pm-ink-hi: #ffffff;
+  --pm-ink-mid: #b8cae6;
+  --pm-ink-dim: #8ea3c8;
+  --pm-nav-dock-h: max(54px, calc(104 * var(--pm-ru)));
+}
+
+/* ---------- 1. Dark Neon Arcade Canvas & Top HUD + Corridor Header ---------- */
+html[data-ledger-theme="theme-pellet-maze"] .tab-window.home-window {
+  --hub-wash: var(--pm-bg-deep);
+  --home-status-tint: rgba(6, 9, 20, 0.45);
+  background: var(--pm-bg-deep);
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home.service-home {
+  --hub-edge: calc(28 * var(--pm-ru));
+  --hub-gap: calc(14 * var(--pm-ru));
+  --budget-nav-clearance: calc(var(--pm-nav-dock-h) + 1.45rem);
+  padding-top: var(--home-status-inset, 0px);
+  background:
+    radial-gradient(ellipse 90% 24% at 50% 8%, rgba(45, 110, 255, 0.14), transparent 70%),
+    linear-gradient(180deg, #060914 0%, #070b18 45%, #060914 100%);
+  color: var(--pm-ink-hi);
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .pm-arcade-header {
+  position: relative;
+  width: 100%;
+  height: calc(154 * var(--pm-ru));
+  background: url("assets/home-arcade/arcade-header.svg") center top / 100% 100% no-repeat;
+  pointer-events: none;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .pm-corridor-sprite {
+  position: absolute;
+  top: calc(97 * var(--pm-ru));
+  transform: translate(-50%, -50%);
+  width: calc(70 * var(--pm-ru));
+  height: calc(70 * var(--pm-ru));
+  object-fit: contain;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .pm-corridor-sprite.is-pacman {
+  left: calc(150 * var(--pm-ru));
+  width: calc(78 * var(--pm-ru));
+  height: calc(78 * var(--pm-ru));
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .pm-corridor-sprite.is-red {
+  left: calc(310 * var(--pm-ru));
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .pm-corridor-sprite.is-pink {
+  left: calc(392 * var(--pm-ru));
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .pm-corridor-sprite.is-cyan {
+  left: calc(474 * var(--pm-ru));
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .pm-corridor-sprite.is-orange {
+  left: calc(556 * var(--pm-ru));
+}
+
+/* ---------- 2. Double-Line Neon Search Capsule & Quick Search Rail ---------- */
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-search-zone {
+  isolation: isolate;
+  overflow: visible;
+  padding: calc(2 * var(--pm-ru)) var(--hub-edge) calc(6 * var(--pm-ru));
+  gap: calc(8 * var(--pm-ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-search-capsule {
+  position: relative;
+  min-height: max(35px, calc(64 * var(--pm-ru)));
+  padding: calc(5 * var(--pm-ru)) calc(20 * var(--pm-ru)) calc(5 * var(--pm-ru)) calc(34 * var(--pm-ru));
+  gap: calc(10 * var(--pm-ru));
+  border: 0;
+  border-radius: 999px;
+  background: transparent url("assets/home-arcade/search-frame.svg") center / 100% 100% no-repeat;
+  box-shadow: 0 0 calc(16 * var(--pm-ru)) rgba(43, 107, 255, 0.22);
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-omni-icon {
+  inline-size: max(16px, calc(30 * var(--pm-ru)));
+  block-size: max(16px, calc(30 * var(--pm-ru)));
+  background: none;
+  color: #9cb6de;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-omni-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-omni-icon svg path:last-child {
+  display: none;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-omni-copy b {
+  color: #b7c9e6;
+  font-size: max(11px, calc(22.5 * var(--pm-ru)));
+  font-weight: 560;
+  letter-spacing: 0.01em;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-omni-cta {
+  height: max(24px, calc(44 * var(--pm-ru)));
+  padding: 0 calc(22 * var(--pm-ru));
+  border: 0;
+  border-radius: 999px;
+  background: transparent url("assets/home-arcade/cta-red.svg") center / 100% 100% no-repeat;
+  box-shadow: 0 0 calc(12 * var(--pm-ru)) rgba(255, 56, 92, 0.42);
+  color: #ffffff;
+  font-size: max(11px, calc(22 * var(--pm-ru)));
+  font-weight: 760;
+  letter-spacing: 0.02em;
+  text-shadow: 0 1px 2px rgba(70, 0, 18, 0.85);
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-quick-rail {
+  justify-content: space-between;
+  align-items: center;
+  gap: calc(8 * var(--pm-ru));
+  padding: 0 calc(4 * var(--pm-ru));
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-rail-label {
+  margin: 0 calc(2 * var(--pm-ru)) 0 calc(8 * var(--pm-ru));
+  color: #ffffff;
+  font-size: max(12px, calc(24.5 * var(--pm-ru)));
+  font-weight: 780;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-rail-face svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-rail-chip {
+  min-height: max(22px, calc(38 * var(--pm-ru)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-rail-face {
+  height: max(22px, calc(38 * var(--pm-ru)));
+  padding: 0 calc(20 * var(--pm-ru));
+  border: 1.35px solid #3576ff;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #0d1630 0%, #091024 100%);
+  box-shadow: 0 0 calc(8 * var(--pm-ru)) rgba(45, 110, 255, 0.32), inset 0 0 calc(6 * var(--pm-ru)) rgba(76, 162, 255, 0.16);
+  color: #b8cae6;
+  font-size: max(10.5px, calc(21 * var(--pm-ru)));
+  font-weight: 580;
+}
+
+/* ---------- 3. Four Primary Props in Glowing Cyan Arcade Boxes (Label on Top!) ---------- */
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-primary {
+  padding: calc(2 * var(--pm-ru)) var(--hub-edge) calc(8 * var(--pm-ru));
+  gap: calc(13 * var(--pm-ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-primary .hub-service {
+  position: relative;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  justify-content: space-between;
+  min-height: calc(160 * var(--pm-ru));
+  padding: calc(14 * var(--pm-ru)) calc(8 * var(--pm-ru)) calc(10 * var(--pm-ru));
+  gap: calc(3 * var(--pm-ru));
+  border: 0;
+  border-radius: calc(14 * var(--pm-ru));
+  background: transparent url("assets/home-arcade/primary-box.svg") center / 100% 100% no-repeat;
+  box-shadow: 0 0 calc(14 * var(--pm-ru)) rgba(37, 228, 255, 0.2);
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-primary .hub-label {
+  color: #ffffff;
+  font-size: max(12.5px, calc(25.5 * var(--pm-ru)));
+  font-weight: 780;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.75);
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-primary .hub-icon {
+  position: relative;
+  width: calc(108 * var(--pm-ru));
+  height: calc(102 * var(--pm-ru));
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-primary .hub-icon > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-primary .hub-badge:not([hidden]) {
+  top: calc(-6 * var(--pm-ru));
+  left: auto;
+  right: calc(-2 * var(--pm-ru));
+  z-index: 3;
+  border: 1.5px solid #ffd42a;
+  background: linear-gradient(180deg, #ff385c, #b80c2e);
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
+}
+
+/* ---------- 4. Ten Secondary Props in Double-Line Neon Maze Grid + Pellet Alleys ---------- */
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-body {
+  min-height: 0;
+  padding: calc(2 * var(--pm-ru)) var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-services {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  width: 100%;
+  max-width: none;
+  height: calc(336 * var(--pm-ru));
+  margin: 0 0 calc(14 * var(--pm-ru));
+  /* Exact pixel-coordinate match to maze-grid.svg (viewBox 712x336: pad 26 18 16 18, col-gap 19, row-gap 20) */
+  padding: calc(26 * var(--pm-ru)) calc(18 * var(--pm-ru)) calc(16 * var(--pm-ru));
+  column-gap: calc(19 * var(--pm-ru));
+  row-gap: calc(20 * var(--pm-ru));
+  border: 0;
+  border-radius: calc(18 * var(--pm-ru));
+  background: transparent url("assets/home-arcade/maze-grid.svg") center / 100% 100% no-repeat;
+  box-shadow: 0 0 calc(18 * var(--pm-ru)) rgba(41, 104, 255, 0.24);
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-services .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 0;
+  height: 100%;
+  padding: calc(8 * var(--pm-ru)) calc(4 * var(--pm-ru)) calc(9 * var(--pm-ru));
+  gap: calc(2 * var(--pm-ru));
+  border: 0;
+  border-radius: calc(10 * var(--pm-ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-services .hub-icon {
+  position: relative;
+  width: 82%;
+  height: auto;
+  flex: 1 1 auto;
+  min-height: 0;
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-services .hub-icon > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-services .hub-label {
+  flex: none;
+  color: #f4f8ff;
+  font-size: clamp(10px, calc(19.5 * var(--pm-ru)), 13px);
+  font-weight: 680;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
+}
+
+/* ---------- 5. Monthly Budget Cockpit (<pellet-maze-purse>) ---------- */
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-cockpit {
+  margin: 0 0 calc(10 * var(--pm-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-cockpit[data-has-dock="false"]:not([hidden])::after,
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-cockpit-seam {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home pellet-maze-purse {
+  display: block;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home #hub-month-budget,
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-cockpit-stage,
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-cockpit-stage.is-over {
+  position: relative;
+  overflow: visible;
+  border: 0;
+  border-radius: calc(18 * var(--pm-ru));
+  background: transparent url("assets/home-arcade/arcade-cockpit.svg") center / 100% 100% no-repeat;
+  box-shadow: 0 0 calc(20 * var(--pm-ru)) rgba(45, 110, 255, 0.25);
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-stage-btn {
+  position: relative;
+  width: 100%;
+  padding: calc(22 * var(--pm-ru)) calc(30 * var(--pm-ru)) calc(24 * var(--pm-ru));
+  border: 0;
+  background: transparent;
+  color: var(--pm-ink-hi);
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-stage-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: calc(8 * var(--pm-ru));
+  margin-bottom: calc(8 * var(--pm-ru));
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-eyebrow-left {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: calc(10 * var(--pm-ru));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-stage-title {
+  color: #ffffff;
+  font-size: max(13.5px, calc(28 * var(--pm-ru)));
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-status-chip {
+  height: max(19px, calc(34 * var(--pm-ru)));
+  padding: 0 calc(13 * var(--pm-ru));
+  gap: calc(7 * var(--pm-ru));
+  border-radius: 999px;
+  font-size: max(10px, calc(19.5 * var(--pm-ru)));
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-status-chip.is-mint {
+  background: linear-gradient(180deg, #0b3d28, #072619);
+  border: 1.4px solid #22e87e;
+  color: #46ff9b;
+  box-shadow: 0 0 calc(10 * var(--pm-ru)) rgba(34, 232, 126, 0.32), inset 0 0 calc(6 * var(--pm-ru)) rgba(34, 232, 126, 0.2);
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-status-chip.is-mint i {
+  inline-size: max(6px, calc(11 * var(--pm-ru)));
+  block-size: max(6px, calc(11 * var(--pm-ru)));
+  border-radius: 50%;
+  background: #38ff90;
+  box-shadow: 0 0 6px #38ff90;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-status-chip.is-butter {
+  background: #3b2a0c;
+  border: 1.4px solid #ffd42a;
+  color: #ffe478;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-status-chip.is-danger {
+  background: #42121d;
+  border: 1.4px solid #ff4d6d;
+  color: #ff9cb0;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-stage-total {
+  margin-inline-start: auto;
+  gap: calc(4 * var(--pm-ru));
+  color: #9cb2d4;
+  font-size: max(11px, calc(21.5 * var(--pm-ru)));
+  font-weight: 580;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-stage-total b {
+  color: #dce8ff;
+  font-weight: 740;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-stage-total svg {
+  width: calc(20 * var(--pm-ru));
+  height: calc(20 * var(--pm-ru));
+  color: #9cb2d4;
+}
+
+/* Cockpit Hero Row: Left Remaining Amount + Center Four Ghosts on Treasure + Right Gold Safe Plaque */
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-cp-hero {
+  position: relative;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: calc(6 * var(--pm-ru));
+  margin: calc(4 * var(--pm-ru)) 0 calc(8 * var(--pm-ru));
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-hero-main {
+  flex: 0 0 auto;
+  padding-bottom: calc(4 * var(--pm-ru));
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-hero-caption {
+  display: block;
+  margin-bottom: calc(4 * var(--pm-ru));
+  color: #8fa5c9;
+  font-size: max(11px, calc(21.5 * var(--pm-ru)));
+  font-weight: 560;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-hero-figure {
+  color: #ffffff;
+  line-height: 1.02;
+  white-space: nowrap;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-hero-figure .hub-fig-sym {
+  color: #ffffff;
+  font-size: max(18px, calc(38 * var(--pm-ru)));
+  font-weight: 800;
+  margin-right: 0.03em;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-hero-figure .hub-fig-int {
+  color: #ffffff;
+  font-size: max(24px, calc(54 * var(--pm-ru)));
+  font-weight: 850;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-hero-figure .hub-fig-dec {
+  color: #ffffff;
+  font-size: max(18px, calc(40 * var(--pm-ru)));
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-hero-figure.is-long .hub-fig-int {
+  font-size: max(19px, calc(40 * var(--pm-ru)));
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-safe-cluster {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  flex: 1 1 auto;
+  min-width: 0;
+  gap: calc(4 * var(--pm-ru));
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-clay-art,
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-unconf-art {
+  content: url("assets/home-arcade/four-ghosts-loot.webp");
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-clay-art {
+  position: relative;
+  z-index: 2;
+  flex: 0 1 auto;
+  width: calc(224 * var(--pm-ru));
+  max-width: 56%;
+  height: calc(128 * var(--pm-ru));
+  margin: calc(-24 * var(--pm-ru)) calc(-4 * var(--pm-ru)) calc(-14 * var(--pm-ru)) auto;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.55));
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-safe-plinth {
+  position: relative;
+  z-index: 3;
+  flex: 0 0 auto;
+  min-width: calc(188 * var(--pm-ru));
+  padding: calc(11 * var(--pm-ru)) calc(14 * var(--pm-ru));
+  border: 0;
+  border-radius: calc(12 * var(--pm-ru));
+  background: transparent url("assets/home-arcade/plaque-gold.svg") center / 100% 100% no-repeat;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.48);
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-safe-top {
+  justify-content: center;
+  gap: 0;
+  margin-bottom: calc(3 * var(--pm-ru));
+  color: #dfd8c4;
+  font-size: max(10px, calc(19 * var(--pm-ru)));
+  font-weight: 620;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-safe-top em.is-warn {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.12em;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-safe-val {
+  justify-content: center;
+  line-height: 1.08;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #fff2be;
+  font-size: max(14px, calc(29 * var(--pm-ru)));
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+/* Golden Pellet Corridor Track & Pac-Man Pin */
+html[data-ledger-theme="theme-pellet-maze"] #home .toy25-calendar-fill,
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-ruler-burn::after {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-ruler-block {
+  position: relative;
+  padding-top: calc(2 * var(--pm-ru));
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-ruler-wrap {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  height: max(22px, calc(40 * var(--pm-ru)));
+  padding: 0 calc(16 * var(--pm-ru));
+  margin: 0 0 calc(10 * var(--pm-ru));
+  background: url("assets/home-arcade/pellet-lane.svg") center / 100% 100% no-repeat;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-ruler-track {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: min(var(--pm-day, 82%), calc(100% - 132 * var(--pm-ru)));
+  height: calc(22 * var(--pm-ru));
+  overflow: hidden;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: url("assets/home-arcade/pellet-dot.svg") left center / calc(23 * var(--pm-ru)) calc(22 * var(--pm-ru)) repeat-x;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-ruler-burn {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: var(--pm-used, 0%) !important;
+  border: 0;
+  border-radius: 0;
+  background: linear-gradient(90deg, rgba(255, 212, 42, 0.18), rgba(255, 212, 42, 0.04));
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-ruler-reserved {
+  position: absolute;
+  left: var(--pm-used, 0%) !important;
+  width: var(--pm-reserved, 0%) !important;
+  bottom: 0;
+  height: 3px;
+  border: 0;
+  background: rgba(54, 235, 255, 0.55);
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-ruler-pin {
+  position: absolute;
+  z-index: 4;
+  top: 0;
+  bottom: 0;
+  left: calc(16 * var(--pm-ru)) !important;
+  right: calc(16 * var(--pm-ru));
+  transform: none;
+  display: block;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-pin-dot {
+  position: absolute;
+  top: 50%;
+  left: min(var(--pm-day, 82%), calc(100% - 108 * var(--pm-ru)));
+  transform: translate(-50%, -50%);
+  width: max(30px, calc(58 * var(--pm-ru)));
+  height: max(30px, calc(58 * var(--pm-ru)));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-arcade/pacman-pin.svg") center / contain no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-pin-tag {
+  position: absolute;
+  top: 50%;
+  left: auto;
+  right: calc(2 * var(--pm-ru));
+  transform: translateY(-50%);
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  color: #dce8ff;
+  font-size: max(10.5px, calc(20 * var(--pm-ru)));
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-story-row {
+  color: #9cb0d1;
+  font-size: max(10.5px, calc(20.5 * var(--pm-ru)));
+  font-weight: 560;
+  line-height: 1.25;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-story-row > span:first-child b {
+  color: #ffd83b;
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-story-row b {
+  color: #dce8ff;
+  font-weight: 740;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-story-row small,
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-story-sep {
+  color: #8499bd;
+  font-size: inherit;
+}
+
+/* Unconfigured Budget & Pending Dock Fallbacks in Dark Neon Theme */
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-unconf-title {
+  color: #ffffff;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-unconf-sub {
+  color: #9cb2d4;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-cockpit-dock {
+  margin-top: calc(10 * var(--pm-ru));
+  border: 1.5px solid #2d6eff;
+  border-radius: calc(14 * var(--pm-ru));
+  background: #091024;
+  box-shadow: 0 0 calc(12 * var(--pm-ru)) rgba(45, 110, 255, 0.25);
+  color: #dce8ff;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-dock-title,
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-dock-line1 strong,
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-task-amt {
+  color: #ffffff;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-dock-summary,
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-dock-line2 {
+  color: #9cb2d4;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-dock-enter {
+  border: 1px solid #2cf0ff;
+  background: rgba(44, 240, 255, 0.12);
+  color: #5cf4ff;
+}
+
+/* ---------- 6. Active Accounts (#hub-channel) & Arcade Motto Banner ---------- */
+html[data-ledger-theme="theme-pellet-maze"] #home.service-home .hub-channel {
+  margin: 0 0 calc(0px - var(--budget-nav-clearance));
+  padding: 0 0 calc(var(--budget-nav-clearance) + 1rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home.service-home .hub-sticky-head {
+  margin: 0 0 calc(10 * var(--pm-ru));
+  padding: 0;
+  border-radius: 0;
+  background: var(--pm-bg-deep);
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home.service-home .hub-crown {
+  min-height: 0;
+  padding: 0;
+  margin: 0 0 calc(8 * var(--pm-ru));
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home.service-home .hub-crown-title {
+  margin: 0;
+  color: #ffffff;
+  font-size: max(15px, calc(30 * var(--pm-ru)));
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home.service-home .hub-live-pill {
+  display: none;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home.service-home .hub-crown-actions {
+  gap: calc(12 * var(--pm-ru));
+  align-items: center;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home.service-home .hub-crown-chip,
+html[data-ledger-theme="theme-pellet-maze"] #home.service-home .hub-crown-link {
+  margin: -0.65rem 0;
+  min-height: 0;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home.service-home .hub-crown-chip-face {
+  height: max(24px, calc(40 * var(--pm-ru)));
+  padding: 0 calc(20 * var(--pm-ru));
+  border: 1.4px solid #2cd8ff;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #0c223b, #081529);
+  box-shadow: 0 0 calc(10 * var(--pm-ru)) rgba(44, 216, 255, 0.28);
+  color: #5cf2ff;
+  font-size: max(11px, calc(22 * var(--pm-ru)));
+  font-weight: 720;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home.service-home .hub-crown-link {
+  margin: 0;
+  padding: calc(4 * var(--pm-ru)) 0;
+  color: #a8bddc;
+  font-size: max(11.5px, calc(23 * var(--pm-ru)));
+  font-weight: 620;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home.service-home .hub-seg-bar {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1.32fr;
+  gap: calc(10 * var(--pm-ru));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home.service-home .hub-seg-btn {
+  min-width: 0;
+  min-height: max(25px, calc(42 * var(--pm-ru)));
+  height: max(25px, calc(42 * var(--pm-ru)));
+  padding: 0 calc(8 * var(--pm-ru));
+  border: 1.3px solid #2b549e;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #0c142b, #080e20);
+  box-shadow: none;
+  color: #9eb3d6;
+  font-size: max(10.5px, calc(21.5 * var(--pm-ru)));
+  font-weight: 640;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  border: 1.6px solid #33eeff;
+  background: linear-gradient(180deg, #102a45, #0a182e);
+  box-shadow: 0 0 calc(12 * var(--pm-ru)) rgba(51, 238, 255, 0.45), inset 0 0 calc(8 * var(--pm-ru)) rgba(51, 238, 255, 0.22);
+  color: #ffffff;
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home.service-home .hub-feed {
+  gap: calc(24 * var(--pm-ru));
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home.service-home #hub-feed::before {
+  content: "街机收藏心愿基金 · 一路吃豆稳攒月底大奖  • • •";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: max(28px, calc(50 * var(--pm-ru)));
+  padding: calc(6 * var(--pm-ru)) calc(20 * var(--pm-ru));
+  border: 0;
+  border-radius: calc(12 * var(--pm-ru));
+  background: transparent url("assets/home-arcade/motto-banner.svg") center / 100% 100% no-repeat;
+  box-shadow: 0 0 calc(14 * var(--pm-ru)) rgba(45, 110, 255, 0.22);
+  color: #ffd84a;
+  font-size: max(11.5px, calc(23.5 * var(--pm-ru)));
+  font-weight: 740;
+  letter-spacing: 0.02em;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.75);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: none;
+}
+
+/* Dark Neon Styling for Below-the-Fold Feed Cards on #home */
+html[data-ledger-theme="theme-pellet-maze"] #home :is(.hub-spotlight, .hub-ed-sheet, .hub-gauge-card, .hub-stage-hero, .hub-empty-stage) {
+  border: 1.5px solid #2d6eff;
+  border-radius: calc(14 * var(--pm-ru));
+  background: linear-gradient(180deg, #0d1630 0%, #090f22 100%);
+  box-shadow: 0 0 calc(14 * var(--pm-ru)) rgba(45, 110, 255, 0.2);
+  color: #ffffff;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home :is(.hub-spot-name, .hub-ed-title, .hub-ed-amt, .hub-gauge-name, .hub-empty-copy h3, .hub-stage-amount, .hub-wish-figs b) {
+  color: #ffffff;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home :is(.hub-spot-figs strong, .hub-spot-pct, .hub-mini-pct) {
+  color: #36ebff;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home :is(.hub-spot-side, .hub-spot-figs, .hub-ed-meta, .hub-sheet-subhead, .hub-gauge-sub, .hub-empty-copy p, .hub-stage-kicker, .hub-stage-foot, .hub-wish-figs) {
+  color: #9cb2d4;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home :is(.hub-spot-orb, .hub-wish-ico, .hub-gauge-ico) {
+  background: #101d3d;
+  border: 1px solid #3576ff;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home :is(.hub-spot-bar, .hub-mini-track, .hub-dual-bar) {
+  background: #060a17;
+  border: 1px solid #2b549e;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home :is(.hub-spot-fill, .hub-mini-fill, .hub-seg-coral) {
+  background: linear-gradient(90deg, #f59b0b, #ffd42a, #fff394);
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home .hub-tag {
+  background: rgba(34, 232, 126, 0.14);
+  border: 1px solid rgba(34, 232, 126, 0.5);
+  color: #46ff9b;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #home :is(.hub-spot-cta-face, .hub-pill-face.is-peach, .hub-pill-face.is-jelly) {
+  border: 1.2px solid #ffd42a;
+  background: linear-gradient(180deg, #ffb81c, #d47a06);
+  box-shadow: 0 2px 8px rgba(255, 184, 28, 0.35);
+  color: #1a0f00;
+  font-weight: 780;
+}
+
+/* ---------- 7. Bottom Arcade Navigation Dock (#primary-navigation) ---------- */
+html[data-ledger-theme="theme-pellet-maze"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.22fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--pm-nav-dock-h);
+  bottom: 0;
+  padding: 0 calc(8 * var(--pm-ru));
+  gap: 0;
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-arcade/nav-dock.svg") center top / 100% 100% no-repeat;
+  box-shadow: 0 -6px 20px rgba(3, 6, 16, 0.78);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #primary-navigation .nav-item {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #93a7c8;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #primary-navigation .nav-item[aria-current="page"],
+html[data-ledger-theme="theme-pellet-maze"] #primary-navigation .nav-item[aria-current] {
+  background: radial-gradient(circle at 50% 42%, rgba(54, 200, 255, 0.16) 0%, transparent 66%);
+  color: #ffffff;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-pellet-maze"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  inset: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(3 * var(--pm-ru));
+  width: 100%;
+  height: 100%;
+  padding: calc(8 * var(--pm-ru)) 0 calc(8 * var(--pm-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #primary-navigation .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(24px, calc(54 * var(--pm-ru)));
+  height: max(24px, calc(54 * var(--pm-ru)));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #primary-navigation [data-tab="settings"] .nav-face > svg {
+  width: max(28px, calc(62 * var(--pm-ru)));
+  height: max(25px, calc(54 * var(--pm-ru)));
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #primary-navigation .nav-face > span {
+  position: static;
+  display: block;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: inherit;
+  font-size: max(10.5px, calc(21.5 * var(--pm-ru)));
+  font-weight: 680;
+  line-height: 1.15;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #primary-navigation [aria-current] .nav-face > span {
+  color: #ffffff;
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #primary-navigation #manual-add {
+  z-index: 3;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #primary-navigation #manual-add .nav-face {
+  inset: auto;
+  width: 100%;
+  height: 100%;
+  justify-content: flex-end;
+  padding-bottom: calc(8 * var(--pm-ru));
+  gap: calc(2 * var(--pm-ru));
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(50px, calc(108 * var(--pm-ru)));
+  height: max(50px, calc(108 * var(--pm-ru)));
+  margin-top: calc(-56 * var(--pm-ru));
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.72));
+}
+
+html[data-ledger-theme="theme-pellet-maze"] #primary-navigation #manual-add .nav-face > span {
+  color: #ffd83b;
+  font-weight: 780;
+}
+
+/* ---------- 8. Narrow 320px Viewport Safeguards ---------- */
+@media (max-width: 360px) {
+  html[data-ledger-theme="theme-pellet-maze"] #home .hub-search-zone,
+  html[data-ledger-theme="theme-pellet-maze"] #home .hub-primary,
+  html[data-ledger-theme="theme-pellet-maze"] #home .hub-body {
+    padding-inline: calc(18 * var(--pm-ru));
+  }
+  html[data-ledger-theme="theme-pellet-maze"] #home .hub-rail-face {
+    padding-inline: calc(12 * var(--pm-ru));
+    font-size: 10px;
+  }
+  html[data-ledger-theme="theme-pellet-maze"] #home .hub-services .hub-label {
+    font-size: 9.5px;
+    letter-spacing: -0.04em;
+  }
+  html[data-ledger-theme="theme-pellet-maze"] #home .hub-stage-btn {
+    padding-inline: calc(22 * var(--pm-ru));
+  }
+  html[data-ledger-theme="theme-pellet-maze"] #home .hub-clay-art {
+    width: calc(165 * var(--pm-ru));
+    height: calc(96 * var(--pm-ru));
+  }
+  html[data-ledger-theme="theme-pellet-maze"] #home .hub-safe-plinth {
+    min-width: calc(154 * var(--pm-ru));
+    padding-inline: calc(10 * var(--pm-ru));
+  }
+  html[data-ledger-theme="theme-pellet-maze"] #home.service-home .hub-seg-bar {
+    gap: calc(5 * var(--pm-ru));
+  }
+  html[data-ledger-theme="theme-pellet-maze"] #home.service-home .hub-seg-btn {
+    font-size: 10px;
+    padding-inline: 4px;
+  }
+  html[data-ledger-theme="theme-pellet-maze"] #home.service-home #hub-feed::before {
+    font-size: 10.5px;
+    padding-inline: 12px;
+  }
+}

@@ -1,0 +1,17 @@
+<resources>
+    <style name="ChuntianCafeTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#A03924</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#B5D2BB</item>
+        <item name="android:navigationBarColor">#F3F8F1</item>
+        <item name="android:windowBackground">#F3F8F1</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="ChuntianCafeAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#A03924</item>
+        <item name="android:colorBackground">#FFFDF6</item>
+        <item name="android:textColorPrimary">#26382C</item>
+    </style>
+</resources>

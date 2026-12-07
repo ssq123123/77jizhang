@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 198 82" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="pcNoteFill" x1="99" y1="4" x2="99" y2="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF0DC"/>
+      <stop offset="100%" stop-color="#EAD4AE"/>
+    </linearGradient>
+    <filter id="pcNoteShadow" x="-5%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="1" dy="3" stdDeviation="2" flood-color="#4A2F16" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+  <g filter="url(#pcNoteShadow)">
+    <path d="M5 5 H192 L193 74 C158 76, 45 75, 4 76 Z" fill="url(#pcNoteFill)" stroke="#5E4025" stroke-width="2.2" stroke-linejoin="round"/>
+    <rect x="9" y="9" width="179" height="61" stroke="#B6946A" stroke-width="1.1" opacity="0.8"/>
+    <circle cx="99" cy="5.5" r="3.2" fill="#B8422B" stroke="#2D150B" stroke-width="1.4"/>
+  </g>
+</svg>

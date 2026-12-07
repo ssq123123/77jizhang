@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 388 128" fill="none">
+  <defs>
+    <linearGradient id="kb-kraft" x1="0" y1="0" x2="380" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#efd4a7"/>
+      <stop offset="0.48" stop-color="#dfc08e"/>
+      <stop offset="1" stop-color="#caa26b"/>
+    </linearGradient>
+    <linearGradient id="kb-clip" x1="40" y1="2" x2="62" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f2f4f5"/>
+      <stop offset="0.5" stop-color="#9aa4ab"/>
+      <stop offset="1" stop-color="#535c63"/>
+    </linearGradient>
+    <filter id="kb-shadow" x="-4%" y="-6%" width="108%" height="118%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0d1117" flood-opacity="0.48"/>
+    </filter>
+  </defs>
+  <g filter="url(#kb-shadow)">
+    <!-- Darker corrugated backing layer -->
+    <path d="M14 20 L82 14 L176 17 L278 13 L374 18 L381 48 L376 82 L362 110 L294 116 L188 113 L92 118 L12 112 L7 76 L11 44 Z" fill="#8b6539"/>
+    <!-- Main torn kraft cardboard plaque -->
+    <path d="M12 17 L48 14 L96 16 L154 12 L222 15 L298 12 L372 16 L378 39 L373 65 L377 88 L354 109 L286 112 L212 109 L136 114 L62 111 L10 108 L6 78 L11 49 Z" fill="url(#kb-kraft)" stroke="#4c351b" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Top inner highlight -->
+    <path d="M15 20 L96 18 L154 15 L298 15 L369 19" stroke="#faeccf" stroke-width="1.5" stroke-linecap="round" opacity="0.78"/>
+    <!-- Subtle kraft corrugation & fiber lines -->
+    <g stroke="#b38850" stroke-width="1" opacity="0.34">
+      <line x1="22" y1="34" x2="364" y2="34"/>
+      <line x1="18" y1="54" x2="366" y2="54"/>
+      <line x1="20" y1="74" x2="362" y2="74"/>
+      <line x1="16" y1="94" x2="348" y2="94"/>
+      <path d="M324 16 L306 44 L318 68"/>
+      <path d="M74 111 L88 89"/>
+    </g>
+    <!-- Subtle watermark Taiji Bagua seal on right -->
+    <g transform="translate(332 68)" opacity="0.22">
+      <circle r="24" stroke="#3c2a15" stroke-width="2"/>
+      <path d="M0 -24 A24 24 0 0 1 0 24 A12 12 0 0 1 0 0 A12 12 0 0 0 0 -24 Z" fill="#3c2a15"/>
+      <circle cy="-12" r="3.5" fill="#dfc08e"/>
+      <circle cy="12" r="3.5" fill="#3c2a15"/>
+    </g>
+    <!-- Top-left metal binder clip / staple -->
+    <rect x="40" y="5" width="18" height="22" rx="3" transform="rotate(-6 49 16)" fill="url(#kb-clip)" stroke="#2b3136" stroke-width="1.6"/>
+    <path d="M44 10 L54 9" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" opacity="0.8"/>
+  </g>
+</svg>

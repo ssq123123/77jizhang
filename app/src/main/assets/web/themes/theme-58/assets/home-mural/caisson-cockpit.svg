@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 716 300" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="ccGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2d386"/>
+      <stop offset="50%" stop-color="#c99740"/>
+      <stop offset="100%" stop-color="#875d1c"/>
+    </linearGradient>
+    <linearGradient id="ccSilk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdf7ea"/>
+      <stop offset="65%" stop-color="#f9efe0"/>
+      <stop offset="100%" stop-color="#f3e5cb"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Dunhuang coffered border frame -->
+  <rect x="1.5" y="1.5" width="713" height="297" rx="8" fill="#1f4868" stroke="url(#ccGold)" stroke-width="2.6"/>
+
+  <!-- Mineral-pigment side & top/bottom panels -->
+  <!-- Top & bottom center malachite & cinnabar segments -->
+  <rect x="110" y="3" width="160" height="16" fill="#2b7768"/>
+  <rect x="270" y="3" width="176" height="16" fill="#204969"/>
+  <rect x="446" y="3" width="160" height="16" fill="#2b7768"/>
+
+  <rect x="110" y="281" width="160" height="16" fill="#2b7768"/>
+  <rect x="270" y="281" width="176" height="16" fill="#204969"/>
+  <rect x="446" y="281" width="160" height="16" fill="#2b7768"/>
+
+  <!-- Left & right vertical malachite & cinnabar segments -->
+  <rect x="3" y="68" width="16" height="164" fill="#2b7768"/>
+  <rect x="697" y="68" width="16" height="164" fill="#2b7768"/>
+
+  <!-- Four lapis & cinnabar cloud-scroll corners -->
+  <g stroke="#e6bf70" stroke-width="1.4">
+    <!-- Top-Left -->
+    <path d="M3,68 L3,10 Q3,3 10,3 L110,3 L96,19 L34,19 Q21,21 19,34 L19,56 Z" fill="#1e4666"/>
+    <path d="M5,42 L5,11 Q5,5 11,5 L58,5 Q46,15 30,16 Q16,17 15,32 Q9,35 5,42 Z" fill="#b5432e"/>
+    <!-- Top-Right -->
+    <path d="M713,68 L713,10 Q713,3 706,3 L606,3 L620,19 L682,19 Q695,21 697,34 L697,56 Z" fill="#1e4666"/>
+    <path d="M711,42 L711,11 Q711,5 705,5 L658,5 Q670,15 686,16 Q700,17 701,32 Q707,35 711,42 Z" fill="#b5432e"/>
+    <!-- Bottom-Left -->
+    <path d="M3,232 L3,290 Q3,297 10,297 L110,297 L96,281 L34,281 Q21,279 19,266 L19,244 Z" fill="#1e4666"/>
+    <path d="M5,258 L5,289 Q5,295 11,295 L58,295 Q46,285 30,284 Q16,283 15,268 Q9,265 5,258 Z" fill="#b5432e"/>
+    <!-- Bottom-Right -->
+    <path d="M713,232 L713,290 Q713,297 706,297 L606,297 L620,281 L682,281 Q695,279 697,266 L697,244 Z" fill="#1e4666"/>
+    <path d="M711,258 L711,289 Q711,295 705,295 L658,295 Q670,285 686,284 Q700,283 701,268 Q707,265 711,258 Z" fill="#b5432e"/>
+  </g>
+
+  <!-- Corner cloud swirls in gold -->
+  <g fill="none" stroke="#f0cf83" stroke-width="1.3">
+    <path d="M12,24 C10,14 20,10 27,15 C32,10 42,10 44,16"/>
+    <path d="M704,24 C706,14 696,10 689,15 C684,10 674,10 672,16"/>
+    <path d="M12,276 C10,286 20,290 27,285 C32,290 42,290 44,284"/>
+    <path d="M704,276 C706,286 696,290 689,285 C684,290 674,290 672,284"/>
+  </g>
+
+  <!-- Left & Right mid-height cinnabar & gold medallions -->
+  <circle cx="11" cy="150" r="6.5" fill="#b5432e" stroke="#f0ce82" stroke-width="1.5"/>
+  <circle cx="11" cy="150" r="2.3" fill="#f5da93"/>
+  <circle cx="705" cy="150" r="6.5" fill="#b5432e" stroke="#f0ce82" stroke-width="1.5"/>
+  <circle cx="705" cy="150" r="2.3" fill="#f5da93"/>
+
+  <!-- Gold divider ticks on top & bottom borders -->
+  <g stroke="#e9c474" stroke-width="1.5">
+    <line x1="110" y1="2.5" x2="110" y2="19"/><line x1="270" y1="2.5" x2="270" y2="19"/>
+    <line x1="446" y1="2.5" x2="446" y2="19"/><line x1="606" y1="2.5" x2="606" y2="19"/>
+    <line x1="110" y1="281" x2="110" y2="297.5"/><line x1="270" y1="281" x2="270" y2="297.5"/>
+    <line x1="446" y1="281" x2="446" y2="297.5"/><line x1="606" y1="281" x2="606" y2="297.5"/>
+  </g>
+
+  <!-- Inner Silk-Parchment Stage with cusped Tang corners -->
+  <path d="M 34,18 L 682,18 Q 684,32 698,34 L 698,266 Q 684,268 682,282 L 34,282 Q 32,268 18,266 L 18,34 Q 32,32 34,18 Z"
+        fill="url(#ccSilk)" stroke="url(#ccGold)" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M 38,22.5 L 678,22.5 Q 680.5,35.5 693.5,38 L 693.5,262 Q 680.5,264.5 678,277.5 L 38,277.5 Q 35.5,264.5 22.5,262 L 22.5,38 Q 35.5,35.5 38,22.5 Z"
+        fill="none" stroke="#dcc089" stroke-width="1"/>
+</svg>

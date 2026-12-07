@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 328 182">
+  <defs>
+    <linearGradient id="brassOuter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff0b8"/>
+      <stop offset="28%" stop-color="#e7b85c"/>
+      <stop offset="68%" stop-color="#b97d24"/>
+      <stop offset="100%" stop-color="#76490e"/>
+    </linearGradient>
+    <linearGradient id="brassInner" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fae29c"/>
+      <stop offset="50%" stop-color="#cfa044"/>
+      <stop offset="100%" stop-color="#8f5c18"/>
+    </linearGradient>
+    <linearGradient id="woodDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6b371b"/>
+      <stop offset="48%" stop-color="#4c230f"/>
+      <stop offset="100%" stop-color="#331508"/>
+    </linearGradient>
+    <linearGradient id="woodRibbon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c3e1d"/>
+      <stop offset="55%" stop-color="#542610"/>
+      <stop offset="100%" stop-color="#381709"/>
+    </linearGradient>
+    <linearGradient id="goldText" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffbe6"/>
+      <stop offset="55%" stop-color="#ffe49c"/>
+      <stop offset="100%" stop-color="#e3a946"/>
+    </linearGradient>
+    <radialGradient id="rivet" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fff8d6"/>
+      <stop offset="45%" stop-color="#e2af4f"/>
+      <stop offset="100%" stop-color="#6e420b"/>
+    </radialGradient>
+    <filter id="plaqueShadow" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#1b0d05" flood-opacity="0.62"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#plaqueShadow)">
+    <!-- Connecting brass struts -->
+    <rect x="82" y="82" width="12" height="24" rx="3" fill="url(#brassOuter)" stroke="#4c2c08" stroke-width="1.5"/>
+    <rect x="234" y="82" width="12" height="24" rx="3" fill="url(#brassOuter)" stroke="#4c2c08" stroke-width="1.5"/>
+
+    <!-- Upper Arched Ribbon Plaque: 猛兽派对 -->
+    <path d="M44,58 Q164,34 284,58 L278,94 Q164,76 50,94 Z" fill="url(#brassOuter)" stroke="#4a2a07" stroke-width="2"/>
+    <path d="M51,62 Q164,40 277,62 L272,89 Q164,72 56,89 Z" fill="url(#woodRibbon)" stroke="#f6da8a" stroke-width="1" stroke-opacity="0.55"/>
+    <circle cx="58" cy="75" r="3.6" fill="url(#rivet)"/>
+    <circle cx="270" cy="75" r="3.6" fill="url(#rivet)"/>
+
+    <!-- Top Circular Paw Crest Medallion -->
+    <circle cx="164" cy="27" r="23" fill="url(#brassOuter)" stroke="#4a2a07" stroke-width="2"/>
+    <circle cx="164" cy="27" r="17.5" fill="#7c1d18" stroke="#f7dc8e" stroke-width="1.3"/>
+    <!-- Golden Paw Print inside Medallion -->
+    <g fill="url(#goldText)">
+      <ellipse cx="164" cy="31.5" rx="7.2" ry="5.6"/>
+      <ellipse cx="154.5" cy="24" rx="2.9" ry="3.8" transform="rotate(-22 154.5 24)"/>
+      <ellipse cx="160.6" cy="20.2" rx="2.9" ry="4" transform="rotate(-7 160.6 20.2)"/>
+      <ellipse cx="167.4" cy="20.2" rx="2.9" ry="4" transform="rotate(7 167.4 20.2)"/>
+      <ellipse cx="173.5" cy="24" rx="2.9" ry="3.8" transform="rotate(22 173.5 24)"/>
+    </g>
+
+    <!-- Text: 猛兽派对 -->
+    <text x="164" y="79" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="27" font-weight="900" letter-spacing="2" fill="#240e04" stroke="#240e04" stroke-width="4" stroke-linejoin="round">猛兽派对</text>
+    <text x="164" y="78" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="27" font-weight="900" letter-spacing="2" fill="url(#goldText)">猛兽派对</text>
+
+    <!-- Lower Main Signboard: 尼莫软糖币潜艇擂台 -->
+    <path d="M12,104 Q164,86 316,104 C321,105 324,109 323,115 L319,158 C318,164 314,168 308,167 Q164,154 20,167 C14,168 10,164 9,158 L5,115 C4,109 7,105 12,104 Z" fill="url(#brassOuter)" stroke="#472806" stroke-width="2.2"/>
+    <path d="M19,110 Q164,93 309,110 L306,153 Q164,141 22,153 Z" fill="url(#woodDark)" stroke="#f8df95" stroke-width="1.1" stroke-opacity="0.6"/>
+    <!-- Subtle woodgrain lines -->
+    <path d="M28,122 Q164,108 300,122 M26,141 Q164,129 302,141" fill="none" stroke="#854825" stroke-width="1.1" stroke-opacity="0.38"/>
+
+    <!-- Corner Brass Rivets -->
+    <circle cx="15" cy="113" r="3.6" fill="url(#rivet)"/>
+    <circle cx="17" cy="156" r="3.6" fill="url(#rivet)"/>
+    <circle cx="313" cy="113" r="3.6" fill="url(#rivet)"/>
+    <circle cx="311" cy="156" r="3.6" fill="url(#rivet)"/>
+    <circle cx="164" cy="96" r="3.2" fill="url(#rivet)"/>
+    <circle cx="164" cy="152" r="3.2" fill="url(#rivet)"/>
+
+    <!-- Text: 尼莫软糖币潜艇擂台 -->
+    <text x="164" y="139.5" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="26.5" font-weight="900" letter-spacing="0.8" fill="#230d04" stroke="#230d04" stroke-width="4.2" stroke-linejoin="round">尼莫软糖币潜艇擂台</text>
+    <text x="164" y="138" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="26.5" font-weight="900" letter-spacing="0.8" fill="url(#goldText)">尼莫软糖币潜艇擂台</text>
+  </g>
+</svg>

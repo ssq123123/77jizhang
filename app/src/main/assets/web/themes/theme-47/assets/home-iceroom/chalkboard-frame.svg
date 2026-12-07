@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 712 240" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="chalkWood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#966345"/>
+      <stop offset="8%" stop-color="#7f5136"/>
+      <stop offset="100%" stop-color="#6b422b"/>
+    </linearGradient>
+    <linearGradient id="chalkSlate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2f3633"/>
+      <stop offset="100%" stop-color="#252b28"/>
+    </linearGradient>
+  </defs>
+  <path d="M22,2 H690 A20,20 0 0,1 710,22 V240 H2 V22 A20,20 0 0,1 22,2 Z" fill="url(#chalkWood)" stroke="#241b15" stroke-width="2.4"/>
+  <path d="M24,6 H688 A16,16 0 0,1 704,22" fill="none" stroke="#b38062" stroke-width="1.5" opacity="0.65"/>
+  <path d="M24,14 H688 A10,10 0 0,1 698,24 V240 H14 V24 A10,10 0 0,1 24,14 Z" fill="url(#chalkSlate)" stroke="#1b201e" stroke-width="2"/>
+</svg>

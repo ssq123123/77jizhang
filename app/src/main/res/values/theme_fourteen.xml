@@ -1,0 +1,17 @@
+<resources>
+    <style name="MarigoldYardTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#497525</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#A2CEF0</item>
+        <item name="android:navigationBarColor">#F9F8E9</item>
+        <item name="android:windowBackground">#F9F8E9</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="MarigoldYardAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#497525</item>
+        <item name="android:colorBackground">#FFFBED</item>
+        <item name="android:textColorPrimary">#352C1C</item>
+    </style>
+</resources>

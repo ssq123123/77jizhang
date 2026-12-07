@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 48">
+  <!-- Cute 3D red thumbtack pushpin (aspect-ratio preserved, never stretched!) -->
+  <ellipse cx="24" cy="37" rx="8" ry="4.5" fill="rgba(45,28,20,0.22)"/>
+  <!-- Silver pin needle -->
+  <path d="M21,29 L24,41 L25.5,28 Z" fill="#cbd3db" stroke="#241b17" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Lower plastic collar -->
+  <ellipse cx="21.5" cy="25.5" rx="11.5" ry="7.2" transform="rotate(-18 21.5 25.5)" fill="#d62c22" stroke="#241b17" stroke-width="2.4"/>
+  <!-- Stem -->
+  <path d="M14.5,14 L15.5,24 C18,27 24.5,26 26.5,22 L25,12 Z" fill="#e63b2e" stroke="#241b17" stroke-width="2.3" stroke-linejoin="round"/>
+  <!-- Top cap -->
+  <ellipse cx="19.2" cy="11.8" rx="10.2" ry="6.4" transform="rotate(-18 19.2 11.8)" fill="#f85344" stroke="#241b17" stroke-width="2.4"/>
+  <ellipse cx="16.8" cy="10.2" rx="4.2" ry="2.1" transform="rotate(-18 16.8 10.2)" fill="#ff9e94" opacity="0.8"/>
+</svg>

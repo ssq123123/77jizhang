@@ -1,0 +1,18 @@
+<resources>
+    <style name="CornerCutletBankWindow" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#A5412F</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#FFF2D9</item>
+        <item name="android:navigationBarColor">#FDF5E9</item>
+        <item name="android:windowBackground">#FFF8ED</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="CornerCutletBankAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#9B422F</item>
+        <item name="android:colorBackground">#FFFBF6</item>
+        <item name="android:textColorPrimary">#352C25</item>
+        <item name="android:textColorSecondary">#67574C</item>
+    </style>
+</resources>

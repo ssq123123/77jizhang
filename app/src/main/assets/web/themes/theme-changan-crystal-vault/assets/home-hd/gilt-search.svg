@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 724 66" fill="none">
+  <defs>
+    <linearGradient id="gs-gold" x1="0" y1="0" x2="0" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF3B8"/>
+      <stop offset="0.28" stop-color="#E6B24E"/>
+      <stop offset="0.68" stop-color="#B97D20"/>
+      <stop offset="1" stop-color="#FFE18C"/>
+    </linearGradient>
+    <linearGradient id="gs-gold-h" x1="0" y1="0" x2="724" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#C98E2B"/>
+      <stop offset="0.2" stop-color="#FFF0A8"/>
+      <stop offset="0.5" stop-color="#D89E38"/>
+      <stop offset="0.8" stop-color="#FFF0A8"/>
+      <stop offset="1" stop-color="#C98E2B"/>
+    </linearGradient>
+    <linearGradient id="gs-lacquer" x1="0" y1="4" x2="0" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5B161F"/>
+      <stop offset="0.45" stop-color="#3E0C13"/>
+      <stop offset="1" stop-color="#27060B"/>
+    </linearGradient>
+    <radialGradient id="gs-glow" cx="0.35" cy="0.2" r="0.65">
+      <stop offset="0" stop-color="#8F2430" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#27060B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer sculpted Tang gilt-bronze frame -->
+  <path d="M28 3H696L719 24V42L696 63H28L5 42V24L28 3Z" fill="url(#gs-lacquer)" stroke="url(#gs-gold)" stroke-width="3.2"/>
+  <path d="M28 3H696L719 24V42L696 63H28L5 42V24L28 3Z" fill="url(#gs-glow)"/>
+
+  <!-- Inner double gilt hairline -->
+  <path d="M31 8.5H693L712 26V40L693 57.5H31L12 40V26L31 8.5Z" stroke="url(#gs-gold-h)" stroke-width="1.25" stroke-opacity="0.78"/>
+
+  <!-- Left sculpted Tang cloud finial -->
+  <path d="M18 17C11 19 7 25 7 33C7 41 11 47 18 49C14 44 13 39 13 33C13 27 14 22 18 17Z" fill="url(#gs-gold)"/>
+  <path d="M2 33L10 25L18 33L10 41L2 33Z" fill="url(#gs-gold)" stroke="#5A3408" stroke-width="1"/>
+  <circle cx="10" cy="33" r="2.3" fill="#FFF7CC"/>
+
+  <!-- Right sculpted Tang cloud finial -->
+  <path d="M706 17C713 19 717 25 717 33C717 41 713 47 706 49C710 44 711 39 711 33C711 27 710 22 706 17Z" fill="url(#gs-gold)"/>
+  <path d="M722 33L714 25L706 33L714 41L722 33Z" fill="url(#gs-gold)" stroke="#5A3408" stroke-width="1"/>
+  <circle cx="714" cy="33" r="2.3" fill="#FFF7CC"/>
+
+  <!-- Top & bottom center subtle filigree accents -->
+  <path d="M342 3L350 7H374L382 3" stroke="#FFF3B8" stroke-width="1.4" stroke-opacity="0.85"/>
+  <path d="M342 63L350 59H374L382 63" stroke="#FFF3B8" stroke-width="1.4" stroke-opacity="0.75"/>
+</svg>

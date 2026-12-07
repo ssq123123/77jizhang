@@ -1,0 +1,17 @@
+<resources>
+    <style name="HyruleRupeesTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#287443</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#C3E8F2</item>
+        <item name="android:navigationBarColor">#FAF7EB</item>
+        <item name="android:windowBackground">#FAF7EB</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="HyruleRupeesAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#287443</item>
+        <item name="android:colorBackground">#FFFCF1</item>
+        <item name="android:textColorPrimary">#282B24</item>
+    </style>
+</resources>

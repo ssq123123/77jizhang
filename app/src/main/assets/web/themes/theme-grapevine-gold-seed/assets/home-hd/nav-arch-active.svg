@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 122" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="naGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fae098"/>
+      <stop offset="50%" stop-color="#d59433"/>
+      <stop offset="100%" stop-color="#8b5514"/>
+    </linearGradient>
+    <linearGradient id="naAqua" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e2fbf5"/>
+      <stop offset="55%" stop-color="#aef0e2"/>
+      <stop offset="100%" stop-color="#69cfc0"/>
+    </linearGradient>
+  </defs>
+  <path d="M68 3 C40 16, 11 36, 9 68 V112 Q9 119 16 119 H120 Q127 119 127 112 V68 C125 36, 96 16, 68 3 Z" fill="url(#naGold)" stroke="#5b340c" stroke-width="1.8"/>
+  <path d="M68 9 C43 21, 17 39, 15 69 V110 Q15 114 19 114 H117 Q121 114 121 110 V69 C119 39, 93 21, 68 9 Z" fill="url(#naAqua)" stroke="#13848b" stroke-width="1.5"/>
+  <path d="M68 14 C46 25, 22 42, 20 70 V109 H116 V70 C114 42, 90 25, 68 14 Z" fill="none" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.1"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 46" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="qh" x1="90" y1="2" x2="90" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f8fcff"/>
+      <stop offset=".55" stop-color="#e5f2fd"/>
+      <stop offset="1" stop-color="#d4e8fa"/>
+    </linearGradient>
+  </defs>
+  <polygon points="15,2 165,2 178,23 165,44 15,44 2,23" fill="url(#qh)" stroke="#ffffff" stroke-width="2"/>
+  <polygon points="17,5 163,5 174,23 163,41 17,41 6,23" stroke="#bdd8f2" stroke-width="1.1"/>
+</svg>

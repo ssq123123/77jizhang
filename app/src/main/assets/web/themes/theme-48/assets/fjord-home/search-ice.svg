@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 696 86" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="si-outer" x1="0" y1="0" x2="696" y2="86" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".35" stop-color="#cde6fb"/>
+      <stop offset=".7" stop-color="#e7f4ff"/>
+      <stop offset="1" stop-color="#b8d9f7"/>
+    </linearGradient>
+    <linearGradient id="si-inner" x1="348" y1="8" x2="348" y2="78" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f7fcff" stop-opacity=".95"/>
+      <stop offset=".55" stop-color="#eaf5fe" stop-opacity=".92"/>
+      <stop offset="1" stop-color="#dcecfc" stop-opacity=".95"/>
+    </linearGradient>
+    <linearGradient id="si-prism" x1="330" y1="78" x2="585" y2="78" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9fe8ff" stop-opacity="0"/>
+      <stop offset=".2" stop-color="#8ef3e8" stop-opacity=".75"/>
+      <stop offset=".45" stop-color="#fff39a" stop-opacity=".85"/>
+      <stop offset=".72" stop-color="#ffb3c6" stop-opacity=".78"/>
+      <stop offset=".9" stop-color="#c6b8ff" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#9fe8ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <polygon points="24,2 672,2 694,43 672,84 24,84 2,43" fill="url(#si-outer)" stroke="#ffffff" stroke-width="2"/>
+  <polygon points="28,9 668,9 685,43 668,77 28,77 11,43" fill="url(#si-inner)" stroke="#b6d6f4" stroke-width="1.4"/>
+  <polygon points="28,77 668,77 672,84 24,84" fill="url(#si-prism)"/>
+  <polyline points="13,43 28,11 668,11" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+  <polygon points="2,43 24,2 28,9 11,43" fill="#ffffff" fill-opacity=".7"/>
+  <polygon points="694,43 672,2 668,9 685,43" fill="#ffffff" fill-opacity=".65"/>
+</svg>

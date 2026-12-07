@@ -1,0 +1,17 @@
+<resources>
+    <style name="MendlConciergeTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#9A3852</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#F7C9D1</item>
+        <item name="android:navigationBarColor">#FFF8F6</item>
+        <item name="android:windowBackground">#FFF8F6</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="MendlConciergeAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#9A3852</item>
+        <item name="android:colorBackground">#FFFBF7</item>
+        <item name="android:textColorPrimary">#362631</item>
+    </style>
+</resources>

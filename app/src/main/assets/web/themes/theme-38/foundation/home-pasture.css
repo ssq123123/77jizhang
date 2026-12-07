@@ -1,0 +1,956 @@
+/* Theme 38 ("青青草原与平底锅") Home Page & Bottom Navigation rebuild.
+   Coordinates follow the 768x1376 approved design master, capped at native page width. */
+
+html[data-ledger-theme="theme-38"] {
+  --pu: min(0.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --pasture-meadow-bg: url('../assets/home-pasture/meadow.webp');
+  --pasture-meadow-total: calc(305 * var(--pu));
+  --pasture-meadow-head: calc(136 * var(--pu));
+  --pasture-parchment: #faf5e6;
+  --pasture-card-ivory: #fdfaf0;
+  --pasture-ink: #231911;
+  --pasture-ink-soft: #5c4632;
+  --pasture-nav-h: max(56px, calc(120 * var(--pu)));
+  --budget-nav-height: var(--pasture-nav-h);
+  --budget-nav-lift: 0px;
+  --budget-nav-clearance: calc(var(--pasture-nav-h) + 28px);
+}
+
+/* ---------- 1. Top Scenic Header (Green-Green Grassland, Windmill & Picket Gate) ---------- */
+html[data-ledger-theme="theme-38"] .tab-window.home-window {
+  --hub-wash: var(--pasture-parchment);
+  background: var(--pasture-parchment) var(--pasture-meadow-bg) center top / min(100%, var(--native-page-max-width, 560px)) var(--pasture-meadow-total) no-repeat;
+}
+
+#home.service-home {
+  --hub-edge: calc(27 * var(--pu));
+  --hub-gap: calc(15 * var(--pu));
+  --hub-search-height: calc(169 * var(--pu));
+  background: var(--pasture-parchment);
+  color: var(--pasture-ink);
+}
+
+#home.service-home::before {
+  content: none;
+  display: none;
+}
+
+#home .pasture-meadow {
+  display: block;
+  block-size: max(0px, calc(var(--pasture-meadow-head) - var(--home-status-inset, 0px)));
+  background: var(--pasture-meadow-bg) center calc(0px - var(--home-status-inset, 0px)) / 100% var(--pasture-meadow-total) no-repeat;
+  pointer-events: none;
+}
+
+/* ---------- 2. Search Zone & Quick Rail ---------- */
+#home .hub-search-zone {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  isolation: isolate;
+  gap: calc(17 * var(--pu));
+  padding: calc(2 * var(--pu)) var(--hub-edge) calc(12 * var(--pu));
+  background:
+    var(--pasture-meadow-bg) center calc(0px - var(--pasture-meadow-head)) / 100% var(--pasture-meadow-total) no-repeat,
+    #7ec856;
+}
+
+/* White picket gate & daisy bush overlapping bottom-left of search capsule */
+#home .hub-search-zone::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: calc(59 * var(--pu));
+  width: calc(242 * var(--pu));
+  height: calc(41 * var(--pu));
+  background: url('../assets/home-pasture/picket-gate.webp') left top / 100% 100% no-repeat;
+  z-index: 2;
+  pointer-events: none;
+}
+
+#home .hub-search-capsule {
+  position: relative;
+  z-index: 1;
+  gap: calc(12 * var(--pu));
+  min-height: max(40px, calc(84 * var(--pu)));
+  padding: calc(6 * var(--pu)) calc(12 * var(--pu)) calc(6 * var(--pu)) calc(22 * var(--pu));
+  border: max(3px, calc(6.5 * var(--pu))) solid #b8824e;
+  border-radius: 999px;
+  background: #fdfaf0;
+  box-shadow:
+    0 0 0 max(1.5px, calc(2.3 * var(--pu))) #56391e,
+    inset 0 0 0 max(1px, calc(1.8 * var(--pu))) #724b28,
+    inset 0 calc(2 * var(--pu)) calc(4 * var(--pu)) rgba(255, 255, 255, 0.8),
+    0 calc(4 * var(--pu)) calc(8 * var(--pu)) rgba(58, 92, 32, 0.24);
+}
+
+#home .hub-omni-icon {
+  width: max(16px, calc(33 * var(--pu)));
+  height: max(16px, calc(33 * var(--pu)));
+  border-radius: 0;
+  background: transparent;
+  color: #8b735b;
+}
+
+#home .hub-omni-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+#home .hub-omni-icon svg path:last-child {
+  display: none;
+}
+
+#home .hub-omni-copy,
+#home .hub-omni-copy b {
+  color: #322316;
+  font-size: max(11px, calc(25.2 * var(--pu)));
+  font-weight: 720;
+  letter-spacing: -0.01em;
+}
+
+#home .hub-omni-cta {
+  height: max(26px, calc(58 * var(--pu)));
+  padding: 0 calc(23 * var(--pu));
+  border: 1px solid #c94c39;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f37660 0%, #e55e49 100%);
+  box-shadow: inset 0 1px 1px rgba(255, 228, 214, 0.7), 0 2px 4px rgba(175, 65, 45, 0.28);
+  color: #ffffff;
+  font-size: max(11px, calc(24.5 * var(--pu)));
+  font-weight: 780;
+}
+
+#home .hub-quick-rail {
+  position: relative;
+  z-index: 3;
+  gap: calc(12 * var(--pu));
+  padding: 0 calc(10 * var(--pu));
+}
+
+#home .hub-rail-label {
+  margin: 0 calc(4 * var(--pu)) 0 calc(10 * var(--pu));
+  color: #1c2814;
+  font-size: max(12px, calc(27 * var(--pu)));
+  font-weight: 840;
+  opacity: 1;
+}
+
+#home .hub-rail-chip {
+  min-height: max(26px, calc(48 * var(--pu)));
+  padding: 0;
+}
+
+#home .hub-rail-face {
+  height: max(23px, calc(45 * var(--pu)));
+  padding: 0 calc(20 * var(--pu));
+  border: 1.5px solid #a7df88;
+  border-radius: 999px;
+  background: #5dae3e;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.24), 0 1px 2px rgba(48, 86, 28, 0.16);
+  color: #ffffff;
+  font-size: max(10.5px, calc(23.2 * var(--pu)));
+  font-weight: 660;
+}
+
+#home .hub-rail-face :is(i, svg, .hub-rail-dot) {
+  display: none;
+}
+
+/* ---------- 3. 4 Primary Village Cards (#home .hub-primary) ---------- */
+#home .hub-primary {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: stretch;
+  gap: calc(15 * var(--pu));
+  padding: calc(4 * var(--pu)) var(--hub-edge) calc(15 * var(--pu));
+  background:
+    radial-gradient(132% 58% at 50% 0%, #7ec856 0%, #8ed164 70%, #cce5a8 87%, transparent 89%),
+    var(--pasture-parchment);
+}
+
+#home .hub-primary .hub-service {
+  justify-content: space-between;
+  min-height: max(68px, calc(170 * var(--pu)));
+  padding: calc(10 * var(--pu)) calc(8 * var(--pu)) calc(12 * var(--pu));
+  gap: calc(5 * var(--pu));
+  border: 1px solid #ede3ce;
+  border-radius: calc(26 * var(--pu));
+  background: #fdfbf2;
+  box-shadow: 0 calc(4 * var(--pu)) calc(10 * var(--pu)) rgba(92, 76, 48, 0.10), inset 0 1px 0 #ffffff;
+}
+
+#home .hub-primary .hub-service .hub-icon {
+  position: relative;
+  display: block;
+  flex: none;
+  width: 88%;
+  height: calc(106 * var(--pu));
+  margin: 0 auto;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+#home .hub-primary .hub-service .hub-icon > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: none;
+}
+
+#home .hub-primary .hub-service .hub-label {
+  color: #221a13;
+  font-size: max(11.5px, calc(25.5 * var(--pu)));
+  font-weight: 820;
+  line-height: 1.15;
+}
+
+#home .hub-badge:not([hidden]) {
+  top: calc(2 * var(--pu));
+  right: calc(2 * var(--pu));
+  left: auto;
+  min-width: max(16px, calc(28 * var(--pu)));
+  height: max(16px, calc(28 * var(--pu)));
+  border: 1.5px solid #fdfbf2;
+  background: #cf4345;
+  color: #ffffff;
+  box-shadow: 0 1px 3px rgba(90, 26, 24, 0.35);
+}
+
+/* ---------- 4. 10 Secondary Services — Slow Goat's Classroom Chalkboard ---------- */
+#home .hub-body {
+  padding: 0 var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: var(--pasture-parchment);
+  box-shadow: none;
+}
+
+#home .hub-services {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  row-gap: calc(10 * var(--pu));
+  column-gap: calc(2 * var(--pu));
+  margin: 0 0 var(--hub-gap);
+  padding: calc(14 * var(--pu)) calc(10 * var(--pu)) calc(14 * var(--pu));
+  border: max(5px, calc(12 * var(--pu))) solid #b98550;
+  border-radius: calc(18 * var(--pu));
+  background: radial-gradient(ellipse at 50% 45%, #355347 0%, #2c483d 68%, #263f35 100%);
+  box-shadow:
+    0 0 0 max(1.5px, calc(2.4 * var(--pu))) #52341a,
+    inset 0 0 0 max(1.5px, calc(2.4 * var(--pu))) #3a210b,
+    inset 0 calc(3 * var(--pu)) calc(8 * var(--pu)) rgba(0, 0, 0, 0.32),
+    0 calc(5 * var(--pu)) calc(12 * var(--pu)) rgba(78, 56, 32, 0.14);
+}
+
+#home .hub-services .hub-service {
+  justify-content: space-between;
+  min-height: max(42px, calc(124 * var(--pu)));
+  padding: calc(4 * var(--pu)) 0 calc(2 * var(--pu));
+  gap: calc(6 * var(--pu));
+  border-radius: calc(10 * var(--pu));
+}
+
+#home .hub-services .hub-service .hub-icon {
+  display: block;
+  flex: none;
+  width: calc(92 * var(--pu));
+  max-width: 88%;
+  height: calc(76 * var(--pu));
+  margin: 0 auto;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+#home .hub-services .hub-service .hub-icon > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 2px rgba(10, 20, 16, 0.34));
+}
+
+#home .hub-services .hub-service .hub-label {
+  color: #f5f9f4;
+  font-size: max(10px, calc(22 * var(--pu)));
+  font-weight: 680;
+  line-height: 1.2;
+  white-space: nowrap;
+  text-shadow: 0 1px 2px rgba(10, 22, 16, 0.48);
+}
+
+/* ---------- 5. Monthly Budget Cockpit (#hub-month-budget) ---------- */
+#home .hub-cockpit {
+  margin: 0 0 var(--hub-gap);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#home #hub-cockpit-seam {
+  display: none !important;
+}
+
+#home #hub-month-budget,
+#home .hub-cockpit[data-has-dock="false"] #hub-month-budget {
+  position: relative;
+  overflow: hidden;
+  border: max(1.5px, calc(2.4 * var(--pu))) solid #866846;
+  border-radius: calc(26 * var(--pu));
+  background: #fdf9ed;
+  box-shadow: 0 calc(4 * var(--pu)) calc(12 * var(--pu)) rgba(98, 76, 46, 0.10), inset 0 1px 0 #ffffff;
+}
+
+#home #hub-month-budget .hub-stage-btn:not(.is-unconfigured) {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  border-radius: inherit;
+  background: linear-gradient(180deg, #f7e9ca 0 calc(68 * var(--pu)), #fdfaf0 calc(68 * var(--pu)) 100%);
+}
+
+/* Row 1: Eyebrow on warm sand header */
+#home .hub-stage-eyebrow {
+  margin: 0;
+  padding: calc(16 * var(--pu)) calc(24 * var(--pu)) calc(12 * var(--pu));
+  gap: calc(8 * var(--pu));
+}
+
+#home .hub-eyebrow-left {
+  gap: calc(10 * var(--pu));
+}
+
+#home .hub-stage-title {
+  color: #23170e;
+  font-size: max(14px, calc(31 * var(--pu)));
+  font-weight: 860;
+  letter-spacing: -0.015em;
+}
+
+#home .hub-status-chip {
+  height: max(18px, calc(38 * var(--pu)));
+  padding: 0 calc(14 * var(--pu));
+  gap: calc(6 * var(--pu));
+  border-radius: 999px;
+  font-size: max(10px, calc(21 * var(--pu)));
+  font-weight: 740;
+}
+
+#home .hub-status-chip i {
+  width: max(5px, calc(10 * var(--pu)));
+  height: max(5px, calc(10 * var(--pu)));
+}
+
+#home .hub-status-chip.is-mint {
+  border: 1px solid #5fa73b;
+  background: #73ba4b;
+  color: #ffffff;
+}
+
+#home .hub-status-chip.is-butter {
+  border: 1px solid #d59a32;
+  background: #f5c352;
+  color: #3f2808;
+}
+
+#home .hub-status-chip.is-danger {
+  border: 1px solid #a93033;
+  background: #cf4345;
+  color: #ffffff;
+}
+
+#home .hub-stage-total {
+  gap: calc(4 * var(--pu));
+  color: #2a1d13;
+  font-size: max(11px, calc(25 * var(--pu)));
+  font-weight: 650;
+}
+
+#home .hub-stage-total b {
+  margin-left: calc(2 * var(--pu));
+  color: #23170e;
+  font-weight: 780;
+}
+
+#home .hub-stage-total svg {
+  width: max(10px, calc(20 * var(--pu)));
+  height: max(10px, calc(20 * var(--pu)));
+  color: #6a523b;
+}
+
+/* Row 2: Hero Metric + Wolffy & Wolnie + Safe-to-Spend Plinth */
+#home .hub-cp-hero {
+  position: relative;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(6 * var(--pu));
+  margin: 0;
+  padding: calc(10 * var(--pu)) calc(22 * var(--pu)) 0 calc(26 * var(--pu));
+  min-height: calc(142 * var(--pu));
+}
+
+#home .hub-hero-main {
+  position: relative;
+  z-index: 2;
+  flex: 0 1 auto;
+  min-width: 0;
+  padding-bottom: calc(14 * var(--pu));
+}
+
+#home .hub-hero-caption {
+  margin-bottom: calc(6 * var(--pu));
+  color: #35271b;
+  font-size: max(11px, calc(24 * var(--pu)));
+  font-weight: 640;
+}
+
+#home .hub-hero-figure {
+  color: #23150c;
+  line-height: 1.02;
+}
+
+#home .hub-hero-figure .hub-fig-sym {
+  margin-right: calc(2 * var(--pu));
+  color: inherit;
+  font-size: max(16px, calc(40 * var(--pu)));
+  font-weight: 840;
+}
+
+#home .hub-hero-figure .hub-fig-int {
+  color: inherit;
+  font-size: max(22px, calc(58 * var(--pu)));
+  font-weight: 880;
+  letter-spacing: -0.03em;
+}
+
+#home .hub-hero-figure.is-long .hub-fig-int {
+  font-size: max(18px, calc(44 * var(--pu)));
+}
+
+#home .hub-hero-figure .hub-fig-dec {
+  margin-left: calc(1 * var(--pu));
+  color: inherit;
+  font-size: max(15px, calc(40 * var(--pu)));
+  font-weight: 820;
+}
+
+#home .hub-hero-figure.is-danger {
+  color: #bd3336;
+}
+
+#home .hub-safe-cluster {
+  position: relative;
+  flex: 1 1 auto;
+  justify-content: flex-end;
+  align-items: flex-start;
+  padding: 0;
+  gap: 0;
+  min-width: 0;
+}
+
+#home .hub-clay-art {
+  content: url('../assets/home-pasture/wolf-couple.webp');
+  position: relative;
+  z-index: 3;
+  display: block;
+  width: calc(234 * var(--pu));
+  max-width: 58%;
+  height: auto;
+  aspect-ratio: 245 / 167;
+  margin: calc(-14 * var(--pu)) calc(-30 * var(--pu)) calc(-4 * var(--pu)) 0;
+  object-fit: contain;
+  filter: none;
+}
+
+#home .hub-safe-plinth {
+  position: relative;
+  z-index: 1;
+  align-items: center;
+  justify-content: center;
+  min-width: calc(182 * var(--pu));
+  margin-top: calc(12 * var(--pu));
+  padding: calc(12 * var(--pu)) calc(14 * var(--pu)) calc(12 * var(--pu)) calc(26 * var(--pu));
+  border: 1px solid #e4d4b4;
+  border-radius: calc(18 * var(--pu));
+  background: #f5ebd4;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  text-align: center;
+}
+
+#home .hub-safe-top {
+  justify-content: center;
+  gap: 0;
+  margin-bottom: calc(4 * var(--pu));
+  color: #2c1f15;
+  font-size: max(10px, calc(21 * var(--pu)));
+  font-weight: 660;
+}
+
+#home .hub-safe-top em,
+#home .hub-safe-top em.is-mint {
+  color: inherit;
+  font-size: inherit;
+  font-weight: 660;
+}
+
+#home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.08em;
+}
+
+#home .hub-safe-val {
+  justify-content: center;
+  color: #23150c;
+}
+
+#home .hub-safe-val .hub-fig-sym {
+  color: inherit;
+  font-size: max(12px, calc(25 * var(--pu)));
+  font-weight: 800;
+}
+
+#home .hub-safe-val .hub-fig-int {
+  color: inherit;
+  font-size: max(14px, calc(31 * var(--pu)));
+  font-weight: 850;
+}
+
+#home .hub-safe-val .hub-fig-dec {
+  color: inherit;
+  font-size: max(12px, calc(26 * var(--pu)));
+  font-weight: 800;
+}
+
+/* Row 3 & 4: White Wooden Picket Fence + Lush Green Grass Lawn */
+#home .hub-ruler-block {
+  position: relative;
+  padding: calc(16 * var(--pu)) 0 calc(14 * var(--pu));
+  background:
+    radial-gradient(62% 26px at 32% 0%, #8ad162 96%, transparent 100%),
+    radial-gradient(58% 22px at 78% 4px, #8ad162 96%, transparent 100%),
+    linear-gradient(180deg, transparent 0 calc(16 * var(--pu)), #8ad162 calc(16 * var(--pu)) 100%);
+}
+
+#home .hub-ruler-wrap {
+  position: relative;
+  margin: 0 0 calc(14 * var(--pu));
+  padding: calc(14 * var(--pu)) 0 calc(4 * var(--pu));
+}
+
+/* Repeating white wooden picket posts standing across the green lawn */
+#home .hub-ruler-wrap::after {
+  content: "";
+  position: absolute;
+  left: calc(6 * var(--pu));
+  right: calc(6 * var(--pu));
+  bottom: 0;
+  height: calc(44 * var(--pu));
+  background: url('../assets/home-pasture/picket-fence.svg') left bottom / calc(86 * var(--pu)) calc(44 * var(--pu)) repeat-x;
+  z-index: 2;
+  pointer-events: none;
+}
+
+#home .hub-ruler-track {
+  position: relative;
+  z-index: 1;
+  height: max(8px, calc(15 * var(--pu)));
+  overflow: hidden;
+  border-top: max(1.5px, calc(2.2 * var(--pu))) solid #4d351e;
+  border-bottom: max(1.5px, calc(2.2 * var(--pu))) solid #4d351e;
+  border-radius: 0;
+  background: linear-gradient(180deg, #f3dca4 0%, #e4be73 100%);
+  box-shadow: none;
+}
+
+#home .hub-ruler-track::before,
+#home .hub-ruler-ticks {
+  display: none;
+  content: none;
+}
+
+#home .hub-ruler-burn {
+  border-radius: 0;
+  background: linear-gradient(180deg, #f5b63f 0%, #de8626 100%);
+}
+
+#home .hub-ruler-reserved {
+  border-radius: 0;
+  background: repeating-linear-gradient(130deg, #5d9eb8 0 3px, #bde3ef 3px 6px);
+}
+
+/* Crimson-red wooden sign: 今日 XX% */
+#home .hub-ruler-pin {
+  top: calc(-26 * var(--pu));
+  z-index: 4;
+}
+
+#home .hub-pin-tag {
+  margin-bottom: 0;
+  padding: calc(4 * var(--pu)) calc(12 * var(--pu));
+  border: max(1.2px, calc(2 * var(--pu))) solid #581e1d;
+  border-radius: calc(10 * var(--pu));
+  background: linear-gradient(180deg, #d7474a 0%, #bf363a 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 210, 210, 0.45), 0 2px 3px rgba(60, 24, 20, 0.22);
+  color: #ffffff;
+  font-size: max(10px, calc(20.5 * var(--pu)));
+  font-weight: 780;
+  line-height: 1.22;
+}
+
+#home .hub-pin-dot {
+  width: calc(10 * var(--pu));
+  height: calc(8 * var(--pu));
+  margin-top: -1px;
+  border: 0;
+  border-radius: 0;
+  background: #581e1d;
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  box-shadow: none;
+}
+
+#home .hub-story-row {
+  position: relative;
+  z-index: 3;
+  justify-content: center;
+  padding: 0 calc(20 * var(--pu));
+  gap: calc(2 * var(--pu)) calc(8 * var(--pu));
+  color: #1c2c12;
+  font-size: max(10.5px, calc(22 * var(--pu)));
+  font-weight: 660;
+  line-height: 1.3;
+}
+
+#home .hub-story-row b,
+#home .hub-story-row .is-sky b,
+#home .hub-story-row .is-coral b {
+  color: #16230d;
+  font-weight: 780;
+}
+
+#home .hub-story-row small,
+#home .hub-story-sep {
+  color: #243817;
+  font-size: inherit;
+}
+
+#home .hub-env-strip {
+  margin: 0;
+  padding: calc(10 * var(--pu)) calc(20 * var(--pu));
+  border-top: 1px solid rgba(77, 53, 30, 0.16);
+  background: #fdfaf0;
+}
+
+/* Unconfigured Budget State */
+#home #hub-month-budget .hub-stage-btn.is-unconfigured {
+  gap: calc(16 * var(--pu));
+  padding: calc(18 * var(--pu)) calc(22 * var(--pu)) calc(34 * var(--pu));
+  background:
+    linear-gradient(180deg, #fdfaf0 0 calc(100% - 20 * var(--pu)), #8ad162 calc(100% - 20 * var(--pu)) 100%);
+}
+
+#home .hub-unconf-art {
+  content: url('../assets/home-pasture/wolf-couple.webp');
+  width: calc(140 * var(--pu));
+  height: auto;
+  aspect-ratio: 245 / 167;
+  object-fit: contain;
+}
+
+#home .hub-unconf-title {
+  color: var(--pasture-ink);
+  font-size: max(13px, calc(26 * var(--pu)));
+}
+
+#home .hub-unconf-sub {
+  color: var(--pasture-ink-soft);
+  font-size: max(11px, calc(21 * var(--pu)));
+}
+
+#home .hub-stage-btn.is-unconfigured .hub-micro-pill {
+  border: 1px solid #a93033;
+  background: linear-gradient(180deg, #e55e49 0%, #c63d42 100%);
+  color: #ffffff;
+}
+
+/* ---------- 6. Pending Tasks (#hub-tasks-dock) & Active Accounts (#hub-channel) ---------- */
+#home #hub-tasks-dock,
+#home.service-home #hub-channel {
+  border: 1.5px solid #d6c3a5;
+  border-radius: calc(24 * var(--pu));
+  background: #fdf9ed;
+  box-shadow: 0 calc(4 * var(--pu)) calc(10 * var(--pu)) rgba(102, 80, 48, 0.08), inset 0 1px 0 #ffffff;
+}
+
+#home #hub-tasks-dock {
+  margin-top: var(--hub-gap);
+  padding: calc(14 * var(--pu)) calc(24 * var(--pu)) calc(12 * var(--pu));
+}
+
+#home .hub-dock-head {
+  min-height: calc(44 * var(--pu));
+  padding-bottom: calc(8 * var(--pu));
+  border-bottom: 1px solid #eadcc4;
+}
+
+#home .hub-dock-title,
+#home.service-home .hub-crown-title {
+  color: var(--pasture-ink);
+  font-size: max(14px, calc(28 * var(--pu)));
+  font-weight: 820;
+}
+
+#home .hub-dock-count {
+  background: #f2e2c6;
+  color: #7c542e;
+}
+
+#home .hub-dock-summary {
+  color: #7c5b3e;
+  font-size: max(11px, calc(23 * var(--pu)));
+}
+
+#home .hub-dock-enter {
+  background: #f4ead6;
+  color: #6b4c2e;
+}
+
+#home .hub-dock-row {
+  padding: calc(10 * var(--pu)) 0 calc(4 * var(--pu));
+  border-top-color: #ede0ca;
+}
+
+#home .hub-dock-cal {
+  border-color: #d9c3a3;
+  background: #fffdf8;
+}
+
+#home .hub-dock-cal-top {
+  background: #cf4345;
+}
+
+#home .hub-dock-row .hub-micro-pill {
+  border-color: #d8c3a2;
+  background: #f5ebd7;
+  color: #5e4429;
+}
+
+#home.service-home #hub-channel {
+  margin: 0;
+  min-height: 0;
+  padding: calc(14 * var(--pu)) calc(22 * var(--pu)) calc(18 * var(--pu));
+}
+
+#home.service-home .hub-sticky-head {
+  position: static;
+  margin: 0 0 calc(12 * var(--pu));
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+#home.service-home .hub-live-pill {
+  border: 1px solid #bce2a3;
+  background: #e6f5da;
+  color: #2f6b22;
+}
+
+#home.service-home .hub-live-dot {
+  background: #4ea035;
+}
+
+#home.service-home .hub-crown-chip-face {
+  border-color: #d8c3a2;
+  background: #f5ebd7;
+  color: #5e4429;
+}
+
+#home.service-home .hub-crown-link {
+  color: #6b4c2e;
+}
+
+#home.service-home .hub-seg-bar {
+  background: #efe5d0;
+}
+
+#home.service-home .hub-seg-btn {
+  color: #654e38;
+}
+
+#home.service-home .hub-seg-btn[aria-pressed="true"] {
+  background: #fffdf8;
+  color: #231911;
+  box-shadow: 0 1px 3px rgba(92, 68, 40, 0.14);
+}
+
+/* ---------- 7. Bottom Navigation (#primary-navigation) ---------- */
+#primary-navigation.budget-nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.18fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--pasture-nav-h);
+  bottom: 0;
+  padding: 0 calc(8 * var(--pu));
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-top: max(2px, calc(3.2 * var(--pu))) solid #6a4728;
+  border-radius: calc(20 * var(--pu)) calc(20 * var(--pu)) 0 0;
+  background:
+    linear-gradient(180deg, rgba(255, 240, 206, 0.62) 0, transparent calc(5 * var(--pu))),
+    linear-gradient(180deg, transparent calc(53% - 1px), rgba(160, 108, 52, 0.22) 53%, rgba(255, 232, 190, 0.28) calc(53% + 1px), transparent calc(53% + 2px)),
+    linear-gradient(180deg, #ecc58c 0%, #e4b473 54%, #dda968 100%);
+  box-shadow: 0 -3px 10px rgba(72, 46, 20, 0.14);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+#primary-navigation.budget-nav[hidden] {
+  display: none;
+}
+
+#primary-navigation.budget-nav::before,
+#primary-navigation.budget-nav::after {
+  content: none;
+  display: none;
+}
+
+#primary-navigation .nav-item {
+  position: relative;
+  display: flex;
+  flex: none;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #36200e;
+}
+
+#primary-navigation .nav-item[aria-current="page"],
+#primary-navigation .nav-item[aria-pressed="true"] {
+  flex-grow: 0;
+  color: #221205;
+}
+
+#primary-navigation .nav-item[aria-current]::before,
+#primary-navigation .nav-item .nav-face::before {
+  content: none;
+  display: none;
+}
+
+#primary-navigation .nav-item .nav-face {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(3 * var(--pu));
+  width: 100%;
+  height: 100%;
+  padding: calc(6 * var(--pu)) 0 calc(8 * var(--pu));
+  transform: none !important;
+  pointer-events: none;
+}
+
+#primary-navigation .nav-face > svg {
+  display: block;
+  width: calc(74 * var(--pu));
+  height: calc(64 * var(--pu));
+  overflow: visible;
+  stroke: none;
+  fill: none;
+  filter: drop-shadow(0 1px 2px rgba(72, 44, 16, 0.18));
+  pointer-events: none;
+}
+
+#primary-navigation .nav-face > span {
+  display: block !important;
+  position: static;
+  margin: 0;
+  opacity: 1 !important;
+  clip-path: none !important;
+  color: inherit;
+  font-size: max(11px, calc(23 * var(--pu)));
+  font-weight: 760;
+  line-height: 1.15;
+}
+
+#primary-navigation [aria-current="page"] .nav-face > span,
+#primary-navigation #manual-add .nav-face > span {
+  color: #221205;
+  font-weight: 860;
+}
+
+/* Protruding center Red Wolf's cast-iron frying pan with angled handle extending up-right */
+#primary-navigation #manual-add::after {
+  content: "";
+  position: absolute;
+  inset: calc(-32 * var(--pu)) 8% 0;
+}
+
+#primary-navigation #manual-add .nav-face {
+  position: static;
+  inset: auto;
+  justify-content: flex-end;
+}
+
+#primary-navigation #manual-add .nav-face > svg {
+  position: absolute;
+  top: auto;
+  right: auto;
+  left: calc(50% + 19 * var(--pu));
+  bottom: calc(43 * var(--pu));
+  width: calc(176 * var(--pu));
+  height: calc(112 * var(--pu));
+  inline-size: calc(176 * var(--pu));
+  block-size: calc(112 * var(--pu));
+  transform: translateX(-50%);
+  filter: drop-shadow(0 3px 4px rgba(52, 30, 12, 0.28));
+}
+
+#primary-navigation #manual-add:active .nav-face > svg {
+  transform: translateX(-50%) scale(0.95);
+}
+
+/* ---------- 8. Narrow Viewport Safeguards (320px) ---------- */
+@media (max-width: 355px) {
+  #home.service-home {
+    --hub-edge: 8px;
+  }
+  #home .hub-search-capsule {
+    padding-inline: 10px 6px;
+    gap: 5px;
+  }
+  #home .hub-omni-copy,
+  #home .hub-omni-copy b {
+    font-size: 10.5px;
+  }
+  #home .hub-primary {
+    gap: 5px;
+  }
+  #home .hub-services {
+    padding-inline: 3px;
+    border-width: 4px;
+  }
+  #home .hub-services .hub-service {
+    min-width: 44px;
+  }
+  #home .hub-services .hub-service .hub-label {
+    font-size: 9.5px;
+  }
+  #home .hub-cp-hero {
+    padding-inline: 10px;
+  }
+  #home .hub-safe-plinth {
+    min-width: 82px;
+    padding-inline: 10px 6px;
+  }
+  #home.service-home .hub-seg-btn {
+    padding-inline: 0.25rem;
+    font-size: 0.68rem;
+  }
+}

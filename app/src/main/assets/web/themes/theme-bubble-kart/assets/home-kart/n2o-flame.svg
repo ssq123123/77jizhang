@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 60" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="34%" cy="50%" r="62%">
+      <stop offset="0%" stop-color="#8cf6ff" stop-opacity=".95"/>
+      <stop offset="55%" stop-color="#1d8dff" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#0d52d6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="outerFlame" x1="6" y1="30" x2="94" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00d8ff"/>
+      <stop offset="48%" stop-color="#167dff"/>
+      <stop offset="100%" stop-color="#194be8"/>
+    </linearGradient>
+    <linearGradient id="midFlame" x1="8" y1="30" x2="76" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d8ffff"/>
+      <stop offset="45%" stop-color="#5bf0ff"/>
+      <stop offset="100%" stop-color="#1f9bff"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="38" cy="31" rx="36" ry="26" fill="url(#glow)"/>
+  <path d="M26 9C40 6 57 10 68 15C62 17 59 19 63 20C74 22 86 26 94 31C83 34 75 36 70 37C75 39 81 41 86 43C73 46 58 47 49 45C53 48 56 50 58 52C42 55 24 52 14 44C5 36 5 23 14 15C18 11 22 10 26 9Z" fill="url(#outerFlame)"/>
+  <path d="M24 14C35 12 49 16 58 21C53 22 51 24 55 25C64 27 73 29 79 31C69 34 62 35 57 36C61 38 65 39 68 41C56 43 42 43 34 41C20 44 10 38 10 30C10 21 16 16 24 14Z" fill="url(#midFlame)"/>
+  <path d="M21 19C29 18 40 22 47 26C43 27 42 28 46 29C52 30 57 31 61 32C51 34 42 35 35 35C22 37 14 34 14 28C14 23 17 20 21 19Z" fill="#ffffff"/>
+</svg>

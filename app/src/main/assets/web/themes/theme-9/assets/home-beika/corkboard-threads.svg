@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 716 286" fill="none">
+  <defs>
+    <radialGradient id="pHead" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#ff8079"/>
+      <stop offset="36%" stop-color="#e32e29"/>
+      <stop offset="78%" stop-color="#ad1917"/>
+      <stop offset="100%" stop-color="#780e0d"/>
+    </radialGradient>
+    <linearGradient id="pSkirt" x1="-6" y1="-8" x2="6" y2="4" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#eb3f39"/>
+      <stop offset="55%" stop-color="#bd1f1c"/>
+      <stop offset="100%" stop-color="#78100f"/>
+    </linearGradient>
+    <!-- Pin symbol anchored at needle point (0, 0) -->
+    <g id="pin">
+      <ellipse cx="1.5" cy="1.2" rx="6.2" ry="2.7" fill="#22120b" fill-opacity="0.32"/>
+      <path d="M0.8 -3.6L-1.4 2.2L2.4 -2.8Z" fill="#7c858e" stroke="#2a1e1c" stroke-width="0.8" stroke-linejoin="round"/>
+      <ellipse cx="2.1" cy="-5.2" rx="5.8" ry="3.5" transform="rotate(19 2.1 -5.2)" fill="url(#pSkirt)" stroke="#3b1110" stroke-width="1.1"/>
+      <path d="M0.3 -11.6L-1.1 -7.0C-1.3 -5.8 0.2 -4.6 2.1 -3.9C4.1 -3.3 5.8 -3.7 6.3 -4.9L7.9 -9.2Z" fill="#b91d1b" stroke="#3b1110" stroke-width="0.95" stroke-linejoin="round"/>
+      <ellipse cx="4.6" cy="-13.2" rx="6.1" ry="4.7" transform="rotate(19 4.6 -13.2)" fill="url(#pHead)" stroke="#3b1110" stroke-width="1.1"/>
+      <ellipse cx="2.9" cy="-15.1" rx="2.4" ry="1.3" transform="rotate(14 2.9 -15.1)" fill="#ffdcd8" fill-opacity="0.85"/>
+    </g>
+  </defs>
+
+  <!-- Red investigation yarn cast shadows -->
+  <g stroke="#2c120c" stroke-opacity="0.28" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M85.2 26.2 Q153.4 31.5 221.6 26.2"/>
+    <path d="M85.2 26.2 L358.0 156.2"/>
+    <path d="M494.4 26.2 Q562.6 30.8 630.8 26.2"/>
+    <path d="M630.8 26.2 L494.4 156.2"/>
+    <path d="M85.2 156.2 Q153.4 160.8 221.6 156.2 Q289.8 151.5 358.0 156.2"/>
+    <path d="M494.4 156.2 Q562.6 160.2 630.8 156.2"/>
+  </g>
+
+  <!-- Crisp crimson detective yarn threads -->
+  <g stroke="#c62320" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M85.2 24 Q153.4 29.2 221.6 24"/>
+    <path d="M85.2 24 L358.0 154"/>
+    <path d="M494.4 24 Q562.6 28.6 630.8 24"/>
+    <path d="M630.8 24 L494.4 154"/>
+    <path d="M85.2 154 Q153.4 158.6 221.6 154 Q289.8 149.4 358.0 154"/>
+    <path d="M494.4 154 Q562.6 158 630.8 154"/>
+  </g>
+  <!-- Yarn fiber highlights -->
+  <g stroke="#f05a55" stroke-opacity="0.55" stroke-width="0.8" stroke-linecap="round">
+    <path d="M85.2 23.4 Q153.4 28.6 221.6 23.4"/>
+    <path d="M85.2 23.4 L358.0 153.4"/>
+    <path d="M494.4 23.4 Q562.6 28 630.8 23.4"/>
+    <path d="M630.8 23.4 L494.4 153.4"/>
+    <path d="M85.2 153.4 Q153.4 158 221.6 153.4 Q289.8 148.8 358.0 153.4"/>
+    <path d="M494.4 153.4 Q562.6 157.4 630.8 153.4"/>
+  </g>
+
+  <!-- 10 3D Glossy Red Pushpins at exact card top-centers -->
+  <use href="#pin" x="85.2" y="24"/>
+  <use href="#pin" x="221.6" y="24"/>
+  <use href="#pin" x="358.0" y="24"/>
+  <use href="#pin" x="494.4" y="24"/>
+  <use href="#pin" x="630.8" y="24"/>
+
+  <use href="#pin" x="85.2" y="154"/>
+  <use href="#pin" x="221.6" y="154"/>
+  <use href="#pin" x="358.0" y="154"/>
+  <use href="#pin" x="494.4" y="154"/>
+  <use href="#pin" x="630.8" y="154"/>
+</svg>

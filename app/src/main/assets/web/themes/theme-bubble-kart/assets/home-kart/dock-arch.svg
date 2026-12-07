@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 128" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="dockBody" x1="0" y1="0" x2="0" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e3f3ff"/>
+      <stop offset="42%" stop-color="#eef8ff"/>
+      <stop offset="100%" stop-color="#f8fcff"/>
+    </linearGradient>
+    <linearGradient id="cradleFill" x1="0" y1="0" x2="0" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#bfe9ff" stop-opacity=".92"/>
+      <stop offset="60%" stop-color="#dcf2ff" stop-opacity=".98"/>
+      <stop offset="100%" stop-color="#eef8ff"/>
+    </linearGradient>
+    <path id="curbPath" d="M -6 38 Q 6 6 42 6 L 254 6 C 286 6 304 28 322 58 C 340 88 360 98 384 98 C 408 98 428 88 446 58 C 464 28 482 6 514 6 L 726 6 Q 762 6 774 38"/>
+  </defs>
+  <!-- Center cradle backdrop behind the translucent coin bubble -->
+  <path d="M 248 6 L 520 6 L 520 128 L 248 128 Z" fill="url(#cradleFill)"/>
+  <!-- Main white/icy dock deck -->
+  <path d="M -6 38 Q 6 6 42 6 L 254 6 C 286 6 304 28 322 58 C 340 88 360 98 384 98 C 408 98 428 88 446 58 C 464 28 482 6 514 6 L 726 6 Q 762 6 774 38 L 774 128 L -6 128 Z" fill="url(#dockBody)"/>
+  <!-- Soft drop shadow under curb -->
+  <use href="#curbPath" fill="none" stroke="#9ecae8" stroke-width="14" opacity=".45" transform="translate(0,4)"/>
+  <!-- White base of racing curb -->
+  <use href="#curbPath" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round"/>
+  <!-- Alternating red curb segments -->
+  <use href="#curbPath" fill="none" stroke="#eb3e30" stroke-width="11" stroke-dasharray="36 36" stroke-dashoffset="10"/>
+  <!-- Outer subtle dark edge & inner blue racing pinstripe -->
+  <use href="#curbPath" fill="none" stroke="#c8dced" stroke-width="1.4" transform="translate(0,-5.5)"/>
+  <use href="#curbPath" fill="none" stroke="#4aa0ea" stroke-width="2.4" transform="translate(0,6.2)"/>
+  <use href="#curbPath" fill="none" stroke="#ffffff" stroke-width="1.5" transform="translate(0,8.2)"/>
+</svg>

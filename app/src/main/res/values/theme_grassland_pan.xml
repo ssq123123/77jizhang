@@ -1,0 +1,17 @@
+<resources>
+    <style name="GrasslandPanTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#A53929</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#9ED9F6</item>
+        <item name="android:navigationBarColor">#F8FBF4</item>
+        <item name="android:windowBackground">#F8FBF4</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="GrasslandPanAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#416438</item>
+        <item name="android:colorBackground">#FFFDF6</item>
+        <item name="android:textColorPrimary">#302C27</item>
+    </style>
+</resources>

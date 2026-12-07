@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 156 42" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="brassPlate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbf5e4"/>
+      <stop offset="28%" stop-color="#efe0bd"/>
+      <stop offset="82%" stop-color="#d6bc8a"/>
+      <stop offset="100%" stop-color="#b8985f"/>
+    </linearGradient>
+  </defs>
+  <polygon points="10,2 146,2 154,10 154,32 146,40 10,40 2,32 2,10" fill="url(#brassPlate)" stroke="#3a2d1b" stroke-width="2.4" stroke-linejoin="round"/>
+  <polygon points="11,5 145,5 151,11 151,31 145,37 11,37 5,31 5,11" fill="none" stroke="rgba(255,255,255,0.68)" stroke-width="1.2"/>
+  <circle cx="12" cy="21" r="2.5" fill="#9a7c48" stroke="#3a2d1b" stroke-width="1"/>
+  <circle cx="144" cy="21" r="2.5" fill="#9a7c48" stroke="#3a2d1b" stroke-width="1"/>
+</svg>

@@ -1,0 +1,17 @@
+<resources>
+    <style name="WonkaTicketTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#A72A50</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#F6DEDF</item>
+        <item name="android:navigationBarColor">#FFFAF6</item>
+        <item name="android:windowBackground">#FFFAF6</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="WonkaTicketAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#A72A50</item>
+        <item name="android:colorBackground">#FFFBF5</item>
+        <item name="android:textColorPrimary">#38232C</item>
+    </style>
+</resources>

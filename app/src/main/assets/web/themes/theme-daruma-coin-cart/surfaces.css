@@ -1,0 +1,84 @@
+/* Paper grain, bindings and departmental instruments only. The existing ledger, sheet and picker
+   own the ordered rows, state, focus and hit targets. */
+html[data-ledger-theme="theme-daruma-coin-cart"] :is(#ledger .ledger-folder,#manual .manual-folder,.tab-window.ledger-window) {
+  --folder-desk:#f6e7cf;--folder-paper:#fffaf1;--folder-stock:#e6c39b;--folder-backing-deep:#7f302a;--folder-backing-mid:#bb5b47;--folder-tear-dash:#b79870;--folder-accent:#a6352c;
+}
+html[data-ledger-theme="theme-daruma-coin-cart"] #ledger .ledger-paper {background:var(--dcc-paper);box-shadow:inset .17rem 0 #a64436,inset .27rem 0 #e4bd76}
+html[data-ledger-theme="theme-daruma-coin-cart"] #ledger .ledger-masthead-wrap {border-bottom:1px solid #d4b98d;background:linear-gradient(90deg,#fff9eddc 12%,#fff9edf5 44%,#fff9eddf 71%,#fff9ed70),url("assets/objects/books.webp") right .6rem center/auto 83% no-repeat,var(--dcc-paper)}
+html[data-ledger-theme="theme-daruma-coin-cart"] #ledger :is(.ledger-day>header,.ledger-masthead-month) {color:#714032}
+html[data-ledger-theme="theme-daruma-coin-cart"] #ledger :is(.month-stepper-capsule,.book-switcher-pill) {border-color:#d7bf99;color:#67432e;background:#fffaf2;box-shadow:var(--dcc-key)}
+html[data-ledger-theme="theme-daruma-coin-cart"] #ledger .ledger-leaf {stroke:#b79571}
+html[data-ledger-theme="theme-daruma-coin-cart"] :is(#record-panel,#import,#asset-review-editor) :is(.record-paper,.voucher-card) {border-color:#d4b68a;background:var(--dcc-card);box-shadow:var(--dcc-rim)}
+html[data-ledger-theme="theme-daruma-coin-cart"] #record-panel .voucher-amount-stage {background:linear-gradient(115deg,#fff7e7,#fffbef 59%,#f4e3cb);border-bottom:1px solid #d4b688}
+html[data-ledger-theme="theme-daruma-coin-cart"] #record-panel .voucher-card::selection {background:#fed4c0}
+html[data-ledger-theme="theme-daruma-coin-cart"] #manual .manual-card.manual-folder-paper {border-color:#d4ad77;background:var(--dcc-card);box-shadow:var(--dcc-rim)}
+html[data-ledger-theme="theme-daruma-coin-cart"] #manual .manual-hero-ring {background:radial-gradient(at 38% 24%,#fffaf1,#f6e6c6 68%,#ddba88);border:1px solid #c8a577}
+html[data-ledger-theme="theme-daruma-coin-cart"] #manual :is(.manual-hero-swap-chip,.manual-kp-chip,.quick-tag-chip) {color:#794d2a;border-color:#cbb28e;background:#fff8e9}
+html[data-ledger-theme="theme-daruma-coin-cart"] #manual #manual-all .manual-all-orb {background:transparent url("assets/objects/budget.webp") center/contain no-repeat;box-shadow:none}
+html[data-ledger-theme="theme-daruma-coin-cart"] #manual #manual-all .manual-all-dots {visibility:hidden}
+html[data-ledger-theme="theme-daruma-coin-cart"] #manual .manual-keypad-dock {background:url("assets/gold-clouds.svg") center bottom/100% 38% no-repeat,var(--dcc-paper);border-top:1px solid #caa66f;box-shadow:inset 0 2px #fffdf1,0 -.16rem .36rem #67402125}
+html[data-ledger-theme="theme-daruma-coin-cart"] #manual .manual-kp-key {background:linear-gradient(142deg,#fffdf6,#fff5df 65%,#f5e6cc);color:#382b25;border:1px solid #d2b994;border-radius:.65rem;box-shadow:var(--dcc-key);font-variant-numeric:tabular-nums}
+html[data-ledger-theme="theme-daruma-coin-cart"] #manual .manual-kp-key:is(.is-op,.is-back) {background:linear-gradient(145deg,#f1f3f4,#e1eaf0);color:#264b70;border-color:#acbaca;box-shadow:inset 0 1px white,inset 0 -2px #b1c0cc}
+html[data-ledger-theme="theme-daruma-coin-cart"] #manual button.manual-kp-submit, html[data-ledger-theme="theme-daruma-coin-cart"] #manual button.manual-kp-submit[data-kp-mode="equals"] {background:var(--t2-cta);color:white;border:1px solid #8c2a23;border-radius:.65rem;box-shadow:inset 0 1px #ee9e7c,inset 0 -2px #903123}
+html[data-ledger-theme="theme-daruma-coin-cart"] #manual[data-direction="income"] button.manual-kp-submit {background:var(--t2-mint-cta);border-color:#2b684a;box-shadow:inset 0 1px #88aa8e,inset 0 -2px #22543b}
+html[data-ledger-theme="theme-daruma-coin-cart"] #manual :is(.manual-kp-key,button.manual-kp-submit):active {box-shadow:inset 0 .14rem .16rem #4c30243f}
+html[data-ledger-theme="theme-daruma-coin-cart"] #manual .manual-category-tile {border-color:#d7bd93}
+html[data-ledger-theme="theme-daruma-coin-cart"] #plans {--dcc-dept-art:url("assets/objects/wishes.webp")}
+html[data-ledger-theme="theme-daruma-coin-cart"] #plans :is(#plan-wishes,#plan-payments) {background:var(--dcc-card);border:1px solid #dbc39f;border-radius:.9rem}
+html[data-ledger-theme="theme-daruma-coin-cart"] #plans :is(.budget-heading,.plan-heading-actions) {flex-wrap:wrap;gap:.18rem .36rem;min-width:0}
+html[data-ledger-theme="theme-daruma-coin-cart"] #plans #plan-payments-title {--dcc-dept-art:url("assets/objects/subscriptions.webp")}
+html[data-ledger-theme="theme-daruma-coin-cart"] #plans :is(#plan-wishes-title,#plan-payments-title)::before {content:"";display:inline-block;width:1.55em;height:1.27em;margin-inline-end:.25em;vertical-align:-.22em;background:var(--dcc-dept-art) center/contain no-repeat;pointer-events:none}
+html[data-ledger-theme="theme-daruma-coin-cart"] #plans .plan-pill[onclick*="editPayment(null"]>span {display:inline-block;width:1.25em;height:1.25em;overflow:hidden;color:transparent;background:var(--dcc-preset) center/contain no-repeat}
+html[data-ledger-theme="theme-daruma-coin-cart"] #plans [onclick*="'rent'"] {--dcc-preset:url("assets/category-icons/rent.png")}
+html[data-ledger-theme="theme-daruma-coin-cart"] #plans [onclick*="'utilities'"] {--dcc-preset:url("assets/category-icons/water-bill.png")}
+html[data-ledger-theme="theme-daruma-coin-cart"] #plans [onclick*="'phone'"] {--dcc-preset:url("assets/category-icons/phone.png")}
+html[data-ledger-theme="theme-daruma-coin-cart"] #plans [onclick*="'internet'"] {--dcc-preset:url("assets/category-icons/internet.png")}
+html[data-ledger-theme="theme-daruma-coin-cart"] #plans [onclick*="'subscription'"] {--dcc-preset:url("assets/objects/subscriptions.webp")}
+html[data-ledger-theme="theme-daruma-coin-cart"] #settings .dcc-profile-mark {box-shadow:none;border:0;background:transparent}
+html[data-ledger-theme="theme-daruma-coin-cart"] #settings .dcc-profile-mark img {width:100%;height:100%;display:block;object-fit:contain}
+html[data-ledger-theme="theme-daruma-coin-cart"] #settings :is(.profile-section,.profile-recognition-card), html[data-ledger-theme="theme-daruma-coin-cart"] #account-profile .account-profile-card {border:1px solid #ddc49e;background:var(--dcc-card);box-shadow:var(--dcc-rim)}
+html[data-ledger-theme="theme-daruma-coin-cart"] #settings .profile-account, html[data-ledger-theme="theme-daruma-coin-cart"] #account-profile .account-profile-membership {color:#3d2b24;border-color:#cda97d;background:linear-gradient(98deg,#fff5dfef,#fff6e9df 57%,#ffedde83),url("assets/courtyard-small.webp") center 50%/cover}
+html[data-ledger-theme="theme-daruma-coin-cart"] #settings .profile-identity>span, html[data-ledger-theme="theme-daruma-coin-cart"] #settings .profile-identity>strong {color:#4a3328}
+html[data-ledger-theme="theme-daruma-coin-cart"] #account-profile .account-profile-membership p {color:#66503c}
+html[data-ledger-theme="theme-daruma-coin-cart"] #settings #profile-theme {grid-template-columns:var(--profile-icon-col) max-content minmax(0,1fr)}
+html[data-ledger-theme="theme-daruma-coin-cart"] #settings #profile-theme .profile-tool-tail {min-width:0;justify-content:flex-end}
+html[data-ledger-theme="theme-daruma-coin-cart"] #settings #profile-theme-name {min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html[data-ledger-theme="theme-daruma-coin-cart"] :is(#goal-editor,#goal-detail,#wish-archive,#wish-savings) {--dcc-dept-art:url("assets/objects/wishes.webp");--dcc-ribbon:#aa4737}
+html[data-ledger-theme="theme-daruma-coin-cart"] :is(#payment-plans,#payment-editor) {--dcc-dept-art:url("assets/objects/subscriptions.webp");--dcc-ribbon:#8a638a}
+html[data-ledger-theme="theme-daruma-coin-cart"] :is(#budget-center,#assets,#account-add,#asset-checkup,#asset-review-editor) {--dcc-dept-art:url("assets/objects/budget.webp");--dcc-ribbon:#ad833b}
+html[data-ledger-theme="theme-daruma-coin-cart"] :is(#ledger-books,#bill-search,#annual-bill,#monthly-review,#backup-center,#memory-gallery) {--dcc-dept-art:url("assets/objects/books.webp");--dcc-ribbon:#a64733}
+html[data-ledger-theme="theme-daruma-coin-cart"] #cashflow-calendar {--dcc-dept-art:url("assets/objects/calendar.webp");--dcc-ribbon:#4c6e8f}
+html[data-ledger-theme="theme-daruma-coin-cart"] #social-ledger {--dcc-dept-art:url("assets/objects/iou.webp");--dcc-ribbon:#b38435}
+html[data-ledger-theme="theme-daruma-coin-cart"] #shared-aa {--dcc-dept-art:url("assets/objects/aa.webp");--dcc-ribbon:#775332}
+html[data-ledger-theme="theme-daruma-coin-cart"] #installments {--dcc-dept-art:url("assets/objects/installment.webp");--dcc-ribbon:#b17637}
+html[data-ledger-theme="theme-daruma-coin-cart"] :is(#reimbursements,#pending-hub,#import,#smart-entry,#screenshot-review) {--dcc-dept-art:url("assets/objects/reimburse.webp");--dcc-ribbon:#416a93}
+html[data-ledger-theme="theme-daruma-coin-cart"] #credit-cycles {--dcc-dept-art:url("assets/objects/credit.webp");--dcc-ribbon:#3a536b}
+html[data-ledger-theme="theme-daruma-coin-cart"] #cooling-pool {--dcc-dept-art:url("assets/objects/cooling.webp");--dcc-ribbon:#987139}
+html[data-ledger-theme="theme-daruma-coin-cart"] #gear-studio {--dcc-dept-art:url("assets/objects/gear.webp");--dcc-ribbon:#4b4d56}
+html[data-ledger-theme="theme-daruma-coin-cart"] :is(#stats,#trend,#expense-category) {--dcc-dept-art:url("assets/objects/stats.webp");--dcc-ribbon:#b6813d}
+html[data-ledger-theme="theme-daruma-coin-cart"] :is(#vip-benefits,#vip-plans,#invite-hub,#milestones) {--dcc-dept-art:url("assets/objects/gift.webp");--dcc-ribbon:#b57845}
+html[data-ledger-theme="theme-daruma-coin-cart"] :is(#about-app,#about-updates,#about-licenses-page,#active-hub) {--dcc-dept-art:url("assets/objects/daruma-pot.webp")}
+html[data-ledger-theme="theme-daruma-coin-cart"] :is(#data-privacy,#recognition-settings) {--dcc-dept-art:url("assets/objects/privacy-lock.webp")}
+html[data-ledger-theme="theme-daruma-coin-cart"] :is(#global-search,#help-feedback,#support-ticket-detail) {--dcc-dept-art:url("assets/objects/blue-ticket.webp")}
+html[data-ledger-theme="theme-daruma-coin-cart"] .screen :is(.plan-card,.wish-postcard,.wish-gal-card,.payment-editor-card,.assets-trend-panel,.asset-checkup-card,.asset-checkup-queue-card,.mr2-ticket-card,.mr2-editorial-card,.ab-sheet-card,.stats-card,.trend-card,.pp-cockpit-card,.ws-stage,.bc-entry-card,.rb-stage-section,.aa-stage-sheet,.ia-summary-panel,.sl-summary-panel,.gs-summary-panel,.cp-cockpit-stage,.ah-pano-hero,.ph-stage,.cc-dock-panel,.lb-detail-card,.lb-detail-hero-card,.cc-stage-card,.cp-onboard-hero,.ws-vault-summary,.expense-category-summary,.stats-overview-window,.ab-hero-stage,.sc-hero-card,.sc-showcase-stage,.hf-hero-card,.hf-white-card,.hf-detail-summary,.ab-chapter-card,.ab-release-card,.dp-hero-card,.ml-ticket-card,.ml-empty-card,.t2-ms-hero,.ih-redeemed-banner,.se-input-stage,.se-parsed-hero,.bs-ask-hero,.import-hero-stage,.ledger-book-card,.account-profile-card,.backup-hero-card,.cc-wallet-card) {
+  border-color:var(--dcc-edge);background:var(--dcc-card);box-shadow:var(--dcc-rim);
+}
+html[data-ledger-theme="theme-daruma-coin-cart"] :is(#goal-editor,#payment-editor,#social-ledger,#shared-aa,#installments,#budget-center,#gear-studio,#reimbursements,#credit-cycles,#cooling-pool,#data-privacy,#monthly-review,#annual-bill,#active-hub,#global-search,#ledger-books,#assets,#about-app) :is(.wish-editor-stage,.payment-editor-card,.bc-hero-card,.ia-summary-panel,.gs-summary-panel,.sl-summary-panel,.aa-stage-sheet,.rb-stage-section,.cc-stage-card,.cp-onboard-hero,.dp-hero-card,.mr2-editorial-card,.ab-hero-stage,.ah-pano-hero,.lb-detail-hero-card,.assets-trend-panel,.ab-chapter-card) {
+  border:1px solid #d7bd95;
+  background:linear-gradient(105deg,#fffbf2 34%,#fff8eaf5 61%,#fff8eabf 88%,#fff8ea9c),var(--dcc-dept-art) right .55rem center/auto 76% no-repeat,var(--dcc-paper);
+  box-shadow:inset .15rem 0 var(--dcc-ribbon,#b8925b),var(--dcc-rim);
+}
+html[data-ledger-theme="theme-daruma-coin-cart"] :is(#sheet[open],#detailDialog[open],#theme-two-picker[open],#manual-panel .manual-panel-content,#record-panel .record-panel-content) {background:var(--dcc-paper);border-color:#c6a679;color:var(--dcc-ink)}
+html[data-ledger-theme="theme-daruma-coin-cart"] #sheet[open] .sheet-heading, html[data-ledger-theme="theme-daruma-coin-cart"] #theme-two-picker .t2-picker-head {background:linear-gradient(98deg,#fff8dfef,#fff8ecea 68%,#f5e2c7dd),var(--dcc-paper);border-bottom:1px solid #dfc6a0}
+html[data-ledger-theme="theme-daruma-coin-cart"] #sheet #sheet-title {color:#412d25}
+html[data-ledger-theme="theme-daruma-coin-cart"] #sheet :is(.selection-list,.category-icon-picker,.month-grid-picker,.confirm-card) {background:var(--dcc-paper);border-color:#d8bc92}
+html[data-ledger-theme="theme-daruma-coin-cart"] #sheet :is(.alm-stage,.t2-time-hero,.catmgr-head-stage) {background:linear-gradient(100deg,#f8f1deee,#fff6e9e8 65%,#eee9db9c),url("assets/objects/blue-ticket.webp") right .6rem center/auto 70% no-repeat;box-shadow:var(--dcc-rim);border:1px solid #d8bc92}
+html[data-ledger-theme="theme-daruma-coin-cart"] #sheet:has(.month-grid-picker), html[data-ledger-theme="theme-daruma-coin-cart"] #sheet .month-grid-picker {--mp-paper:#fff9ee;--mp-ink:#372922;--mp-muted:#6d5c4c;--mp-line:#ddcbaf;--mp-accent:#2c5379}
+html[data-ledger-theme="theme-daruma-coin-cart"] #sheet .month-grid-cell {border-color:#dfd0b6;background:#fffaf0}
+html[data-ledger-theme="theme-daruma-coin-cart"] #sheet .month-grid-cell.is-selected {background:linear-gradient(145deg,#48688b,#304d6b);color:white;border-color:#b69a66;box-shadow:inset 0 0 0 1px #f3d9a3}
+html[data-ledger-theme="theme-daruma-coin-cart"] #sheet .month-grid-cell.is-selected :is(.mc-mid,.mc-top b,.mc-cnt) {color:white}
+html[data-ledger-theme="theme-daruma-coin-cart"] :is(#sheet,#theme-two-picker) :is(.category-icon-tile,.t2-grid-cell,.selection-option,.t2-ym-cell,.t2-choice-row,.t2-picker-trigger) {border-color:#dac5a4}
+html[data-ledger-theme="theme-daruma-coin-cart"] :is(#sheet,#theme-two-picker) :is(.category-icon-tile[aria-pressed="true"],.selection-option[aria-selected="true"],.selection-list [aria-checked="true"],.t2-choice-row.is-selected,.t2-grid-cell.is-selected,.t2-ym-cell.is-selected) {color:#284d70;background:#e5edf4;border-color:#8ea7be;box-shadow:inset .16rem 0 #3a5c80}
+html[data-ledger-theme="theme-daruma-coin-cart"] #theme-two-picker .t2-choice-row.is-selected :is(.t2-choice-check,.t2-choice-bar) {background:var(--dcc-indigo);color:white}
+html[data-ledger-theme="theme-daruma-coin-cart"] :is(#sheet .alm-step-btn,#theme-two-picker .t2-picker-close) {color:#304e69;background:#fff9e9;box-shadow:var(--dcc-key)}
+html[data-ledger-theme="theme-daruma-coin-cart"] #sheet[open]:has(> #sheet-content > .action-confirm-art) {border:1px solid #cfaf80;background:var(--dcc-paper);box-shadow:var(--dcc-rim),var(--t2-shadow-modal)}

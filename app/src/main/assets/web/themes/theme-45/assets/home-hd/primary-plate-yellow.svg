@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 148">
+  <defs>
+    <linearGradient id="face" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#ffdd2e"/>
+      <stop offset="48%" stop-color="#f7c600"/>
+      <stop offset="100%" stop-color="#e0aa00"/>
+    </linearGradient>
+    <linearGradient id="lip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bc8900"/>
+      <stop offset="100%" stop-color="#916600"/>
+    </linearGradient>
+    <linearGradient id="studTop" x1="0.2" y1="0.1" x2="0.85" y2="0.9">
+      <stop offset="0%" stop-color="#ffea6c"/>
+      <stop offset="45%" stop-color="#f9cc08"/>
+      <stop offset="100%" stop-color="#cf9b00"/>
+    </linearGradient>
+    <linearGradient id="studWall" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d49f00"/>
+      <stop offset="50%" stop-color="#b18000"/>
+      <stop offset="100%" stop-color="#8c6200"/>
+    </linearGradient>
+    <g id="stud">
+      <ellipse cx="1.6" cy="3.8" rx="11.8" ry="10.8" fill="#6b4900" opacity="0.38"/>
+      <path d="M-11,0 L-11,2.8 A11,10.2 0 0 0 11,2.8 L11,0 Z" fill="url(#studWall)"/>
+      <ellipse cx="0" cy="0" rx="11" ry="10.2" fill="url(#studTop)" stroke="#b38200" stroke-width="0.7"/>
+      <path d="M-8.2,-4.2 A9.2,8.4 0 0 1 6.8,-5.6" fill="none" stroke="#fff6b3" stroke-width="1.7" stroke-linecap="round" opacity="0.88"/>
+    </g>
+  </defs>
+  <rect x="3" y="8" width="158" height="138" rx="14" fill="#2e2002" opacity="0.22"/>
+  <rect x="2" y="14" width="160" height="130" rx="13" fill="url(#lip)"/>
+  <rect x="2" y="2" width="160" height="135" rx="13" fill="url(#face)" stroke="#c28e00" stroke-width="1.2"/>
+  <path d="M15,4.2 H149 A10.5,10.5 0 0 1 159.5,14.7 V26" fill="none" stroke="#fff4a3" stroke-width="1.9" stroke-linecap="round" opacity="0.88"/>
+  <line x1="15" y1="135.2" x2="149" y2="135.2" stroke="#ab7a00" stroke-width="1.5" opacity="0.6"/>
+  <use href="#stud" x="24" y="22"/>
+  <use href="#stud" x="140" y="22"/>
+  <use href="#stud" x="24" y="114"/>
+  <use href="#stud" x="140" y="114"/>
+</svg>

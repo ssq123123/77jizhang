@@ -1,0 +1,13 @@
+#theme-list .beika-catalog {
+  position:relative; isolation:isolate; overflow:hidden; display:flex; align-items:center;
+  min-height:8rem; box-sizing:border-box; text-align:start; padding:1rem 1.25rem;
+  color:#fff; border:1px solid #6a8cab; border-radius:1rem;
+  background:linear-gradient(90deg,#152c4be8 4%,#18365bbb 52%,#233b574d),url('assets/night-window.webp') center 55%/cover;
+  box-shadow:inset 0 0 0 1px #b2ccdf70;
+}
+.beika-catalog .beika-copy {display:grid;justify-items:start;gap:.42rem;z-index:1;max-width:65%}
+.beika-catalog strong {font:750 1.21rem/1.32 system-ui,sans-serif;color:white;text-shadow:0 1px 3px #11253f}
+.beika-catalog b:not([hidden]) {display:inline-block;border:1px solid #c8d8e5;border-radius:.35rem;padding:.06rem .4rem;background:#f2f4ee;color:#24456b;font-size:.68rem}
+.beika-catalog .beika-link {font-size:.76rem;color:#f9fbff}
+#theme-list .beika-cover {position:absolute;inset:auto 4% 0 auto;max-width:35%;height:94%;object-fit:contain;object-position:bottom;pointer-events:none}
+#theme-preview[data-preview-theme="theme-9"] .t2-stage-aura {background:#24476f url('assets/night-window.webp') center/cover}

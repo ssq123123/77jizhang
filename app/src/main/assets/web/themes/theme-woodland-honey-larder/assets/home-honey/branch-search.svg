@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 88" fill="none" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="barkMain" x1="0" y1="0" x2="0" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#BA8650"/>
+      <stop offset="32%" stop-color="#946032"/>
+      <stop offset="75%" stop-color="#764922"/>
+      <stop offset="100%" stop-color="#5B3516"/>
+    </linearGradient>
+    <linearGradient id="innerPaper" x1="0" y1="14" x2="0" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6ECD6"/>
+      <stop offset="22%" stop-color="#FFFDF5"/>
+      <stop offset="100%" stop-color="#FAF1DC"/>
+    </linearGradient>
+    <linearGradient id="honeyDrip" x1="0" y1="4" x2="0" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF099"/>
+      <stop offset="35%" stop-color="#FFD449"/>
+      <stop offset="78%" stop-color="#F1A31C"/>
+      <stop offset="100%" stop-color="#D67E0E"/>
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9BCE55"/>
+      <stop offset="55%" stop-color="#75A838"/>
+      <stop offset="100%" stop-color="#517C22"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left sprouting woodland leaves -->
+  <g stroke="#3B2310" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 30 C11 22, 3 12, 6 5 C15 4, 26 12, 30 24 Z" fill="url(#leafGrad)"/>
+    <path d="M8 7 C16 13, 22 19, 27 25" stroke-width="1.5"/>
+    <path d="M18 53 C8 56, 2 64, 5 72 C14 73, 23 67, 27 57 Z" fill="url(#leafGrad)"/>
+    <path d="M7 70 C14 66, 20 62, 25 57" stroke-width="1.5"/>
+    <path d="M38 15 C34 7, 35 2, 41 2 C47 4, 48 11, 45 16 Z" fill="#89BC47"/>
+  </g>
+
+  <!-- Right sprouting woodland leaves -->
+  <g stroke="#3B2310" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M696 28 C708 19, 717 11, 714 4 C704 4, 694 12, 690 24 Z" fill="url(#leafGrad)"/>
+    <path d="M712 6 C705 12, 699 18, 693 24" stroke-width="1.5"/>
+    <path d="M700 54 C710 58, 718 65, 715 73 C705 74, 696 67, 692 58 Z" fill="url(#leafGrad)"/>
+    <path d="M712 71 C705 66, 700 62, 694 58" stroke-width="1.5"/>
+    <path d="M678 15 C682 6, 688 2, 693 5 C694 11, 689 16, 683 18 Z" fill="#89BC47"/>
+  </g>
+
+  <!-- Rustic twisted oak branch outer capsule -->
+  <path d="M42 12 C140 9, 250 13, 360 11 C475 9, 590 13, 678 12 C698 12, 707 25, 706 44 C707 63, 696 76, 677 76 C582 78, 470 74, 358 76 C246 78, 136 74, 43 76 C23 76, 14 63, 15 44 C14 25, 24 12, 42 12 Z"
+        fill="url(#barkMain)" stroke="#3A210E" stroke-width="2.6" stroke-linejoin="round"/>
+
+  <!-- Sunlit bark top highlight & wood grain lines -->
+  <path d="M50 16 C165 14, 275 17, 385 15 C495 14, 595 16, 672 16" stroke="#D3A26A" stroke-width="2.4" stroke-linecap="round" opacity="0.72"/>
+  <path d="M110 72 C155 69, 205 71, 252 73 M420 72 C472 69, 530 71, 585 73"
+        stroke="#4A2B12" stroke-width="1.7" stroke-linecap="round" opacity="0.65"/>
+
+  <!-- Warm cream parchment recessed inner pill -->
+  <rect x="27" y="19" width="666" height="50" rx="25" fill="url(#innerPaper)" stroke="#6B421E" stroke-width="2"/>
+  <rect x="30" y="21.5" width="660" height="45" rx="22.5" stroke="#FFFDF7" stroke-width="1.5" opacity="0.88"/>
+
+  <!-- Golden dripping honey perched along outer-left bark rim (keeps inner search icon 100% unobstructed!) -->
+  <path d="M15 36 C14 20, 26 8, 46 8 C66 8, 86 8, 104 10 C110 11, 111 16, 105 18 C96 20, 84 18, 74 19 C64 20, 56 18, 44 21 C34 23, 30 30, 29 40 C28 48, 29 55, 23 55 C17 55, 18 44, 15 36 Z"
+        fill="url(#honeyDrip)" stroke="#6E3B0C" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M30 13 C50 11, 74 11, 98 13" stroke="#FFFBE0" stroke-width="2.6" stroke-linecap="round" opacity="0.88"/>
+  <circle cx="23" cy="49" r="2" fill="#FFF9D2" opacity="0.85"/>
+</svg>

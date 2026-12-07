@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 716 76" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="brassRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ebd094"/>
+      <stop offset="28%" stop-color="#c69e52"/>
+      <stop offset="72%" stop-color="#876428"/>
+      <stop offset="100%" stop-color="#4f3814"/>
+    </linearGradient>
+    <linearGradient id="brassInner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6b4e1e"/>
+      <stop offset="50%" stop-color="#a8833e"/>
+      <stop offset="100%" stop-color="#e3c481"/>
+    </linearGradient>
+    <linearGradient id="parchmentFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d8ccb4"/>
+      <stop offset="18%" stop-color="#ebe1cd"/>
+      <stop offset="82%" stop-color="#e2d5bc"/>
+      <stop offset="100%" stop-color="#c7b89c"/>
+    </linearGradient>
+    <linearGradient id="ctaGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e2c37c"/>
+      <stop offset="45%" stop-color="#b48d42"/>
+      <stop offset="88%" stop-color="#7c5c22"/>
+      <stop offset="100%" stop-color="#5e4417"/>
+    </linearGradient>
+    <radialGradient id="waxOuter" cx="42%" cy="36%" r="62%">
+      <stop offset="0%" stop-color="#db4439"/>
+      <stop offset="52%" stop-color="#a8201a"/>
+      <stop offset="88%" stop-color="#6e100d"/>
+      <stop offset="100%" stop-color="#470806"/>
+    </radialGradient>
+    <radialGradient id="waxWell" cx="48%" cy="44%" r="55%">
+      <stop offset="0%" stop-color="#8f1813"/>
+      <stop offset="75%" stop-color="#b82922"/>
+      <stop offset="100%" stop-color="#630d0a"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer Brushed Brass Capsule Body -->
+  <rect x="2" y="2" width="712" height="72" rx="36" fill="url(#brassRim)" stroke="#24190a" stroke-width="2"/>
+  <rect x="5" y="5" width="706" height="66" rx="33" fill="none" stroke="url(#brassInner)" stroke-width="1.4"/>
+
+  <!-- Recessed Parchment Channel -->
+  <rect x="34" y="8" width="530" height="60" rx="28" fill="url(#parchmentFill)" stroke="#5c4520" stroke-width="1.6"/>
+  <rect x="37" y="10.5" width="524" height="55" rx="25" fill="none" stroke="#fff8e8" stroke-opacity="0.55" stroke-width="1"/>
+  <line x1="68" y1="14" x2="536" y2="14" stroke="#b5a487" stroke-opacity="0.45" stroke-width="0.9"/>
+  <line x1="68" y1="62" x2="536" y2="62" stroke="#b5a487" stroke-opacity="0.45" stroke-width="0.9"/>
+
+  <!-- Right Brushed Gold Pill ('全局搜') -->
+  <rect x="554" y="7" width="154" height="62" rx="31" fill="url(#ctaGold)" stroke="#3d2b0f" stroke-width="1.8"/>
+  <rect x="557.5" y="10.5" width="147" height="55" rx="27.5" fill="none" stroke="#f6dfa4" stroke-opacity="0.58" stroke-width="1.2"/>
+
+  <!-- Left Watch-Socket Brass Collar -->
+  <circle cx="38" cy="38" r="33" fill="#231c14" stroke="url(#brassRim)" stroke-width="2.4"/>
+
+  <!-- Crimson Wax Seal Emblem Bridging Parchment & Gold Pill -->
+  <path d="M558,10 C566,9 573,13 579,18 C585,23 587,31 586,39 C587,47 583,55 577,60 C571,65 563,67 555,66 C547,67 539,63 534,58 C529,52 527,45 528,37 C527,29 531,21 537,16 C543,11 550,10 558,10 Z"
+        fill="url(#waxOuter)" stroke="#3b0705" stroke-width="1.5"/>
+  <circle cx="557" cy="38" r="20.5" fill="url(#waxWell)" stroke="#e35b4f" stroke-opacity="0.48" stroke-width="1.1"/>
+  <circle cx="557" cy="38" r="17" fill="none" stroke="#570b08" stroke-width="1"/>
+  <!-- Embossed Alchemical Hexagram Crest on Wax Seal -->
+  <polygon points="557,23 570,45.5 544,45.5" fill="none" stroke="#df685c" stroke-opacity="0.72" stroke-width="1.2"/>
+  <polygon points="557,53 570,30.5 544,30.5" fill="none" stroke="#df685c" stroke-opacity="0.72" stroke-width="1.2"/>
+  <circle cx="557" cy="38" r="7.5" fill="none" stroke="#df685c" stroke-opacity="0.68" stroke-width="1.1"/>
+</svg>

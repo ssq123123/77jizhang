@@ -1,0 +1,854 @@
+/* Theme 5 ("星露谷 · 春日零钱牧场") — Home (#home) & Bottom Navigation (#primary-navigation) @3x 1:1 HD Pixel Rebuild.
+   Strictly scoped to html[data-ledger-theme="theme-5"]; non-home pages in farm.css remain intact. */
+
+html[data-ledger-theme="theme-5"] {
+  --ru: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --sr05-ink: #341807;
+  --sr05-nav-h: max(62px, calc(134 * var(--ru)));
+  --sr05-ongoing-h: calc(156 * var(--ru));
+  --budget-nav-clearance: calc(var(--sr05-nav-h) + 0.5rem);
+}
+
+html[data-ledger-theme="theme-5"] .tab-window.home-window {
+  --hub-wash: #497f2b;
+  --home-status-tint: rgba(46, 88, 32, 0.16);
+  background: var(--home-status-scrim), #497f2b;
+}
+
+html[data-ledger-theme="theme-5"] #home.service-home {
+  --hub-edge: 0px;
+  --hub-gap: 0px;
+  padding: 0;
+  background: #497f2b;
+  color: var(--sr05-ink);
+}
+
+html[data-ledger-theme="theme-5"] #home.service-home::before {
+  content: none !important;
+  display: none !important;
+}
+
+/* ---------- Zone 1: Sunlit Stardew Spring Ranch Scenic Header (244ru) ---------- */
+html[data-ledger-theme="theme-5"] #home .sr05-scenic-header {
+  position: relative;
+  width: 100%;
+  height: calc(244 * var(--ru));
+  margin: 0;
+  background: url('../assets/home-ranch/scenic-header.webp') center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-5"] #home .sr05-marquee-plaque {
+  position: absolute;
+  left: 29%;
+  right: 29%;
+  top: 7%;
+  height: 29%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-5"] #home .sr05-marquee-plaque b {
+  color: #3a1b07;
+  font-size: clamp(11px, calc(24 * var(--ru)), 16.5px);
+  font-weight: 900;
+  white-space: nowrap;
+  text-shadow: 0 1px 0 #fff7d8;
+}
+
+/* ---------- Zone 2: Riveted Golden-Oak Search & Seed-Pouch Quick Rail (154ru) ---------- */
+html[data-ledger-theme="theme-5"] #home .hub-search-zone {
+  position: relative;
+  width: 100%;
+  height: calc(154 * var(--ru));
+  margin: 0;
+  padding: calc(14 * var(--ru)) 0 calc(12 * var(--ru));
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0;
+  background: url('../assets/home-ranch/search-zone-bg.webp') center / 100% 100% no-repeat;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-search-capsule {
+  width: 100%;
+  min-height: 0;
+  height: calc(64 * var(--ru));
+  margin: 0;
+  padding: 0 3.6% 0 5.5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(8 * var(--ru));
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-omni-icon {
+  flex: none;
+  inline-size: max(14px, calc(26 * var(--ru)));
+  block-size: max(14px, calc(26 * var(--ru)));
+  background: transparent;
+  color: #5b3011;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-omni-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-omni-icon svg path:last-child {
+  display: none;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-5"] #home .hub-omni-copy b {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: left;
+  color: #391c08;
+  font-size: clamp(10px, calc(21 * var(--ru)), 14.5px);
+  font-weight: 840;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-omni-cta {
+  flex: none;
+  width: 16.2%;
+  min-width: max(46px, calc(96 * var(--ru)));
+  height: calc(48 * var(--ru));
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #ffffff;
+  font-size: clamp(10.5px, calc(21.5 * var(--ru)), 14.5px);
+  font-weight: 900;
+  text-shadow: 0 1.5px 1px #143d1c;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-quick-rail {
+  width: 100%;
+  height: calc(48 * var(--ru));
+  padding: 0 4.2% 0 3.2%;
+  display: grid;
+  grid-template-columns: 11.5% 1fr 1fr 1.12fr;
+  align-items: center;
+  column-gap: 2.2%;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-rail-label {
+  margin: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff4d2;
+  font-size: clamp(10px, calc(20.5 * var(--ru)), 14px);
+  font-weight: 880;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-5"] #home .hub-rail-face svg {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-rail-chip {
+  min-width: 0;
+  min-height: 0;
+  height: calc(44 * var(--ru));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-rail-face {
+  width: 100%;
+  height: 100%;
+  padding: 0 calc(4 * var(--ru));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(4 * var(--ru));
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #381b08;
+  font-size: clamp(8.2px, calc(18 * var(--ru)), 12.5px);
+  font-weight: 860;
+  letter-spacing: -0.025em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-rail-chip .hub-rail-face::before {
+  content: "";
+  flex: none;
+  width: calc(24 * var(--ru));
+  height: calc(24 * var(--ru));
+  background: center / contain no-repeat;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-rail-chip:nth-of-type(1) .hub-rail-face::before {
+  background-image: url('../assets/home-ranch/mini-pouch-sprout.webp');
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-rail-chip:nth-of-type(2) .hub-rail-face::before {
+  background-image: url('../assets/home-ranch/mini-pouch-wechat.webp');
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-rail-chip:nth-of-type(3) .hub-rail-face::before {
+  background-image: url('../assets/home-ranch/mini-pouch-berry.webp');
+}
+
+/* ---------- Zone 3: Four Riveted Cedar Dialogue Cards (230ru) ---------- */
+html[data-ledger-theme="theme-5"] #home .hub-primary {
+  width: 100%;
+  height: calc(230 * var(--ru));
+  margin: 0;
+  padding: calc(10 * var(--ru)) 0.8% calc(12 * var(--ru));
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 0.8%;
+  background: url('../assets/home-ranch/primary-bg.webp') center / 100% 100% no-repeat;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-service {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-primary .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: calc(14 * var(--ru)) calc(8 * var(--ru)) calc(12 * var(--ru));
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-primary .hub-icon {
+  position: relative;
+  width: 92%;
+  height: calc(146 * var(--ru));
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-primary .hub-icon > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 3px 5px rgba(52, 26, 6, 0.28));
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-primary .hub-label {
+  color: #341806;
+  font-size: clamp(11px, calc(23.5 * var(--ru)), 15.5px);
+  font-weight: 900;
+  line-height: 1.12;
+  white-space: nowrap;
+  text-shadow: 0 1px 0 #fff9e4;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-badge:not([hidden]) {
+  z-index: 3;
+  top: 6%;
+  left: auto;
+  right: 8%;
+  min-width: max(16px, calc(28 * var(--ru)));
+  height: max(16px, calc(28 * var(--ru)));
+  padding: 0 calc(6 * var(--ru));
+  border: 1.8px solid #fff5d6;
+  background: linear-gradient(180deg, #e5492e, #b32814);
+  color: #ffffff;
+}
+
+/* ---------- Zone 4: Fenced Pixel Corral with 10 Tilled Garden Soil Plots (392ru) ---------- */
+html[data-ledger-theme="theme-5"] #home .hub-body {
+  min-height: 0;
+  margin: 0;
+  padding: 0 0 var(--budget-nav-clearance);
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-services {
+  position: relative;
+  width: 100%;
+  height: calc(392 * var(--ru));
+  margin: 0;
+  padding: calc(56 * var(--ru)) 4% calc(18 * var(--ru));
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: 1fr 1fr;
+  align-items: end;
+  column-gap: 1.4%;
+  row-gap: calc(8 * var(--ru));
+  border: 0;
+  background: url('../assets/home-ranch/services-bg.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-services .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(2 * var(--ru));
+  padding-bottom: calc(4 * var(--ru));
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-services .hub-icon {
+  position: relative;
+  width: 100%;
+  height: calc(114 * var(--ru));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-services .hub-icon > img {
+  width: 92%;
+  height: 92%;
+  object-fit: contain;
+  filter: drop-shadow(0 3px 4px rgba(18, 8, 2, 0.58));
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-services .hub-label {
+  padding: 0 calc(2 * var(--ru));
+  color: #fff9e6;
+  font-size: clamp(8.5px, calc(19 * var(--ru)), 12.5px);
+  font-weight: 880;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  white-space: nowrap;
+  text-shadow:
+    0 1.5px 0 #231004,
+    1.2px 0 0 #231004,
+    -1.2px 0 0 #231004,
+    0 -1px 0 #231004;
+}
+
+/* ---------- Zone 5: Riveted Blossom Wood Cockpit, Stamina Bar & 7 Pixel Stars (346ru) ---------- */
+html[data-ledger-theme="theme-5"] #home .hub-cockpit {
+  margin: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-5"] #home #hub-month-budget,
+html[data-ledger-theme="theme-5"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-5"] #home .hub-cockpit-stage.is-over {
+  position: relative;
+  width: 100%;
+  min-height: calc(346 * var(--ru));
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: url('../assets/home-ranch/cockpit-bg.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-5"] #home #hub-month-budget::before,
+html[data-ledger-theme="theme-5"] #home #hub-month-budget::after,
+html[data-ledger-theme="theme-5"] #home .hub-cockpit-stage::after {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-stage-btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: calc(346 * var(--ru));
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--sr05-ink);
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-stage-btn:not(.is-unconfigured) .hub-clay-art {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-unconf-art {
+  content: url('../assets/home-ranch/cockpit-hero.webp');
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-stage-eyebrow,
+html[data-ledger-theme="theme-5"] #home .hub-eyebrow-left,
+html[data-ledger-theme="theme-5"] #home .hub-cp-hero,
+html[data-ledger-theme="theme-5"] #home .hub-safe-cluster,
+html[data-ledger-theme="theme-5"] #home .hub-ruler-block {
+  display: contents;
+}
+
+/* Hanging wooden plaque (x=5%..37.5%, y=7%..27%) */
+html[data-ledger-theme="theme-5"] #home .hub-stage-title {
+  position: absolute;
+  left: 5%;
+  width: 32.5%;
+  top: 7.5%;
+  height: 19%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #311505;
+  font-size: clamp(12px, calc(26.5 * var(--ru)), 18px);
+  font-weight: 900;
+  white-space: nowrap;
+  text-shadow: 0 1px 0 #ffe6be;
+}
+
+/* Green pixel status pill (x=39.5%..67%, y=9%..24%) */
+html[data-ledger-theme="theme-5"] #home .hub-status-chip {
+  position: absolute;
+  left: 39.5%;
+  width: 27.5%;
+  top: 9.5%;
+  height: 14.5%;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(5 * var(--ru));
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #ffffff;
+  font-size: clamp(8.5px, calc(18 * var(--ru)), 12px);
+  font-weight: 880;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-status-chip.is-mint i {
+  inline-size: max(5px, calc(9 * var(--ru)));
+  block-size: max(5px, calc(9 * var(--ru)));
+  background: #fff8d2;
+}
+
+/* Cream total box (x=69%..95%, y=9%..24%) */
+html[data-ledger-theme="theme-5"] #home .hub-stage-total {
+  position: absolute;
+  left: 69%;
+  width: 26%;
+  top: 9.5%;
+  height: 14.5%;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(2 * var(--ru));
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #46230b;
+  font-size: clamp(8.5px, calc(18.5 * var(--ru)), 12.5px);
+  font-weight: 840;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-stage-total b {
+  color: #291204;
+  font-weight: 900;
+}
+
+/* Left & Center Hero Numbers (x=6.5%..62%, y=31%..61%) */
+html[data-ledger-theme="theme-5"] #home .hub-hero-main {
+  position: absolute;
+  left: 6.5%;
+  width: 28.5%;
+  top: 31%;
+  height: 30%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding-right: calc(12 * var(--ru));
+  border-right: 2px solid #cfa86e;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-safe-plinth {
+  position: absolute;
+  left: 38%;
+  width: 24.5%;
+  top: 31%;
+  height: 30%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-hero-caption,
+html[data-ledger-theme="theme-5"] #home .hub-safe-top {
+  justify-content: flex-start;
+  gap: 0;
+  margin-bottom: calc(3 * var(--ru));
+  color: #542d12;
+  font-size: clamp(9px, calc(19.5 * var(--ru)), 13px);
+  font-weight: 820;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-safe-top em {
+  background: transparent;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-safe-top em::before {
+  content: "·";
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-5"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-5"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: #241003;
+  font-size: clamp(16px, calc(38 * var(--ru)), 25px);
+  font-weight: 900;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-5"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-5"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #241003;
+  font-size: clamp(15px, calc(35 * var(--ru)), 23px);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+/* Stamina + 7 Stars Row (y=64%..80%): Today% sits in clean cream slot at x=80%..95% */
+html[data-ledger-theme="theme-5"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-5"] #home .hub-pin-dot,
+html[data-ledger-theme="theme-5"] #home .hub-ruler-wrap::before,
+html[data-ledger-theme="theme-5"] #home .hub-pin-tag::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-ruler-wrap {
+  position: absolute;
+  left: 6%;
+  right: 5%;
+  top: 64%;
+  height: 16%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-ruler-track {
+  flex: 1 1 auto;
+  height: 100%;
+  opacity: 0;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-ruler-pin {
+  position: static !important;
+  width: 17%;
+  display: flex;
+  justify-content: center;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-pin-tag {
+  position: static;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #2c1405;
+  font-size: clamp(9px, calc(19.5 * var(--ru)), 13px);
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-5"] #home .hub-story-row {
+  position: absolute;
+  left: 14%;
+  right: 14%;
+  bottom: 4.5%;
+  height: 11%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.14rem 0.28rem;
+  color: #3a1d09;
+  font-size: clamp(8.5px, calc(18.5 * var(--ru)), 12.5px);
+  font-weight: 840;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+/* ---------- Zone 6: Riveted Wood Ongoing Bar & Sprout Parchment Banner (158ru) ---------- */
+html[data-ledger-theme="theme-5"] #home .hub-cockpit-seam,
+html[data-ledger-theme="theme-5"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-5"] #home.service-home .hub-crown-actions,
+html[data-ledger-theme="theme-5"] #home.service-home .hub-seg-btn i {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-5"] #home.service-home .hub-channel {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: url('../assets/home-ranch/ongoing-bg.webp') center top / 100% var(--sr05-ongoing-h) no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-5"] #home.service-home .hub-sticky-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(8 * var(--ru));
+  height: calc(72 * var(--ru));
+  margin: 0;
+  padding: 0 4.5% calc(4 * var(--ru)) 3.5%;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-5"] #home.service-home .hub-crown {
+  flex: none;
+  width: 21%;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+html[data-ledger-theme="theme-5"] #home.service-home .hub-crown-title {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #fff4d4;
+  font-size: clamp(10.5px, calc(22 * var(--ru)), 15px);
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-5"] #home.service-home .hub-seg-bar {
+  flex: 1 1 auto;
+  display: grid;
+  grid-template-columns: 1.05fr 0.9fr 0.9fr 0.9fr 1.45fr;
+  gap: calc(4 * var(--ru));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-5"] #home.service-home .hub-seg-btn {
+  min-width: 0;
+  min-height: 0;
+  height: max(20px, calc(38 * var(--ru)));
+  padding: 0 calc(4 * var(--ru));
+  border: 0;
+  border-radius: calc(8 * var(--ru));
+  background: transparent;
+  color: #3b1d09;
+  font-size: clamp(9px, calc(19 * var(--ru)), 12.5px);
+  font-weight: 860;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-5"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  color: #ffffff;
+  font-weight: 900;
+  text-shadow: 0 1px 1px #16441e;
+}
+
+html[data-ledger-theme="theme-5"] #home.service-home .hub-feed::before {
+  content: "升级自动喂食器与温室心愿 · 每一颗种子都结出沉甸甸金币";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(84 * var(--ru));
+  padding: 0 12% calc(14 * var(--ru));
+  background: transparent;
+  color: #341806;
+  font-size: clamp(9.5px, calc(19.8 * var(--ru)), 13px);
+  font-weight: 880;
+  white-space: nowrap;
+  text-align: center;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-5"] #home.service-home .hub-feed > * {
+  margin: calc(16 * var(--ru)) calc(20 * var(--ru)) 0;
+  border: 2px solid #6b3813 !important;
+  border-radius: calc(14 * var(--ru)) !important;
+  background: linear-gradient(180deg, #fff9e6 0%, #faecc8 100%) !important;
+}
+
+/* ---------- Zone 7: Rustic Nailed Timber Plank Bottom Dock (134ru) ---------- */
+html[data-ledger-theme="theme-5"] #primary-navigation.bottom-nav.budget-nav,
+html[data-ledger-theme="theme-5"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.3fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--sr05-nav-h);
+  bottom: 0;
+  padding: 0 calc(10 * var(--ru));
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: url('../assets/home-ranch/dock-bg.webp') center top / 100% 100% no-repeat;
+  box-shadow: 0 -4px 12px rgba(24, 14, 4, 0.42);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-5"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-5"] #primary-navigation .nav-item,
+html[data-ledger-theme="theme-5"] #primary-navigation .nav-item[aria-current] {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #fff5d8;
+}
+
+html[data-ledger-theme="theme-5"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-5"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-5"] #primary-navigation .nav-item .nav-face {
+  position: relative;
+  inset: auto !important;
+  left: auto !important;
+  top: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(1.5 * var(--ru));
+  width: 100%;
+  height: 100%;
+  padding: calc(2 * var(--ru)) 0 calc(5 * var(--ru));
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-5"] #primary-navigation .nav-item[aria-current="page"]::after {
+  content: "";
+  position: absolute;
+  inset: calc(6 * var(--ru)) calc(6 * var(--ru)) calc(4 * var(--ru));
+  z-index: 0;
+  border: 2px solid #ffe891;
+  border-radius: calc(14 * var(--ru));
+  background: linear-gradient(180deg, rgba(255, 240, 178, 0.88) 0%, rgba(243, 198, 106, 0.85) 100%);
+  box-shadow: 0 0 12px rgba(255, 224, 112, 0.6);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-5"] #primary-navigation .nav-face > svg,
+html[data-ledger-theme="theme-5"] #primary-navigation .nav-item[aria-current="page"] .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(36px, calc(78 * var(--ru)));
+  height: max(34px, calc(72 * var(--ru)));
+  margin-top: calc(-16 * var(--ru));
+  transform: none;
+  filter: drop-shadow(0 2px 3px rgba(34, 16, 4, 0.48));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-5"] #primary-navigation .nav-face > span,
+html[data-ledger-theme="theme-5"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+  position: static;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0 calc(6 * var(--ru));
+  opacity: 1;
+  clip-path: none;
+  color: #fff6dc;
+  font-size: clamp(9.5px, calc(20 * var(--ru)), 13px);
+  font-weight: 900;
+  line-height: 1.12;
+  text-shadow: 0 1.5px 0 #2b1304, 1px 0 0 #2b1304, -1px 0 0 #2b1304;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-5"] #primary-navigation [aria-current="page"] .nav-face > span {
+  color: #2f1505;
+  text-shadow: 0 1px 0 #fff7db;
+}
+
+html[data-ledger-theme="theme-5"] #primary-navigation #manual-add {
+  z-index: 2;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-5"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(54px, calc(114 * var(--ru)));
+  height: max(50px, calc(106 * var(--ru)));
+  margin-top: calc(-42 * var(--ru));
+  overflow: visible;
+}
+
+@media (max-width: 365px) {
+  html[data-ledger-theme="theme-5"] #home .hub-rail-chip .hub-rail-face::before {
+    display: none;
+  }
+  html[data-ledger-theme="theme-5"] #home .hub-services {
+    padding-inline: 3%;
+    column-gap: 2px;
+  }
+  html[data-ledger-theme="theme-5"] #home .hub-services .hub-label {
+    font-size: 8px;
+  }
+}

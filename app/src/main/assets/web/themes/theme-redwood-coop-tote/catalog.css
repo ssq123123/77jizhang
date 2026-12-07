@@ -1,0 +1,19 @@
+#theme-list .coop-catalog {
+  position: relative; isolation: isolate; display: flex; align-items: center; justify-content: space-between;
+  min-inline-size: 0; padding: .5rem .86rem; text-align: start; overflow: hidden; cursor: pointer;
+  border: 1px solid #9aa17e; border-radius: 1.05rem; color: #233c2b;
+  background: url("assets/apron-corner.svg") right bottom / auto 67% no-repeat, #f9edde url("assets/budget-paper.webp") center / 5rem;
+  box-shadow: inset 0 0 0 2px #fcf4e5, 0 2px 3px #513d2b26;
+}
+#theme-list .coop-catalog::before { content:""; position:absolute; inset:3px; z-index:-1; border:1px dashed #a19472; border-radius:.85rem; pointer-events:none }
+#theme-list .coop-catalog > div {display:grid; min-inline-size:0; gap:.32rem}
+#theme-list .coop-catalog strong {color:#263a28;line-height:1.3;font-size:1rem}
+#theme-list .coop-catalog b {display:inline-block;padding:.14em .62em;border-radius:2em;background:#f4e2c7;color:#693b24;font-size:.68rem;border:1px solid #c8a77c}
+#theme-list .coop-catalog [data-theme-current] {color:#235238;background:#dfedda;border-color:#9bb798}
+#theme-list .coop-catalog [hidden] {display:none}
+#theme-list .coop-catalog > img {inline-size:clamp(3.05rem,23%,5.6rem);block-size:4.15rem;object-fit:contain}
+#theme-list .coop-catalog:focus-visible {outline:2px solid #246244;outline-offset:2px}
+#theme-preview[data-preview-theme="theme-redwood-coop-tote"] {background:#faf1e3 url("assets/budget-paper.webp") center / 6rem}
+#theme-preview[data-preview-theme="theme-redwood-coop-tote"] #theme-preview-title {color:#244330}
+#t2-widget-wallpaper[data-preview-skin="redwood_coop_tote"] [data-pin-widget] {border-color:#a3b292; background-color:#faf1e3}
+

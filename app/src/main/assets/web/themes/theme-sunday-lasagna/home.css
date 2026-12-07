@@ -1,0 +1,1154 @@
+/* Theme 03 ("theme-sunday-lasagna" · 加菲猫 · 千层面与周日懒人账本)
+   Home (#home) & Bottom Navigation (#primary-navigation) Ultra-HD (@3x Retina) Rebuild.
+   Every selector is strictly scoped under html[data-ledger-theme="theme-sunday-lasagna"]. */
+
+html[data-ledger-theme="theme-sunday-lasagna"] {
+  --su: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --sun-ink: #17110b;
+  --sun-outline: #2b1d12;
+  --sun-paper: #f8edd4;
+  --sun-cream: #fcf4df;
+  --sun-pill-cream: #efe1bc;
+  --sun-orange: #e86518;
+  --sun-red: #d4281f;
+  --sun-yellow: #f6c933;
+  --sun-green: #266b3a;
+  --sun-blue: #195e94;
+  --sun-header-art: url('assets/home-lasagna/lasagna-header.webp');
+  --sun-nav-h: max(52px, calc(98 * var(--su)));
+  --budget-nav-clearance: calc(var(--sun-nav-h) + 1.85rem);
+}
+
+/* ---------- 1. Top Sunday Comic Strip Header ---------- */
+html[data-ledger-theme="theme-sunday-lasagna"] .tab-window.home-window {
+  --frieze: none;
+  --hub-wash: var(--sun-paper);
+  --home-status-tint: rgba(25, 18, 10, 0.08);
+  background:
+    var(--home-status-scrim),
+    var(--sun-header-art) center top / min(100%, var(--native-page-max-width, 560px)) auto no-repeat,
+    var(--sun-paper);
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home.service-home {
+  --hub-edge: calc(14 * var(--su));
+  --hub-gap: calc(12 * var(--su));
+  --hub-wash: var(--sun-paper);
+  --t2-ink: var(--sun-ink);
+  --t2-ink-2: #3f3124;
+  --t2-muted: #594736;
+  --t2-line: #dec9a0;
+  --t2-line-strong: #9c7e54;
+  --t2-accent: var(--sun-orange);
+  --t2-accent-strong: var(--sun-red);
+  --t2-mint-ink: var(--sun-green);
+  --t2-sky-ink: var(--sun-blue);
+  --t2-danger-ink: #a82318;
+  --t2-home-canvas: var(--sun-paper);
+  color: var(--sun-ink);
+  background: var(--sun-paper);
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .sun-comic-header {
+  display: block;
+  block-size: max(0px, calc(302 * var(--su) - var(--home-status-inset, 0px)));
+  background: var(--sun-header-art) center calc(0px - var(--home-status-inset, 0px)) / 100% auto no-repeat;
+  pointer-events: none;
+}
+
+/* ---------- 2. Comic Search Bar + Red "全局搜" Pill + "快搜" Quick Rail ---------- */
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-search-zone {
+  padding: calc(10 * var(--su)) calc(14 * var(--su)) calc(8 * var(--su));
+  gap: calc(8 * var(--su));
+  background: var(--sun-paper);
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-search-capsule {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: calc(10 * var(--su));
+  min-height: max(32px, calc(60 * var(--su)));
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-omni-icon {
+  position: absolute;
+  left: calc(16 * var(--su));
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  width: max(16px, calc(32 * var(--su)));
+  height: max(16px, calc(32 * var(--su)));
+  border-radius: 0;
+  background: transparent url('assets/home-lasagna/search-lens.svg') center / contain no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-omni-icon svg,
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-rail-face svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-omni-copy {
+  flex: 1 1 0;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  height: max(32px, calc(60 * var(--su)));
+  padding: 0 calc(16 * var(--su)) 0 calc(54 * var(--su));
+  border: calc(2.5 * var(--su)) solid var(--sun-ink);
+  border-radius: 999px;
+  background: var(--sun-cream);
+  box-shadow:
+    inset 0 1.5px 0 #ffffff,
+    0 calc(2 * var(--su)) 0 rgba(23, 17, 11, 0.14);
+  color: var(--sun-ink);
+  font-size: clamp(10.5px, calc(21.5 * var(--su)), 14.5px);
+  font-weight: 860;
+  letter-spacing: -0.01em;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-omni-cta {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: max(32px, calc(60 * var(--su)));
+  padding: 0 calc(24 * var(--su));
+  border: calc(2.5 * var(--su)) solid var(--sun-ink);
+  border-radius: 999px;
+  background: linear-gradient(180deg, #e23228 0%, #c41f17 100%);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 198, 184, 0.48),
+    0 calc(2 * var(--su)) 0 rgba(23, 17, 11, 0.18);
+  color: #ffffff;
+  font-size: clamp(11.5px, calc(24 * var(--su)), 15.5px);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-quick-rail {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(8 * var(--su));
+  padding: 0 calc(2 * var(--su));
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-rail-label {
+  flex: none;
+  margin: 0 calc(2 * var(--su)) 0 calc(4 * var(--su));
+  color: var(--sun-ink);
+  font-size: clamp(12px, calc(25.5 * var(--su)), 16.5px);
+  font-weight: 900;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-rail-chip {
+  flex: 1 1 auto;
+  justify-content: center;
+  min-width: 0;
+  min-height: max(21px, calc(40 * var(--su)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-rail-face {
+  width: 100%;
+  justify-content: center;
+  height: max(21px, calc(40 * var(--su)));
+  padding: 0 calc(12 * var(--su));
+  border: calc(2 * var(--su)) solid var(--sun-ink);
+  border-radius: 999px;
+  background: var(--sun-pill-cream);
+  box-shadow: inset 0 1px 0 rgba(255, 252, 240, 0.65);
+  color: var(--sun-ink);
+  font-size: clamp(9.5px, calc(19.5 * var(--su)), 13px);
+  font-weight: 840;
+  letter-spacing: -0.01em;
+}
+
+/* ---------- 3. Four Primary Sunday Comic Strip Panels ---------- */
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-primary {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: calc(9 * var(--su));
+  padding: calc(2 * var(--su)) calc(14 * var(--su)) calc(11 * var(--su));
+  background: var(--sun-paper);
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-primary::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-service {
+  min-height: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-primary .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+  border: calc(2.6 * var(--su)) solid var(--sun-ink);
+  border-radius: calc(3 * var(--su));
+  background: #f9eed2;
+  box-shadow: 0 calc(2.2 * var(--su)) 0 rgba(23, 17, 11, 0.14);
+  overflow: hidden;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-primary .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 178 / 154;
+  border-bottom: calc(2.4 * var(--su)) solid var(--sun-ink);
+  overflow: hidden;
+}
+
+/* Crisp Ben-Day Halftone Dot Backgrounds (Cyan, Yellow, Purple, Green) */
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-primary [data-service="books"] .hub-icon {
+  background-color: #5fd1ee;
+  background-image:
+    radial-gradient(circle, #1f92b8 24%, transparent 27%),
+    radial-gradient(circle, #1f92b8 24%, transparent 27%);
+  background-size: calc(9 * var(--su)) calc(9 * var(--su));
+  background-position: 0 0, calc(4.5 * var(--su)) calc(4.5 * var(--su));
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-primary [data-service="aa"] .hub-icon {
+  background-color: #ffe24a;
+  background-image:
+    radial-gradient(circle, #de9c0b 24%, transparent 27%),
+    radial-gradient(circle, #de9c0b 24%, transparent 27%);
+  background-size: calc(9 * var(--su)) calc(9 * var(--su));
+  background-position: 0 0, calc(4.5 * var(--su)) calc(4.5 * var(--su));
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-primary [data-service="reimburse"] .hub-icon {
+  background-color: #d4abe8;
+  background-image:
+    radial-gradient(circle, #9a66b8 24%, transparent 27%),
+    radial-gradient(circle, #9a66b8 24%, transparent 27%);
+  background-size: calc(9 * var(--su)) calc(9 * var(--su));
+  background-position: 0 0, calc(4.5 * var(--su)) calc(4.5 * var(--su));
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-primary [data-service="budget"] .hub-icon {
+  background-color: #9be382;
+  background-image:
+    radial-gradient(circle, #4ea638 24%, transparent 27%),
+    radial-gradient(circle, #4ea638 24%, transparent 27%);
+  background-size: calc(9 * var(--su)) calc(9 * var(--su));
+  background-position: 0 0, calc(4.5 * var(--su)) calc(4.5 * var(--su));
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-primary .hub-icon > img {
+  width: 98%;
+  height: 98%;
+  object-fit: contain;
+  transform: scale(1.04);
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-primary [data-service="books"] .hub-icon > img {
+  object-position: right center;
+  transform-origin: right center;
+  transform: scale(1.06);
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-primary [data-service="aa"] .hub-icon > img {
+  object-position: right top;
+  transform-origin: top right;
+  transform: scale(1.07);
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-primary [data-service="reimburse"] .hub-icon > img {
+  object-position: right bottom;
+  transform-origin: bottom right;
+  transform: scale(1.06);
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-primary .hub-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: max(22px, calc(42 * var(--su)));
+  padding: calc(2 * var(--su)) calc(4 * var(--su));
+  background: #f8edd1;
+  color: var(--sun-ink);
+  font-size: clamp(12.5px, calc(26 * var(--su)), 17px);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  line-height: 1.1;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-badge:not([hidden]) {
+  z-index: 3;
+  top: calc(5 * var(--su));
+  left: auto;
+  right: calc(6 * var(--su));
+  min-width: max(16px, calc(30 * var(--su)));
+  height: max(16px, calc(30 * var(--su)));
+  padding: 0 calc(6 * var(--su));
+  border: calc(1.8 * var(--su)) solid var(--sun-ink);
+  background: #dc2b1f;
+  color: #ffffff;
+  font-weight: 900;
+}
+
+/* ---------- 4. 5x2 Secondary Services: Red-and-White Gingham Tablecloth Board ---------- */
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-body {
+  min-height: 0;
+  padding: 0 calc(14 * var(--su)) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: var(--sun-paper);
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-services {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: end;
+  column-gap: calc(6 * var(--su));
+  row-gap: calc(10 * var(--su));
+  margin: 0 calc(-14 * var(--su)) calc(12 * var(--su));
+  padding: calc(12 * var(--su)) calc(12 * var(--su)) calc(13 * var(--su));
+  border-top: calc(2.2 * var(--su)) solid var(--sun-ink);
+  border-bottom: calc(2.2 * var(--su)) solid var(--sun-ink);
+  border-left: 0;
+  border-right: 0;
+  border-radius: 0;
+  background: url('assets/home-lasagna/gingham-check.svg') center top / calc(42 * var(--su)) calc(42 * var(--su)) repeat;
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.35);
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-services .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0;
+  min-width: 0;
+  border-radius: calc(8 * var(--su));
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-services .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 94%;
+  height: auto;
+  aspect-ratio: 1 / 0.84;
+  filter:
+    drop-shadow(0 1.2px 0 rgba(255, 252, 242, 0.92))
+    drop-shadow(0 -1px 0 rgba(255, 252, 242, 0.85))
+    drop-shadow(0 2px 3px rgba(28, 14, 8, 0.24));
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-services .hub-icon > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-services .hub-label {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 96%;
+  min-height: max(18px, calc(34 * var(--su)));
+  margin-top: calc(-6 * var(--su));
+  padding: 0 calc(5 * var(--su));
+  border: calc(2 * var(--su)) solid var(--sun-ink);
+  border-radius: 999px;
+  background: #fbf1d6;
+  box-shadow: 0 calc(1.8 * var(--su)) 0 rgba(23, 17, 11, 0.2);
+  color: var(--sun-ink);
+  font-size: clamp(9px, calc(19.5 * var(--su)), 12.5px);
+  font-weight: 880;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+/* ---------- 5. Monthly Purse Cockpit: Yellow Ribbon + Lasagna Baking Dish Bar ---------- */
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-cockpit {
+  margin: 0 0 calc(10 * var(--su));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home #hub-month-budget,
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-cockpit-stage.is-over {
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-stage-btn {
+  position: relative;
+  padding: calc(2 * var(--su)) calc(2 * var(--su)) calc(4 * var(--su));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--sun-ink);
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-stage-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(6 * var(--su));
+  margin-bottom: calc(8 * var(--su));
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-eyebrow-left {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(8 * var(--su));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-stage-title {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: max(26px, calc(52 * var(--su)));
+  padding: calc(4 * var(--su)) calc(24 * var(--su));
+  background: transparent url('assets/home-lasagna/ribbon-yellow.svg') center / 100% 100% no-repeat;
+  color: var(--sun-ink);
+  font-size: clamp(13px, calc(28 * var(--su)), 18px);
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-status-chip {
+  height: max(20px, calc(38 * var(--su)));
+  padding: 0 calc(13 * var(--su));
+  gap: calc(6 * var(--su));
+  border: calc(2 * var(--su)) solid var(--sun-ink);
+  border-radius: 999px;
+  background: var(--sun-cream);
+  color: #7c2414;
+  font-size: clamp(9.5px, calc(19.5 * var(--su)), 12.5px);
+  font-weight: 860;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-status-chip.is-mint,
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-status-chip.is-butter {
+  border: calc(2 * var(--su)) solid var(--sun-ink);
+  background: var(--sun-cream);
+  color: #7c2414;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-status-chip.is-mint i,
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-status-chip.is-butter i {
+  width: max(6px, calc(11 * var(--su)));
+  height: max(6px, calc(11 * var(--su)));
+  border: 1.2px solid var(--sun-ink);
+  background: #e04a22;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-status-chip.is-danger {
+  border: calc(2 * var(--su)) solid var(--sun-ink);
+  background: #ffe0da;
+  color: #9e1b12;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-stage-total {
+  display: inline-flex;
+  align-items: center;
+  height: max(20px, calc(38 * var(--su)));
+  padding: 0 calc(12 * var(--su));
+  gap: calc(3 * var(--su));
+  border: calc(2 * var(--su)) solid var(--sun-ink);
+  border-radius: 999px;
+  background: var(--sun-cream);
+  color: var(--sun-ink);
+  font-size: clamp(9.5px, calc(19.5 * var(--su)), 12.5px);
+  font-weight: 840;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-stage-total b {
+  color: var(--sun-ink);
+  font-weight: 900;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-stage-total svg {
+  width: calc(18 * var(--su));
+  height: calc(18 * var(--su));
+  color: var(--sun-ink);
+}
+
+/* 3-Column Hero: Left Remaining | Vertical Ink Divider | Middle Safe-to-Spend | Right Cat+Lasagna+Sofa */
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-cp-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: max-content max-content minmax(0, 1fr);
+  align-items: center;
+  column-gap: calc(20 * var(--su));
+  margin-bottom: calc(6 * var(--su));
+  padding-inline-start: calc(12 * var(--su));
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-hero-main {
+  grid-area: 1 / 1;
+  padding-inline-end: calc(20 * var(--su));
+  border-inline-end: calc(2.2 * var(--su)) solid #281d13;
+  text-align: center;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-hero-caption {
+  display: block;
+  margin-bottom: calc(4 * var(--su));
+  color: var(--sun-ink);
+  font-size: clamp(10.5px, calc(21.5 * var(--su)), 14px);
+  font-weight: 860;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-hero-figure {
+  justify-content: center;
+  color: var(--sun-ink);
+  line-height: 1.02;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: var(--sun-ink);
+  font-size: clamp(18px, calc(46 * var(--su)), 29px);
+  font-weight: 900;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-hero-figure.is-long .hub-fig-sym,
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-hero-figure.is-long .hub-fig-int,
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-hero-figure.is-long .hub-fig-dec {
+  font-size: clamp(15px, calc(35 * var(--su)), 22px);
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-hero-figure.is-danger .hub-fig-sym,
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-hero-figure.is-danger .hub-fig-int,
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-hero-figure.is-danger .hub-fig-dec {
+  color: #b82218;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-safe-plinth {
+  grid-area: 1 / 2;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-safe-top {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  margin-bottom: calc(4 * var(--su));
+  color: var(--sun-ink);
+  font-size: clamp(10.5px, calc(21.5 * var(--su)), 14px);
+  font-weight: 860;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-safe-top em.is-warn {
+  font-style: normal;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.08em;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-safe-val {
+  justify-content: center;
+  color: var(--sun-ink);
+  line-height: 1.02;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: var(--sun-ink);
+  font-size: clamp(18px, calc(45 * var(--su)), 28px);
+  font-weight: 900;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-clay-art,
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-stage-btn.is-unconfigured .hub-unconf-art {
+  content: url('assets/home-lasagna/cat-lasagna-sofa.webp');
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-clay-art {
+  display: block !important;
+  grid-area: 1 / 3;
+  justify-self: end;
+  width: calc(258 * var(--su));
+  max-width: none;
+  height: calc(192 * var(--su));
+  max-height: none;
+  margin: calc(-18 * var(--su)) calc(-6 * var(--su)) calc(-86 * var(--su)) calc(-14 * var(--su));
+  object-fit: contain;
+  object-position: right bottom;
+  filter: none;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* White Ceramic Baking Dish Lasagna Progress Bar */
+html[data-ledger-theme="theme-sunday-lasagna"] #home .toy25-calendar-fill,
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-pin-dot {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-ruler-block {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: calc(5 * var(--su));
+  padding-top: calc(2 * var(--su));
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-ruler-wrap {
+  position: relative;
+  z-index: 3;
+  width: 84.5%;
+  height: max(38px, calc(78 * var(--su)));
+  margin: 0;
+  background: transparent url('assets/home-lasagna/lasagna-pan.svg') center / 100% 100% no-repeat;
+}
+
+/* Cute melted cheese drips hanging slightly over the front ceramic rim */
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-ruler-wrap::after {
+  content: "";
+  position: absolute;
+  left: 14%;
+  bottom: 16%;
+  z-index: 4;
+  width: calc(74 * var(--su));
+  height: calc(18 * var(--su));
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 84 22'%3E%3Cpath d='M2 2 Q10 2 11 12 C11 18 4 18 4 11 Q4 4 2 2 Z M52 2 Q62 2 63 15 C63 21 55 21 55 14 Q55 5 52 2 Z' fill='%23ffca28' stroke='%2317110b' stroke-width='2.2' stroke-linejoin='round'/%3E%3C/svg%3E") left top / contain no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-ruler-track {
+  position: absolute;
+  left: 6.6%;
+  right: 6.6%;
+  top: 17%;
+  bottom: 31%;
+  display: block;
+  width: auto;
+  height: auto;
+  border: 0;
+  border-radius: calc(7 * var(--su));
+  transform: scaleX(-1);
+  background: url('assets/home-lasagna/lasagna-cheese.svg') left center / auto 100% repeat-x;
+  box-shadow: inset 0 1px 2px rgba(90, 32, 6, 0.35);
+  overflow: hidden;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-ruler-burn {
+  background: url('assets/home-lasagna/lasagna-ragu.svg') left center / auto 100% repeat-x;
+  border-radius: 0;
+  border-right: calc(2.2 * var(--su)) solid #5c1404;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-ruler-reserved {
+  background: repeating-linear-gradient(45deg, #c94620 0 4px, #9e290f 4px 8px);
+  border-radius: 0;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-ruler-pin {
+  position: absolute;
+  z-index: 5;
+  left: 47% !important;
+  top: 43% !important;
+  right: auto !important;
+  transform: translate(-50%, -50%) !important;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-pin-tag {
+  display: inline-block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #16100a !important;
+  font-size: clamp(13px, calc(28.5 * var(--su)), 18.5px) !important;
+  font-weight: 900 !important;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  text-shadow:
+    -1.6px -1.6px 0 #fff5b8,
+    1.6px -1.6px 0 #fff5b8,
+    -1.6px 1.6px 0 #fff5b8,
+    1.6px 1.6px 0 #fff5b8,
+    0 0 6px #ffe36e;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-pin-tag::after {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-story-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 0;
+  padding: calc(2 * var(--su)) 0 0;
+  background: none;
+  color: var(--sun-ink);
+  font-size: clamp(10.5px, calc(21.5 * var(--su)), 14px);
+  font-weight: 840;
+  text-align: center;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-story-row b {
+  color: var(--sun-ink);
+  font-weight: 900;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-story-row small,
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-story-sep {
+  color: #3d2e20;
+  font-size: inherit;
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-stage-btn.is-unconfigured {
+  padding: calc(18 * var(--su));
+  border: calc(2.4 * var(--su)) solid var(--sun-ink);
+  border-radius: calc(14 * var(--su));
+  background: var(--sun-cream);
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-stage-btn.is-unconfigured .hub-unconf-art {
+  width: calc(150 * var(--su));
+  height: auto;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-cockpit-seam,
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-cockpit-dock {
+  border-inline: calc(2 * var(--su)) solid var(--sun-ink);
+  background: var(--sun-cream);
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-cockpit-dock {
+  margin-top: calc(6 * var(--su));
+  border: calc(2 * var(--su)) solid var(--sun-ink);
+  border-radius: calc(12 * var(--su));
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-dock-ico img[src$="/business.png"] { content: url('art/task-case.webp'); }
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-dock-ico img[src$="/internet.png"] { content: url('art/task-router.webp'); }
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-dock-ico img[src$="/luggage.png"],
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-dock-ico img[src$="/savings.png"] { content: url('art/task-jar.webp'); }
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-dock-ico img[src$="/reimbursement.png"] { content: url('assets/home-lasagna/reimburse.webp'); }
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-dock-ico img[src$="/bank-card.png"] { content: url('assets/home-lasagna/credit.webp'); }
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-dock-ico img[src$="/loan.png"] { content: url('assets/home-lasagna/iou.webp'); }
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-dock-ico img[src$="/subscription.png"] { content: url('assets/home-lasagna/subscriptions.webp'); }
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-dock-ico img[src$="/cooling-capsule-clay.webp"] { content: url('assets/home-lasagna/cooling.webp'); }
+
+/* ---------- 6. Ongoing Accounts (#hub-channel): Orange Ribbon + Pipe Tabs + Toaster Ticket ---------- */
+html[data-ledger-theme="theme-sunday-lasagna"] #home.service-home .hub-channel {
+  margin: 0 calc(-14 * var(--su)) calc(0px - var(--budget-nav-clearance));
+  padding: 0 0 calc(var(--budget-nav-clearance) + 1rem);
+  border: 0;
+  border-radius: 0;
+  background: var(--sun-paper);
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home.service-home .hub-sticky-head {
+  position: static;
+  top: auto;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: calc(4 * var(--su));
+  margin: 0 0 calc(9 * var(--su));
+  padding: 0 calc(12 * var(--su));
+  border-top: calc(2 * var(--su)) solid #332518;
+  border-bottom: calc(2 * var(--su)) solid #332518;
+  background: #f6e9cc;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home.service-home .hub-crown {
+  flex: none;
+  margin: calc(-2 * var(--su)) 0;
+  padding: calc(7 * var(--su)) calc(26 * var(--su)) calc(7 * var(--su)) calc(18 * var(--su));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-lasagna/ribbon-orange.svg') left center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home.service-home .hub-crown-title {
+  color: var(--sun-ink);
+  font-size: clamp(11.5px, calc(24 * var(--su)), 15.5px);
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-sunday-lasagna"] #home.service-home .hub-crown-actions {
+  display: none;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home.service-home .hub-seg-bar {
+  flex: 1 1 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home.service-home .hub-seg-btn {
+  position: relative;
+  flex: 1 1 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: max(23px, calc(42 * var(--su)));
+  height: max(23px, calc(42 * var(--su)));
+  padding: 0 calc(4 * var(--su));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #2c2015;
+  font-size: clamp(10px, calc(21 * var(--su)), 13.5px);
+  font-weight: 840;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home.service-home .hub-seg-btn::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home.service-home .hub-seg-btn + .hub-seg-btn {
+  border-inline-start: 1.5px solid #4a3826;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home.service-home .hub-seg-btn {
+  min-height: max(16px, calc(28 * var(--su)));
+  height: max(16px, calc(28 * var(--su)));
+  margin-block: calc(7 * var(--su));
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  background: transparent;
+  box-shadow: none;
+  color: var(--sun-ink);
+  font-weight: 900;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home.service-home .hub-feed {
+  gap: calc(12 * var(--su));
+  padding: 0 calc(14 * var(--su)) calc(14 * var(--su));
+  border: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home.service-home .hub-feed::before {
+  content: "周末宅家烤箱美食心愿基金 · 只要躺在沙发上睡觉就一分钱不花";
+  display: flex;
+  align-items: center;
+  min-height: max(38px, calc(74 * var(--su)));
+  padding: calc(8 * var(--su)) calc(22 * var(--su)) calc(8 * var(--su)) calc(114 * var(--su));
+  background:
+    url('assets/home-lasagna/toaster-oven.svg') calc(24 * var(--su)) center / calc(74 * var(--su)) auto no-repeat,
+    url('assets/home-lasagna/ticket-banner.svg') center / 100% 100% no-repeat;
+  color: var(--sun-ink);
+  font-size: clamp(10px, calc(21.5 * var(--su)), 14px);
+  font-weight: 900;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-spotlight,
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-ed-sheet,
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-gauge-card,
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-stage-hero,
+html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-empty-stage {
+  border: calc(2.2 * var(--su)) solid var(--sun-ink);
+  border-radius: calc(12 * var(--su));
+  background: var(--sun-cream);
+  box-shadow: 0 calc(2.5 * var(--su)) 0 rgba(23, 17, 11, 0.14);
+}
+
+/* ---------- 7. Sunday Comic Bottom Navigation Dock ---------- */
+html[data-ledger-theme="theme-sunday-lasagna"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.18fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--sun-nav-h);
+  bottom: 0;
+  padding: 0 calc(8 * var(--su));
+  overflow: visible;
+  contain: none;
+  border-top: calc(2.6 * var(--su)) solid var(--sun-ink);
+  border-left: 0;
+  border-right: 0;
+  border-bottom: 0;
+  border-radius: 0;
+  background: linear-gradient(180deg, #faf0d7 0%, #f3e2ba 100%);
+  box-shadow: 0 -3px 10px rgba(28, 18, 8, 0.14);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #primary-navigation .nav-item,
+html[data-ledger-theme="theme-sunday-lasagna"] #primary-navigation .nav-item[aria-current] {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--sun-ink);
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #primary-navigation #manual-add {
+  flex-grow: 1;
+  z-index: 2;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-sunday-lasagna"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0 calc(2 * var(--su)) calc(7 * var(--su));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #primary-navigation .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(36px, calc(80 * var(--su)));
+  height: max(36px, calc(80 * var(--su)));
+  margin-top: calc(-26 * var(--su));
+  margin-bottom: calc(-8 * var(--su));
+  stroke: none;
+  fill: none;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(48px, calc(108 * var(--su)));
+  height: max(48px, calc(108 * var(--su)));
+  aspect-ratio: 1 / 1;
+  margin-top: calc(-48 * var(--su));
+  margin-bottom: calc(-10 * var(--su));
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #primary-navigation .nav-face > span,
+html[data-ledger-theme="theme-sunday-lasagna"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+  position: relative;
+  z-index: 3;
+  inset: auto;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  min-width: max(44px, calc(104 * var(--su)));
+  height: max(18px, calc(35 * var(--su)));
+  margin: 0;
+  padding: 0 calc(10 * var(--su));
+  border: calc(2.1 * var(--su)) solid var(--sun-ink);
+  border-radius: 999px;
+  background: #f5e6bf;
+  box-shadow: 0 calc(1.5 * var(--su)) 0 rgba(23, 17, 11, 0.18);
+  opacity: 1;
+  clip-path: none;
+  transform: none;
+  color: var(--sun-ink);
+  font-size: clamp(10px, calc(21.5 * var(--su)), 14px);
+  font-weight: 900;
+  line-height: 1;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-sunday-lasagna"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+  background: linear-gradient(180deg, #ffe156 0%, #f5c222 100%);
+  color: var(--sun-ink);
+}
+
+/* ---------- 8. Narrow 320px Viewport Adaptations ---------- */
+@media (max-width: 365px) {
+  html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-search-zone {
+    padding-inline: calc(10 * var(--su));
+  }
+  html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-omni-icon {
+    left: 9px;
+    width: 14px;
+    height: 14px;
+  }
+  html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-omni-copy {
+    padding-inline: 27px 8px;
+    font-size: 10px;
+  }
+  html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-omni-cta {
+    padding-inline: 10px;
+    font-size: 11px;
+  }
+  html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-rail-face {
+    padding-inline: 6px;
+    font-size: 9px;
+  }
+  html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-services {
+    column-gap: calc(4 * var(--su));
+    padding-inline: calc(8 * var(--su));
+  }
+  html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-services .hub-label {
+    font-size: 8.5px;
+    padding-inline: 2px;
+  }
+  html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-stage-eyebrow {
+    gap: 3px;
+  }
+  html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-stage-title {
+    padding-inline: 8px;
+    font-size: 11.5px;
+  }
+  html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-status-chip {
+    padding-inline: 6px;
+    font-size: 9px;
+  }
+  html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-stage-total {
+    padding-inline: 6px;
+    font-size: 9px;
+  }
+  html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-cp-hero {
+    column-gap: 7px;
+    padding-inline-start: 2px;
+  }
+  html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-hero-main {
+    padding-inline-end: 7px;
+  }
+  html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-hero-figure .hub-fig-sym,
+  html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-hero-figure .hub-fig-int,
+  html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-hero-figure .hub-fig-dec,
+  html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-safe-val .hub-fig-sym,
+  html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-safe-val .hub-fig-int,
+  html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-safe-val .hub-fig-dec {
+    font-size: 15.5px;
+  }
+  html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-clay-art {
+    width: 84px;
+    height: 64px;
+    margin: -8px -2px -34px -8px;
+  }
+  html[data-ledger-theme="theme-sunday-lasagna"] #home .hub-ruler-wrap {
+    width: 83.5%;
+  }
+  html[data-ledger-theme="theme-sunday-lasagna"] #home.service-home .hub-crown {
+    padding-inline: 8px 12px;
+  }
+  html[data-ledger-theme="theme-sunday-lasagna"] #home.service-home .hub-seg-btn {
+    font-size: 9.5px;
+    padding-inline: 2px;
+  }
+  html[data-ledger-theme="theme-sunday-lasagna"] #home.service-home .hub-feed::before {
+    padding-inline: 44px 10px;
+    background-size: 32px auto, 100% 100%;
+    background-position: 8px center, center;
+    font-size: 8.5px;
+  }
+  html[data-ledger-theme="theme-sunday-lasagna"] #primary-navigation .nav-face > span,
+  html[data-ledger-theme="theme-sunday-lasagna"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+    min-width: 40px;
+    padding-inline: 5px;
+    font-size: 9.5px;
+  }
+}

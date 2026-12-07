@@ -1,0 +1,845 @@
+/* Theme 05 · 沈万三聚宝盆与吴门画卷 — V2 Ultra-HD Wu School Ink-and-Mineral-Wash & Carved Jiangnan Scroll (393x852 1:1) */
+html[data-ledger-theme="theme-wumen-treasure-basin"] {
+  --wmt-u: min(calc(100vw / 393), calc(var(--native-page-max-width, 560px) / 393));
+  --wmt-paper: #f5efe2;
+  --wmt-paper-soft: #f8f3e7;
+  --wmt-ink-deep: #1b1610;
+  --wmt-ink-mid: #4a4033;
+  --wmt-celadon-top: #86a395;
+  --wmt-celadon-bot: #6d8d7e;
+  --budget-nav-height: calc(68 * var(--wmt-u));
+  --budget-nav-lift: 0px;
+  --budget-nav-clearance: calc(var(--budget-nav-height) + calc(12 * var(--wmt-u)));
+}
+
+html[data-ledger-theme="theme-wumen-treasure-basin"] .tab-window.home-window {
+  --hub-wash: var(--wmt-paper);
+  --t2-home-canvas: var(--wmt-paper);
+  --t2-canvas: linear-gradient(180deg, #f5efe2 0%, #f4ede0 100%);
+  --home-status-tint: rgba(245, 239, 226, 0);
+  background: var(--wmt-paper);
+}
+
+html[data-ledger-theme="theme-wumen-treasure-basin"] .native-app .tab-window > #home.service-home,
+html[data-ledger-theme="theme-wumen-treasure-basin"] body.native-app .tab-window > #home.service-home {
+  top: 0;
+}
+
+#home.service-home {
+  --hub-edge: calc(10 * var(--wmt-u));
+  --hub-gap: calc(8 * var(--wmt-u));
+  --hub-search-height: calc(100 * var(--wmt-u));
+  color: var(--wmt-ink-deep);
+  background: var(--wmt-paper);
+  font-family: var(--wu-type);
+}
+
+/* ---------- 1. Top Wu School Gongbi Jiangnan Water-Town Panorama ---------- */
+#home > .wmt-canal-banner {
+  display: block;
+  width: 100%;
+  height: calc(192 * var(--wmt-u));
+  margin: 0 0 calc(-8 * var(--wmt-u));
+  background: var(--wmt-paper) url("assets/home-hd/header-scene.webp") center bottom / cover no-repeat;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* ---------- 2. Silk-Mounted Xuan-Paper Handscroll Search & Carved Cinnabar Seal ---------- */
+#home .hub-search-zone {
+  position: sticky;
+  top: var(--home-status-inset, 0px);
+  z-index: 6;
+  gap: calc(4 * var(--wmt-u));
+  padding: calc(2 * var(--wmt-u)) calc(8 * var(--wmt-u)) calc(4 * var(--wmt-u));
+  background: linear-gradient(180deg, rgba(245, 239, 226, .96) 0%, rgba(245, 239, 226, .92) 82%, rgba(245, 239, 226, 0) 100%);
+}
+
+#home .hub-search-capsule {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  width: 100%;
+  height: calc(66 * var(--wmt-u));
+  min-height: 0;
+  padding: 0 calc(56 * var(--wmt-u)) 0 calc(24 * var(--wmt-u));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/search-scroll.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 calc(2 * var(--wmt-u)) calc(4 * var(--wmt-u)) rgba(46, 32, 16, .13));
+}
+
+#home .hub-omni-icon {
+  display: none;
+}
+
+#home .hub-omni-copy,
+#home .hub-omni-copy b {
+  color: var(--wmt-ink-deep);
+  font-family: var(--wu-type);
+  font-size: calc(13.2 * var(--wmt-u));
+  font-weight: 840;
+  letter-spacing: -.015em;
+  line-height: 1.2;
+  text-align: center;
+}
+
+/* Position live DOM text crisply inside the square vermilion cinnabar seal box of search-scroll.webp */
+#home .hub-omni-cta {
+  position: absolute;
+  right: 5.56%;
+  top: 28.5%;
+  bottom: 27.5%;
+  width: 8.19%;
+  height: auto;
+  min-height: 0;
+  padding: calc(1 * var(--wmt-u));
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #fcf3e3;
+  font-family: var(--wu-type);
+  font-size: calc(8.6 * var(--wmt-u));
+  font-weight: 820;
+  line-height: 1.06;
+  letter-spacing: .01em;
+  white-space: normal;
+  word-break: break-all;
+  text-align: center;
+  text-shadow: 0 1px 1px rgba(92, 18, 10, .42);
+}
+
+/* Quick-Search Silk-Paper Pills (#hub-quick-rail) */
+#home .hub-quick-rail {
+  gap: calc(5 * var(--wmt-u));
+  padding: 0 calc(4 * var(--wmt-u));
+  align-items: center;
+}
+
+#home .hub-rail-label {
+  margin-left: auto;
+  margin-right: calc(1 * var(--wmt-u));
+  padding-right: calc(6 * var(--wmt-u));
+  border-right: 1px solid #c5b59a;
+  color: var(--wmt-ink-deep);
+  opacity: 1;
+  font-family: var(--wu-type);
+  font-size: calc(12.2 * var(--wmt-u));
+  font-weight: 840;
+  line-height: 1.1;
+}
+
+#home .hub-rail-chip:last-child {
+  margin-right: auto;
+}
+
+#home .hub-rail-face svg,
+#home .hub-rail-dot {
+  display: none;
+}
+
+#home .hub-rail-chip {
+  min-height: calc(25 * var(--wmt-u));
+  padding: calc(1 * var(--wmt-u)) 0;
+}
+
+#home .hub-rail-face {
+  height: calc(22.5 * var(--wmt-u));
+  min-height: 0;
+  padding: 0 calc(9.5 * var(--wmt-u));
+  border: 1px solid #d1c2a7;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #faf4e8 0%, #ede2cc 100%);
+  color: var(--wmt-ink-deep);
+  font-family: var(--wu-type);
+  font-size: calc(10.8 * var(--wmt-u));
+  font-weight: 780;
+  box-shadow: inset 0 1px 0 #fffdf9, 0 1px calc(3 * var(--wmt-u)) rgba(54, 38, 20, .08);
+}
+
+/* ---------- 3. Primary 4 Suzhou Garden Carved Lattice Windows (花窗四景) ---------- */
+#home .hub-primary {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: calc(6 * var(--wmt-u));
+  padding: calc(2 * var(--wmt-u)) calc(12 * var(--wmt-u)) calc(7 * var(--wmt-u));
+  background: transparent;
+}
+
+#home .hub-primary .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: calc(3 * var(--wmt-u));
+  min-height: 0;
+  padding: 0;
+}
+
+/* Uniform fixed height across all 4 lattice windows guarantees 0.0px label baseline alignment! */
+#home .hub-primary .hub-icon {
+  position: relative;
+  width: 100%;
+  height: calc(75 * var(--wmt-u));
+  padding: 0;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  overflow: visible;
+  filter: drop-shadow(0 calc(2.5 * var(--wmt-u)) calc(4.5 * var(--wmt-u)) rgba(44, 30, 16, .16));
+}
+
+#home .hub-service .hub-icon > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: none;
+  pointer-events: none;
+}
+
+/* Give the wide fan-shaped lattice window full reference breadth without altering .hub-icon height (0.0px baseline drift!) */
+#home .hub-primary .hub-service[data-service="aa"] .hub-icon > img {
+  transform: scale(1.15);
+  transform-origin: center 54%;
+}
+
+#home .hub-primary .hub-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(18 * var(--wmt-u));
+  color: var(--wmt-ink-deep);
+  font-family: var(--wu-type);
+  font-size: calc(13.8 * var(--wmt-u));
+  font-weight: 840;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+#home .hub-badge {
+  top: calc(1 * var(--wmt-u));
+  left: auto;
+  right: 6%;
+  z-index: 2;
+  background: #b83a24;
+  border: 1.5px solid #fdf6ea;
+  color: #fffaf2;
+}
+
+/* ---------- 4. Silk-Mounted 10-Service Xuan Handscroll (#home .hub-services) ---------- */
+#home .hub-body {
+  min-height: 0;
+  padding: 0 var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#home .hub-services {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  column-gap: 0;
+  row-gap: calc(4 * var(--wmt-u));
+  margin: 0 0 calc(6 * var(--wmt-u));
+  padding: calc(14 * var(--wmt-u)) 5.1% calc(22 * var(--wmt-u)) 5.1%;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/xuan-scroll-board.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 calc(3 * var(--wmt-u)) calc(6 * var(--wmt-u)) rgba(48, 34, 18, .15));
+}
+
+#home .hub-services .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: calc(2.5 * var(--wmt-u));
+  min-height: calc(52 * var(--wmt-u));
+  padding: calc(2 * var(--wmt-u)) calc(1 * var(--wmt-u)) 0;
+}
+
+#home .hub-services .hub-icon {
+  width: calc(37 * var(--wmt-u));
+  height: calc(37 * var(--wmt-u));
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  display: grid;
+  place-items: center;
+}
+
+#home .hub-services .hub-label {
+  color: var(--wmt-ink-deep);
+  font-family: var(--wu-type);
+  font-size: calc(10.6 * var(--wmt-u));
+  font-weight: 800;
+  line-height: 1.16;
+  white-space: nowrap;
+}
+
+/* ---------- 5. Jiangnan Clay-Tile Roof Eaves Cockpit (#hub-month-budget) ---------- */
+#home .hub-cockpit {
+  margin: 0 calc(-3 * var(--wmt-u)) calc(6 * var(--wmt-u));
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#home .hub-cockpit-stage,
+#home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+#home .hub-cockpit[data-has-dock="true"] .hub-cockpit-stage {
+  position: relative;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/eaves-cockpit-frame.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 calc(3.5 * var(--wmt-u)) calc(7 * var(--wmt-u)) rgba(36, 26, 16, .16));
+}
+
+#home .hub-stage-btn {
+  padding: calc(38 * var(--wmt-u)) calc(24 * var(--wmt-u)) calc(11 * var(--wmt-u));
+  color: var(--wmt-ink-deep);
+  text-align: start;
+}
+
+#home .hub-stage-eyebrow {
+  flex-wrap: nowrap;
+  gap: calc(5 * var(--wmt-u));
+  margin-bottom: calc(4 * var(--wmt-u));
+}
+
+#home .hub-eyebrow-left {
+  gap: calc(6 * var(--wmt-u));
+  flex-wrap: nowrap;
+  min-width: 0;
+}
+
+#home .hub-stage-title {
+  color: var(--wmt-ink-deep);
+  font-family: var(--wu-type);
+  font-size: calc(14.8 * var(--wmt-u));
+  font-weight: 860;
+  line-height: 1.15;
+}
+
+#home .hub-status-chip {
+  height: calc(19 * var(--wmt-u));
+  min-height: 0;
+  padding: 0 calc(7.5 * var(--wmt-u));
+  gap: calc(4 * var(--wmt-u));
+  border-radius: 999px;
+  font-family: var(--wu-type);
+  font-size: calc(9.8 * var(--wmt-u));
+  font-weight: 760;
+}
+
+#home .hub-status-chip.is-mint {
+  border: 1px solid #668576;
+  background: linear-gradient(180deg, var(--wmt-celadon-top) 0%, var(--wmt-celadon-bot) 100%);
+  box-shadow: inset 0 0 0 1px rgba(255, 252, 244, .32);
+  color: #fdfbf5;
+}
+
+#home .hub-status-chip.is-mint i {
+  width: calc(5 * var(--wmt-u));
+  height: calc(5 * var(--wmt-u));
+  background: #fffdf8;
+}
+
+#home .hub-stage-total {
+  margin-inline-start: auto;
+  color: #241d15;
+  font-family: var(--wu-type);
+  font-size: calc(11.4 * var(--wmt-u));
+  font-weight: 760;
+}
+
+#home .hub-stage-total b {
+  color: var(--wmt-ink-deep);
+  font-weight: 840;
+  font-variant-numeric: tabular-nums;
+}
+
+#home .hub-stage-total svg {
+  width: calc(11 * var(--wmt-u));
+  height: calc(11 * var(--wmt-u));
+  color: var(--wmt-ink-deep);
+}
+
+/* Hero Metric + Bronze Shen Wansan Treasure Basin + Notched Scholar Plaque */
+#home .hub-cp-hero {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr) max-content;
+  align-items: center;
+  gap: calc(2 * var(--wmt-u));
+  margin: calc(1 * var(--wmt-u)) 0 calc(2 * var(--wmt-u));
+}
+
+#home .hub-hero-main {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+
+#home .hub-safe-cluster {
+  display: contents;
+}
+
+#home .hub-hero-caption {
+  margin-bottom: calc(2 * var(--wmt-u));
+  color: #2c241a;
+  font-family: var(--wu-type);
+  font-size: calc(10.8 * var(--wmt-u));
+  font-weight: 780;
+}
+
+#home .hub-hero-figure {
+  color: var(--wmt-ink-deep);
+  font-family: var(--wu-type);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+#home .hub-hero-figure .hub-fig-sym {
+  margin-right: calc(1 * var(--wmt-u));
+  color: var(--wmt-ink-deep);
+  font-size: calc(18.5 * var(--wmt-u));
+  font-weight: 840;
+}
+
+#home .hub-hero-figure .hub-fig-int {
+  color: var(--wmt-ink-deep);
+  font-size: calc(23.5 * var(--wmt-u));
+  font-weight: 880;
+  letter-spacing: -.02em;
+}
+
+#home .hub-hero-figure .hub-fig-dec {
+  margin-left: 0;
+  color: var(--wmt-ink-deep);
+  font-size: calc(20.5 * var(--wmt-u));
+  font-weight: 840;
+}
+
+#home .hub-hero-figure.is-danger :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  color: #aa3320;
+}
+
+#home.service-home .hub-clay-art {
+  display: block;
+  position: static;
+  grid-area: 1 / 2;
+  justify-self: center;
+  content: url("assets/home-hd/cockpit-hero.webp");
+  width: calc(122 * var(--wmt-u));
+  max-width: 100%;
+  height: calc(61 * var(--wmt-u));
+  margin: calc(-5 * var(--wmt-u)) 0 calc(-5 * var(--wmt-u));
+  object-fit: contain;
+  filter: none;
+}
+
+#home .hub-safe-plinth {
+  grid-area: 1 / 3;
+  align-items: center;
+  justify-content: center;
+  min-width: calc(99 * var(--wmt-u));
+  min-height: calc(44 * var(--wmt-u));
+  padding: calc(5 * var(--wmt-u)) calc(8 * var(--wmt-u));
+  border: 1px solid #968162;
+  border-radius: calc(4 * var(--wmt-u));
+  background: linear-gradient(180deg, rgba(251, 246, 234, .88) 0%, rgba(238, 228, 206, .88) 100%);
+  box-shadow: inset 0 0 0 2px #f8f2e4, inset 0 0 0 2.8px rgba(150, 129, 98, .58);
+}
+
+#home .hub-safe-top {
+  justify-content: center;
+  gap: .12em;
+  margin-bottom: calc(1.5 * var(--wmt-u));
+  color: #292117;
+  font-family: var(--wu-type);
+  font-size: calc(9.6 * var(--wmt-u));
+  font-weight: 780;
+}
+
+#home .hub-safe-top em {
+  color: #292117;
+  font-size: inherit;
+  font-weight: 780;
+}
+
+#home .hub-safe-top em::before {
+  content: "·";
+  margin-right: .1em;
+}
+
+#home .hub-safe-val,
+#home .hub-safe-val :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  color: var(--wmt-ink-deep);
+  font-family: var(--wu-type);
+  font-size: calc(14.2 * var(--wmt-u));
+  font-weight: 860;
+  font-variant-numeric: tabular-nums;
+  margin: 0;
+  white-space: nowrap;
+}
+
+/* Wu School Celadon Canal Progress Strip + Stone Lanterns & Sculling Boat */
+#home .hub-ruler-block {
+  padding-top: calc(1 * var(--wmt-u));
+}
+
+#home .hub-ruler-wrap {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  height: calc(31 * var(--wmt-u));
+  padding: 0 5.8% calc(3 * var(--wmt-u));
+  margin-bottom: calc(2 * var(--wmt-u));
+  background: transparent url("assets/home-hd/canal-progress-bar.webp") center bottom / 100% auto no-repeat;
+}
+
+#home .hub-ruler-track {
+  position: relative;
+  flex: 1 1 0;
+  height: calc(12 * var(--wmt-u));
+  min-height: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  box-shadow: none;
+}
+
+#home .hub-ruler-ticks,
+#home .hub-ruler-track .toy25-calendar-fill {
+  display: none;
+}
+
+#home .hub-ruler-burn {
+  position: relative;
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(68, 114, 95, .2) 0%, rgba(68, 114, 95, .08) 100%);
+}
+
+#home .hub-ruler-reserved {
+  border-radius: 0 999px 999px 0;
+  background: rgba(226, 238, 232, .42);
+}
+
+#home .hub-ruler-pin {
+  top: calc(-5 * var(--wmt-u));
+  right: 9.8%;
+  left: auto !important;
+  transform: none;
+  z-index: 3;
+}
+
+#home .hub-pin-dot {
+  display: none;
+}
+
+#home .hub-pin-tag {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--wmt-ink-deep);
+  font-family: var(--wu-type);
+  font-size: calc(10.5 * var(--wmt-u));
+  font-weight: 820;
+  line-height: 1.1;
+  text-shadow: 0 0 4px rgba(245, 239, 226, .95);
+}
+
+#home .hub-story-row {
+  justify-content: center;
+  gap: calc(2 * var(--wmt-u)) calc(4 * var(--wmt-u));
+  color: #201a12;
+  font-family: var(--wu-type);
+  font-size: calc(10.6 * var(--wmt-u));
+  font-weight: 780;
+  line-height: 1.25;
+}
+
+#home .hub-story-row b,
+#home .hub-story-row small {
+  color: var(--wmt-ink-deep);
+  font-size: inherit;
+  font-weight: 820;
+}
+
+/* Unconfigured & Dock States */
+#home .hub-stage-btn.is-unconfigured {
+  display: flex;
+  align-items: center;
+  gap: calc(10 * var(--wmt-u));
+  padding: calc(26 * var(--wmt-u)) calc(24 * var(--wmt-u)) calc(18 * var(--wmt-u));
+}
+
+#home .hub-unconf-art {
+  content: url("assets/home-hd/cockpit-hero.webp");
+  width: calc(74 * var(--wmt-u));
+  height: calc(46 * var(--wmt-u));
+  object-fit: contain;
+  filter: none;
+}
+
+#home .hub-unconf-title {
+  color: var(--wmt-ink-deep);
+  font-family: var(--wu-type);
+}
+
+#home .hub-cockpit-seam {
+  display: none;
+}
+
+#home .hub-cockpit-dock {
+  margin: calc(4 * var(--wmt-u)) calc(6 * var(--wmt-u)) 0;
+  border: 1.5px solid #bfa988;
+  border-radius: calc(8 * var(--wmt-u));
+  background: linear-gradient(180deg, #faf4e7 0%, #efe4cd 100%);
+  color: var(--wmt-ink-deep);
+}
+
+/* ---------- 6. Double-Row Black-Ink Xuan Plaque Active Hub (#hub-channel) ---------- */
+#home.service-home .hub-channel {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/ink-channel-plaque.webp") center top / 100% calc(64 * var(--wmt-u)) no-repeat;
+  box-shadow: none;
+}
+
+#home.service-home .hub-channel[data-hub-objects] {
+  min-height: 0;
+}
+
+/* Hide extra badges/buttons to preserve clean single-row classical plaque header */
+#home.service-home .hub-live-pill,
+#home.service-home .hub-crown-actions,
+#home.service-home .hub-seg-btn i {
+  display: none !important;
+}
+
+/* Row 1 of ink-channel-plaque.webp: 进行中账务 | 全部 | 心愿 | 缴费 | 往来 | 冷静·装备 */
+#home.service-home .hub-sticky-head {
+  position: static;
+  display: flex;
+  align-items: center;
+  height: calc(32 * var(--wmt-u));
+  margin: 0;
+  padding: calc(3 * var(--wmt-u)) calc(10 * var(--wmt-u)) 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+#home.service-home .hub-crown {
+  flex: none;
+  margin: 0;
+  padding: 0 calc(8 * var(--wmt-u)) 0 calc(2 * var(--wmt-u));
+  border-right: 1px solid #8a7a63;
+}
+
+#home.service-home .hub-crown-title {
+  color: var(--wmt-ink-deep);
+  font-family: var(--wu-type);
+  font-size: calc(13.2 * var(--wmt-u));
+  font-weight: 860;
+  line-height: 1.1;
+}
+
+#home.service-home .hub-seg-bar {
+  flex: 1 1 0;
+  display: flex;
+  align-items: center;
+  gap: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+#home.service-home .hub-seg-btn {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: calc(18 * var(--wmt-u));
+  min-height: 0;
+  padding: 0 calc(3 * var(--wmt-u));
+  border-left: 1px solid #9f8f76;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #241e16;
+  font-family: var(--wu-type);
+  font-size: calc(11.4 * var(--wmt-u));
+  font-weight: 780;
+}
+
+#home.service-home .hub-seg-btn:first-child {
+  border-left: 0;
+}
+
+#home.service-home .hub-seg-btn[aria-pressed="true"] {
+  background: transparent;
+  box-shadow: none;
+  color: var(--wmt-ink-deep);
+  font-weight: 900;
+}
+
+/* Row 2 of ink-channel-plaque.webp: Classical Songti motto right above the clay-tile roof dock, pushing .hub-spotlight below 852px fold */
+#home.service-home #hub-feed {
+  gap: calc(10 * var(--wmt-u));
+}
+
+#home.service-home #hub-feed::before {
+  content: "苏州园林修缮与春茶采买心愿 · 细水长流聚沙成塔";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(32 * var(--wmt-u));
+  padding: 0 calc(10 * var(--wmt-u)) calc(3 * var(--wmt-u));
+  margin-bottom: calc(80 * var(--wmt-u));
+  color: var(--wmt-ink-deep);
+  font-family: var(--wu-type);
+  font-size: calc(11.8 * var(--wmt-u));
+  font-weight: 800;
+  letter-spacing: -.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#home .hub-feed :is(.hub-spotlight, .hub-ed-sheet, .hub-gauge-card, .hub-empty-stage) {
+  border: 1px solid #cbb99b;
+  border-radius: calc(10 * var(--wmt-u));
+  background: linear-gradient(180deg, #fcf8ee 0%, #f3ead6 100%);
+  box-shadow: inset 0 1px 0 #ffffff;
+  color: var(--wmt-ink-deep);
+}
+
+#home :is(.hub-spot-name, .hub-ed-title, .hub-empty-title, .hub-task-title, .hub-dock-head) {
+  font-family: var(--wu-type);
+  color: var(--wmt-ink-deep);
+}
+
+#home .hub-spot-clay[src$="/wish-jar-clay.webp"] {
+  content: url("assets/home-hd/sec-wishes.webp");
+}
+
+/* ---------- 7. Dark Grey Jiangnan Clay-Tile Roof Bottom Navigation (#primary-navigation) ---------- */
+.native-app #primary-navigation.budget-nav:not([hidden]),
+#primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: stretch;
+  inset-inline: 0;
+  bottom: 0;
+  margin-inline: auto;
+  transform: none;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--budget-nav-height);
+  padding: 0 calc(4 * var(--wmt-u));
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  background:
+    url("assets/home-hd/tiled-eaves-dock.webp") center top / 100% calc(47 * var(--wmt-u)) no-repeat,
+    linear-gradient(180deg, transparent 0 calc(21 * var(--wmt-u)), #f1e9d7 calc(21 * var(--wmt-u)) 100%);
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+#primary-navigation .nav-item {
+  position: relative;
+  min-width: 0;
+  min-height: calc(44 * var(--wmt-u));
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--wmt-ink-deep);
+}
+
+#primary-navigation .nav-item[aria-current]::before,
+#primary-navigation [data-tab="settings"] .nav-face::before,
+#primary-navigation [data-tab="settings"][aria-current="page"] .nav-face::before {
+  content: none;
+  display: none;
+}
+
+#primary-navigation .nav-item .nav-face,
+#primary-navigation #manual-add .nav-face {
+  position: absolute;
+  inset: auto 0 calc(4 * var(--wmt-u)) 0;
+  left: 0;
+  top: auto;
+  transform: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(1.5 * var(--wmt-u));
+  width: 100%;
+  height: auto;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#primary-navigation .nav-face > span {
+  display: block;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: var(--wmt-ink-deep);
+  font-family: var(--wu-type);
+  font-size: calc(10.8 * var(--wmt-u));
+  font-weight: 840;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+#primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+  color: #1b1610;
+}
+
+#primary-navigation .nav-item .nav-face > svg.budget-icon {
+  display: block;
+  width: auto;
+  height: calc(26 * var(--wmt-u));
+  min-height: 0;
+  max-width: 84%;
+  stroke: none;
+  overflow: visible;
+  transform: none;
+  filter: drop-shadow(0 1px calc(2 * var(--wmt-u)) rgba(40, 28, 16, .16));
+}
+
+#primary-navigation #manual-add .nav-face > svg.budget-icon {
+  width: auto;
+  height: calc(52 * var(--wmt-u));
+  min-height: 0;
+  max-width: 96%;
+  transform: none;
+  filter: drop-shadow(0 calc(2 * var(--wmt-u)) calc(4 * var(--wmt-u)) rgba(44, 24, 14, .26));
+}

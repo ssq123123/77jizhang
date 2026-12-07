@@ -1,0 +1,16 @@
+<resources>
+    <style name="GrizzcoGoldenEggTheme" parent="@style/ThemeTwoAppTheme">
+        <item name="android:colorAccent">#075B64</item>
+        <item name="android:windowBackground">#FBF8F2</item>
+        <item name="android:statusBarColor">#FBF8F2</item>
+        <item name="android:navigationBarColor">#FBF8F2</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="GrizzcoGoldenEggAlert" parent="@style/ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#075B64</item>
+        <item name="android:colorBackground">#FFFDF7</item>
+        <item name="android:textColorPrimary">#181A22</item>
+        <item name="android:textColorSecondary">#50515A</item>
+    </style>
+</resources>

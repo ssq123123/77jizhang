@@ -1,0 +1,34 @@
+/* The inherited CSS supplies the actual page geometry. These are shared material/ink tokens, not page state. */
+html[data-ledger-theme="theme-alchemy-watch"],html[data-ledger-theme="theme-alchemy-watch"] #first-use {
+ color-scheme:light;accent-color:#a73526;
+ --budget-nav-height:clamp(3.55rem,16.6vw,4.8rem);--budget-nav-lift:.24rem;
+ --budget-nav-clearance:calc(var(--budget-nav-height) + var(--budget-nav-lift) + 1rem);
+ --aw-ink:#282725;--aw-muted:#615c55;--aw-blue:#295e78;--aw-red:#a83624;--aw-brass:#ae8f59;--aw-edge:#b9b3a9;
+ --aw-paper:#faf6ee;--aw-sheet:#fffcf5;--aw-silver:linear-gradient(140deg,#fffefa,#e1e2dd 39%,#f8f6ee 68%,#c6c8c5);
+ --aw-stock:#fbf7ed url("/web/themes/theme-alchemy-watch/assets/budget-paper.webp") repeat;--aw-rim:inset 0 0 0 1px #fffdf5,0 1px 2px #43413a36;
+ --aw-ticket:repeating-linear-gradient(90deg,#aba18d 0 3px,transparent 3px 7px);
+ --t2-canvas-base:#f7f3eb;--t2-canvas-flat:var(--aw-paper);--t2-home-canvas:var(--aw-paper);
+ --t2-canvas:var(--aw-stock);--t2-canvas-wash:linear-gradient(137deg,#fbf9f1,#f5f0e7 65%,#e4ebec);
+ --t2-canvas-glow-cream:#fcf5e5;--t2-canvas-glow-peach:#e1edf1;
+ --t2-surface:var(--aw-sheet);--t2-surface-soft:#f7f3ea;--t2-surface-peach:linear-gradient(112deg,#fffdf6,#f2ecdf);
+ --t2-well:#efede5;--t2-well-active:#dce8ea;--t2-well-hover:#e7e9e4;--t2-track:#dadbd6;
+ --t2-glass:#fffdf7f5;--t2-glass-border:#b6b6b0;
+ --t2-ink:var(--aw-ink);--t2-ink-2:#494741;--t2-muted:var(--aw-muted);--t2-faint:#746b5d;--t2-line:#dfd8cd;--t2-line-strong:#bbb4a7;
+ --t2-accent:var(--aw-red);--t2-accent-strong:#9a2c20;--t2-accent-deep:#80251c;
+ --t2-accent-soft:#fae8df;--t2-accent-soft-2:#f5d5c6;--t2-accent-border:#c58f78;
+ --t2-cta:linear-gradient(125deg,#e87337,#cc4930 65%,#b43424);--t2-cta-press:linear-gradient(135deg,#b35026,#9b3023);
+ --t2-cta-shadow:inset 0 1px #ffe2bc,0 2px 4px #8d442b32;--t2-cta-shadow-sm:inset 0 1px #ffe7c8,0 1px 2px #85452a2b;
+ --t2-focus-ring:0 0 0 3px #4599bc50;
+ --t2-peach-bg:#f8e1d5;--t2-peach-ink:#993924;--t2-peach-edge:#d49f87;
+ --t2-sky-bg:#e2eef2;--t2-sky-ink:#285a73;--t2-sky-edge:#99b8c5;
+ --t2-mint-bg:#dfefe2;--t2-mint-ink:#266347;--t2-mint-edge:#a2bda8;--t2-mint-cta:linear-gradient(125deg,#428366,#2d644c);
+ --t2-butter-bg:#f7ebcf;--t2-butter-ink:#76531e;--t2-butter-edge:#c9b27f;--t2-lavender-bg:#e9e5ed;--t2-lavender-ink:#674b6b;
+ --t2-danger:#b33726;--t2-danger-ink:#942e22;--t2-danger-soft:#fce4da;
+ --t2-shadow-card:0 2px 5px #4b473820;--t2-shadow-soft:0 2px 4px #544c4020;--t2-shadow-pill:var(--aw-rim);
+ --t2-coastal-canvas:#edece5;--t2-coastal-card:linear-gradient(135deg,#f9f6ec,#e7edf0);--t2-coastal-stage:linear-gradient(135deg,#e1ecee,#faf6e8);
+ --t2-coastal-pill-bg:#e1eee4;--t2-coastal-pill-ink:#34664e;--t2-scrim:rgb(26 34 40 / .38);--t2-scrim-strong:rgb(26 34 40 / .54);
+}
+html[data-ledger-theme="theme-alchemy-watch"] ::selection {color:#172c3a;background:#c5e3ef}
+.aw-posted {width:1.65em;height:1.65em;object-fit:contain;vertical-align:middle;margin-inline-end:.35em}
+#settings .aw-part {background:none;box-shadow:none;border:0}
+#settings .aw-part img {display:block;width:100%;height:100%;object-fit:contain}

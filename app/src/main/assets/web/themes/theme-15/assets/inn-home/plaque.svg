@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="68" height="88" viewBox="0 0 68 88" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="board" x2="1" y2=".24" gradientUnits="objectBoundingBox">
+      <stop stop-color="#bd8f61"/><stop offset=".07" stop-color="#dab185"/><stop offset=".28" stop-color="#e6be8c"/><stop offset=".54" stop-color="#e1b785"/><stop offset=".83" stop-color="#e6bb89"/><stop offset="1" stop-color="#c79a6a"/>
+    </linearGradient>
+    <path id="edge" d="M2 13Q2 9.2 6.5 8.2Q13 7 18 4.8Q24 1.5 34 1.3Q44 1.4 50.4 5Q55 7.1 61.7 8.4Q66 9 66 13.5V81.7Q65.9 85.6 62.1 85.7H6.3Q2 85.6 2 81.4Z"/>
+    <clipPath id="cut"><use href="#edge"/></clipPath>
+  </defs>
+  <use href="#edge" transform="translate(0 1)" fill="#79542e" stroke="#a38156" stroke-opacity=".65" stroke-width="1.8"/>
+  <use href="#edge" fill="url(#board)" stroke="#3c291b" stroke-width="1.6"/>
+  <g clip-path="url(#cut)" fill="none">
+    <path stroke="#f8d8a3" stroke-width="1.1" d="M4 82V13Q4 10 8 10Q17 8 21 5.9Q34 -.5 48 6Q55 9.4 61 10Q64 10 64 14"/>
+    <path stroke="#ac784b" opacity=".32" stroke-width=".7" d="M9 8q-1 23 0 37t-.4 39m5-81q1 18-.1 35t.5 42m9-82q-1 32 0 43t-.3 47m18-89q1.5 22 0 55t0 29m16-74q.8 14-.5 40t1 37m4-73q1 23 0 46t1 24"/>
+    <path stroke="#f8d8a3" opacity=".45" stroke-width=".7" d="M7 10v73m10-80q.5 24 0 38t0 44m21-85q-1 16 0 46v41m21-78v73"/>
+  </g>
+  <ellipse cx="34" cy="7.8" rx="3.2" ry="3.5" fill="#825d3d" stroke="#34231b" stroke-width=".9"/>
+  <path d="M31.5 8.8q2 3.4 5 .1" fill="none" stroke="#ecd0a2" stroke-width=".9"/>
+</svg>

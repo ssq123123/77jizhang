@@ -1,0 +1,13 @@
+.pab-catalog.theme-card {
+  position: relative; isolation: isolate; display: flex; align-items: center; justify-content: space-between;
+  min-height: 6.65rem; padding: .75rem .9rem; overflow: hidden; text-align: start;
+  color: #39223e; border: 1px solid #cc9652; border-radius: 1.05rem;
+  background: linear-gradient(80deg,#fff6e5 3%,#fff6e5f2 36%,#fff6e5a0 54%,#fff2 83%),
+    url('assets/scenes/avenue.webp') center / cover no-repeat, #e3efd9;
+  box-shadow: inset 0 0 0 2px #fff7e2, inset 0 0 0 3px #ecc995;
+}
+.pab-catalog-copy { position: relative; z-index: 1; display: grid; gap: .44rem; }
+.pab-catalog-copy strong { font-size: 1.04rem; color: #412638; }
+.pab-catalog-copy b { display:inline-block; margin-inline-end:.3em; padding:.14em .5em; border-radius:.5em; font-size:.66rem; color:#65355c; background:#fae5ee; }
+.pab-catalog-copy b[hidden] { display:none; }
+.pab-catalog > img { align-self:end; width:33%; max-height:6rem; object-fit:contain; object-position:right bottom; pointer-events:none; filter:drop-shadow(0 2px 1px #62442335); }

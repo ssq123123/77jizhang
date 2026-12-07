@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 336" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="caGlassBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dde3fb"/>
+      <stop offset="18%" stop-color="#ece8fb"/>
+      <stop offset="52%" stop-color="#f3f0fd"/>
+      <stop offset="85%" stop-color="#eae5fa"/>
+      <stop offset="100%" stop-color="#e2dcf7"/>
+    </linearGradient>
+    <linearGradient id="caArchCrown" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c6d8ff" stop-opacity="0.85"/>
+      <stop offset="48%" stop-color="#e5dcff" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#fbdcf0" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="caOuterRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d2cdfb"/>
+      <stop offset="50%" stop-color="#a59be8"/>
+      <stop offset="100%" stop-color="#8b7fd6"/>
+    </linearGradient>
+    <linearGradient id="caPillar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c70c4"/>
+      <stop offset="50%" stop-color="#9e93de"/>
+      <stop offset="100%" stop-color="#7c70c4"/>
+    </linearGradient>
+    <radialGradient id="caPrismAura" cx="50%" cy="72%" r="45%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.65"/>
+      <stop offset="60%" stop-color="#fce2f3" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#e8e2fa" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="caFiveArchesClip">
+      <path d="M 3,74
+               A 70.5,70 0 0,1 144,74
+               A 72,70 0 0,1 288,74
+               A 72,70 0 0,1 432,74
+               A 72,70 0 0,1 576,74
+               A 70.5,70 0 0,1 717,74
+               L 717,312 Q 717,333 696,333
+               L 24,333 Q 3,333 3,312 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Unified 5-Arch Colonnade Body -->
+  <g clip-path="url(#caFiveArchesClip)">
+    <rect x="0" y="0" width="720" height="336" fill="url(#caGlassBody)"/>
+
+    <!-- Pastel Stained-Glass Arch Tympanums -->
+    <path d="M3,86 A70.5,72 0 0,1 144,86 L144,0 L3,0 Z" fill="url(#caArchCrown)"/>
+    <path d="M144,86 A72,72 0 0,1 288,86 L288,0 L144,0 Z" fill="url(#caArchCrown)"/>
+    <path d="M288,86 A72,72 0 0,1 432,86 L432,0 L288,0 Z" fill="url(#caArchCrown)"/>
+    <path d="M432,86 A72,72 0 0,1 576,86 L576,0 L432,0 Z" fill="url(#caArchCrown)"/>
+    <path d="M576,86 A70.5,72 0 0,1 717,86 L717,0 L576,0 Z" fill="url(#caArchCrown)"/>
+
+    <!-- Soft Iridescent Prism Glows inside Bays -->
+    <ellipse cx="360" cy="246" rx="220" ry="88" fill="url(#caPrismAura)"/>
+    <ellipse cx="100" cy="235" rx="90" ry="70" fill="url(#caPrismAura)"/>
+    <ellipse cx="620" cy="235" rx="90" ry="70" fill="url(#caPrismAura)"/>
+
+    <!-- Delicate Stained-Glass Inner Arch Ribs -->
+    <g fill="none" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.5">
+      <path d="M11,76 A62.5,62 0 0,1 136,76 L136,325 L11,325 Z"/>
+      <path d="M152,76 A64,62 0 0,1 280,76 L280,325 L152,325 Z"/>
+      <path d="M296,76 A64,62 0 0,1 424,76 L424,325 L296,325 Z"/>
+      <path d="M440,76 A64,62 0 0,1 568,76 L568,325 L440,325 Z"/>
+      <path d="M584,76 A62.5,62 0 0,1 709,76 L709,325 L584,325 Z"/>
+    </g>
+
+    <!-- Subtle Row Divider Sheen -->
+    <line x1="8" y1="172" x2="712" y2="172" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1.4"/>
+    <line x1="8" y1="173.8" x2="712" y2="173.8" stroke="#c8c0ee" stroke-opacity="0.4" stroke-width="1"/>
+
+    <!-- 4 Vertical Colonnade Pilaster Dividers (exact 20% = 144px intervals) -->
+    <g stroke="url(#caPillar)" stroke-width="2.2">
+      <line x1="144" y1="72" x2="144" y2="333"/>
+      <line x1="288" y1="72" x2="288" y2="333"/>
+      <line x1="432" y1="72" x2="432" y2="333"/>
+      <line x1="576" y1="72" x2="576" y2="333"/>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Scalloped 5-Arch Crystal Frame -->
+  <path d="M 3,74
+           A 70.5,70 0 0,1 144,74
+           A 72,70 0 0,1 288,74
+           A 72,70 0 0,1 432,74
+           A 72,70 0 0,1 576,74
+           A 70.5,70 0 0,1 717,74
+           L 717,312 Q 717,333 696,333
+           L 24,333 Q 3,333 3,312 Z"
+        fill="none" stroke="url(#caOuterRim)" stroke-width="3.2" stroke-linejoin="round"/>
+
+  <!-- Small Diamond Capital Jewels at the 4 Arch Valleys -->
+  <g fill="#f7f4ff" stroke="#8578d1" stroke-width="1.2">
+    <polygon points="144,67 148.5,74 144,81 139.5,74"/>
+    <polygon points="288,67 292.5,74 288,81 283.5,74"/>
+    <polygon points="432,67 436.5,74 432,81 427.5,74"/>
+    <polygon points="576,67 580.5,74 576,81 571.5,74"/>
+  </g>
+</svg>

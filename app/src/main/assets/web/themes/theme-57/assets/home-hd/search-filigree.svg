@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 88" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="goldRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbf0be"/>
+      <stop offset="28%" stop-color="#dfba68"/>
+      <stop offset="62%" stop-color="#b68632"/>
+      <stop offset="88%" stop-color="#e5c273"/>
+      <stop offset="100%" stop-color="#7c5617"/>
+    </linearGradient>
+    <linearGradient id="goldLeaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff4c4"/>
+      <stop offset="45%" stop-color="#d8af57"/>
+      <stop offset="100%" stop-color="#8b611b"/>
+    </linearGradient>
+    <linearGradient id="burgundyLeather" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e1c27"/>
+      <stop offset="18%" stop-color="#5a141e"/>
+      <stop offset="78%" stop-color="#430c14"/>
+      <stop offset="100%" stop-color="#31070d"/>
+    </linearGradient>
+    <radialGradient id="leatherSheen" cx="0.38" cy="0.18" r="0.65">
+      <stop offset="0%" stop-color="#8c2836" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#430c14" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Left Ornate French Baroque Gold Scrollwork Ear -->
+  <g fill="url(#goldLeaf)" stroke="#5c3d0e" stroke-width="1.1" stroke-linejoin="round">
+    <path d="M44,18 C30,14 19,21 17,32 C15,40 22,45 28,43 C32,41 32,35 27,34 C24,33 23,37 25,39 C19,39 19,28 28,25 C35,23 41,28 43,35 Z"/>
+    <path d="M44,70 C30,74 19,67 17,56 C15,48 22,43 28,45 C32,47 32,53 27,54 C24,55 23,51 25,49 C19,49 19,60 28,63 C35,65 41,60 43,53 Z"/>
+    <path d="M22,44 L4,44 C9,38 14,37 19,40 C14,44 14,44 19,48 C14,51 9,50 4,44 Z"/>
+    <path d="M36,14 C28,8 16,12 13,22 C19,17 26,17 33,22 Z"/>
+    <path d="M36,74 C28,80 16,76 13,66 C19,71 26,71 33,66 Z"/>
+    <circle cx="9" cy="31" r="2.3"/>
+    <circle cx="9" cy="57" r="2.3"/>
+    <circle cx="4" cy="44" r="2.6"/>
+  </g>
+
+  <!-- Right Ornate French Baroque Gold Scrollwork Ear -->
+  <g transform="translate(680,0) scale(-1,1)" fill="url(#goldLeaf)" stroke="#5c3d0e" stroke-width="1.1" stroke-linejoin="round">
+    <path d="M44,18 C30,14 19,21 17,32 C15,40 22,45 28,43 C32,41 32,35 27,34 C24,33 23,37 25,39 C19,39 19,28 28,25 C35,23 41,28 43,35 Z"/>
+    <path d="M44,70 C30,74 19,67 17,56 C15,48 22,43 28,45 C32,47 32,53 27,54 C24,55 23,51 25,49 C19,49 19,60 28,63 C35,65 41,60 43,53 Z"/>
+    <path d="M22,44 L4,44 C9,38 14,37 19,40 C14,44 14,44 19,48 C14,51 9,50 4,44 Z"/>
+    <path d="M36,14 C28,8 16,12 13,22 C19,17 26,17 33,22 Z"/>
+    <path d="M36,74 C28,80 16,76 13,66 C19,71 26,71 33,66 Z"/>
+    <circle cx="9" cy="31" r="2.3"/>
+    <circle cx="9" cy="57" r="2.3"/>
+    <circle cx="4" cy="44" r="2.6"/>
+  </g>
+
+  <!-- Main Beveled Gold Plaque Frame -->
+  <rect x="30" y="7" width="620" height="74" rx="37" fill="url(#goldRim)" stroke="#5a3b0c" stroke-width="1.5"/>
+  <rect x="34.5" y="11.5" width="611" height="65" rx="32.5" fill="#2b060b" stroke="#fff3c4" stroke-width="0.9" stroke-opacity="0.65"/>
+
+  <!-- Rich Burgundy Leather Recessed Interior -->
+  <rect x="37" y="14" width="606" height="60" rx="30" fill="url(#burgundyLeather)"/>
+  <rect x="37" y="14" width="606" height="60" rx="30" fill="url(#leatherSheen)"/>
+
+  <!-- Fine Gold Saddle-Stitch Inner Hairline -->
+  <rect x="42" y="18.5" width="596" height="51" rx="25.5" fill="none" stroke="#deb96c" stroke-width="1" stroke-dasharray="2.6 2.8" opacity="0.82"/>
+
+  <!-- Subtle Left & Right Interior Filigree Rosettes -->
+  <g fill="none" stroke="#e4c278" stroke-width="1.15" opacity="0.72">
+    <path d="M52,32 C46,37 46,51 52,56 M56,36 C52,40 52,48 56,52"/>
+    <path d="M628,32 C634,37 634,51 628,56 M624,36 C628,40 628,48 624,52"/>
+  </g>
+</svg>

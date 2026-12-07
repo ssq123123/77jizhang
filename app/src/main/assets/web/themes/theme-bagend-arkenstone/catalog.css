@@ -1,0 +1,19 @@
+#theme-list .be-catalog {
+  position:relative;isolation:isolate;display:flex;align-items:center;justify-content:space-between;
+  gap:.5rem;padding:.68rem 1rem;overflow:hidden;text-align:start;color:#392a20;cursor:pointer;
+  border:1px solid #936732;border-radius:.78rem;background:#f6e8c9 url("assets/parchment.webp") repeat;
+  box-shadow:inset 0 0 0 2px #ffedc5,0 .12rem .3rem #472a202a;
+}
+#theme-list .be-catalog::before {content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,#faecd2 30%,#faecd2ea 49%,#faecd200 89%),url("assets/shire.webp") right 66%/cover}
+#theme-list .be-catalog::after {content:"";position:absolute;inset:0;pointer-events:none;border:1rem solid transparent;border-image:url("assets/gilding.svg") 34 fill/1rem stretch}
+#theme-list .be-card-copy {min-width:0;max-width:76%;display:grid;gap:.28rem}
+#theme-list .be-card-copy strong {font-size:1rem;line-height:1.35;color:#42291d}
+#theme-list .be-card-copy b {display:inline-block;border:1px solid #b48b58;border-radius:1em;padding:.1em .65em;background:#fff5de;color:#703727;font-size:.71rem}
+#theme-list .be-card-copy b[data-theme-current] {background:#e3edd9;color:#315335;border-color:#81926e}
+#theme-list .be-card-copy b[hidden] {display:none}
+#theme-list .be-catalog>img {width:clamp(3.6rem,21%,5.6rem);height:3.8rem;object-fit:contain}
+#theme-list .be-catalog:focus-visible {outline:2px solid #315938;outline-offset:2px}
+#theme-preview[data-preview-theme="theme-bagend-arkenstone"] {background:#f9edda url("assets/parchment.webp") repeat}
+#theme-preview[data-preview-theme="theme-bagend-arkenstone"] #theme-preview-title {color:#523322}
+#t2-widget-wallpaper[data-preview-skin="bagend_arkenstone"] [data-pin-widget] {border-color:#b18c54;box-shadow:inset 0 0 0 1px #ffe6ab,0 2px 4px #52382426}
+

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 132" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="nc-fill" x1="384" y1="6" x2="384" y2="132" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fffcfe"/>
+      <stop offset=".42" stop-color="#fff4f9"/>
+      <stop offset=".82" stop-color="#ffe6f1"/>
+      <stop offset="1" stop-color="#ffd9ea"/>
+    </linearGradient>
+    <linearGradient id="nc-rim" x1="0" y1="16" x2="768" y2="16" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f2c4dc"/>
+      <stop offset=".25" stop-color="#e8bedf"/>
+      <stop offset=".5" stop-color="#f3b8d6"/>
+      <stop offset=".75" stop-color="#e8bedf"/>
+      <stop offset="1" stop-color="#f2c4dc"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 42 C18 24 48 16 78 16 C108 16 134 25 153 40 C174 22 202 14 231 14 C260 14 286 23 307 40 C330 16 356 6 384 6 C412 6 438 16 461 40 C482 23 508 14 537 14 C566 14 594 22 615 40 C634 25 660 16 690 16 C720 16 750 24 768 42 L768 132 L0 132 Z" fill="url(#nc-fill)"/>
+  <path d="M0 42 C18 24 48 16 78 16 C108 16 134 25 153 40 C174 22 202 14 231 14 C260 14 286 23 307 40 C330 16 356 6 384 6 C412 6 438 16 461 40 C482 23 508 14 537 14 C566 14 594 22 615 40 C634 25 660 16 690 16 C720 16 750 24 768 42" stroke="url(#nc-rim)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M4 45 C22 28 50 20 78 20 C106 20 132 28 153 43 C174 26 202 18 231 18 C260 18 286 26 307 43 C330 20 356 10 384 10 C412 10 438 20 461 43 C482 26 508 18 537 18 C566 18 594 26 615 43 C636 28 662 20 690 20 C718 20 746 28 764 45" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+</svg>

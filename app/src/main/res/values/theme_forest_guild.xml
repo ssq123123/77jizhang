@@ -1,0 +1,13 @@
+<resources>
+    <style name="ForestGuildAppTheme" parent="@style/ThemeTwoAppTheme">
+        <item name="android:colorAccent">#365F47</item>
+        <item name="android:statusBarColor">#D9EDEE</item>
+        <item name="android:navigationBarColor">#F7F8ED</item>
+        <item name="android:windowBackground">#F7F8ED</item>
+    </style>
+    <style name="ForestGuildAlert" parent="@style/ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#365F47</item>
+        <item name="android:colorBackground">#FCFAEF</item>
+        <item name="android:textColorPrimary">#302E26</item>
+    </style>
+</resources>

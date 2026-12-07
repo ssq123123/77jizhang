@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 296" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="pcCosmicBg" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#1c184c"/>
+      <stop offset="48%" stop-color="#272063"/>
+      <stop offset="100%" stop-color="#191544"/>
+    </linearGradient>
+    <radialGradient id="pcNebula" cx="53%" cy="50%" r="46%">
+      <stop offset="0%" stop-color="#5a3da8" stop-opacity="0.48"/>
+      <stop offset="55%" stop-color="#352878" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1d184d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pcGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff4c2"/>
+      <stop offset="36%" stop-color="#f2c45d"/>
+      <stop offset="72%" stop-color="#c98e2b"/>
+      <stop offset="100%" stop-color="#8b5b15"/>
+    </linearGradient>
+    <linearGradient id="pcGoldSoft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffeaa0"/>
+      <stop offset="50%" stop-color="#CFA042"/>
+      <stop offset="100%" stop-color="#ffe494"/>
+    </linearGradient>
+    <radialGradient id="pcPrismStar" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="52%" stop-color="#f2d6ff"/>
+      <stop offset="100%" stop-color="#9dbdff"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Main Deep Starry Midnight-Indigo Panel -->
+  <rect x="10" y="6" width="700" height="284" rx="24" fill="url(#pcCosmicBg)" stroke="url(#pcGold)" stroke-width="3.6"/>
+  <rect x="10" y="6" width="700" height="284" rx="24" fill="url(#pcNebula)"/>
+
+  <!-- Inner Delicate Gold Filigree Frame -->
+  <rect x="18" y="14" width="684" height="268" rx="18" fill="none" stroke="url(#pcGoldSoft)" stroke-opacity="0.62" stroke-width="1.3"/>
+
+  <!-- Scattered Twinkling Stardust -->
+  <g fill="#ffffff">
+    <circle cx="64" cy="48" r="1.3" fill-opacity="0.55"/>
+    <circle cx="198" cy="84" r="1.5" fill-opacity="0.7"/>
+    <circle cx="286" cy="42" r="1.2" fill-opacity="0.5"/>
+    <circle cx="316" cy="96" r="1.8" fill-opacity="0.8"/>
+    <circle cx="448" cy="76" r="1.4" fill-opacity="0.65"/>
+    <circle cx="534" cy="44" r="1.2" fill-opacity="0.5"/>
+    <circle cx="646" cy="82" r="1.5" fill-opacity="0.7"/>
+    <circle cx="96" cy="236" r="1.3" fill-opacity="0.55"/>
+    <circle cx="268" cy="186" r="1.4" fill-opacity="0.6"/>
+    <circle cx="468" cy="188" r="1.5" fill-opacity="0.65"/>
+    <circle cx="628" cy="242" r="1.3" fill-opacity="0.55"/>
+    <!-- 4-point tiny stars -->
+    <path d="M324,114 L325.5,118.5 L330,120 L325.5,121.5 L324,126 L322.5,121.5 L318,120 L322.5,118.5 Z" fill="#fff6cc" fill-opacity="0.85"/>
+    <path d="M454,104 L455.2,107.8 L459,109 L455.2,110.2 L454,114 L452.8,110.2 L449,109 L452.8,107.8 Z" fill="#ffd9f2" fill-opacity="0.8"/>
+  </g>
+
+  <!-- 4 Ornate Celestial Gold Corner Filigree Brackets -->
+  <g fill="url(#pcGold)" stroke="#684110" stroke-width="1.1" stroke-linejoin="round">
+    <!-- Top-Left -->
+    <path d="M8,42 L8,20 Q8,4 24,4 L58,4 C47,10 38,12 28,16 C19,20 16,28 8,42 Z"/>
+    <path d="M18,54 C18,34 30,20 52,16 C39,23 30,33 25,48 Z"/>
+    <!-- Top-Right -->
+    <path d="M712,42 L712,20 Q712,4 696,4 L662,4 C673,10 682,12 692,16 C701,20 704,28 712,42 Z"/>
+    <path d="M702,54 C702,34 690,20 668,16 C681,23 690,33 695,48 Z"/>
+    <!-- Bottom-Left -->
+    <path d="M8,254 L8,276 Q8,292 24,292 L58,292 C47,286 38,284 28,280 C19,276 16,268 8,254 Z"/>
+    <path d="M18,242 C18,262 30,276 52,280 C39,273 30,263 25,248 Z"/>
+    <!-- Bottom-Right -->
+    <path d="M712,254 L712,276 Q712,292 696,292 L662,292 C673,286 682,284 692,280 C701,276 704,268 712,254 Z"/>
+    <path d="M702,242 C702,262 690,276 668,280 C681,273 690,263 695,248 Z"/>
+  </g>
+
+  <!-- Left Vertical Filigree Wing Mount + 4-Point Diamond Prism Star -->
+  <path d="M10,104 C20,118 24,132 24,148 C24,164 20,178 10,192 C14,176 15,162 15,148 C15,134 14,120 10,104 Z"
+        fill="url(#pcGold)" stroke="#684110" stroke-width="1"/>
+  <path d="M16,124 L21.5,142.5 L35,148 L21.5,153.5 L16,172 L10.5,153.5 L-3,148 L10.5,142.5 Z"
+        transform="translate(3,0)" fill="url(#pcGold)" stroke="#684110" stroke-width="1.1"/>
+  <path d="M19,131 L22.8,144.2 L33,148 L22.8,151.8 L19,165 L15.2,151.8 L5,148 L15.2,144.2 Z"
+        fill="url(#pcPrismStar)"/>
+
+  <!-- Right Vertical Filigree Wing Mount + 4-Point Diamond Prism Star -->
+  <path d="M710,104 C700,118 696,132 696,148 C696,164 700,178 710,192 C706,176 705,162 705,148 C705,134 706,120 710,104 Z"
+        fill="url(#pcGold)" stroke="#684110" stroke-width="1"/>
+  <path d="M701,124 L706.5,142.5 L720,148 L706.5,153.5 L701,172 L695.5,153.5 L682,148 L695.5,142.5 Z"
+        fill="url(#pcGold)" stroke="#684110" stroke-width="1.1"/>
+  <path d="M701,131 L704.8,144.2 L715,148 L704.8,151.8 L701,165 L697.2,151.8 L687,148 L697.2,144.2 Z"
+        fill="url(#pcPrismStar)"/>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 676 86" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="pcQuestParch" x1="338" y1="4" x2="338" y2="82" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF0DC"/>
+      <stop offset="60%" stop-color="#EFE0C2"/>
+      <stop offset="100%" stop-color="#E2CAA1"/>
+    </linearGradient>
+    <linearGradient id="pcQuestGoldBar" x1="94" y1="60" x2="262" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C98229"/>
+      <stop offset="55%" stop-color="#E5A63E"/>
+      <stop offset="100%" stop-color="#F5C765"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M13 3.5 H663 L672.5 13 V73 L663 82.5 H13 L3.5 73 V13 Z"
+        fill="url(#pcQuestParch)" stroke="#2B190C" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M16 8 H660 L668 16 V70 L660 78 H16 L8 70 V16 Z"
+        stroke="#C5A67D" stroke-width="1.2" opacity="0.8"/>
+
+  <!-- Crossed Monster Hunter Swords Emblem on Left -->
+  <g transform="translate(20, 13)">
+    <circle cx="28" cy="30" r="22" fill="#E3CCA4" opacity="0.65"/>
+    <path d="M14 44 L45 10 L49 9 L48 14 L18 48 Z" fill="#CFD8DF" stroke="#28170B" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M16 42 L45 11" stroke="#F5FAFD" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M11 39 L23 51" stroke="#DFAC4C" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M11 39 L23 51" stroke="#28170B" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+    <path d="M8 52 L15 45" stroke="#6F4427" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="7" cy="53" r="3" fill="#DFAC4C" stroke="#28170B" stroke-width="1.8"/>
+
+    <path d="M42 44 L11 10 L7 9 L8 14 L38 48 Z" fill="#DCE4EA" stroke="#28170B" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M40 42 L11 11" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M45 39 L33 51" stroke="#E5B354" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M45 39 L33 51" stroke="#28170B" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+    <path d="M48 52 L41 45" stroke="#6F4427" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="49" cy="53" r="3" fill="#E5B354" stroke="#28170B" stroke-width="1.8"/>
+  </g>
+
+  <!-- Golden Guild Quest Progress Bar Below Motto Text -->
+  <rect x="92" y="53" width="248" height="14" rx="7" fill="#DEC8A4" stroke="#3B2413" stroke-width="2.3"/>
+  <rect x="94" y="55" width="154" height="10" rx="5" fill="url(#pcQuestGoldBar)"/>
+  <path d="M99 57.5 H242" stroke="#FFF2BD" stroke-width="1.5" stroke-linecap="round" opacity="0.72"/>
+</svg>

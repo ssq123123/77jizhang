@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 824 148" fill="none" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="oakFloor" x1="0" y1="0" x2="0" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6E2C1"/>
+      <stop offset="10%" stop-color="#ECD0A6"/>
+      <stop offset="55%" stop-color="#E5C394"/>
+      <stop offset="100%" stop-color="#DBB581"/>
+    </linearGradient>
+    <linearGradient id="topTrim" x1="0" y1="0" x2="0" y2="10" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF4DF"/>
+      <stop offset="55%" stop-color="#E8C495"/>
+      <stop offset="100%" stop-color="#C89864"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main warm honey-oak wood floor dock -->
+  <rect x="0" y="2" width="824" height="146" fill="url(#oakFloor)"/>
+  <!-- Top wooden molding rail -->
+  <rect x="0" y="0" width="824" height="7" fill="url(#topTrim)"/>
+  <line x1="0" y1="1.5" x2="824" y2="1.5" stroke="#B6834E" stroke-width="2.2"/>
+  <line x1="0" y1="7.5" x2="824" y2="7.5" stroke="#C59663" stroke-width="1.2" stroke-opacity="0.7"/>
+
+  <!-- Subtle horizontal floorboard plank seams & delicate woodgrain -->
+  <line x1="0" y1="54" x2="824" y2="54" stroke="#C99B68" stroke-width="1.3" stroke-opacity="0.52"/>
+  <line x1="0" y1="104" x2="824" y2="104" stroke="#C99B68" stroke-width="1.3" stroke-opacity="0.52"/>
+  <line x1="196" y1="8" x2="188" y2="54" stroke="#C99B68" stroke-width="1.2" stroke-opacity="0.4"/>
+  <line x1="628" y1="8" x2="636" y2="54" stroke="#C99B68" stroke-width="1.2" stroke-opacity="0.4"/>
+  <line x1="312" y1="54" x2="304" y2="104" stroke="#C99B68" stroke-width="1.2" stroke-opacity="0.4"/>
+  <line x1="520" y1="54" x2="528" y2="104" stroke="#C99B68" stroke-width="1.2" stroke-opacity="0.4"/>
+  <path d="M24 30 Q110 24 176 31 M240 28 Q360 36 470 27 M660 31 Q740 25 804 32" stroke="#D1A675" stroke-width="1.2" stroke-opacity="0.42" stroke-linecap="round"/>
+  <path d="M40 78 Q165 71 285 80 M350 76 Q435 83 505 75 M565 79 Q695 72 795 80" stroke="#CDA06E" stroke-width="1.2" stroke-opacity="0.42" stroke-linecap="round"/>
+  <path d="M30 126 Q210 119 390 128 M450 125 Q630 132 790 124" stroke="#C69865" stroke-width="1.2" stroke-opacity="0.42" stroke-linecap="round"/>
+</svg>

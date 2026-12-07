@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 272" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="colPink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e5afb9"/>
+      <stop offset="28%" stop-color="#f8d8df"/>
+      <stop offset="65%" stop-color="#f2c4ce"/>
+      <stop offset="100%" stop-color="#d89da9"/>
+    </linearGradient>
+    <linearGradient id="capCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f9e5dc"/>
+      <stop offset="100%" stop-color="#ebbfc7"/>
+    </linearGradient>
+  </defs>
+  <!-- Top cornice abacus -->
+  <rect x="2" y="2" width="60" height="8" rx="1.5" fill="#b4cce8" stroke="#211118" stroke-width="2"/>
+  <rect x="5" y="10" width="54" height="7" rx="1" fill="url(#capCream)" stroke="#211118" stroke-width="1.8"/>
+  <!-- Ionic volute capital -->
+  <path d="M4 17 H60 V28 C60 33 54 36 49 34 C46 33 46 29 49 28 C51 27.5 52 30 50 31 M15 34 C10 36 4 33 4 28 V17"
+        fill="url(#capCream)" stroke="#211118" stroke-width="1.9" stroke-linejoin="round"/>
+  <rect x="12" y="17" width="40" height="16" fill="url(#capCream)" stroke="#211118" stroke-width="1.8"/>
+  <circle cx="11" cy="26" r="6.5" fill="#f6d5dc" stroke="#211118" stroke-width="1.8"/>
+  <circle cx="11" cy="26" r="2.6" fill="#d9a1ad" stroke="#211118" stroke-width="1.3"/>
+  <circle cx="53" cy="26" r="6.5" fill="#f6d5dc" stroke="#211118" stroke-width="1.8"/>
+  <circle cx="53" cy="26" r="2.6" fill="#d9a1ad" stroke="#211118" stroke-width="1.3"/>
+  <!-- Necking collar -->
+  <rect x="11" y="33" width="42" height="6" rx="2" fill="#e6b2bd" stroke="#211118" stroke-width="1.8"/>
+  <!-- Fluted column shaft -->
+  <rect x="13" y="39" width="38" height="209" fill="url(#colPink)" stroke="#211118" stroke-width="2"/>
+  <!-- 4 Recessed classical flutes -->
+  <g fill="#df9fab" stroke="#8a5260" stroke-width="1">
+    <rect x="17.5" y="44" width="4.5" height="199" rx="2.2"/>
+    <rect x="25.5" y="44" width="4.5" height="199" rx="2.2"/>
+    <rect x="34.0" y="44" width="4.5" height="199" rx="2.2"/>
+    <rect x="42.0" y="44" width="4.5" height="199" rx="2.2"/>
+  </g>
+  <!-- Stepped Attic column base -->
+  <rect x="10" y="248" width="44" height="7" rx="2.5" fill="#f5d2da" stroke="#211118" stroke-width="1.8"/>
+  <rect x="6" y="255" width="52" height="7" rx="2" fill="#eab8c3" stroke="#211118" stroke-width="1.8"/>
+  <rect x="2" y="262" width="60" height="8" rx="1" fill="#dfb0bb" stroke="#211118" stroke-width="2"/>
+</svg>

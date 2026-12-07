@@ -1,0 +1,15 @@
+<resources>
+    <style name="PelletMazeTheme" parent="@style/ThemeTwoAppTheme">
+        <item name="android:colorAccent">#293EA4</item>
+        <item name="android:statusBarColor">#FFF3EE</item>
+        <item name="android:navigationBarColor">#FFF9F6</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">#FFF9F6</item>
+    </style>
+    <style name="PelletMazeAlert" parent="@style/ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#293EA4</item>
+        <item name="android:colorBackground">#FFFAF8</item>
+        <item name="android:textColorPrimary">#262133</item>
+    </style>
+</resources>

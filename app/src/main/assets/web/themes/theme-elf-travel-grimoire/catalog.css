@@ -1,0 +1,30 @@
+/* The catalog also runs under Classic, before this theme has been applied. */
+#theme-list .elf-grimoire-cover {
+  position: relative; isolation: isolate; display: flex; align-items: end; text-align: start;
+  min-height: clamp(5.3rem, 26vw, 8.2rem); padding: .6rem .9rem .6rem 1.1rem;
+  background: linear-gradient(90deg,#fff8eaf5 2%,#fff8eae8 25%,#fff8ea38 58%,transparent 76%),
+    url('assets/wayfarers.webp') 50% 46% / cover no-repeat, #eee2db;
+  border: 1px solid #b09569; border-radius: .9rem; box-shadow: inset .23rem 0 #775c85,inset .3rem 0 #d7bd8e;
+  color: #392c38; cursor: pointer;
+}
+.elf-cover-type { display: grid; gap: .35rem; width: 50%; }
+.elf-cover-type strong { font-size: 1.02rem; line-height: 1.35; text-wrap: balance; }
+.elf-cover-type b { display: inline-block; padding: .08rem .48rem; border: 1px solid #c8ac77;
+  border-radius: .35rem; background: #fcf4df; color: #644a32; font-size: .7rem; }
+.elf-cover-type [hidden] { display: none; }
+#theme-list .elf-grimoire-cover:focus-visible, #theme-list .elf-grimoire-cover.is-active-theme { outline: 2px solid #76538d; outline-offset: -2px; }
+#theme-preview[data-preview-theme="theme-elf-travel-grimoire"] .t2-device-stage {
+  background: radial-gradient(ellipse at 65% 24%,#e3d7ed,transparent 60%),#f5ede0;
+}
+#t2-widget-wallpaper[data-preview-skin="elf_travel_grimoire"] :is(.t2-w-4x2,.t2-w-2x2,.t2-w-4x1) {
+  background: linear-gradient(95deg,#fffaf0 19%,#fffaf0e8 48%,#fbf5e957),
+    url('assets/objects/widget-mark.webp') right .2rem center / auto 88% no-repeat,#f3ebdd;
+  border: 1px solid #bea87c; box-shadow: inset .13rem 0 #8c7395,inset .2rem 0 #dfc9a4;
+}
+#t2-widget-wallpaper[data-preview-skin="elf_travel_grimoire"] .t2-w-plus-orb {
+  background: transparent url('assets/objects/widget-add.webp') center / contain no-repeat; color: transparent; box-shadow: none;
+}
+#t2-widget-wallpaper[data-preview-skin="elf_travel_grimoire"] .t2-w-quick-item img[src$="/dining.png"] { content: url('assets/category-icons/dining.png'); }
+#t2-widget-wallpaper[data-preview-skin="elf_travel_grimoire"] .t2-w-quick-item img[src$="/coffee.png"] { content: url('assets/category-icons/coffee.png'); }
+#t2-widget-wallpaper[data-preview-skin="elf_travel_grimoire"] .t2-w-quick-item img[src$="/metro.png"] { content: url('assets/category-icons/metro.png'); }
+#t2-widget-wallpaper[data-preview-skin="elf_travel_grimoire"] .t2-w-quick-item img[src$="/online.png"] { content: url('assets/category-icons/online.png'); }

@@ -1,0 +1,15 @@
+<resources>
+    <style name="PinegroveHoneyWagesTheme" parent="@style/ThemeTwoAppTheme">
+        <item name="android:colorAccent">#AD3A16</item>
+        <item name="android:statusBarColor">#DAEDF1</item>
+        <item name="android:navigationBarColor">#FAF4E9</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">#FAF4E9</item>
+    </style>
+    <style name="PinegroveHoneyWagesAlert" parent="@style/ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#AD3A16</item>
+        <item name="android:colorBackground">#FFFAF2</item>
+        <item name="android:textColorPrimary">#332318</item>
+    </style>
+</resources>

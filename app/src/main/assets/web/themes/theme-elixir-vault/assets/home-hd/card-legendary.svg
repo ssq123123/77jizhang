@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 206">
+  <defs>
+    <linearGradient id="lgPrism" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9cffff"/>
+      <stop offset="22%" stop-color="#d4b8ff"/>
+      <stop offset="46%" stop-color="#ffaae8"/>
+      <stop offset="72%" stop-color="#9effc8"/>
+      <stop offset="100%" stop-color="#58e6ff"/>
+    </linearGradient>
+    <linearGradient id="lgBevel" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="35%" stop-color="#79f2e6"/>
+      <stop offset="70%" stop-color="#a88cff"/>
+      <stop offset="100%" stop-color="#359c94"/>
+    </linearGradient>
+    <radialGradient id="lgWell" cx="50%" cy="38%" r="64%">
+      <stop offset="0%" stop-color="#56949e"/>
+      <stop offset="52%" stop-color="#2c5c69"/>
+      <stop offset="100%" stop-color="#173842"/>
+    </radialGradient>
+    <linearGradient id="lgFoot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#174d38" stop-opacity="0"/>
+      <stop offset="52%" stop-color="#144534" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#0d2e24" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Prismatic Rainbow-Cyan Legendary Glow -->
+  <polygon points="86,2 156,20 169,36 169,170 156,186 86,204 16,186 3,170 3,36 16,20"
+           fill="none" stroke="#6ef7e8" stroke-opacity="0.55" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Hexagonal-Crowned Legendary Prism Frame -->
+  <polygon points="86,5 153,22 166,37 166,169 153,184 86,201 19,184 6,169 6,37 19,22"
+           fill="url(#lgPrism)" stroke="#1c3845" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Faceted crystal bevel planes -->
+  <polygon points="86,5 153,22 145,30 86,15 27,30 19,22" fill="#ffffff" opacity="0.58"/>
+  <polygon points="86,201 153,184 145,176 86,191 27,176 19,184" fill="#3cd9c8" opacity="0.48"/>
+  <!-- Inner Legendary Chamber -->
+  <polygon points="86,15 146,30 156,42 156,164 146,176 86,191 26,176 16,164 16,42 26,30"
+           fill="url(#lgWell)" stroke="#16323d" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Emerald-tinted Legendary footer band -->
+  <polygon points="17.5,126 154.5,126 154.5,163 145,174.5 86,189.5 27,174.5 17.5,163"
+           fill="url(#lgFoot)"/>
+  <!-- Inner iridescent crystal rim -->
+  <polygon points="86,18 144,32.5 153,43.5 153,162.5 144,173.5 86,188 28,173.5 19,162.5 19,43.5 28,32.5"
+           fill="none" stroke="url(#lgBevel)" stroke-opacity="0.72" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>

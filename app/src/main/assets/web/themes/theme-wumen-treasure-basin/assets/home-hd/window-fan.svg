@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="200" viewBox="0 0 220 200">
+  <defs>
+    <linearGradient id="fanWood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7f5d40"/>
+      <stop offset="52%" stop-color="#5c4029"/>
+      <stop offset="100%" stop-color="#3d2919"/>
+    </linearGradient>
+    <radialGradient id="fanSilk" cx="50%" cy="52%" r="56%">
+      <stop offset="0%" stop-color="#fcf8ef"/>
+      <stop offset="72%" stop-color="#f2ead6"/>
+      <stop offset="100%" stop-color="#e2d4b8"/>
+    </radialGradient>
+    <!-- Authentic Suzhou arched folding-fan window (扇面什锦窗) -->
+    <path id="fanOuter" d="M 10,98 A 126,126 0 0 1 210,98 L 154,174 A 72,72 0 0 0 66,174 Z"/>
+    <path id="fanMid" d="M 22,100 A 114,114 0 0 1 198,100 L 149,165 A 64,64 0 0 0 71,165 Z"/>
+    <path id="fanCore" d="M 35,103 A 100,100 0 0 1 185,103 L 143,157 A 56,56 0 0 0 77,157 Z"/>
+    <clipPath id="fanMidClip">
+      <use href="#fanMid"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer carved nanmu fan frame -->
+  <use href="#fanOuter" fill="url(#fanWood)" stroke="#2b1c11" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Mid lattice ring -->
+  <use href="#fanMid" fill="url(#fanSilk)" stroke="#382415" stroke-width="2.4" stroke-linejoin="round"/>
+
+  <!-- Radial bamboo/wood lattice ribs cleanly clipped inside mid ring -->
+  <g clip-path="url(#fanMidClip)" stroke="#66482e" stroke-width="3.6" stroke-linecap="round">
+    <line x1="110" y1="185" x2="42" y2="56"/>
+    <line x1="110" y1="185" x2="75" y2="40"/>
+    <line x1="110" y1="185" x2="110" y2="34"/>
+    <line x1="110" y1="185" x2="145" y2="40"/>
+    <line x1="110" y1="185" x2="178" y2="56"/>
+    <line x1="20" y1="128" x2="62" y2="122"/>
+    <line x1="200" y1="128" x2="158" y2="122"/>
+  </g>
+
+  <!-- Inner spacious fan silk opening -->
+  <use href="#fanCore" fill="url(#fanSilk)" stroke="#62452c" stroke-width="4.6" stroke-linejoin="round"/>
+  <path d="M 39,104 A 96,96 0 0 1 181,104 L 141,154 A 53,53 0 0 0 79,154 Z" fill="none" stroke="#cbb898" stroke-width="1.1" stroke-linejoin="round"/>
+  <use href="#fanMid" fill="none" stroke="#382415" stroke-width="2.2" stroke-linejoin="round"/>
+</svg>

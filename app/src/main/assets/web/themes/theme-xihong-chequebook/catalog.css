@@ -1,0 +1,17 @@
+#theme-list .xh-cheque-card {
+  isolation:isolate;position:relative;display:flex;align-items:center;justify-content:space-between;
+  gap:.5rem;overflow:hidden;padding:.71rem 1.05rem .71rem 1.25rem;text-align:start;color:#2b3324;
+  border:1px solid #bb9249;border-radius:.9rem;background:url('assets/vip-damask.svg') repeat,linear-gradient(110deg,#fffbee,#fae8b8);
+  box-shadow:inset 0 0 0 2px #fffbee,inset 0 0 0 3px #cfb179;cursor:pointer
+}
+.xh-cheque-card::before {content:"";position:absolute;inset:.55rem auto .55rem .42rem;width:2px;background:repeating-linear-gradient(#ad8d52 0 2px,transparent 2px 6px);pointer-events:none}
+.xh-cheque-copy {min-width:0;display:grid;gap:.25rem}
+.xh-cheque-copy strong {font-size:1.03rem;color:#214f32;line-height:1.3}
+.xh-cheque-copy b {display:inline-block;padding:.1rem .45rem;border:1px solid #c6ab70;border-radius:.32rem;font-size:.68rem;color:#523a17;background:#fff5d4}
+.xh-cheque-card [hidden] {display:none}
+.xh-cheque-card>img {display:block;width:30%;height:4rem;object-fit:contain}
+.xh-cheque-card:focus-visible {outline:2px solid #245c3d;outline-offset:2px}
+#theme-preview[data-preview-theme="theme-xihong-chequebook"] {background:#fff7e7 url('assets/vip-damask.svg')}
+#theme-preview[data-preview-theme="theme-xihong-chequebook"] #theme-preview-title {white-space:normal;line-height:1.2;font-size:clamp(.87rem,3.8vw,1.08rem)}
+#t2-widget-wallpaper[data-preview-skin="xihong_chequebook"] :is(.t2-w-4x2,.t2-w-2x2,.t2-w-4x1) {outline:1px solid #d5b575;outline-offset:-3px;background-color:#fff6de;background-image:url('assets/vip-damask.svg')}
+

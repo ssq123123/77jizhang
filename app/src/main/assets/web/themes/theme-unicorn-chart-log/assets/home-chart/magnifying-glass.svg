@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" fill="none">
+  <defs>
+    <linearGradient id="brassRim" x1="28" y1="10" x2="88" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCE48E"/>
+      <stop offset="38%" stop-color="#DFB14B"/>
+      <stop offset="75%" stop-color="#B98223"/>
+      <stop offset="100%" stop-color="#E7BE5E"/>
+    </linearGradient>
+    <radialGradient id="glassFill" cx="56" cy="36" r="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EBF9FF"/>
+      <stop offset="58%" stop-color="#BEE6F5"/>
+      <stop offset="100%" stop-color="#8EC7DF"/>
+    </radialGradient>
+    <linearGradient id="woodHandle" x1="12" y1="74" x2="36" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A562D"/>
+      <stop offset="48%" stop-color="#6E3618"/>
+      <stop offset="100%" stop-color="#431D0B"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft drop shadow -->
+  <g opacity="0.28" transform="translate(2, 3.5)">
+    <path d="M40 62 L13 89 C9 93 15 99 19 95 L46 68 Z" fill="#1A0B04"/>
+    <circle cx="63" cy="41" r="28" fill="#1A0B04"/>
+  </g>
+  <!-- Brass neck connector -->
+  <path d="M41.5 56.5 L49.5 64.5 L42.5 71.5 L34.5 63.5 Z" fill="url(#brassRim)" stroke="#1E120A" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Turned mahogany handle -->
+  <path d="M35.5 62.5 L11.5 86.5 C7.8 90.2 8.2 95.2 11.5 98.5 C14.8 101.8 19.8 102.2 23.5 98.5 L47.5 74.5 Z" fill="url(#woodHandle)" stroke="#1E120A" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Handle wood highlight -->
+  <path d="M35 67 L15 87" stroke="#BA7449" stroke-width="2.2" stroke-linecap="round" opacity="0.78"/>
+  <!-- Brass collar ring -->
+  <path d="M33.2 61.8 L48.2 76.8 L44.4 80.6 L29.4 65.6 Z" fill="url(#brassRim)" stroke="#1E120A" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Brass end pommel -->
+  <path d="M10.2 88.2 C7.4 91.5 7.8 96 10.9 99.1 C14 102.2 18.5 102.6 21.8 99.8 L16.8 94.8 Z" fill="url(#brassRim)" stroke="#1E120A" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Outer brass lens bezel -->
+  <circle cx="64" cy="40" r="28.5" fill="url(#brassRim)" stroke="#1E120A" stroke-width="2.6"/>
+  <circle cx="64" cy="40" r="24.2" fill="none" stroke="#8C5D14" stroke-width="1.4"/>
+  <!-- Sky-blue glass lens -->
+  <circle cx="64" cy="40" r="22.4" fill="url(#glassFill)" stroke="#1E120A" stroke-width="2.3"/>
+  <!-- Crisp ligne-claire specular glass reflections -->
+  <path d="M49.5 34.5 C52 26.5 59.5 21.5 67.5 22" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" opacity="0.92"/>
+  <path d="M53.5 49.5 L73.5 29.5" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" opacity="0.65"/>
+  <circle cx="74.5" cy="27" r="2.2" fill="#FFFFFF" opacity="0.9"/>
+</svg>

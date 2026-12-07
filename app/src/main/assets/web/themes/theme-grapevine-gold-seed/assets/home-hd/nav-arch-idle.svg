@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 122" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="niGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#efd086"/>
+      <stop offset="50%" stop-color="#c3862f"/>
+      <stop offset="100%" stop-color="#7f4c12"/>
+    </linearGradient>
+    <linearGradient id="niSand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbf0dc"/>
+      <stop offset="58%" stop-color="#f0dab4"/>
+      <stop offset="100%" stop-color="#dfc193"/>
+    </linearGradient>
+  </defs>
+  <path d="M68 6 C41 18, 12 38, 10 69 V112 Q10 119 17 119 H119 Q126 119 126 112 V69 C124 38, 95 18, 68 6 Z" fill="url(#niGold)" stroke="#542f0a" stroke-width="1.7"/>
+  <path d="M68 12 C44 23, 18 41, 16 70 V110 Q16 114 20 114 H116 Q120 114 120 110 V70 C118 41, 92 23, 68 12 Z" fill="url(#niSand)" stroke="#b37f38" stroke-width="1.2"/>
+  <path d="M68 17 C47 27, 23 44, 21 71 V109 H115 V71 C113 44, 89 27, 68 17 Z" fill="none" stroke="#fff9eb" stroke-opacity="0.7" stroke-width="1"/>
+</svg>

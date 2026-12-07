@@ -1,0 +1,399 @@
+/* The original still life is 1024 x 1536. All artwork uses the same width scale,
+   independent of viewport height. Extra phone height belongs to the live feed. */
+html[data-ledger-theme="theme-neiku-abacus"] {
+  --u: min(calc(100vw / 1024), calc(var(--native-page-max-width, 560px) / 1024));
+  --nk-header: url('./assets/home-neiku/scene-header.webp');
+  --nk-wood: url('./assets/home-neiku/wallpaper.webp');
+  --nk-gilt: #f5d888;
+  --nk-ivory: #f4e7c9;
+  --nk-black: #110e0c;
+  --nk-type: 'Noto Serif SC','Songti SC','Noto Serif CJK SC','SimSun',serif;
+  --budget-nav-height: calc(192 * var(--u));
+  --budget-nav-lift: 0px;
+  --budget-nav-clearance: calc(var(--budget-nav-height) + 1rem);
+}
+html[data-ledger-theme="theme-neiku-abacus"] .tab-window.home-window {
+  --home-status-tint: transparent;
+  --hub-wash: var(--nk-black);
+  background: var(--nk-header) center top / min(100%,var(--native-page-max-width,560px)) auto no-repeat, var(--nk-black);
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home.service-home {
+  --hub-edge: 0px;
+  --t2-ink: var(--nk-ivory);
+  --t2-ink-2: #ded0ae;
+  --t2-muted: #ceba95;
+  padding: 0;
+  color: var(--nk-ivory);
+  background: var(--nk-wood) center top / 100% auto repeat-y, var(--nk-black);
+  font-family: var(--nk-type);
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home::before { content: none; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .nk-treasury-header {
+  height: max(0px,calc(245 * var(--u) - var(--home-status-inset, 0px)));
+  background: var(--nk-header) center bottom / 100% auto no-repeat;
+  pointer-events: none;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-search-zone {
+  display: grid; grid-template-rows: calc(65 * var(--u)) calc(45 * var(--u));
+  gap: 0; padding: 0; align-items: center;
+  background: url('./assets/home-neiku/counter-edge.webp') calc(-8 * var(--u)) calc(-26 * var(--u)) / calc(106 * var(--u)) auto no-repeat,
+    var(--nk-wood) center top / 100% auto, var(--nk-black);
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-search-capsule {
+  position: relative; align-self: stretch; display: flex; align-items: center;
+  width: auto; min-height: 0; height: 100%; margin-inline: calc(33 * var(--u));
+  padding: 0 calc(8 * var(--u)) 0 calc(84 * var(--u)); gap: 0;
+  border: 0; border-radius: 0; box-shadow: none;
+  background: url('./assets/home-neiku/frame-search.webp') center / 100% auto no-repeat;
+  font-family: var(--nk-type);
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home :is(.hub-omni-icon,.hub-rail-dot,.hub-rail-face > svg) { display: none; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-omni-copy {
+  color: #f7efdd; font-size: max(.5rem,calc(27.2 * var(--u)));
+  line-height: 1.12; font-weight: 570; letter-spacing: .037em;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-omni-cta {
+  display: grid; place-items: center; flex: 0 0 15%;
+  height: auto; padding: 0; border: 0; box-shadow: none; background: none;
+  color: #201406; font-size: max(.6rem,calc(29 * var(--u))); line-height: 1.08; font-weight: 800;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-quick-rail {
+  display: grid; grid-template-columns: 70fr 253fr 225fr 284fr;
+  column-gap: calc(32 * var(--u)); align-items: center;
+  height: 100%; min-height: 0; padding: 0 calc(46 * var(--u)) 0 calc(49 * var(--u));
+  overflow: visible;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-rail-label {
+  margin: 0; text-align: center; opacity: 1; color: var(--nk-gilt);
+  font: 800 max(.59rem,calc(29 * var(--u)))/1 var(--nk-type); text-shadow: none;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-rail-chip {
+  position: relative; width: 100%; height: 100%; min-height: 0; padding: 0; background: none;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-rail-chip + .hub-rail-chip::before {
+  position: absolute; content: '‖'; top: 50%; left: calc(-18 * var(--u)); transform: translate(-50%,-50%);
+  font-size: calc(23 * var(--u)); line-height: 1; color: #bb985d; pointer-events: none;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-rail-face {
+  display: flex; justify-content: center; align-items: center; width: 100%; height: 100%;
+  gap: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none;
+  background: url('./assets/home-neiku/rail-plaque.webp') center / 100% auto no-repeat;
+  color: var(--nk-ivory); font: 580 max(.52rem,calc(23 * var(--u)))/1 var(--nk-type); white-space: nowrap;
+}
+
+/* The props stand above the back edge; the actual buttons include both prop and name. */
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-primary {
+  display: grid; grid-template-columns: 246fr 231fr 225fr 244fr; gap: calc(16 * var(--u));
+  box-sizing: border-box; height: calc(209 * var(--u)); min-height: 0; align-items: stretch;
+  padding: 0 calc(16 * var(--u));
+  background: url('./assets/home-neiku/counter-edge.webp') calc(-8 * var(--u)) calc(-136 * var(--u)) / calc(106 * var(--u)) auto no-repeat;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-primary .hub-service {
+  --prop-w: 217; --prop-h: 158; --prop-bottom: 49;
+  position: relative; display: block; height: 100%; min-height: 0; aspect-ratio: auto;
+  border: 0; border-radius: 0; box-shadow: none; padding: 0; overflow: visible;
+  background: url('./assets/home-neiku/plaque.webp') center bottom / 100% auto no-repeat;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-primary [data-service="aa"] { --prop-w: 211; --prop-h: 146; --prop-bottom: 58; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-primary [data-service="reimburse"] { --prop-w: 203; --prop-h: 145; --prop-bottom: 58; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-primary [data-service="budget"] { --prop-w: 233; --prop-h: 151; --prop-bottom: 53; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-primary .hub-icon, html[data-ledger-theme="theme-neiku-abacus"] #home .hub-services .hub-icon,
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-services .hub-service:nth-child(n+6) .hub-icon {
+  position: absolute; inset: auto auto calc(var(--prop-bottom) * var(--u)) 50%; transform: translateX(-50%);
+  display: block; width: min(100%,calc(var(--prop-w) * var(--u))); height: calc(var(--prop-h) * var(--u));
+  max-width: none; padding: 0; margin: 0; border: 0; border-radius: 0; background: none; box-shadow: none; overflow: visible;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-icon > img { display: block; width: 100%; height: 100%; object-fit: contain; object-position: center bottom; filter: none; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-primary .hub-label, html[data-ledger-theme="theme-neiku-abacus"] #home .hub-services .hub-label {
+  position: absolute; inset: auto 0 calc(9 * var(--u)); display: grid; place-items: center;
+  height: calc(47 * var(--u)); color: var(--nk-gilt); text-shadow: 0 1px 1px #241400;
+  font: 650 max(.8rem,calc(41 * var(--u)))/1.05 var(--nk-type); white-space: nowrap;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-icon .hub-badge:not([hidden]) {
+  z-index: 2; left: auto; top: 0; right: 0; min-width: 16px; height: 16px; padding: 0 3px;
+  border: 1px solid #f7dc95; color: #fff7d6; background: #852419; font: bold 10px/14px sans-serif;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-body {
+  min-height: 0; padding: 0 0 var(--budget-nav-clearance); border: 0; border-radius: 0; background: none; box-shadow: none;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-services {
+  display: grid; grid-template: 182fr 165fr / 213fr 177fr 180fr 181fr 209fr;
+  box-sizing: border-box; width: 100%; height: calc(382 * var(--u));
+  margin: 0; padding: calc(12 * var(--u)) calc(25 * var(--u)) calc(23 * var(--u)) calc(36 * var(--u));
+  gap: 0; align-items: stretch; border: 0; border-radius: 0; box-shadow: none;
+  background: url('./assets/home-neiku/board-services.webp') center / 100% auto no-repeat;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-services .hub-service {
+  --prop-w: 176; --prop-h: 121; --prop-bottom: 41;
+  position: relative; display: block; height: 100%; min-height: 0; padding: 0; border: 0; border-radius: 0; background: none;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-services [data-service="iou"] { --prop-w: 188; --prop-h: 118; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-services [data-service="installment"] { --prop-w: 137; --prop-h: 117; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-services [data-service="subscriptions"] { --prop-w: 152; --prop-h: 136; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-services [data-service="calendar"] { --prop-w: 158; --prop-h: 131; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-services [data-service="gift"] { --prop-w: 206; --prop-h: 121; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-services [data-service="gear"] { --prop-w: 181; --prop-h: 111; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-services [data-service="stats"] { --prop-w: 155; --prop-h: 115; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-services [data-service="credit"] { --prop-w: 154; --prop-h: 129; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-services [data-service="cooling"] { --prop-w: 195; --prop-h: 105; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-services .hub-label {
+  inset: auto 0 0; height: calc(40 * var(--u)); color: #1c130e; text-shadow: none;
+  font: 710 max(.57rem,calc(28.5 * var(--u)))/1.07 var(--nk-type);
+}
+/* Only the shared controller owns balance, burn, reservations and calendar progress. */
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-cockpit { margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; background: none; }
+html[data-ledger-theme="theme-neiku-abacus"] #home #hub-month-budget, html[data-ledger-theme="theme-neiku-abacus"] #home .hub-cockpit[data-has-dock="false"] #hub-month-budget {
+  display: block; position: relative; isolation: isolate; margin: 0 calc(3 * var(--u)); overflow: visible;
+  border: 0; border-radius: 0; box-shadow: none; background: transparent;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home #hub-month-budget::before {
+  content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  /* Nine-slice the photograph, preserving all four carvings even with additional budget rows. */
+  border-image: url('./assets/home-neiku/frame-cockpit.webp') 136 173 fill / calc(67 * var(--u)) calc(85 * var(--u));
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-cockpit-stage::after, html[data-ledger-theme="theme-neiku-abacus"] #home .hub-cockpit-dock::after,
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-cockpit[data-has-dock="false"]:not([hidden])::after,
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-cockpit-seam { display: none; content: none; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-stage-btn {
+  position: relative; display: block; width: 100%; min-height: calc(275 * var(--u));
+  padding: calc(15 * var(--u)) calc(43 * var(--u)) calc(13 * var(--u)) calc(47 * var(--u));
+  border: 0; border-radius: 0; background: none; color: var(--nk-ivory); font-family: var(--nk-type); text-align: start;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-stage-eyebrow {
+  display: grid; grid-template-columns: calc(300 * var(--u)) 1fr auto; align-items: center;
+  gap: calc(22 * var(--u)); height: calc(58 * var(--u)); margin: 0; padding: 0;
+  border-bottom: 1px solid #bc91533d;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-eyebrow-left { display: contents; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-stage-title {
+  color: #f8e3a7; font: 700 max(.8rem,calc(44 * var(--u)))/1.08 var(--nk-type); white-space: nowrap;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-status-chip {
+  display: inline-flex; align-items: center; justify-content: center; justify-self: start;
+  height: calc(40 * var(--u)); min-width: calc(274 * var(--u)); padding: 0 calc(13 * var(--u)); gap: calc(9 * var(--u));
+  border: 0; border-radius: 0; box-shadow: none; background: none;
+  border-image: url('./assets/home-neiku/status-plaque.webp') 30 fill / calc(10 * var(--u));
+  color: #ffeac1; font: 570 max(.49rem,calc(23 * var(--u)))/1 var(--nk-type);
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-status-chip i {
+  display: inline-block; width: calc(16 * var(--u)); height: calc(16 * var(--u)); border: 0; border-radius: 0;
+  background: url('./assets/home-neiku/ruler-fill.webp') center / contain no-repeat;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-status-chip:is(.is-butter,.is-danger) { color: #fff4ce; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-stage-total {
+  display: inline-flex; justify-content: center; align-items: center; gap: calc(6 * var(--u)); margin: 0;
+  min-width: calc(250 * var(--u)); height: calc(45 * var(--u)); padding: 0 calc(13 * var(--u)); border: 0;
+  background: url('./assets/home-neiku/rail-plaque.webp') center / 100% auto no-repeat;
+  color: #f5dfaa; font: 700 max(.55rem,calc(24 * var(--u)))/1 var(--nk-type);
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-stage-total b { margin: 0; color: inherit; font: 700 1.12em/1 'Times New Roman',serif; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-stage-total svg { width: calc(22 * var(--u)); height: calc(27 * var(--u)); color: inherit; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-cp-hero {
+  position: relative; display: grid; grid-template-columns: calc(297 * var(--u)) minmax(0,calc(282 * var(--u))) 1fr;
+  column-gap: calc(29 * var(--u)); align-items: center; min-height: 0; height: calc(111 * var(--u)); margin: 0; padding: 0;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-safe-cluster { display: contents; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-hero-main, html[data-ledger-theme="theme-neiku-abacus"] #home .hub-safe-plinth {
+  display: flex; flex-direction: column; align-items: flex-start; justify-content: center; container-type: inline-size;
+  box-sizing: border-box; min-width: 0; height: calc(89 * var(--u)); max-width: none; margin: 0; padding: 0;
+  border: 0; border-radius: 0; background: none; box-shadow: none;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-hero-main { grid-column: 1; border-inline-end: 1px solid #af853c8a; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-safe-plinth { grid-column: 2; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-hero-caption, html[data-ledger-theme="theme-neiku-abacus"] #home .hub-safe-top {
+  display: flex; justify-content: flex-start; align-items: baseline; gap: 0; margin: 0;
+  color: var(--nk-ivory); font: 570 max(.49rem,calc(23 * var(--u)))/1.15 var(--nk-type);
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-safe-top em { color: inherit; font: inherit; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-safe-top em::before { content: ' · '; white-space: pre; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-hero-figure, html[data-ledger-theme="theme-neiku-abacus"] #home .hub-safe-val {
+  display: inline-flex; align-items: baseline; max-width: 100%; color: #f6d786;
+  font: 700 calc(min(71 * var(--u),216cqi / var(--nk-characters,9)) * var(--nk-fit,1))/.98 'Times New Roman','Noto Serif',serif;
+  white-space: nowrap; font-variant-numeric: lining-nums tabular-nums; letter-spacing: -.005em;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home :is(.hub-hero-figure,.hub-safe-val) :is(.hub-fig-sym,.hub-fig-int,.hub-fig-dec) {
+  margin: 0; color: inherit; font: inherit; letter-spacing: inherit;
+  background: linear-gradient(#ffefbd 8%,#ffebb0 44%,#e9ba59 92%);
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home :is(.hub-hero-figure,.hub-safe-val) .hub-fig-sym { font-size: .78em; margin-inline-end: .015em; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-hero-figure.is-danger :is(.hub-fig-sym,.hub-fig-int,.hub-fig-dec) {
+  color: #ffb19a; background: none; -webkit-text-fill-color: currentColor;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-clay-art, html[data-ledger-theme="theme-neiku-abacus"] #home .hub-unconf-art {
+  content: normal; display: block; object-fit: contain; object-position: center; filter: none; pointer-events: none;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-clay-art {
+  position: absolute; top: calc(2 * var(--u)); right: calc(-34 * var(--u)); z-index: 0;
+  width: calc(370 * var(--u)); min-width: 0; max-width: none; height: auto; margin: 0; padding: 0;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-ruler-block { display: block; position: relative; padding: 0; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-ruler-wrap {
+  display: flex; align-items: center; gap: calc(10 * var(--u)); height: calc(46 * var(--u));
+  margin: 0 0 0 calc(-10 * var(--u)); overflow: visible;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-ruler-track {
+  position: relative; display: block; box-sizing: border-box; overflow: visible;
+  width: calc(642 * var(--u)); height: calc(44 * var(--u)); border: 0; border-radius: 0; box-shadow: none;
+  background: url('./assets/home-neiku/ruler-anchor.webp') center / 100% auto no-repeat;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-ruler-track :is(.toy25-calendar-fill,.hub-ruler-burn,.hub-ruler-reserved) {
+  display: block; position: absolute; inset: 0 auto 0 0;
+  max-width: 100%; height: 100%;
+  border: 0; border-radius: 0; box-shadow: none;
+  background: url('./assets/home-neiku/ruler-fill.webp') left center / auto calc(40 * var(--u)) repeat-x;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .nk-rod-lane {
+  position: absolute; inset: 0 calc(27 * var(--u)) 0 calc(38 * var(--u));
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .nk-rod-lane .toy25-calendar-fill {
+  background-repeat: round no-repeat;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .nk-rod-lane .hub-ruler-burn {
+  background: url('./assets/home-neiku/ruler-pin.webp') right center / auto calc(27 * var(--u)) no-repeat;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-ruler-reserved { filter: saturate(.3); }
+html[data-ledger-theme="theme-neiku-abacus"] #home :is(.hub-ruler-ticks,.hub-pin-dot) { display: none; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-ruler-pin { position: static; display: block; transform: none; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-pin-tag {
+  display: block; margin: 0; padding: 0; border: 0; background: none; white-space: nowrap;
+  color: var(--nk-ivory); font: 700 max(.5rem,calc(25 * var(--u)))/1.1 var(--nk-type);
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-story-row {
+  display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0 .38em;
+  min-height: calc(30 * var(--u)); margin-top: calc(2 * var(--u));
+  color: var(--nk-ivory); font: 550 max(.49rem,calc(21.7 * var(--u)))/1.28 var(--nk-type); letter-spacing: .032em;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-story-row::before, html[data-ledger-theme="theme-neiku-abacus"] #home .hub-story-row::after {
+  content: ''; flex: 1 1 0; min-width: 0; height: 1px; background: #9d7a41a8; margin-inline: calc(14 * var(--u));
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-story-row :is(b,small,.hub-story-sep), html[data-ledger-theme="theme-neiku-abacus"] #home .hub-story-row :is(.is-sky,.is-coral) b { color: inherit; font: inherit; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-stage-btn.is-unconfigured { display: flex; gap: calc(18 * var(--u)); align-items: center; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-unconf-art { width: 24%; height: auto; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-unconf-title { color: var(--nk-gilt); }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-unconf-sub { color: var(--nk-ivory); }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-cockpit-dock {
+  margin: calc(6 * var(--u)) calc(9 * var(--u)); padding: .68rem .85rem;
+  color: var(--nk-ivory); background: var(--nk-wood) center / cover;
+  border: 1px solid #aa8549; border-radius: .4rem; box-shadow: none;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home :is(.hub-dock-title,.hub-dock-line1 strong,.hub-task-amt,.hub-dock-enter) { color: var(--nk-gilt); }
+html[data-ledger-theme="theme-neiku-abacus"] #home :is(.hub-dock-summary,.hub-dock-line2) { color: var(--nk-ivory); }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-cockpit :is(.hub-dock-enter,.hub-micro-pill) {
+  color: #291907; border: 0; border-radius: 0; background: none; box-shadow: none;
+  border-image: url('./assets/home-neiku/gold-tag.webp') 24 fill / .24rem;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-cockpit :is(.hub-dock-enter,.hub-micro-pill) svg { color: inherit; }
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-env-strip { margin-top: .25rem; }
+/* The compact strip is the original five-way filter, not a flattened screenshot. */
+html[data-ledger-theme="theme-neiku-abacus"] #home.service-home .hub-channel {
+  display: block; margin: calc(5 * var(--u)) 0 0; padding: 0; border: 0; border-radius: 0;
+  box-shadow: none; background: none;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home.service-home .hub-sticky-head {
+  box-sizing: border-box; display: grid; grid-template-columns: 22.3fr 77.7fr; gap: 0; align-items: center;
+  height: calc(59 * var(--u)); margin: 0 calc(9 * var(--u)); padding: 0; border: 0; border-radius: 0; box-shadow: none;
+  background: url('./assets/home-neiku/channel-frame.webp') center / 100% auto no-repeat, var(--nk-black);
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home.service-home .hub-crown, html[data-ledger-theme="theme-neiku-abacus"] #home.service-home .hub-crown-main {
+  display: grid; grid-template-columns: minmax(0,1fr); place-items: center; justify-content: center; width: 100%; padding: 0; gap: 0; margin: 0;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home.service-home .hub-crown-title {
+  margin: 0; color: var(--nk-ivory); font: 640 max(.63rem,calc(29 * var(--u)))/1.1 var(--nk-type); white-space: nowrap;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home.service-home .hub-seg-bar {
+  display: grid; grid-template-columns: 18.3fr 12.1fr 13.3fr 13.4fr 20.6fr; align-items: stretch;
+  height: 100%; padding: 0; gap: 0; border: 0; border-radius: 0; background: none;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home.service-home .hub-seg-btn {
+  position: relative; display: grid; place-content: center;
+  height: 100%; min-height: 0; padding: 0; border-radius: 0; border: 0; box-shadow: none;
+  font: 580 max(.53rem,calc(25 * var(--u)))/1.1 var(--nk-type); color: var(--nk-ivory); background: none;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  background: none;
+  color: #24160b;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home.service-home .hub-seg-btn[aria-pressed="true"] > span {
+  display: grid; place-items: center; height: calc(35 * var(--u)); min-width: calc(110 * var(--u)); padding-inline: calc(7 * var(--u));
+  border-image: url('./assets/home-neiku/gold-tag.webp') 24 fill / calc(8 * var(--u));
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home.service-home .hub-seg-btn i { display: none; }
+html[data-ledger-theme="theme-neiku-abacus"] #home.service-home .nk-motto {
+  display: grid; place-items: center; box-sizing: border-box;
+  margin: calc(1 * var(--u)) calc(5 * var(--u)) 0; min-height: calc(59 * var(--u)); padding: 0;
+  background: url('./assets/home-neiku/motto-banner.webp') center / 100% auto no-repeat;
+  color: #21180d; font: 630 max(.46rem,calc(23 * var(--u)))/1.15 var(--nk-type); letter-spacing: .072em; text-align: center;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home.service-home .hub-feed {
+  display: flex; flex-direction: column; margin: calc(9 * var(--u)) calc(15 * var(--u)) 0; gap: .55rem;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home.service-home .hub-crown-actions { justify-content: flex-end; padding: .4rem .8rem; }
+html[data-ledger-theme="theme-neiku-abacus"] #home.service-home .hub-live-pill { margin-inline-end: auto; }
+html[data-ledger-theme="theme-neiku-abacus"] #home :is(.hub-spotlight,.hub-ed-sheet,.hub-gauge-card,.hub-stage-hero,.hub-empty-stage) {
+  color: var(--nk-ivory); border: 1px solid #8d6936; border-radius: .45rem; background: var(--nk-wood) center / cover; box-shadow: none;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home :is(.hub-spot-name,.hub-ed-title,.hub-ed-amt,.hub-gauge-name,.hub-empty-copy h3,.hub-stage-amount,.hub-wish-figs b) { color: var(--nk-ivory); }
+html[data-ledger-theme="theme-neiku-abacus"] #home :is(.hub-spot-figs strong,.hub-spot-pct,.hub-mini-pct,.hub-crown-link) { color: var(--nk-gilt); }
+html[data-ledger-theme="theme-neiku-abacus"] #home :is(.hub-spot-side,.hub-spot-figs,.hub-ed-meta,.hub-sheet-subhead,.hub-gauge-sub,.hub-empty-copy p,.hub-stage-kicker,.hub-stage-foot,.hub-wish-figs) { color: #d5c4a0; }
+html[data-ledger-theme="theme-neiku-abacus"] #home :is(.hub-spot-orb,.hub-wish-ico,.hub-gauge-ico) { background: #34271c; border: 1px solid #99713c; box-shadow: none; }
+html[data-ledger-theme="theme-neiku-abacus"] #home :is(.hub-spot-bar,.hub-mini-track,.hub-dual-bar) { background: #30251d; }
+html[data-ledger-theme="theme-neiku-abacus"] #home :is(.hub-spot-fill,.hub-mini-fill,.hub-seg-coral) { background: #cca659; }
+html[data-ledger-theme="theme-neiku-abacus"] #home :is(.hub-spot-cta-face,.hub-pill-face.is-peach,.hub-pill-face.is-jelly) { color: #251606; background: #e0bd79; }
+
+/* The existing SVG stays measurable by FluidMotion; only its child is a raster illustration. */
+html[data-ledger-theme="theme-neiku-abacus"] #primary-navigation.budget-nav:not([hidden]) {
+  position: fixed; display: grid; grid-template-columns: 216fr 178fr 238fr 194fr 198fr; align-items: stretch;
+  inset: auto 0 0; margin-inline: auto; width: min(100%,var(--native-page-max-width,560px)); max-width: none;
+  height: var(--budget-nav-height); min-height: 0; padding: 0; gap: 0; transform: none;
+  overflow: visible; contain: none; border: 0; border-radius: 0; box-shadow: none;
+  background: url('./assets/home-neiku/dock-nav.webp') center bottom / 100% auto no-repeat, var(--nk-wood) center / cover, var(--nk-black);
+  -webkit-backdrop-filter: none; backdrop-filter: none;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #primary-navigation.budget-nav .nav-item {
+  --prop-w: 180; --prop-h: 106; --prop-base: 69; --prop-offset: 0;
+  display: block; position: relative; width: 100%; height: 100%; min-width: 0; min-height: 0;
+  padding: 0; margin: 0; border: 0; border-radius: 0; box-shadow: none; background: none; color: var(--nk-ivory);
+}
+html[data-ledger-theme="theme-neiku-abacus"] #primary-navigation.budget-nav [data-tab="ledger"] { --prop-w: 145; --prop-h: 91; --prop-base: 71; }
+html[data-ledger-theme="theme-neiku-abacus"] #primary-navigation.budget-nav [data-tab="plans"] { --prop-w: 124; --prop-h: 102; --prop-base: 70; }
+html[data-ledger-theme="theme-neiku-abacus"] #primary-navigation.budget-nav [data-tab="settings"] { --prop-w: 118; --prop-h: 112; --prop-base: 69; }
+html[data-ledger-theme="theme-neiku-abacus"] #primary-navigation.budget-nav #manual-add { --prop-w: 202; --prop-h: 187; --prop-base: 19; --prop-offset: 34; overflow: visible; z-index: 2; }
+html[data-ledger-theme="theme-neiku-abacus"] #primary-navigation.budget-nav .nav-item[aria-current="page"] { color: #ffe39b; background: none; }
+html[data-ledger-theme="theme-neiku-abacus"] #primary-navigation.budget-nav .nav-item .nav-face {
+  position: absolute; inset: 0; width: auto; height: auto; display: block; padding: 0; margin: 0;
+  transform: none; box-shadow: none; background: none; pointer-events: none;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #primary-navigation.budget-nav .nav-item .nav-face::before { content: none; }
+html[data-ledger-theme="theme-neiku-abacus"] #primary-navigation :is(.nav-item,#manual-add) .nav-face > svg.budget-icon {
+  position: absolute; display: block;
+  left: calc(50% + var(--prop-offset) * var(--u)); bottom: calc(var(--prop-base) * var(--u)); transform: translateX(-50%);
+  width: calc(var(--prop-w) * var(--u)); height: calc(var(--prop-h) * var(--u)); max-width: none; max-height: none;
+  overflow: visible; margin: 0; padding: 0; background: none; filter: none; fill: none; stroke: none;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #primary-navigation.budget-nav .nav-item .nav-face > span {
+  position: absolute; inset: auto 0 calc(26 * var(--u)); display: grid; align-items: center; justify-items: center;
+  height: calc(47 * var(--u)); margin: 0; padding: 0; border-radius: 0; background: none;
+  color: inherit; opacity: 1; clip-path: none; font: 660 max(.68rem,calc(34 * var(--u)))/1 var(--nk-type);
+  text-align: center; white-space: nowrap; text-shadow: 0 1px 2px #180d05;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #primary-navigation #manual-add .nav-face > span { color: #ffdf91; font-size: max(.72rem,calc(36 * var(--u))); }
+html[data-ledger-theme="theme-neiku-abacus"] #primary-navigation #manual-add::before {
+  content: ''; position: absolute; inset: calc(-18 * var(--u)) 8% 0;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-search-capsule::after,
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-rail-chip::after {
+  content: ''; position: absolute; inset: auto 0 0; height: max(100%,24px);
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home .hub-rail-chip::after { inset: 0 0 auto; }
+html[data-ledger-theme="theme-neiku-abacus"] #primary-navigation.budget-nav .nav-item[aria-current="page"] .nav-face > span::after {
+  content: ''; position: absolute; bottom: calc(-5 * var(--u)); width: 60%; height: calc(14 * var(--u));
+  background: url('./assets/home-neiku/nav-glint.webp') center / contain no-repeat;
+}
+html[data-ledger-theme="theme-neiku-abacus"] #home :is(.hub-service,.hub-search-capsule,.hub-rail-chip,.hub-stage-btn,.hub-seg-btn):focus-visible,
+html[data-ledger-theme="theme-neiku-abacus"] #primary-navigation .nav-item:focus-visible { outline: 2px solid #ffdc83; outline-offset: -2px; }
+@media (max-width: 360px) {
+  html[data-ledger-theme="theme-neiku-abacus"] #home .hub-omni-copy, html[data-ledger-theme="theme-neiku-abacus"] #home .hub-rail-face, html[data-ledger-theme="theme-neiku-abacus"] #home .hub-services .hub-label { letter-spacing: -.02em; }
+  html[data-ledger-theme="theme-neiku-abacus"] #home .hub-stage-eyebrow { gap: calc(9 * var(--u)); }
+}
+

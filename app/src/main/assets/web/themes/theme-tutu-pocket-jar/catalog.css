@@ -1,0 +1,14 @@
+.theme-card.tutu-pocket-card {
+  display:flex; align-items:flex-end; overflow:hidden; text-align:start; min-height:7rem;
+  padding:.45rem .6rem; border:1px solid #d7c698; border-radius:1rem;
+  background:#c6e6ed url('assets/garden.webp') center 50%/cover no-repeat;
+}
+.tutu-pocket-card > div {
+  display:flex; align-items:center; flex-wrap:wrap; gap:.08rem .35rem; max-width:100%;
+  padding:.22rem .5rem; border:1px solid #ddcfa2; border-radius:.52rem; background:#fffaf0f7;
+}
+.tutu-pocket-card strong {font-size:.95rem;line-height:1.3;color:#392e27}
+.tutu-pocket-card b {font-size:.64rem;color:#9c382a}
+.theme-card.tutu-pocket-card.is-active-theme {outline:2px solid #bd462b;outline-offset:-2px}
+#theme-preview[data-preview-theme="theme-tutu-pocket-jar"] {background:#f6f4e8}
+#theme-preview[data-preview-theme="theme-tutu-pocket-jar"] #theme-preview-title {white-space:normal}

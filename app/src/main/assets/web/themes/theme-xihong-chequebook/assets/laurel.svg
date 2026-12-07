@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 84" fill="none"><defs>
+  <linearGradient id="e" x2="1" y2="1"><stop stop-color="#75935e"/><stop offset=".45" stop-color="#39643a"/><stop offset="1" stop-color="#143b27"/></linearGradient>
+  <linearGradient id="g" x2="1" y2="1"><stop stop-color="#fff0a9"/><stop offset=".4" stop-color="#dcac4e"/><stop offset=".75" stop-color="#936222"/><stop offset="1" stop-color="#f0c979"/></linearGradient>
+  <g id="sprig" fill="url(#g)" stroke="#ac772b" stroke-width=".55"><path d="M49 79C24 77 7 60 4 39" fill="none" stroke-width="1.3"/><path d="M6 49C0 48 0 42 1 35q7 6 5 14Zm4 9q-9-1-10-11 10 4 10 11Zm5 7Q4 66 3 55q11 3 12 10Zm9 7Q13 76 8 64q12 0 16 8Zm10 5q-12 6-18-5 13-3 18 5Zm10 3q-10 7-18-1 10-5 18 1ZM8 52q-2-10 4-16 3 9-4 16Zm5 8q-1-11 7-15 0 10-7 15Zm7 8q1-10 9-13-2 9-9 13Zm10 6q2-9 11-10-2 8-11 10Z"/></g>
+  </defs><path d="M14 73V47a42 42 0 1 1 84 0v26q-44 16-84 0Z" fill="url(#e)" stroke="url(#g)" stroke-width="2.1"/><path d="M18 71V47a38 38 0 1 1 76 0v24" stroke="#f8dd90" opacity=".7"/><use href="#sprig"/><use href="#sprig" transform="translate(112) scale(-1 1)"/></svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 44">
+  <defs>
+    <linearGradient id="hbTrack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d2c3bc"/>
+      <stop offset="45%" stop-color="#e4d7d0"/>
+      <stop offset="100%" stop-color="#f7efeb"/>
+    </linearGradient>
+    <linearGradient id="hbSegOn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a8ffba"/>
+      <stop offset="28%" stop-color="#44ef67"/>
+      <stop offset="72%" stop-color="#22cf48"/>
+      <stop offset="100%" stop-color="#129d32"/>
+    </linearGradient>
+    <linearGradient id="hbSegOff" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bdb0aa"/>
+      <stop offset="50%" stop-color="#cfc2bc"/>
+      <stop offset="100%" stop-color="#dfd3cd"/>
+    </linearGradient>
+    <filter id="hbGlow" x="-8%" y="-25%" width="116%" height="155%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#24dc4d" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+
+  <!-- Recessed 3D Trough -->
+  <rect x="2" y="2" width="464" height="22" rx="11" fill="url(#hbTrack)" stroke="#ffffff" stroke-width="1.4"/>
+
+  <!-- Segments 1..9 Glowing 3D Green Jelly Capsules + Segment 10 Recessed Gray -->
+  <g transform="translate(6, 4.5)" filter="url(#hbGlow)">
+    <rect x="0"   y="0" width="42.5" height="17" rx="7.5" fill="url(#hbSegOn)" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.55"/>
+    <rect x="45.5" y="0" width="42.5" height="17" rx="7.5" fill="url(#hbSegOn)" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.55"/>
+    <rect x="91"  y="0" width="42.5" height="17" rx="7.5" fill="url(#hbSegOn)" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.55"/>
+    <rect x="136.5" y="0" width="42.5" height="17" rx="7.5" fill="url(#hbSegOn)" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.55"/>
+    <rect x="182" y="0" width="42.5" height="17" rx="7.5" fill="url(#hbSegOn)" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.55"/>
+    <rect x="227.5" y="0" width="42.5" height="17" rx="7.5" fill="url(#hbSegOn)" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.55"/>
+    <rect x="273" y="0" width="42.5" height="17" rx="7.5" fill="url(#hbSegOn)" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.55"/>
+    <rect x="318.5" y="0" width="42.5" height="17" rx="7.5" fill="url(#hbSegOn)" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.55"/>
+    <rect x="364" y="0" width="42.5" height="17" rx="7.5" fill="url(#hbSegOn)" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.55"/>
+  </g>
+
+  <rect x="415.5" y="4.5" width="46.5" height="17" rx="7.5" fill="url(#hbSegOff)"/>
+
+  <!-- 3D Glossy Specular Pill Reflections -->
+  <g transform="translate(6, 4.5)" fill="#ffffff" opacity="0.78">
+    <rect x="5"    y="2.2" width="32.5" height="3.6" rx="1.8"/>
+    <rect x="50.5" y="2.2" width="32.5" height="3.6" rx="1.8"/>
+    <rect x="96"   y="2.2" width="32.5" height="3.6" rx="1.8"/>
+    <rect x="141.5" y="2.2" width="32.5" height="3.6" rx="1.8"/>
+    <rect x="187"  y="2.2" width="32.5" height="3.6" rx="1.8"/>
+    <rect x="232.5" y="2.2" width="32.5" height="3.6" rx="1.8"/>
+    <rect x="278"  y="2.2" width="32.5" height="3.6" rx="1.8"/>
+    <rect x="323.5" y="2.2" width="32.5" height="3.6" rx="1.8"/>
+    <rect x="369"  y="2.2" width="32.5" height="3.6" rx="1.8"/>
+  </g>
+
+  <!-- Crisp 1..10 Scale Labels -->
+  <g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.8" font-weight="800" fill="#231a18" text-anchor="middle">
+    <text x="27.2"  y="40">1</text>
+    <text x="72.7"  y="40">2</text>
+    <text x="118.2" y="40">3</text>
+    <text x="163.7" y="40">4</text>
+    <text x="209.2" y="40">5</text>
+    <text x="254.7" y="40">6</text>
+    <text x="300.2" y="40">7</text>
+    <text x="345.7" y="40">8</text>
+    <text x="391.2" y="40">9</text>
+    <text x="438.8" y="40">10</text>
+  </g>
+</svg>

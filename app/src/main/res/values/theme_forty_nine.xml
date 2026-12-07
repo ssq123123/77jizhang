@@ -1,0 +1,17 @@
+<resources>
+    <style name="CampD20Theme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#A33C22</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#F6E9D6</item>
+        <item name="android:navigationBarColor">#FBF4E9</item>
+        <item name="android:windowBackground">#FBF4E9</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="CampD20Alert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#1C625A</item>
+        <item name="android:colorBackground">#FFFAEF</item>
+        <item name="android:textColorPrimary">#30271F</item>
+    </style>
+</resources>

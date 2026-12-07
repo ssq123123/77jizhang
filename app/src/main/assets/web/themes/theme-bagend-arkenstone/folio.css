@@ -1,0 +1,36 @@
+/* Shared folio materials. Finance and validation tones stay distinct from decorative gold. */
+html[data-ledger-theme="theme-bagend-arkenstone"], html[data-ledger-theme="theme-bagend-arkenstone"] #first-use {
+  color-scheme:light;accent-color:#456644;
+  --be-ink:#32251c;--be-sub:#5d4d3d;--be-green:#365738;--be-red:#842f2e;--be-gold:#ad8140;
+  --be-pale:#fff4dd;--be-edge:#c6a477;--be-stock:#f9e9cb url("/web/themes/theme-bagend-arkenstone/assets/parchment.webp") repeat;
+  --be-cover:#672222 url("assets/oxblood.webp") repeat;
+  --be-key:linear-gradient(155deg,#fff6e0,#f4deb5);--be-leaf:linear-gradient(155deg,#547749,#354f33);
+  --be-leather:linear-gradient(150deg,#974b3c,#73312d 64%,#552422);
+  --be-rim:inset 0 1px #fff7de,inset 0 -1px #c3a270,0 .14rem .3rem #55371e24;
+  --be-type:"Noto Serif CJK SC","Songti SC","SimSun",serif;
+  --t2-canvas-base:#f8e8cb;--t2-home-canvas:#f5e4c5;--t2-canvas-flat:#fff5e3;
+  --t2-canvas-glow-peach:#edddc1;--t2-canvas-glow-cream:#fcf3d8;--t2-canvas-wash:linear-gradient(150deg,#f3e2c1,#fff5e0 60%,#f4e2c2);--t2-canvas:var(--be-stock);
+  --t2-coastal-canvas:var(--t2-canvas-wash);--t2-coastal-card:var(--be-key);--t2-coastal-stage:#efe2cb;
+  --t2-coastal-pill-bg:#e2e8d9;--t2-coastal-pill-ink:#3b5640;--t2-coastal-muted:#655a4c;
+  --t2-surface:#fff6e4;--t2-surface-soft:#faf0de;--t2-surface-peach:var(--be-key);
+  --t2-well:#f1e3c9;--t2-well-soft:#fbf1da;--t2-well-hover:#f0e1c2;--t2-well-active:#e8d4af;--t2-track:#e9dbc5;
+  --t2-ink:var(--be-ink);--t2-ink-2:var(--be-sub);--t2-muted:#6b5948;--t2-faint:#746755;--t2-line:#e0caab;--t2-line-strong:var(--be-edge);
+  --t2-glass:#fff5e2f5;--t2-glass-border:#d6bc94;--t2-grabber:#a28564;
+  --t2-accent:#863b32;--t2-accent-strong:#752d2b;--t2-accent-deep:#632324;--t2-accent-soft:#f6e4cd;--t2-accent-soft-2:#f1d8bb;--t2-accent-border:#c49774;
+  --t2-cta:var(--be-leather);--t2-cta-press:linear-gradient(#6f2c29,#55211f);
+  --t2-cta-shadow:inset 0 1px #dbab74,inset 0 -2px #582321,0 .12rem .3rem #56211e38;--t2-cta-shadow-sm:inset 0 1px #d5a16c,0 1px #6d2724;
+  --t2-peach-bg:#f7e3d3;--t2-peach-tint:#fff0dd;--t2-peach-ink:#89392c;--t2-peach-edge:#cf9e7a;
+  --t2-mint-bg:#e1ecd6;--t2-mint-soft:#edf4e5;--t2-mint-ink:#2e603a;--t2-mint-edge:#a4b890;--t2-mint-cta:var(--be-leaf);
+  --t2-sky-bg:#e2ebea;--t2-sky-soft:#eff5ef;--t2-sky-ink:#365957;--t2-sky-edge:#a5bcb2;
+  --t2-butter-bg:#f7e8bd;--t2-butter-soft:#fff4d7;--t2-butter-ink:#705024;--t2-butter-edge:#ccb37a;
+  --t2-lavender-bg:#ede6e5;--t2-lavender-ink:#694753;--t2-lavender-edge:#c1a6ae;
+  --t2-danger:#a7372c;--t2-danger-ink:#8c2e26;--t2-danger-soft:#fbe5d5;
+  --t2-scrim:rgb(40 32 26 / .44);--t2-scrim-strong:rgb(39 30 24 / .56);
+  --t2-shadow-card:0 .14rem .38rem #5b3b2324;--t2-shadow-soft:0 .1rem .24rem #52351f24;
+  --t2-focus-ring:0 0 0 3px #39613e66;--t2-r-sm:.38rem;--t2-r-md:.55rem;--t2-r-lg:.8rem;--t2-r-card:.86rem;
+}
+html[data-ledger-theme="theme-bagend-arkenstone"] .be-stamp {width:1.45em;height:1.45em;object-fit:contain;margin-inline-end:.35em;vertical-align:-.33em;pointer-events:none}
+html[data-ledger-theme="theme-bagend-arkenstone"] .toast {background:#3c3628;border:1px solid #bc965e;color:#fff6df}
+html[data-ledger-theme="theme-bagend-arkenstone"] :is(.profile-icon.be-illustration,.be-illustration img) {background:none;box-shadow:none;border:0}
+html[data-ledger-theme="theme-bagend-arkenstone"] .be-illustration img {width:100%;height:100%;object-fit:contain;pointer-events:none}
+

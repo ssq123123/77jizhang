@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 546 38" preserveAspectRatio="none">
+  <defs>
+    <radialGradient id="dimJelly" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#c6d7e6" stop-opacity="0.52"/>
+      <stop offset="65%" stop-color="#7f95a8" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#4e6375" stop-opacity="0.56"/>
+    </radialGradient>
+    <g id="dimBear" transform="scale(0.92)">
+      <circle cx="-8.5" cy="-12.5" r="4.6" fill="url(#dimJelly)" stroke="#a8bdd0" stroke-opacity="0.48" stroke-width="1"/>
+      <circle cx="8.5" cy="-12.5" r="4.6" fill="url(#dimJelly)" stroke="#a8bdd0" stroke-opacity="0.48" stroke-width="1"/>
+      <rect x="-12" y="-1" width="24" height="17" rx="8.5" fill="url(#dimJelly)" stroke="#a8bdd0" stroke-opacity="0.44" stroke-width="1"/>
+      <circle cx="-11.5" cy="4" r="4" fill="url(#dimJelly)"/>
+      <circle cx="11.5" cy="4" r="4" fill="url(#dimJelly)"/>
+      <circle cx="-7.5" cy="14.5" r="4.8" fill="url(#dimJelly)" stroke="#a8bdd0" stroke-opacity="0.42" stroke-width="0.9"/>
+      <circle cx="7.5" cy="14.5" r="4.8" fill="url(#dimJelly)" stroke="#a8bdd0" stroke-opacity="0.42" stroke-width="0.9"/>
+      <ellipse cx="0" cy="-6.5" rx="10.8" ry="9" fill="url(#dimJelly)" stroke="#b8cce0" stroke-opacity="0.5" stroke-width="1"/>
+      <ellipse cx="-3.8" cy="-10" rx="3.4" ry="1.6" fill="#ffffff" fill-opacity="0.3" transform="rotate(-18 -3.8 -10)"/>
+      <ellipse cx="-3.5" cy="5.5" rx="3.8" ry="2.2" fill="#ffffff" fill-opacity="0.2"/>
+    </g>
+  </defs>
+  <use href="#dimBear" x="21" y="19"/>
+  <use href="#dimBear" x="63" y="19"/>
+  <use href="#dimBear" x="105" y="19"/>
+  <use href="#dimBear" x="147" y="19"/>
+  <use href="#dimBear" x="189" y="19"/>
+  <use href="#dimBear" x="231" y="19"/>
+  <use href="#dimBear" x="273" y="19"/>
+  <use href="#dimBear" x="315" y="19"/>
+  <use href="#dimBear" x="357" y="19"/>
+  <use href="#dimBear" x="399" y="19"/>
+  <use href="#dimBear" x="441" y="19"/>
+  <use href="#dimBear" x="483" y="19"/>
+  <use href="#dimBear" x="525" y="19"/>
+</svg>

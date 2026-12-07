@@ -1,0 +1,253 @@
+html[data-ledger-theme="theme-arles-sunflowers"] {
+  --ar-ink: #30291e;
+  --ar-blue: #254e8a;
+  --ar-terra: #ac401a;
+  --ar-green: #286345;
+  --ar-paper: #fffaf0 url('/web/themes/theme-arles-sunflowers/art/rag-paper.webp') center / 7rem repeat;
+  --ar-canvas: #fbf4e4 url('/web/themes/theme-arles-sunflowers/art/rag-paper.webp') center / 9rem repeat;
+  --ar-keyline: inset 0 0 0 2px #fffdf8ba, 0 1px 3px #8b713924;
+  --ar-enamel: linear-gradient(148deg,#4974aa,#28558e 51%,#204678);
+  --t2-canvas-base: #fff9ec; --t2-home-canvas: #fff8e9; --t2-canvas-flat: #fffbf3;
+  --t2-canvas: var(--ar-canvas); --t2-canvas-wash: linear-gradient(130deg,#f5ecd4,#fffaf0 48%,#f8edcf);
+  --t2-canvas-glow-peach: #f7e6bb; --t2-canvas-glow-cream: #f7f0d8;
+  --t2-coastal-canvas: var(--ar-canvas); --t2-coastal-card: var(--ar-paper);
+  --t2-coastal-stage: linear-gradient(145deg,#e4ebef,#fff9e7 79%);
+  --t2-coastal-pill-bg: #e1ebf3; --t2-coastal-pill-ink: var(--ar-blue); --t2-coastal-sec-bg: #f6ecd6;
+  --t2-coastal-sec-ink: #5b503e; --t2-coastal-muted: #6d6252;
+  --t2-surface: #fffdf6; --t2-surface-soft: #fff9ec; --t2-surface-peach: linear-gradient(116deg,#fff3d9,#fffbf1 68%);
+  --t2-well: #f5edd9; --t2-well-soft: #faf3e5; --t2-well-hover: #f0e4c8; --t2-well-active: #e9d8b4;
+  --t2-track: #eadfc5; --t2-glass: #fffbf1f2; --t2-glass-border: #e7d7b3;
+  --t2-ink: var(--ar-ink); --t2-ink-2: #554b3c; --t2-muted: #6c614f; --t2-faint: #807464;
+  --t2-line: #e9dfcb; --t2-line-strong: #cfbd96;
+  --t2-accent: #2e578e; --t2-accent-strong: var(--ar-blue); --t2-accent-deep: #193d72;
+  --t2-accent-soft: #e6eef5; --t2-accent-soft-2: #d5e4ee; --t2-accent-border: #aac0d5;
+  --t2-cta: var(--ar-enamel); --t2-cta-press: linear-gradient(145deg,#315d93,#1c4177);
+  --t2-cta-shadow: 0 3px 7px #29466a38,inset 0 1px #93aec8; --t2-cta-shadow-sm: 0 1px 2px #29466a30;
+  --t2-focus-ring: 0 0 0 3px #315c8c40;
+  --t2-peach-bg: #f9e4c9; --t2-peach-tint: #fff3e3; --t2-peach-ink: #96421d; --t2-peach-edge: #dec1a0;
+  --t2-mint-bg: #e4efd9; --t2-mint-soft: #f2f7eb; --t2-mint-ink: var(--ar-green); --t2-mint-edge: #b3c79b;
+  --t2-mint-cta: linear-gradient(130deg,#5e8555,#326448); --t2-mint-shadow: 0 3px 6px #4b65372a;
+  --t2-sky-bg: #e2ebf3; --t2-sky-soft: #f0f5f7; --t2-sky-ink: #315c8e; --t2-sky-edge: #a2bbcd;
+  --t2-butter-bg: #fff0c6; --t2-butter-soft: #fff6dc; --t2-butter-ink: #805b1f; --t2-butter-edge: #dac38b;
+  --t2-butter-fill: #d89b35; --t2-butter-cta: linear-gradient(125deg,#e4bc64,#c1882d);
+  --t2-lavender-bg: #e8e7f1; --t2-lavender-ink: #545575; --t2-lavender-edge: #b7b5c9;
+  --t2-danger: #ad3e20; --t2-danger-press: #91331e; --t2-danger-soft: #fff0de; --t2-danger-ink: #95351c;
+  --t2-danger-shadow: 0 3px 6px #83432324; --t2-grabber: #d9c596;
+  --t2-shadow-card: 0 3px 8px #6e593125, inset 0 1px #fffdf5;
+  --t2-shadow-soft: 0 2px 4px #6f592018; --t2-shadow-pill: inset 0 1px white, 0 1px 3px #75552725;
+  --t2-shadow-inset: inset 0 1px 3px #735c3420; --t2-shadow-modal: 0 -3px 15px #40341e25;
+  --hm-brand-tint: #eff4f7; --t2-scrim: #302b2566; --t2-scrim-strong: #302b2585;
+  --t2-heatmap-coral: #a43e1d; --t2-heatmap-peach: #eeb77b; --t2-heatmap-mint: #60855e; --t2-heatmap-empty: #efe4c9;
+  --t2-r-card: 1.15rem; --t2-r-sheet: 1.4rem;
+}
+.native-app [data-arles-desk="journal"] { --ar-emblem: url('art/journal.webp'); }
+.native-app [data-arles-desk="calendar"] { --ar-emblem: url('art/easel-calendar.webp'); }
+.native-app [data-arles-desk="harvest"] { --ar-emblem: url('art/stats.webp'); }
+.native-app [data-arles-desk="chest"] { --ar-emblem: url('art/chest.webp'); }
+.native-app [data-arles-desk="wishes"] { --ar-emblem: url('art/wishes.webp'); }
+.native-app [data-arles-desk="tools"] { --ar-emblem: url('art/calculator.webp'); }
+.native-app [data-arles-desk="cabinet"] { --ar-emblem: url('art/sunflowers.webp'); }
+.native-app [data-arles-desk="archive"] { --ar-emblem: url('art/archive.webp'); }
+
+/* The same painted edge belongs to each real page, not to a second set of screens. */
+.native-app .workspace .screen[data-arles-desk],
+.native-app :is(.tab-window, .ledger-scroll, .plan-window, .profile-window, .stats-window) {
+  background: var(--ar-canvas); color: var(--ar-ink);
+}
+.native-app .screen[data-arles-desk] > header,
+.native-app #ledger .v21-header {
+  background: var(--ar-paper); border-bottom: 1px solid var(--t2-line-strong);
+}
+.native-app [data-arles-desk] > header > h1:not(:has(button))::before {
+  content: ""; display: inline-block; inline-size: 1.48em; block-size: 1.35em;
+  margin-inline-end: .24em; vertical-align: -.26em; background: var(--ar-emblem) center / contain no-repeat;
+}
+.native-app [data-arles-desk] :is(.card,.stats-card,.assets-overview,.plan-section .card,.profile-section,
+  .sl-deck-sheet,.ia-deck-sheet,.gs-deck-sheet,.rb-sheet,.gs-sheet,.cp-preset-sheet,.ws-sheet,
+  .mr2-ticket-card,.se-ticket,.wish-editor-sheet,.payment-kinds-card,.bc-hero-card,.pp-cockpit-card) {
+  background: var(--ar-paper); border: 1px solid var(--t2-line-strong); box-shadow: var(--ar-keyline);
+}
+.native-app [data-arles-desk] :is(.sl-summary-panel,.gs-summary-panel,.ia-summary-panel,.stats-overview-window,
+  .assets-stage-upper,.bc-hero-stage,.cc-stage,.pp-cockpit-stage,.cp-cockpit-stage,.ws-stage,.gs-ask-stage,.gs-obj-stage) {
+  background: linear-gradient(105deg,#fff9ec 33%,#fff9edf2 61%,#fff6e14d),
+    url('art/panorama.webp') center 64% / cover; border-color: #ceb47b;
+}
+.native-app [data-arles-desk] :is(.sl-summary-head,.gs-summary-head,.ia-summary-head,.rb-stage-head,.gs-sheet-head) {
+  border-block-end: 1px solid var(--t2-line);
+}
+.native-app [data-arles-desk] :is(.sl-summary-brand,.gs-summary-brand,.ia-summary-brand,.rb-stage-dot,.ws-hero-foot) { color: var(--ar-blue); }
+.native-app [data-arles-desk] :is(.sl-empty-stage,.gs-empty-stage,.cp-onboard-card,.ia-empty-stage,.ca-empty-box) {
+  background: var(--ar-paper); border: 1px dashed #c4ab74;
+}
+.native-app [data-arles-desk] :is(.bc-hero-amount,.cc-hero-figure-row,.pp-hero-amount,.ws-hero-amount,
+  .cp-hero-amount,.assets-net,.sl-summary-metrics,.gs-summary-metrics,.ia-summary-metrics,.stats-hero-copy) {
+  font-variant-numeric: tabular-nums;
+}
+.native-app [data-arles-desk] :is(.rb-row,.payment-list-row,.ca-books-row,.wish-record-row,.assets-row,.gs-bento-tile,.ia-track) {
+  border-color: var(--t2-line);
+}
+.native-app [data-arles-desk] :is(.card,.gs-sheet,.rb-sheet,.sl-deck-sheet,.ia-deck-sheet,.gs-deck-sheet) :is(input, textarea, select),
+.native-app :is(#sheet,#record-panel) :is(input:not([type="checkbox"]):not([type="radio"]),textarea,select) {
+  color: var(--ar-ink); border-color: #d3bf98; caret-color: var(--ar-blue); accent-color: var(--ar-blue);
+}
+.native-app .workspace :is(button,[role="button"],input,textarea,select):focus-visible,
+.native-app :is(#sheet,#manual-panel,#record-panel) :is(button,input,select,textarea):focus-visible {
+  outline: 2px solid var(--ar-blue); outline-offset: 2px;
+}
+
+/* A bound cotton-paper ledger. The total and transaction text sit on uninterrupted stock. */
+.native-app #ledger .ledger-folder-edge, #manual .manual-folder-edge {
+  background: linear-gradient(100deg,#f3d893,#e7cb87 55%,#bda569); border-color: #cba85d;
+}
+.native-app #ledger .ledger-paper, .native-app #manual .manual-folder-paper {
+  background: var(--ar-paper); border-color: #cfb783; box-shadow: var(--ar-keyline);
+}
+.native-app #ledger .ledger-masthead-wrap {
+  background: url('art/wheat-corner.webp') right bottom / min(27%,7rem) auto no-repeat;
+}
+.native-app #ledger .ledger-leaf.active, .native-app #ledger .ledger-leaf[aria-pressed="true"] {
+  color: #fffdf6; background: var(--ar-enamel); border-color: var(--ar-blue);
+}
+.native-app #ledger .transaction { background-color: transparent; border-block-end-color: var(--t2-line); }
+.native-app #ledger .date-line { color: #61543e; border-color: #ddc89b; }
+.native-app #ledger .date-line strong, .native-app #ledger .balance-number { color: var(--ar-ink); }
+.native-app #ledger #ledger-stats { color: var(--ar-blue); background-color: #e6edf2; }
+.native-app #stats #stats-label::before {
+  content: ""; display: inline-block; flex: 0 0 1.7em; height: 1.45em;
+  background: url('art/stats.webp') center / contain no-repeat;
+}
+.native-app #stats #stats-total { color: var(--ar-ink); font-variant-numeric: tabular-nums; }
+.native-app #account-add .account-add-card, .native-app #backup-center .import-hero-stage {
+  background: var(--ar-paper); border: 1px solid #d6bd8a; box-shadow: var(--ar-keyline);
+}
+.native-app #account-add .account-kind-option[aria-pressed="true"] {
+  border-color: var(--ar-blue); background-color: #e5edf1; color: var(--ar-blue);
+}
+.native-app #ledger .empty-state::before, .native-app .empty-state::before {
+  background: transparent url('art/archive.webp') center / contain no-repeat; box-shadow: none; content: "";
+}
+.native-app #ledger:not(.expense-detail) .balance-number::after {
+  content: ""; float: right; inline-size: 17%; max-inline-size: 4rem; block-size: 1.07em;
+  background: url('art/journal.webp') right center / contain no-repeat; pointer-events: none;
+}
+.native-app :is(.wish-error,.hub-error,.stats-status.is-error,.ia-error,.selection-empty[role="alert"],#theme-apply-error) {
+  color: #923d24; border-color: #debba1; background-color: #fff4e9;
+}
+.native-app #record-panel .record-page, .native-app .record-page-toolbar, .native-app #record-panel .record-paper { background: var(--ar-paper); }
+.native-app #record-panel .voucher-card {
+  border: 1px solid #d4b87e; background: var(--ar-paper); box-shadow: var(--ar-keyline);
+}
+.native-app #record-panel .voucher-upper {
+  background: linear-gradient(106deg,#fff9ec 41%,#fff9edaf 73%,#fff6e236),
+    url('art/panorama.webp') right center / cover; border-color: #d7bd8d;
+}
+.native-app #record-panel .voucher-watermark { color: #a98b4d; }
+.native-app #record-panel .voucher-medallion { background: #f7eed8; border-color: #c4a465; }
+.native-app #record-panel :is(.record-page-total,.voucher-title-wrap) { color: var(--ar-ink); }
+.native-app #record-panel .voucher-upper.is-income .record-page-total { color: var(--ar-green); }
+
+/* Entry remains the existing form with the existing calculator and submit action. */
+.native-app #manual .manual-toolbar { background: var(--ar-paper); border-color: #d6c399; }
+.native-app #manual .manual-stage { background: var(--ar-paper); border-color: #e0cb9e; }
+.native-app #manual .manual-hero-ring {
+  background: radial-gradient(ellipse,#fff9e1 37%,#ecd69f 70%,#b68f49);
+  box-shadow: inset 0 0 0 2px #fdf5df, 0 1px 2px #86713d55;
+}
+.native-app #manual :is(.manual-hero-swap-chip,.manual-ctx-pill,.manual-kp-chip) { color: #52462e; background: #fbf1d8; border-color: #d6bf88; }
+.native-app #manual .manual-amount-value, .native-app #manual .manual-amount-pretty { color: var(--ar-ink); font-variant-numeric: tabular-nums; }
+.native-app #manual .manual-hero-edit-badge { color: white; background: var(--ar-blue); }
+.native-app #manual [data-manual-category][aria-pressed="true"],
+.native-app .category-icon-tile[aria-pressed="true"], .native-app .category-icon-tile.is-selected {
+  background: #edf2f4; box-shadow: inset 0 0 0 2px #38619a; color: #21477d;
+}
+.native-app #manual [data-manual-category][aria-pressed="true"] .category-image { filter: drop-shadow(0 1px 1px #8b6d3a46); }
+.native-app #manual .manual-keypad-dock {
+  border-block-start: 2px solid #b39869;
+  background: linear-gradient(130deg,#eee1c3,#f9f0d9 48%,#e8d7b3);
+}
+.native-app #manual .manual-kp-key {
+  color: var(--ar-ink); background: linear-gradient(#fffef9,#fff9e9);
+  border: 1px solid #d2bc90; box-shadow: inset 0 1px white, 0 2px #ba9d67;
+  font-variant-numeric: tabular-nums;
+}
+.native-app #manual .manual-kp-key.is-op { color: #274b7b; background: #e5edf1; border-color: #adbfcd; box-shadow: 0 2px #94a7b5; }
+.native-app #manual .manual-kp-key.is-back { color: #804425; background: #f5e6cd; border-color: #d4bc95; }
+.native-app #manual .manual-kp-key:active { box-shadow: inset 0 1px 3px #927d523d; }
+.native-app #manual :is(.manual-kp-chip.is-active,.manual-kp-chip[aria-pressed="true"]) { color: #fffdf7; background: var(--ar-enamel); border-color: #224779; }
+.native-app #manual button.manual-kp-submit { color: #fff9d8; background: var(--ar-enamel); border: 1px solid #264b79; box-shadow: inset 0 1px #95acc7,0 2px #17365e; }
+.native-app #manual button.manual-kp-submit[data-kp-mode="equals"] { background: #806020; border-color: #624818; }
+.native-app #manual button.manual-kp-submit:disabled { opacity: .52; }
+.native-app #manual #manual-import .manual-ai-orb { background: #f5ead1 url('art/camera.webp') center / contain no-repeat; }
+.native-app #manual #pf-manual-voice-btn .manual-ai-orb { background: #efe5c8 url('art/microphone.webp') center / contain no-repeat; }
+.native-app #manual #manual-smart-trigger .manual-ai-orb { background: #e7ecea url('art/calculator.webp') center / contain no-repeat; }
+.native-app #manual .manual-ai-orb > svg { visibility: hidden; }
+
+/* Cashflow calendar, record-day and account lists keep their live counts, checks and statuses. */
+.native-app #sheet, .native-app #permissions, .native-app .sheet-heading {
+  background: var(--ar-paper); color: var(--ar-ink); border-color: var(--t2-line-strong);
+}
+.native-app #sheet .selection-option, .native-app #sheet .t2-picker-trigger {
+  border-color: #e0cda6; color: var(--ar-ink); background-color: #fffbf1;
+}
+.native-app #sheet .selection-option[aria-checked="true"],
+.native-app #sheet .selection-option[aria-selected="true"],
+.native-app #sheet .selection-option.is-selected { border-color: var(--ar-blue); background: #e8f0f5; color: var(--ar-blue); }
+.native-app #sheet .selection-check { color: var(--ar-blue); }
+.native-app #theme-two-picker[open] {
+  background: var(--ar-paper); border: 1px solid #ceaf71; box-shadow: var(--t2-shadow-modal);
+}
+.native-app #theme-two-picker .sheet-heading, .native-app #sheet .action-confirm-art {
+  background: var(--ar-paper); border-color: #dfcea8;
+}
+.native-app #theme-two-picker .t2-picker-actions,
+.native-app #sheet .action-confirm-actions { border-block-start-color: #ddc89e; }
+.native-app :is(#theme-two-picker,#sheet) .t2-wheel-lens {
+  background-color: #e1ebf169; border-block: 1px solid #8ca7bd;
+}
+.native-app :is(#theme-two-picker,#sheet) .t2-cal-day.is-today { border-color: #bb963d; }
+.native-app :is(#theme-two-picker,#sheet) .t2-cal-day:is(.is-selected,[aria-selected="true"]) {
+  background: var(--ar-enamel); color: #fffaf0;
+}
+.native-app .category-icon-search { background-color: #fffaf0; border-color: #d8c194; }
+.native-app .category-icon-groups [aria-pressed="true"] { color: #fff9dc; background: var(--ar-enamel); }
+.native-app #sheet.month-grid-picker .almanac-canopy {
+  background: linear-gradient(110deg,#fffbef 19%,#fffbefed 67%,#fff7db88),
+    url('art/panorama.webp') center 57% / cover; border-color: #d8c090;
+}
+.native-app #sheet .month-grid-cell { border-color: #ddccac; background-color: #fffcf5; }
+.native-app #sheet .month-grid-cell:is(.is-selected,[aria-pressed="true"],[aria-selected="true"]) {
+  background: var(--ar-enamel); border-color: #254d80; color: white; box-shadow: inset 0 1px #94aac6;
+}
+.native-app #sheet .month-grid-cell.is-selected :is(strong,span,small) { color: inherit; }
+.native-app :is(.t2-picker-trigger,.selection-choice,.t2-day-grid-picker button) { accent-color: var(--ar-blue); }
+.native-app .toast { background: #35332a; color: #fffaf0; border: 1px solid #ba9961; }
+.arles-posted-seal { inline-size: 1.35em; block-size: 1.25em; object-fit: contain; vertical-align: -.28em; margin-inline-end: .35em; }
+
+.native-app #plans :is(.plan-goals-toggle,.plan-pill), .native-app .wish-head-pill { color: #66502b; background: #fff1cb; border-color: #d9c28f; }
+.native-app .wish-postcard, .native-app .wish-postcard-body, .native-app .payment-list-card { background: var(--ar-paper); border-color: var(--t2-line-strong); }
+.native-app .wish-cover-scene { background: url('art/panorama.webp') center 62% / cover; }
+.native-app #settings .profile-account-wrap {
+  background: linear-gradient(100deg,#fffbef 12%,#fff6dfeb 63%,#fff6df45),
+    url('art/panorama.webp') center 60% / cover; border: 1px solid #c9b180; box-shadow: var(--ar-keyline);
+}
+.native-app #settings .profile-account, .native-app #settings .profile-tool { background-color: transparent; }
+.native-app #settings .profile-avatar { object-fit: contain; background: #fcf3de; border-color: #d9be81; }
+.native-app #settings .profile-icon.arles-profile-icon {
+  object-fit: contain; background: transparent; border: 0; border-radius: 0; padding: 0; box-shadow: none;
+}
+.native-app #settings .profile-tool { border-color: var(--t2-line); }
+.native-app .profile-tool-meta, .native-app #settings .profile-assets-sub { color: var(--t2-muted); }
+.native-app #settings .profile-assets-showcase { background: linear-gradient(105deg,#ffffff00,#f5e8c559); }
+.native-app [data-arles-desk] :is(.dp-hero-card,.dp-card,.ab-chapter-card,.ab-release-card,.mr2-card,
+  .t2-ms-shelf-card,.t2-ms-hero,.import-step-card,.import-white-card) {
+  background: var(--ar-paper); border-color: var(--t2-line-strong); box-shadow: var(--ar-keyline);
+}
+.native-app .sms-sheet :is(.permission-intro,.permission-privacy,.permission-steps) { background-color: var(--t2-surface-soft); border-color: #ddc99f; }
+.native-app .sms-sheet .permission-cta { background: var(--ar-enamel); color: #fffdf6; }
+html[data-ledger-theme="theme-arles-sunflowers"] .fu-stage-peach,
+html[data-ledger-theme="theme-arles-sunflowers"] .fu-choice-sheet { background: var(--ar-paper); color: var(--ar-ink); }
+.native-app #themes .t2-studio-head { border-color: #d7c49d; }
+.native-app #theme-preview[data-preview-theme="theme-arles-sunflowers"] .t2-preview-stage { background: #f8f1e0; }
+@media (max-width:360px) {
+  .native-app [data-arles-desk] > header > h1:not(:has(button))::before { inline-size: 1em; margin-inline-end: .1em; }
+}

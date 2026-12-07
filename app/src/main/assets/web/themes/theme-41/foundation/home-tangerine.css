@@ -1,0 +1,920 @@
+/* Theme 41 ("娜美的橘子园与贝利") Home & Bottom Dock Rebuild — calibrated to 768x1376 design master */
+html[data-ledger-theme="theme-41"],
+html[data-ledger-theme="theme-41"] #first-use {
+  --nt: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --nt-sea-svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='204' viewBox='0 0 220 204' fill='none'%3E%3Cg stroke='%23448295' opacity='.17' stroke-width='.65'%3E%3Cpath d='M0 33h220M0 78h220M0 123h220M0 168h220M31 0v204M76 0v204M121 0v204M166 0v204M211 0v204'/%3E%3Cpath d='m0 162 18-9 5-8 16-1 6-12 13-7-5-6 2-5 15-2 10-8 20-1 10-12 16-5 5-13 12-2 10-13 15-1 5-12 17-3 5-11 25-4M0 174l19-12 10-11 13-1 9-14 15-7-4-11 12 1 19-11 13-1 9-12 20-7 4-11 10-1 12-13 16-3 7-12 12-2 6-10 18-3'/%3E%3C/g%3E%3Cg transform='translate(166 141)' stroke='%23779ca4' opacity='.36' stroke-width='.8'%3E%3Ccircle r='20'/%3E%3Ccircle r='15' stroke-dasharray='1 3'/%3E%3Cpath d='m0-29 5 23 16 6-16 5-5 24-5-24-16-5 16-6z'/%3E%3Cpath d='M0-29v29L-5-6zM21 0H0l5 5zM0 29V0l-5 5z' fill='%23779ca4'/%3E%3C/g%3E%3C/svg%3E");
+  --n-chart: var(--nt-sea-svg) right top / 12rem repeat, linear-gradient(147deg, #e7f5f6, #fffaf0 65%, #f9ebcf);
+  --n-paper: linear-gradient(110deg, #fffcf6e6, #fff8ecd9), var(--nt-sea-svg) center / 11rem, #fff9ed;
+  --t2-canvas: var(--n-chart);
+  --t2-surface-peach: var(--n-paper);
+  --nt-sky: url('../assets/home-tangerine/deck-sky.webp');
+  --nt-sky-h: calc(338 * var(--nt));
+  --nt-rigging-h: calc(166 * var(--nt));
+  --nt-ocean-top: #186898;
+  --nt-ocean-deep: #13527b;
+  --nt-ink: #171e27;
+  --nt-tangerine: linear-gradient(180deg, #ffa63a 0%, #f49328 56%, #e17811 100%);
+  --nt-nav-h: max(56px, calc(110 * var(--nt)));
+  --budget-nav-clearance: calc(var(--nt-nav-h) + 2.2rem);
+}
+
+/* 1. Top Scenic Header mirrored behind .tab-window.home-window & .tangerine-rigging */
+html[data-ledger-theme="theme-41"] .tab-window.home-window {
+  --n-scenery: var(--nt-sky);
+  --hub-wash: var(--nt-ocean-top);
+  --home-status-tint: transparent;
+  background:
+    var(--nt-sky) center top / min(100%, var(--native-page-max-width, 560px)) var(--nt-sky-h) no-repeat,
+    var(--nt-ocean-top);
+}
+@supports (background-image: image-set(url('../assets/deck.webp') 2x)) {
+  html[data-ledger-theme="theme-41"] .tab-window.home-window {
+    --n-scenery: var(--nt-sky);
+  }
+}
+
+#home.service-home {
+  --hub-edge: calc(30 * var(--nt));
+  --hub-gap: calc(15 * var(--nt));
+  --hub-search-height: calc(154 * var(--nt));
+  background: transparent;
+  color: var(--nt-ink);
+}
+
+#home.service-home .tangerine-rigging {
+  display: block;
+  block-size: max(0px, calc(var(--nt-rigging-h) - var(--home-status-inset, 0px)));
+  background: var(--nt-sky) center calc(0px - var(--home-status-inset, 0px)) / 100% var(--nt-sky-h) no-repeat;
+  pointer-events: none;
+}
+
+/* 2. Search Zone & Quick Rail over Sparkling Turquoise Sea Water */
+#home.service-home .hub-search-zone {
+  padding: 0 var(--hub-edge) calc(8 * var(--nt));
+  gap: calc(9 * var(--nt));
+  background:
+    var(--nt-sky) center calc(0px - var(--nt-rigging-h)) / 100% var(--nt-sky-h) no-repeat,
+    linear-gradient(180deg, #2ba7dd 0%, #1d7eb3 100%);
+}
+
+#home.service-home .hub-search-capsule {
+  position: relative;
+  isolation: isolate;
+  min-height: max(38px, calc(74 * var(--nt)));
+  padding: calc(7 * var(--nt)) calc(14 * var(--nt)) calc(7 * var(--nt)) calc(20 * var(--nt));
+  gap: calc(9 * var(--nt));
+  border: calc(8 * var(--nt)) solid transparent;
+  border-radius: 999px;
+  border-image: url('../assets/home-tangerine/rope-pill.svg') 38 42 fill / calc(37 * var(--nt)) calc(40 * var(--nt)) round;
+  background: transparent;
+  box-shadow: none;
+  filter: drop-shadow(0 calc(3 * var(--nt)) calc(4 * var(--nt)) rgb(10 54 84 / 36%));
+}
+
+/* Braided rope loop knots on top-left and bottom-right of search capsule */
+#home.service-home .hub-search-capsule::before,
+#home.service-home .hub-search-capsule::after {
+  content: "";
+  position: absolute;
+  width: calc(16 * var(--nt));
+  height: calc(12 * var(--nt));
+  border: calc(2.4 * var(--nt)) solid #4b2b12;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f3ce91, #b87c3e);
+  pointer-events: none;
+}
+#home.service-home .hub-search-capsule::before {
+  top: calc(-9.5 * var(--nt));
+  left: calc(28 * var(--nt));
+  transform: rotate(-18deg);
+}
+#home.service-home .hub-search-capsule::after {
+  bottom: calc(-9.5 * var(--nt));
+  right: calc(28 * var(--nt));
+  transform: rotate(-18deg);
+}
+
+#home.service-home .hub-omni-icon {
+  inline-size: calc(32 * var(--nt));
+  block-size: calc(32 * var(--nt));
+  background: transparent;
+  color: #4f331a;
+}
+
+#home.service-home .hub-omni-icon svg {
+  inline-size: calc(28 * var(--nt));
+  block-size: calc(28 * var(--nt));
+}
+
+#home.service-home .hub-omni-icon svg path:last-child {
+  display: none;
+}
+
+#home.service-home .hub-omni-copy,
+#home.service-home .hub-omni-copy b {
+  color: #2c1d10;
+  font-size: max(10.5px, calc(24 * var(--nt)));
+  font-weight: 720;
+  letter-spacing: -.015em;
+}
+
+#home.service-home .hub-omni-cta {
+  height: max(24px, calc(48 * var(--nt)));
+  padding: 0 calc(21 * var(--nt));
+  border: 1.5px solid #c5650b;
+  border-radius: 999px;
+  background: var(--nt-tangerine);
+  color: #ffffff;
+  font-size: max(11px, calc(24 * var(--nt)));
+  font-weight: 780;
+  box-shadow: inset 0 1px 0 #ffd89b, 0 1px 2px rgb(125 58 8 / 34%);
+}
+
+#home.service-home .hub-quick-rail {
+  gap: calc(9 * var(--nt));
+  padding: 0 calc(6 * var(--nt));
+  align-items: center;
+}
+
+#home.service-home .hub-rail-label {
+  margin: 0 calc(2 * var(--nt)) 0 0;
+  padding: 0 calc(4 * var(--nt));
+  background: transparent;
+  border-radius: 0;
+  color: #0e1a24;
+  opacity: 1;
+  font-size: max(12px, calc(28.5 * var(--nt)));
+  font-weight: 860;
+  text-shadow:
+    0 0 5px #cbf6ff,
+    0 1.5px 0 #ffffff,
+    0 -1.5px 0 #ffffff,
+    1.5px 0 0 #ffffff,
+    -1.5px 0 0 #ffffff;
+}
+
+#home.service-home .hub-rail-chip {
+  min-height: max(25px, calc(54 * var(--nt)));
+  padding: 0;
+}
+
+#home.service-home .hub-rail-face {
+  height: max(24px, calc(52 * var(--nt)));
+  padding: 0 calc(19 * var(--nt));
+  border: calc(5.5 * var(--nt)) solid transparent;
+  border-radius: 999px;
+  border-image: url('../assets/home-tangerine/rope-pill.svg') 38 42 fill / calc(26 * var(--nt)) calc(29 * var(--nt)) round;
+  background: transparent;
+  color: #1e150c;
+  font-size: max(10.5px, calc(23 * var(--nt)));
+  font-weight: 760;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 2px rgb(10 54 84 / 30%));
+}
+
+#home.service-home .hub-rail-face :is(i, svg) {
+  display: none;
+}
+
+/* 3. Four Primary Riveted Teakwood Ship-Deck Plaques (Labels on TOP, Artwork BELOW) */
+#home.service-home .hub-primary {
+  padding: calc(4 * var(--nt)) var(--hub-edge) calc(12 * var(--nt));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: calc(13 * var(--nt));
+  align-items: stretch;
+  background: linear-gradient(180deg, #1b7cb3 0%, var(--nt-ocean-top) 100%);
+}
+
+#home.service-home .hub-primary .hub-service {
+  flex-direction: column-reverse;
+  justify-content: space-between;
+  align-items: center;
+  min-height: calc(160 * var(--nt));
+  padding: calc(12 * var(--nt)) calc(7 * var(--nt)) calc(8 * var(--nt));
+  gap: calc(2 * var(--nt));
+  border-radius: calc(16 * var(--nt));
+  background: url('../assets/home-tangerine/plaque-wood.svg') center / 100% 100% no-repeat;
+}
+
+#home.service-home .hub-primary .hub-label {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #ffffff;
+  font-size: max(13px, calc(30.5 * var(--nt)));
+  font-weight: 860;
+  line-height: 1.15;
+  letter-spacing: .01em;
+  -webkit-text-stroke: calc(3.4 * var(--nt)) #3e200a;
+  paint-order: stroke fill;
+  text-shadow: 0 calc(2 * var(--nt)) calc(2 * var(--nt)) rgb(34 15 4 / 85%);
+}
+
+#home.service-home .hub-primary .hub-icon {
+  position: relative;
+  inline-size: 88%;
+  block-size: auto;
+  aspect-ratio: 138 / 102;
+}
+
+#home.service-home .hub-primary .hub-icon::before {
+  content: none;
+  display: none;
+}
+
+#home.service-home .hub-primary .hub-icon img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 calc(2 * var(--nt)) calc(2 * var(--nt)) rgb(36 16 4 / 45%));
+}
+
+#home.service-home .hub-badge:not([hidden]) {
+  z-index: 3;
+  left: auto;
+  right: calc(-2 * var(--nt));
+  top: calc(-34 * var(--nt));
+  min-width: max(16px, calc(28 * var(--nt)));
+  height: max(16px, calc(28 * var(--nt)));
+  border: 1.5px solid #fff6e5;
+  background: linear-gradient(180deg, #ff7938, #d94312);
+  color: #ffffff;
+  box-shadow: 0 2px 3px rgb(45 18 4 / 45%);
+}
+
+/* 4. Ocean Body & 10 Secondary Services on Nami's Sea-Chart Parchment */
+#home.service-home .hub-body {
+  padding: 0 var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: linear-gradient(180deg, var(--nt-ocean-top) 0%, #165e8c 42%, var(--nt-ocean-deep) 82%, #104368 100%);
+}
+
+#home.service-home .hub-services {
+  position: relative;
+  isolation: isolate;
+  margin: 0 0 var(--hub-gap);
+  padding: calc(15 * var(--nt)) calc(14 * var(--nt)) calc(14 * var(--nt));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: calc(8 * var(--nt)) 0;
+  border: 0;
+  border-radius: calc(16 * var(--nt));
+  box-shadow: none;
+  background: url('../assets/home-tangerine/parchment-scroll.svg') center / 100% 100% no-repeat;
+}
+
+#home.service-home .hub-services::after,
+#home.service-home .hub-cockpit-stage::after,
+html[data-ledger-theme="theme-41"] #primary-navigation.budget-nav::after {
+  content: none;
+  display: none;
+}
+
+#home.service-home .hub-services .hub-service {
+  min-height: calc(105 * var(--nt));
+  padding: calc(2 * var(--nt)) 0;
+  gap: calc(4 * var(--nt));
+  justify-content: center;
+}
+
+#home.service-home .hub-services .hub-icon {
+  position: relative;
+  inline-size: min(88%, calc(86 * var(--nt)));
+  block-size: calc(76 * var(--nt));
+}
+
+#home.service-home .hub-services .hub-icon img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 1.5px 1.5px rgb(74 44 16 / 22%));
+}
+
+#home.service-home .hub-services .hub-label {
+  color: #1c150e;
+  font-size: max(10.5px, calc(24 * var(--nt)));
+  font-weight: 760;
+  line-height: 1.2;
+}
+
+/* 5. Monthly Budget Cockpit (#hub-month-budget) — Twisted Hemp Rope Frame + Splashing Waves */
+#home.service-home .hub-cockpit {
+  margin: 0 0 var(--hub-gap);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+
+#home.service-home #hub-month-budget,
+#home.service-home .hub-cockpit[data-has-dock="false"] #hub-month-budget {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+  border: calc(15 * var(--nt)) solid transparent;
+  border-radius: calc(24 * var(--nt));
+  border-image: url('../assets/home-tangerine/rope-frame.svg') 28 fill / calc(28 * var(--nt)) round;
+  background: transparent;
+  box-shadow: none;
+  filter: drop-shadow(0 calc(4 * var(--nt)) calc(8 * var(--nt)) rgb(8 36 58 / 38%));
+}
+
+#home.service-home #hub-month-budget::before {
+  content: "";
+  position: absolute;
+  z-index: 3;
+  inset: auto calc(-26 * var(--nt)) calc(-17 * var(--nt)) calc(-28 * var(--nt));
+  height: calc(122 * var(--nt));
+  background:
+    url('../assets/home-tangerine/wave-left.webp') left bottom / auto 100% no-repeat,
+    url('../assets/home-tangerine/wave-right.webp') right bottom / auto 93% no-repeat;
+  pointer-events: none;
+}
+
+#home.service-home .hub-stage-btn {
+  position: relative;
+  z-index: 2;
+  padding: calc(10 * var(--nt)) calc(18 * var(--nt)) calc(8 * var(--nt));
+}
+
+#home.service-home .hub-stage-eyebrow {
+  gap: calc(6 * var(--nt));
+  margin-bottom: calc(3 * var(--nt));
+}
+
+#home.service-home .hub-eyebrow-left {
+  gap: calc(10 * var(--nt));
+}
+
+#home.service-home .hub-stage-title {
+  color: #111923;
+  font-size: max(14px, calc(34 * var(--nt)));
+  font-weight: 860;
+}
+
+#home.service-home .hub-status-chip {
+  height: max(18px, calc(34 * var(--nt)));
+  padding: 0 calc(13 * var(--nt));
+  border: 0;
+  border-radius: 999px;
+  font-size: max(10px, calc(22 * var(--nt)));
+  font-weight: 760;
+}
+
+#home.service-home .hub-status-chip.is-mint {
+  background: linear-gradient(180deg, #6fd2c7 0%, #52b9ae 100%);
+  color: #ffffff;
+}
+
+#home.service-home .hub-status-chip.is-butter {
+  background: #f5ba42;
+  color: #3f2609;
+}
+
+#home.service-home .hub-status-chip.is-danger {
+  background: #d94b38;
+  color: #ffffff;
+}
+
+#home.service-home .hub-stage-total {
+  color: #1a222c;
+  font-size: max(11px, calc(25.5 * var(--nt)));
+  font-weight: 700;
+}
+
+#home.service-home .hub-stage-total b {
+  color: #111923;
+  font-weight: 820;
+}
+
+#home.service-home .hub-stage-total svg {
+  width: calc(20 * var(--nt));
+  height: calc(20 * var(--nt));
+  color: #2b2117;
+}
+
+#home.service-home .hub-cp-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, .98fr) minmax(0, .88fr);
+  align-items: end;
+  gap: calc(4 * var(--nt));
+  margin-bottom: calc(4 * var(--nt));
+}
+
+#home.service-home .hub-safe-cluster {
+  display: contents;
+}
+
+#home.service-home .hub-hero-main {
+  position: relative;
+  z-index: 2;
+  padding-bottom: calc(8 * var(--nt));
+}
+
+#home.service-home .hub-hero-caption {
+  margin-bottom: calc(5 * var(--nt));
+  color: #252c35;
+  font-size: max(10.5px, calc(24 * var(--nt)));
+  font-weight: 660;
+}
+
+#home.service-home .hub-hero-figure {
+  color: #0f1b2d;
+  font-size: max(18px, calc(49 * var(--nt)));
+  font-weight: 860;
+  letter-spacing: -.03em;
+  line-height: 1;
+}
+
+#home.service-home .hub-hero-figure.is-long {
+  font-size: max(15px, calc(39 * var(--nt)));
+}
+
+#home.service-home .hub-hero-figure :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec),
+#home.service-home .hub-safe-val :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  margin: 0;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  letter-spacing: inherit;
+}
+
+#home.service-home .hub-hero-figure.is-danger {
+  color: #c63728;
+}
+
+#home.service-home .hub-clay-art,
+#home.service-home .hub-unconf-art {
+  content: url('../assets/home-tangerine/nami-chopper.webp');
+}
+
+#home.service-home .hub-clay-art {
+  position: relative;
+  z-index: 1;
+  display: block;
+  inline-size: 118%;
+  max-inline-size: none;
+  block-size: auto;
+  aspect-ratio: 258 / 137;
+  justify-self: center;
+  align-self: end;
+  margin: calc(-14 * var(--nt)) 0 0;
+  object-fit: contain;
+  filter: none;
+  pointer-events: none;
+}
+
+#home.service-home .hub-safe-plinth {
+  position: relative;
+  z-index: 2;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  margin-bottom: calc(6 * var(--nt));
+  padding: calc(7 * var(--nt)) calc(10 * var(--nt));
+  border: 1.5px solid #8a6336;
+  border-radius: calc(7 * var(--nt));
+  background: linear-gradient(180deg, #f8ebd0 0%, #efdcb3 100%);
+  box-shadow: inset 0 1px 0 #fff9ec, 0 2px 3px rgb(84 52 20 / 16%);
+  text-align: center;
+}
+
+#home.service-home .hub-safe-top {
+  justify-content: center;
+  gap: .1em;
+  margin-bottom: calc(2 * var(--nt));
+  color: #271c11;
+  font-size: max(9.5px, calc(20 * var(--nt)));
+  font-weight: 680;
+}
+
+#home.service-home .hub-safe-top em {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+#home.service-home .hub-safe-top em::before {
+  content: "·";
+  margin-right: .08em;
+}
+
+#home.service-home .hub-safe-val {
+  justify-content: center;
+  color: #131b26;
+  font-size: max(12px, calc(27.5 * var(--nt)));
+  font-weight: 820;
+}
+
+/* Golden Dotted Treasure-Map Route Bar + 8-Spoke Wooden Helm Wheel Pin */
+#home.service-home .hub-ruler-block {
+  padding: calc(3 * var(--nt)) calc(28 * var(--nt)) 0;
+}
+
+#home.service-home .hub-ruler-wrap {
+  --readout: calc(114 * var(--nt));
+  position: relative;
+  height: calc(19 * var(--nt));
+  margin: 0 var(--readout) calc(8 * var(--nt)) 0;
+}
+
+#home.service-home .hub-ruler-track {
+  position: relative;
+  height: 100%;
+  border: 1.6px solid #7d4e1d;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f6cf78 0%, #ebb347 100%);
+  box-shadow: inset 0 1px 0 #fff1be, 0 1px 2px rgb(92 56 18 / 24%);
+  overflow: hidden;
+}
+
+#home.service-home .hub-ruler-track::after {
+  content: "";
+  position: absolute;
+  inset: 0 calc(8 * var(--nt));
+  background: radial-gradient(circle, #945614 0 calc(2.1 * var(--nt)), transparent calc(2.6 * var(--nt))) left center / calc(11 * var(--nt)) 100% repeat-x;
+  pointer-events: none;
+}
+
+#home.service-home .hub-ruler-ticks {
+  display: none;
+}
+
+#home.service-home .hub-ruler-burn {
+  background: linear-gradient(90deg, #f7bf45 0%, #ef9d23 100%);
+  border-radius: 999px;
+}
+
+#home.service-home .hub-ruler-reserved {
+  background: repeating-linear-gradient(120deg, #f4c85d 0 3px, #fae39c 3px 6px);
+  box-shadow: none;
+}
+
+#home.service-home .hub-ruler-pin {
+  top: 0;
+  right: 0;
+  bottom: 0;
+  display: block;
+  transform: none;
+}
+
+#home.service-home .hub-pin-dot {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: calc(46 * var(--nt));
+  height: calc(46 * var(--nt));
+  border: 0;
+  border-radius: 0;
+  background: url('../assets/home-tangerine/helm-pin.svg') center / contain no-repeat;
+  box-shadow: none;
+  z-index: 2;
+}
+
+#home.service-home .hub-pin-tag {
+  position: absolute;
+  right: calc(0px - var(--readout));
+  top: 50%;
+  transform: translateY(-50%);
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #1a212b;
+  font-size: max(10.5px, calc(24 * var(--nt)));
+  font-weight: 760;
+}
+
+#home.service-home .hub-story-row {
+  justify-content: center;
+  gap: .1rem .28rem;
+  color: #241b12;
+  font-size: max(10px, calc(21.5 * var(--nt)));
+  font-weight: 660;
+}
+
+#home.service-home .hub-story-row :is(b, small, .hub-story-sep) {
+  color: inherit;
+  font-size: inherit;
+}
+
+/* Unconfigured Monthly Budget Cockpit */
+#home.service-home .hub-stage-btn.is-unconfigured {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: calc(12 * var(--nt));
+  min-block-size: calc(144 * var(--nt));
+  padding: calc(14 * var(--nt)) calc(22 * var(--nt));
+}
+
+#home.service-home .hub-unconf-art {
+  width: calc(148 * var(--nt));
+  height: auto;
+  aspect-ratio: 258 / 137;
+}
+
+#home.service-home .hub-unconf-title {
+  color: #141c25;
+  font-size: max(12px, calc(25 * var(--nt)));
+  font-weight: 820;
+}
+
+#home.service-home .hub-unconf-sub {
+  color: #4b3926;
+  font-size: max(10.5px, calc(20.5 * var(--nt)));
+}
+
+/* 6. Active Accounts (#hub-channel) & Pending Tasks (#hub-tasks-dock) */
+#home.service-home .hub-cockpit-seam {
+  display: none;
+}
+
+#home.service-home .hub-cockpit-dock {
+  margin-top: var(--hub-gap);
+  padding: calc(12 * var(--nt)) calc(20 * var(--nt));
+  border: 2px solid #492d16;
+  border-radius: calc(18 * var(--nt));
+  background: linear-gradient(180deg, #fcf4e3 0%, #f6e7c9 100%);
+  box-shadow: inset 0 0 0 2px #e2caa2, 0 3px 8px rgb(8 36 58 / 34%);
+}
+
+#home.service-home .hub-channel,
+#home.service-home .hub-channel[data-hub-objects] {
+  position: relative;
+  min-height: 0;
+  margin: 0;
+  padding: 0 calc(20 * var(--nt)) calc(var(--budget-nav-clearance) + .5rem);
+  border: 2px solid #492d16;
+  border-radius: calc(18 * var(--nt)) calc(26 * var(--nt)) 0 0;
+  background: linear-gradient(180deg, #fcf4e3 0%, #faeed7 48%, #f4e4c4 100%);
+  box-shadow: inset 0 0 0 2px #e2caa2, 0 -2px 10px rgb(8 36 58 / 34%);
+}
+
+/* Curled dog-ear parchment corner on top-right of #hub-channel */
+#home.service-home .hub-channel::after {
+  content: "";
+  position: absolute;
+  top: -1px;
+  right: -1px;
+  z-index: 4;
+  width: calc(26 * var(--nt));
+  height: calc(26 * var(--nt));
+  border-radius: 0 calc(24 * var(--nt)) 0 calc(12 * var(--nt));
+  background: linear-gradient(225deg, #d3a871 0%, #ebd1a4 58%, #f7e6c4 100%);
+  box-shadow: -1px 1px 2px rgb(73 45 22 / 28%);
+  pointer-events: none;
+}
+
+#home.service-home .hub-sticky-head {
+  margin: 0 calc(-18 * var(--nt)) calc(10 * var(--nt));
+  padding: calc(12 * var(--nt)) calc(18 * var(--nt)) 0;
+  border-radius: calc(16 * var(--nt)) calc(24 * var(--nt)) 0 0;
+  background: #fbf2df;
+}
+
+#home.service-home .hub-crown {
+  padding: 0;
+  margin-bottom: calc(4 * var(--nt));
+}
+
+#home.service-home .hub-crown-title {
+  color: #141c25;
+  font-size: max(14.5px, calc(33 * var(--nt)));
+  font-weight: 860;
+}
+
+#home.service-home .hub-live-pill {
+  padding: 0;
+  background: transparent;
+  color: #241b12;
+  font-size: max(11px, calc(24 * var(--nt)));
+  font-weight: 720;
+}
+
+#home.service-home .hub-live-dot {
+  width: calc(13 * var(--nt));
+  height: calc(13 * var(--nt));
+  background: #17857c;
+}
+
+#home.service-home .hub-crown-chip-face {
+  border-color: #cfa46b;
+  background: #fff6e4;
+  color: #7d4311;
+}
+
+#home.service-home .hub-crown-link {
+  color: #6b3b12;
+}
+
+#home.service-home .hub-seg-bar {
+  gap: calc(4 * var(--nt));
+  padding: 0;
+  border-bottom: 1px solid #e2cba4;
+  border-radius: 0;
+  background: transparent;
+}
+
+#home.service-home .hub-seg-btn {
+  min-width: 0;
+  height: max(26px, calc(48 * var(--nt)));
+  min-height: max(26px, calc(48 * var(--nt)));
+  padding: 0 calc(6 * var(--nt));
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #2b2117;
+  font-size: max(11px, calc(25.5 * var(--nt)));
+  font-weight: 680;
+}
+
+#home.service-home .hub-seg-btn[aria-pressed="true"] {
+  background: transparent;
+  box-shadow: inset 0 -3px 0 #172331;
+  color: #111923;
+  font-weight: 860;
+}
+
+#home.service-home .hub-seg-btn i:not([hidden]) {
+  opacity: .9;
+  font-weight: 760;
+}
+
+#home.service-home .hub-seg-btn[aria-pressed="true"] i:not([hidden]) {
+  display: inline-grid;
+  place-items: center;
+  min-width: max(16px, calc(28 * var(--nt)));
+  height: max(16px, calc(28 * var(--nt)));
+  padding: 0 calc(6 * var(--nt));
+  border-radius: 999px;
+  background: #f49328;
+  color: #ffffff;
+  opacity: 1;
+  font-size: max(10px, calc(20 * var(--nt)));
+  font-weight: 820;
+}
+
+#home.service-home :is(.hub-spotlight, .hub-ed-sheet, .hub-empty-stage) {
+  border: 1px solid #dec499;
+  border-radius: calc(16 * var(--nt));
+  background: linear-gradient(180deg, #fffaf0 0%, #f8ebd1 100%);
+  box-shadow: 0 2px 6px rgb(92 58 22 / 12%);
+}
+
+#home.service-home .hub-spot-open {
+  padding: calc(10 * var(--nt)) calc(16 * var(--nt)) calc(12 * var(--nt));
+  gap: calc(6 * var(--nt));
+}
+
+#home.service-home :is(.hub-spot-cta-face, .hub-pill-face.is-jelly, .hub-micro-pill.is-jelly) {
+  border: 1px solid #c5650b;
+  background: var(--nt-tangerine);
+  color: #ffffff;
+  box-shadow: inset 0 1px 0 #ffd89b, 0 2px 4px rgb(135 66 10 / 28%);
+}
+
+/* 7. Ship-Deck Mahogany Wood Plank Bottom Navigation (#primary-navigation) */
+html[data-ledger-theme="theme-41"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.18fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--nt-nav-h);
+  inset-block-end: 0;
+  padding: 0 1%;
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-tangerine/dock-wood.svg') center bottom / 100% 100% no-repeat;
+  box-shadow: 0 -2px 8px rgb(8 28 46 / 36%);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-41"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-41"] #primary-navigation .nav-item {
+  position: relative;
+  flex: initial;
+  display: grid;
+  place-items: center;
+  min-inline-size: 0;
+  min-block-size: 100%;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #fff6e5;
+}
+
+html[data-ledger-theme="theme-41"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-41"] #primary-navigation .nav-item .nav-face::before {
+  content: none;
+  display: none;
+}
+
+html[data-ledger-theme="theme-41"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  inset: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(3 * var(--nt));
+  width: 100%;
+  height: 100%;
+  padding: calc(14 * var(--nt)) 0 calc(6 * var(--nt));
+  transform: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-41"] #primary-navigation .nav-item:not(#manual-add) .nav-face > svg {
+  display: block;
+  width: calc(60 * var(--nt));
+  height: calc(56 * var(--nt));
+  overflow: visible;
+  stroke: none;
+  fill: none;
+  filter: drop-shadow(0 2px 2px rgb(38 18 5 / 45%));
+}
+
+html[data-ledger-theme="theme-41"] #primary-navigation .nav-face > span {
+  display: block;
+  position: static;
+  inset: auto;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: #fff7e8;
+  font-size: max(11px, calc(24 * var(--nt)));
+  font-weight: 740;
+  line-height: 1.15;
+  text-shadow: 0 1px 2px #2f1706, 0 0 3px #3e200a;
+}
+
+html[data-ledger-theme="theme-41"] #primary-navigation [aria-current="page"] .nav-face > span,
+html[data-ledger-theme="theme-41"] #primary-navigation #manual-add .nav-face > span {
+  color: #ffffff;
+  font-weight: 840;
+}
+
+html[data-ledger-theme="theme-41"] #primary-navigation #manual-add .nav-face {
+  position: relative;
+  inset: auto;
+}
+
+html[data-ledger-theme="theme-41"] #primary-navigation #manual-add .nav-face > svg {
+  position: absolute;
+  bottom: calc(32 * var(--nt));
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(130 * var(--nt));
+  height: calc(128 * var(--nt));
+  overflow: visible;
+  stroke: none;
+  fill: none;
+  filter: drop-shadow(0 3px 4px rgb(36 16 4 / 48%));
+}
+
+html[data-ledger-theme="theme-41"] #primary-navigation #manual-add::after {
+  content: "";
+  position: absolute;
+  inset: calc(-36 * var(--nt)) 0 0;
+}
+
+@media (max-width: 355px) {
+  #home.service-home .hub-quick-rail {
+    padding-inline: 0;
+  }
+  #home.service-home .hub-rail-face {
+    padding-inline: .45rem;
+  }
+  #home.service-home .hub-cp-hero {
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, .88fr) minmax(0, .92fr);
+  }
+  #home.service-home .hub-safe-plinth {
+    padding-inline: .25rem;
+  }
+  #home.service-home .hub-ruler-block {
+    padding-inline: .45rem;
+  }
+  #home.service-home .hub-seg-btn {
+    padding-inline: .14rem;
+  }
+}

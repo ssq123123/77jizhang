@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" width="56" height="56" fill="none">
+  <!-- 8-spoke wooden ship's helm wheel pin -->
+  <g stroke="#3d210c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 8 Spokes + Handles -->
+    <g fill="#b87435">
+      <path d="M28 3 V53 M3 28 H53 M10.3 10.3 L45.7 45.7 M45.7 10.3 L10.3 45.7" stroke-width="4.2" stroke="#3d210c"/>
+      <path d="M28 4 V52 M4 28 H52 M11 11 L45 45 M45 11 L11 45" stroke-width="2.4" stroke="#cf8e4c"/>
+      <circle cx="28" cy="3.5" r="2.6"/><circle cx="28" cy="52.5" r="2.6"/>
+      <circle cx="3.5" cy="28" r="2.6"/><circle cx="52.5" cy="28" r="2.6"/>
+      <circle cx="10.6" cy="10.6" r="2.6"/><circle cx="45.4" cy="45.4" r="2.6"/>
+      <circle cx="45.4" cy="10.6" r="2.6"/><circle cx="10.6" cy="45.4" r="2.6"/>
+    </g>
+    <!-- Outer Wooden Wheel Ring -->
+    <circle cx="28" cy="28" r="17.5" fill="none" stroke="#3d210c" stroke-width="7.5"/>
+    <circle cx="28" cy="28" r="17.5" fill="none" stroke="#c37f3e" stroke-width="4.6"/>
+    <circle cx="28" cy="28" r="13.5" fill="none" stroke="#3d210c" stroke-width="1.6"/>
+    <!-- Brass Center Hub -->
+    <circle cx="28" cy="28" r="6.2" fill="#f2bd4e"/>
+    <circle cx="28" cy="28" r="2.4" fill="#8b511e"/>
+  </g>
+</svg>

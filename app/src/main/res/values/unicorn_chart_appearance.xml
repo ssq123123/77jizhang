@@ -1,0 +1,15 @@
+<resources>
+    <style name="UnicornChartWindow" parent="ThemeTwoAppTheme">
+        <item name="android:colorAccent">#B43B25</item>
+        <item name="android:windowBackground">#FCF6E7</item>
+        <item name="android:statusBarColor">#ABD9E6</item>
+        <item name="android:navigationBarColor">#FFF1D6</item>
+    </style>
+    <style name="UnicornChartAlert" parent="ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#A43A27</item>
+        <item name="android:colorBackground">#FFFAED</item>
+        <item name="android:windowBackground">@drawable/unicorn_chart_log_paper</item>
+        <item name="android:textColorPrimary">#252B2C</item>
+        <item name="android:textColorSecondary">#455055</item>
+    </style>
+</resources>

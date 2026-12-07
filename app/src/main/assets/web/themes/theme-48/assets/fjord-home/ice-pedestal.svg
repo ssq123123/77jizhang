@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 64" fill="none">
+  <defs>
+    <linearGradient id="ip-top" x1="80" y1="4" x2="80" y2="38" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".6" stop-color="#e1f2fe"/>
+      <stop offset="1" stop-color="#c3e2fa"/>
+    </linearGradient>
+    <linearGradient id="ip-left" x1="12" y1="24" x2="80" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b8dcf8"/>
+      <stop offset="1" stop-color="#85bce8"/>
+    </linearGradient>
+    <linearGradient id="ip-right" x1="80" y1="58" x2="148" y2="24" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9ad0f5"/>
+      <stop offset="1" stop-color="#cde8fc"/>
+    </linearGradient>
+  </defs>
+  <!-- 3D Faceted Hexagonal Ice Pedestal -->
+  <polygon points="80,6 146,21 124,38 36,38 14,21" fill="url(#ip-top)" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="14,21 36,38 36,53 14,35" fill="url(#ip-left)" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="36,38 124,38 124,53 36,53" fill="#a8d5f5" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="124,38 146,21 146,35 124,53" fill="url(#ip-right)" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+  <polyline points="18,22 37,36 123,36 142,22" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

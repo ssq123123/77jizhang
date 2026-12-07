@@ -1,0 +1,17 @@
+<resources>
+    <style name="UncleVaultTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#B6412A</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#F5E8D7</item>
+        <item name="android:navigationBarColor">#F5F3EB</item>
+        <item name="android:windowBackground">#F6F6F0</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="UncleVaultAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#B6412A</item>
+        <item name="android:colorBackground">#FFFBF0</item>
+        <item name="android:textColorPrimary">#31271F</item>
+    </style>
+</resources>

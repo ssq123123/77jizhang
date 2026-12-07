@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="124" viewBox="0 0 768 124" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="dockPaper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f9f3e5"/>
+      <stop offset="45%" stop-color="#f4ecda"/>
+      <stop offset="100%" stop-color="#eadec6"/>
+    </linearGradient>
+    <linearGradient id="dockRidge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#545a60"/>
+      <stop offset="48%" stop-color="#2e3236"/>
+      <stop offset="100%" stop-color="#1b1e21"/>
+    </linearGradient>
+    <linearGradient id="dockDrop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d2024" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#1d2024" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dockTiles" x="0" y="7" width="24" height="15" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="24" height="10.5" fill="#31363b"/>
+      <path d="M1,9.5 Q8,13.5 15,9.5" fill="#292d32" stroke="#5b6268" stroke-width="0.9"/>
+      <rect x="15" y="0" width="9" height="10.5" fill="#464c52" stroke="#1b1e21" stroke-width="0.8"/>
+      <circle cx="19.5" cy="10.5" r="4" fill="#373c42" stroke="#6b737a" stroke-width="0.9"/>
+      <circle cx="19.5" cy="10.5" r="1.5" fill="#5c646b"/>
+    </pattern>
+  </defs>
+
+  <!-- Warm antique xuan-ivory dock wall -->
+  <rect x="0" y="16" width="768" height="108" fill="url(#dockPaper)"/>
+  <line x1="0" y1="22" x2="768" y2="22" stroke="#d4c4a8" stroke-width="1"/>
+  <rect x="0" y="18" width="768" height="12" fill="url(#dockDrop)"/>
+
+  <!-- Continuous Jiangnan black-tile roof eave ridge along top of bottom navigation -->
+  <rect x="0" y="7" width="768" height="15" fill="url(#dockTiles)"/>
+  <rect x="0" y="1.5" width="768" height="6.5" fill="url(#dockRidge)" stroke="#16181b" stroke-width="1"/>
+  <line x1="0" y1="4.8" x2="768" y2="4.8" stroke="#c3c9cd" stroke-width="0.9" opacity="0.65"/>
+</svg>

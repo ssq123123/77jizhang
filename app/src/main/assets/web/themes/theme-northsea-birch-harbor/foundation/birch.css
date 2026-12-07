@@ -1,0 +1,46 @@
+html[data-ledger-theme="theme-northsea-birch-harbor"], html[data-ledger-theme="theme-northsea-birch-harbor"] #first-use {
+  color-scheme:light; accent-color:#17694f;
+  --nb-canvas:#faf6f0; --nb-face:#fffbf5; --nb-sand:#f3e2c7; --nb-line:#e2d6c3; --nb-edge:#c1a47e;
+  --nb-ink:#29251f; --nb-muted:#665e53; --nb-green:#17694f; --nb-blue:#315f76; --nb-flame:#b53c1c;
+  --nb-grain:url('/web/themes/theme-northsea-birch-harbor/assets/birch-grain.svg'); --nb-rope:url('../assets/rope-rule.svg');
+  --nb-wood:#f7e9d5 var(--nb-grain) center/13rem auto repeat; --nb-paper:#fffbf4 var(--nb-grain) left top/18rem auto repeat;
+  --nb-lip:inset 0 1px 0 #fffdf7,0 .15rem .34rem #51452f16;
+  --nb-gem:linear-gradient(135deg,#32846a,#14674f 64%,#0a5a43);
+  --nb-orange:linear-gradient(118deg,#ed813b,#e2532e 70%,#c74327);
+  --t2-canvas-base:var(--nb-canvas); --t2-canvas-flat:#fcf9f4; --t2-home-canvas:var(--nb-canvas);
+  --t2-canvas-glow-peach:#e9eee5; --t2-canvas-glow-cream:#f7ebd4; --t2-canvas-wash:linear-gradient(145deg,#f1f2e9,#fffbf5 52%,#f7eedf); --t2-canvas:var(--t2-canvas-wash);
+  --t2-surface:var(--nb-face); --t2-surface-soft:#fcf7ef; --t2-surface-peach:linear-gradient(110deg,#f5e9d3,#fffaf0 78%);
+  --t2-well:#f0e9dc; --t2-well-soft:#f7f2e7; --t2-well-active:#e5dac4; --t2-well-hover:#eae1d3; --t2-track:#e6dfd4;
+  --t2-glass:#fffcf7f7; --t2-glass-border:#e6dac4; --t2-ink:var(--nb-ink); --t2-ink-2:#49453c; --t2-muted:var(--nb-muted); --t2-faint:#786e61;
+  --t2-line:var(--nb-line); --t2-line-strong:#cdbba3; --t2-accent:var(--nb-green); --t2-accent-strong:#155f46; --t2-accent-deep:#0c4a32;
+  --t2-accent-soft:#e2efe6; --t2-accent-soft-2:#d4e7db; --t2-accent-border:#98b9a4; --t2-cta:var(--nb-gem);
+  --t2-cta-press:linear-gradient(115deg,#17664e,#0d4b35); --t2-cta-shadow:inset 0 1px #b6debb,0 2px 4px #1f594729;
+  --t2-cta-shadow-sm:inset 0 1px #a8d2b2,0 1px 3px #1f59472b; --t2-focus-ring:0 0 0 3px #1a7d6642;
+  --t2-peach-bg:#ffeadf; --t2-peach-ink:var(--nb-flame); --t2-peach-edge:#e1b69f;
+  --t2-mint-bg:#e1efe4; --t2-mint-soft:#edf5ed; --t2-mint-ink:var(--nb-green); --t2-mint-edge:#a4c4ad; --t2-mint-cta:var(--nb-gem);
+  --t2-sky-bg:#e2edf1; --t2-sky-ink:var(--nb-blue); --t2-sky-edge:#acc4ce; --t2-butter-bg:#f7eacc; --t2-butter-ink:#755521;
+  --t2-lavender-bg:#eee7ee; --t2-lavender-ink:#705569; --t2-danger:#b63c22; --t2-danger-ink:#a23320; --t2-danger-soft:#fbe7db;
+  --t2-coastal-canvas:linear-gradient(165deg,#e4eee9,#fffbf4 70%); --t2-coastal-card:linear-gradient(125deg,#eef3e8,#fffbf0); --t2-coastal-stage:#e2ebe5;
+  --t2-coastal-pill-bg:#e0ede3; --t2-coastal-pill-ink:var(--nb-green); --t2-coastal-sec-bg:#e7edec; --t2-coastal-sec-ink:var(--nb-blue); --t2-coastal-muted:var(--nb-muted);
+  --t2-shadow-card:var(--nb-lip); --t2-shadow-soft:0 .13rem .34rem #61533b17; --t2-shadow-pill:inset 0 1px #fffaf1,0 1px 3px #604e3824;
+  --t2-scrim:rgb(39 44 37/.36); --t2-scrim-strong:rgb(39 44 37/.50);
+}
+html[data-ledger-theme="theme-northsea-birch-harbor"] .native-app { background:var(--nb-canvas); color:var(--nb-ink); }
+html[data-ledger-theme="theme-northsea-birch-harbor"] .tab-window:not(.home-window), .native-app .workspace .screen:not(#home) {
+  background-color:var(--nb-canvas);
+}
+.native-app .empty-state::before, .native-app #ledger .empty-state::before {
+  content:""; display:block; position:static; width:5.55rem; height:3.7rem; margin:.12rem auto .45rem;
+  background:transparent url('../assets/empty.webp') center/contain no-repeat;
+  background-image:image-set(url('../assets/empty.webp') 1x,url('../assets/empty-2x.webp') 2x);
+  border:0; border-radius:0; box-shadow:none;
+}
+.native-app :is(#plans-error,.hub-error,.stats-status.is-error,.selection-empty[role="alert"],.ia-error,.wish-error,.pf-error,.ng-error):not([hidden]) {
+  color:#8f3921; background-color:#fff1e5; border-color:#d6ae96;
+}
+.native-app :is(.hub-error,#plans-error) button { color:var(--nb-flame); }
+.native-app .toast { color:#fffbef; background:#264e42; border:1px solid #c5b291; }
+.nb-receipt { width:1.5em; height:1.5em; object-fit:contain; vertical-align:middle; margin-inline-end:.4em; }
+.native-app dialog::backdrop { background:var(--t2-scrim); backdrop-filter:none; }
+.native-app #first-use { --fu-accent:var(--nb-green); background:var(--nb-paper); }
+.native-app #first-use :is(.fu-hero,.fu-trust-card,.fu-card) { background-color:var(--nb-face); border-color:var(--nb-line); }

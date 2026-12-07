@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 46 34" fill="none">
+  <defs>
+    <linearGradient id="ringBrass" x1="0" y1="6" x2="42" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#BA8628"/>
+      <stop offset="35%" stop-color="#F7DF88"/>
+      <stop offset="68%" stop-color="#D7A63D"/>
+      <stop offset="100%" stop-color="#8C5D14"/>
+    </linearGradient>
+  </defs>
+  <!-- Punched logbook eyelet hole on right -->
+  <circle cx="33" cy="17" r="7.2" fill="#462814" stroke="#1E1108" stroke-width="2"/>
+  <circle cx="33" cy="17" r="4.6" fill="#231208"/>
+  <!-- Gleaming curved brass binder ring clasping from left -->
+  <path d="M33 15.2 C22 10.5 6 11.5 3.5 17 C1 22.5 16 25.5 29 20.5"
+        stroke="#1E1108" stroke-width="6.8" stroke-linecap="round"/>
+  <path d="M33 15.2 C22 10.5 6 11.5 3.5 17 C1 22.5 16 25.5 29 20.5"
+        stroke="url(#ringBrass)" stroke-width="3.8" stroke-linecap="round"/>
+</svg>

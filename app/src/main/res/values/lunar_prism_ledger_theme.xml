@@ -1,0 +1,14 @@
+<resources>
+    <style name="LunarPrismLedgerTheme" parent="@style/ThemeTwoAppTheme">
+        <item name="android:colorAccent">#9B365F</item>
+        <item name="android:statusBarColor">#EBD9F1</item>
+        <item name="android:navigationBarColor">#FAEDF0</item>
+        <item name="android:windowBackground">#FAEDF0</item>
+    </style>
+    <style name="LunarPrismLedgerAlert" parent="@style/ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#9B365F</item>
+        <item name="android:colorBackground">#FFFAF7</item>
+        <item name="android:textColorPrimary">#372834</item>
+        <item name="android:textColorSecondary">#5B4052</item>
+    </style>
+</resources>

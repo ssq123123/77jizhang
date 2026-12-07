@@ -1,0 +1,1169 @@
+/* Theme 06 ("招福红达摩与铁鼠金币车") — 1:1 Painted Onmyoji @3x HD Home & Bottom-Nav Rebuild.
+   Every visual frame, shrine pavilion, folding screen, scroll, rope, and 3D prop is painted art.
+   Strictly scoped to html[data-ledger-theme="theme-daruma-coin-cart"] on
+   .tab-window.home-window, #home, and #primary-navigation only. */
+
+html[data-ledger-theme="theme-daruma-coin-cart"] .tab-window.home-window,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home,
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation {
+  --ru: min(0.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --dcc-hd-night: #101a38;
+  --dcc-hd-cream: #fff7e4;
+  --dcc-hd-gold: #f7d889;
+  --dcc-hd-nav-h: max(64px, calc(156 * var(--ru)));
+}
+
+/* ---------- 1. Kyoto Moonlit Shrine Backdrop & Top Scenic Festival Header ---------- */
+html[data-ledger-theme="theme-daruma-coin-cart"] .tab-window.home-window {
+  --hub-wash: #101a38;
+  --home-status-scene-content: none;
+  --home-status-scene: none;
+  --home-status-tint: rgba(10, 18, 42, 0.22);
+  background: #101a38;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] .tab-window.home-window::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home.service-home {
+  --hub-edge: calc(14 * var(--ru));
+  --hub-gap: calc(10 * var(--ru));
+  --budget-nav-clearance: calc(var(--dcc-hd-nav-h) + 1.5rem);
+  position: relative;
+  isolation: isolate;
+  background:
+    url("assets/home-hd/shrine-backdrop.webp") center calc(76 * var(--ru)) / 100% auto no-repeat,
+    linear-gradient(180deg, #101a38 0%, #15244d 45%, #0f1936 100%);
+  color: var(--dcc-hd-cream);
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home.service-home::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .dcc-scenery {
+  position: relative;
+  z-index: 0;
+  display: block;
+  width: 100%;
+  height: max(0px, calc(212 * var(--ru) - var(--home-status-inset, 0px)));
+  margin: 0;
+  pointer-events: none;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .dcc-scenery img {
+  position: absolute;
+  inset: calc(0px - var(--home-status-inset, 0px)) 0 auto 0;
+  width: 100%;
+  height: calc(248 * var(--ru));
+  object-fit: cover;
+  object-position: center 76%;
+  transform: none;
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 88%, rgba(0, 0, 0, 0.5) 95%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 0%, #000 88%, rgba(0, 0, 0, 0.5) 95%, transparent 100%);
+}
+
+/* ---------- 2. Gold-Cloud & Sakura Lacquer Search + Quick Rail ---------- */
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-search-zone {
+  position: relative;
+  z-index: 2;
+  padding: 0 calc(8 * var(--ru)) calc(3 * var(--ru));
+  gap: calc(4 * var(--ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-search-capsule {
+  position: relative;
+  min-height: max(35px, calc(70 * var(--ru)));
+  padding: calc(10 * var(--ru)) calc(62 * var(--ru)) calc(10 * var(--ru)) calc(92 * var(--ru));
+  gap: calc(8 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/search-bar.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 4px 9px rgba(5, 10, 26, 0.56));
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-omni-icon {
+  flex: none;
+  inline-size: max(15px, calc(26 * var(--ru)));
+  block-size: max(15px, calc(26 * var(--ru)));
+  border-radius: 0;
+  background: transparent;
+  color: #fce6ad;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-omni-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-omni-icon svg path:last-child {
+  display: none;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-omni-copy b {
+  color: #fff8e6;
+  font-size: max(10.5px, calc(21 * var(--ru)));
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  text-shadow: 0 1px 3px rgba(5, 10, 26, 0.85);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-omni-cta {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: max(23px, calc(43 * var(--ru)));
+  padding: 0 calc(20 * var(--ru));
+  border: 1.6px solid #fbe3a4;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #dc3d2d 0%, #961b12 100%);
+  box-shadow: inset 0 1px 1px rgba(255, 230, 185, 0.72), 0 2px 5px rgba(6, 10, 24, 0.55);
+  color: #fffdf6;
+  font-size: max(10.5px, calc(21 * var(--ru)));
+  font-weight: 780;
+  letter-spacing: 0.02em;
+  text-shadow: 0 1px 2px rgba(68, 10, 6, 0.75);
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-quick-rail {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(5 * var(--ru));
+  padding: 0 calc(4 * var(--ru));
+  overflow: hidden;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-rail-label {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: calc(82 * var(--ru));
+  height: max(22px, calc(42 * var(--ru)));
+  margin: 0;
+  padding: 0 calc(14 * var(--ru));
+  background: transparent url("assets/home-hd/quick-cloud.webp") center / 100% 100% no-repeat;
+  color: #241309;
+  font-size: max(10.5px, calc(20.5 * var(--ru)));
+  font-weight: 880;
+  opacity: 1;
+  text-shadow: 0 1px 0 rgba(255, 250, 234, 0.85);
+  filter: drop-shadow(0 2px 4px rgba(5, 10, 24, 0.45));
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-rail-chip {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: max(21px, calc(38 * var(--ru)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-rail-face svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-rail-face {
+  width: 100%;
+  height: max(21px, calc(38 * var(--ru)));
+  padding: 0 calc(9 * var(--ru));
+  gap: calc(4 * var(--ru));
+  justify-content: center;
+  align-items: center;
+  border: 1.4px solid #e5b860;
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(28, 47, 96, 0.94) 0%, rgba(16, 29, 64, 0.96) 100%);
+  box-shadow: inset 0 0 0 1px rgba(255, 238, 190, 0.24), 0 2px 5px rgba(5, 10, 24, 0.45);
+  color: #fff6e0;
+  font-size: clamp(9.5px, calc(17.8 * var(--ru)), 12.5px);
+  font-weight: 680;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-rail-face > span:last-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-rail-chip .hub-rail-face::before {
+  content: "";
+  flex: none;
+  width: max(11px, calc(21 * var(--ru)));
+  height: max(11px, calc(21 * var(--ru)));
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-rail-chip:nth-of-type(1) .hub-rail-face::before {
+  background-image: url("assets/home-hd/chip-magatama.webp");
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-rail-chip:nth-of-type(2) .hub-rail-face::before {
+  background-image: url("assets/home-hd/chip-wechat.webp");
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-rail-chip:nth-of-type(3) .hub-rail-face::before {
+  background-image: url("assets/home-hd/chip-ofuda.webp");
+}
+
+/* ---------- 3. Primary 4 Painted Wooden Ema Plaques + Hitodama Spirit Flames ---------- */
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-primary {
+  position: relative;
+  z-index: 2;
+  padding: calc(1 * var(--ru)) var(--hub-edge) calc(5 * var(--ru));
+  gap: calc(6 * var(--ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-primary::before,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-primary::after {
+  content: "";
+  position: absolute;
+  top: calc(4 * var(--ru));
+  width: calc(34 * var(--ru));
+  height: calc(46 * var(--ru));
+  background: transparent url("assets/home-hd/hitodama.webp") center / contain no-repeat;
+  pointer-events: none;
+  z-index: 3;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-primary::before {
+  left: calc(50% - 17 * var(--ru));
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-primary::after {
+  left: calc(74.4% - 17 * var(--ru));
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-primary .hub-service {
+  position: relative;
+  display: block;
+  min-height: 0;
+  aspect-ratio: 420 / 374;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  filter: drop-shadow(0 5px 10px rgba(4, 9, 22, 0.58));
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-primary .hub-icon {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-primary .hub-icon > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: none;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-primary .hub-label {
+  position: absolute;
+  inset: auto 8% 4.8% 8%;
+  height: 18%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  color: #26140a;
+  font-size: max(11.5px, calc(24.5 * var(--ru)));
+  font-weight: 880;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  text-shadow: 0 1px 0 rgba(255, 248, 224, 0.92);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-primary .hub-badge:not([hidden]) {
+  position: absolute;
+  top: 4%;
+  right: 4%;
+  left: auto;
+  z-index: 4;
+  min-width: max(16px, calc(28 * var(--ru)));
+  height: max(16px, calc(28 * var(--ru)));
+  padding: 0 calc(6 * var(--ru));
+  border: 1.5px solid #fce5a6;
+  background: linear-gradient(180deg, #df3d2e, #9c1c13);
+  color: #fffdf6;
+  box-shadow: 0 2px 5px rgba(10, 14, 28, 0.55);
+}
+
+/* ---------- 4. Golden-Cloud (金云) Byobu Screen + 10 Painted 3D Onmyoji Props ---------- */
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-body {
+  position: relative;
+  z-index: 2;
+  min-height: 0;
+  padding: 0 var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-services {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  aspect-ratio: 1380 / 522;
+  margin: 0 calc(-4 * var(--ru)) calc(4 * var(--ru));
+  padding: calc(22 * var(--ru)) calc(28 * var(--ru)) calc(25 * var(--ru));
+  gap: calc(3 * var(--ru)) calc(5 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/services-screen.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 7px 16px rgba(4, 9, 22, 0.56));
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-services .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 0;
+  padding: calc(1 * var(--ru)) calc(1 * var(--ru)) calc(2 * var(--ru));
+  gap: calc(1 * var(--ru));
+  border: 0;
+  border-radius: calc(8 * var(--ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-services .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 96%;
+  height: auto;
+  flex: 1 1 auto;
+  min-height: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-services .hub-icon::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-services .hub-icon > img {
+  position: static;
+  width: 98%;
+  height: 98%;
+  object-fit: contain;
+  filter: drop-shadow(0 3px 4px rgba(58, 34, 10, 0.24));
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-services .hub-label {
+  flex: none;
+  color: #21140b;
+  font-size: clamp(9.8px, calc(20 * var(--ru)), 13px);
+  font-weight: 860;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  text-shadow: 0 1px 0 rgba(255, 250, 236, 0.95), 0 0 4px rgba(255, 246, 220, 0.8);
+  white-space: nowrap;
+}
+
+/* ---------- 5. Vermilion Shrine Pavilion `11月钱袋中枢` + Hero + Shimenawa Magatama Bar ---------- */
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-cockpit {
+  margin: 0 calc(0px - var(--hub-edge)) calc(5 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home #hub-month-budget,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-cockpit-stage,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-cockpit-stage.is-over {
+  position: relative;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/cockpit-shrine.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 7px 16px rgba(4, 9, 22, 0.58));
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-stage-btn {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: calc(4 * var(--ru)) calc(68 * var(--ru)) calc(14 * var(--ru)) calc(90 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--dcc-hd-cream);
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-stage-eyebrow {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  grid-template-rows: calc(42 * var(--ru)) auto;
+  align-items: center;
+  row-gap: calc(10 * var(--ru));
+  column-gap: calc(8 * var(--ru));
+  margin-bottom: calc(4 * var(--ru));
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-eyebrow-left {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-stage-title {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  justify-self: center;
+  align-self: center;
+  margin-inline-end: calc(22 * var(--ru));
+  color: #fff5d6;
+  font-size: max(13px, calc(27.5 * var(--ru)));
+  font-weight: 880;
+  letter-spacing: 0.03em;
+  text-shadow: 0 1px 3px rgba(4, 8, 22, 0.92);
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-status-chip {
+  grid-column: 1;
+  grid-row: 2;
+  justify-self: start;
+  height: max(18px, calc(33 * var(--ru)));
+  padding: 0 calc(13 * var(--ru));
+  gap: calc(6 * var(--ru));
+  border: 1.4px solid #f6d584;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #d73a2b 0%, #961c13 100%);
+  color: #fff9eb;
+  font-size: max(9.8px, calc(19 * var(--ru)));
+  font-weight: 740;
+  box-shadow: 0 2px 5px rgba(5, 10, 24, 0.48);
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-status-chip i {
+  inline-size: max(6px, calc(10 * var(--ru)));
+  block-size: max(6px, calc(10 * var(--ru)));
+  border-radius: 50%;
+  background: #fff2be;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-status-chip.is-butter {
+  background: linear-gradient(180deg, #c68626 0%, #8f5b10 100%);
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-status-chip.is-danger {
+  background: linear-gradient(180deg, #df3328 0%, #8e140e 100%);
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-stage-total {
+  grid-column: 2;
+  grid-row: 2;
+  justify-self: end;
+  margin-inline-start: 0;
+  margin-inline-end: calc(20 * var(--ru));
+  display: inline-flex;
+  align-items: center;
+  height: max(18px, calc(33 * var(--ru)));
+  padding: 0 calc(12 * var(--ru));
+  gap: calc(4 * var(--ru));
+  border: 1.3px solid rgba(246, 213, 132, 0.78);
+  border-radius: 999px;
+  background: rgba(12, 22, 52, 0.84);
+  color: #f8e8c4;
+  font-size: max(9.8px, calc(19 * var(--ru)));
+  font-weight: 680;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-stage-total b {
+  color: #fff6d9;
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-stage-total svg {
+  width: calc(17 * var(--ru));
+  height: calc(17 * var(--ru));
+  color: #f6d584;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-cp-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.96fr);
+  grid-template-rows: auto auto;
+  align-items: center;
+  column-gap: calc(6 * var(--ru));
+  row-gap: calc(4 * var(--ru));
+  margin: 0 0 calc(3 * var(--ru));
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-hero-main {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
+  text-align: start;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-hero-caption {
+  display: block;
+  margin-bottom: calc(2 * var(--ru));
+  color: #f5e8ca;
+  font-size: max(10.5px, calc(20.5 * var(--ru)));
+  font-weight: 680;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-hero-figure {
+  display: inline-flex;
+  align-items: baseline;
+  color: #fff1b8;
+  line-height: 1;
+  text-shadow: 0 2px 10px rgba(246, 198, 86, 0.34), 0 1px 3px rgba(4, 8, 22, 0.92);
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-hero-figure .hub-fig-int {
+  margin: 0;
+  color: #fff1b8;
+  font-size: max(22px, calc(54 * var(--ru)));
+  font-weight: 880;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: #fff1b8;
+  font-size: max(16px, calc(40 * var(--ru)));
+  font-weight: 840;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-hero-figure.is-long .hub-fig-sym,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-hero-figure.is-long .hub-fig-int,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-hero-figure.is-long .hub-fig-dec {
+  font-size: max(17px, calc(37 * var(--ru)));
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-hero-figure.is-danger .hub-fig-sym,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-hero-figure.is-danger .hub-fig-int,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-hero-figure.is-danger .hub-fig-dec {
+  color: #ff9c8f;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-safe-plinth {
+  grid-column: 1;
+  grid-row: 2;
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: calc(6 * var(--ru));
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: calc(5 * var(--ru)) 0 0;
+  border: 0;
+  border-top: 1px solid rgba(246, 222, 168, 0.36);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-safe-top {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0;
+  margin: 0;
+  color: #f2e4c6;
+  font-size: max(10px, calc(19 * var(--ru)));
+  font-weight: 660;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-safe-top em.is-warn {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-style: normal;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.14em;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-safe-val {
+  display: inline-flex;
+  align-items: baseline;
+  color: #fff6df;
+  line-height: 1.04;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #fff6df;
+  font-size: max(12.5px, calc(26 * var(--ru)));
+  font-weight: 840;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-clay-art,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-unconf-art {
+  content: url("assets/home-hd/cockpit-hero.webp");
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-clay-art {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  justify-self: end;
+  align-self: center;
+  width: 112%;
+  max-width: calc(304 * var(--ru));
+  height: calc(162 * var(--ru));
+  margin: calc(-14 * var(--ru)) calc(-14 * var(--ru)) calc(-16 * var(--ru)) calc(-16 * var(--ru));
+  object-fit: contain;
+  object-position: right bottom;
+  filter: drop-shadow(0 5px 10px rgba(4, 9, 22, 0.62));
+  pointer-events: none;
+}
+
+/* Painted Braided Shimenawa Magatama Rope + Cream Washi Pin Plaque */
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .toy25-calendar-fill,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-pin-dot {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-ruler-block {
+  position: relative;
+  padding-top: calc(2 * var(--ru));
+  padding-inline-end: calc(16 * var(--ru));
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-ruler-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(8 * var(--ru));
+  height: max(20px, calc(38 * var(--ru)));
+  margin: 0 0 calc(3 * var(--ru));
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-ruler-track {
+  position: relative;
+  flex: 1 1 auto;
+  width: auto;
+  height: 100%;
+  border: 0;
+  border-radius: 999px;
+  overflow: visible;
+  background:
+    url("assets/home-hd/shimenawa-bar.webp") left center / 92% 100% no-repeat,
+    linear-gradient(180deg, rgba(8, 15, 36, 0.72), rgba(16, 28, 62, 0.72));
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(140, 168, 228, 0.26);
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-ruler-burn,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-ruler-reserved {
+  opacity: 0;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-ruler-pin {
+  position: static !important;
+  flex: none;
+  left: auto !important;
+  transform: none !important;
+  display: inline-flex;
+  align-items: center;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-pin-tag {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: max(18px, calc(32 * var(--ru)));
+  margin: 0;
+  padding: 0 calc(12 * var(--ru));
+  border: 1.6px solid #c89132;
+  border-radius: calc(8 * var(--ru));
+  background: linear-gradient(180deg, #fffdf7 0%, #f1dcb0 100%);
+  box-shadow: 0 2px 5px rgba(4, 9, 22, 0.48);
+  color: #21130b;
+  font-size: max(10px, calc(19.5 * var(--ru)));
+  font-weight: 860;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-story-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  padding: 0 calc(20 * var(--ru)) 0 0;
+  gap: 0.14rem 0.28rem;
+  color: #f6ead0;
+  font-size: max(10px, calc(20 * var(--ru)));
+  font-weight: 680;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  flex-wrap: nowrap;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-story-row::after {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-story-row b,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-story-row .is-sky b,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-story-row .is-coral b {
+  color: #fff6dc;
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-story-row small,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-story-sep {
+  color: #e2cfa8;
+  font-size: inherit;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-stage-btn.is-unconfigured {
+  flex-direction: row;
+  align-items: center;
+  min-height: calc(186 * var(--ru));
+  padding: calc(44 * var(--ru)) calc(74 * var(--ru)) calc(24 * var(--ru));
+  gap: calc(14 * var(--ru));
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-unconf-art {
+  width: calc(136 * var(--ru));
+  height: calc(102 * var(--ru));
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-unconf-title {
+  color: #fff6dc;
+  font-size: max(13px, calc(25 * var(--ru)));
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-unconf-sub {
+  color: #e4d4b4;
+  font-size: max(10.5px, calc(19.5 * var(--ru)));
+}
+
+/* ---------- 6. Painted Ongoing Lacquer Bar & Sakura Washi Motto Scroll ---------- */
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-cockpit-seam {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-cockpit-dock {
+  margin: calc(8 * var(--ru)) calc(4 * var(--ru)) 0;
+  padding: calc(12 * var(--ru)) calc(18 * var(--ru));
+  border: 1.5px solid #d8a648;
+  border-radius: calc(12 * var(--ru));
+  background: linear-gradient(180deg, #fffdf6 0%, #f6e7c6 100%);
+  color: #24160e;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home.service-home .hub-channel,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home.service-home .hub-channel[data-hub-objects] {
+  min-height: 0;
+  margin: 0 0 calc(0px - var(--budget-nav-clearance));
+  padding: 0 0 calc(var(--budget-nav-clearance) + 1rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home.service-home .hub-sticky-head {
+  position: relative;
+  top: auto;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: max(28px, calc(52 * var(--ru)));
+  gap: calc(6 * var(--ru));
+  margin: 0 calc(-4 * var(--ru)) calc(4 * var(--ru));
+  padding: calc(6 * var(--ru)) calc(80 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/ongoing-bar.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 4px 9px rgba(5, 10, 24, 0.5));
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home.service-home .hub-crown {
+  flex: none;
+  padding: 0;
+  margin: 0;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home.service-home .hub-crown-title {
+  color: #fff6df;
+  font-size: max(11.5px, calc(22.5 * var(--ru)));
+  font-weight: 860;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home.service-home .hub-crown-actions {
+  display: none;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home.service-home .hub-seg-bar {
+  position: static;
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(2 * var(--ru));
+  padding: 0 0 0 calc(7 * var(--ru));
+  border: 0;
+  border-inline-start: 1px solid rgba(246, 213, 132, 0.42);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home.service-home .hub-seg-btn {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: max(18px, calc(32 * var(--ru)));
+  height: max(18px, calc(32 * var(--ru)));
+  padding: 0 calc(5 * var(--ru));
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  box-shadow: none;
+  color: #f5e6c4;
+  font-size: max(9.8px, calc(18.5 * var(--ru)));
+  font-weight: 680;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home.service-home .hub-seg-btn + .hub-seg-btn:not([aria-pressed="true"])::before {
+  content: "";
+  position: absolute;
+  left: calc(-1 * var(--ru));
+  top: 24%;
+  height: 52%;
+  width: 1px;
+  background: rgba(246, 213, 132, 0.36);
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  border: 1.4px solid #fae09d;
+  background: linear-gradient(180deg, #dc3c2d 0%, #9b1d14 100%);
+  box-shadow: 0 2px 5px rgba(8, 12, 26, 0.48);
+  color: #fffdf7;
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home.service-home .hub-feed {
+  gap: calc(12 * var(--ru));
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home.service-home .hub-feed::before {
+  content: "年末囤积蓝票勾玉心愿池 · 每一笔开销都有式神严格把关";
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: max(28px, calc(54 * var(--ru)));
+  margin: 0 calc(6 * var(--ru)) calc(126 * var(--ru));
+  padding: calc(6 * var(--ru)) calc(96 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/motto-scroll.webp") center / 100% 100% no-repeat;
+  filter: drop-shadow(0 4px 10px rgba(4, 9, 22, 0.5));
+  color: #24140a;
+  font-size: max(10px, calc(18.8 * var(--ru)));
+  font-weight: 860;
+  letter-spacing: 0;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-spotlight,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-ed-sheet,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-gauge-card,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-stage-hero,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-empty-stage {
+  border: 1.5px solid #d6a446;
+  border-radius: calc(14 * var(--ru));
+  background: linear-gradient(180deg, #fffdf6 0%, #f6e7c6 100%);
+  box-shadow: inset 0 1px 0 #ffffff, 0 4px 12px rgba(6, 11, 26, 0.38);
+  color: #24160e;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-spot-fill,
+html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-mini-fill {
+  background: linear-gradient(90deg, #c93326, #e6a83c);
+}
+
+/* ---------- 7. Painted Vermilion Torii Veranda & Golden-Cloud Bottom Dock ---------- */
+/* Cushion centers in nav-dock.webp are 14.0%, 30.4%, 50.0%, 69.6%, 86.0% ->
+   padding-inline: 5.8% + grid 1fr 1fr 1.38fr 1fr 1fr hits all 5 centers within 0.05%! */
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.38fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--dcc-hd-nav-h);
+  bottom: 0;
+  padding: 0 5.8%;
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/nav-dock.webp") center bottom / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 -5px 14px rgba(4, 9, 22, 0.65));
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation .nav-item {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #24140b;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation .nav-item[aria-current="page"],
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation .nav-item[aria-current] {
+  color: #1c0f08;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation .nav-item .nav-face::before,
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation [data-tab="settings"][aria-current="page"] .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation .nav-item .nav-face,
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation .nav-item[aria-current="page"] .nav-face {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(1 * var(--ru));
+  width: 100%;
+  height: 100%;
+  padding: 0 0 calc(29 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(35px, calc(74 * var(--ru)));
+  height: max(35px, calc(74 * var(--ru)));
+  margin-bottom: calc(-3 * var(--ru));
+  stroke: none;
+  fill: none;
+  overflow: visible;
+  filter: drop-shadow(0 3px 5px rgba(6, 12, 28, 0.58));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation .nav-face > span,
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation .nav-item:not([aria-current="page"]) .nav-face > span,
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation [aria-current="page"] .nav-face > span {
+  position: static;
+  display: block !important;
+  height: auto !important;
+  overflow: visible !important;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: #26140a;
+  font-size: max(11px, calc(22 * var(--ru)));
+  font-weight: 880;
+  line-height: 1.1;
+  text-shadow: 0 1px 0 rgba(255, 250, 232, 0.92);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation #manual-add {
+  z-index: 3;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation #manual-add .nav-face {
+  justify-content: flex-end;
+  padding-top: 0;
+  padding-bottom: calc(22 * var(--ru));
+  gap: calc(2 * var(--ru));
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(50px, calc(110 * var(--ru)));
+  height: max(48px, calc(104 * var(--ru)));
+  margin-top: calc(-26 * var(--ru));
+  margin-bottom: calc(-2 * var(--ru));
+  overflow: visible;
+  transform: none;
+  filter: drop-shadow(0 5px 10px rgba(6, 12, 26, 0.65));
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation #manual-add .nav-face > span {
+  color: #fff8e4;
+  font-size: max(11.5px, calc(23.5 * var(--ru)));
+  font-weight: 880;
+  text-shadow: 0 1px 3px rgba(64, 8, 4, 0.92);
+}
+
+html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation #manual-add:active .nav-face > svg {
+  transform: scale(0.95);
+}
+
+/* ---------- 8. Narrow 390px / 360px / 320px Zero-Overflow Responsive Rules ---------- */
+@media (max-width: 380px) {
+  html[data-ledger-theme="theme-daruma-coin-cart"] #home.service-home .hub-sticky-head {
+    flex-wrap: wrap;
+    padding: calc(10 * var(--ru)) calc(38 * var(--ru));
+    gap: calc(4 * var(--ru));
+  }
+  html[data-ledger-theme="theme-daruma-coin-cart"] #home.service-home .hub-seg-bar {
+    width: 100%;
+    flex-basis: 100%;
+    padding-inline-start: 0;
+    border-inline-start: 0;
+  }
+  html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-story-row .is-sky,
+  html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-story-row .is-sky + .hub-story-sep {
+    display: none;
+  }
+  html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-rail-chip {
+    flex: 1 1 0;
+  }
+}
+
+@media (max-width: 360px) {
+  html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-search-capsule {
+    padding-inline: calc(42 * var(--ru)) calc(24 * var(--ru));
+  }
+  html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-omni-cta {
+    padding-inline: calc(12 * var(--ru));
+    font-size: 10px;
+  }
+  html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-rail-label {
+    min-width: auto;
+    padding-inline: 8px;
+    font-size: 10px;
+  }
+  html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-rail-face {
+    padding-inline: 5px;
+    font-size: 9.2px;
+    gap: 2px;
+  }
+  html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-services {
+    margin-inline: 0;
+    padding-inline: calc(16 * var(--ru));
+  }
+  html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-services .hub-label {
+    font-size: 9.2px;
+    letter-spacing: -0.03em;
+  }
+  html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-stage-btn {
+    padding-inline: calc(58 * var(--ru)) calc(46 * var(--ru));
+  }
+  html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-hero-figure .hub-fig-sym,
+  html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-hero-figure .hub-fig-int {
+    font-size: 20px;
+  }
+  html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-hero-figure .hub-fig-dec {
+    font-size: 15px;
+  }
+  html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-safe-val .hub-fig-sym,
+  html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-safe-val .hub-fig-int,
+  html[data-ledger-theme="theme-daruma-coin-cart"] #home .hub-safe-val .hub-fig-dec {
+    font-size: 12px;
+  }
+  html[data-ledger-theme="theme-daruma-coin-cart"] #home.service-home .hub-seg-btn {
+    padding-inline: 4px;
+    font-size: 10px;
+  }
+  html[data-ledger-theme="theme-daruma-coin-cart"] #home.service-home .hub-feed::before {
+    padding-inline: calc(54 * var(--ru));
+    font-size: 10px;
+  }
+  html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation .nav-face > svg {
+    width: 30px;
+    height: 30px;
+  }
+  html[data-ledger-theme="theme-daruma-coin-cart"] #primary-navigation #manual-add .nav-face > svg {
+    width: 48px;
+    height: 46px;
+  }
+}

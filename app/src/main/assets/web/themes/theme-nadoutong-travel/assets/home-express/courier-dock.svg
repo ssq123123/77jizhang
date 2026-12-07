@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 124" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="cd-canvas" x1="0" y1="12" x2="0" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#275036"/>
+      <stop offset="0.38" stop-color="#1b3b27"/>
+      <stop offset="1" stop-color="#102518"/>
+    </linearGradient>
+    <linearGradient id="cd-strap" x1="8" y1="0" x2="44" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8b693e"/>
+      <stop offset="0.5" stop-color="#6e502c"/>
+      <stop offset="1" stop-color="#4e371c"/>
+    </linearGradient>
+    <linearGradient id="cd-brass" x1="6" y1="4" x2="46" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f7e29b"/>
+      <stop offset="0.5" stop-color="#be9138"/>
+      <stop offset="1" stop-color="#6d4d13"/>
+    </linearGradient>
+    <radialGradient id="cd-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffe070" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#f2b229" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#f0b12b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cd-tape" x1="306" y1="88" x2="462" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fce168"/>
+      <stop offset="0.5" stop-color="#f3cd3d"/>
+      <stop offset="1" stop-color="#dfb422"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main Dark-Green Canvas Courier Strap Dock Bar -->
+  <path d="M0 14 L292 14 L316 27 L452 27 L476 14 L768 14 L768 124 L0 124 Z" fill="url(#cd-canvas)"/>
+  <!-- Top dark olive leather piping -->
+  <path d="M0 14 L293 14 L317 26.5 L451 26.5 L475 14 L768 14" stroke="#4f7c5a" stroke-width="3"/>
+  <path d="M0 12 L293 12 L317 24.5 L451 24.5 L475 12 L768 12" stroke="#112418" stroke-width="2"/>
+
+  <!-- Top & Bottom Warm Gold-Beige Dashed Saddle Stitching -->
+  <path d="M46 21 L288 21 M480 21 L744 21" stroke="#d8c896" stroke-width="1.6" stroke-dasharray="7 5" opacity="0.88"/>
+  <line x1="46" y1="117.5" x2="746" y2="117.5" stroke="#d8c896" stroke-width="1.5" stroke-dasharray="7 5" opacity="0.65"/>
+
+  <!-- Exact vertical stitched compartment dividers matching grid 1 : 1 : 1.26 : 1 : 1 with 36px side pad -->
+  <g stroke="#396347" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.58">
+    <line x1="168" y1="26" x2="168" y2="112"/>
+    <line x1="301" y1="30" x2="301" y2="112"/>
+    <line x1="467" y1="30" x2="467" y2="112"/>
+    <line x1="600" y1="26" x2="600" y2="112"/>
+  </g>
+
+  <!-- Center Golden Qi Glow + Subtle Golden Qi Arcs + Yellow "记一笔" Sealing Tape Ribbon -->
+  <ellipse cx="384" cy="54" rx="96" ry="52" fill="url(#cd-glow)"/>
+  <path d="M294 64 Q320 42 384 42 Q448 42 474 64" stroke="#ffe47a" stroke-width="1.4" opacity="0.55"/>
+  <path d="M306 74 Q340 58 384 58 Q428 58 462 74" stroke="#ffd24d" stroke-width="1.2" opacity="0.45"/>
+  <path d="M308 91 L460 90 L465 96 L459 103 L464 110 L458 117 L310 118 L304 111 L310 104 L305 97 Z" fill="url(#cd-tape)" stroke="#b68d14" stroke-width="1.3" stroke-linejoin="round"/>
+  <line x1="314" y1="93.5" x2="454" y2="93" stroke="#fff3a8" stroke-width="1.2" opacity="0.75"/>
+
+  <!-- Left Canvas Buckle Strap -->
+  <g>
+    <rect x="8" y="8" width="32" height="116" rx="4" fill="url(#cd-strap)" stroke="#2c1d0d" stroke-width="1.8"/>
+    <line x1="13" y1="12" x2="13" y2="120" stroke="#c7a474" stroke-width="1.2" stroke-dasharray="5 4" opacity="0.7"/>
+    <line x1="35" y1="12" x2="35" y2="120" stroke="#c7a474" stroke-width="1.2" stroke-dasharray="5 4" opacity="0.7"/>
+    <rect x="5" y="10" width="38" height="20" rx="4" fill="none" stroke="url(#cd-brass)" stroke-width="4"/>
+    <line x1="24" y1="10" x2="24" y2="28" stroke="#f7e29b" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="24" cy="48" r="3" fill="#23170b" stroke="#c99c42" stroke-width="1.2"/>
+    <circle cx="24" cy="72" r="3" fill="#23170b" stroke="#c99c42" stroke-width="1.2"/>
+    <circle cx="24" cy="96" r="3" fill="#23170b" stroke="#c99c42" stroke-width="1.2"/>
+  </g>
+
+  <!-- Right Leather Edge Binding -->
+  <rect x="748" y="14" width="20" height="110" fill="#5e4324" opacity="0.78"/>
+  <line x1="752" y1="18" x2="752" y2="120" stroke="#c7a474" stroke-width="1.2" stroke-dasharray="5 4" opacity="0.65"/>
+</svg>

@@ -1,0 +1,9 @@
+.theme-card.b612-catalog {position:relative;display:flex;align-items:center;justify-content:space-between;width:100%;min-width:0;min-height:6.75rem;padding:.82rem 1.1rem;overflow:hidden;isolation:isolate;box-sizing:border-box;border:1px solid #f5e0d8;border-radius:1.1rem;background:#fbf1f0 url('assets/dawn.webp') center/cover;color:#372e30;text-align:start}
+.b612-catalog .b612-catalog-text {position:relative;z-index:1;display:grid;gap:.27rem;min-width:0}
+.b612-catalog .b612-series {color:#765240;font-size:.72rem;letter-spacing:.14em}
+.b612-catalog [data-theme-title] {font-size:1.02rem;font-weight:720}
+.b612-catalog small b {display:inline-block;padding:.12rem .52rem;background:#fff8ef;color:#81502e;border:1px solid #d4ae7b;border-radius:999px;font-size:.66rem}
+.b612-catalog small b[hidden] {display:none}
+.b612-catalog > img {width:clamp(3.4rem,18vw,5.5rem);height:4.7rem;object-fit:contain}
+.b612-catalog:focus-visible {outline:3px solid #496f95;outline-offset:2px}
+

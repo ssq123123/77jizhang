@@ -1,0 +1,107 @@
+/* Stock, printing inks and cloth bindings shared by the six journal chapters. */
+html[data-ledger-theme="theme-clover-postcards"],
+html[data-ledger-theme="theme-clover-postcards"] #first-use {
+  --cp-stock: #fff8e9;
+  --cp-fiber: url('../assets/washi.webp');
+  --cp-cocoa: #3a3023;
+  --cp-pencil: #6b5940;
+  --cp-moss: #456a41;
+  --cp-lake: #3e706b;
+  --cp-vermilion: #a4422b;
+  --cp-rim: #c7ac82;
+  --cp-rule: #dfcfb1;
+  --cp-airmail: repeating-linear-gradient(132deg,#b86d50 0 .44rem,#f9ecd4 .44rem .81rem,#78958b .81rem 1.22rem,#f9ecd4 1.22rem 1.57rem);
+  --t2-canvas-base: #fff5e7;
+  --t2-canvas-flat: #fbf4e2;
+  --t2-canvas: #faf2df;
+  --t2-canvas-wash: linear-gradient(160deg,#faf4df,#fff8eb 48%,#f3ead4);
+  --t2-canvas-glow-peach: #f3e2be;
+  --t2-canvas-glow-cream: #e4e7c9;
+  --t2-coastal-canvas: linear-gradient(145deg,#e3ecdf,#fcf9e9 53%,#e8eddc);
+  --t2-coastal-card: linear-gradient(126deg,#e7eddb,#fbf9e9);
+  --t2-coastal-stage: linear-gradient(155deg,#cddfce,#ebeedb);
+  --t2-coastal-pill-bg: #e0ebdd; --t2-coastal-pill-ink: #315d50;
+  --t2-coastal-sec-bg: #ebe6d6; --t2-coastal-sec-ink: #534c3b;
+  --t2-surface: #fffaf0; --t2-surface-soft: #fff9eb;
+  --t2-surface-peach: linear-gradient(130deg,#fbefd4,#fff7e4 60%,#f4e6c9);
+  --t2-well: #f2e9d3; --t2-well-soft: #f7efdf; --t2-well-hover: #e8ddc4; --t2-well-active: #ded2b7;
+  --t2-track: #e9dfc7; --t2-glass: #fffaeedf; --t2-glass-border: #e0cfad;
+  --t2-ink: var(--cp-cocoa); --t2-ink-2: #5c4d38; --t2-muted: var(--cp-pencil);
+  --t2-faint: #8b7a60; --t2-line: #dfd2b9; --t2-line-strong: #c6b391;
+  --t2-accent: #497044; --t2-accent-strong: #3c603a; --t2-accent-deep: #305032;
+  --t2-accent-soft: #edf0d9; --t2-accent-soft-2: #e3e9cb; --t2-accent-border: #a9b38a;
+  --t2-cta: linear-gradient(125deg,#769356,#486f44);
+  --t2-cta-press: linear-gradient(125deg,#65854e,#3e613d);
+  --t2-cta-shadow: inset 0 1px #d5dfae,0 .15rem .32rem #576b4133;
+  --t2-cta-shadow-sm: inset 0 1px #d5dfae,0 .09rem .16rem #576b4130;
+  --t2-focus-ring: 0 0 0 3px #a1b18283;
+  --t2-peach-bg: #f7e4cd; --t2-peach-tint: #fcf0de; --t2-peach-ink: #95472c; --t2-peach-edge: #d6af8b;
+  --t2-mint-bg: #e4eed6; --t2-mint-soft: #f1f5e5; --t2-mint-ink: #385d3e; --t2-mint-edge: #a4b98e;
+  --t2-mint-cta: linear-gradient(122deg,#7f9860,#507749);
+  --t2-sky-bg: #deebea; --t2-sky-soft: #eff5f0; --t2-sky-ink: #36666c; --t2-sky-edge: #adc6bf;
+  --t2-butter-bg: #f4e7bd; --t2-butter-soft: #fcf3dc; --t2-butter-ink: #805d25; --t2-butter-edge: #d3bc83;
+  --t2-lavender-bg: #eee2e6; --t2-lavender-ink: #78536a; --t2-lavender-edge: #c9aeb9;
+  --t2-danger: #b84b36; --t2-danger-soft: #fbe8dc; --t2-danger-ink: #a13b26;
+  --t2-scrim: #352e2263; --t2-scrim-strong: #30291f80;
+  --t2-grabber: #c6bba2; --t2-shadow-soft: 0 .13rem .36rem #705c4024;
+  --t2-shadow-card: 0 .16rem .5rem #705c4023;
+  --hm-brand: var(--t2-accent); --hm-brand-tint: var(--t2-accent-soft); --hm-brand-grad: var(--t2-cta);
+}
+
+html[data-ledger-theme="theme-clover-postcards"] .tab-window:not(.home-window),
+html[data-ledger-theme="theme-clover-postcards"] .screen[data-clover-chapter] {
+  background: #faf2df var(--cp-fiber) repeat;
+  color: var(--cp-cocoa);
+}
+.screen[data-clover-chapter] {
+  --cp-chapter-ink: var(--cp-moss);
+  --cp-chapter-tint: #e6ecd6;
+  --cp-chapter-art: url('../assets/objects/field-ledger.webp');
+}
+.screen[data-clover-chapter="postcard"] {--cp-chapter-ink:#3f706a; --cp-chapter-tint:#e2ebe2; --cp-chapter-art:url('../assets/task-postcard.webp')}
+.screen[data-clover-chapter="writing"] {--cp-chapter-ink:#99553b; --cp-chapter-tint:#f6e1ce; --cp-chapter-art:url('../assets/objects/writer.webp')}
+.screen[data-clover-chapter="picnic"] {--cp-chapter-art:url('../assets/objects/picnic-route.webp')}
+.screen[data-clover-chapter="satchel"] {--cp-chapter-ink:#806037; --cp-chapter-tint:#f3e6c5; --cp-chapter-art:url('../assets/objects/purse-abacus.webp')}
+.screen[data-clover-chapter="postoffice"] {--cp-chapter-ink:#8f5139; --cp-chapter-tint:#f5e4d0; --cp-chapter-art:url('../assets/objects/mailbox.webp')}
+.screen[data-clover-chapter="passport"] {--cp-chapter-ink:#5b6940; --cp-chapter-tint:#e4e8d1; --cp-chapter-art:url('../assets/objects/suitcase.webp')}
+.screen[data-clover-chapter] > header:first-child {
+  border-block-end-color: var(--cp-rule);
+  background-color: var(--cp-stock);
+  background-image: linear-gradient(100deg,var(--cp-stock) 33%,var(--cp-chapter-tint) 100%);
+}
+@media (min-width: 375px) {
+  :is(#global-search,#ledger-books,#payment-plans,#monthly-review,#data-privacy,#about-app) > header h1::before {
+    content: ""; display: inline-block; vertical-align: -.2em; margin-inline-end: .25em;
+    width: 1.27em; height: 1.16em; background: var(--cp-chapter-art) center / contain no-repeat;
+  }
+}
+
+/* Preserve distinct error, empty and selection cues, including on late-rendered pages. */
+html[data-ledger-theme="theme-clover-postcards"] :is(.empty-state,#ledger .empty-state)::before {
+  display: block; position: static; content: ""; width: 5rem; height: 3.6rem;
+  margin: 0 auto .45rem; border-radius: 0; box-shadow: none;
+  background: url('../assets/objects/mailbox.webp') center / contain no-repeat;
+}
+[data-clover-chapter] :is(.bs-state-card,.bc-error-card,.cc-error-card,.aa-error-card,.lb-error-card,.ab-state-card,.mr2-empty-state),
+#sheet .selection-empty {
+  border: 1px dashed var(--cp-rim); background: var(--cp-stock) var(--cp-fiber); color: var(--cp-pencil);
+}
+[data-clover-chapter] :is(#plans-error,#assets-error,.ws-error,.wish-error,[role="alert"]):not(:empty) {
+  color: var(--t2-danger-ink); border-inline-start-color: var(--t2-danger);
+}
+html[data-ledger-theme="theme-clover-postcards"] .toast {
+  border: 1px solid #9eac78; border-radius: .7rem; background: #3e593b; color: #fffbef;
+}
+.clover-posted-seal {width: 2em; height: 1.7em; object-fit: contain; margin-inline-end: .27em; vertical-align: middle}
+@media (prefers-reduced-motion: no-preference) {
+  .clover-posted-seal {animation: clover-post-press 170ms ease-out both}
+  @keyframes clover-post-press {from {transform: translateY(-.14em) rotate(-6deg)} to {transform: none}}
+}
+html[data-ledger-theme="theme-clover-postcards"] dialog::backdrop {background: var(--t2-scrim); backdrop-filter: none}
+
+/* Shared brand onboarding and the rule editor currently use literal theme-two image URLs. */
+#first-use img[src$="/first-use-lunch.webp"] {content: url('../assets/first-use-lunch.webp')}
+#first-use img[src$="/first-use-purse.webp"] {content: url('../assets/first-use-purse.webp')}
+#first-use img[src$="/first-use-mark.webp"] {content: url('../assets/first-use-mark.webp')}
+img[src="themes/theme-2/assets/auto-rules-clay.webp"] {content: url('../assets/auto-rules-clay.webp')}
+img[src="themes/theme-2/assets/category-icons/default.png"] {content: url('../assets/category-icons/default.png')}

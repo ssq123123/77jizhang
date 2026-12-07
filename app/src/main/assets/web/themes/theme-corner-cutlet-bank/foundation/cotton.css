@@ -1,0 +1,81 @@
+html[data-ledger-theme="theme-corner-cutlet-bank"],
+html[data-ledger-theme="theme-corner-cutlet-bank"] #first-use {
+  --cutlet-ink: #352c25; --cutlet-muted: #6b5d51; --cutlet-edge: #c4a789;
+  --cutlet-rule: #e1d1be; --cutlet-thread: #cba783; --cutlet-paper: #fffbf5;
+  /* URL tokens are substituted into stylesheets in different directories. Both WebView origins mount the bundle at /web/. */
+  --cutlet-fiber: url('/web/themes/theme-corner-cutlet-bank/assets/cotton.webp'); --cutlet-gingham: repeating-linear-gradient(90deg,#c7766120 0 .29rem,transparent .29rem .58rem),repeating-linear-gradient(0deg,#c7766120 0 .29rem,transparent .29rem .58rem);
+  --cutlet-cloth: linear-gradient(#fffaf2c2,#fffaf2c2),var(--cutlet-fiber),#fff8ec;
+  --cutlet-seam-shadow: inset 0 0 0 .12rem #fffdf8,0 .13rem .34rem #815f4022;
+  --cutlet-stitch: repeating-linear-gradient(90deg,#c9a47e 0 .28rem,transparent .28rem .47rem);
+  --t2-canvas-base: #fff8ed; --t2-canvas-flat: #fffaf4; --t2-home-canvas: #fff9f2;
+  --t2-canvas-wash: linear-gradient(155deg,#fff1d9,#fffbf4 47%,#faefe5); --t2-canvas: var(--cutlet-cloth);
+  --t2-canvas-glow-peach: #fae1d3; --t2-canvas-glow-cream: #f5edd6;
+  --t2-coastal-canvas: linear-gradient(160deg,#eeeeda,#fffbef 55%,#f6e6d8);
+  --t2-coastal-card: linear-gradient(135deg,#f5e6d8,#fff9ec); --t2-coastal-stage: linear-gradient(150deg,#e8d7c6,#f7efe0);
+  --t2-coastal-pill-bg: #e5ebdc; --t2-coastal-pill-ink: #3c654c; --t2-coastal-sec-bg: #f1e7db; --t2-coastal-sec-ink: #645346;
+  --t2-coastal-muted: #6d6051; --t2-coastal-tag: #7b6655;
+  --t2-coastal-bead-1: #af7964; --t2-coastal-bead-2: #d9c8a3; --t2-coastal-bead-3: #563f32; --t2-coastal-bead-4: #ebf0dc;
+  --t2-surface: #fffbf6; --t2-surface-soft: #fff9f0; --t2-surface-peach: linear-gradient(130deg,#fff6df,#fff2e7 64%,#f7e3d8);
+  --t2-well: #f4ebdf; --t2-well-soft: #f9f0e6; --t2-well-hover: #ede2d2; --t2-well-active: #e4d6c6;
+  --t2-track: #eee5db; --t2-glass: #fffbf3f0; --t2-glass-border: #dcc5ad;
+  --t2-ink: var(--cutlet-ink); --t2-ink-2: #54473d; --t2-muted: var(--cutlet-muted); --t2-faint: #796c61;
+  --t2-line: #e1d3c4; --t2-line-strong: #c5ad96;
+  --t2-accent: #ab4631; --t2-accent-strong: #9c3e2a; --t2-accent-deep: #823724;
+  --t2-accent-soft: #fae7dc; --t2-accent-soft-2: #f7dfd4; --t2-accent-border: #d9a893;
+  --t2-cta: linear-gradient(130deg,#b95438,#a43d2e);
+  --t2-cta-press: linear-gradient(130deg,#a34933,#913526);
+  --t2-cta-shadow: inset 0 1px #e79978,0 .14rem .28rem #a16c5333;
+  --t2-cta-shadow-sm: inset 0 1px #e79978,0 .09rem .16rem #a46b4e2e;
+  --t2-peach-bg: #fbe4d9; --t2-peach-tint: #fff1e9; --t2-peach-ink: #91412e; --t2-peach-edge: #d9ad95;
+  --t2-mint-bg: #e4efdc; --t2-mint-soft: #f1f6e9; --t2-mint-ink: #345f43; --t2-mint-edge: #a4bf9e;
+  --t2-mint-cta: linear-gradient(125deg,#50734d,#3d6044);
+  --t2-sky-bg: #e4eff0; --t2-sky-soft: #f1f7f5; --t2-sky-ink: #32616e; --t2-sky-edge: #aac6c8;
+  --t2-butter-bg: #f8ebc9; --t2-butter-soft: #fff6e0; --t2-butter-ink: #785325; --t2-butter-edge: #cdb786;
+  --t2-lavender-bg: #efe5ee; --t2-lavender-ink: #74516f; --t2-lavender-edge: #c9afc5;
+  --t2-danger: #a63828; --t2-danger-soft: #ffebe4; --t2-danger-ink: #963427;
+  --t2-scrim: #382d2461; --t2-scrim-strong: #382b227a; --t2-grabber: #bea78f;
+  --t2-shadow-soft: 0 .11rem .31rem #84624820; --t2-shadow-card: 0 .17rem .5rem #84624826;
+  --t2-focus-ring: 0 0 0 3px #95684b73; --hm-brand-tint: #fff4e9;
+  --t2-wallpaper-stage: var(--cutlet-cloth);
+  --t2-heatmap-empty: #eee5da; --t2-heatmap-mint: #8eb794; --t2-heatmap-peach: #edae9b; --t2-heatmap-coral: #ad533b;
+}
+.screen[data-cutlet-chapter] {
+  --cutlet-accent-cloth: #e7edde; --cutlet-glyph: url('/web/themes/theme-corner-cutlet-bank/assets/objects/books.webp');
+  background: var(--cutlet-cloth); color: var(--cutlet-ink);
+}
+.screen[data-cutlet-chapter="journal"] {--cutlet-accent-cloth: #ede2e1}
+.screen[data-cutlet-chapter="calendar"] {--cutlet-accent-cloth: #f4e7c9; --cutlet-glyph: url('/web/themes/theme-corner-cutlet-bank/assets/objects/calendar.webp')}
+.screen[data-cutlet-chapter="savings"] {--cutlet-accent-cloth: #e1ecd9; --cutlet-glyph: url('/web/themes/theme-corner-cutlet-bank/assets/objects/cutlet-bank.webp')}
+.screen[data-cutlet-chapter="errands"] {--cutlet-accent-cloth: #e4eeeb; --cutlet-glyph: url('/web/themes/theme-corner-cutlet-bank/assets/objects/reimburse.webp')}
+.screen[data-cutlet-chapter="pencil"] {--cutlet-accent-cloth: #f7e4db; --cutlet-glyph: url('/web/themes/theme-corner-cutlet-bank/assets/objects/pinned-swatch.webp')}
+.screen[data-cutlet-chapter="pocket"] {--cutlet-accent-cloth: #efe3eb; --cutlet-glyph: url('/web/themes/theme-corner-cutlet-bank/assets/objects/bear.webp')}
+.screen[data-cutlet-chapter="seal"] {--cutlet-accent-cloth: #e1ece7; --cutlet-glyph: url('/web/themes/theme-corner-cutlet-bank/assets/category-icons/insurance.png')}
+.screen[data-cutlet-chapter] > header:first-child {
+  border-block-end-color: var(--cutlet-rule);
+  background: var(--cutlet-stitch) left bottom / auto 1px repeat-x,linear-gradient(95deg,#fffbf4cc 38%,var(--cutlet-accent-cloth));
+}
+html[data-ledger-theme="theme-corner-cutlet-bank"] :is(.tab-window:not(.home-window),.screen[data-cutlet-chapter]) {background-color: var(--cutlet-paper)}
+#sheet button:focus-visible, #manual button:focus-visible, .screen[data-cutlet-chapter] :is(input,button):focus-visible {
+  outline: 2px solid #865a3e; outline-offset: 1px;
+}
+html[data-ledger-theme="theme-corner-cutlet-bank"] dialog::backdrop {background: var(--t2-scrim); backdrop-filter: none}
+html[data-ledger-theme="theme-corner-cutlet-bank"] .empty-state::before {
+  content: ""; display: block; position: static; width: 4.7rem; height: 3.1rem; margin: 0 auto .45rem;
+  border: 0; border-radius: 0; box-shadow: none; background: url('../assets/objects/bear.webp') center / contain no-repeat;
+}
+.screen[data-cutlet-chapter] :is(.bs-state-card,.bc-error-card,.cc-error-card,.aa-error-card,.lb-error-card,.ab-state-card,.mr2-empty-state),
+#sheet .selection-empty {border: 1px dashed var(--cutlet-thread); border-radius: .8rem; background: var(--cutlet-cloth); color: var(--cutlet-muted)}
+.screen[data-cutlet-chapter] :is([role="alert"],.ws-error,.wish-error,#plans-error,#assets-error):not(:empty) {color: var(--t2-danger-ink)}
+html[data-ledger-theme="theme-corner-cutlet-bank"] .toast {
+  background: #4c4135; border: 1px dashed #dfc8a5; color: #fffcf3;
+}
+.cutlet-posted {width: 1.8em; height: 1.65em; object-fit: contain; vertical-align: middle; margin-inline-end: .3em}
+#first-use img[src$="/first-use-lunch.webp"] {content: url('../assets/first-use-lunch.webp')}
+#first-use img[src$="/first-use-purse.webp"] {content: url('../assets/first-use-purse.webp')}
+#first-use img[src$="/first-use-mark.webp"] {content: url('../assets/first-use-mark.webp')}
+img[src="themes/theme-2/assets/auto-rules-clay.webp"] {content: url('../assets/auto-rules-clay.webp')}
+img[src="themes/theme-2/assets/category-icons/default.png"] {content: url('../assets/category-icons/default.png')}
+@media (forced-colors: active) {
+  .screen[data-cutlet-chapter] :is(button,input):focus-visible {outline-color: Highlight}
+  #sheet [aria-selected="true"],#manual [aria-pressed="true"] {outline: 1px solid Highlight}
+}

@@ -1,0 +1,17 @@
+<resources>
+    <style name="TopazNumbyTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#B73D30</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#F3E7ED</item>
+        <item name="android:navigationBarColor">#F5F2F6</item>
+        <item name="android:windowBackground">#F5F2F6</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="TopazNumbyAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#B73D30</item>
+        <item name="android:colorBackground">#FFFAF9</item>
+        <item name="android:textColorPrimary">#302731</item>
+    </style>
+</resources>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 68" fill="none">
+  <defs>
+    <linearGradient id="paddleWood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7e2be"/>
+      <stop offset="55%" stop-color="#e7c38e"/>
+      <stop offset="100%" stop-color="#cfa066"/>
+    </linearGradient>
+    <linearGradient id="paddleEdge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a6733e"/>
+      <stop offset="100%" stop-color="#744a21"/>
+    </linearGradient>
+    <linearGradient id="troughWell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#be9059"/>
+      <stop offset="30%" stop-color="#dfc093"/>
+      <stop offset="100%" stop-color="#f4dec0"/>
+    </linearGradient>
+    <radialGradient id="wasabiBase" cx="40%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#d2f279"/>
+      <stop offset="50%" stop-color="#8cc449"/>
+      <stop offset="86%" stop-color="#5d9429"/>
+      <stop offset="100%" stop-color="#416b19"/>
+    </radialGradient>
+    <pattern id="sharkDots" width="7" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#6b9636" opacity="0.82"/>
+      <circle cx="5.5" cy="5" r="1.2" fill="#537a26" opacity="0.76"/>
+    </pattern>
+  </defs>
+
+  <!-- Drop shadow under entire wasabi grater paddle -->
+  <path d="M58 25 H96 L108 14 H658 A16 16 0 0 1 674 30 V44 A16 16 0 0 1 658 60 H108 L96 49 H58 A13 13 0 0 1 45 37 V37 A13 13 0 0 1 58 25 Z" fill="#5a3614" opacity="0.22" transform="translate(0, 4)"/>
+
+  <!-- Wooden sharkskin wasabi paddle body + long track board -->
+  <path d="M58 22 H96 L108 12 H658 A16 16 0 0 1 674 28 V44 A16 16 0 0 1 658 60 H108 L96 50 H58 A14 14 0 0 1 44 36 V36 A14 14 0 0 1 58 22 Z" fill="url(#paddleWood)" stroke="url(#paddleEdge)" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <!-- Top wood bevel highlight -->
+  <path d="M59 24.4 H96.5 L108.8 14.4 H657 A13.8 13.8 0 0 1 670.5 27" stroke="#fff5df" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- Handle hanging hole cleanly visible to right of wasabi mound -->
+  <circle cx="72" cy="36" r="5.5" fill="#9a6c3d" stroke="#6c4520" stroke-width="1.6"/>
+  <circle cx="72.7" cy="36.8" r="3.9" fill="#cfa472"/>
+
+  <!-- Sharkskin grater textured pad on paddle head -->
+  <rect x="112" y="18" width="42" height="36" rx="5" fill="#dde5ba" stroke="#b9965e" stroke-width="1.2"/>
+  <rect x="115" y="21" width="36" height="30" rx="3" fill="url(#sharkDots)"/>
+
+  <!-- Recessed trough groove for progress bar (x=160..664, y=19..53) -->
+  <rect x="160" y="19" width="504" height="34" rx="11" fill="url(#troughWell)" stroke="#9c6e3c" stroke-width="1.6"/>
+  <path d="M168 21.5 H656" stroke="#8b5e2e" stroke-width="1.2" opacity="0.48"/>
+
+  <!-- Lush 3D swirled fresh green wasabi mound on far left -->
+  <g transform="translate(2, 0)">
+    <ellipse cx="28" cy="54" rx="24" ry="6.5" fill="#4f3114" opacity="0.26"/>
+    <path d="M5 46 C3 38, 9 31, 16 30 C16 23, 23 18, 31 19 C38 18, 45 24, 45 31 C51 33, 53 40, 49 47 C45 53, 36 56, 26 56 C15 56, 7 52, 5 46 Z" fill="url(#wasabiBase)" stroke="#2c3e16" stroke-width="2.3" stroke-linejoin="round"/>
+    <path d="M13 44 C19 48, 34 48, 42 43" stroke="#46721c" stroke-width="2.1" stroke-linecap="round"/>
+    <path d="M16 34 C22 38, 33 38, 39 33" stroke="#46721c" stroke-width="1.9" stroke-linecap="round"/>
+    <path d="M22 25 C26 22, 31 22, 35 25" stroke="#e5fa9e" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M14 38 C20 35, 28 35, 34 37" stroke="#daf589" stroke-width="1.9" stroke-linecap="round" opacity="0.88"/>
+    <circle cx="15" cy="48" r="1.5" fill="#daf589"/>
+    <circle cx="37" cy="49" r="1.4" fill="#3f6818"/>
+    <circle cx="26" cy="51" r="1.3" fill="#cbf071"/>
+    <circle cx="41" cy="38" r="1.4" fill="#daf589"/>
+  </g>
+</svg>

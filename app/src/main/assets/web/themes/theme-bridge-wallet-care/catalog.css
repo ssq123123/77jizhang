@@ -1,0 +1,43 @@
+#theme-list .bridge-care-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .48rem;
+  width: 100%;
+  overflow: hidden;
+  padding: .62rem .98rem;
+  border: 1px solid #fffbf9;
+  border-radius: 1.2rem;
+  color: #302723;
+  text-align: start;
+  background: linear-gradient(90deg, #fff9f5 6%, #fff9f5f2 40%, #fff9f530 78%),
+    #dae9f2 url('assets/bridge-terrace.webp') center 63% / cover no-repeat;
+  box-shadow: inset 0 1px 0 white, 0 .12rem .46rem #57382d1c;
+  cursor: pointer;
+}
+.bridge-care-card .bridge-care-card-copy { display: grid; gap: .25rem; min-width: 0; }
+.bridge-care-card strong { font-size: 1.02rem; line-height: 1.4; }
+.bridge-care-card b {
+  display: inline-block;
+  padding: .12em .62em;
+  border-radius: 1rem;
+  background: #fff0e8;
+  color: #a83c2b;
+  font-size: .72rem;
+}
+.bridge-care-card [data-theme-current] { background: #def3e8; color: #1c6648; }
+.bridge-care-card [hidden] { display: none; }
+.bwc-try-sound {
+  min-height: 2.75rem; padding: 0 .7rem; border: 1px solid #b2cdbe; border-radius: 2rem;
+  color: #2b654d; background: #edf7f0; font: inherit; cursor: pointer;
+}
+.bridge-care-card > img { width: 29%; height: 4.4rem; object-fit: contain; }
+#theme-list .bridge-care-card:focus-visible { outline: 2px solid #23745e; outline-offset: 2px; }
+[data-widget-skin="bridge_wallet_care"] .t2-w-skin-dot { background: conic-gradient(#eb8b70 0 36%,#9ecdb2 36% 67%,#fdf6e9 67% 84%,#a4c6dd 84%); }
+#t2-widget-wallpaper[data-preview-skin="bridge_wallet_care"] :is(.t2-w-4x2,.t2-w-2x2,.t2-w-4x1) {
+  background: linear-gradient(100deg,#fffaf6 20%,#fffcf4d9 68%,#fffcf44a), url('assets/bridge-terrace.webp') center 60% / cover;
+  border: 1px solid white; color: #3d3430;
+}
+#t2-widget-wallpaper[data-preview-skin="bridge_wallet_care"] .t2-w-plus-orb {
+  color: transparent; background: transparent url('assets/objects/widget-add.webp') center / contain no-repeat; box-shadow: none;
+}

@@ -1,0 +1,22 @@
+#theme-list .sh52-card {
+  display:flex;align-items:center;justify-content:space-between;gap:.4rem;position:relative;overflow:hidden;
+  padding:.7rem .9rem .75rem 1.1rem;border:1px solid #ddc9b1;border-radius:1.18rem;color:#292927;
+  background:#fff9ec url('assets/court.svg') center 55%/cover;box-shadow:inset .29rem 0 #bd342a,inset .4rem 0 #292b29;
+  cursor:pointer;text-align:start
+}
+.sh52-card-copy {display:grid;gap:.27rem;min-inline-size:0}
+.sh52-card-copy strong {line-height:1.3;font-size:1.02rem;color:#292320}
+.sh52-card-copy small {color:#695043;font-size:.72rem;line-height:1.35}
+.sh52-card-copy b {border-radius:2rem;padding:.15rem .6rem;font-size:.69rem;color:#8f2e25;background:#fffcf3;border:1px solid #db9c88}
+.sh52-card-copy [hidden] {display:none}
+.sh52-card>img {width:clamp(3.9rem,22%,6.3rem);aspect-ratio:1.18;object-fit:contain}
+.sh52-card:focus-visible {outline:2px solid #146249;outline-offset:2px}
+.sh52-skin-dot {background:linear-gradient(135deg,#e04635 40%,#fffbf4 41% 55%,#262a29 56% 62%,#287052 63%)}
+#theme-preview[data-preview-theme="theme-52"] {background:linear-gradient(#ebf5f5,#fffdf8 40%,#f3e4d3)}
+#t2-widget-wallpaper[data-preview-skin="shohoku_court"] :is(.t2-w-4x2,.t2-w-2x2) {color:#282724;background:#fff8ec url('assets/court.svg') center/cover;border:1px solid #cdb399;box-shadow:inset .12rem 0 #b9352a}
+#t2-widget-wallpaper[data-preview-skin="shohoku_court"] .t2-w-plus-orb {color:transparent;background:transparent url('assets/objects/plus.webp') center/contain no-repeat;box-shadow:none}
+#t2-widget-wallpaper[data-preview-skin="shohoku_court"] .t2-w-prog i {background:linear-gradient(90deg,#f38a4c,#cc3b2d)}
+#t2-widget-wallpaper[data-preview-skin="shohoku_court"] .t2-w-quick-item img[src*="/dining."] {content:url('assets/category-icons/dining.png')}
+#t2-widget-wallpaper[data-preview-skin="shohoku_court"] .t2-w-quick-item img[src*="/coffee."] {content:url('assets/category-icons/coffee.png')}
+#t2-widget-wallpaper[data-preview-skin="shohoku_court"] .t2-w-quick-item img[src*="/metro."] {content:url('assets/category-icons/metro.png')}
+#t2-widget-wallpaper[data-preview-skin="shohoku_court"] .t2-w-quick-item img[src*="/online."] {content:url('assets/category-icons/online.png')}

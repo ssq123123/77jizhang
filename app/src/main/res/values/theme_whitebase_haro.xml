@@ -1,0 +1,15 @@
+<resources>
+    <style name="WhitebaseHaroTheme" parent="@style/ThemeTwoAppTheme">
+        <item name="android:colorAccent">#B63325</item>
+        <item name="android:statusBarColor">#303A48</item>
+        <item name="android:navigationBarColor">#343F50</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowBackground">#E9ECF0</item>
+    </style>
+    <style name="WhitebaseHaroAlert" parent="@style/ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#A63224</item>
+        <item name="android:colorBackground">#F7F7F9</item>
+        <item name="android:textColorPrimary">#20252C</item>
+    </style>
+</resources>

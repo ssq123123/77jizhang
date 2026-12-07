@@ -1,0 +1,17 @@
+<resources>
+    <style name="MisaeNotebookTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#CE4035</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#FFEEE2</item>
+        <item name="android:navigationBarColor">#FFFAF1</item>
+        <item name="android:windowBackground">#FFFAF1</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="MisaeNotebookAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#B5392C</item>
+        <item name="android:colorBackground">#FFFCF6</item>
+        <item name="android:textColorPrimary">#302922</item>
+    </style>
+</resources>

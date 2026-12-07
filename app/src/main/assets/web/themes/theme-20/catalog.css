@@ -1,0 +1,14 @@
+#theme-list .world-bank-card {
+  position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:flex-end;
+  min-height:8.6rem;padding:.75rem 1rem;box-sizing:border-box;text-align:start;border-radius:1.2rem;
+  border:1px solid #d2c39c;background:url('assets/property-board/skyline.svg') center top/100% auto no-repeat,linear-gradient(#b7e5f6 15%,#fff8e6 80%);
+  box-shadow:inset 0 0 0 2px #fff9;
+}
+.world-bank-card::before {content:"";position:absolute;inset:auto 0 0;height:.45rem;border-top:1px solid #796749;background:repeating-linear-gradient(90deg,transparent 0 calc(5% - 1px),#796749 0 5%),linear-gradient(90deg,#ca493b 25%,#edc944 25% 50%,#378cc0 50% 75%,#539b62 75%)}
+.world-bank-card-title {z-index:1;display:grid;gap:.15rem;justify-items:start;max-width:61%;padding:.48rem .65rem;border-radius:.75rem;background:#fffcf4f5;color:#302422;box-shadow:0 2px 5px #56353525}
+.world-bank-card-title strong {font:750 1rem/1.25 system-ui,sans-serif}
+.world-bank-card-title b:not([hidden]) {display:inline-block;padding:.09rem .36rem;border-radius:1rem;background:#ffe4d8;color:#99412b;font-size:.66rem}
+.world-bank-card-title small {color:#8e4d3e;font-size:.69rem;font-weight:650}
+#theme-list .world-bank-card img {position:absolute;right:1.3%;bottom:.28rem;width:40%;height:88%;object-fit:contain;object-position:center bottom;pointer-events:none}
+#theme-preview[data-preview-theme="theme-20"] .t2-stage-aura {background:#ffe3d7 url('assets/horizon.webp') center top/cover no-repeat}
+#theme-preview[data-preview-theme="theme-20"]:has([data-scene="home"][aria-pressed="true"]) .t2-stage-aura {background:url('assets/property-board/skyline.svg') center top/100% auto no-repeat,#f7f1dd}

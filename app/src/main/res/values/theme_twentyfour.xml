@@ -1,0 +1,17 @@
+<resources>
+    <style name="MoleManorTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#CF472A</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#B5E2FB</item>
+        <item name="android:navigationBarColor">#FAF5EE</item>
+        <item name="android:windowBackground">#F4F6F4</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="MoleManorAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#B63F22</item>
+        <item name="android:colorBackground">#FFFCF7</item>
+        <item name="android:textColorPrimary">#30241D</item>
+    </style>
+</resources>

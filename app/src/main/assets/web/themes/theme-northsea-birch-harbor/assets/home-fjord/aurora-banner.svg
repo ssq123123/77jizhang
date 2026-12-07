@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 736 74" width="736" height="74" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="abCanvas" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8F1E2"/>
+      <stop offset="55%" stop-color="#EAE0CC"/>
+      <stop offset="100%" stop-color="#D6C6AC"/>
+    </linearGradient>
+    <radialGradient id="auroraSky" cx="50%" cy="60%" r="65%">
+      <stop offset="0%" stop-color="#1E4B6E"/>
+      <stop offset="65%" stop-color="#122B49"/>
+      <stop offset="100%" stop-color="#0B1B30"/>
+    </radialGradient>
+    <linearGradient id="auroraRibbon" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2AF598"/>
+      <stop offset="50%" stop-color="#38E0C4"/>
+      <stop offset="100%" stop-color="#8C6FF7"/>
+    </linearGradient>
+    <clipPath id="auroraVignette">
+      <ellipse cx="98" cy="38" rx="46" ry="23"/>
+    </clipPath>
+  </defs>
+
+  <!-- Left & Right Mooring Hemp Ropes Behind Canvas -->
+  <g stroke="#7A5526" stroke-width="9" stroke-linecap="round">
+    <line x1="6" y1="6" x2="32" y2="38"/><line x1="8" y1="68" x2="32" y2="38"/>
+    <line x1="730" y1="6" x2="704" y2="38"/><line x1="728" y1="68" x2="704" y2="38"/>
+  </g>
+  <g stroke="#E6C387" stroke-width="5" stroke-dasharray="6 4" stroke-linecap="round">
+    <line x1="6" y1="6" x2="32" y2="38"/><line x1="8" y1="68" x2="32" y2="38"/>
+    <line x1="730" y1="6" x2="704" y2="38"/><line x1="728" y1="68" x2="704" y2="38"/>
+  </g>
+
+  <!-- Woven Sail-Canvas Banner Body -->
+  <path d="M24 8 Q368 5 712 8 C720 8, 724 18, 722 37 C724 56, 720 66, 712 66 Q368 69 24 66 C16 66, 12 56, 14 37 C12 18, 16 8, 24 8 Z"
+        fill="url(#abCanvas)" stroke="#7D684A" stroke-width="1.8"/>
+  <rect x="22" y="13" width="692" height="48" rx="6" fill="none" stroke="#B6A386" stroke-width="1" stroke-dasharray="4 3"/>
+
+  <!-- Brass Grommet Rings & Rope Ties on Left & Right -->
+  <g>
+    <circle cx="32" cy="37" r="7.5" fill="#D9AB48" stroke="#4D3106" stroke-width="1.6"/>
+    <circle cx="32" cy="37" r="3.6" fill="#182D47"/>
+    <circle cx="704" cy="37" r="7.5" fill="#D9AB48" stroke="#4D3106" stroke-width="1.6"/>
+    <circle cx="704" cy="37" r="3.6" fill="#182D47"/>
+  </g>
+
+  <!-- Northern Lights Aurora Borealis & Snow Peaks Vignette on Left -->
+  <g clip-path="url(#auroraVignette)">
+    <rect x="48" y="12" width="104" height="52" fill="url(#auroraSky)"/>
+    <!-- Glowing Aurora Curtains -->
+    <path d="M54 42 C72 18, 102 14, 142 28" fill="none" stroke="url(#auroraRibbon)" stroke-width="10" stroke-linecap="round" opacity="0.88"/>
+    <path d="M60 48 C80 26, 108 22, 146 36" fill="none" stroke="#85FFBD" stroke-width="4.5" stroke-linecap="round" opacity="0.75"/>
+    <!-- Snow-Capped Arctic Fjord Mountains -->
+    <polygon points="50,64 76,38 96,50 116,34 148,64" fill="#DCEAF7"/>
+    <polygon points="76,38 86,64 64,64" fill="#FFFFFF"/>
+    <polygon points="116,34 128,64 104,64" fill="#FFFFFF"/>
+    <polygon points="116,34 148,64 128,64" fill="#5E83A8"/>
+  </g>
+  <ellipse cx="98" cy="38" rx="46" ry="23" fill="none" stroke="#9BB4C9" stroke-width="1.2" opacity="0.65"/>
+</svg>

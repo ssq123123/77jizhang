@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AcrylicHeartVaultTheme" parent="ThemeTwoAppTheme">
+        <item name="android:colorAccent">#AC2465</item>
+        <item name="android:windowBackground">#FDEDF3</item>
+        <item name="android:statusBarColor">#FFECF4</item>
+        <item name="android:navigationBarColor">#FDEDF3</item>
+    </style>
+    <style name="AcrylicHeartVaultAlert" parent="ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#AC2465</item>
+        <item name="android:colorBackground">#FFFAFC</item>
+        <item name="android:textColorPrimary">#302332</item>
+        <item name="android:textColorSecondary">#685865</item>
+        <item name="android:windowBackground">@drawable/acrylic_heart_vault_alert</item>
+    </style>
+</resources>

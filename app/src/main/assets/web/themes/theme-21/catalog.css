@@ -1,0 +1,14 @@
+#theme-list .ipc-catalog {
+  position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;box-sizing:border-box;
+  min-height:8.5rem;padding:1.05rem 1.2rem;text-align:start;border-radius:1rem;border:1px solid #c5a58e;
+  background:#fbe9ed url('assets/promenade.webp') center top/cover;box-shadow:inset 0 0 0 2px #fff5e5;
+}
+#theme-list .ipc-catalog::before {content:"";position:absolute;inset:.24rem;border:1px solid #ffffffbe;border-radius:.8rem;pointer-events:none}
+.ipc-ticket-title {z-index:1;display:grid;justify-items:start;gap:.25rem;max-width:62%;padding:.55rem .72rem;color:#352834;background:#fffaf7ef;border-left:3px solid #bc4334}
+.ipc-ticket-title strong {font:760 1.05rem/1.25 system-ui,sans-serif}
+.ipc-ticket-title small {font-size:.67rem;font-weight:650;letter-spacing:.08em;color:#79483d}
+.ipc-ticket-meta {display:flex;align-items:center;gap:.44rem;flex-wrap:wrap}
+.ipc-ticket-meta em {color:#784035;font:650 .7rem/1.2 system-ui,sans-serif}
+.ipc-ticket-title b:not([hidden]) {display:inline-block;padding:.1rem .42rem;border:1px solid #d2ada0;border-radius:1rem;color:#8f362d;background:#ffefea;font-size:.68rem}
+#theme-list .ipc-catalog > img {position:absolute;right:1.5%;bottom:4%;width:35%;height:90%;object-fit:contain;pointer-events:none}
+#theme-preview[data-preview-theme="theme-21"] .t2-stage-aura {background:#f6e9f2 url('assets/promenade.webp') center/cover}

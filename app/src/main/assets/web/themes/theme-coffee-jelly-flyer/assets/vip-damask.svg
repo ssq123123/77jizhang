@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120">
+ <g transform="rotate(-15 90 60)" fill="none" stroke="#b95e80" opacity=".37" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M28 26h124v24a8 8 0 0 0 0 16v23H28V66a8 8 0 0 0 0-16z" stroke-width="2.6"/>
+  <path d="M120 28v59" stroke-dasharray="4 3"/><path d="M43 56l5-8 12 10 9-17 10 17 13-10 4 9-6 13H49zM50 75h40" stroke-width="2.8"/>
+  <path d="M128 39h13m-13 6h13m-13 22h13m-13 3h13m-13 5h13" stroke-width="2"/>
+ </g></svg>

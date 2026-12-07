@@ -1,0 +1,270 @@
+/* The home and the shared five-button dock are the only painted business surfaces. */
+html[data-ledger-theme="theme-picnic-lens"] {
+  --picnic-ink: #39251f;
+  --picnic-petal: #ca697e;
+  --picnic-seam: #e8ada7;
+  --picnic-card: #fff7ed;
+  --picnic-linen: url("assets/linen.webp");
+  --picnic-gingham:
+    repeating-linear-gradient(7deg, transparent 0 .49rem, #dc628d46 .49rem .98rem),
+    repeating-linear-gradient(99deg, transparent 0 .49rem, #e8799b50 .49rem .98rem),
+    repeating-linear-gradient(92deg, #fff7ef70 0 1px, transparent 1px 3px), #fff0ed;
+  --picnic-pill-shadow: inset 0 0 0 1.5px #fffcf8, 0 .1rem .15rem #97585445;
+}
+
+html[data-ledger-theme="theme-picnic-lens"] .tab-window.home-window {
+  --picnic-canopy: url("assets/canopy.webp");
+  --picnic-canopy-height: calc(var(--home-status-inset, 0px) + min(100vw, var(--native-page-max-width)) * 112 / 846);
+  --home-status-tint: rgb(255 243 246 / 44%);
+  background: var(--home-status-scrim), var(--picnic-canopy) center top / min(100%, var(--native-page-max-width)) var(--picnic-canopy-height) no-repeat, #f6ddd7;
+}
+#home.service-home .hub-search-zone {
+  background: #f6ddd7 var(--picnic-canopy) center var(--home-status-offset) / 100% var(--picnic-canopy-height) no-repeat;
+}
+#home.service-home {
+  --t2-ink: var(--picnic-ink);
+  --t2-ink-2: #594438;
+  --t2-muted: #725d53;
+  --t2-faint: #937b72;
+  --t2-line: #ead4c8;
+  --t2-line-strong: #dab9ab;
+  --t2-surface: #fffbf6;
+  --t2-home-canvas: #fff2eb;
+  --t2-peach-bg: #ffe3db;
+  --t2-peach-ink: #a43b31;
+  --t2-peach-edge: #ebada2;
+  --t2-mint-bg: #def2df;
+  --t2-mint-ink: #216448;
+  --t2-mint-edge: #a9cfb0;
+  --t2-butter-bg: #fff0c8;
+  --t2-butter-ink: #825a21;
+  --t2-lavender-bg: #f0e3f3;
+  --t2-lavender-ink: #75477b;
+  --t2-sky-bg: #dceaf7;
+  --t2-sky-ink: #315b88;
+  --t2-accent: #bd412b;
+  --t2-accent-strong: #af3827;
+  --t2-danger-ink: #ae382e;
+  --t2-cta: linear-gradient(120deg, #e45536, #c9463a);
+  --hub-edge: clamp(.36rem, 1.9vw, .78rem);
+  --budget-nav-clearance: calc(var(--budget-nav-height) + var(--budget-nav-lift) + 1.75rem);
+  color: var(--picnic-ink);
+  background: var(--picnic-gingham);
+}
+#home.service-home .hub-search-zone {
+  padding-inline: clamp(.62rem, 3.1vw, 1.15rem);
+  background-size: 100% 100%;
+}
+#home .hub-search-capsule, #home .hub-rail-face {
+  position: relative;
+  border: 1px solid #e7a8b2;
+  background: #fff8f2 var(--picnic-linen) center / 2.5rem 3.1rem;
+  box-shadow: var(--picnic-pill-shadow);
+}
+#home .hub-search-capsule::before, #home .hub-rail-face::before,
+#home .hub-primary .hub-label::before, #home .hub-micro-pill::after,
+#home .hub-cockpit-stage::before, #home .hub-cockpit-dock::before,
+#home .hub-safe-plinth::before, #primary-navigation.budget-nav::before {
+  content: "";
+  position: absolute;
+  inset: .12rem;
+  border: 1px dashed var(--picnic-seam);
+  border-radius: inherit;
+  pointer-events: none;
+}
+#home .hub-search-capsule {padding-inline: .42rem .36rem;}
+#home .hub-omni-icon {background: radial-gradient(at 45% 30%,#ffe9df,#fbd4cc);}
+#home .hub-omni-icon svg, #home .hub-rail-face svg {
+  background: url("assets/quick-marks.svg#lens") center / contain no-repeat;
+}
+#home .hub-omni-icon svg > *, #home .hub-rail-face svg > * {visibility: hidden;}
+#home .hub-rail-face svg {background-image: url("assets/quick-marks.svg#glint");}
+#home [data-rail-query="微信"] .hub-rail-face svg {background-image: url("assets/quick-marks.svg#import");}
+#home .hub-omni-cta {
+  border: 1px solid #b94030;
+  color: white;
+  background: linear-gradient(145deg,#db543e,#bd3d33);
+  box-shadow: inset 0 0 0 1px #ffb5a6, 0 .085rem .14rem #99564e45;
+}
+#home .hub-rail-label {color: #92331f; text-shadow: 0 1px 2px #fff8ed, 0 0 4px #fff; opacity: 1;}
+
+/* The four real buttons sit in front of the party, at the lower edge of the blanket. */
+#home .hub-primary {
+  --party-width: min(100%, 33rem);
+  position: relative;
+  isolation: isolate;
+  padding: min(23.9vw,7.88rem) max(2.65%,calc((100% - 31.25rem) / 2)) .48rem;
+  background: var(--picnic-gingham);
+}
+#home .hub-primary::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 auto;
+  height: min(29.5vw,9.74rem);
+  background: url("assets/garden-party.webp") center top / var(--party-width) 100% no-repeat;
+  pointer-events: none;
+}
+#home .hub-primary .hub-service {gap: 0; padding: 0; align-self: end; font-weight: 720;}
+#home .hub-primary .hub-icon {
+  --icon-size: min(19.75vw,6.5rem);
+  position: relative;
+  width: var(--icon-size);
+  height: min(13.05vw,4.3rem);
+}
+#home .hub-primary .hub-label {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 1.27rem;
+  padding: .03em .72em .07em;
+  border: 1px solid #e9ba84;
+  border-radius: 1.2rem;
+  color: #432c20;
+  background: linear-gradient(#fff5de,#ffe6c6);
+  box-shadow: inset 0 0 0 1px #fff9e9, 0 .09rem .14rem #935b4b43;
+}
+#home .hub-primary .hub-label::before {inset: .08rem; border-color: #e4b18a;}
+#home .hub-primary .hub-badge {
+  top: -.22rem;
+  left: auto;
+  right: -.04rem;
+  z-index: 1;
+  background: #cd3827;
+  box-shadow: 0 .06rem .16rem #874b425c;
+}
+#home .hub-body {
+  border-radius: .45rem .45rem 0 0;
+  background:
+    radial-gradient(ellipse 12rem 5rem at 0 1%, #efc5d72b, transparent),
+    radial-gradient(ellipse 11rem 5rem at 80% 6rem, #f8ecc23d, transparent),
+    var(--picnic-linen) repeat center / 2.7rem 3.43rem, var(--t2-home-canvas);
+}
+#home .hub-services {row-gap: clamp(.23rem,1.7vw,.55rem); margin-block-end: .48rem;}
+#home .hub-services .hub-service {
+  --icon-size: clamp(2.5rem,13.4vw,3.86rem);
+  gap: .16rem;
+  padding: .1rem 0;
+  font-weight: 660;
+}
+#home .hub-services .hub-icon {width: calc(var(--icon-size) * 1.18); height: var(--icon-size);}
+#home .hub-icon > img {pointer-events: none;}
+#home .hub-services .hub-label {line-height: 1.23;}
+
+/* A stitched fabric pocket around the existing figures, ruler and due items. */
+#home .hub-cockpit {box-shadow: none;}
+#home .hub-cockpit .hub-cockpit-stage, #home .hub-cockpit .hub-cockpit-dock {
+  position: relative;
+  border: 1px solid #efc8b7;
+  border-radius: 1.05rem;
+  box-shadow: inset 0 0 0 .13rem #fffdf4, 0 .11rem .25rem #975b4e36;
+}
+#home .hub-cockpit .hub-cockpit-stage {
+  background:
+    url("assets/sprig.webp") right .12rem bottom .14rem / min(25%,6.5rem) auto no-repeat,
+    linear-gradient(115deg,#fff5e5c4,#fff8e980 55%,#fff3e8a6),
+    var(--picnic-linen) center / 2.5rem 3.1rem, var(--picnic-card);
+}
+#home .hub-cockpit .hub-cockpit-stage.is-over {background-color: #ffe7df; border-color: #e4aa9b;}
+#home .hub-cockpit .hub-cockpit-dock {
+  background: linear-gradient(#fffaf6bb,#fffaf6cc), var(--picnic-linen) center / 2.5rem 3.1rem, #fff8ee;
+}
+#home .hub-cockpit .hub-cockpit-seam {height: .35rem; background: transparent;}
+#home .hub-cockpit-seam > * {visibility: hidden;}
+#home .hub-stage-btn {padding: .63rem clamp(.7rem,4vw,1.04rem) .7rem;}
+#home .hub-stage-eyebrow {flex-wrap: wrap; gap: .22rem .32rem; margin-bottom: .25rem;}
+#home .hub-stage-total {margin-inline-start: auto;}
+#home .hub-status-chip, #home .hub-task-tag {
+  box-shadow: inset 0 1px 1px #fffcf4, 0 1px 1px #79534a19;
+}
+#home .hub-cp-hero {align-items: center; flex-wrap: wrap; gap: .12rem .3rem; margin-bottom: .12rem;}
+#home .hub-hero-main {max-width: 100%;}
+#home .hub-hero-figure, #home .hub-safe-val {max-width: 100%; flex-wrap: wrap;}
+#home .hub-fig-int {overflow-wrap: anywhere;}
+#home .hub-hero-figure {padding-bottom: .18em;}
+#home .hub-hero-caption {color: #69544a;}
+#home .hub-safe-cluster {margin-inline-start: auto; max-width: 100%;}
+#home .hub-clay-art, #home .hub-unconf-art {
+  content: url("assets/coin-purse.webp");
+  object-fit: contain;
+  filter: drop-shadow(0 .09rem .09rem #a4673f25);
+}
+#home .hub-clay-art {
+  width: clamp(2.7rem,18.5vw,5.4rem);
+  height: clamp(2.7rem,18.5vw,5.4rem);
+  margin: -.33rem .05rem -.15rem 0;
+}
+#home .hub-unconf-art {width: 3.3rem; height: 3.3rem;}
+#home .hub-safe-plinth {
+  position: relative;
+  min-width: clamp(5.3rem,27vw,7.4rem);
+  padding: .34rem .55rem .37rem;
+  border: 1px solid #efcfbb;
+  background: #fffaf3;
+  box-shadow: inset 0 0 0 1px white, 0 .1rem .18rem #b8816440;
+}
+#home .hub-safe-plinth::before {border-color: #f0d0ba; inset: .1rem;}
+#home .hub-ruler-track {background: #fffbf8; box-shadow: inset 0 1px 2px #b2846655;}
+#home .hub-ruler-burn {background: linear-gradient(90deg,#ff9475,#e95343);}
+#home .hub-ruler-reserved {background: repeating-linear-gradient(125deg,#e0ebfa 0 3px,#f9f8fe 3px 6px);}
+#home .hub-pin-tag {background: #422d24; color: #fffaf0;}
+#home .hub-story-row {padding-inline-end: min(12%,2.7rem);}
+#home .hub-dock-row, #home .hub-dock-head {border-color: #ecd4c2;}
+#home .hub-dock-row + .hub-dock-row {border-top-style: dashed;}
+#home .hub-dock-ico img[src$="/category-icons/business.png"] {content: url("assets/suitcase.webp");}
+#home .hub-dock-ico img[src$="/category-icons/reimbursement.png"] {content: url("assets/reimburse.webp");}
+#home .hub-dock-ico img[src$="/category-icons/luggage.png"] {content: url("assets/sailboat.webp");}
+#home .hub-dock-ico img[src$="/category-icons/savings.png"] {content: url("assets/wishes.webp");}
+#home .hub-dock-ico img[src$="/category-icons/gift.png"] {content: url("assets/gift.webp");}
+#home .hub-dock-ico img[src$="/category-icons/office.png"] {content: url("assets/gear.webp");}
+#home .hub-dock-ico img[src$="/category-icons/loan.png"] {content: url("assets/iou.webp");}
+#home .hub-dock-ico img[src$="/category-icons/rent.png"] {content: url("assets/nav-cottage.webp");}
+#home .hub-dock-ico img[src$="/category-icons/bank-card.png"] {content: url("assets/credit.webp");}
+#home .hub-dock-ico img[src$="/cooling-capsule-clay.webp"] {content: url("assets/cooling.webp");}
+#home .hub-dock-ico img[src$="/category-icons/photography.png"], #home .hub-dock-thumb img[src$="/wish-camera-cover.webp"] {
+  content: url("assets/camera.webp"); object-fit: contain;
+}
+#home .hub-dock-cal {border-color: #dfa4b1; background: #fff4ec; box-shadow: inset 0 0 0 .1rem #fffaf0, 0 .06rem .15rem #a17a6730;}
+#home .hub-dock-cal-top {background: #a94963;}
+#home .hub-micro-pill {position: relative;}
+#home .hub-micro-pill::after {inset: .08rem; border-color: currentColor; opacity: .34;}
+
+#primary-navigation.budget-nav {
+  --nav-icon-size: clamp(1.65rem,8.1vw,2.34rem);
+  --budget-nav-height: clamp(3.08rem,14.4vw,3.72rem);
+  width: min(calc(100% - 1.52rem),26.5rem);
+  height: var(--budget-nav-height);
+  padding: 0 .18rem;
+  overflow: visible;
+  border: 1px solid #dfa6b1;
+  background:
+    url("assets/leaf.webp") 21.5% 71% / auto 38% no-repeat,
+    url("assets/leaf.webp") 60% 80% / auto 27% no-repeat,
+    url("assets/leaf.webp") 80% 65% / auto 34% no-repeat,
+    linear-gradient(#fffaf2ae,#fff5ed9e), var(--picnic-linen) center / 2.5rem 3.1rem, #fff6ec;
+  box-shadow: inset 0 0 0 .15rem #fffaf5, 0 .16rem .37rem #a55c6c50;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+#primary-navigation.budget-nav .nav-item {flex: 1 1 0; min-width: 0; min-height: 2.75rem;}
+#primary-navigation .nav-item .nav-face {
+  flex-direction: column;
+  justify-content: center;
+  transform: translate(-50%,-50%);
+}
+#primary-navigation .nav-face > svg {width: var(--nav-icon-size); height: var(--nav-icon-size); stroke: none;}
+#primary-navigation .nav-face > span {display: none; margin: 0; font-size: .69rem; line-height: 1.03; color: var(--picnic-ink);}
+#primary-navigation [aria-current="page"] .nav-face > span {display: inline;}
+#primary-navigation [data-tab="settings"][aria-current="page"] .nav-face::before {display: none;}
+#primary-navigation #manual-add .nav-face > svg {
+  width: clamp(3.35rem,18.7vw,4.65rem);
+  height: clamp(3.35rem,18.7vw,4.65rem);
+  filter: drop-shadow(0 .1rem .1rem #84456833);
+}
+@media (max-width: 350px) {
+  #home .hub-primary .hub-label {padding-inline: .55em;}
+  #home .hub-stage-btn {padding-inline: .64rem;}
+  #home .hub-clay-art {width: 13vw; height: 13vw;}
+  #home .hub-rail-face {padding-inline: .39rem;}
+}

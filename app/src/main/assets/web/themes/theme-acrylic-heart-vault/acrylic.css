@@ -1,0 +1,74 @@
+/* Transparent acrylic is a painted edge, not a blur over the ledger's data. */
+:root[data-ledger-theme="theme-acrylic-heart-vault"],
+html[data-ledger-theme="theme-acrylic-heart-vault"] #first-use {
+  color-scheme: light;
+  accent-color: #a82664;
+  --ahv-ink: #302332; --ahv-rose: #a42662; --ahv-cyan: #2a6384; --ahv-lime: #38692c;
+  --ahv-hair: #e4c3d5; --ahv-rim: #d8a8c0;
+  --ahv-sleeve: linear-gradient(145deg,#fff 1%,#fffbfdec 22%,#fcecf5e8 63%,#fff9fcea 83%,#e4f4fbeb);
+  --ahv-clear-key: linear-gradient(155deg,#fff 4%,#fffdff 29%,#faedf5 67%,#fffafd 83%,#efddea);
+  --ahv-blue-key: linear-gradient(147deg,#fff 0%,#eafbff 25%,#c8eaf8 69%,#e1f3fe);
+  --ahv-lime-key: linear-gradient(145deg,#fff 0%,#f0fbdc 28%,#d1eca6 68%,#f6ffe2);
+  --ahv-hot: linear-gradient(156deg,#f477a6 0%,#cf367b 29%,#b42065 68%,#ba286d 85%,#d64384);
+  --ahv-desk: radial-gradient(ellipse at 5% 18%,#fce6f0,transparent 56%),
+    radial-gradient(ellipse at 97% 87%,#e7f3ff,transparent 46%),linear-gradient(142deg,#ffedf5,#fff5f9 56%,#f8eaf4);
+  --ahv-bevel: inset 0 2px 1px #fffd, inset 2px 0 1px #fff9, inset 0 -2px 1px #e9c6dcb5,
+    0 0 0 1px #e3b6cf80,0 .2rem .48rem -.13rem #8d496e49;
+  --ahv-lip: inset 0 1px 1px #fff, inset 0 -1.5px 1px #d6b1cbb3,0 .1rem .2rem #81476621;
+  --ahv-spine: linear-gradient(180deg,#ed8fb7 0%,#fad0e1 28%,#9bd8ed 55%,#d9e8a7 88%,#ecc1d9);
+  --ahv-room-art: url('assets/objects/hearts.webp');
+  --t2-canvas-base: #fdedf3; --t2-canvas-flat: #fff5f9; --t2-home-canvas: #fce7f1;
+  --t2-canvas-glow-peach: #f8d5e7; --t2-canvas-glow-cream: #e4f5fe; --t2-canvas: var(--ahv-desk);
+  --t2-canvas-wash: linear-gradient(145deg,#ffedf5,#fff5f9 60%,#e9f5fb);
+  --t2-coastal-canvas: var(--ahv-desk); --t2-coastal-card: var(--ahv-sleeve); --t2-coastal-stage: var(--ahv-blue-key);
+  --t2-coastal-pill-bg: #dfedf8; --t2-coastal-pill-ink: #2a5c7b; --t2-coastal-muted: #695965;
+  --t2-surface: #fffcfe; --t2-surface-soft: #fff7fb; --t2-surface-peach: var(--ahv-sleeve);
+  --t2-well: #f8eff5; --t2-well-soft: #fcf6fa; --t2-well-hover: #f4e4ef; --t2-well-active: #eed8e7;
+  --t2-track: #eedee9; --t2-glass: #fff5faee; --t2-glass-border: #fffcfe;
+  --t2-scrim: rgb(52 32 49 / .37); --t2-scrim-strong: rgb(52 32 49 / .48);
+  --t2-ink: var(--ahv-ink); --t2-ink-2: #594953; --t2-muted: #725e6c; --t2-faint: #806e7a;
+  --t2-line: #ead7e3; --t2-line-strong: var(--ahv-hair);
+  --t2-accent: var(--ahv-rose); --t2-accent-strong: #982252; --t2-accent-deep: #811743;
+  --t2-accent-soft: #ffe7f2; --t2-accent-soft-2: #fadaea; --t2-accent-border: #dfa2c1;
+  --t2-cta: var(--ahv-hot); --t2-cta-press: linear-gradient(125deg,#af205f,#922050);
+  --t2-cta-shadow: inset 0 .1rem #ffbad5, 0 .18rem .38rem #93235238; --t2-cta-shadow-sm: var(--t2-cta-shadow);
+  --t2-peach-bg: #ffe0ed; --t2-peach-tint: #fff4fa; --t2-peach-ink: #962759; --t2-peach-edge: #e3a7c1;
+  --t2-mint-bg: #e2f4cb; --t2-mint-soft: #f2fae7; --t2-mint-ink: var(--ahv-lime); --t2-mint-edge: #abc98a;
+  --t2-mint-cta: linear-gradient(120deg,#4e8240,#386428); --t2-mint-shadow: 0 .13rem .28rem #48783632;
+  --t2-sky-bg: #dcf2ff; --t2-sky-soft: #eff9ff; --t2-sky-ink: var(--ahv-cyan); --t2-sky-edge: #a4cfe3;
+  --t2-lavender-bg: #f0e7fc; --t2-lavender-ink: #6e448b; --t2-lavender-edge: #d3b8e8;
+  --t2-butter-bg: #fff0cf; --t2-butter-soft: #fff8e9; --t2-butter-ink: #84551b; --t2-butter-edge: #dec39a;
+  --t2-danger: #b42e49; --t2-danger-ink: #a12744; --t2-danger-soft: #ffe7ec; --t2-danger-press: #9d2240;
+  --t2-heatmap-coral: #ca4387; --t2-heatmap-peach: #f6b8d3; --t2-heatmap-mint: #a6cf74; --t2-heatmap-empty: #f3e8f0;
+  --t2-shadow-card: var(--ahv-bevel); --t2-shadow-soft: 0 .17rem .45rem #774b6319;
+  --t2-shadow-pill: var(--ahv-lip); --t2-shadow-modal: 0 -.3rem 1.6rem #4b294b33;
+  --t2-shadow-inset: inset 0 1px 3px #956c8920; --t2-focus-ring: 0 0 0 3px #a628653f;
+  --hm-brand-tint: #fff5f9; --t2-grabber: #ddc2d4;
+}
+html[data-ledger-theme="theme-acrylic-heart-vault"] .workspace .tab-window,
+html[data-ledger-theme="theme-acrylic-heart-vault"] .workspace > .screen.ahv-room,
+#settings.profile-page, #plans, #ledger .ledger-scroll, #manual { background:var(--ahv-desk); }
+.ahv-room > header, .ahv-room > .ab-shell > header { border-bottom-color:var(--ahv-hair); }
+.ahv-room > header h1::before, .ahv-room > .ab-shell > header h1::before {
+  content:""; width:1.35em; height:1.35em; display:inline-block; vertical-align:-.33em; margin-inline-end:.28em;
+  background:var(--ahv-room-art) center/contain no-repeat; pointer-events:none;
+}
+.ahv-room :is(.pf-input,.pf-select,.t2-picker-trigger,.support-select), #sheet :is(.pf-input,.pf-select,.t2-picker-trigger) {
+  border-color:var(--ahv-rim); background-color:#fffafd; box-shadow:inset 0 1px 2px #985e8220;
+}
+.ahv-room :is(.empty-state,.pf-empty,.t2-empty), #sheet :is(.empty-state,.pf-empty) {
+  border-color:var(--ahv-hair); color:var(--t2-ink-2); background-color:#fff9fc;
+}
+.ahv-room :is(.pf-read-error,.hub-error,[role="alert"]), .hub-error {
+  border-color:#d596a7; color:var(--t2-danger-ink);
+}
+#sheet[open], #first-use, #record-panel {
+  background-color:var(--t2-surface); color:var(--ahv-ink); border-color:var(--ahv-rim);
+}
+#sheet::backdrop, #first-use::backdrop { background:var(--t2-scrim); backdrop-filter:none; }
+.ahv-posted { width:1.58em; height:1.5em; margin-inline-end:.35em; object-fit:contain; vertical-align:-.36em; }
+.toast.show { background:#4b3043; color:white; border:1px solid #e0b6d0; }
+@media (forced-colors: active) {
+  .ahv-room :is(button,input,select):focus-visible, #sheet :focus-visible, nav button:focus-visible { outline:2px solid Highlight; }
+  #primary-navigation [aria-current="page"], .manual-option[aria-pressed="true"] { outline:1px solid ButtonText; }
+}

@@ -1,0 +1,1226 @@
+/* Theme 06 ("行商麦穗账簿" · theme-wheat-merchant) — Ultra-HD (@3x Retina) Home & Bottom Navigation Rebuild.
+   Every rule is strictly scoped to html[data-ledger-theme="theme-wheat-merchant"]. */
+
+html[data-ledger-theme="theme-wheat-merchant"] {
+  --wu: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --wm-header-art: url('assets/home-wheat/harvest-wagon-header.webp');
+  --wm-wood-counter:
+    repeating-linear-gradient(
+      180deg,
+      rgba(26, 11, 3, 0) 0px,
+      rgba(26, 11, 3, 0) calc(38 * var(--wu)),
+      rgba(24, 10, 2, 0.36) calc(38 * var(--wu)),
+      rgba(154, 98, 52, 0.16) calc(40 * var(--wu))
+    ),
+    linear-gradient(180deg, #5d3519 0%, #4b2912 36%, #563016 70%, #3d200c 100%);
+  --wm-nav-h: max(56px, calc(110 * var(--wu)));
+  --budget-nav-height: var(--wm-nav-h);
+  --budget-nav-lift: 0px;
+  --budget-nav-clearance: calc(var(--wm-nav-h) + 1.85rem);
+}
+
+/* ---------- 1. Golden Sunset Harvest Wagon Scenic Header ---------- */
+html[data-ledger-theme="theme-wheat-merchant"] .tab-window.home-window {
+  --frieze: none;
+  --hub-wash: #4b2912;
+  --home-status-tint: rgba(34, 16, 5, 0.24);
+  background:
+    var(--home-status-scrim),
+    var(--wm-header-art) center top / min(100%, var(--native-page-max-width, 560px)) auto no-repeat,
+    #4b2912;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] .native-app .tab-window.home-window > #home.service-home,
+html[data-ledger-theme="theme-wheat-merchant"] #home.service-home {
+  top: var(--home-status-inset, 0px);
+  --hub-edge: calc(14 * var(--wu));
+  --hub-gap: calc(8 * var(--wu));
+  background: var(--wm-wood-counter);
+  color: #2b1608;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .wm-wagon-header {
+  display: block;
+  block-size: max(0px, calc(266 * var(--wu) - var(--home-status-inset, 0px)));
+  background: var(--wm-header-art) center calc(0px - var(--home-status-inset, 0px)) / 100% auto no-repeat;
+  border-bottom: calc(2.5 * var(--wu)) solid #2b1305;
+  box-shadow: inset 0 calc(-6 * var(--wu)) calc(12 * var(--wu)) rgba(28, 12, 3, 0.35);
+  pointer-events: none;
+}
+
+/* ---------- 2. Stitched Leather & Wheat Search Capsule + Twine Quick-Rail Tags ---------- */
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-search-zone {
+  position: relative;
+  z-index: 2;
+  margin-top: calc(-18 * var(--wu));
+  padding: 0 calc(10 * var(--wu)) calc(7 * var(--wu));
+  gap: calc(6 * var(--wu));
+  background:
+    linear-gradient(
+      180deg,
+      transparent 0px,
+      transparent calc(38 * var(--wu)),
+      #42220d calc(38 * var(--wu)),
+      #ead3a7 calc(41 * var(--wu)),
+      #f6e7c9 calc(62 * var(--wu)),
+      #e5c894 calc(100% - calc(2.5 * var(--wu))),
+      #341908 100%
+    );
+  box-shadow: 0 calc(4 * var(--wu)) calc(8 * var(--wu)) rgba(22, 9, 2, 0.36);
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-search-capsule {
+  position: relative;
+  min-height: max(37px, calc(72 * var(--wu)));
+  padding: calc(8 * var(--wu)) calc(15 * var(--wu)) calc(8 * var(--wu)) calc(26 * var(--wu));
+  gap: calc(5 * var(--wu));
+  border: 0;
+  border-radius: 999px;
+  background: transparent url('assets/home-wheat/wheat-search.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 calc(3 * var(--wu)) calc(5 * var(--wu)) rgba(24, 10, 2, 0.38));
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-omni-icon {
+  flex: none;
+  width: max(17px, calc(32 * var(--wu)));
+  height: max(17px, calc(32 * var(--wu)));
+  margin-inline-start: calc(8 * var(--wu));
+  background: transparent;
+  color: #3e200c;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-omni-icon svg {
+  width: max(14px, calc(27 * var(--wu)));
+  height: max(14px, calc(27 * var(--wu)));
+  stroke-width: 2.5;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-omni-copy {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-family: var(--wm-serif);
+  color: #281407;
+  font-size: clamp(9.2px, calc(20.2 * var(--wu)), 13.4px);
+  font-weight: 840;
+  letter-spacing: -0.02em;
+  word-spacing: -0.15em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-omni-cta {
+  position: relative;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: max(25px, calc(48 * var(--wu)));
+  margin-inline-end: calc(13 * var(--wu));
+  padding: 0 calc(20 * var(--wu));
+  border: calc(2 * var(--wu)) solid #2c1205;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #a65428 0%, #833c18 52%, #61270d 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 224, 178, 0.45),
+    0 calc(2 * var(--wu)) calc(4 * var(--wu)) rgba(36, 14, 4, 0.35);
+  font-family: var(--wm-serif);
+  color: #fff8eb;
+  font-size: max(11px, calc(23 * var(--wu)));
+  font-weight: 860;
+  letter-spacing: 0.03em;
+  text-shadow: 0 1.4px 2px #260d03;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-omni-cta::after {
+  content: "";
+  position: absolute;
+  inset: calc(2.5 * var(--wu));
+  border-radius: 999px;
+  border: 1.2px dashed rgba(246, 216, 166, 0.82);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-rail-face svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-quick-rail {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(5 * var(--wu));
+  padding: 0 calc(3 * var(--wu));
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-quick-rail::-webkit-scrollbar {
+  display: none;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-rail-label {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: calc(1.5 * var(--wu));
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+  font-family: var(--wm-serif);
+  color: #291406;
+  font-size: max(11.5px, calc(24 * var(--wu)));
+  font-weight: 900;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-rail-label::after {
+  content: "";
+  display: inline-block;
+  width: max(13px, calc(26 * var(--wu)));
+  height: max(11px, calc(22 * var(--wu)));
+  background: url('assets/home-wheat/wheat-sprig.svg') center / contain no-repeat;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-rail-chip {
+  flex: 0 1 auto;
+  min-width: 0;
+  min-height: max(20px, calc(38 * var(--wu)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-rail-face {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: max(20px, calc(38 * var(--wu)));
+  padding: 0 calc(11 * var(--wu)) 0 calc(31 * var(--wu));
+  border: 0;
+  border-radius: 0;
+  background:
+    url('assets/home-wheat/twine-knot.svg') left calc(1.5 * var(--wu)) center / auto 74% no-repeat,
+    url('assets/home-wheat/twine-tag.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 1.5px 2px rgba(48, 26, 8, 0.24));
+  font-family: var(--wm-serif);
+  color: #2b1608;
+  font-size: clamp(8.8px, calc(18 * var(--wu)), 11.8px);
+  font-weight: 840;
+  letter-spacing: -0.025em;
+  word-spacing: -0.22em;
+  white-space: nowrap;
+}
+
+/* ---------- 3. Four Primary Golden Wheat-Wreath Medallions on Timber Counter ---------- */
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-primary {
+  position: relative;
+  margin-top: 0;
+  padding: calc(6 * var(--wu)) calc(14 * var(--wu)) calc(4 * var(--wu));
+  column-gap: calc(8 * var(--wu));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-primary .hub-service::before,
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-primary .hub-service::after {
+  content: none;
+  display: none;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-primary .hub-service {
+  position: relative;
+  min-height: 0;
+  aspect-ratio: 220 / 224;
+  padding: 0;
+  gap: 0;
+  justify-content: flex-start;
+  border-radius: calc(12 * var(--wu));
+  background: transparent url('assets/home-wheat/wheat-wreath.svg') center top / 100% 100% no-repeat;
+  filter: drop-shadow(0 calc(3 * var(--wu)) calc(5 * var(--wu)) rgba(18, 7, 2, 0.42));
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-primary .hub-icon {
+  position: relative;
+  width: 66%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  margin: 10% auto 0;
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-service .hub-icon > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-primary .hub-icon > img {
+  filter: drop-shadow(0 calc(2 * var(--wu)) calc(3 * var(--wu)) rgba(18, 7, 2, 0.55));
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-primary .hub-label {
+  position: absolute;
+  left: 12%;
+  right: 12%;
+  bottom: 6.2%;
+  height: 19.6%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  font-family: var(--wm-serif);
+  color: #2a1406;
+  font-size: max(11.5px, calc(25 * var(--wu)));
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-badge:not([hidden]) {
+  z-index: 3;
+  top: 2%;
+  left: auto;
+  right: 2%;
+  min-width: max(16px, calc(30 * var(--wu)));
+  height: max(16px, calc(30 * var(--wu)));
+  padding: 0 calc(6 * var(--wu));
+  border: 1.5px solid #fff5de;
+  background: linear-gradient(180deg, #c23927, #8b1e12);
+  color: #ffffff;
+  box-shadow: 0 2px 5px rgba(24, 8, 2, 0.5);
+}
+
+/* ---------- 4. Unfurled Medieval Parchment Trade Scroll (5x2 Secondary Services) ---------- */
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-body {
+  min-height: 0;
+  padding: calc(2 * var(--wu)) calc(10 * var(--wu)) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-services {
+  position: relative;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: start;
+  column-gap: calc(6 * var(--wu));
+  row-gap: calc(6 * var(--wu));
+  margin: 0 0 calc(8 * var(--wu));
+  padding: calc(18 * var(--wu)) calc(48 * var(--wu)) calc(34 * var(--wu));
+  border: 0;
+  border-radius: calc(12 * var(--wu));
+  background: transparent url('assets/home-wheat/trade-scroll.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-services .hub-service {
+  min-height: 0;
+  min-width: 0;
+  padding: 0;
+  gap: calc(3 * var(--wu));
+  justify-content: flex-start;
+  border-radius: calc(8 * var(--wu));
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-services .hub-icon {
+  position: relative;
+  width: 80%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  margin: 0 auto;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-services .hub-icon > img {
+  filter: drop-shadow(0 calc(2 * var(--wu)) calc(2.5 * var(--wu)) rgba(46, 24, 8, 0.24));
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-services .hub-label {
+  font-family: var(--wm-serif);
+  color: #271306;
+  font-size: clamp(9.5px, calc(20 * var(--wu)), 13.2px);
+  font-weight: 860;
+  letter-spacing: -0.02em;
+  line-height: 1.14;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-services .hub-service[data-service="cooling"] {
+  gap: calc(0.5 * var(--wu));
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-services .hub-service[data-service="cooling"] .hub-label::after {
+  content: "掂清纯度·莫被忽悠！";
+  display: block;
+  margin-top: calc(1 * var(--wu));
+  color: #5c3719;
+  font-size: max(6.5px, calc(12.2 * var(--wu)));
+  font-weight: 780;
+  letter-spacing: -0.05em;
+  line-height: 1.05;
+  white-space: nowrap;
+}
+
+/* ---------- 5. Buckled Leather-Bound Merchant Ledger Folio (#hub-month-budget) ---------- */
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-cockpit {
+  margin: 0 0 calc(8 * var(--wu));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home #hub-cockpit-seam {
+  display: none;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home #hub-month-budget,
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-cockpit-stage.is-over {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+  border: 0;
+  border-radius: calc(14 * var(--wu));
+  background: transparent url('assets/home-wheat/ledger-folio.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-stage-btn {
+  position: relative;
+  padding: calc(18 * var(--wu)) calc(22 * var(--wu)) calc(28 * var(--wu)) calc(74 * var(--wu));
+  border: 0;
+  border-radius: calc(14 * var(--wu));
+  background: transparent;
+  color: #251206;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-stage-eyebrow {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(5 * var(--wu));
+  padding-bottom: calc(5 * var(--wu));
+  margin-bottom: calc(4 * var(--wu));
+  border-bottom: 0;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-eyebrow-left {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(5 * var(--wu));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-stage-title {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(3 * var(--wu));
+  font-family: var(--wm-serif);
+  color: #231004;
+  font-size: max(14px, calc(30 * var(--wu)));
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-stage-title::after {
+  content: "";
+  display: inline-block;
+  width: max(14px, calc(28 * var(--wu)));
+  height: max(12px, calc(24 * var(--wu)));
+  background: url('assets/home-wheat/wheat-sprig.svg') center / contain no-repeat;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-status-chip {
+  height: max(17px, calc(32 * var(--wu)));
+  padding: 0 calc(10 * var(--wu));
+  gap: calc(4.5 * var(--wu));
+  border-radius: 999px;
+  font-family: var(--wm-serif);
+  font-size: max(9px, calc(18 * var(--wu)));
+  font-weight: 820;
+  word-spacing: -0.2em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-status-chip.is-mint {
+  background: linear-gradient(180deg, #9f3322 0%, #7a1f13 100%);
+  border: 1.2px solid #571209;
+  color: #fff8eb;
+  box-shadow: inset 0 1px 0 rgba(255, 224, 196, 0.32);
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-status-chip.is-mint i {
+  inline-size: max(5.5px, calc(9.5 * var(--wu)));
+  block-size: max(5.5px, calc(9.5 * var(--wu)));
+  background: #fff7e6;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-status-chip.is-butter {
+  background: #f5dfb0;
+  border: 1px solid #ad7a28;
+  color: #633c08;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-status-chip.is-danger {
+  background: #b02b1e;
+  border: 1px solid #6e150c;
+  color: #fff8ec;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-stage-total {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: calc(3 * var(--wu));
+  height: max(19px, calc(35 * var(--wu)));
+  margin-inline-start: auto;
+  padding: 0 calc(9 * var(--wu)) 0 calc(11 * var(--wu));
+  border: 1.2px solid #a8824e;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #faf0d8 0%, #ead3a6 100%);
+  box-shadow: inset 0 1px 0 #fffdf5;
+  font-family: var(--wm-serif);
+  color: #301909;
+  font-size: max(9.5px, calc(19 * var(--wu)));
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-stage-total b {
+  font-family: Georgia, var(--wm-serif);
+  color: #1f0e03;
+  font-weight: 900;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-stage-total svg {
+  width: calc(16 * var(--wu));
+  height: calc(16 * var(--wu));
+  color: #4d2c14;
+}
+
+/* 3-Column Hero: Left Remaining | Vertical Divider | Middle Safe-to-Spend | Right Apple-Wolf Bounty */
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-cp-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, max-content) minmax(0, 1fr) calc(222 * var(--wu));
+  align-items: start;
+  column-gap: calc(14 * var(--wu));
+  margin: calc(2 * var(--wu)) 0 calc(6 * var(--wu));
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-hero-main {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
+  padding-inline-end: calc(14 * var(--wu));
+  border-right: 1.3px solid #bfa176;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-hero-caption {
+  display: block;
+  margin-bottom: calc(3 * var(--wu));
+  font-family: var(--wm-serif);
+  color: #3b2210;
+  font-size: max(10px, calc(20 * var(--wu)));
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-hero-figure,
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-safe-val {
+  font-family: Georgia, "Times New Roman", var(--wm-serif);
+  color: #200e03;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.02;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: #200e03;
+  font-size: max(19px, calc(44 * var(--wu)));
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-hero-figure.is-long .hub-fig-sym,
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-hero-figure.is-long .hub-fig-int,
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-hero-figure.is-long .hub-fig-dec {
+  font-size: max(15px, calc(33 * var(--wu)));
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-hero-figure.is-danger .hub-fig-sym,
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-hero-figure.is-danger .hub-fig-int,
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-hero-figure.is-danger .hub-fig-dec {
+  color: #9e2719;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-safe-plinth {
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-safe-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  margin-bottom: calc(3 * var(--wu));
+  font-family: var(--wm-serif);
+  color: #3b2210;
+  font-size: max(10px, calc(20 * var(--wu)));
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-safe-top em.is-warn {
+  font-style: normal;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.08em;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #200e03;
+  font-size: max(17px, calc(40 * var(--wu)));
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-clay-art,
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-stage-btn.is-unconfigured .hub-unconf-art {
+  content: url('assets/home-wheat/apple-wolf-bounty.webp');
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-clay-art {
+  display: block;
+  grid-column: 3;
+  grid-row: 1;
+  position: relative;
+  z-index: 2;
+  width: calc(230 * var(--wu));
+  max-width: none;
+  height: calc(168 * var(--wu));
+  max-height: none;
+  margin: calc(-12 * var(--wu)) calc(-8 * var(--wu)) calc(-64 * var(--wu)) calc(-4 * var(--wu));
+  object-fit: contain;
+  filter: drop-shadow(0 calc(3 * var(--wu)) calc(4 * var(--wu)) rgba(42, 20, 6, 0.22));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-unconf-art {
+  width: clamp(3.6rem, 18vw, 5.4rem);
+  object-fit: contain;
+}
+
+/* Braided Golden Wheat-Ear Progress Bar + Glossy Red Apple Marker + Fixed Right "今日 XX%" */
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-ruler-ticks {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-ruler-block {
+  display: flex;
+  flex-direction: column;
+  gap: calc(7 * var(--wu));
+  padding-top: calc(5 * var(--wu));
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-ruler-wrap {
+  position: relative;
+  width: calc(100% - calc(308 * var(--wu)));
+  height: max(12px, calc(23 * var(--wu)));
+  margin: 0;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-ruler-track {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 999px;
+  border: calc(1.8 * var(--wu)) solid #9e7d52;
+  background: linear-gradient(180deg, #e5d2b0 0%, #f5e8ce 100%);
+  box-shadow: inset 0 1.5px 2px rgba(68, 42, 16, 0.22);
+  overflow: hidden;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .toy25-calendar-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  max-width: 92%;
+  height: 100%;
+  background: url('assets/home-wheat/wheat-track.svg') left center / auto 115% repeat-x;
+  border-radius: 999px 0 0 999px;
+  z-index: 2;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-ruler-burn {
+  position: absolute;
+  inset: 0 auto 0 0;
+  height: 100%;
+  background: url('assets/home-wheat/wheat-track.svg') left center / auto 115% repeat-x;
+  border-radius: 999px 0 0 999px;
+  z-index: 1;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-ruler-reserved {
+  background: rgba(186, 134, 62, 0.35);
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-ruler-pin {
+  position: absolute;
+  z-index: 4;
+  top: 50%;
+  right: 0;
+  height: 0;
+  transform: none !important;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-pin-dot {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform: translate(-50%, -54%);
+  display: block;
+  width: max(19px, calc(37 * var(--wu)));
+  height: max(19px, calc(37 * var(--wu)));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-wheat/apple-pin.webp') center / contain no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 3px rgba(34, 14, 4, 0.42));
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-pin-tag {
+  position: absolute;
+  left: calc(100% + calc(14 * var(--wu)));
+  top: 0;
+  transform: translateY(-50%);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent !important;
+  box-shadow: none;
+  font-family: var(--wm-serif);
+  color: #241104;
+  font-size: max(10.5px, calc(21.5 * var(--wu)));
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-pin-tag::after {
+  content: none;
+  display: none;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-story-row {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.08rem 0.22rem;
+  min-height: 0;
+  padding: 0;
+  font-family: var(--wm-serif);
+  color: #341d0c;
+  font-size: max(9.5px, calc(19 * var(--wu)));
+  font-weight: 780;
+  line-height: 1.2;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-story-row::before,
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-story-row::after {
+  content: "";
+  display: inline-block;
+  width: max(12px, calc(25 * var(--wu)));
+  height: max(10px, calc(20 * var(--wu)));
+  background: url('assets/home-wheat/wheat-sprig.svg') center / contain no-repeat;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-story-row::before {
+  transform: scaleX(-1);
+  margin-inline-end: calc(3 * var(--wu));
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-story-row::after {
+  margin-inline-start: calc(3 * var(--wu));
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-story-row b {
+  color: #1f0e03;
+  font-weight: 900;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-story-row small,
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-story-sep {
+  color: #5a3a1e;
+  font-size: inherit;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home #hub-tasks-dock {
+  margin-top: calc(8 * var(--wu));
+  border: 1.5px solid #ad844c;
+  border-radius: calc(12 * var(--wu));
+  background: var(--wm-stock);
+  box-shadow: inset 0 0 0 2px #fff3d9, 0 3px 8px rgba(24, 10, 2, 0.28);
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-dock-row {
+  border-color: var(--wm-rule);
+  background: none;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-dock-ico {
+  background: none;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-dock-cal {
+  border: 1px solid var(--wm-rule);
+  background: var(--wm-paper);
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-dock-cal-top {
+  background: #8f3522;
+  color: #fff7e8;
+}
+
+/* ---------- 6. Ongoing Accounts (#hub-channel) & Village Motto Scroll ---------- */
+html[data-ledger-theme="theme-wheat-merchant"] #home.service-home .hub-channel {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home.service-home .hub-sticky-head {
+  position: relative;
+  top: auto;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: calc(5 * var(--wu));
+  margin: 0 0 calc(7 * var(--wu));
+  padding: calc(4.5 * var(--wu)) calc(9 * var(--wu)) calc(4.5 * var(--wu)) calc(5.5 * var(--wu));
+  border: calc(2.2 * var(--wu)) solid #3b1e0a;
+  border-radius: calc(28 * var(--wu));
+  background: linear-gradient(180deg, #faf0da 0%, #ead3a6 100%);
+  box-shadow:
+    inset 0 1px 0 #fffdf6,
+    0 calc(3 * var(--wu)) calc(6 * var(--wu)) rgba(20, 8, 2, 0.34);
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home.service-home .hub-crown {
+  position: relative;
+  flex: none;
+  margin: 0;
+  padding: calc(7 * var(--wu)) calc(15 * var(--wu)) calc(7 * var(--wu)) calc(11 * var(--wu));
+  border: calc(1.8 * var(--wu)) solid #3d1306;
+  border-radius: calc(20 * var(--wu));
+  background: linear-gradient(180deg, #9f391e 0%, #78230f 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 224, 186, 0.38);
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home.service-home .hub-crown::after {
+  content: "";
+  position: absolute;
+  inset: calc(2.3 * var(--wu));
+  border-radius: calc(16 * var(--wu));
+  border: 1.1px dashed rgba(246, 214, 166, 0.78);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home.service-home .hub-crown-title {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(3.5 * var(--wu));
+  font-family: var(--wm-serif);
+  color: #fff8eb;
+  font-size: max(11.5px, calc(23.5 * var(--wu)));
+  font-weight: 880;
+  letter-spacing: 0.01em;
+  text-shadow: 0 1.2px 2px #2b0c03;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home.service-home .hub-crown-title::before {
+  content: "";
+  display: inline-block;
+  width: max(12px, calc(23 * var(--wu)));
+  height: max(10px, calc(19 * var(--wu)));
+  background: url('assets/home-wheat/wheat-sprig.svg') center / contain no-repeat;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-wheat-merchant"] #home.service-home .hub-crown-actions {
+  display: none;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home.service-home .hub-seg-bar {
+  flex: 1 1 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0;
+  min-width: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home.service-home .hub-seg-btn {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: max(21px, calc(36 * var(--wu)));
+  height: max(21px, calc(36 * var(--wu)));
+  padding: 0 calc(3.5 * var(--wu));
+  border: 0;
+  border-radius: calc(8 * var(--wu));
+  background: transparent;
+  box-shadow: none;
+  font-family: var(--wm-serif);
+  color: #361d0b;
+  font-size: clamp(9.2px, calc(20 * var(--wu)), 13.2px);
+  font-weight: 840;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home.service-home .hub-seg-btn + .hub-seg-btn::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 22%;
+  bottom: 22%;
+  width: 1.2px;
+  background: #b59262;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  background: rgba(159, 57, 30, 0.13);
+  color: #872613;
+  font-weight: 900;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home.service-home .hub-feed {
+  display: flex;
+  flex-direction: column;
+  gap: calc(10 * var(--wu));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home.service-home .hub-feed::before {
+  content: "北行温泉乡旅费与麦田红利储备 · 每一枚银币都算得比商行更精明";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: max(28px, calc(54 * var(--wu)));
+  padding: calc(7 * var(--wu)) calc(82 * var(--wu));
+  background: transparent url('assets/home-wheat/village-banner.svg') center / 100% 100% no-repeat;
+  font-family: var(--wm-serif);
+  color: #291406;
+  font-size: clamp(8.8px, calc(18.6 * var(--wu)), 12.6px);
+  font-weight: 860;
+  letter-spacing: -0.02em;
+  word-spacing: -0.15em;
+  text-align: center;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-spotlight,
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-ed-sheet,
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-gauge-card,
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-stage-hero,
+html[data-ledger-theme="theme-wheat-merchant"] #home .hub-empty-stage {
+  border: 1.6px solid #4c2a11;
+  border-radius: calc(12 * var(--wu));
+  background: linear-gradient(180deg, #fcf4e2 0%, #f3e1be 100%);
+  box-shadow:
+    inset 0 0 0 2px #fffaf0,
+    0 calc(4 * var(--wu)) calc(10 * var(--wu)) rgba(22, 9, 2, 0.32);
+}
+
+/* ---------- 7. Carved Wagon-Wheel & Wheat-Garland Bottom Navigation Dock ---------- */
+html[data-ledger-theme="theme-wheat-merchant"] #primary-navigation.bottom-nav.budget-nav {
+  grid-template-columns: 1fr 1fr 1.28fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--wm-nav-h);
+  bottom: 0;
+  padding: 0 calc(16 * var(--wu));
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-wheat/wagon-dock.svg') center top / 100% 100% no-repeat;
+  box-shadow: 0 -4px 14px rgba(20, 8, 2, 0.45);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #primary-navigation .nav-item,
+html[data-ledger-theme="theme-wheat-merchant"] #primary-navigation .nav-item[aria-current="page"],
+html[data-ledger-theme="theme-wheat-merchant"] #primary-navigation .nav-item[aria-current] {
+  position: relative;
+  flex: 1 1 0;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #2c1607;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-wheat-merchant"] #primary-navigation .nav-item .nav-face::before,
+html[data-ledger-theme="theme-wheat-merchant"] #primary-navigation [data-tab="settings"][aria-current="page"] .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  inset: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0 0 calc(14 * var(--wu));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #primary-navigation .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(35px, calc(74 * var(--wu)));
+  height: max(35px, calc(74 * var(--wu)));
+  margin-top: calc(-30 * var(--wu));
+  margin-bottom: calc(-5 * var(--wu));
+  stroke: none;
+  fill: none;
+  filter: drop-shadow(0 3px 4px rgba(18, 7, 2, 0.58));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #primary-navigation [data-tab="home"] .nav-face > svg {
+  width: max(39px, calc(82 * var(--wu)));
+  height: max(39px, calc(82 * var(--wu)));
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #primary-navigation #manual-add {
+  z-index: 2;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #primary-navigation #manual-add .budget-icon,
+html[data-ledger-theme="theme-wheat-merchant"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(50px, calc(106 * var(--wu)));
+  height: max(50px, calc(106 * var(--wu)));
+  max-width: none;
+  margin-top: calc(-50 * var(--wu));
+  margin-bottom: calc(-10 * var(--wu));
+  filter: drop-shadow(0 4px 6px rgba(18, 6, 2, 0.65));
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #primary-navigation .nav-face > span,
+html[data-ledger-theme="theme-wheat-merchant"] #primary-navigation .nav-item:not([aria-current="page"]) .nav-face > span,
+html[data-ledger-theme="theme-wheat-merchant"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+  position: relative;
+  z-index: 2;
+  inset: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: max(46px, calc(98 * var(--wu)));
+  height: max(18px, calc(34 * var(--wu)));
+  margin: 0;
+  padding: 0 calc(10 * var(--wu));
+  background: transparent url('assets/home-wheat/nav-plaque.svg') center / 100% 100% no-repeat;
+  opacity: 1;
+  clip-path: none;
+  transform: none;
+  font-family: var(--wm-serif);
+  color: #2c1506;
+  font-size: max(10.5px, calc(21.5 * var(--wu)));
+  font-weight: 880;
+  line-height: 1;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+  color: #842312;
+  filter: drop-shadow(0 0 4px rgba(255, 224, 140, 0.55));
+}
+
+html[data-ledger-theme="theme-wheat-merchant"] #primary-navigation #manual-add .nav-face > span {
+  min-width: max(56px, calc(122 * var(--wu)));
+  height: max(19px, calc(38 * var(--wu)));
+  font-size: max(11px, calc(23.5 * var(--wu)));
+  font-weight: 900;
+  color: #271104;
+}
+
+/* ---------- 8. Narrow 320px Viewport Adaptations (Zero Horizontal Overflow) ---------- */
+@media (max-width: 360px) {
+  html[data-ledger-theme="theme-wheat-merchant"] #home .hub-search-zone {
+    padding-inline: 5px;
+  }
+  html[data-ledger-theme="theme-wheat-merchant"] #home .hub-search-capsule {
+    padding-inline: 14px 7px;
+  }
+  html[data-ledger-theme="theme-wheat-merchant"] #home .hub-omni-copy {
+    font-size: 8.8px;
+  }
+  html[data-ledger-theme="theme-wheat-merchant"] #home .hub-omni-cta {
+    padding-inline: 8px;
+    margin-inline-end: 5px;
+    font-size: 10px;
+  }
+  html[data-ledger-theme="theme-wheat-merchant"] #home .hub-rail-label {
+    font-size: 10.5px;
+  }
+  html[data-ledger-theme="theme-wheat-merchant"] #home .hub-rail-face {
+    padding-inline: 16px 6px;
+    font-size: 7.8px;
+    letter-spacing: -0.04em;
+  }
+  html[data-ledger-theme="theme-wheat-merchant"] #home .hub-services {
+    padding: 10px 22px 18px;
+    column-gap: 2px;
+  }
+  html[data-ledger-theme="theme-wheat-merchant"] #home .hub-services .hub-label {
+    font-size: 8.5px;
+  }
+  html[data-ledger-theme="theme-wheat-merchant"] #home .hub-services .hub-service[data-service="cooling"] .hub-label::after {
+    margin-top: 0.5px;
+    font-size: 5.4px;
+    letter-spacing: -0.07em;
+  }
+  html[data-ledger-theme="theme-wheat-merchant"] #home .hub-stage-btn {
+    padding: 11px 10px 16px 34px;
+  }
+  html[data-ledger-theme="theme-wheat-merchant"] #home .hub-stage-eyebrow {
+    flex-wrap: wrap;
+  }
+  html[data-ledger-theme="theme-wheat-merchant"] #home .hub-cp-hero {
+    grid-template-columns: minmax(0, max-content) minmax(0, 1fr) 80px;
+    column-gap: 6px;
+  }
+  html[data-ledger-theme="theme-wheat-merchant"] #home .hub-hero-main {
+    padding-inline-end: 6px;
+  }
+  html[data-ledger-theme="theme-wheat-merchant"] #home .hub-hero-figure .hub-fig-sym,
+  html[data-ledger-theme="theme-wheat-merchant"] #home .hub-hero-figure .hub-fig-int,
+  html[data-ledger-theme="theme-wheat-merchant"] #home .hub-hero-figure .hub-fig-dec {
+    font-size: 15px;
+  }
+  html[data-ledger-theme="theme-wheat-merchant"] #home .hub-safe-val .hub-fig-sym,
+  html[data-ledger-theme="theme-wheat-merchant"] #home .hub-safe-val .hub-fig-int,
+  html[data-ledger-theme="theme-wheat-merchant"] #home .hub-safe-val .hub-fig-dec {
+    font-size: 14px;
+  }
+  html[data-ledger-theme="theme-wheat-merchant"] #home .hub-clay-art {
+    width: 82px;
+    height: 62px;
+    margin: -4px -2px -26px 0;
+  }
+  html[data-ledger-theme="theme-wheat-merchant"] #home .hub-ruler-wrap {
+    width: calc(100% - 134px);
+  }
+  html[data-ledger-theme="theme-wheat-merchant"] #home.service-home .hub-crown {
+    padding-inline: 7px 9px;
+  }
+  html[data-ledger-theme="theme-wheat-merchant"] #home.service-home .hub-crown-title {
+    font-size: 10px;
+  }
+  html[data-ledger-theme="theme-wheat-merchant"] #home.service-home .hub-seg-btn {
+    font-size: 8.8px;
+    padding-inline: 2px;
+  }
+  html[data-ledger-theme="theme-wheat-merchant"] #home.service-home .hub-feed::before {
+    padding-inline: 34px;
+    font-size: 8px;
+    white-space: normal;
+  }
+  html[data-ledger-theme="theme-wheat-merchant"] #primary-navigation.bottom-nav.budget-nav {
+    padding-inline: 6px;
+  }
+  html[data-ledger-theme="theme-wheat-merchant"] #primary-navigation .nav-face > span,
+  html[data-ledger-theme="theme-wheat-merchant"] #primary-navigation .nav-item:not([aria-current="page"]) .nav-face > span {
+    min-width: 40px;
+    padding-inline: 4px;
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-wheat-merchant"] #primary-navigation #manual-add .nav-face > span {
+    min-width: 48px;
+    font-size: 10px;
+  }
+}
+
+@media (forced-colors: active) {
+  html[data-ledger-theme="theme-wheat-merchant"] #primary-navigation .nav-item[aria-current="page"] {
+    outline: 2px solid Highlight;
+  }
+}

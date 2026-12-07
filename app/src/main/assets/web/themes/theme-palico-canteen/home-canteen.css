@@ -1,0 +1,1002 @@
+/* Theme 04 ("海湾猫饭亭狩猎账 · theme-palico-canteen") — Ultra-HD Home & Bottom Navigation Rebuild.
+   Strictly scoped under html[data-ledger-theme="theme-palico-canteen"] targeting ONLY
+   .tab-window.home-window, #home, and #primary-navigation so ledger/manual/plans/settings stay untouched. */
+
+html[data-ledger-theme="theme-palico-canteen"] {
+  --pc-ru: min(0.130208333dvw, calc(var(--native-page-max-width, 560px) / 768));
+  --pc-canvas-parchment: #f8eaca;
+  --pc-canvas-deep: #eedbc0;
+  --pc-espresso: #26150a;
+  --pc-espresso-mid: #472d1b;
+  --pc-espresso-soft: #6c4c33;
+  --pc-wood-pill: #3b2516;
+  --pc-cream-text: #f8ecd6;
+  --pc-amber-gold: #eba948;
+  --pc-nav-dock-h: max(3.375rem, calc(116 * var(--pc-ru)));
+}
+
+/* ---------- 1. Sunlit Guild Parchment Canvas & Seaside Palico Canteen Header ---------- */
+html[data-ledger-theme="theme-palico-canteen"] .tab-window.home-window {
+  --pc-canopy: none;
+  --pc-canteen: none;
+  --hub-wash: var(--pc-canvas-parchment);
+  --home-status-tint: transparent;
+  --home-status-scene-content: "";
+  --home-status-scene-depth: calc(344 * var(--pc-ru));
+  --home-status-scene-width: var(--native-page-max-width, 560px);
+  --home-status-scene: url("/web/themes/theme-palico-canteen/assets/home-canteen/canteen-feast-header.webp") center top / cover no-repeat;
+  background: var(--pc-canvas-parchment) !important;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] .tab-window.home-window::before {
+  filter: saturate(.8);
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home.service-home {
+  --hub-edge: calc(30 * var(--pc-ru));
+  --hub-gap: calc(10 * var(--pc-ru));
+  --budget-nav-clearance: calc(var(--pc-nav-dock-h) + 1.25rem);
+  padding-top: 0;
+  background: linear-gradient(180deg, #f9edcf 0%, #f8eaca 66%, #f2dfbb 100%);
+  color: var(--pc-espresso);
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .pc-roast-header {
+  position: relative;
+  width: 100%;
+  height: calc(344 * var(--pc-ru));
+  background: #5cb4e6 url("assets/home-canteen/canteen-feast-header.webp") center bottom / auto calc(344 * var(--pc-ru) + var(--home-status-inset, 0px)) no-repeat;
+  border-bottom: 0;
+  box-shadow: none;
+  filter: saturate(.8);
+  pointer-events: none;
+}
+
+/* ---------- 2. Bone-Scroll Parchment Search Bar & Roasted Wood Quick Rail ---------- */
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-search-zone {
+  position: relative;
+  top: auto;
+  z-index: 5;
+  margin-top: calc(-30 * var(--pc-ru));
+  padding: 0 calc(32 * var(--pc-ru)) calc(6 * var(--pc-ru));
+  gap: calc(4 * var(--pc-ru));
+  background: transparent !important;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-search-capsule {
+  position: relative;
+  min-height: max(2.25rem, calc(90 * var(--pc-ru)));
+  padding: calc(12 * var(--pc-ru)) calc(24 * var(--pc-ru)) calc(10 * var(--pc-ru)) calc(44 * var(--pc-ru));
+  gap: calc(10 * var(--pc-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-canteen/bone-scroll-search.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-omni-icon {
+  inline-size: max(17px, calc(31 * var(--pc-ru)));
+  block-size: max(17px, calc(31 * var(--pc-ru)));
+  border-radius: 0;
+  background: none;
+  color: #3a2314;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-omni-icon svg {
+  width: 100%;
+  height: 100%;
+  stroke-width: 2.7;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-omni-icon svg path:last-child {
+  display: none;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-omni-copy b {
+  color: #29180c;
+  font-size: clamp(.625rem, calc(24 * var(--pc-ru)), 1.125rem);
+  font-weight: 750;
+  letter-spacing: 0.005em;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-omni-cta {
+  height: max(1.4375rem, calc(50 * var(--pc-ru)));
+  padding: 0 calc(18 * var(--pc-ru));
+  border: 0;
+  border-radius: 999px;
+  background: transparent url("assets/home-canteen/crimson-cta.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: #fff8eb;
+  font-size: clamp(.625rem, calc(27 * var(--pc-ru)), 1.25rem);
+  font-weight: 820;
+  letter-spacing: 0.03em;
+  text-shadow: 0 1px 2px rgba(45, 10, 5, 0.75);
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-quick-rail {
+  justify-content: center;
+  align-items: center;
+  gap: calc(8 * var(--pc-ru));
+  padding: 0 calc(8 * var(--pc-ru));
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-rail-label {
+  margin: 0 calc(2 * var(--pc-ru)) 0 0;
+  color: #2b190d;
+  font-size: clamp(.6875rem, calc(25 * var(--pc-ru)), 1.25rem);
+  font-weight: 750;
+  opacity: 1;
+  text-shadow: none;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-rail-face svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-rail-chip {
+  min-height: max(1.125rem, calc(36 * var(--pc-ru)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-rail-face {
+  height: max(1.125rem, calc(36 * var(--pc-ru)));
+  padding: 0 calc(15 * var(--pc-ru));
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #4b311e 0%, #362113 100%);
+  box-shadow: none;
+  color: #f8ebd4;
+  font-size: clamp(.625rem, calc(22 * var(--pc-ru)), 1.125rem);
+  font-weight: 720;
+  letter-spacing: 0.01em;
+}
+
+/* ---------- 3. Four Carved Walnut Tavern Signboards (Title on Top!) ---------- */
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-primary {
+  padding: calc(13 * var(--pc-ru)) var(--hub-edge) calc(24 * var(--pc-ru));
+  gap: calc(20 * var(--pc-ru));
+  background: transparent !important;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-primary .hub-service {
+  position: relative;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  justify-content: space-between;
+  min-height: calc(150 * var(--pc-ru));
+  padding: calc(10 * var(--pc-ru)) calc(6 * var(--pc-ru)) calc(8 * var(--pc-ru));
+  gap: calc(1 * var(--pc-ru));
+  border: 0;
+  border-radius: calc(16 * var(--pc-ru));
+  background: transparent url("assets/home-canteen/wood-signboard.webp") center / 100% 100% no-repeat;
+  filter: saturate(.8) drop-shadow(0 2px 1px #51351c35);
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-primary .hub-label {
+  width: auto;
+  margin: 0;
+  padding: 0;
+  background: none !important;
+  color: #fff3d6;
+  font-size: clamp(.8125rem, calc(30 * var(--pc-ru)), 1.375rem);
+  font-weight: 750;
+  line-height: 1.12;
+  letter-spacing: 0.02em;
+  -webkit-text-stroke: 1.6px #29160a;
+  paint-order: stroke fill;
+  text-shadow: 0 1px 1px rgba(24, 12, 4, 0.65);
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-primary .hub-icon {
+  position: relative;
+  width: calc(132 * var(--pc-ru));
+  height: calc(98 * var(--pc-ru));
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-primary .hub-icon > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center center;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-primary .hub-badge:not([hidden]) {
+  top: calc(-8 * var(--pc-ru));
+  left: auto;
+  right: calc(-2 * var(--pc-ru));
+  z-index: 3;
+  border: 1.6px solid #fff5de;
+  background: linear-gradient(180deg, #cf3f29, #992215);
+  color: #ffffff;
+  box-shadow: 0 2px 5px rgba(38, 21, 10, 0.45);
+}
+
+/* ---------- 4. Ten Secondary Services on Square Guild-Patterned Parchment Tiles ---------- */
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-body {
+  min-height: 0;
+  padding: 0 var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-services {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  width: 100%;
+  margin: 0 0 calc(11 * var(--pc-ru));
+  padding: 0;
+  column-gap: 0;
+  row-gap: calc(8 * var(--pc-ru));
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-services .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 0;
+  padding: 0;
+  gap: calc(3 * var(--pc-ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-services .hub-icon {
+  position: relative;
+  box-sizing: border-box;
+  width: 81%;
+  height: calc(94 * var(--pc-ru));
+  min-height: 0;
+  aspect-ratio: 114 / 94;
+  padding: calc(7 * var(--pc-ru));
+  background: transparent url("assets/home-canteen/guild-tile.webp") center / 100% 100% no-repeat;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-services .hub-icon > img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+  filter: saturate(.88);
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-services .hub-label {
+  color: #29180c;
+  font-size: clamp(.625rem, calc(22.5 * var(--pc-ru)), 1.03125rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+/* ---------- 5. Rope-Lashed Dark Timber & Guild Parchment Budget Cockpit ---------- */
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-cockpit {
+  margin: 0 calc(-16 * var(--pc-ru)) calc(14 * var(--pc-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-cockpit-stage::after,
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-stage-title::before,
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-cockpit-seam {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home palico-canteen-purse {
+  display: block;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home #hub-month-budget,
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-cockpit-stage,
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-cockpit-stage.is-over {
+  position: relative;
+  overflow: visible;
+  border: 0;
+  border-radius: calc(14 * var(--pc-ru));
+  background: transparent url("assets/home-canteen/rope-timber-cockpit.webp") center / 100% 100% no-repeat !important;
+  box-shadow: none !important;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-stage-btn {
+  position: relative;
+  width: 100%;
+  min-height: calc(230 * var(--pc-ru));
+  padding: calc(26 * var(--pc-ru)) calc(58 * var(--pc-ru)) calc(28 * var(--pc-ru));
+  border: 0;
+  background: transparent;
+  color: var(--pc-espresso);
+}
+
+/* Native button flow centers block children; anchor the live budget header at its top. */
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-stage-btn:not(.is-unconfigured) {
+  display: grid;
+  align-content: start;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-stage-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: calc(8 * var(--pc-ru));
+  margin-bottom: calc(4 * var(--pc-ru));
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-eyebrow-left {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: calc(10 * var(--pc-ru));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-stage-title {
+  color: #241409;
+  font-size: clamp(.75rem, calc(29 * var(--pc-ru)), 1.375rem);
+  font-weight: 750;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-status-chip {
+  height: max(1rem, calc(30 * var(--pc-ru)));
+  padding: 0 calc(10 * var(--pc-ru));
+  gap: calc(6 * var(--pc-ru));
+  border-radius: 999px;
+  font-size: clamp(.5rem, calc(18 * var(--pc-ru)), .875rem);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-status-chip.is-mint {
+  border: 0;
+  background: linear-gradient(180deg, #69ab79 0%, #508f60 100%);
+  color: #ffffff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-status-chip.is-mint i {
+  inline-size: max(6px, calc(10 * var(--pc-ru)));
+  block-size: max(6px, calc(10 * var(--pc-ru)));
+  border-radius: 50%;
+  background: #ffffff;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-stage-total {
+  margin-inline-start: auto;
+  padding: 0;
+  border: 0 !important;
+  border-radius: 0;
+  background: transparent !important;
+  gap: calc(3 * var(--pc-ru));
+  color: #2a180c;
+  font-size: max(11px, calc(21.5 * var(--pc-ru)));
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-stage-total b {
+  color: #241409;
+  font-weight: 840;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-stage-total svg {
+  width: calc(19 * var(--pc-ru));
+  height: calc(19 * var(--pc-ru));
+  color: #2a180c;
+}
+
+/* Cockpit Hero Row: Left Remaining Amount + Center Spit-Roast Campfire + Right Tilted Parchment Note */
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-cp-hero {
+  position: static;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.08fr) minmax(0, 0.94fr);
+  align-items: center;
+  gap: calc(4 * var(--pc-ru));
+  margin: calc(2 * var(--pc-ru)) 0 0;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-hero-main {
+  position: absolute;
+  top: calc(83 * var(--pc-ru));
+  left: calc(58 * var(--pc-ru));
+  min-width: 0;
+  align-self: center;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-hero-caption {
+  display: block;
+  margin-bottom: calc(2 * var(--pc-ru));
+  color: #3b2515;
+  font-size: clamp(.625rem, calc(23 * var(--pc-ru)), 1.0625rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-hero-figure {
+  color: #231309;
+  line-height: 1.02;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-hero-figure .hub-fig-sym {
+  color: #231309;
+  font-size: clamp(1rem, calc(42 * var(--pc-ru)), 2rem);
+  font-weight: 750;
+  margin-right: 0.02em;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-hero-figure .hub-fig-int {
+  color: #231309;
+  font-size: clamp(1.125rem, calc(44 * var(--pc-ru)), 2.125rem);
+  font-weight: 750;
+  letter-spacing: -0.03em;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-hero-figure .hub-fig-dec {
+  color: #231309;
+  font-size: clamp(1rem, calc(42 * var(--pc-ru)), 2rem);
+  font-weight: 750;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-clay-art,
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-unconf-art {
+  content: url("assets/home-canteen/spit-roast-campfire.webp") !important;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-clay-art {
+  display: block;
+  position: absolute;
+  left: 37.5%;
+  top: calc(49 * var(--pc-ru));
+  z-index: 2;
+  width: calc(178 * var(--pc-ru));
+  max-width: none;
+  height: calc(128 * var(--pc-ru));
+  margin: 0;
+  justify-self: center;
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-safe-plinth {
+  position: absolute;
+  right: calc(58 * var(--pc-ru));
+  top: calc(62 * var(--pc-ru));
+  z-index: 3;
+  min-width: 0;
+  width: calc(155 * var(--pc-ru));
+  margin: 0;
+  padding: calc(4 * var(--pc-ru)) calc(8 * var(--pc-ru));
+  border: 0 !important;
+  border-radius: 0;
+  background: transparent url("assets/home-canteen/pinned-note.webp") center / 100% 100% no-repeat !important;
+  box-shadow: none !important;
+  transform: rotate(1.6deg);
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-safe-top {
+  justify-content: center;
+  gap: 0;
+  margin-bottom: calc(2 * var(--pc-ru));
+  color: #3c2616;
+  font-size: clamp(.5rem, calc(17 * var(--pc-ru)), .8125rem);
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-safe-top em.is-warn {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.08em;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-safe-val {
+  justify-content: center;
+  line-height: 1.06;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #241409;
+  font-size: clamp(.6875rem, calc(22 * var(--pc-ru)), 1.0625rem);
+  font-weight: 750;
+  letter-spacing: -0.02em;
+}
+
+/* Iron Spit-Roast Skewer Gauge (Right) & Bottom-Left Story Summary */
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-ruler-ticks {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-ruler-block {
+  position: static;
+  z-index: 3;
+  display: block;
+  padding-top: 0;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-ruler-wrap {
+  position: absolute;
+  top: calc(141 * var(--pc-ru));
+  right: calc(49 * var(--pc-ru));
+  display: flex;
+  align-items: center;
+  width: 31%;
+  height: calc(21 * var(--pc-ru));
+  margin: 0;
+  padding: 0 calc(18 * var(--pc-ru)) 0 calc(16 * var(--pc-ru));
+  box-sizing: border-box;
+  background: url("assets/home-canteen/meat-skewer-track.svg") center / 100% 100% no-repeat;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-ruler-wrap::before {
+  content: "烤得刚刚好！";
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-bottom: calc(4 * var(--pc-ru));
+  color: #28170b;
+  font-size: max(10px, calc(19 * var(--pc-ru)));
+  font-weight: 700;
+  line-height: 1.1;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-ruler-track {
+  position: relative;
+  width: 100%;
+  height: calc(10.5 * var(--pc-ru));
+  min-height: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .toy25-calendar-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  display: block;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #e76c6a 0%, #ea5c41 56%, #f09536 100%);
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-ruler-burn {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(255, 224, 150, 0.42), rgba(235, 92, 52, 0.25));
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-ruler-pin {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-pin-dot {
+  width: calc(17 * var(--pc-ru));
+  height: calc(31 * var(--pc-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-canteen/skewer-pin.svg") center / contain no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-pin-tag {
+  position: absolute;
+  top: 100%;
+  right: calc(-8 * var(--pc-ru));
+  margin-top: calc(1 * var(--pc-ru));
+  padding: 0;
+  background: transparent !important;
+  color: #28170b !important;
+  font-size: max(10px, calc(19 * var(--pc-ru)));
+  font-weight: 700;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-story-row {
+  position: absolute;
+  left: calc(58 * var(--pc-ru));
+  bottom: calc(33 * var(--pc-ru));
+  max-width: 82%;
+  margin-top: 0;
+  color: #29180c;
+  font-size: clamp(.625rem, calc(21.5 * var(--pc-ru)), 1rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-story-row b {
+  color: #231309;
+  font-weight: 750;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-story-row small,
+html[data-ledger-theme="theme-palico-canteen"] #home .hub-story-sep {
+  color: #4a311e;
+  font-size: inherit;
+  font-weight: 740;
+}
+
+/* ---------- 6. Active Accounts (#hub-channel) Dark Timber Quest Board & Sword Banner ---------- */
+html[data-ledger-theme="theme-palico-canteen"] #home.service-home .hub-channel {
+  margin: 0 0 calc(0px - var(--budget-nav-clearance));
+  padding: 0 0 calc(var(--budget-nav-clearance) + 1rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home.service-home .hub-sticky-head {
+  position: relative;
+  top: auto;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(36 * var(--pc-ru));
+  margin: calc(2 * var(--pc-ru)) 0 calc(-24 * var(--pc-ru));
+  padding: 0 calc(2 * var(--pc-ru));
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home.service-home .hub-crown {
+  margin: 0;
+  padding: 0;
+  flex: none;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home.service-home .hub-crown-title {
+  margin: 0;
+  color: #fff8ea;
+  font-size: clamp(.75rem, calc(28 * var(--pc-ru)), 1.3125rem);
+  font-weight: 750;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  -webkit-text-stroke: 2px #2a180b;
+  paint-order: stroke fill;
+  text-shadow: 0 2px 3px rgba(28, 14, 5, 0.55);
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home.service-home .hub-crown-title::before {
+  content: "「";
+  margin-left: -0.32em;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home.service-home .hub-crown-title::after {
+  content: "」";
+  margin-right: -0.26em;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-palico-canteen"] #home.service-home .hub-crown-actions {
+  display: none;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home.service-home .hub-seg-bar {
+  flex: 1 1 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1.42fr;
+  gap: calc(6 * var(--pc-ru));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home.service-home .hub-seg-btn {
+  min-width: 0;
+  min-height: max(23px, calc(42 * var(--pc-ru)));
+  height: max(23px, calc(42 * var(--pc-ru)));
+  padding: 0 calc(6 * var(--pc-ru));
+  border: 1px solid #26150a;
+  border-radius: calc(9 * var(--pc-ru)) calc(9 * var(--pc-ru)) calc(5 * var(--pc-ru)) calc(5 * var(--pc-ru));
+  background: linear-gradient(180deg, #63452e 0%, #49311f 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 234, 200, 0.18), 0 2px 3px rgba(34, 18, 7, 0.28);
+  color: #f6e8cf;
+  font-size: clamp(.5625rem, calc(22 * var(--pc-ru)), 1.0625rem);
+  font-weight: 740;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  border: 1px solid #26150a;
+  background: linear-gradient(180deg, #f3bf66 0%, #df9d3c 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 248, 220, 0.72), 0 2px 4px rgba(34, 18, 7, 0.32);
+  color: #241409;
+  font-weight: 860;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+/* Dark Timber Quest Board Frame Around #hub-feed */
+html[data-ledger-theme="theme-palico-canteen"] #home.service-home .hub-feed {
+  position: relative;
+  box-sizing: border-box;
+  margin-inline: calc(-4 * var(--pc-ru));
+  padding: calc(21 * var(--pc-ru)) calc(12 * var(--pc-ru)) calc(14 * var(--pc-ru));
+  gap: calc(14 * var(--pc-ru));
+  border: calc(9 * var(--pc-ru)) solid #5e3f27;
+  outline: 2.2px solid #24140a;
+  border-radius: calc(12 * var(--pc-ru));
+  background: #3a2415 url("assets/home-canteen/wood-signboard.webp") center top / 100% auto repeat-y;
+  box-shadow: inset 0 0 0 1.5px #26150a, 0 4px 10px rgba(38, 21, 10, 0.26);
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #home.service-home #hub-feed::before {
+  grid-column: 1 / -1;
+  content: "锻造新防具心愿素材金 · 公会看板实时追踪委托";
+  display: flex;
+  align-items: flex-start;
+  box-sizing: border-box;
+  min-height: max(44px, calc(84 * var(--pc-ru)));
+  padding: calc(15 * var(--pc-ru)) calc(20 * var(--pc-ru)) calc(32 * var(--pc-ru)) calc(92 * var(--pc-ru));
+  border: 0;
+  border-radius: calc(8 * var(--pc-ru));
+  background:
+    linear-gradient(#f3c562, #d99e30) calc(80 * var(--pc-ru)) calc(50 * var(--pc-ru)) / calc(160 * var(--pc-ru)) calc(8 * var(--pc-ru)) no-repeat,
+    url("assets/home-canteen/quest-banner.webp") center / 100% 100% no-repeat;
+  color: #241409;
+  font-size: clamp(.625rem, calc(22 * var(--pc-ru)), 1.0625rem);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: none;
+}
+
+/* Guild Parchment Styling for Below-the-Fold Feed Cards Inside Quest Board */
+html[data-ledger-theme="theme-palico-canteen"] #home :is(.hub-spotlight, .hub-ed-sheet, .hub-gauge-card, .hub-stage-hero, .hub-empty-stage, .hub-card) {
+  border: 2px solid #2b190c;
+  border-radius: calc(10 * var(--pc-ru));
+  background: linear-gradient(180deg, #f9efda 0%, #edd9b6 100%);
+  box-shadow: inset 0 1px 0 #fff9ec, 0 2px 6px rgba(0, 0, 0, 0.28);
+  color: #26150a;
+}
+
+/* ---------- 7. Rope-Lashed Dark Tavern Timber Dock (#primary-navigation) ---------- */
+html[data-ledger-theme="theme-palico-canteen"] #primary-navigation::before,
+html[data-ledger-theme="theme-palico-canteen"] #primary-navigation::after {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.28fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--pc-nav-dock-h);
+  bottom: 0;
+  padding: 0 calc(20 * var(--pc-ru));
+  gap: 0;
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-canteen/timber-dock.webp") center bottom / 100% 100% no-repeat;
+  box-shadow: 0 -2px 5px rgba(24, 12, 4, 0.2);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #primary-navigation .nav-item {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent !important;
+  box-shadow: none;
+  color: #f3e4cb;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #primary-navigation .nav-item[aria-current="page"],
+html[data-ledger-theme="theme-palico-canteen"] #primary-navigation .nav-item[aria-current] {
+  background: radial-gradient(circle at 50% 58%, rgba(255, 184, 68, 0.24) 0%, transparent 66%) !important;
+  color: #f8c358;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-palico-canteen"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  inset: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(2 * var(--pc-ru));
+  width: 100%;
+  height: 100%;
+  padding: calc(12 * var(--pc-ru)) 0 calc(12 * var(--pc-ru));
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #primary-navigation .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(25px, calc(54 * var(--pc-ru)));
+  height: max(25px, calc(54 * var(--pc-ru)));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #primary-navigation .nav-face > span {
+  position: static;
+  display: block !important;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: inherit;
+  font-size: clamp(.75rem, calc(28 * var(--pc-ru)), 1.3125rem);
+  font-weight: 700;
+  line-height: 1.12;
+  white-space: nowrap;
+  text-shadow: 0 1px 2px rgba(18, 9, 3, 0.85);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #primary-navigation [aria-current] .nav-face > span {
+  color: #f9c458;
+  font-size: clamp(.75rem, calc(28 * var(--pc-ru)), 1.3125rem);
+  line-height: 1.12;
+  font-weight: 850;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #primary-navigation #manual-add {
+  z-index: 3;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #primary-navigation #manual-add::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 50%;
+  top: calc(-14 * var(--pc-ru));
+  width: calc(164 * var(--pc-ru));
+  aspect-ratio: 1;
+  border: calc(5 * var(--pc-ru)) solid #392418;
+  border-radius: 50%;
+  background: linear-gradient(#39241866, #39241866), url("assets/home-canteen/wood-signboard.webp") center / cover;
+  box-shadow: inset 0 0 0 calc(3 * var(--pc-ru)) #9e7752;
+  transform: translateX(-50%);
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #primary-navigation #manual-add .nav-face {
+  justify-content: flex-end;
+  padding: 0 0 calc(12 * var(--pc-ru));
+  gap: calc(2 * var(--pc-ru));
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #primary-navigation #manual-add .nav-face > svg {
+  width: calc(180 * var(--pc-ru));
+  height: calc(94 * var(--pc-ru));
+  margin-top: calc(-42 * var(--pc-ru));
+  filter: drop-shadow(0 2px 2px rgba(18, 9, 3, 0.45));
+}
+
+html[data-ledger-theme="theme-palico-canteen"] #primary-navigation #manual-add .nav-face > span {
+  color: #f8ebd3;
+  font-weight: 840;
+}
+
+/* ---------- 8. Narrow 320px Viewport Safeguards ---------- */
+@media (max-width: 360px) {
+  html[data-ledger-theme="theme-palico-canteen"] #home .hub-search-zone {
+    padding-inline: calc(10 * var(--pc-ru));
+  }
+  html[data-ledger-theme="theme-palico-canteen"] #home .hub-search-capsule {
+    padding-inline: calc(46 * var(--pc-ru)) calc(40 * var(--pc-ru));
+  }
+  html[data-ledger-theme="theme-palico-canteen"] #home .hub-primary,
+  html[data-ledger-theme="theme-palico-canteen"] #home .hub-body {
+    padding-inline: calc(16 * var(--pc-ru));
+  }
+  html[data-ledger-theme="theme-palico-canteen"] #home .hub-rail-face {
+    padding-inline: calc(12 * var(--pc-ru));
+    font-size: 9.8px;
+  }
+  html[data-ledger-theme="theme-palico-canteen"] #home .hub-services .hub-label {
+    font-size: 9.5px;
+    letter-spacing: -0.04em;
+  }
+  html[data-ledger-theme="theme-palico-canteen"] #home .hub-stage-btn {
+    min-height: calc(264 * var(--pc-ru));
+    padding-inline: calc(58 * var(--pc-ru));
+  }
+  html[data-ledger-theme="theme-palico-canteen"] #home .hub-stage-total {
+    font-size: .5625rem;
+  }
+  html[data-ledger-theme="theme-palico-canteen"] #home .hub-ruler-wrap {
+    top: calc(156 * var(--pc-ru));
+  }
+  html[data-ledger-theme="theme-palico-canteen"] #home .hub-ruler-wrap::before {
+    font-size: .5625rem;
+  }
+  html[data-ledger-theme="theme-palico-canteen"] #home .hub-hero-figure .hub-fig-int {
+    font-size: 19px;
+  }
+  html[data-ledger-theme="theme-palico-canteen"] #home.service-home .hub-crown-title {
+    font-size: 11.5px;
+    -webkit-text-stroke: 2.5px #2a180b;
+  }
+  html[data-ledger-theme="theme-palico-canteen"] #home.service-home .hub-seg-bar {
+    gap: 3px;
+  }
+  html[data-ledger-theme="theme-palico-canteen"] #home.service-home .hub-seg-btn {
+    font-size: 9.5px;
+    padding-inline: 3px;
+  }
+  html[data-ledger-theme="theme-palico-canteen"] #home.service-home #hub-feed::before {
+    font-size: 10px;
+    padding-left: calc(84 * var(--pc-ru));
+  }
+}

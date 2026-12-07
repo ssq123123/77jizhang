@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 44" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="bRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8ec165"/>
+      <stop offset="45%" stop-color="#6ca249"/>
+      <stop offset="100%" stop-color="#3e6d28"/>
+    </linearGradient>
+    <linearGradient id="bWell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3d6f35"/>
+      <stop offset="35%" stop-color="#5a9456"/>
+      <stop offset="100%" stop-color="#76b36c"/>
+    </linearGradient>
+    <linearGradient id="bNode" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4e7d34"/>
+      <stop offset="50%" stop-color="#a2d278"/>
+      <stop offset="100%" stop-color="#3d6826"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer bamboo trough body -->
+  <rect x="6" y="4" width="488" height="36" rx="10" fill="url(#bRim)" stroke="#355e22" stroke-width="1.2"/>
+  <!-- Inner hollowed bamboo channel -->
+  <rect x="14" y="8" width="472" height="23" rx="6" fill="url(#bWell)"/>
+  <!-- Bottom glossy bamboo highlight -->
+  <rect x="12" y="32" width="476" height="4" rx="2" fill="#a8d67e" opacity="0.55"/>
+  <!-- Bamboo joint ridges: left, center, right -->
+  <rect x="3" y="2" width="10" height="40" rx="4.5" fill="url(#bNode)" stroke="#355e22" stroke-width="1"/>
+  <rect x="172" y="31" width="7" height="10" rx="3" fill="url(#bNode)" opacity="0.85"/>
+  <rect x="332" y="31" width="7" height="10" rx="3" fill="url(#bNode)" opacity="0.85"/>
+  <rect x="487" y="2" width="10" height="40" rx="4.5" fill="url(#bNode)" stroke="#355e22" stroke-width="1"/>
+</svg>

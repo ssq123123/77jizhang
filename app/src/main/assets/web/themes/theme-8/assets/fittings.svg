@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 150" preserveAspectRatio="none">
+ <defs><linearGradient id="gold" x2=".14" y2="1"><stop stop-color="#e5cd99"/><stop offset=".48" stop-color="#b08a51"/><stop offset="1" stop-color="#eadabb"/></linearGradient>
+ <g id="corner"><path d="M1 18V7Q1 1 7 1h18L13 4l-5 5z" fill="url(#gold)"/><path d="m3 12 4-7 8-2" fill="none" stroke="#fff2cd" stroke-width="1"/></g></defs>
+ <use href="#corner"/><use href="#corner" transform="translate(340) scale(-1 1)"/>
+</svg>

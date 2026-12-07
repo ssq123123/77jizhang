@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 24" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="moltenBase" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9e1914"/>
+      <stop offset="26%" stop-color="#d9381a"/>
+      <stop offset="56%" stop-color="#f57d1f"/>
+      <stop offset="76%" stop-color="#ffd257"/>
+      <stop offset="86%" stop-color="#f26b1d" stop-opacity="0.9"/>
+      <stop offset="95%" stop-color="#7a1b10" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#32110d" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="moltenCore" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#cf2d19" stop-opacity="0.4"/>
+      <stop offset="42%" stop-color="#ff9d2b" stop-opacity="0.88"/>
+      <stop offset="74%" stop-color="#fff2a6"/>
+      <stop offset="86%" stop-color="#ff8c24" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#32110d" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="460" height="24" rx="4" fill="url(#moltenBase)"/>
+  <!-- Tapered Living Flame Tongues Licking Toward Right Ember Bed -->
+  <path d="M8,22 C32,14 48,19 76,11 C102,4 122,17 154,8 C184,2 206,15 240,7 C272,1 294,14 328,5 C354,1 378,9 406,6 C426,4 442,10 456,14 C438,18 418,22 394,24 L0,24 Z"
+        fill="url(#moltenCore)"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 89" preserveAspectRatio="none">
+  <defs>
+    <path id="ground" d="M-2 83Q30 56 88 37q10-4 12-9l12-3 7-3 6 1 7-2 8-2 4-1 5 3q28-10 55-11 8-1 15-7 17-10 34-4 10 2 17 8 6 5 17 5 40 1 72 12l9-1 7-6 10 3 9 1 7 8q43 12 81 48v20H-2Z"/>
+    <clipPath id="clip"><use href="#ground"/></clipPath>
+    <linearGradient id="wash" x2=".14" y2="1"><stop stop-color="#8e94bd"/><stop offset=".42" stop-color="#b4afc9"/><stop offset="1" stop-color="#d0c0d0"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#f5d3b5"/><stop offset=".56" stop-color="#e4c6c2" stop-opacity=".9"/><stop offset="1" stop-color="#c3b4cb" stop-opacity="0"/></radialGradient>
+    <radialGradient id="shade"><stop stop-color="#7985ba" stop-opacity=".85"/><stop offset="1" stop-color="#8f98c0" stop-opacity="0"/></radialGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".38" numOctaves="3" stitchTiles="stitch"/></filter>
+  </defs>
+  <g clip-path="url(#clip)">
+    <use href="#ground" fill="url(#wash)"/><ellipse cx="235" cy="88" rx="210" ry="75" fill="url(#glow)"/>
+    <ellipse cx="0" cy="79" rx="178" ry="80" fill="url(#shade)"/><ellipse cx="472" cy="67" rx="116" ry="59" fill="url(#shade)"/>
+    <rect width="480" height="90" filter="url(#grain)" opacity=".23" style="mix-blend-mode:soft-light"/>
+    <g stroke="#53536e" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m88 44 8-10 2-5m1 6 3-3m6-4 10-2m14-2 4-2 6 0 3 2m211 3 9-2 6-5 7 1m-11 5 5-4 7 2m15 6 4 7"/>
+      <path d="M102 47q6-8 13-6l-2 3q-5-2-11 3Zm17-7q1-3 5-2m62-13q2-2 5-1l-1 2Zm83-2q6-4 13 1l-2 1-11-2Zm17 4q2-2 5 0m10 0 4 1" fill="#9294b5"/>
+    </g>
+  </g>
+  <use href="#ground" fill="none" stroke="#454150" stroke-width="1.3"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 462 181" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="case" x1="0" x2=".12" y2="1"><stop stop-color="#fefeff"/><stop offset=".54" stop-color="#f0f4f8"/><stop offset="1" stop-color="#dce5ee"/></linearGradient>
+    <linearGradient id="lug"><stop stop-color="#8194a4"/><stop offset=".21" stop-color="#eaf0f5"/><stop offset=".59" stop-color="#b4c4d1"/><stop offset="1" stop-color="#778796"/></linearGradient>
+    <g id="rail"><rect x="1" y="19" width="13" height="45" rx="7" fill="url(#lug)" stroke="#8a9aa9"/><rect x="1.4" y="119" width="13" height="43" rx="6" fill="url(#lug)" stroke="#8a9aa9"/></g>
+    <path id="frame" d="M23 2H439Q454 2 455 17V57Q455 62 458 65V114Q455 118 455 124V164Q455 178 440 179H22Q7 179 7 165V125Q7 118 4 115V66Q7 62 7 58V17Q7 2 23 2Z"/>
+    <g id="latch"><rect x="5.4" y="69" width="5.3" height="42" rx="2.65" stroke="#94a3b2" fill="url(#lug)"/><path d="M7 73v32" stroke="#fff" opacity=".78"/></g>
+  </defs>
+  <use href="#rail"/><use href="#rail" transform="translate(462) scale(-1 1)"/>
+  <use href="#frame" fill="url(#case)" stroke="#8195a6" stroke-width="1.4"/>
+  <path d="M26 5h411q14 0 14 14v144q0 12-14 12H26q-15 0-15-13V20Q11 5 26 5Z" fill="none" stroke="#fff" stroke-width="2"/>
+  <path d="M23 177h417q13 0 13-15" fill="none" stroke="#aabac8"/>
+  <use href="#latch"/><use href="#latch" transform="translate(462) scale(-1 1)"/>
+</svg>

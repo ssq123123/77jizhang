@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 256" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="pcTimberH" x1="360" y1="8" x2="360" y2="248" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7B5434"/>
+      <stop offset="50%" stop-color="#5C3C22"/>
+      <stop offset="100%" stop-color="#422915"/>
+    </linearGradient>
+    <linearGradient id="pcParchmentBoard" x1="360" y1="24" x2="360" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F9EFDA"/>
+      <stop offset="55%" stop-color="#F2E2C3"/>
+      <stop offset="100%" stop-color="#E6CFA7"/>
+    </linearGradient>
+    <linearGradient id="pcRopeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2BF8B"/>
+      <stop offset="52%" stop-color="#B9915A"/>
+      <stop offset="100%" stop-color="#876336"/>
+    </linearGradient>
+    <filter id="pcBoardDrop" x="-3%" y="-4%" width="106%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#2A170A" flood-opacity="0.32"/>
+    </filter>
+    <g id="pcCornerRope">
+      <rect x="18" y="3" width="11" height="27" rx="5.5" fill="url(#pcRopeGrad)" stroke="#26150A" stroke-width="2.4"/>
+      <rect x="27" y="4" width="10" height="25" rx="5" fill="url(#pcRopeGrad)" stroke="#26150A" stroke-width="2.3"/>
+      <rect x="3" y="18" width="27" height="11" rx="5.5" fill="url(#pcRopeGrad)" stroke="#26150A" stroke-width="2.4"/>
+      <rect x="4" y="27" width="25" height="10" rx="5" fill="url(#pcRopeGrad)" stroke="#26150A" stroke-width="2.3"/>
+      <path d="M8 9 C15 5, 31 19, 34 29 C30 34, 16 23, 8 9 Z" fill="#E6C594" stroke="#26150A" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M6 18 C13 12, 27 24, 30 34 C23 36, 10 27, 6 18 Z" fill="#C79E65" stroke="#26150A" stroke-width="2.4" stroke-linejoin="round"/>
+      <circle cx="11.5" cy="11.5" r="5.5" fill="#D8B37C" stroke="#26150A" stroke-width="2.4"/>
+    </g>
+  </defs>
+
+  <g filter="url(#pcBoardDrop)">
+    <rect x="10" y="9" width="700" height="238" rx="14" fill="url(#pcTimberH)" stroke="#24140A" stroke-width="3.2"/>
+    <path d="M48 15 H672" stroke="#9E734E" stroke-width="1.8" stroke-linecap="round" opacity="0.65"/>
+    <path d="M95 240 C250 243, 470 239, 625 242" stroke="#2D1A0B" stroke-width="1.5" opacity="0.65"/>
+
+    <rect x="25" y="23" width="670" height="210" rx="6" fill="url(#pcParchmentBoard)" stroke="#382111" stroke-width="2.6"/>
+    <rect x="29" y="27" width="662" height="202" rx="4" stroke="#FDF6E7" stroke-width="1.4" opacity="0.72"/>
+
+    <!-- Left & Right Monster Hunter Guild Geometric Triangle Strip Columns -->
+    <g fill="#C9AD84" opacity="0.58">
+      <path d="M32 32 V224 M45 32 V224" stroke="#C5A67B" stroke-width="1.1"/>
+      <polygon points="33,36 44,43 33,50"/>
+      <polygon points="44,52 33,59 44,66"/>
+      <polygon points="33,68 44,75 33,82"/>
+      <polygon points="44,84 33,91 44,98"/>
+      <polygon points="33,100 44,107 33,114"/>
+      <polygon points="44,116 33,123 44,130"/>
+      <polygon points="33,132 44,139 33,146"/>
+      <polygon points="44,148 33,155 44,162"/>
+      <polygon points="33,164 44,171 33,178"/>
+      <polygon points="44,180 33,187 44,194"/>
+      <polygon points="33,196 44,203 33,210"/>
+      <polygon points="44,212 33,219 44,224"/>
+
+      <path d="M675 32 V224 M688 32 V224" stroke="#C5A67B" stroke-width="1.1"/>
+      <polygon points="687,36 676,43 687,50"/>
+      <polygon points="676,52 687,59 676,66"/>
+      <polygon points="687,68 676,75 687,82"/>
+      <polygon points="676,84 687,91 676,98"/>
+      <polygon points="687,100 676,107 687,114"/>
+      <polygon points="676,116 687,123 676,130"/>
+      <polygon points="687,132 676,139 687,146"/>
+      <polygon points="676,148 687,155 676,162"/>
+      <polygon points="687,164 676,171 687,178"/>
+      <polygon points="676,180 687,187 676,194"/>
+      <polygon points="687,196 676,203 687,210"/>
+      <polygon points="676,212 687,219 676,224"/>
+    </g>
+
+    <use href="#pcCornerRope" x="0" y="0"/>
+    <use href="#pcCornerRope" transform="translate(720,0) scale(-1,1)"/>
+    <use href="#pcCornerRope" transform="translate(0,256) scale(1,-1)"/>
+    <use href="#pcCornerRope" transform="translate(720,256) scale(-1,-1)"/>
+  </g>
+</svg>

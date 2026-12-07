@@ -1,0 +1,18 @@
+<resources>
+    <style name="ChanganCrystalVaultTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#A33B56</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#DAEBFB</item>
+        <item name="android:navigationBarColor">#FAF3EF</item>
+        <item name="android:windowBackground">#FAF3EF</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="ChanganCrystalVaultAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#93385A</item>
+        <item name="android:colorBackground">#FFFBF7</item>
+        <item name="android:textColorPrimary">#34262E</item>
+        <item name="android:windowBackground">@drawable/changan_crystal_vault_alert</item>
+    </style>
+</resources>

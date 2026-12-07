@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="38" viewBox="0 0 24 38" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wrap">
+      <stop stop-color="#9d76a9"/>
+      <stop offset=".3" stop-color="#caa4d6"/>
+      <stop offset=".68" stop-color="#e7c8e9"/>
+      <stop offset="1" stop-color="#b28ab9"/>
+    </linearGradient>
+    <linearGradient id="bud" x2="0" y2="1">
+      <stop stop-color="#f0d5e9"/>
+      <stop offset="1" stop-color="#ab80bc"/>
+    </linearGradient>
+  </defs>
+  <path d="M4 6C1 3 7 1 12 1 19 0 24 4 20 7l.4 26.4c0 2.4-2.4 3.6-8.3 3.6-6.4 0-8.6-1.6-8.6-3.7z"
+        fill="url(#wrap)" stroke="#8b6899" stroke-width="1.05"/>
+  <path d="M5.2 7c2.7 2.5 10 3.1 14.7-.1M5.1 33.5c3.1 1.7 10.4 2.5 14 0M6.2 10v21.3" fill="none" stroke="#f0d9ed" stroke-width=".71"/>
+  <path d="M7 5c-1-1.8 2.4-2.7 5.3-2.7 3.2 0 6.5 1 6.5 2.7s-3.4 2.5-6.5 2.3C9.4 7 7.9 6.6 7 5z" fill="url(#bud)" stroke="#9a6eab" stroke-width=".75"/>
+  <g fill="#b68cc8" stroke="#805896" stroke-width=".55">
+    <path d="M11.9 9c0 3 .2 6.3.8 9.5 1 4.8 1.3 7.1 .6 10.4" fill="none"/>
+    <path d="M12 13C8.8 9 7.8 11 8.3 12.6s2.7 2.3 3.7.4zm.4 2.4c2-3.9 4.2-2.7 4.1-1.2-.1 1.9-2.3 2.8-4.1 1.2zm.1 3.3c-2.7-3.6-4.6-1.5-3.6 0 .9 1.5 2.8 1.5 3.6 0zm.7 2.7c1.1-3.1 3.9-2.3 3.1-.4-.6 1.3-2.2 1.4-3.1.4zm.3 2.1c-2.6-2.5-3.8-1.3-3.1.1.6 1.1 2.5 1.4 3.1-.1zm-.2 3.7c1.7-2.3 3.3-1.4 2.6.2-.7 1.4-2 1.3-2.6-.2z"/>
+  </g>
+</svg>

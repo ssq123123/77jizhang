@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 1160" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="stTubeL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff8f4"/>
+      <stop offset="48%" stop-color="#f2d7cc"/>
+      <stop offset="100%" stop-color="#d7b3a5"/>
+    </linearGradient>
+    <linearGradient id="stTubeR" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff8f4"/>
+      <stop offset="48%" stop-color="#f2d7cc"/>
+      <stop offset="100%" stop-color="#d7b3a5"/>
+    </linearGradient>
+    <filter id="stShadow" x="-15%" y="-10%" width="130%" height="125%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#9e5a47" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Physically aligned curved soft-pink pneumatic tubes emerging directly from the 3 valve rows -->
+  <g filter="url(#stShadow)" stroke-linecap="round" fill="none">
+    <!-- 1. Search Pod Outer Valves (y ~ 38) -->
+    <path d="M 20 38 Q 3 42 -6 84" stroke="url(#stTubeL)" stroke-width="15"/>
+    <path d="M 19 36 Q 2 40 -6 80" stroke="#ffffff" stroke-width="3.2" opacity="0.72"/>
+    <path d="M 748 38 Q 765 42 774 84" stroke="url(#stTubeR)" stroke-width="15"/>
+    <path d="M 749 36 Q 766 40 774 80" stroke="#ffffff" stroke-width="3.2" opacity="0.72"/>
+
+    <!-- 2. Primary Cushions Outer Couplers (y ~ 226) -->
+    <path d="M 18 226 Q 2 232 -6 280" stroke="url(#stTubeL)" stroke-width="15"/>
+    <path d="M 17 224 Q 1 230 -6 276" stroke="#ffffff" stroke-width="3.2" opacity="0.72"/>
+    <path d="M 750 226 Q 766 232 774 280" stroke="url(#stTubeR)" stroke-width="15"/>
+    <path d="M 751 224 Q 767 230 774 276" stroke="#ffffff" stroke-width="3.2" opacity="0.72"/>
+
+    <!-- 3. Motto Strap Outer Valves (y ~ 966 -> sweeping into Bottom Dock) -->
+    <path d="M 20 966 Q 3 972 -6 1024" stroke="url(#stTubeL)" stroke-width="15"/>
+    <path d="M 19 964 Q 2 970 -6 1020" stroke="#ffffff" stroke-width="3.2" opacity="0.72"/>
+    <path d="M 748 966 Q 765 972 774 1024" stroke="url(#stTubeR)" stroke-width="15"/>
+    <path d="M 749 964 Q 766 970 774 1020" stroke="#ffffff" stroke-width="3.2" opacity="0.72"/>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+#theme-list .forest-guild-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .65rem;
+  padding: .65rem 1rem;
+  overflow: hidden;
+  border: 1px solid #b7c7a3;
+  border-radius: 1.15rem;
+  background: url('assets/canopy.webp') center top / 100% auto no-repeat, #f2f7e9;
+  color: #292920;
+  text-align: start;
+  cursor: pointer;
+}
+.forest-guild-card-copy { display: grid; gap: .28rem; min-width: 0; }
+.forest-guild-card-copy strong { font-size: 1.06rem; line-height: 1.35; }
+.forest-guild-card-copy b {
+  display: inline-block;
+  padding: .12em .64em;
+  border: 1px solid #a6c3a9;
+  border-radius: 99px;
+  background: #f4faec;
+  color: #225535;
+  font-size: .72rem;
+}
+.forest-guild-card-copy [hidden] { display: none; }
+.forest-guild-card > img { width: 32%; height: 4.35rem; object-fit: contain; pointer-events: none; }
+#theme-list .forest-guild-card:focus-visible { outline: 2px solid #365e39; outline-offset: 2px; }
+#theme-list .forest-guild-card.is-active-theme { border-color: #4e855d; }
+#theme-preview[data-preview-theme="theme-forest-guild"] { background: #f1f5e9; }
+#t2-widget-wallpaper[data-preview-skin="forest_guild"] :is(.t2-w-4x2, .t2-w-2x2, .t2-w-4x1) {
+  background: linear-gradient(100deg, #fcf9eefe 32%, #faf9ece0 72%, #eff4e3b0),
+    url('assets/objects/widget-mark.webp') right bottom / auto 86% no-repeat, #f1f5e9;
+  border: 1px solid #b2c5a6;
+  box-shadow: inset .12rem 0 #94af8d;
+}
+#t2-widget-wallpaper[data-preview-skin="forest_guild"] .t2-w-plus-orb {
+  background: transparent url('assets/objects/widget-add.webp') center / contain no-repeat;
+  color: transparent; box-shadow: none;
+}
+#t2-widget-wallpaper[data-preview-skin="forest_guild"] .t2-w-quick-item img[src$="/dining.png"] { content: url('assets/category-icons/dining.png'); }
+#t2-widget-wallpaper[data-preview-skin="forest_guild"] .t2-w-quick-item img[src$="/coffee.png"] { content: url('assets/category-icons/coffee.png'); }
+#t2-widget-wallpaper[data-preview-skin="forest_guild"] .t2-w-quick-item img[src$="/metro.png"] { content: url('assets/category-icons/metro.png'); }
+#t2-widget-wallpaper[data-preview-skin="forest_guild"] .t2-w-quick-item img[src$="/online.png"] { content: url('assets/category-icons/online.png'); }

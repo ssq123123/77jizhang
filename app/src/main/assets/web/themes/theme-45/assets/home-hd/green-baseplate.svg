@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" viewBox="0 0 38 38">
+  <defs>
+    <linearGradient id="stTop" x1="0.2" y1="0.1" x2="0.85" y2="0.9">
+      <stop offset="0%" stop-color="#37b85d"/>
+      <stop offset="48%" stop-color="#168e3d"/>
+      <stop offset="100%" stop-color="#0d692a"/>
+    </linearGradient>
+    <linearGradient id="stSide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#117430"/>
+      <stop offset="55%" stop-color="#0b5722"/>
+      <stop offset="100%" stop-color="#073f17"/>
+    </linearGradient>
+  </defs>
+  <rect width="38" height="38" fill="#13883b"/>
+  <!-- Cast shadow of circular LEGO stud -->
+  <ellipse cx="20.2" cy="21.8" rx="10.4" ry="9.6" fill="#063d17" opacity="0.52"/>
+  <!-- Cylindrical side skirt -->
+  <path d="M9,17.2 V20 A10,9.2 0 0 0 29,20 V17.2 Z" fill="url(#stSide)"/>
+  <!-- Stud circular top -->
+  <ellipse cx="19" cy="17.2" rx="10" ry="9.2" fill="url(#stTop)" stroke="#0a5922" stroke-width="0.65"/>
+  <!-- Specular ABS highlight -->
+  <path d="M11.6,13.4 A8.2,7.4 0 0 1 25.2,12.2" fill="none" stroke="#7be398" stroke-width="1.35" stroke-linecap="round" opacity="0.68"/>
+</svg>

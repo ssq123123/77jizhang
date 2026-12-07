@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 206">
+  <defs>
+    <linearGradient id="epFrame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff94ff"/>
+      <stop offset="22%" stop-color="#d938f2"/>
+      <stop offset="78%" stop-color="#8b14b5"/>
+      <stop offset="100%" stop-color="#520873"/>
+    </linearGradient>
+    <radialGradient id="epWell" cx="50%" cy="38%" r="64%">
+      <stop offset="0%" stop-color="#9646c4"/>
+      <stop offset="56%" stop-color="#5c2385"/>
+      <stop offset="100%" stop-color="#351052"/>
+    </radialGradient>
+    <linearGradient id="epFoot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#290b42" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#220838" stop-opacity="0.76"/>
+      <stop offset="100%" stop-color="#170429" stop-opacity="0.94"/>
+    </linearGradient>
+  </defs>
+  <!-- Glowing Epic Magenta-Purple Aura -->
+  <rect x="2" y="2" width="168" height="202" rx="20" fill="none" stroke="#ee4aff" stroke-opacity="0.52" stroke-width="3.5"/>
+  <!-- Outer Epic Frame -->
+  <rect x="5" y="5" width="162" height="196" rx="17" fill="url(#epFrame)" stroke="#240438" stroke-width="3.4"/>
+  <!-- Top neon-orchid rim highlight -->
+  <path d="M22,9.5 L150,9.5 Q162.5,9.5 162.5,22" fill="none" stroke="#ffd4ff" stroke-width="2.2" stroke-linecap="round" opacity="0.92"/>
+  <!-- Inner royal-violet velvet chamber -->
+  <rect x="14" y="14" width="144" height="178" rx="11.5" fill="url(#epWell)" stroke="#2b0842" stroke-width="2.4"/>
+  <rect x="15.5" y="126" width="141" height="64.5" rx="10" fill="url(#epFoot)"/>
+  <!-- Inner orchid crystal bevel -->
+  <rect x="16.5" y="16.5" width="139" height="173" rx="9.5" fill="none" stroke="#f78cff" stroke-opacity="0.48" stroke-width="1.35"/>
+  <rect x="68" y="6.5" width="36" height="4" rx="2" fill="#ffd9ff" opacity="0.78"/>
+</svg>

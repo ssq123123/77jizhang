@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 164" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="pjCoral" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f36f57"/>
+      <stop offset="50%" stop-color="#dd432e"/>
+      <stop offset="100%" stop-color="#b22516"/>
+    </linearGradient>
+    <linearGradient id="pjLed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a5ffb3"/>
+      <stop offset="50%" stop-color="#31e455"/>
+      <stop offset="100%" stop-color="#15a535"/>
+    </linearGradient>
+    <linearGradient id="pjTube" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffaf7"/>
+      <stop offset="65%" stop-color="#ebd9d0"/>
+      <stop offset="100%" stop-color="#d5bcb0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Left & Right Curved Inflatable Tubes -->
+  <path d="M0 132 Q8 104 24 104 L32 104 L32 120 L24 120 Q12 120 0 148 Z" fill="url(#pjTube)"/>
+  <path d="M768 132 Q760 104 744 104 L736 104 L736 120 L744 120 Q756 120 768 148 Z" fill="url(#pjTube)"/>
+
+  <!-- Left End Joint -->
+  <rect x="12" y="90" width="14" height="38" rx="6" fill="url(#pjTube)" stroke="#d8c0b4" stroke-width="1"/>
+  <rect x="15" y="97" width="7" height="24" rx="3.5" fill="url(#pjLed)"/>
+  <rect x="22" y="86" width="14" height="46" rx="6" fill="url(#pjCoral)"/>
+
+  <!-- Right End Joint -->
+  <rect x="742" y="90" width="14" height="38" rx="6" fill="url(#pjTube)" stroke="#d8c0b4" stroke-width="1"/>
+  <rect x="746" y="97" width="7" height="24" rx="3.5" fill="url(#pjLed)"/>
+  <rect x="732" y="86" width="14" height="46" rx="6" fill="url(#pjCoral)"/>
+
+  <!-- 3 Inter-Cushion Baymax Red/Green Connector Joints (at x=204, 384, 564) -->
+  <g transform="translate(192, 86)">
+    <rect x="0" y="0" width="24" height="44" rx="8" fill="url(#pjCoral)"/>
+    <rect x="3" y="4" width="5" height="15" rx="2.5" fill="#ff9f8c" opacity="0.65"/>
+    <rect x="9" y="9" width="6" height="26" rx="3" fill="url(#pjLed)"/>
+  </g>
+  <g transform="translate(372, 86)">
+    <rect x="0" y="0" width="24" height="44" rx="8" fill="url(#pjCoral)"/>
+    <rect x="3" y="4" width="5" height="15" rx="2.5" fill="#ff9f8c" opacity="0.65"/>
+    <rect x="9" y="9" width="6" height="26" rx="3" fill="url(#pjLed)"/>
+  </g>
+  <g transform="translate(552, 86)">
+    <rect x="0" y="0" width="24" height="44" rx="8" fill="url(#pjCoral)"/>
+    <rect x="3" y="4" width="5" height="15" rx="2.5" fill="#ff9f8c" opacity="0.65"/>
+    <rect x="9" y="9" width="6" height="26" rx="3" fill="url(#pjLed)"/>
+  </g>
+</svg>

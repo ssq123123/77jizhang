@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 148" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="cabinWood" x1="0" y1="18" x2="0" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7B4022"/>
+      <stop offset="28%" stop-color="#69341A"/>
+      <stop offset="78%" stop-color="#532712"/>
+      <stop offset="100%" stop-color="#3D1B0B"/>
+    </linearGradient>
+    <linearGradient id="brassBar" x1="0" y1="12" x2="0" y2="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAE28C"/>
+      <stop offset="48%" stop-color="#D7A742"/>
+      <stop offset="100%" stop-color="#9A6B1A"/>
+    </linearGradient>
+    <linearGradient id="cornerBrass" x1="0" y1="12" x2="48" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8DF86"/>
+      <stop offset="55%" stop-color="#CF9E39"/>
+      <stop offset="100%" stop-color="#986919"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main mahogany ship-cabin timber body -->
+  <rect x="0" y="15" width="780" height="133" fill="url(#cabinWood)"/>
+  <line x1="0" y1="15" x2="780" y2="15" stroke="#1E0C04" stroke-width="2.4"/>
+
+  <!-- Vertical ship-cabin timber plank grooves & subtle grain -->
+  <g stroke="#2F1408" stroke-width="1.8" opacity="0.72">
+    <line x1="78" y1="26" x2="78" y2="148"/>
+    <line x1="156" y1="26" x2="156" y2="148"/>
+    <line x1="234" y1="26" x2="234" y2="148"/>
+    <line x1="312" y1="26" x2="312" y2="148"/>
+    <line x1="468" y1="26" x2="468" y2="148"/>
+    <line x1="546" y1="26" x2="546" y2="148"/>
+    <line x1="624" y1="26" x2="624" y2="148"/>
+    <line x1="702" y1="26" x2="702" y2="148"/>
+  </g>
+  <!-- Subtle warm plank highlight lines -->
+  <g stroke="#985736" stroke-width="1" opacity="0.35">
+    <line x1="81" y1="27" x2="81" y2="148"/>
+    <line x1="159" y1="27" x2="159" y2="148"/>
+    <line x1="237" y1="27" x2="237" y2="148"/>
+    <line x1="315" y1="27" x2="315" y2="148"/>
+    <line x1="471" y1="27" x2="471" y2="148"/>
+    <line x1="549" y1="27" x2="549" y2="148"/>
+    <line x1="627" y1="27" x2="627" y2="148"/>
+    <line x1="705" y1="27" x2="705" y2="148"/>
+  </g>
+
+  <!-- Top gleaming horizontal brass ship rail -->
+  <rect x="0" y="14" width="780" height="11" fill="url(#brassBar)" stroke="#1E0D05" stroke-width="2"/>
+  <line x1="0" y1="17" x2="780" y2="17" stroke="#FFF4C2" stroke-width="1.2" opacity="0.72"/>
+
+  <!-- Left Brass Corner Plate with Rivets -->
+  <path d="M0 14 L44 14 C36 28 24 44 0 54 Z" fill="url(#cornerBrass)" stroke="#1E0D05" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="12" cy="28" r="4" fill="#FBE594" stroke="#1E0D05" stroke-width="1.6"/>
+  <circle cx="27" cy="21" r="3.2" fill="#FBE594" stroke="#1E0D05" stroke-width="1.5"/>
+
+  <!-- Right Brass Corner Plate with Rivets -->
+  <path d="M780 14 L736 14 C744 28 756 44 780 54 Z" fill="url(#cornerBrass)" stroke="#1E0D05" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="768" cy="28" r="4" fill="#FBE594" stroke="#1E0D05" stroke-width="1.6"/>
+  <circle cx="753" cy="21" r="3.2" fill="#FBE594" stroke="#1E0D05" stroke-width="1.5"/>
+</svg>

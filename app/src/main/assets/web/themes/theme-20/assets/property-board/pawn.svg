@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="19" height="28" viewBox="0 0 19 28" stroke-linecap="round" stroke-linejoin="round">
+<defs><linearGradient id="gold" x1="0" y1="0" x2=".72" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffec9a"/><stop offset=".54" stop-color="#efc050"/><stop offset="1" stop-color="#cc9532"/></linearGradient></defs>
+<path d="M6.2 10.4C2.3 6.1 5.8 1.5 9 1.4c4.9-.4 7.4 5.3 4.3 9l-1.5 2 1.2 4.1 3.4 6c1.3 2.5-.6 4.4-6.4 4.6-5.2.2-8.1-1.4-7.2-3.6L7 15.4l.9-3.6Z" fill="url(#gold)" stroke="#956629" stroke-width="1.35" /><path d="M7.1 6.5q0-2.3 2.1-3.1" fill="none" stroke="#ffefb0" stroke-width="1.1" /></svg>

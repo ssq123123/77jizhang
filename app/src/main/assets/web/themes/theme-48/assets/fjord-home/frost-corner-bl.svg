@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" fill="none">
+  <defs>
+    <linearGradient id="fc-l" x1="0" y1="140" x2="110" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9ad0f7"/>
+      <stop offset=".5" stop-color="#d7effd"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".9"/>
+    </linearGradient>
+  </defs>
+  <!-- Sculpted crystal spikes & filigree leaves hugging bottom-left corner -->
+  <path d="M6 36 C4 68 5 102 8 126 C10 132 14 134 22 135 C46 137 78 136 108 133 C86 126 62 126 42 120 C54 114 66 104 72 94 C56 102 42 106 28 105 C36 92 42 76 40 60 C31 74 23 84 16 88 C18 70 16 52 6 36 Z" fill="url(#fc-l)" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="4,108 18,96 24,122 10,134" fill="#bfe3fb" stroke="#ffffff" stroke-width="1.6"/>
+  <polygon points="18,122 44,116 36,136 12,134" fill="#d6effe" stroke="#ffffff" stroke-width="1.6"/>
+  <path d="M12 56l8 26M26 116l34 10M18 106l20-12" stroke="#7fb8e6" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,99 @@
+html[data-ledger-theme="theme-willow-plumbob"] .tab-window.home-window {
+  --hub-wash:#edf2e8;
+  --willow-porch:url("assets/porch.webp");
+  --home-status-tint:rgb(239 249 233 / 54%);
+  background:var(--home-status-scrim),var(--willow-porch) center top/min(100%,var(--native-page-max-width)) auto no-repeat,#ebf0e3;
+}
+@supports (background-image:image-set(url('') 1x)) {
+  html[data-ledger-theme="theme-willow-plumbob"] .tab-window.home-window {
+    --willow-porch:image-set(url("assets/porch.webp") 1x,url("assets/porch@2x.webp") 2x);
+  }
+}
+html[data-ledger-theme="theme-willow-plumbob"] #home.service-home {
+  --hub-edge: clamp(.42rem,2.4vw,.88rem);
+  --budget-nav-clearance: calc(clamp(3.55rem,15vw,4.7rem) + 1.1rem + env(safe-area-inset-bottom,0px));
+  background: #ebf0e3 var(--willow-porch) center var(--home-status-offset) / 100% auto no-repeat;
+  background-attachment: local;
+}
+html[data-ledger-theme="theme-willow-plumbob"] #home::before {content: ""; display: block; height: clamp(1.15rem,6.4vw,2.6rem); pointer-events: none}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-search-zone {padding-block: .12rem .16rem; background: transparent}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-search-capsule {min-height: 2.76rem; border: 1px solid #fff; background: linear-gradient(120deg,#fffffaf2,#f5f6eaf0); box-shadow: inset 0 2px 3px #fff,0 .12rem .5rem #28452f42}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-omni-copy {color: #2f342b}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-omni-icon {color: #ae4629; background: #ffede0}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-omni-cta {background: linear-gradient(105deg,#d15a31,#b94128); color: white}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-rail-label {color: #263324; opacity: 1; background: #eff3e9e6; padding: .25em; border-radius: .22em}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-rail-face {border: 1px solid #fffaf0; color: #293529; background: #fffff6f2; box-shadow: inset 0 1px white,0 1px 3px #233b2433}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-primary {
+  align-items: end; position: relative; isolation: isolate; gap: .22rem; padding: .5rem .4rem .46rem; margin: 0 var(--hub-edge);
+}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-primary::before {
+  content: ""; position: absolute; z-index: -1; inset: 57% 0 0; border-radius: .9rem .9rem .52rem .52rem;
+  background: linear-gradient(176deg,#f4f9ebcc 1%,#e8efe2eb 57%,#fff9e1ca 67%,#bac8b8e8); border: 1px solid #fffae9; box-shadow: var(--willow-shelf); pointer-events: none;
+}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-primary .hub-service {justify-content: end; min-height: 2.8rem; padding: 0 .04rem; gap: 0; background: none}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-service .hub-icon {
+  grid-template: minmax(0,1fr) / minmax(0,1fr);
+}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-service .hub-icon > img {min-width: 0; min-height: 0; width: 100%; height: 100%; object-fit: contain}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-primary .hub-icon {position: relative; width: min(100%,6.2rem); height: clamp(3.2rem,17.4vw,5.35rem)}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-primary .hub-label {
+  position: relative; padding: .12rem .46rem .18rem; border: 1px solid #d7d0b9; border-radius: .36rem; line-height: 1.16;
+  background: var(--willow-key); box-shadow: var(--willow-key-edge); color: #282923; font-weight: 730;
+}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-badge:not([hidden]) {inset: -.06rem -.02rem auto auto; z-index: 1; background: #bf402a; color: white; border-color: white}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-body {background: linear-gradient(180deg,#edf5eeee,#edf1e4 21rem,#f5f2e7); border-radius: 1.35rem 1.35rem 0 0; box-shadow: inset 0 2px #ffffffd9; padding-top: .36rem}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-services {gap: .13rem .05rem; padding: .16rem .1rem .28rem; margin: 0 0 .38rem; background: transparent}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-services .hub-service {padding: .12rem 0; gap: .14rem; min-height: 3.25rem; color: #232e24; font-weight: 680}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-services .hub-icon {width: min(93%,4.2rem); height: clamp(2.1rem,10.65vw,3.55rem)}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-services .hub-label {line-height: 1.23}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-cockpit {background: transparent; border: 0; box-shadow: none; border-radius: 0}
+html[data-ledger-theme="theme-willow-plumbob"] #home :is(.hub-cockpit-stage,.hub-cockpit-dock), html[data-ledger-theme="theme-willow-plumbob"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage {
+  position: relative; isolation: isolate; border: 1px solid #e4dfcf; border-radius: 1.18rem; background: var(--willow-paper);
+  box-shadow: inset 0 2px 1px #fff,0 .12rem .4rem #53664b26;
+}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-cockpit-stage::after {
+  content: ""; position: absolute; z-index: -1; right: 0; bottom: 0; width: min(65%,13.5rem); height: 2.4rem;
+  background: url("assets/porch-trim.svg") right bottom / contain no-repeat; opacity: .76; border-bottom-right-radius: inherit; pointer-events: none;
+}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-stage-eyebrow, html[data-ledger-theme="theme-willow-plumbob"] #home .hub-eyebrow-left {flex-wrap: wrap; gap: .22rem .35rem}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-stage-total {margin-inline-start: auto}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-cp-hero {flex-wrap: wrap; align-items: center; gap: .1rem .28rem}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-hero-main {flex: 0 1 auto; max-width: 100%}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-safe-cluster {display: contents}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-clay-art {position: static; z-index: auto; flex: 1 1 17%; min-width: 0; width: 17%; max-width: 32%; height: clamp(2.8rem,15vw,5.2rem); margin: 0; filter: none; object-fit: contain}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-safe-plinth {min-width: 0; margin-inline-start: auto; flex: 0 1 auto; padding: .39rem .55rem; background: linear-gradient(120deg,#fffefa,#f5f4eb); border: 1px solid #fff; border-radius: .85rem; box-shadow: 0 2px 7px #7f876029}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-hero-figure, html[data-ledger-theme="theme-willow-plumbob"] #home .hub-safe-val {white-space: nowrap}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-stage-btn:has(.hub-status-chip.is-mint) .hub-clay-art {content: url("assets/objects/moneybag.webp")}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-stage-btn:has(.hub-status-chip.is-butter) .hub-clay-art {content: url("assets/objects/bag-amber.webp")}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-stage-btn:has(.hub-status-chip.is-danger) .hub-clay-art {content: url("assets/objects/bag-garnet.webp")}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-status-chip i {width: .5rem; height: .72rem; border-radius: 0; clip-path: polygon(50% 0,100% 50%,50% 100%,0 50%); background: linear-gradient(110deg,#ffffff9e,transparent 51%),currentColor}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-unconf-art {content: url("assets/objects/bag-quartz.webp"); width: clamp(3.1rem,16vw,5rem); height: clamp(2.8rem,14vw,4.5rem)}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-ruler-track {background: #fcfcf8; box-shadow: inset 0 1px 4px #63785f42}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-ruler-burn {background: linear-gradient(100deg,#f49b55,#e95a3e)}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-ruler-reserved {background: repeating-linear-gradient(125deg,#d5e9f3 0 3px,#f0f6fa 3px 6px); border-color: #9bc0d2}
+html[data-ledger-theme="theme-willow-plumbob"] #home :is(.hub-pin-tag,.hub-pin-dot) {background: #263026; color: white}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-story-row {color: #47503f}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-cockpit-seam {height: .4rem; background: transparent}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-cockpit-seam > * {visibility: hidden}
+html[data-ledger-theme="theme-willow-plumbob"] #home :is(.hub-dock-head,.hub-dock-row) {border-color: #d8ddcd}
+html[data-ledger-theme="theme-willow-plumbob"] #home .hub-sticky-head {background: #f2f5e9}
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation.budget-nav {
+  --willow-nav-h: clamp(3.55rem,15vw,4.7rem);
+  width: min(96%,37rem); max-width: 100%; height: var(--willow-nav-h); bottom: calc(.3rem + env(safe-area-inset-bottom,0px));
+  gap: clamp(.18rem,1.15vw,.41rem); padding: .16rem .35rem .27rem; border: 1px solid #d6dfc9; border-radius: .9rem;
+  background: linear-gradient(165deg,#fffef3e8,#e8eee0eb 43%,#dbe3d2ef 78%,#b9c5b3); box-shadow: var(--willow-shelf); backdrop-filter: none;
+}
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation.budget-nav:not([hidden]) {display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); align-items: stretch}
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation .nav-item {min-width: 0; min-height: 2.75rem; border-radius: .7rem; border: 1px solid #c0cbb9; background: var(--willow-glass); box-shadow: var(--willow-shelf); color: #2b332b}
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation .nav-face {display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .04rem; top: 50%; transform: translate(-50%,-50%)}
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation .nav-face > svg {width: clamp(1.48rem,6.5vw,2rem); height: clamp(1.48rem,6.5vw,2rem)}
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation .nav-face > span {font-weight: 690; margin: 0; line-height: 1.06}
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation .nav-item[aria-current="page"] {background: linear-gradient(145deg,#cdecab,#9dd38a 54%,#d9efac); color: #244b2b; border-color: #a0bc86}
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation #manual-add {background: linear-gradient(143deg,#ffffffb5,#dceaD8a8); border-color: #c7d7bb; overflow: visible}
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation #manual-add .nav-face {inset: 0; width: 100%; height: 100%; transform: none; pointer-events: none}
+html[data-ledger-theme="theme-willow-plumbob"] #primary-navigation #manual-add svg {width: 116%; height: 139%; max-width: none; margin-top: -15%; overflow: visible}
+@media(max-width: 360px) {
+  html[data-ledger-theme="theme-willow-plumbob"] #home .hub-stage-btn {padding-inline: .65rem}
+  html[data-ledger-theme="theme-willow-plumbob"] #home .hub-safe-plinth {padding-inline: .32rem}
+}
+

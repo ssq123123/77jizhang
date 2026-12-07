@@ -1,0 +1,113 @@
+/* Window ledgers: linen leaves on a painted wood desk. */
+html[data-ledger-theme="theme-willow-plumbob"] .tab-window.ledger-window, html[data-ledger-theme="theme-willow-plumbob"] #ledger .ledger-folder, html[data-ledger-theme="theme-willow-plumbob"] #manual .manual-folder {
+  --folder-desk: #edf0e4; --folder-paper: #fffef7; --folder-stock: #ede4c9;
+  --folder-backing-deep: #aec3a6; --folder-backing-mid: #dce7cf;
+  --folder-day-rule: #cad6c6; --folder-row-rule: #dfe5d9; --folder-tear-dash: #b8c5b2;
+}
+html[data-ledger-theme="theme-willow-plumbob"] #ledger {background: var(--willow-wood)}
+html[data-ledger-theme="theme-willow-plumbob"] #ledger .ledger-leaf {stroke: #aabb9e}
+html[data-ledger-theme="theme-willow-plumbob"] #ledger .ledger-paper {background: #fffdf6; box-shadow: inset .18rem 0 #8caa85,inset .28rem 0 #e5ede1}
+html[data-ledger-theme="theme-willow-plumbob"] #ledger .ledger-masthead-wrap {
+  border-bottom: 1px solid #c9d6c2;
+  background: linear-gradient(100deg,#fcf9ed 38%,#f4f6e9e8 63%,#f0f5e238),url("assets/budget-window.webp") right 35%/auto 170% no-repeat,#eff4e7;
+}
+html[data-ledger-theme="theme-willow-plumbob"] #ledger .ledger-day > header {color: #365a43}
+html[data-ledger-theme="theme-willow-plumbob"] #ledger :is(.month-stepper-capsule,.book-switcher-pill), html[data-ledger-theme="theme-willow-plumbob"] #manual .manual-hero-swap-chip {
+  background: var(--willow-key); color: #344e38; border: 1px solid #c6c7ad; box-shadow: var(--willow-key-edge);
+}
+html[data-ledger-theme="theme-willow-plumbob"] #record-panel .record-paper, html[data-ledger-theme="theme-willow-plumbob"] :is(#record-panel,#asset-review-editor,#import) .voucher-card {
+  background: var(--willow-paper); border: 1px solid var(--willow-edge); box-shadow: var(--willow-shelf);
+}
+html[data-ledger-theme="theme-willow-plumbob"] :is(#record-panel,#import) .voucher-amount-stage {
+  background: linear-gradient(110deg,#fffdf5cc 60%,#fffdf500),url("assets/porch-trim.svg") right bottom/auto 38% no-repeat,#f3f6e9;
+  border-block-end: 1px solid var(--willow-edge);
+}
+
+/* The keypad and pickers are the app's existing controls; no duplicate key handlers. */
+html[data-ledger-theme="theme-willow-plumbob"] #manual .manual-card.manual-folder-paper {background: var(--willow-paper); border-color: var(--willow-edge); box-shadow: var(--willow-shelf)}
+html[data-ledger-theme="theme-willow-plumbob"] #manual .manual-hero-ring {background: radial-gradient(at 35% 20%,#fffff9,#eef3e6 62%,#b9cbb4); box-shadow: inset 0 2px white,0 2px 5px #42603b32}
+html[data-ledger-theme="theme-willow-plumbob"] #manual .manual-keypad-dock {background: var(--willow-wood); border-top: 1px solid var(--willow-wood-edge); box-shadow: inset 0 2px white,0 -.12rem .38rem #475e4224}
+html[data-ledger-theme="theme-willow-plumbob"] #manual .manual-kp-key {
+  background: var(--willow-key); border: 1px solid var(--willow-wood-edge); color: var(--willow-ink);
+  border-radius: .6rem; box-shadow: var(--willow-key-edge); font-variant-numeric: tabular-nums;
+}
+html[data-ledger-theme="theme-willow-plumbob"] #manual .manual-kp-key:is(.is-op,.is-back) {background: var(--willow-glass); color: #345d4a; border-color: #a8b8a1; box-shadow: var(--willow-shelf)}
+html[data-ledger-theme="theme-willow-plumbob"] #manual .manual-kp-chip, html[data-ledger-theme="theme-willow-plumbob"] #manual .quick-tag-chip {background: #f7f9ef; border-color: #bdceba}
+html[data-ledger-theme="theme-willow-plumbob"] #manual .manual-kp-submit, html[data-ledger-theme="theme-willow-plumbob"] #manual .manual-kp-submit[data-kp-mode="equals"] {
+  color: #fff; border: 1px solid #82513a; background: var(--t2-cta); box-shadow: inset 0 1px #ffd7af,inset 0 -3px #913f24,0 2px 3px #3a39242e;
+}
+html[data-ledger-theme="theme-willow-plumbob"] #manual[data-direction="income"] .manual-kp-submit {background: var(--t2-mint-cta); border-color: #446e45; box-shadow: inset 0 1px #a9d5a8,inset 0 -3px #365934}
+html[data-ledger-theme="theme-willow-plumbob"] #manual :is(.manual-kp-key,.manual-kp-submit):active {box-shadow: inset 0 2px 4px #35492f5e}
+html[data-ledger-theme="theme-willow-plumbob"] #manual #manual-all .manual-all-orb {background: transparent url("assets/entries/gear.webp") center/contain no-repeat; box-shadow: none}
+html[data-ledger-theme="theme-willow-plumbob"] #manual #manual-all .manual-all-dots {visibility: hidden}
+html[data-ledger-theme="theme-willow-plumbob"] :is(#manual-panel,#record-panel) :is(.manual-panel-content,.record-panel-content) {background: var(--t2-canvas); color: var(--willow-ink)}
+html[data-ledger-theme="theme-willow-plumbob"] :is(#sheet,#theme-two-picker,#detailDialog)[open] {background: var(--willow-paper); color: var(--willow-ink); border-color: var(--willow-edge)}
+html[data-ledger-theme="theme-willow-plumbob"] dialog::backdrop {background: var(--t2-scrim); backdrop-filter: none}
+html[data-ledger-theme="theme-willow-plumbob"] #sheet .sheet-heading, html[data-ledger-theme="theme-willow-plumbob"] #theme-two-picker .t2-picker-head {
+  background: linear-gradient(97deg,#fffef7 27%,#f9faf2e3 74%),url("assets/porch-trim.svg") right bottom/auto 70% no-repeat,#e7eedf; border-bottom: 1px solid #bdcdb6;
+}
+html[data-ledger-theme="theme-willow-plumbob"] #sheet :is(.selection-list,.category-icon-picker,.confirm-card,.month-grid-picker) {background: var(--willow-paper); border-color: var(--willow-edge)}
+html[data-ledger-theme="theme-willow-plumbob"] #sheet :is(.alm-stage,.t2-time-hero,.catmgr-head-stage,.t2-picker-head) {background: var(--willow-glass); color: var(--willow-ink); border: 1px solid var(--willow-edge); box-shadow: var(--willow-shelf)}
+html[data-ledger-theme="theme-willow-plumbob"] #sheet .month-grid-picker {--mp-ink: var(--willow-ink); --mp-muted: var(--willow-muted); --mp-line: #bfccbb; --mp-accent: #355d42}
+html[data-ledger-theme="theme-willow-plumbob"] #sheet .month-grid-cells {background: #f4f7ed}
+html[data-ledger-theme="theme-willow-plumbob"] #sheet .month-grid-cell.is-selected {background: linear-gradient(135deg,#4a7755,#365f44); color: white; border-radius: .56rem; box-shadow: inset 0 1px #8fb796,inset 0 -2px #31543c}
+html[data-ledger-theme="theme-willow-plumbob"] #sheet .month-grid-cell.is-selected :is(.mc-mid,.mc-top b,.mc-cnt) {color: white}
+html[data-ledger-theme="theme-willow-plumbob"] #sheet :is(.category-icon-tile[aria-pressed="true"],.selection-option[aria-selected="true"],.selection-list [aria-checked="true"]) {
+  background-color: #dfedda; color: #2e563e; outline: 2px solid #628363; outline-offset: -2px;
+}
+html[data-ledger-theme="theme-willow-plumbob"] :is(#sheet,#theme-two-picker) :is(.alm-step-btn,.t2-picker-close,.t2-picker-trigger) {background: var(--willow-key); color: #344d3d; box-shadow: var(--willow-key-edge)}
+html[data-ledger-theme="theme-willow-plumbob"] #theme-two-picker :is(.t2-choice-row,.t2-grid-cell,.t2-ym-cell).is-selected {background: #e1eedc; color: #315a3c; border-color: #a1b99c; box-shadow: inset .16rem 0 #57825d}
+html[data-ledger-theme="theme-willow-plumbob"] #theme-two-picker .t2-choice-row.is-selected :is(.t2-choice-check,.t2-choice-bar) {background: #3f704b; color: white}
+html[data-ledger-theme="theme-willow-plumbob"] .toast {color: #fffef5; background: #314735; border: 1px solid #7b947b}
+
+/* The material is shared, the object on each page follows its actual subject. */
+html[data-ledger-theme="theme-willow-plumbob"] :is(#plans,#wish-savings,#goal-editor,#goal-detail,#wish-archive) {--willow-piece: url("assets/entries/wishes.webp")}
+html[data-ledger-theme="theme-willow-plumbob"] :is(#budget-center,#assets,#asset-checkup,#account-add,#asset-review-editor) {--willow-piece: url("assets/objects/bag-quartz.webp")}
+html[data-ledger-theme="theme-willow-plumbob"] :is(#payment-editor,#payment-plans) {--willow-piece: url("assets/entries/subscriptions.webp")}
+html[data-ledger-theme="theme-willow-plumbob"] #cashflow-calendar {--willow-piece: url("assets/entries/calendar.webp")}
+html[data-ledger-theme="theme-willow-plumbob"] #shared-aa {--willow-piece: url("assets/entries/aa.webp")}
+html[data-ledger-theme="theme-willow-plumbob"] #social-ledger {--willow-piece: url("assets/entries/iou.webp")}
+html[data-ledger-theme="theme-willow-plumbob"] #installments {--willow-piece: url("assets/entries/installment.webp")}
+html[data-ledger-theme="theme-willow-plumbob"] :is(#reimbursements,#pending-hub,#import) {--willow-piece: url("assets/entries/reimburse.webp")}
+html[data-ledger-theme="theme-willow-plumbob"] #cooling-pool {--willow-piece: url("assets/entries/cooling.webp")}
+html[data-ledger-theme="theme-willow-plumbob"] #gear-studio {--willow-piece: url("assets/entries/gear.webp")}
+html[data-ledger-theme="theme-willow-plumbob"] #credit-cycles {--willow-piece: url("assets/entries/credit.webp")}
+html[data-ledger-theme="theme-willow-plumbob"] :is(#stats,#trend,#expense-category,#monthly-review,#annual-bill) {--willow-piece: url("assets/entries/stats.webp")}
+html[data-ledger-theme="theme-willow-plumbob"] :is(#ledger-books,#active-hub,#memory-gallery) {--willow-piece: url("assets/entries/books.webp")}
+html[data-ledger-theme="theme-willow-plumbob"] :is(#backup-center,#privacy-lock,#data-privacy) {--willow-piece: url("assets/objects/privacy-lock.webp")}
+html[data-ledger-theme="theme-willow-plumbob"] .screen :is(.plan-card,.wish-postcard,.wish-gal-card,.payment-editor-card,.assets-trend-panel,.asset-checkup-card,.asset-checkup-queue-card,.mr2-ticket-card,.mr2-editorial-card,.ab-sheet-card,
+  .stats-card,.trend-card,.bc-entry-card,.lb-detail-card,.account-profile-card,.vip-benefits-card,.expense-category-summary,.hf-white-card,.t2-ms-hero,.ab-chapter-card,.dp-hero-card,
+  .ih-redeemed-banner,.cc-dock-panel,.sl-detail-card,.cc-wallet-card,.hf-detail-summary,.ledger-book-card,.support-ticket-card,.se-input-stage,.bs-ask-hero) {
+  background: var(--willow-paper); border: 1px solid #c5d0be; box-shadow: inset 0 1px white,0 2px 6px #3d553b1a;
+}
+html[data-ledger-theme="theme-willow-plumbob"] .screen :is(.wish-editor-stage,.pp-cockpit-card,.ws-stage,.ws-vault-summary,.bc-hero-card,.rb-stage-section,.aa-stage-sheet,.ia-summary-panel,.sl-summary-panel,.gs-summary-panel,
+  .cp-cockpit-stage,.ah-pano-hero,.ph-stage,.cc-stage-card,.cp-onboard-hero,.lb-detail-hero-card,.stats-overview-window,.ab-hero-stage,.backup-hero-card,.import-hero-stage) {
+  background: linear-gradient(105deg,#fffdf3 28%,#f5f6edee 66%,#eef4e498),var(--willow-piece,none) right .72rem center/auto 77% no-repeat,#edf3e5;
+  border: 1px solid var(--willow-edge); box-shadow: var(--willow-shelf);
+}
+html[data-ledger-theme="theme-willow-plumbob"] #plans :is(#plan-wishes,#plan-payments) {background: var(--willow-paper); border: 1px solid var(--willow-edge); padding: .45rem; border-radius: .93rem; box-shadow: var(--willow-shelf)}
+html[data-ledger-theme="theme-willow-plumbob"] #plans :is(.budget-heading,.plan-heading-actions) {flex-wrap: wrap; gap: .22rem .36rem}
+html[data-ledger-theme="theme-willow-plumbob"] #plans :is(#plan-wishes-title,#plan-payments-title)::before {
+  content: ""; display: inline-block; width: 1.35em; height: 1.35em; margin-inline-end: .23em; vertical-align: -.31em;
+  pointer-events: none; background: url("assets/entries/wishes.webp") center/contain no-repeat;
+}
+html[data-ledger-theme="theme-willow-plumbob"] #plans #plan-payments-title::before {background-image: url("assets/entries/calendar.webp")}
+html[data-ledger-theme="theme-willow-plumbob"] #plans .plan-pill[onclick*="editPayment(null"] > span {display: inline-block; width: 1.25em; height: 1.25em; overflow: hidden; color: transparent; background: var(--willow-preset) center/contain no-repeat}
+html[data-ledger-theme="theme-willow-plumbob"] #plans [onclick*="'rent'"] {--willow-preset: url("assets/category-icons/rent.png")}
+html[data-ledger-theme="theme-willow-plumbob"] #plans [onclick*="'utilities'"] {--willow-preset: url("assets/category-icons/water-bill.png")}
+html[data-ledger-theme="theme-willow-plumbob"] #plans [onclick*="'phone'"] {--willow-preset: url("assets/category-icons/phone.png")}
+html[data-ledger-theme="theme-willow-plumbob"] #plans [onclick*="'internet'"] {--willow-preset: url("assets/category-icons/internet.png")}
+html[data-ledger-theme="theme-willow-plumbob"] #plans [onclick*="'subscription'"] {--willow-preset: url("assets/entries/subscriptions.webp")}
+
+html[data-ledger-theme="theme-willow-plumbob"] #settings .profile-account, html[data-ledger-theme="theme-willow-plumbob"] #account-profile .account-profile-membership {
+  color: #fff; border-color: #7d9a80; background: linear-gradient(98deg,#34533a 14%,#46664bdf 57%,#45674450),url("assets/porch.webp") center 59%/cover;
+}
+html[data-ledger-theme="theme-willow-plumbob"] #settings .profile-identity > span {color: #eef5e8}
+html[data-ledger-theme="theme-willow-plumbob"] #settings :is(.profile-section,.profile-recognition-card) {background: var(--willow-paper); border: 1px solid #c1cfbb; box-shadow: var(--t2-shadow-soft)}
+html[data-ledger-theme="theme-willow-plumbob"] #settings .profile-icon:has(> img) {box-shadow: none; border: none; background: transparent}
+html[data-ledger-theme="theme-willow-plumbob"] #settings .profile-icon > img {display: block; width: 100%; height: 100%; object-fit: contain}
+html[data-ledger-theme="theme-willow-plumbob"] #settings #profile-theme {grid-template-columns: var(--profile-icon-col) max-content minmax(0,1fr)}
+html[data-ledger-theme="theme-willow-plumbob"] #settings #profile-theme .profile-tool-tail {min-width: 0; justify-content: flex-end}
+html[data-ledger-theme="theme-willow-plumbob"] #settings #profile-theme-name {min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap}
+html[data-ledger-theme="theme-willow-plumbob"] #account-profile .account-profile-membership {background-color: #e6eedf}
+

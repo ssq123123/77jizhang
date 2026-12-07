@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <filter id="giftSh" x="-16%" y="-14%" width="132%" height="136%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6.5" flood-color="#225078" flood-opacity="0.22"/>
+    </filter>
+    <radialGradient id="balBlue" cx="35%" cy="28%" r="68%">
+      <stop offset="0%" stop-color="#c9eeff"/>
+      <stop offset="50%" stop-color="#69c0fa"/>
+      <stop offset="100%" stop-color="#2d8ae0"/>
+    </radialGradient>
+    <radialGradient id="balRed" cx="35%" cy="28%" r="68%">
+      <stop offset="0%" stop-color="#ffadb5"/>
+      <stop offset="48%" stop-color="#ff5768"/>
+      <stop offset="100%" stop-color="#d4263b"/>
+    </radialGradient>
+    <radialGradient id="balYel" cx="35%" cy="28%" r="68%">
+      <stop offset="0%" stop-color="#fff7b8"/>
+      <stop offset="52%" stop-color="#ffd84d"/>
+      <stop offset="100%" stop-color="#e59e12"/>
+    </radialGradient>
+    <linearGradient id="boxAqua" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6ee2f5"/>
+      <stop offset="100%" stop-color="#26a9c9"/>
+    </linearGradient>
+    <linearGradient id="boxCoral" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff8070"/>
+      <stop offset="100%" stop-color="#e04338"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#giftSh)">
+    <!-- Balloon Strings & Festive Confetti -->
+    <path d="M74 120 Q84 150 92 174" fill="none" stroke="#8aa8c4" stroke-width="2"/>
+    <path d="M126 112 Q124 142 122 170" fill="none" stroke="#8aa8c4" stroke-width="2"/>
+    <path d="M172 128 Q162 152 154 174" fill="none" stroke="#8aa8c4" stroke-width="2"/>
+    <!-- Confetti streamers -->
+    <path d="M46 124 Q54 132 48 142" fill="none" stroke="#3aa0ff" stroke-width="4" stroke-linecap="round"/>
+    <path d="M196 66 Q204 76 196 86" fill="none" stroke="#ffb82e" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="198" cy="122" r="4" fill="#32cf49"/>
+    <circle cx="54" cy="64" r="4" fill="#ff6b6b"/>
+
+    <!-- Pastel Yellow Balloon (Right) -->
+    <ellipse cx="174" cy="96" rx="26" ry="31" transform="rotate(14 174 96)" fill="url(#balYel)"/>
+    <!-- Pastel Sky-Blue Balloon (Left) -->
+    <ellipse cx="74" cy="88" rx="28" ry="34" transform="rotate(-14 74 88)" fill="url(#balBlue)"/>
+    <!-- Glossy Coral-Red Balloon (Center Top) -->
+    <ellipse cx="126" cy="72" rx="32" ry="39" transform="rotate(6 126 72)" fill="url(#balRed)"/>
+
+    <!-- Left Turquoise Gift Box with Red Bow -->
+    <g transform="translate(54 148)">
+      <rect x="4" y="14" width="66" height="54" rx="8" fill="url(#boxAqua)"/>
+      <rect x="0" y="6" width="74" height="16" rx="6" fill="#89ecfc"/>
+      <rect x="31" y="6" width="12" height="62" fill="#ff5454"/>
+      <path d="M37 8 C22 -8 10 4 26 10 C12 4 22 -8 37 8 Z" fill="#ff5454" stroke="#ff5454" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M37 8 C52 -8 64 4 48 10 Z" fill="#ff5454" stroke="#ff5454" stroke-width="6" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Right Coral Gift Box with Sky-Blue Bow -->
+    <g transform="translate(120 138)">
+      <rect x="4" y="16" width="76" height="62" rx="9" fill="url(#boxCoral)"/>
+      <rect x="0" y="6" width="84" height="18" rx="7" fill="#ff9b8f"/>
+      <rect x="35" y="6" width="14" height="72" fill="#4cb5ff"/>
+      <rect x="4" y="40" width="76" height="12" fill="#4cb5ff"/>
+      <ellipse cx="30" cy="4" rx="14" ry="8" transform="rotate(-18 30 4)" fill="#5cc2ff"/>
+      <ellipse cx="54" cy="4" rx="14" ry="8" transform="rotate(18 54 4)" fill="#3aa0ff"/>
+      <circle cx="42" cy="6" r="6" fill="#82d1ff"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<resources>
+    <style name="PeanutVaultTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#4A6B5D</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#CFDED7</item>
+        <item name="android:navigationBarColor">#FCFBF7</item>
+        <item name="android:windowBackground">#FCFBF7</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="PeanutVaultAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#4A6B5D</item>
+        <item name="android:colorBackground">#FCFBF7</item>
+        <item name="android:textColorPrimary">#1E2229</item>
+    </style>
+</resources>

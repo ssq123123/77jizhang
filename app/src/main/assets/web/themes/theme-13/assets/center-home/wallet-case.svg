@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 454 162" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="red" x1="0" y1="0" x2=".16" y2="1"><stop stop-color="#ff5d59"/><stop offset=".27" stop-color="#e82d35"/><stop offset=".62" stop-color="#df333a"/><stop offset="1" stop-color="#b31d2b"/></linearGradient>
+    <radialGradient id="shell"><stop offset=".42" stop-color="#0c1420"/><stop offset=".84" stop-color="#101c2b"/><stop offset="1" stop-color="#163340"/></radialGradient>
+    <linearGradient id="grip"><stop stop-color="#7cddf0"/><stop offset=".32" stop-color="#b4fcff"/><stop offset=".6" stop-color="#55f5fe"/><stop offset="1" stop-color="#05b3c8"/></linearGradient>
+    <path id="h" d="M1 40Q2 2 29 1.5H424Q451 2 453 40L448 45Q444 49 444 55V108Q444 115 449 119L453 122Q451 160 424 160.5H29Q3 160 1 122L6 118Q10 114 10 108V54Q10 49 6 44Z"/>
+    <path id="lamp" d="M2 44Q8 47 8 55V109Q8 116 2 118Q0 107 1 80Z"/>
+  </defs>
+  <use href="#h" fill="url(#red)" stroke="#7e1825" stroke-width="1.5"/>
+  <use href="#h" transform="translate(2 1.5) scale(.991 .98)" fill="none" stroke="#ffaaaa" stroke-width=".95"/>
+  <path d="M8 40Q10 7 31 7H423Q447 7 447 40Q438 46 438 55V108Q438 118 447 123Q445 154 422 154H32Q10 154 8 123Q16 117 16 108V54Q16 46 8 40Z" fill="url(#shell)" stroke="#5c2633" stroke-width="1.7"/>
+  <use href="#lamp" fill="url(#grip)" stroke="#1896a6"/><use href="#lamp" fill="url(#grip)" stroke="#1896a6" transform="translate(454) scale(-1 1)"/>
+</svg>

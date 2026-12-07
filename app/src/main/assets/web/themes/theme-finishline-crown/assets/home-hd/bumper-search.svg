@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 88" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="cyanTube" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8ffaff"/>
+      <stop offset="22%" stop-color="#2fe6ff"/>
+      <stop offset="72%" stop-color="#0ec5f0"/>
+      <stop offset="100%" stop-color="#0891c4"/>
+    </linearGradient>
+    <linearGradient id="innerWell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e9faff"/>
+      <stop offset="18%" stop-color="#ffffff"/>
+      <stop offset="86%" stop-color="#f7fcff"/>
+      <stop offset="100%" stop-color="#d7f4ff"/>
+    </linearGradient>
+    <linearGradient id="pinkCap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff93d5"/>
+      <stop offset="28%" stop-color="#ff42a8"/>
+      <stop offset="76%" stop-color="#e31984"/>
+      <stop offset="100%" stop-color="#ad0d61"/>
+    </linearGradient>
+    <clipPath id="leftCapClip">
+      <path d="M44,3 H56 C32,14 32,74 56,85 H44 A41,41 0 0,1 44,3 Z"/>
+    </clipPath>
+    <clipPath id="rightCapClip">
+      <path d="M676,3 H664 C688,14 688,74 664,85 H676 A41,41 0 0,1 676,85 A41,41 0 0,0 676,3 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer inflatable cyan tube -->
+  <rect x="4" y="4" width="712" height="80" rx="40" fill="url(#cyanTube)" stroke="#0a86b8" stroke-width="1.5"/>
+  <!-- Top glossy highlight on cyan tube -->
+  <rect x="38" y="7.5" width="644" height="7" rx="3.5" fill="#ffffff" opacity="0.68"/>
+  <rect x="38" y="76" width="644" height="4" rx="2" fill="#066f9c" opacity="0.35"/>
+
+  <!-- Inner white search capsule cavity -->
+  <rect x="36" y="13" width="648" height="62" rx="31" fill="url(#innerWell)" stroke="#6be8ff" stroke-width="2"/>
+  <rect x="42" y="15" width="636" height="6" rx="3" fill="#b4f0ff" opacity="0.45"/>
+
+  <!-- Left striped pink inflatable end-bumper -->
+  <path d="M45,2 H60 C33,14 33,74 60,86 H45 A43,43 0 0,1 45,2 Z" fill="url(#pinkCap)" stroke="#b50f66" stroke-width="1.4"/>
+  <g clip-path="url(#leftCapClip)" opacity="0.42">
+    <path d="M-4,18 L58,6 M-4,36 L58,24 M-4,54 L58,42 M-4,72 L58,60" stroke="#ffd2ee" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <path d="M18,22 A34,34 0 0,1 45,7" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.72"/>
+
+  <!-- Right striped pink inflatable end-bumper -->
+  <path d="M675,2 H660 C687,14 687,74 660,86 H675 A43,43 0 0,0 675,2 Z" fill="url(#pinkCap)" stroke="#b50f66" stroke-width="1.4"/>
+  <g opacity="0.42">
+    <path d="M676,14 L710,22 M680,31 L714,39 M680,49 L714,57 M675,67 L708,75" stroke="#ffd2ee" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <path d="M702,22 A34,34 0 0,0 675,7" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.72"/>
+</svg>

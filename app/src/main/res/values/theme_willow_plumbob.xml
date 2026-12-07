@@ -1,0 +1,16 @@
+<resources>
+    <style name="WillowPlumbobTheme" parent="@style/ThemeTwoAppTheme">
+        <item name="android:colorAccent">#346747</item>
+        <item name="android:statusBarColor">#DDECDE</item>
+        <item name="android:navigationBarColor">#F4F6EB</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">#F4F6EB</item>
+    </style>
+    <style name="WillowPlumbobAlert" parent="@style/ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#346747</item>
+        <item name="android:colorBackground">#FAFBF4</item>
+        <item name="android:textColorPrimary">#223326</item>
+    </style>
+</resources>
+

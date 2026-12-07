@@ -1,0 +1,17 @@
+<resources>
+    <style name="CloudPatisserieTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#B83152</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#CCEAFB</item>
+        <item name="android:navigationBarColor">#F2F9FF</item>
+        <item name="android:windowBackground">#F2F9FF</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="CloudPatisserieAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#B83152</item>
+        <item name="android:colorBackground">#FFFDFF</item>
+        <item name="android:textColorPrimary">#29283A</item>
+    </style>
+</resources>

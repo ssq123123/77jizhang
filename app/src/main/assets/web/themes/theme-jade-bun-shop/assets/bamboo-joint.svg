@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="12" viewBox="0 0 92 12">
+  <defs><linearGradient id="reed" x2="0" y2="1"><stop stop-color="#865732"/><stop offset=".22" stop-color="#dcb477"/><stop offset=".38" stop-color="#fff0c1"/><stop offset=".65" stop-color="#d5a36a"/><stop offset="1" stop-color="#966437"/></linearGradient></defs>
+  <path fill="url(#reed)" d="M0 2Q20 3 45 2t47 0v8q-20-1-47 0T0 10Z"/>
+  <path d="m41 2 1.2 8M44 1.9l1.1 8.1" stroke="#967344" stroke-width="1"/>
+  <path d="m42.7 2 1.1 8" stroke="#ffe8b1" stroke-width="1"/>
+</svg>

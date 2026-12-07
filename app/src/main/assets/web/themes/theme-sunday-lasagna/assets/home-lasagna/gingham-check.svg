@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <rect width="48" height="48" fill="#fff9ee"/>
+  <!-- Horizontal pink-red gingham band -->
+  <rect x="0" y="24" width="48" height="24" fill="#ea736b"/>
+  <!-- Vertical pink-red gingham band -->
+  <rect x="24" y="0" width="24" height="48" fill="#ea736b" fill-opacity="0.58"/>
+  <!-- Deep trattoria red intersection -->
+  <rect x="24" y="24" width="24" height="24" fill="#cc3831"/>
+  <!-- Subtle comic woven thread lines -->
+  <g stroke="#b22620" stroke-width="0.7" opacity="0.28">
+    <path d="M24 28h24M24 34h24M24 40h24M24 46h24"/>
+    <path d="M28 24v24M34 24v24M40 24v24M46 24v24"/>
+  </g>
+  <g stroke="#d4524a" stroke-width="0.65" opacity="0.25">
+    <path d="M0 28h24M0 36h24M0 44h24"/>
+    <path d="M28 0v24M36 0v24M44 0v24"/>
+  </g>
+</svg>

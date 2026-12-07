@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 56" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="dtaBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e94f8"/>
+      <stop offset="48%" stop-color="#2865c4"/>
+      <stop offset="100%" stop-color="#18438c"/>
+    </linearGradient>
+    <linearGradient id="dtaGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff099"/>
+      <stop offset="55%" stop-color="#f0b429"/>
+      <stop offset="100%" stop-color="#a86e08"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="128" height="44" rx="9" fill="url(#dtaBlue)" stroke="#f5c242" stroke-width="2.4"/>
+  <line x1="10" y1="5.8" x2="122" y2="5.8" stroke="#a6ceff" stroke-width="2.2" stroke-linecap="round" opacity="0.88"/>
+  <!-- Clash Royale Gold Downward Active Pointer -->
+  <polygon points="54,45 78,45 66,55" fill="url(#dtaGold)" stroke="#4a2e03" stroke-width="1.8" stroke-linejoin="round"/>
+</svg>

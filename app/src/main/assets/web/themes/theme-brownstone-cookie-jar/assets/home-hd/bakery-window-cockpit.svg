@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 310" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="woodFrame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9e5e3b"/>
+      <stop offset="45%" stop-color="#7f4628"/>
+      <stop offset="100%" stop-color="#5d3019"/>
+    </linearGradient>
+    <linearGradient id="woodPillar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#69371e"/>
+      <stop offset="35%" stop-color="#9b5c39"/>
+      <stop offset="70%" stop-color="#7d4527"/>
+      <stop offset="100%" stop-color="#562b16"/>
+    </linearGradient>
+    <linearGradient id="parchmentInner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffaf0"/>
+      <stop offset="60%" stop-color="#fdf2d9"/>
+      <stop offset="100%" stop-color="#f5e3bf"/>
+    </linearGradient>
+    <linearGradient id="stoneSill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d5ad89"/>
+      <stop offset="45%" stop-color="#af7c58"/>
+      <stop offset="100%" stop-color="#7c4e31"/>
+    </linearGradient>
+    <pattern id="miniGingham" width="18" height="18" patternUnits="userSpaceOnUse">
+      <rect width="18" height="18" fill="#f4f8ff"/>
+      <rect width="9" height="18" fill="#5e8ed8" fill-opacity="0.65"/>
+      <rect width="18" height="9" fill="#5e8ed8" fill-opacity="0.65"/>
+      <rect width="9" height="9" fill="#234d94"/>
+    </pattern>
+  </defs>
+
+  <!-- Main carved wooden bakery window casing spanning full width -->
+  <rect x="8" y="4" width="724" height="292" rx="16" fill="url(#woodFrame)" stroke="#482310" stroke-width="2.5"/>
+  <rect x="14" y="8" width="712" height="7" rx="3" fill="#b97750" fill-opacity="0.55"/>
+
+  <!-- Left & right carved pilasters tucked cleanly at outer edges -->
+  <rect x="10" y="16" width="28" height="276" fill="url(#woodPillar)" stroke="#4a2411" stroke-width="1.4"/>
+  <rect x="702" y="16" width="28" height="276" fill="url(#woodPillar)" stroke="#4a2411" stroke-width="1.4"/>
+  <g stroke="#4b2411" stroke-opacity="0.55" stroke-width="1.8" stroke-linecap="round">
+    <line x1="710" y1="36" x2="710" y2="220"/>
+    <line x1="716" y1="36" x2="716" y2="220"/>
+    <line x1="722" y1="36" x2="722" y2="220"/>
+  </g>
+
+  <!-- Cozy green-framed side window peek on far left -->
+  <rect x="3" y="40" width="32" height="148" rx="4" fill="#24593c" stroke="#163b27" stroke-width="1.8"/>
+  <rect x="8" y="48" width="22" height="60" fill="#f3d599" fill-opacity="0.65"/>
+  <rect x="8" y="114" width="22" height="64" fill="#d9b477" fill-opacity="0.55"/>
+
+  <!-- Wide Interior Cream Stitched Parchment Board (x=36..704) so text never touches frame! -->
+  <rect x="36" y="16" width="668" height="274" rx="16" fill="url(#parchmentInner)" stroke="#be8d58" stroke-width="2.2"/>
+  <rect x="42.5" y="22.5" width="655" height="261" rx="12" fill="none" stroke="#a67644" stroke-width="1.5" stroke-dasharray="5.5 4"/>
+
+  <!-- Top-left angled blue-and-white striped mini bakery awning tucked outside text zone -->
+  <g>
+    <polygon points="0,32 16,2 58,2 44,32" fill="#f4f8ff" stroke="#1b3c73" stroke-width="1.6"/>
+    <polygon points="0,32 16,2 27,2 11,32" fill="#28569e"/>
+    <polygon points="22,32 37,2 48,2 33,32" fill="#28569e"/>
+    <path d="M0 32 a5.5 5.5 0 0 0 11 0 a5.5 5.5 0 0 0 11 0 a5.5 5.5 0 0 0 11 0 a5.5 5.5 0 0 0 11 0 Z" fill="#28569e" stroke="#1b3c73" stroke-width="1.1"/>
+  </g>
+
+  <!-- Blue-and-white gingham cloth runner under right cookie jar -->
+  <path d="M474 270 C494 264, 672 264, 702 270 L706 293 L466 293 Z" fill="url(#miniGingham)" stroke="#1b3c73" stroke-width="1.5"/>
+
+  <!-- Window sill stone/wood ledge at bottom -->
+  <rect x="2" y="290" width="736" height="17" rx="5" fill="url(#stoneSill)" stroke="#4c2814" stroke-width="1.8"/>
+  <line x1="8" y1="292.5" x2="732" y2="292.5" stroke="#f4d8bc" stroke-opacity="0.6" stroke-width="1.5"/>
+
+  <!-- Left potted yellow marigold bush tucked cleanly on outer left pilaster -->
+  <g transform="translate(0, 194)">
+    <polygon points="6,62 36,62 31,96 11,96" fill="#cfa987" stroke="#6e4b32" stroke-width="1.5"/>
+    <rect x="4" y="57" width="34" height="6.5" rx="2.5" fill="#dfc0a2" stroke="#6e4b32" stroke-width="1.4"/>
+    <circle cx="13" cy="45" r="11" fill="#326939"/>
+    <circle cx="29" cy="44" r="11.5" fill="#295930"/>
+    <circle cx="21" cy="33" r="12.5" fill="#3d7a44"/>
+    <g fill="#f9c835" stroke="#c98812" stroke-width="0.9">
+      <circle cx="16" cy="33" r="4.2"/>
+      <circle cx="27" cy="31" r="4.4"/>
+      <circle cx="11" cy="45" r="4.0"/>
+      <circle cx="22" cy="43" r="4.4"/>
+      <circle cx="32" cy="45" r="3.9"/>
+    </g>
+  </g>
+
+  <!-- Right mini terracotta marigold pot on outer right pilaster -->
+  <g transform="translate(698, 214)">
+    <polygon points="8,48 36,48 32,76 12,76" fill="#c76840" stroke="#6b3018" stroke-width="1.5"/>
+    <rect x="5" y="43" width="34" height="6" rx="2.5" fill="#d97a52" stroke="#6b3018" stroke-width="1.4"/>
+    <circle cx="15" cy="34" r="9.5" fill="#326939"/>
+    <circle cx="29" cy="34" r="10" fill="#2a5a30"/>
+    <circle cx="22" cy="24" r="10.5" fill="#3e7c45"/>
+    <g fill="#fad043" stroke="#c98812" stroke-width="0.9">
+      <circle cx="18" cy="24" r="3.8"/>
+      <circle cx="27" cy="26" r="3.9"/>
+      <circle cx="14" cy="35" r="3.6"/>
+      <circle cx="24" cy="35" r="4.0"/>
+    </g>
+  </g>
+</svg>

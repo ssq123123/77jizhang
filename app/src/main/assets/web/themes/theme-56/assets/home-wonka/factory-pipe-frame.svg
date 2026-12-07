@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="748" height="348" viewBox="0 0 748 348">
+  <defs>
+    <radialGradient id="boardBg" cx="50%" cy="44%" r="62%">
+      <stop offset="0%" stop-color="#fffaf0"/>
+      <stop offset="60%" stop-color="#f8e8c0"/>
+      <stop offset="90%" stop-color="#edd396"/>
+      <stop offset="100%" stop-color="#dfc07a"/>
+    </radialGradient>
+    <pattern id="candyH" width="36" height="20" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
+      <rect width="36" height="20" fill="#fffaf4"/>
+      <rect width="17" height="20" fill="#cf1d2b"/>
+    </pattern>
+    <pattern id="candyV" width="20" height="36" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <rect width="20" height="36" fill="#fffaf4"/>
+      <rect width="20" height="17" fill="#cf1d2b"/>
+    </pattern>
+    <linearGradient id="tubeShadeH" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c0905" stop-opacity="0.38"/>
+      <stop offset="28%" stop-color="#ffffff" stop-opacity="0.58"/>
+      <stop offset="52%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="84%" stop-color="#380c06" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#1e0502" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="tubeShadeV" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2c0905" stop-opacity="0.42"/>
+      <stop offset="30%" stop-color="#ffffff" stop-opacity="0.58"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="85%" stop-color="#380c06" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#1e0502" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="brassH" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7c5014"/>
+      <stop offset="25%" stop-color="#f6d275"/>
+      <stop offset="45%" stop-color="#fff3be"/>
+      <stop offset="72%" stop-color="#c48b2c"/>
+      <stop offset="100%" stop-color="#5e3909"/>
+    </linearGradient>
+    <linearGradient id="brassV" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#69410d"/>
+      <stop offset="26%" stop-color="#f5d070"/>
+      <stop offset="46%" stop-color="#fff4c2"/>
+      <stop offset="74%" stop-color="#be8526"/>
+      <stop offset="100%" stop-color="#573407"/>
+    </linearGradient>
+    <radialGradient id="brassGaugeRim" cx="36%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#fff6c7"/>
+      <stop offset="35%" stop-color="#ebb950"/>
+      <stop offset="72%" stop-color="#b67c20"/>
+      <stop offset="100%" stop-color="#623c08"/>
+    </radialGradient>
+    <radialGradient id="gaugeDial" cx="46%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#fffdf5"/>
+      <stop offset="75%" stop-color="#f5e4be"/>
+      <stop offset="100%" stop-color="#d4b47c"/>
+    </radialGradient>
+    <filter id="frameShadow" x="-3%" y="-4%" width="106%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4.5" flood-color="#0b0214" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#frameShadow)">
+    <!-- Wide warm cream-gold confectionery showcase board -->
+    <rect x="20" y="18" width="708" height="318" rx="15" fill="url(#boardBg)" stroke="#a87624" stroke-width="2"/>
+    <rect x="27" y="27" width="694" height="302" rx="11" fill="none" stroke="#d5af65" stroke-width="1.1" stroke-opacity="0.68"/>
+
+    <!-- Top horizontal candy-cane rod -->
+    <rect x="48" y="11" width="656" height="14" rx="7" fill="url(#candyH)"/>
+    <rect x="48" y="11" width="656" height="14" rx="7" fill="url(#tubeShadeH)" stroke="#681818" stroke-width="0.8"/>
+
+    <!-- Left vertical candy-cane pipe (hugging outer edge so icons/labels have roomy inner margin) -->
+    <rect x="10" y="48" width="15" height="262" rx="3" fill="url(#candyV)"/>
+    <rect x="10" y="48" width="15" height="262" rx="3" fill="url(#tubeShadeV)" stroke="#681818" stroke-width="0.8"/>
+
+    <!-- Right vertical candy-cane pipe -->
+    <rect x="723" y="44" width="15" height="266" rx="3" fill="url(#candyV)"/>
+    <rect x="723" y="44" width="15" height="266" rx="3" fill="url(#tubeShadeV)" stroke="#681818" stroke-width="0.8"/>
+
+    <!-- Top-Right 90-degree Brass Elbow Joint -->
+    <path d="M702,9 H722 C733,9 740,17 740,28 V46 H721 V30 C721,27.5 719.5,26 717,26 H702 Z" fill="url(#brassV)" stroke="#4f2e05" stroke-width="1"/>
+    <rect x="698" y="7.5" width="7" height="19" rx="2" fill="url(#brassH)" stroke="#4f2e05" stroke-width="0.9"/>
+    <rect x="719.5" y="42" width="22" height="6.5" rx="2" fill="url(#brassV)" stroke="#4f2e05" stroke-width="0.9"/>
+
+    <!-- Bottom-Left Brass Elbow Joint -->
+    <path d="M8,308 H27 V322 C27,325 29,327 32,327 H43 V342 H28 C16,342 8,334 8,321 Z" fill="url(#brassV)" stroke="#4f2e05" stroke-width="1"/>
+    <rect x="6.5" y="304" width="22" height="6.5" rx="2" fill="url(#brassV)" stroke="#4f2e05" stroke-width="0.9"/>
+    <rect x="40" y="325" width="6.5" height="19" rx="2" fill="url(#brassH)" stroke="#4f2e05" stroke-width="0.9"/>
+
+    <!-- Bottom-Right Brass Elbow Joint -->
+    <path d="M740,308 H721 V322 C721,325 719,327 716,327 H705 V342 H720 C732,342 740,334 740,321 Z" fill="url(#brassV)" stroke="#4f2e05" stroke-width="1"/>
+    <rect x="719.5" y="304" width="22" height="6.5" rx="2" fill="url(#brassV)" stroke="#4f2e05" stroke-width="0.9"/>
+    <rect x="701.5" y="325" width="6.5" height="19" rx="2" fill="url(#brassH)" stroke="#4f2e05" stroke-width="0.9"/>
+
+    <!-- Mid-Left & Mid-Right Brass T-Couplings -->
+    <g>
+      <rect x="7" y="172" width="21" height="26" rx="3" fill="url(#brassV)" stroke="#4f2e05" stroke-width="0.9"/>
+      <rect x="5.5" y="169" width="24" height="5" rx="1.8" fill="url(#brassV)" stroke="#4f2e05" stroke-width="0.8"/>
+      <rect x="5.5" y="196" width="24" height="5" rx="1.8" fill="url(#brassV)" stroke="#4f2e05" stroke-width="0.8"/>
+      <rect x="1" y="180" width="6.5" height="10" rx="1.5" fill="url(#brassH)" stroke="#4f2e05" stroke-width="0.8"/>
+    </g>
+    <g>
+      <rect x="720" y="172" width="21" height="26" rx="3" fill="url(#brassV)" stroke="#4f2e05" stroke-width="0.9"/>
+      <rect x="718.5" y="169" width="24" height="5" rx="1.8" fill="url(#brassV)" stroke="#4f2e05" stroke-width="0.8"/>
+      <rect x="718.5" y="196" width="24" height="5" rx="1.8" fill="url(#brassV)" stroke="#4f2e05" stroke-width="0.8"/>
+      <rect x="740.5" y="180" width="6.5" height="10" rx="1.5" fill="url(#brassH)" stroke="#4f2e05" stroke-width="0.8"/>
+    </g>
+
+    <!-- Top-Left Vintage Confectionery Brass Pressure Gauge -->
+    <g transform="translate(30, 27)">
+      <rect x="14" y="-18" width="11" height="19" rx="2" fill="url(#brassH)" stroke="#4f2e05" stroke-width="0.9"/>
+      <rect x="-20" y="14" width="21" height="10" rx="2" fill="url(#brassV)" stroke="#4f2e05" stroke-width="0.9"/>
+      <circle cx="0" cy="0" r="27.5" fill="url(#brassGaugeRim)" stroke="#4c2b04" stroke-width="1.3"/>
+      <circle cx="0" cy="0" r="22.8" fill="none" stroke="#fff4be" stroke-width="0.85" stroke-opacity="0.75"/>
+      <g fill="#5b3506">
+        <circle cx="0" cy="-25" r="1.1"/><circle cx="17.6" cy="-17.6" r="1.1"/>
+        <circle cx="25" cy="0" r="1.1"/><circle cx="17.6" cy="17.6" r="1.1"/>
+        <circle cx="0" cy="25" r="1.1"/><circle cx="-17.6" cy="17.6" r="1.1"/>
+        <circle cx="-25" cy="0" r="1.1"/><circle cx="-17.6" cy="-17.6" r="1.1"/>
+      </g>
+      <circle cx="0" cy="0" r="20.4" fill="url(#gaugeDial)" stroke="#704710" stroke-width="1.1"/>
+      <path d="M-12,9.5 A15.5,15.5 0 1,1 8.5,-13" fill="none" stroke="#5b3a18" stroke-width="1.4" stroke-dasharray="2 2.2"/>
+      <path d="M8.5,-13 A15.5,15.5 0 0,1 13,8.5" fill="none" stroke="#c81e2b" stroke-width="2" stroke-linecap="round"/>
+      <line x1="-3.5" y1="2.8" x2="11.5" y2="-9" stroke="#8f141e" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="0" cy="0" r="3.2" fill="url(#brassGaugeRim)" stroke="#4c2b04" stroke-width="0.85"/>
+      <path d="M-14,-7 A17,17 0 0,1 10,-14 A18,15 0 0,0 -12,-2.5 Z" fill="#ffffff" opacity="0.58"/>
+    </g>
+  </g>
+</svg>

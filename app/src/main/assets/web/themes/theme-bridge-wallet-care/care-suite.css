@@ -1,0 +1,191 @@
+html[data-ledger-theme="theme-bridge-wallet-care"],
+html[data-ledger-theme="theme-bridge-wallet-care"] #first-use {
+  --care-ink: #302c2a;
+  --care-coral: #ae4536;
+  --care-mint: #246b52;
+  --care-rim: #d9dfd7;
+  --care-paper: #fffdf9;
+  --care-bay: url('assets/bridge-terrace.webp');
+  --care-petals: url('assets/petal-spray.webp');
+  --care-pulse: url('assets/pulse.svg');
+  --care-field: linear-gradient(148deg, #f5faf7, #fffcf8 52%, #faefeb);
+  --care-case: linear-gradient(145deg, #fff, #fffaf5 60%, #f1e5df);
+  --care-polish: inset 0 1px 0 white, inset 0 -1px 0 #e7ddd5, 0 .13rem .37rem #56483d12;
+  --t2-canvas-base: #fff9f5; --t2-canvas-flat: #fdf9f5; --t2-canvas: var(--care-field);
+  --t2-canvas-wash: var(--care-field); --t2-canvas-glow-peach: #f8dcd1; --t2-canvas-glow-cream: #e1efe7;
+  --t2-surface: #fffdfb; --t2-surface-soft: #fffaf6; --t2-surface-peach: var(--care-case);
+  --t2-home-canvas: #faf3f1; --t2-glass-border: #fffefa; --t2-glass: #fffdf9f0;
+  --t2-ink: var(--care-ink); --t2-ink-2: #554d47; --t2-muted: #756b65; --t2-faint: #938881;
+  --t2-line: #e8e1da; --t2-line-strong: #d7c9bf; --t2-well: #f4f3ec; --t2-well-hover: #eeeae3;
+  --t2-well-active: #e9eee7; --t2-track: #e7ece6; --t2-grabber: #c8d8cf;
+  --t2-accent: #bf4d39; --t2-accent-strong: #a53b2c; --t2-accent-deep: #843b2f;
+  --t2-accent-soft: #fce8df; --t2-accent-soft-2: #f7d8cc; --t2-accent-border: #edb6a7;
+  --t2-cta: linear-gradient(135deg, #da7657, #b94436);
+  --t2-cta-press: linear-gradient(135deg, #bd5b44, #a23c31);
+  --t2-cta-shadow: inset 0 1px #ffcfbb, 0 .12rem .25rem #a24c3536; --t2-cta-shadow-sm: var(--t2-cta-shadow);
+  --t2-peach-bg: #ffebe2; --t2-peach-ink: #933e30; --t2-peach-edge: #e5baaa;
+  --t2-mint-bg: #e2f2e8; --t2-mint-ink: var(--care-mint); --t2-mint-edge: #afd0bf;
+  --t2-mint-cta: linear-gradient(120deg, #3c8b70, #2b6f57);
+  --t2-sky-bg: #e3eef5; --t2-sky-ink: #3d6680; --t2-sky-edge: #b4cfdc;
+  --t2-butter-bg: #fff1d6; --t2-butter-ink: #815927; --t2-danger-ink: #a82e2c; --t2-danger-soft: #ffe4dd;
+  --t2-shadow-card: var(--care-polish); --t2-shadow-soft: 0 .13rem .38rem #54463816; --t2-shadow-pill: var(--care-polish);
+  --t2-coastal-canvas: var(--care-field); --t2-coastal-card: var(--care-case);
+  --t2-coastal-stage: linear-gradient(145deg, #e0ede7, #fbf5ea); --t2-coastal-pill-bg: #dfefe6; --t2-coastal-pill-ink: #285f49;
+  --t2-focus-ring: 0 0 0 3px #3b846648; --t2-scrim: rgba(44,49,46,.39);
+  accent-color: var(--care-coral);
+}
+/* A bridge panorama on the book's headband; pearl paper, stitched coral index and mint reading rails below it. */
+#ledger, .ledger-window, #manual, .ledger-folder, .manual-folder {
+  --folder-desk: #eaf0ea; --folder-paper: #fffdf8; --folder-stock: #f6e5dc;
+  --folder-backing-deep: #6b9b89; --folder-backing-mid: #adcbbb; --folder-accent: #b04a36;
+  --folder-accent-strong: #923929; --folder-edge: #dcbeb2; --folder-tear-dash: #cfbdb1;
+  --folder-hero-wash: linear-gradient(125deg,#fffcf7,#ffede4);
+}
+#ledger .ledger-paper { background-color: var(--care-paper); box-shadow: inset .14rem 0 #e7c5b6, var(--care-polish); }
+#ledger .ledger-masthead-wrap {
+  background: linear-gradient(100deg,#fffcf8 14%,#fffcf8ed 49%,#fffcf856 100%), var(--care-bay) center 66% / cover;
+  border-bottom: 1px solid var(--care-rim);
+}
+#ledger .ledger-masthead-foot { background: var(--care-pulse) right center / 3.2rem auto no-repeat; }
+#ledger .ledger-day, #ledger .transaction.entry { border-color: #e1d9d1; }
+#ledger .ledger-day { color: var(--care-mint); }
+#record-panel.record-page { --record-paper: var(--care-paper); background: var(--care-field); }
+#record-panel #record-page-summary, .voucher-card {
+  border-color: #ead7cb;
+  background: var(--care-petals) right bottom / min(24%,6rem) auto no-repeat, var(--care-case);
+  box-shadow: var(--care-polish);
+}
+#stats, #trend, #expense-category { --stats-accent: #a94837; background: var(--care-field); }
+#stats .stats-card, #trend .trend-chart-card, #expense-category .expense-category-chart-stage {
+  background-color: var(--care-paper); border-color: var(--care-rim); box-shadow: var(--care-polish);
+}
+#stats .stats-hero-top { background: var(--care-pulse) right bottom / 16% auto no-repeat; }
+#ledger-batch-trigger[aria-pressed="true"], #ledger-book-chip { color: var(--care-mint); background-color: #e8f2ea; }
+
+/* Scanner station and the existing amount keyboard. Keep submit, operators, erase and income distinct. */
+#manual .manual-folder-paper { background: var(--care-case); border-color: #e3cfc2; box-shadow: var(--care-polish); }
+#manual .manual-stage { background: var(--care-petals) right bottom / min(20%,5rem) auto no-repeat; }
+#manual .manual-hero-ring {
+  background: radial-gradient(ellipse at 38% 28%,#fff,#fffaf5 59%,#f0ddcf);
+  border: 1px solid #dfcbbf; box-shadow: var(--care-polish);
+}
+#manual #manual-all .manual-all-orb { background: transparent url('assets/budget.webp') center / contain no-repeat; box-shadow: none; }
+#manual #manual-all .manual-all-dots { visibility: hidden; }
+#manual .manual-keypad-dock {
+  background: var(--care-pulse) right .8rem top .06rem / 2.6rem auto no-repeat, linear-gradient(140deg,#f0f5ef,#fff8f1 56%,#f4e5dd);
+  border-block-start: 1px solid #d0dbd1; box-shadow: inset 0 1px white;
+}
+#manual .manual-kp-key {
+  background: linear-gradient(155deg,#ffffff 12%,#fffcf5 70%,#eee5d9);
+  color: var(--care-ink); border: 1px solid #d7d1c8; border-radius: .72rem;
+  box-shadow: inset 0 1px white, 0 .11rem #cfc6bc; font-variant-numeric: tabular-nums;
+}
+#manual .manual-kp-key:is(.is-op,.is-back), #manual[data-direction="income"] .manual-kp-key.is-op {
+  background: linear-gradient(145deg,#f2fff6,#d6eadd); color: #285b49; border-color: #a7c5b5;
+}
+#manual button.manual-kp-submit, #manual button.manual-kp-submit[data-kp-mode="equals"] {
+  color: white; background: linear-gradient(145deg,#dc795b,#af4131); border: 1px solid #ad5141;
+  border-radius: .8rem; box-shadow: inset 0 1px #ffccb6, 0 .12rem #9d483a;
+}
+#manual[data-direction="income"] button.manual-kp-submit { background: var(--t2-mint-cta); border-color: #52836a; }
+#manual .manual-kp-key:active, #manual button.manual-kp-submit:active { box-shadow: inset 0 .12rem .22rem #51463738; }
+#smart-entry .se-input-stage, #smart-entry .se-parsed-hero, #screenshot-review .import-hero-stage {
+  background: var(--care-pulse) right .5rem bottom .3rem / 16% auto no-repeat, var(--care-case);
+  border-color: var(--care-rim);
+}
+
+/* The service layouts keep their original hierarchy; each group gets the equipment that belongs there. */
+#plans, #goal-editor, #payment-editor, #goal-detail, #wish-archive, #budget-center,
+#payment-plans, #wish-savings, #assets, #account-add, #asset-checkup, #asset-review-editor,
+#monthly-review, #global-search, #bill-search, #settings, #ledger-books { background: var(--care-field); }
+#plans #plan-wishes, #plans #plan-payments, .wish-postcard, .payment-kinds-card {
+  border-color: var(--care-rim); background-color: var(--care-paper); box-shadow: var(--care-polish);
+}
+#plans :is(#plan-wishes-title,#plan-payments-title)::before {
+  content: ''; display: inline-block; width: 1.4em; height: 1.4em; margin-right: .24em; vertical-align: -.32em;
+  background: url('assets/wishes.webp') center / contain no-repeat;
+}
+#plans #plan-payments-title::before { background-image: url('assets/calendar.webp'); }
+#plans [onclick*="'rent'"], [data-pp-preset="rent"] { --bwc-preset: url('assets/category-icons/rent.png'); }
+#plans [onclick*="'utilities'"], [data-pp-preset="utilities"] { --bwc-preset: url('assets/category-icons/water-bill.png'); }
+#plans [onclick*="'phone'"], [data-pp-preset="phone"] { --bwc-preset: url('assets/category-icons/phone.png'); }
+#plans [onclick*="'internet'"], [data-pp-preset="internet"] { --bwc-preset: url('assets/category-icons/internet.png'); }
+#plans [onclick*="'subscription'"], [data-pp-preset="subscription"] { --bwc-preset: url('assets/category-icons/subscription.png'); }
+[data-pp-preset="property"] { --bwc-preset: url('assets/category-icons/property.png'); }
+[data-pp-preset="investment"] { --bwc-preset: url('assets/category-icons/investing.png'); }
+[data-pp-preset="salary"] { --bwc-preset: url('assets/category-icons/salary.png'); }
+#plans .plan-presets .plan-pill > span[aria-hidden="true"],
+.pp-preset-chip:is([data-pp-preset="rent"],[data-pp-preset="utilities"],[data-pp-preset="phone"],[data-pp-preset="internet"],[data-pp-preset="subscription"],[data-pp-preset="property"],[data-pp-preset="investment"],[data-pp-preset="salary"]) > span[aria-hidden="true"] {
+  display: inline-block; width: 1rem; height: 1rem; font-size: 0; vertical-align: middle;
+  background: var(--bwc-preset) center / contain no-repeat;
+}
+.wish-editor-stage, #wish-savings .ws-hero-main, #budget-center .bc-hero-stage, .lb-detail-hero-card {
+  background: var(--care-petals) right bottom / min(21%,6rem) auto no-repeat, var(--care-case);
+}
+.assets-hero-grid { --assets-paper: var(--care-paper); --assets-accent: var(--care-coral); }
+.assets-hero-main, .asset-checkup-card, .account-add-balance-card, .mr2-ticket-card, .mr2-editorial-card {
+  background: var(--care-pulse) right .55rem bottom .32rem / min(18%,3.5rem) auto no-repeat, var(--care-case);
+  border-color: var(--care-rim); box-shadow: var(--care-polish);
+}
+#global-search .gs-clay-hero, .bs-ask-hero, .se-maker-card, .import-hero-stage, .sc-hero-card,
+.dp-hero-card, .hf-hero-card, .privacy-hero-card, .ab-hero-stage, .t2-ms-hero, .ah-pano-hero, .ph-clay-hero {
+  background-color: var(--care-paper); border-color: var(--care-rim); box-shadow: var(--care-polish);
+}
+.rb-folio, .aa-form-hero, .sl-detail-hero, .cp-onboard-hero, .cc-stage-hero, .pp-hero-main {
+  background: var(--care-pulse) right .48rem bottom .24rem / min(14%,3.5rem) auto no-repeat, var(--care-case);
+  border-color: var(--care-rim);
+}
+#settings .profile-account {
+  background: linear-gradient(98deg,#fffaf5 14%,#fffaf5eb 55%,#fffaf54a), var(--care-bay) center 64% / cover;
+  border-color: #e4d4c8; box-shadow: var(--care-polish);
+}
+#settings .bwc-profile-object { border: none; background: none; box-shadow: none; }
+#settings .bwc-profile-object img { display: block; width: 100%; height: 100%; object-fit: contain; }
+#settings #profile-theme { grid-template-columns: var(--profile-icon-col) max-content minmax(0,1fr); }
+#settings #profile-theme .profile-tool-tail, #settings #profile-theme-name { min-width: 0; max-width: 100%; }
+#settings #profile-theme-name { font-size: clamp(.73rem,3vw,.86rem); white-space: normal; text-align: end; }
+.vip-card {
+  background: linear-gradient(95deg,#fff4e4ef,#fff5ed75), url('assets/vip-damask.svg') center / 9rem auto, #f3dcc9;
+  border-color: #d8bba6;
+}
+.vip-card :is(.vip-card-user,.vip-card-plan) { color: #654838; }
+#first-use img[src$="/first-use-mark.webp"] { content: url('assets/first-use-mark.webp'); }
+#first-use img[src$="/first-use-purse.webp"] { content: url('assets/first-use-purse.webp'); }
+#first-use img[src$="/first-use-lunch.webp"] { content: url('assets/first-use-lunch.webp'); }
+
+/* The controller supplies the selection, errors, totals and calendar state. The ECG is ornament only. */
+#sheet, #theme-two-picker, .sheet-panel, .sheet-body, #theme-preview .t2-control-dock {
+  --mp-paper: var(--care-paper); --mp-accent: var(--care-coral); background-color: var(--care-paper);
+  border-color: var(--care-rim);
+}
+dialog::backdrop { background: var(--t2-scrim); backdrop-filter: none; }
+#sheet:has(.month-grid-picker) .sheet-heading, #theme-two-picker .sheet-heading {
+  background: var(--care-petals) right bottom / auto 70% no-repeat, var(--care-case);
+}
+.month-grid-picker .month-grid-cell[aria-pressed="true"] { border-color: #bc634c; box-shadow: inset 0 0 0 1px #d68a6e; }
+#sheet .month-grid-picker .almanac-canopy {
+  background: linear-gradient(105deg,#fffcf9f7 18%,#fffcf9e6 55%,#fffcf9a8),
+    var(--care-bay) center 61% / cover no-repeat;
+  border-bottom: 1px solid var(--care-rim);
+}
+:is(.category-picker,.selection-list,.t2-datetime-sheet) [aria-selected="true"] {
+  background-color: var(--t2-mint-bg); color: var(--care-mint);
+}
+html[data-ledger-theme="theme-bridge-wallet-care"] .empty-state::before,
+html[data-ledger-theme="theme-bridge-wallet-care"] #ledger .empty-state::before {
+  content: ''; display: block; position: static; width: 5.6rem; height: 3.55rem; margin: 0 auto .44rem;
+  border: 0; border-radius: 0; box-shadow: none; background: transparent url('assets/empty.webp') center / contain no-repeat;
+  background-image: image-set(url('assets/empty.webp') 1x,url('assets/empty-2x.webp') 2x);
+}
+.ws-empty, .plan-unpaid-empty, .stats-empty, .pp-inline-empty, .lb-section-empty {
+  background: var(--care-paper); border-color: var(--care-rim); color: var(--t2-muted);
+}
+.aa-error-card,.lb-error-card,.bc-error-card,.mr2-error-card,.ml-error-card,.backup-error {
+  border-color: #e5b4a4; background-color: #fff3eb; color: #843f34;
+}
+.toast { background: #325c4f; color: white; border: 1px solid #bdd9ca; }
+.bwc-posted-slip { width: 1.7em; height: 1.65em; margin-right: .33em; object-fit: contain; vertical-align: middle; }
+@media (prefers-reduced-motion: no-preference) {
+  .bwc-posted-slip { animation: bwc-slip-settle .22s ease-out; }
+  @keyframes bwc-slip-settle { from { opacity: 0; transform: translateY(.18em); } to { opacity: 1; transform: none; } }
+}

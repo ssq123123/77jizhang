@@ -1,0 +1,58 @@
+#theme-list .elixir-vault-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 5.25rem;
+  padding: .5rem .92rem;
+  border: 1px solid #a88046;
+  border-radius: 1rem;
+  background: #a4c247 url('assets/arena.webp') center 56% / cover;
+  box-shadow: inset 0 0 0 2px #fff0bf;
+  color: #342111;
+  text-align: start;
+  cursor: pointer;
+}
+#theme-list .elixir-vault-card-copy {
+  display: grid;
+  gap: .22rem;
+  padding: .38rem .62rem;
+  border: .15rem solid transparent;
+  border-image: url('assets/parchment.webp') 28 34 fill / .5rem stretch;
+}
+#theme-list .elixir-vault-card-copy strong { font-size: 1rem; line-height: 1.25; }
+#theme-list .elixir-vault-card-copy b {
+  display: inline-block;
+  padding: .12em .55em;
+  border-radius: 1rem;
+  background: #ffe4ac;
+  color: #744212;
+  font-size: .7rem;
+}
+#theme-list .elixir-vault-card [hidden] { display: none; }
+#theme-list .elixir-vault-card > img {
+  width: 30%;
+  height: 4.65rem;
+  object-fit: contain;
+  pointer-events: none;
+}
+#theme-list .elixir-vault-card:focus-visible { outline: 2px solid #294b90; outline-offset: 2px; }
+#theme-preview[data-preview-theme="theme-elixir-vault"] #theme-preview-title {
+  font-size: clamp(.87rem, 3.9vw, 1.05rem);
+  white-space: normal;
+}
+#t2-widget-wallpaper[data-preview-skin="elixir_vault"] :is(.t2-w-4x2,.t2-w-4x1,.t2-w-2x2) {
+  border: 1px solid #ab7d45;
+  background: linear-gradient(112deg,#fff7e5f5 55%,#f9e8c3ca),url('assets/objects/widget-mark.webp') right .32rem center/auto 80% no-repeat,#f5e1ba;
+  box-shadow: inset 0 1px #fffdfa,0 2px 1px #ac8b5f;
+}
+#t2-widget-wallpaper[data-preview-skin="elixir_vault"] .t2-w-plus-orb {
+  color: transparent; background: transparent url('assets/objects/widget-add.webp') center/contain no-repeat; box-shadow: none;
+}
+[data-widget-skin="elixir_vault"] .t2-w-skin-dot { background: conic-gradient(#6b319b 0 30%,#f3c254 30% 58%,#45823d 58% 78%,#2a5994 78%); }
+#t2-widget-wallpaper[data-preview-skin="elixir_vault"] .t2-w-quick-item img[src*="/dining."] { content: url('assets/category-icons/dining.png'); }
+#t2-widget-wallpaper[data-preview-skin="elixir_vault"] .t2-w-quick-item img[src*="/coffee."] { content: url('assets/category-icons/coffee.png'); }
+#t2-widget-wallpaper[data-preview-skin="elixir_vault"] .t2-w-quick-item img[src*="/metro."] { content: url('assets/category-icons/metro.png'); }
+#t2-widget-wallpaper[data-preview-skin="elixir_vault"] .t2-w-quick-item img[src*="/online."] { content: url('assets/category-icons/online.png'); }

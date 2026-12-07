@@ -1,0 +1,832 @@
+/* Theme 28 ("尼克爪爪冰棍摊") Home Stand & Wood-Deck Bottom Navigation Rebuild.
+   1 --pu = 1px on the 768x1376 approved Zootopia Pawpsicle design master. */
+
+html[data-ledger-theme="theme-28"] {
+  --pu: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --stand-mint-bg: #dcf4ed;
+  --stand-mint-deep: #cbece3;
+  --stand-ink: #1b2220;
+  --stand-wood-ink: #2b1d12;
+  --budget-nav-height: max(3.6rem, calc(136 * var(--pu)));
+  --budget-nav-lift: 0px;
+  --budget-nav-clearance: calc(var(--budget-nav-height) + 1.55rem);
+}
+
+/* ---------- 1. Top Zootopia Palm Boulevard Scenic Canopy ---------- */
+html[data-ledger-theme="theme-28"] .tab-window.home-window {
+  --stand-canopy: url('../assets/home-stand/canopy.webp');
+  --stand-canopy-h: calc(300 * var(--pu));
+  --hub-wash: var(--stand-mint-bg);
+  --home-status-tint: transparent;
+  background-color: var(--stand-mint-bg);
+  background-image: var(--stand-canopy);
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: min(100%, var(--native-page-max-width, 560px)) var(--stand-canopy-h);
+}
+
+html[data-ledger-theme="theme-28"] #home.service-home {
+  --hub-edge: calc(34 * var(--pu));
+  --hub-gap: calc(16 * var(--pu));
+  --hub-search-height: calc(132 * var(--pu));
+  color: var(--stand-ink);
+  background: var(--stand-mint-bg);
+}
+
+html[data-ledger-theme="theme-28"] #home.service-home::before {
+  content: "";
+  display: block;
+  block-size: max(0px, calc(var(--stand-canopy-h) - var(--home-status-inset, 0px)));
+  background-image: var(--stand-canopy);
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  background-size: 100% var(--stand-canopy-h);
+}
+
+/* ---------- 2. Search Capsule & Honey-Apricot Quick Rail ---------- */
+html[data-ledger-theme="theme-28"] #home .hub-search-zone {
+  gap: calc(13 * var(--pu));
+  padding: calc(4 * var(--pu)) var(--hub-edge) calc(12 * var(--pu));
+  background:
+    radial-gradient(ellipse 13% 58% at 0% 0%, rgba(86, 146, 94, .68), transparent 82%),
+    radial-gradient(ellipse 13% 58% at 100% 0%, rgba(86, 146, 94, .68), transparent 82%),
+    linear-gradient(180deg, #cae9de 0%, #dbf3ec 46%, var(--stand-mint-bg) 100%);
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-search-capsule {
+  gap: calc(10 * var(--pu));
+  min-height: calc(65 * var(--pu));
+  padding: calc(6 * var(--pu)) calc(9 * var(--pu)) calc(6 * var(--pu)) calc(26 * var(--pu));
+  border: max(1.5px, calc(3 * var(--pu))) solid #e97878;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ffffff 0%, #fffdfd 76%, #fdf2f2 100%);
+  box-shadow:
+    inset 0 1px 0 #ffffff,
+    0 calc(4 * var(--pu)) calc(10 * var(--pu)) rgba(186, 86, 86, .22);
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-omni-icon,
+html[data-ledger-theme="theme-28"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-28"] #home .hub-rail-face svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-omni-copy {
+  color: #241f1d;
+  font-size: max(.72rem, calc(24.5 * var(--pu)));
+  font-weight: 600;
+  letter-spacing: -.01em;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-omni-copy b {
+  color: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-omni-cta {
+  height: calc(50 * var(--pu));
+  padding: 0 calc(24 * var(--pu));
+  border: 1px solid #d93848;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ff818b 0%, #f24957 38%, #e83949 78%, #db2d3e 100%);
+  box-shadow:
+    inset 0 calc(2 * var(--pu)) calc(2 * var(--pu)) rgba(255, 228, 230, .82),
+    0 calc(3 * var(--pu)) calc(6 * var(--pu)) rgba(212, 52, 68, .34);
+  color: #ffffff;
+  font-size: max(.72rem, calc(24.5 * var(--pu)));
+  font-weight: 740;
+  letter-spacing: .02em;
+  text-shadow: 0 1px 1px rgba(158, 28, 42, .45);
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-quick-rail {
+  justify-content: space-between;
+  gap: calc(10 * var(--pu));
+  padding: 0 calc(8 * var(--pu));
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-rail-label {
+  margin: 0 calc(2 * var(--pu)) 0 0;
+  color: #1c201e;
+  font-size: max(.73rem, calc(25 * var(--pu)));
+  font-weight: 820;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-rail-chip {
+  min-height: calc(38 * var(--pu));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-rail-face {
+  height: calc(35 * var(--pu));
+  padding: 0 calc(16 * var(--pu));
+  border: 1px solid #d29a5c;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f5ce99 0%, #efc286 52%, #eab879 100%);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 248, 232, .82),
+    0 calc(2 * var(--pu)) calc(4 * var(--pu)) rgba(138, 92, 42, .22);
+  color: var(--stand-wood-ink);
+  font-size: max(.65rem, calc(20.5 * var(--pu)));
+  font-weight: 700;
+}
+
+/* ---------- 3. Four Primary 3D Ice-Mint Rounded Cards ---------- */
+html[data-ledger-theme="theme-28"] #home .hub-primary {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: calc(14 * var(--pu));
+  align-items: stretch;
+  padding: calc(4 * var(--pu)) var(--hub-edge) calc(16 * var(--pu));
+  background: var(--stand-mint-bg);
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-primary .hub-service {
+  --icon-size: calc(88 * var(--pu));
+  justify-content: space-between;
+  gap: calc(4 * var(--pu));
+  min-height: calc(164 * var(--pu));
+  padding: calc(24 * var(--pu)) calc(6 * var(--pu)) calc(13 * var(--pu));
+  border: 1px solid #bdded6;
+  border-radius: calc(28 * var(--pu));
+  background: linear-gradient(180deg, #ffffff 0%, #f5fcf9 56%, #ddf3ed 100%);
+  box-shadow:
+    inset 0 calc(2 * var(--pu)) calc(2 * var(--pu)) #ffffff,
+    inset 0 0 0 1px rgba(255, 255, 255, .92),
+    0 calc(4 * var(--pu)) calc(9 * var(--pu)) rgba(62, 118, 104, .16);
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-primary .hub-icon {
+  position: relative;
+  width: min(100%, calc(124 * var(--pu)));
+  height: calc(86 * var(--pu));
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-primary .hub-label {
+  color: #1c2220;
+  font-size: max(.78rem, calc(25.5 * var(--pu)));
+  font-weight: 760;
+  line-height: 1.2;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-badge {
+  top: calc(-4 * var(--pu));
+  left: auto;
+  right: 2%;
+  border-color: #ffffff;
+  background: #e63949;
+  color: #ffffff;
+}
+
+/* ---------- 4. Ten Secondary Services Double-Framed Cream Tray ---------- */
+html[data-ledger-theme="theme-28"] #home .hub-body {
+  padding: 0 var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: linear-gradient(180deg, var(--stand-mint-bg) 0%, #daf3ec 55%, #d6f1ea 100%);
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-services {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  row-gap: calc(10 * var(--pu));
+  column-gap: calc(2 * var(--pu));
+  margin: 0 calc(-6 * var(--pu)) calc(18 * var(--pu));
+  padding: calc(16 * var(--pu)) calc(12 * var(--pu)) calc(16 * var(--pu));
+  border: max(1.5px, calc(2.5 * var(--pu))) solid #7a8f7d;
+  border-radius: calc(20 * var(--pu));
+  background:
+    radial-gradient(ellipse 84% 76% at 50% 48%, #e4f5f0 0%, #eef8f3 56%, #fcf9ef 100%);
+  box-shadow:
+    inset 0 0 0 calc(4.5 * var(--pu)) #cbb489,
+    inset 0 0 0 calc(6 * var(--pu)) #8d8062,
+    inset 0 calc(7 * var(--pu)) calc(12 * var(--pu)) rgba(255, 255, 255, .82),
+    0 calc(5 * var(--pu)) calc(12 * var(--pu)) rgba(64, 106, 94, .14);
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-services .hub-service {
+  --icon-size: calc(74 * var(--pu));
+  gap: calc(4 * var(--pu));
+  min-height: calc(106 * var(--pu));
+  padding: calc(2 * var(--pu)) 0;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-services .hub-icon {
+  width: min(100%, calc(98 * var(--pu)));
+  height: calc(74 * var(--pu));
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-services .hub-label {
+  color: #1c2220;
+  font-size: max(.64rem, calc(21.5 * var(--pu)));
+  font-weight: 740;
+  line-height: 1.24;
+  white-space: nowrap;
+}
+
+/* ---------- 5. Monthly Budget Cockpit (#hub-month-budget) ---------- */
+html[data-ledger-theme="theme-28"] #home .hub-cockpit {
+  display: flex;
+  flex-direction: column;
+  gap: calc(16 * var(--pu));
+  margin: 0 0 var(--hub-gap);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-cockpit-seam {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-cockpit-stage,
+html[data-ledger-theme="theme-28"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage {
+  border: max(1.5px, calc(2.5 * var(--pu))) solid #ffffff;
+  border-radius: calc(28 * var(--pu));
+  background:
+    linear-gradient(
+      180deg,
+      #bce9df 0%,
+      #c8eee5 calc(52 * var(--pu)),
+      #effaf7 calc(53 * var(--pu)),
+      #e6f6f2 60%,
+      #d2f0e9 100%
+    );
+  box-shadow:
+    inset 0 1px 0 #ffffff,
+    0 calc(5 * var(--pu)) calc(12 * var(--pu)) rgba(52, 108, 94, .15);
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-cockpit-stage.is-over {
+  border-color: #f6c2c6;
+  background: linear-gradient(180deg, #ffdcd9 0%, #fff4f2 calc(53 * var(--pu)), #e4f6f1 100%);
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-stage-btn {
+  padding: calc(11 * var(--pu)) calc(24 * var(--pu)) calc(14 * var(--pu));
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-stage-eyebrow {
+  position: relative;
+  z-index: 1;
+  gap: calc(8 * var(--pu));
+  min-height: calc(36 * var(--pu));
+  margin-bottom: calc(10 * var(--pu));
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-eyebrow-left {
+  gap: calc(10 * var(--pu));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-stage-title {
+  color: #141c1a;
+  font-size: max(.88rem, calc(29 * var(--pu)));
+  font-weight: 840;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-status-chip {
+  height: calc(32 * var(--pu));
+  padding: 0 calc(13 * var(--pu));
+  border: 0;
+  border-radius: 999px;
+  font-size: max(.62rem, calc(20.5 * var(--pu)));
+  font-weight: 720;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-status-chip i {
+  width: calc(9 * var(--pu));
+  height: calc(9 * var(--pu));
+  background: currentColor;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-status-chip.is-mint {
+  background: #66c3af;
+  color: #ffffff;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-stage-total {
+  color: #1d2a26;
+  font-size: max(.70rem, calc(23 * var(--pu)));
+  font-weight: 650;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-stage-total b {
+  color: #141c1a;
+  font-weight: 760;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-stage-total svg {
+  width: calc(18 * var(--pu));
+  height: calc(18 * var(--pu));
+  color: #4f887a;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-cp-hero {
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(4 * var(--pu));
+  margin: 0 0 calc(2 * var(--pu));
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-hero-main {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-hero-caption {
+  margin-bottom: calc(6 * var(--pu));
+  color: #1f2826;
+  font-size: max(.68rem, calc(23 * var(--pu)));
+  font-weight: 650;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-hero-figure {
+  color: #121a19;
+  font-size: max(1.22rem, calc(45 * var(--pu)));
+  font-weight: 850;
+  line-height: 1.04;
+  letter-spacing: -.02em;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-hero-figure.is-long {
+  font-size: max(1.02rem, calc(36 * var(--pu)));
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-hero-figure :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec),
+html[data-ledger-theme="theme-28"] #home .hub-safe-val :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  margin: 0;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  letter-spacing: inherit;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-safe-cluster {
+  flex: 1 1 0;
+  min-width: 0;
+  justify-content: flex-end;
+  align-items: center;
+  gap: calc(4 * var(--pu));
+  padding-top: 0;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-clay-art,
+html[data-ledger-theme="theme-28"] #home .hub-unconf-art {
+  content: url('../assets/home-stand/nick-judy.webp');
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-clay-art {
+  position: relative;
+  z-index: 2;
+  display: block;
+  flex: 1 1 0;
+  width: 0;
+  min-width: 0;
+  max-width: calc(218 * var(--pu));
+  height: calc(124 * var(--pu));
+  margin: calc(-20 * var(--pu)) 0 calc(-8 * var(--pu));
+  object-fit: contain;
+  object-position: center bottom;
+  filter: none;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-safe-plinth {
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  min-width: calc(164 * var(--pu));
+  min-height: calc(74 * var(--pu));
+  padding: calc(10 * var(--pu)) calc(14 * var(--pu));
+  border: 1.5px solid #ffffff;
+  border-radius: calc(20 * var(--pu));
+  background: rgba(255, 255, 255, .92);
+  box-shadow: 0 calc(4 * var(--pu)) calc(10 * var(--pu)) rgba(48, 104, 90, .10);
+  text-align: center;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-safe-top {
+  justify-content: center;
+  gap: 0;
+  margin-bottom: calc(3 * var(--pu));
+  color: #1f2826;
+  font-size: max(.60rem, calc(19.5 * var(--pu)));
+  font-weight: 650;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-safe-top em {
+  color: inherit;
+  font: inherit;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-safe-top em::before {
+  content: "·";
+  padding: 0 .1em;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-safe-val {
+  color: #121a19;
+  font-size: max(.84rem, calc(28 * var(--pu)));
+  font-weight: 850;
+}
+
+/* Popsicle Stick + Glossy Cherry-Red Jelly Bar + 3D Red Pawpsicle Pin */
+html[data-ledger-theme="theme-28"] #home .hub-ruler-block {
+  padding-top: calc(4 * var(--pu));
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-ruler-wrap {
+  position: relative;
+  z-index: 3;
+  height: calc(34 * var(--pu));
+  margin: 0 0 calc(10 * var(--pu)) calc(62 * var(--pu));
+  isolation: isolate;
+}
+
+/* Protruding wooden popsicle stick on the left */
+html[data-ledger-theme="theme-28"] #home .hub-ruler-wrap::before {
+  content: "";
+  position: absolute;
+  left: calc(-62 * var(--pu));
+  top: 50%;
+  width: calc(68 * var(--pu));
+  height: calc(18 * var(--pu));
+  transform: translateY(-50%) rotate(0deg);
+  border: max(1px, calc(2 * var(--pu))) solid #8b5e34;
+  border-right: 0;
+  border-radius: 999px 0 0 999px;
+  background: linear-gradient(180deg, #ecc595 0%, #dda970 60%, #ca9359 100%);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 245, 226, .78),
+    0 calc(2 * var(--pu)) calc(3 * var(--pu)) rgba(86, 56, 28, .18);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-ruler-track {
+  height: 100%;
+  border: 1px solid #b5dfd5;
+  border-radius: calc(17 * var(--pu));
+  background: linear-gradient(180deg, #cbece3 0%, #d8f2eb 100%);
+  box-shadow: inset 0 calc(2 * var(--pu)) calc(4 * var(--pu)) rgba(44, 98, 84, .14);
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-ruler-ticks {
+  display: none;
+}
+
+/* Glossy cherry-red popsicle jelly body */
+html[data-ledger-theme="theme-28"] #home .paw28-calendar-fill,
+html[data-ledger-theme="theme-28"] #home .hub-ruler-burn {
+  position: absolute;
+  inset: 0 auto 0 0;
+  height: 100%;
+  min-width: 8%;
+  border: 1px solid #bf2434;
+  border-radius: calc(16 * var(--pu));
+  background:
+    linear-gradient(
+      180deg,
+      #ff9ca4 0%,
+      #ff7581 18%,
+      #f23d4e 52%,
+      #d82537 86%,
+      #e84c5b 100%
+    );
+  box-shadow:
+    inset 0 calc(3 * var(--pu)) calc(2 * var(--pu)) rgba(255, 232, 235, .78),
+    inset 0 calc(-3 * var(--pu)) calc(4 * var(--pu)) rgba(146, 18, 32, .35);
+}
+
+html[data-ledger-theme="theme-28"] #home .paw28-calendar-fill ~ .hub-ruler-burn,
+html[data-ledger-theme="theme-28"] #home .paw28-calendar-fill ~ .hub-ruler-reserved {
+  display: none;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-ruler-pin {
+  top: 0;
+  bottom: 0;
+  display: block;
+  transform: none;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-pin-tag {
+  position: absolute;
+  right: calc(35 * var(--pu));
+  top: 50%;
+  transform: translateY(-50%);
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  color: #ffffff;
+  font-size: max(.64rem, calc(21.5 * var(--pu)));
+  font-weight: 760;
+  text-shadow: 0 1px 2px rgba(132, 16, 28, .65);
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-pin-dot {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: calc(60 * var(--pu));
+  height: calc(52 * var(--pu));
+  transform: translate(-48%, -43%);
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-stand/paw-pin.webp') center / contain no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 calc(2 * var(--pu)) calc(3 * var(--pu)) rgba(118, 20, 30, .28));
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-story-row {
+  justify-content: center;
+  gap: .08em .28em;
+  color: #1a2422;
+  font-size: max(.64rem, calc(21.5 * var(--pu)));
+  font-weight: 620;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-story-row :is(b, small),
+html[data-ledger-theme="theme-28"] #home .hub-story-row .is-sky b,
+html[data-ledger-theme="theme-28"] #home .hub-story-row .is-coral b {
+  color: inherit;
+  font-size: inherit;
+  font-weight: 700;
+}
+
+/* Unconfigured Monthly Budget State */
+html[data-ledger-theme="theme-28"] #home .hub-stage-btn.is-unconfigured {
+  gap: calc(16 * var(--pu));
+  min-height: calc(148 * var(--pu));
+  padding: calc(20 * var(--pu)) calc(22 * var(--pu));
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-unconf-art {
+  width: calc(156 * var(--pu));
+  height: auto;
+  aspect-ratio: 220 / 124;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-stage-btn.is-unconfigured .hub-micro-pill {
+  border: 1px solid #d93848;
+  background: linear-gradient(180deg, #ff818b 0%, #f24957 45%, #df2e40 100%);
+  color: #ffffff;
+  box-shadow: inset 0 1px 1px rgba(255, 228, 230, .8), 0 2px 5px rgba(212, 52, 68, .3);
+}
+
+/* ---------- 6. Scalloped Ticket Pending Dock & Active Channel ---------- */
+html[data-ledger-theme="theme-28"] #home .hub-cockpit-dock {
+  position: relative;
+  padding: calc(14 * var(--pu)) calc(26 * var(--pu)) calc(14 * var(--pu));
+  border: 1.5px solid #ffffff;
+  border-radius: calc(22 * var(--pu));
+  background: linear-gradient(180deg, #ffffff 0%, #f6fcfa 100%);
+  box-shadow: 0 calc(4 * var(--pu)) calc(12 * var(--pu)) rgba(52, 108, 94, .12);
+}
+
+/* Ticket side scallop notches */
+html[data-ledger-theme="theme-28"] #home .hub-cockpit-dock::before,
+html[data-ledger-theme="theme-28"] #home .hub-cockpit-dock::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: calc(16 * var(--pu));
+  height: calc(16 * var(--pu));
+  transform: translateY(-50%);
+  border-radius: 50%;
+  background: #d7f2eb;
+  box-shadow: inset 0 1px 2px rgba(52, 108, 94, .16);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-cockpit-dock::before {
+  left: calc(-9 * var(--pu));
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-cockpit-dock::after {
+  right: calc(-9 * var(--pu));
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-dock-head {
+  min-height: 0;
+  padding-bottom: calc(6 * var(--pu));
+  border-bottom: 1px dashed #d3eae3;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-dock-title {
+  color: #161f1d;
+  font-size: max(.80rem, calc(26 * var(--pu)));
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-dock-count {
+  background: #ffe2e4;
+  color: #cc2c3d;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-dock-enter {
+  background: #eaf8f4;
+  color: #1f6b58;
+}
+
+html[data-ledger-theme="theme-28"] #home .hub-dock-row {
+  min-height: calc(52 * var(--pu));
+  padding: calc(6 * var(--pu)) 0 calc(2 * var(--pu));
+}
+
+html[data-ledger-theme="theme-28"] #home.service-home .hub-channel {
+  margin: 0;
+  padding: calc(8 * var(--pu)) calc(20 * var(--pu)) calc(20 * var(--pu));
+  border: 1.5px solid #ffffff;
+  border-radius: calc(28 * var(--pu));
+  background: linear-gradient(180deg, #f8fefc 0%, #edf9f5 100%);
+  box-shadow: 0 calc(5 * var(--pu)) calc(14 * var(--pu)) rgba(52, 108, 94, .12);
+}
+
+html[data-ledger-theme="theme-28"] #home.service-home .hub-sticky-head {
+  z-index: 3;
+  margin: calc(-8 * var(--pu)) calc(-20 * var(--pu)) calc(10 * var(--pu));
+  padding: calc(16 * var(--pu)) calc(20 * var(--pu)) calc(10 * var(--pu));
+  border-radius: calc(26 * var(--pu)) calc(26 * var(--pu)) 0 0;
+  background: linear-gradient(180deg, #f8fefc 0%, #f2fcf8 92%, rgba(242, 252, 248, .98) 100%);
+}
+
+html[data-ledger-theme="theme-28"] #home.service-home .hub-seg-bar {
+  background: #d8f0e9;
+}
+
+html[data-ledger-theme="theme-28"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  background: #ffffff;
+  color: #d92f40;
+}
+
+/* ---------- 7. Bottom Navigation: Mint-Teal Bezel + Dual Wood-Grain Decks ---------- */
+html[data-ledger-theme="theme-28"] #primary-navigation.budget-nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.24fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  height: var(--budget-nav-height);
+  bottom: 0;
+  padding: 0 calc(12 * var(--pu));
+  overflow: visible;
+  border: 0;
+  border-top: max(1.5px, calc(2.5 * var(--pu))) solid #bcf2e6;
+  border-radius: calc(34 * var(--pu)) calc(34 * var(--pu)) 0 0;
+  background: linear-gradient(180deg, #9ce5d6 0%, #85d5c5 48%, #77cab8 100%);
+  box-shadow:
+    inset 0 calc(2 * var(--pu)) calc(2 * var(--pu)) rgba(240, 255, 251, .78),
+    0 calc(-4 * var(--pu)) calc(14 * var(--pu)) rgba(42, 98, 86, .16);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-28"] #primary-navigation[hidden] {
+  display: none !important;
+}
+
+/* Left & Right Warm Light-Wood Grain Decks framing (首页+明细) and (计划+我的) */
+html[data-ledger-theme="theme-28"] #primary-navigation.budget-nav::before,
+html[data-ledger-theme="theme-28"] #primary-navigation.budget-nav::after {
+  content: "";
+  position: absolute;
+  top: calc(10 * var(--pu));
+  bottom: calc(10 * var(--pu));
+  width: calc(38.17% - 10 * var(--pu));
+  border: max(1px, calc(2 * var(--pu))) solid #aa8052;
+  border-radius: calc(24 * var(--pu));
+  background:
+    repeating-linear-gradient(
+      180deg,
+      rgba(255, 246, 228, .20) 0px,
+      rgba(255, 246, 228, .20) 2px,
+      rgba(182, 128, 70, .09) 2px,
+      rgba(182, 128, 70, .09) 5px
+    ),
+    linear-gradient(180deg, #f3d7af 0%, #edd0a5 48%, #e4be8b 100%);
+  box-shadow:
+    inset 0 calc(2 * var(--pu)) 0 rgba(255, 249, 236, .86),
+    inset 0 calc(-2 * var(--pu)) calc(3 * var(--pu)) rgba(162, 110, 56, .28),
+    0 calc(2 * var(--pu)) calc(4 * var(--pu)) rgba(48, 108, 94, .22);
+  pointer-events: none;
+  z-index: 0;
+}
+
+html[data-ledger-theme="theme-28"] #primary-navigation.budget-nav::before {
+  left: calc(14 * var(--pu));
+}
+
+html[data-ledger-theme="theme-28"] #primary-navigation.budget-nav::after {
+  right: calc(14 * var(--pu));
+}
+
+html[data-ledger-theme="theme-28"] #primary-navigation .nav-item {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+  min-height: 100%;
+  border-radius: 0;
+  background: transparent;
+  color: var(--stand-wood-ink);
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-28"] #primary-navigation .nav-face {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: auto;
+  bottom: calc(15 * var(--pu));
+  width: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: calc(3 * var(--pu));
+  transform: none !important;
+  overflow: visible;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-28"] #primary-navigation .nav-face > svg {
+  width: calc(74 * var(--pu));
+  height: calc(64 * var(--pu));
+  transform: none;
+  overflow: visible;
+  stroke: none;
+  fill: none;
+  filter: drop-shadow(0 calc(2 * var(--pu)) calc(2 * var(--pu)) rgba(88, 52, 24, .18));
+}
+
+html[data-ledger-theme="theme-28"] #primary-navigation .nav-face > span {
+  display: block;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: #2b1d12;
+  font-size: max(.68rem, calc(23 * var(--pu)));
+  font-weight: 760;
+  line-height: 1.15;
+}
+
+html[data-ledger-theme="theme-28"] #primary-navigation [aria-current="page"] .nav-face > span {
+  display: block;
+  color: #1f140b;
+  font-weight: 840;
+}
+
+/* Protruding Center '+ 记一笔' Giant Glossy Red Pawpsicle */
+html[data-ledger-theme="theme-28"] #primary-navigation #manual-add .nav-face > svg {
+  position: absolute;
+  bottom: calc(31 * var(--pu));
+  width: calc(104 * var(--pu));
+  height: calc(125 * var(--pu));
+  transform: none;
+  filter: drop-shadow(0 calc(3 * var(--pu)) calc(5 * var(--pu)) rgba(142, 32, 44, .28));
+}
+
+html[data-ledger-theme="theme-28"] #primary-navigation #manual-add .nav-face > span {
+  color: #16332b;
+  font-weight: 820;
+}
+
+/* Protruding Bunny-Ears Fox Crest on '我的' */
+html[data-ledger-theme="theme-28"] #primary-navigation [data-tab="settings"] .nav-face::before {
+  display: none;
+}
+
+html[data-ledger-theme="theme-28"] #primary-navigation [data-tab="settings"] .nav-face > svg {
+  position: absolute;
+  bottom: calc(30 * var(--pu));
+  width: calc(108 * var(--pu));
+  height: calc(125 * var(--pu));
+}
+
+/* ---------- 8. Narrow Viewport Safeguards (320px .. 360px) ---------- */
+@media (max-width: 360px) {
+  html[data-ledger-theme="theme-28"] #home .hub-search-capsule {
+    padding-left: .62rem;
+  }
+  html[data-ledger-theme="theme-28"] #home .hub-omni-copy {
+    font-size: .66rem;
+  }
+  html[data-ledger-theme="theme-28"] #home .hub-quick-rail {
+    justify-content: flex-start;
+  }
+  html[data-ledger-theme="theme-28"] #home .hub-services .hub-label {
+    font-size: .61rem;
+    white-space: normal;
+  }
+  html[data-ledger-theme="theme-28"] #home .hub-stage-btn {
+    padding-inline: .58rem;
+  }
+  html[data-ledger-theme="theme-28"] #home .hub-safe-plinth {
+    min-width: 0;
+    padding-inline: .38rem;
+  }
+  html[data-ledger-theme="theme-28"] #home .hub-status-chip {
+    padding-inline: .36rem;
+    font-size: .58rem;
+  }
+}

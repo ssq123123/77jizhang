@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 98 72">
+  <defs>
+    <linearGradient id="dipWood" x1="0" y1="6" x2="0" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCE4B6"/>
+      <stop offset="35%" stop-color="#DDA059"/>
+      <stop offset="72%" stop-color="#9E5E24"/>
+      <stop offset="100%" stop-color="#582E0C"/>
+    </linearGradient>
+    <linearGradient id="dipHoney" x1="0" y1="8" x2="0" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF59D"/>
+      <stop offset="38%" stop-color="#FBBF24"/>
+      <stop offset="78%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </linearGradient>
+  </defs>
+  <!-- Turned Wooden Honey Dipper Head + Grooves -->
+  <ellipse cx="14" cy="30" rx="10" ry="18" fill="url(#dipWood)" stroke="#4A250A" stroke-width="2"/>
+  <ellipse cx="28" cy="30" rx="11" ry="23" fill="url(#dipWood)" stroke="#4A250A" stroke-width="2"/>
+  <rect x="24" y="10" width="5" height="40" rx="2" fill="#4A250A"/>
+  <ellipse cx="44" cy="30" rx="12" ry="25" fill="url(#dipWood)" stroke="#4A250A" stroke-width="2"/>
+  <rect x="40" y="8" width="5" height="44" rx="2" fill="#4A250A"/>
+  <ellipse cx="60" cy="30" rx="11" ry="23" fill="url(#dipWood)" stroke="#4A250A" stroke-width="2"/>
+  <rect x="56" y="10" width="5" height="40" rx="2" fill="#4A250A"/>
+  <ellipse cx="74" cy="30" rx="10" ry="18" fill="url(#dipWood)" stroke="#4A250A" stroke-width="2"/>
+  <!-- Wooden Stem Collar Connecting into Honey Bar -->
+  <rect x="80" y="22" width="18" height="16" rx="4" fill="url(#dipWood)" stroke="#4A250A" stroke-width="2"/>
+
+  <!-- Glossy Dripping Honey Glaze Coating Bottom of Dipper -->
+  <path d="M12,34 Q44,44 82,34 C80,48 70,52 62,48 C54,45 50,56 46,66 C44,71 37,71 35,64 C32,54 26,48 19,50 C12,50 10,42 12,34 Z"
+        fill="url(#dipHoney)" stroke="#92400E" stroke-width="1.6"/>
+  <path d="M18,16 Q46,11 72,16" fill="none" stroke="#FFFBEB" stroke-width="3" stroke-linecap="round" opacity="0.72"/>
+  <circle cx="40" cy="64" r="2.5" fill="#FFFFFF" opacity="0.88"/>
+</svg>

@@ -1,0 +1,1006 @@
+/* Theme 11 ("吉伊卡哇 Chiikawa · 除草打工记") — Ultra-HD Home & Bottom Navigation Rebuild.
+   Every rule is scoped to html[data-ledger-theme="theme-11"] so non-home pages in weeding.css remain untouched. */
+
+html[data-ledger-theme="theme-11"] {
+  --wu: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --weed-cocoa: #3b2824;
+  --weed-cocoa-soft: #5c453f;
+  --weed-cream: #fcf9ef;
+  --weed-card: #fffdf7;
+  --weed-pink: #f7bccb;
+  --weed-pink-soft: #f9cbd7;
+  --weed-cta-rose: #d86884;
+  --weed-meadow-art: url('../assets/home-weeding/meadow-header.webp');
+  --weed-nav-h: max(54px, calc(110 * var(--wu)));
+  --budget-nav-clearance: calc(var(--weed-nav-h) + 1.5rem);
+}
+
+/* ---------- 1. Top Scenic Meadow Header ---------- */
+html[data-ledger-theme="theme-11"] .tab-window.home-window {
+  --hub-wash: var(--weed-cream);
+  --home-status-tint: transparent;
+  background:
+    var(--weed-meadow-art) center top / min(100%, var(--native-page-max-width, 560px)) auto no-repeat,
+    var(--weed-cream);
+}
+
+html[data-ledger-theme="theme-11"] #home.service-home {
+  --hub-edge: calc(28 * var(--wu));
+  --hub-gap: calc(14 * var(--wu));
+  background:
+    var(--weed-meadow-art) center calc(0px - var(--home-status-inset, 0px)) / 100% auto no-repeat,
+    var(--weed-cream);
+  color: var(--weed-cocoa);
+}
+
+html[data-ledger-theme="theme-11"] #home .weed-meadow-header {
+  display: block;
+  block-size: max(0px, calc(192 * var(--wu) - var(--home-status-inset, 0px)));
+  background: transparent;
+  pointer-events: none;
+}
+
+/* ---------- 2. Pink Weeding-Pass Search Capsule & Washi-Tape Quick Rail ---------- */
+html[data-ledger-theme="theme-11"] #home .hub-search-zone {
+  padding: calc(4 * var(--wu)) var(--hub-edge) calc(10 * var(--wu));
+  gap: calc(12 * var(--wu));
+  background: linear-gradient(180deg, rgba(252, 249, 239, 0) 0%, rgba(252, 249, 239, 0.82) 68%, var(--weed-cream) 100%);
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-search-capsule {
+  position: relative;
+  overflow: visible;
+  min-height: max(38px, calc(74 * var(--wu)));
+  padding: calc(7 * var(--wu)) calc(18 * var(--wu)) calc(7 * var(--wu)) calc(14 * var(--wu));
+  gap: calc(14 * var(--wu));
+  border: 2px solid var(--weed-cocoa);
+  border-radius: calc(20 * var(--wu));
+  background: linear-gradient(180deg, #fad0db 0%, #f6bac9 100%);
+  box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, 0.72), 0 3px 6px rgba(84, 52, 44, 0.10);
+}
+
+/* Crisp inner white pill wrapping copy + CTA */
+html[data-ledger-theme="theme-11"] #home .hub-search-capsule::after {
+  content: "";
+  position: absolute;
+  top: calc(9 * var(--wu));
+  bottom: calc(9 * var(--wu));
+  left: calc(114 * var(--wu));
+  right: calc(11 * var(--wu));
+  border: 1.8px solid var(--weed-cocoa);
+  border-radius: 999px;
+  background: #fffafb;
+  pointer-events: none;
+  z-index: 0;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-omni-icon {
+  position: relative;
+  z-index: 2;
+  inline-size: max(44px, calc(90 * var(--wu)));
+  block-size: max(36px, calc(72 * var(--wu)));
+  margin-top: calc(-20 * var(--wu));
+  margin-bottom: calc(-4 * var(--wu));
+  border-radius: 0;
+  background: transparent url('../assets/home-weeding/weeding-pass.svg') center / contain no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-omni-icon svg,
+html[data-ledger-theme="theme-11"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-11"] #home .hub-rail-face svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-11"] #home .hub-omni-copy b {
+  position: relative;
+  z-index: 1;
+  padding-inline-start: calc(10 * var(--wu));
+  color: #5b4540;
+  font-size: max(10.5px, calc(22 * var(--wu)));
+  font-weight: 620;
+  letter-spacing: -0.01em;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-omni-cta {
+  position: relative;
+  z-index: 1;
+  height: max(23px, calc(44 * var(--wu)));
+  padding: 0 calc(20 * var(--wu));
+  border-radius: 999px;
+  background: linear-gradient(180deg, #df7490 0%, #d15d7b 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  color: #ffffff;
+  font-size: max(11px, calc(22.5 * var(--wu)));
+  font-weight: 760;
+  letter-spacing: 0.02em;
+}
+
+/* Quick Rail: Pastel Washi-Tape Highlighter Strips */
+html[data-ledger-theme="theme-11"] #home .hub-quick-rail {
+  justify-content: space-between;
+  align-items: center;
+  gap: calc(10 * var(--wu));
+  padding: 0 calc(8 * var(--wu));
+  overflow-x: auto;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-rail-label {
+  margin: 0 calc(2 * var(--wu)) 0 calc(4 * var(--wu));
+  color: var(--weed-cocoa);
+  font-size: max(12px, calc(25 * var(--wu)));
+  font-weight: 820;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-rail-chip {
+  min-height: max(22px, calc(42 * var(--wu)));
+  padding: 0;
+  filter: drop-shadow(0 1px 1px rgba(74, 52, 42, 0.08));
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-rail-face {
+  height: max(21px, calc(40 * var(--wu)));
+  padding: 0 calc(20 * var(--wu));
+  border: 0;
+  border-radius: 0;
+  background: #fad4de;
+  box-shadow: none;
+  color: var(--weed-cocoa);
+  font-size: max(10.5px, calc(21.5 * var(--wu)));
+  font-weight: 720;
+  clip-path: polygon(
+    0% 0%, 100% 0%,
+    98.2% 17%, 100% 34%, 98.2% 51%, 100% 68%, 98.2% 85%, 100% 100%,
+    0% 100%,
+    1.8% 85%, 0% 68%, 1.8% 51%, 0% 34%, 1.8% 17%
+  );
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-quick-rail .hub-rail-chip:nth-of-type(1) .hub-rail-face {
+  background: #fad4de;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-quick-rail .hub-rail-chip:nth-of-type(2) .hub-rail-face {
+  background: #d7ecfb;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-quick-rail .hub-rail-chip:nth-of-type(3) .hub-rail-face {
+  background: #fcefbe;
+}
+
+/* ---------- 3. Four Primary Circular Stitched Badges ---------- */
+html[data-ledger-theme="theme-11"] #home .hub-primary {
+  padding: calc(4 * var(--wu)) calc(24 * var(--wu)) calc(12 * var(--wu));
+  gap: calc(10 * var(--wu));
+  background: var(--weed-cream);
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-service {
+  min-height: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-primary .hub-service {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 0;
+  padding-top: calc(9 * var(--wu));
+  border-radius: 50%;
+  background: transparent url('../assets/home-weeding/primary-badge.svg') center / 100% 100% no-repeat;
+  color: var(--weed-cocoa);
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-primary .hub-icon {
+  position: relative;
+  width: 73%;
+  height: 67%;
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-primary .hub-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-primary .hub-label {
+  position: relative;
+  z-index: 2;
+  margin-top: calc(-4 * var(--wu));
+  color: var(--weed-cocoa);
+  font-size: max(11.5px, calc(23.5 * var(--wu)));
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-badge:not([hidden]) {
+  z-index: 3;
+  top: 4%;
+  left: auto;
+  right: 6%;
+  min-width: max(16px, calc(28 * var(--wu)));
+  height: max(16px, calc(28 * var(--wu)));
+  padding: 0 calc(6 * var(--wu));
+  border: 1.5px solid var(--weed-cocoa);
+  background: #e4637f;
+  color: #ffffff;
+  box-shadow: 0 2px 4px rgba(59, 40, 36, 0.22);
+}
+
+/* ---------- 4. Ten Secondary Services: Cream Notebook Card with 5x2 Dashed Grid ---------- */
+html[data-ledger-theme="theme-11"] #home .hub-body {
+  min-height: 0;
+  padding: calc(4 * var(--wu)) var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: var(--weed-cream);
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-services {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: stretch;
+  column-gap: 0;
+  row-gap: 0;
+  margin: 0 0 calc(18 * var(--wu));
+  padding: calc(6 * var(--wu)) calc(4 * var(--wu));
+  border: 1.5px dashed #cab7a1;
+  border-radius: calc(22 * var(--wu));
+  background: #fdfaf0;
+  box-shadow: 0 2px 6px rgba(92, 70, 50, 0.05);
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-services .hub-service {
+  justify-content: center;
+  gap: calc(3 * var(--wu));
+  padding: calc(6 * var(--wu)) calc(2 * var(--wu)) calc(7 * var(--wu));
+  border-radius: 0;
+  color: var(--weed-cocoa);
+  font-size: clamp(10px, calc(20.5 * var(--wu)), 13px);
+  font-weight: 740;
+  line-height: 1.2;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-services .hub-service:nth-child(-n+5) {
+  border-bottom: 1.2px dashed #e1d4c2;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-services .hub-service:not(:nth-child(5n)) {
+  border-right: 1.2px dashed #e1d4c2;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-services .hub-icon {
+  width: calc(94 * var(--wu));
+  height: calc(84 * var(--wu));
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-services .hub-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-services .hub-label {
+  color: var(--weed-cocoa);
+  font-size: clamp(10px, calc(20 * var(--wu)), 13px);
+  font-weight: 740;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+/* ---------- 5. Monthly Budget Cockpit: Pink Ticket Frame + Trio Cheer + Grass Bar ---------- */
+html[data-ledger-theme="theme-11"] #home .hub-cockpit {
+  margin: 0 0 calc(18 * var(--wu));
+  border: 0;
+  border-radius: calc(24 * var(--wu));
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-11"] #home #hub-month-budget,
+html[data-ledger-theme="theme-11"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-11"] #home .hub-cockpit-stage.is-over {
+  position: relative;
+  overflow: visible;
+  padding: calc(8 * var(--wu)) calc(10 * var(--wu)) calc(10 * var(--wu));
+  border: 2px solid var(--weed-cocoa);
+  border-radius: calc(24 * var(--wu));
+  background: linear-gradient(180deg, #f9ccd8 0%, #f6bccb 100%);
+  box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, 0.72), 0 4px 10px rgba(78, 52, 44, 0.09);
+}
+
+/* Cute semicircular ticket side-notches aligned with the header seam */
+html[data-ledger-theme="theme-11"] #home #hub-month-budget::before,
+html[data-ledger-theme="theme-11"] #home #hub-month-budget::after {
+  content: "";
+  position: absolute;
+  top: calc(58 * var(--wu));
+  width: calc(16 * var(--wu));
+  height: calc(24 * var(--wu));
+  background: var(--weed-cream);
+  z-index: 3;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-11"] #home #hub-month-budget::before {
+  left: -2px;
+  border: 2px solid var(--weed-cocoa);
+  border-left: 0;
+  border-radius: 0 999px 999px 0;
+}
+
+html[data-ledger-theme="theme-11"] #home #hub-month-budget::after {
+  right: -2px;
+  border: 2px solid var(--weed-cocoa);
+  border-right: 0;
+  border-radius: 999px 0 0 999px;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-stage-btn {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: calc(4 * var(--wu)) calc(16 * var(--wu)) calc(14 * var(--wu));
+  border: 0;
+  border-radius: calc(18 * var(--wu));
+  background:
+    linear-gradient(180deg,
+      transparent 0 calc(56 * var(--wu)),
+      #fffdf7 calc(56 * var(--wu)) 100%);
+  color: var(--weed-cocoa);
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-stage-eyebrow {
+  min-height: calc(48 * var(--wu));
+  margin-bottom: calc(14 * var(--wu));
+  padding: 0 calc(4 * var(--wu));
+  gap: calc(8 * var(--wu));
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-eyebrow-left {
+  gap: calc(10 * var(--wu));
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-stage-title {
+  color: var(--weed-cocoa);
+  font-size: max(13.5px, calc(28 * var(--wu)));
+  font-weight: 840;
+  letter-spacing: -0.01em;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-status-chip {
+  height: max(19px, calc(35 * var(--wu)));
+  padding: 0 calc(14 * var(--wu));
+  gap: calc(7 * var(--wu));
+  border-radius: 999px;
+  font-size: max(10px, calc(20 * var(--wu)));
+  font-weight: 740;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-status-chip.is-mint {
+  background: #dcf0c2;
+  border: 1.4px solid #8eb864;
+  color: #365c20;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.65);
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-status-chip.is-mint i {
+  inline-size: max(6px, calc(12 * var(--wu)));
+  block-size: max(6px, calc(12 * var(--wu)));
+  background: #5b9937;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-status-chip.is-butter {
+  background: #fff0c4;
+  border: 1.4px solid #dfb75c;
+  color: #6e4d16;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-status-chip.is-danger {
+  background: #ffe3e0;
+  border: 1.4px solid #df7870;
+  color: #9e2d28;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-stage-total {
+  gap: calc(3 * var(--wu));
+  color: var(--weed-cocoa);
+  font-size: max(11px, calc(23 * var(--wu)));
+  font-weight: 720;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-stage-total b {
+  color: var(--weed-cocoa);
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-stage-total svg {
+  width: calc(20 * var(--wu));
+  height: calc(20 * var(--wu));
+  color: var(--weed-cocoa);
+}
+
+/* Cockpit Hero Row */
+html[data-ledger-theme="theme-11"] #home .hub-cp-hero {
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(6 * var(--wu));
+  margin-bottom: calc(8 * var(--wu));
+  padding-top: calc(4 * var(--wu));
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-hero-main {
+  padding-inline-start: calc(4 * var(--wu));
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-hero-caption {
+  margin-bottom: calc(6 * var(--wu));
+  color: var(--weed-cocoa);
+  font-size: max(11px, calc(22.5 * var(--wu)));
+  font-weight: 680;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-hero-figure {
+  color: var(--weed-cocoa);
+  line-height: 1.02;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-11"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-11"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: var(--weed-cocoa);
+  font-size: max(22px, calc(54 * var(--wu)));
+  font-weight: 860;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-hero-figure.is-long .hub-fig-sym,
+html[data-ledger-theme="theme-11"] #home .hub-hero-figure.is-long .hub-fig-int,
+html[data-ledger-theme="theme-11"] #home .hub-hero-figure.is-long .hub-fig-dec {
+  font-size: max(18px, calc(40 * var(--wu)));
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-hero-figure.is-danger .hub-fig-sym,
+html[data-ledger-theme="theme-11"] #home .hub-hero-figure.is-danger .hub-fig-int,
+html[data-ledger-theme="theme-11"] #home .hub-hero-figure.is-danger .hub-fig-dec {
+  color: #c83e37;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-safe-cluster {
+  padding-top: 0;
+  gap: calc(4 * var(--wu));
+  align-items: flex-start;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-clay-art,
+html[data-ledger-theme="theme-11"] #home .hub-unconf-art {
+  content: url('../assets/home-weeding/trio-cheer.webp');
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-clay-art {
+  width: calc(188 * var(--wu));
+  height: calc(124 * var(--wu));
+  margin: calc(-8 * var(--wu)) calc(-4 * var(--wu)) calc(-14 * var(--wu)) calc(-10 * var(--wu));
+  object-fit: contain;
+  filter: none;
+}
+
+/* Warm Butter Sticky-Note for 今日安心花·滚存 */
+html[data-ledger-theme="theme-11"] #home .hub-safe-plinth {
+  position: relative;
+  min-width: calc(158 * var(--wu));
+  padding: calc(9 * var(--wu)) calc(12 * var(--wu));
+  border: 1.2px solid #ecd598;
+  border-radius: calc(10 * var(--wu));
+  background: #fef1c9;
+  box-shadow: 0 2px 4px rgba(120, 92, 34, 0.08);
+  align-items: flex-end;
+  justify-content: center;
+  text-align: right;
+}
+
+/* Cute folded note curl accent on bottom-left of sticky note */
+html[data-ledger-theme="theme-11"] #home .hub-safe-plinth::after {
+  content: "";
+  position: absolute;
+  left: calc(6 * var(--wu));
+  bottom: calc(8 * var(--wu));
+  width: calc(12 * var(--wu));
+  height: calc(12 * var(--wu));
+  border-right: 1.6px solid #785b37;
+  border-bottom: 1.6px solid #785b37;
+  transform: skewX(-24deg);
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-safe-top {
+  justify-content: flex-end;
+  gap: 0;
+  margin-bottom: calc(3 * var(--wu));
+  color: var(--weed-cocoa);
+  font-size: max(9.5px, calc(18.5 * var(--wu)));
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-11"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-11"] #home .hub-safe-top em.is-warn {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.08em;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-safe-val {
+  justify-content: flex-end;
+  color: var(--weed-cocoa);
+  line-height: 1.08;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-11"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-11"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: var(--weed-cocoa);
+  font-size: max(13px, calc(26 * var(--wu)));
+  font-weight: 840;
+  letter-spacing: -0.02em;
+}
+
+/* Hand-Drawn Grass-Blade Meadow Progress Bar & Sasumata Fork Pin */
+html[data-ledger-theme="theme-11"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-11"] #home .hub-ruler-burn,
+html[data-ledger-theme="theme-11"] #home .hub-ruler-reserved {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-ruler-block {
+  position: relative;
+  padding-top: calc(10 * var(--wu));
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-ruler-wrap {
+  position: relative;
+  height: max(11px, calc(20 * var(--wu)));
+  margin: 0 calc(4 * var(--wu)) calc(12 * var(--wu));
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-ruler-track {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  border: 1.5px solid #cabaa2;
+  border-radius: 999px;
+  background: #f6f1e3;
+  box-shadow: inset 0 1px 2px rgba(96, 78, 56, 0.10);
+}
+
+html[data-ledger-theme="theme-11"] #home .toy25-calendar-fill {
+  display: block !important;
+  position: absolute;
+  left: -1px;
+  bottom: -1px;
+  height: calc(30 * var(--wu));
+  min-height: 16px;
+  border-radius: calc(10 * var(--wu)) 0 0 calc(10 * var(--wu));
+  background: transparent url('../assets/home-weeding/grass-track.svg') left bottom / auto 100% repeat-x;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-ruler-pin {
+  position: absolute;
+  z-index: 3;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  display: block;
+  transform: none;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-pin-dot {
+  position: absolute;
+  left: 0;
+  top: 48%;
+  transform: translate(-48%, -48%);
+  width: max(20px, calc(38 * var(--wu)));
+  height: max(26px, calc(50 * var(--wu)));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-weeding/sasumata-pin.svg') center / contain no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-pin-tag {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 16 * var(--wu));
+  top: auto;
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--weed-cocoa);
+  font-size: max(10.5px, calc(21.5 * var(--wu)));
+  font-weight: 800;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-story-row {
+  padding-inline-start: calc(4 * var(--wu));
+  gap: 0.12rem 0.24rem;
+  color: var(--weed-cocoa);
+  font-size: max(10.5px, calc(21 * var(--wu)));
+  font-weight: 680;
+  line-height: 1.25;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-story-row b,
+html[data-ledger-theme="theme-11"] #home .hub-story-row .is-sky b,
+html[data-ledger-theme="theme-11"] #home .hub-story-row .is-coral b {
+  color: var(--weed-cocoa);
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-story-row small,
+html[data-ledger-theme="theme-11"] #home .hub-story-sep {
+  color: var(--weed-cocoa-soft);
+  font-size: inherit;
+}
+
+/* Unconfigured Budget Fallback */
+html[data-ledger-theme="theme-11"] #home .hub-stage-btn.is-unconfigured {
+  min-height: calc(186 * var(--wu));
+  padding: calc(20 * var(--wu)) calc(24 * var(--wu));
+  background: #fffdf7;
+  border-radius: calc(18 * var(--wu));
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-unconf-art {
+  width: calc(150 * var(--wu));
+  height: calc(102 * var(--wu));
+}
+
+/* Pending Tasks Dock (when non-empty) */
+html[data-ledger-theme="theme-11"] #home .hub-cockpit-seam {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-cockpit-dock {
+  margin-top: calc(10 * var(--wu));
+  padding: calc(12 * var(--wu)) calc(16 * var(--wu));
+  border: 1.8px solid var(--weed-cocoa);
+  border-radius: calc(18 * var(--wu));
+  background: #fffdf7;
+}
+
+/* ---------- 6. Ongoing Accounts (#hub-channel): Inline Header + Sakura Motto Banner ---------- */
+html[data-ledger-theme="theme-11"] #home.service-home .hub-channel {
+  margin: 0 0 calc(0px - var(--budget-nav-clearance));
+  padding: 0 0 calc(var(--budget-nav-clearance) + 1rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-11"] #home.service-home .hub-sticky-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: calc(12 * var(--wu));
+  margin: 0 0 calc(16 * var(--wu));
+  padding: calc(2 * var(--wu)) calc(2 * var(--wu)) 0;
+  border-bottom: 1.5px solid #e3dac8;
+  border-radius: 0;
+  background: var(--weed-cream);
+}
+
+html[data-ledger-theme="theme-11"] #home.service-home .hub-crown {
+  flex: none;
+  margin: 0;
+  padding: 0 0 calc(10 * var(--wu));
+}
+
+html[data-ledger-theme="theme-11"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-11"] #home.service-home .hub-crown-actions {
+  display: none;
+}
+
+html[data-ledger-theme="theme-11"] #home.service-home .hub-crown-title {
+  color: var(--weed-cocoa);
+  font-size: max(15px, calc(32 * var(--wu)));
+  font-weight: 860;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+
+html[data-ledger-theme="theme-11"] #home.service-home .hub-seg-bar {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(6 * var(--wu));
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-11"] #home.service-home .hub-seg-btn {
+  position: relative;
+  min-width: 0;
+  min-height: max(26px, calc(46 * var(--wu)));
+  height: auto;
+  padding: calc(4 * var(--wu)) calc(4 * var(--wu)) calc(11 * var(--wu));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #5b4842;
+  font-size: max(11px, calc(23.5 * var(--wu)));
+  font-weight: 680;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-11"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  background: transparent;
+  box-shadow: none;
+  color: var(--weed-cocoa);
+  font-weight: 840;
+}
+
+html[data-ledger-theme="theme-11"] #home.service-home .hub-seg-btn[aria-pressed="true"]::after {
+  content: "";
+  position: absolute;
+  left: -4%;
+  right: -4%;
+  bottom: -1.5px;
+  height: max(3.5px, calc(6.5 * var(--wu)));
+  border-radius: 999px;
+  background: #f08da8;
+}
+
+html[data-ledger-theme="theme-11"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+/* Pastel Cream Motto Banner with Sakura Badge */
+html[data-ledger-theme="theme-11"] #home.service-home .hub-feed {
+  gap: calc(14 * var(--wu));
+}
+
+html[data-ledger-theme="theme-11"] #home.service-home .hub-feed::before {
+  content: "考取除草证奖励大餐基金 · 每一分辛苦钱都攒好啦";
+  display: flex;
+  align-items: center;
+  min-height: max(38px, calc(70 * var(--wu)));
+  padding: calc(10 * var(--wu)) calc(20 * var(--wu)) calc(10 * var(--wu)) calc(68 * var(--wu));
+  border: 1.6px solid #cfc3af;
+  border-radius: calc(20 * var(--wu));
+  background:
+    url('../assets/home-weeding/sakura-badge.svg') calc(18 * var(--wu)) center / calc(38 * var(--wu)) calc(38 * var(--wu)) no-repeat,
+    #fffdf7;
+  box-shadow: 0 2px 6px rgba(92, 70, 50, 0.05);
+  color: var(--weed-cocoa);
+  font-size: max(11.5px, calc(24 * var(--wu)));
+  font-weight: 780;
+  letter-spacing: -0.01em;
+  pointer-events: none;
+}
+
+/* Ongoing Feed Cards Harmonization */
+html[data-ledger-theme="theme-11"] #home .hub-spotlight,
+html[data-ledger-theme="theme-11"] #home .hub-ed-sheet,
+html[data-ledger-theme="theme-11"] #home .hub-gauge-card,
+html[data-ledger-theme="theme-11"] #home .hub-stage-hero,
+html[data-ledger-theme="theme-11"] #home .hub-empty-stage {
+  border: 1.6px solid #d5c8b4;
+  border-radius: calc(18 * var(--wu));
+  background: #fffdf7;
+  box-shadow: 0 2px 6px rgba(92, 70, 50, 0.05);
+  color: var(--weed-cocoa);
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-spot-fill,
+html[data-ledger-theme="theme-11"] #home .hub-mini-fill {
+  background: linear-gradient(90deg, #96cb60, #ef95ae);
+}
+
+html[data-ledger-theme="theme-11"] #home .hub-spot-cta-face,
+html[data-ledger-theme="theme-11"] #home .hub-pill-face.is-peach,
+html[data-ledger-theme="theme-11"] #home .hub-pill-face.is-jelly {
+  border: 1.5px solid var(--weed-cocoa);
+  background: linear-gradient(180deg, #f9cad7, #f4a8be);
+  box-shadow: none;
+  color: var(--weed-cocoa);
+  font-weight: 780;
+}
+
+/* ---------- 7. Bottom Navigation (#primary-navigation) ---------- */
+html[data-ledger-theme="theme-11"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.28fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--weed-nav-h);
+  bottom: 0;
+  padding: 0 calc(10 * var(--wu));
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-top: 1.5px solid #dfd3be;
+  border-radius: 0;
+  background: #fdf9ee;
+  box-shadow: 0 -2px 10px rgba(84, 62, 46, 0.06);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-11"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-11"] #primary-navigation.budget-nav::after {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-11"] #primary-navigation .nav-item {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--weed-cocoa);
+}
+
+html[data-ledger-theme="theme-11"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-11"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-11"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(3 * var(--wu));
+  width: 100%;
+  height: 100%;
+  padding: calc(4 * var(--wu)) 0 calc(8 * var(--wu));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-11"] #primary-navigation .nav-item .budget-icon {
+  display: block;
+  flex: none;
+  width: max(31px, calc(72 * var(--wu)));
+  height: max(29px, calc(66 * var(--wu)));
+  stroke: none;
+  fill: none;
+  filter: none;
+  transform: none;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-11"] #primary-navigation .nav-face > span {
+  position: static;
+  display: block;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: var(--weed-cocoa);
+  font-size: max(11px, calc(22 * var(--wu)));
+  font-weight: 780;
+  line-height: 1.15;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-11"] #primary-navigation #manual-add {
+  z-index: 3;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-11"] #primary-navigation #manual-add .nav-face {
+  justify-content: flex-end;
+  padding-bottom: calc(8 * var(--wu));
+  gap: calc(2 * var(--wu));
+}
+
+html[data-ledger-theme="theme-11"] #primary-navigation #manual-add .budget-icon {
+  width: max(58px, calc(130 * var(--wu)));
+  height: max(52px, calc(114 * var(--wu)));
+  margin-top: calc(-48 * var(--wu));
+  transform: none;
+  filter: drop-shadow(0 3px 6px rgba(74, 46, 40, 0.14));
+}
+
+html[data-ledger-theme="theme-11"] #primary-navigation #manual-add:active .budget-icon {
+  transform: scale(0.95);
+}
+
+/* ---------- 8. Narrow 320px Viewport Adaptations ---------- */
+@media (max-width: 365px) {
+  html[data-ledger-theme="theme-11"] #home .hub-search-zone {
+    padding-inline: calc(18 * var(--wu));
+  }
+  html[data-ledger-theme="theme-11"] #home .hub-search-capsule::after {
+    left: calc(102 * var(--wu));
+  }
+  html[data-ledger-theme="theme-11"] #home .hub-omni-icon {
+    inline-size: calc(80 * var(--wu));
+  }
+  html[data-ledger-theme="theme-11"] #home .hub-omni-cta {
+    padding-inline: calc(14 * var(--wu));
+  }
+  html[data-ledger-theme="theme-11"] #home .hub-rail-face {
+    padding-inline: calc(12 * var(--wu));
+    font-size: 10px;
+  }
+  html[data-ledger-theme="theme-11"] #home .hub-body {
+    padding-inline: calc(18 * var(--wu));
+  }
+  html[data-ledger-theme="theme-11"] #home .hub-services .hub-label {
+    font-size: 10px;
+  }
+  html[data-ledger-theme="theme-11"] #home .hub-clay-art {
+    width: calc(142 * var(--wu));
+    height: calc(96 * var(--wu));
+  }
+  html[data-ledger-theme="theme-11"] #home .hub-safe-plinth {
+    min-width: calc(136 * var(--wu));
+    padding-inline: calc(8 * var(--wu));
+  }
+  html[data-ledger-theme="theme-11"] #home.service-home .hub-sticky-head {
+    gap: calc(6 * var(--wu));
+  }
+  html[data-ledger-theme="theme-11"] #home.service-home .hub-crown-title {
+    font-size: 13px;
+  }
+  html[data-ledger-theme="theme-11"] #home.service-home .hub-seg-btn {
+    padding-inline: 2px;
+    font-size: 10px;
+  }
+  html[data-ledger-theme="theme-11"] #home.service-home .hub-feed::before {
+    font-size: 11px;
+    padding-left: calc(56 * var(--wu));
+  }
+}

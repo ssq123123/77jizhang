@@ -1,0 +1,10 @@
+.theme-card.bcj-catalog {
+  position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:end;justify-content:space-between;
+  min-height:6.4rem;gap:.35rem;padding:.65rem .8rem;box-sizing:border-box;text-align:start;
+  border:1px solid #bd9366;border-radius:1rem;color:#222c41;
+  background:linear-gradient(0deg,#fff3dc 0 34%,#fff3dc38 69%,transparent),url('assets/brownstone.webp') center 40%/cover
+}
+.theme-card.bcj-catalog .bcj-catalog-copy {position:relative;z-index:1;min-width:0;background:#fff3dcf5;border:1px dashed #b58a62;border-radius:.56rem;padding:.29rem .58rem}
+.bcj-catalog strong {font-size:.98rem;line-height:1.25;color:#25324c}.bcj-catalog b {font-size:.65rem;color:#8f3825}
+.bcj-catalog img {width:32%;max-height:4.3rem;object-fit:contain;align-self:end}.theme-card.bcj-catalog.is-active-theme{outline:2px solid #99412c;outline-offset:-2px}
+#theme-preview[data-preview-theme="theme-brownstone-cookie-jar"] {background:#f7e8cf}#theme-preview[data-preview-theme="theme-brownstone-cookie-jar"] #theme-preview-title {white-space:normal}

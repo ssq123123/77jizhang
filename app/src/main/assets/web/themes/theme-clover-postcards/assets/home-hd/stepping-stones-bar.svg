@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 44" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="stoneTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cfd3c4"/>
+      <stop offset="65%" stop-color="#b3b9a7"/>
+      <stop offset="100%" stop-color="#969d8b"/>
+    </linearGradient>
+    <linearGradient id="mossWash" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#bfd997" stop-opacity=".65"/>
+      <stop offset="50%" stop-color="#cde2aa" stop-opacity=".75"/>
+      <stop offset="100%" stop-color="#bfd997" stop-opacity=".6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft mossy grass bed along the path -->
+  <ellipse cx="270" cy="31" rx="264" ry="10" fill="url(#mossWash)"/>
+
+  <!-- 9 Hand-drawn Mossy Stepping Stones + Tiny Clover Sprouts -->
+  <g stroke="#4a3f31" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Stone 1 -->
+    <ellipse cx="28" cy="28" rx="22" ry="8.5" fill="url(#stoneTop)"/>
+    <path d="M13 26 Q28 22 42 26" fill="none" stroke="#e5e8dc" stroke-width="1.2" opacity=".8"/>
+
+    <!-- Stone 2 -->
+    <ellipse cx="86" cy="26" rx="26" ry="9.5" fill="url(#stoneTop)"/>
+    <path d="M68 23 Q86 19 104 24" fill="none" stroke="#e5e8dc" stroke-width="1.2" opacity=".8"/>
+
+    <!-- Sprout A -->
+    <path d="M117 26 Q118 17 121 14" fill="none" stroke="#4d7a36" stroke-width="1.7"/>
+    <ellipse cx="117" cy="13" rx="4.5" ry="2.6" transform="rotate(-25 117 13)" fill="#7fb85c"/>
+    <ellipse cx="125" cy="13" rx="4.5" ry="2.6" transform="rotate(25 125 13)" fill="#7fb85c"/>
+
+    <!-- Stone 3 -->
+    <ellipse cx="144" cy="29" rx="21" ry="8" fill="url(#stoneTop)"/>
+
+    <!-- Stone 4 -->
+    <ellipse cx="202" cy="26" rx="27" ry="9.5" fill="url(#stoneTop)"/>
+    <path d="M182 23 Q202 19 220 24" fill="none" stroke="#e5e8dc" stroke-width="1.2" opacity=".8"/>
+    <!-- Sprout B -->
+    <path d="M180 20 Q182 11 185 8" fill="none" stroke="#4d7a36" stroke-width="1.7"/>
+    <ellipse cx="181" cy="7" rx="4.6" ry="2.6" transform="rotate(-22 181 7)" fill="#85be62"/>
+    <ellipse cx="189" cy="7" rx="4.6" ry="2.6" transform="rotate(22 189 7)" fill="#6da54c"/>
+
+    <!-- Stone 5 -->
+    <ellipse cx="262" cy="28" rx="23" ry="8.5" fill="url(#stoneTop)"/>
+
+    <!-- Stone 6 -->
+    <ellipse cx="322" cy="26" rx="26" ry="9.5" fill="url(#stoneTop)"/>
+    <path d="M304 23 Q322 19 340 24" fill="none" stroke="#e5e8dc" stroke-width="1.2" opacity=".8"/>
+
+    <!-- Stone 7 -->
+    <ellipse cx="382" cy="29" rx="22" ry="8.2" fill="url(#stoneTop)"/>
+    <!-- Sprout C -->
+    <path d="M408 26 Q409 16 411 12" fill="none" stroke="#4d7a36" stroke-width="1.7"/>
+    <ellipse cx="407" cy="11" rx="4.4" ry="2.5" transform="rotate(-24 407 11)" fill="#85be62"/>
+    <ellipse cx="415" cy="11" rx="4.4" ry="2.5" transform="rotate(24 415 11)" fill="#6da54c"/>
+
+    <!-- Stone 8 -->
+    <ellipse cx="440" cy="26" rx="25" ry="9" fill="url(#stoneTop)"/>
+    <path d="M423 23 Q440 19 456 24" fill="none" stroke="#e5e8dc" stroke-width="1.2" opacity=".8"/>
+
+    <!-- Stone 9 -->
+    <ellipse cx="502" cy="28" rx="24" ry="8.8" fill="url(#stoneTop)"/>
+    <!-- Sprout D -->
+    <path d="M518 21 Q520 12 522 8" fill="none" stroke="#4d7a36" stroke-width="1.7"/>
+    <ellipse cx="518" cy="7" rx="4.5" ry="2.5" transform="rotate(-22 518 7)" fill="#85be62"/>
+    <ellipse cx="526" cy="7" rx="4.5" ry="2.5" transform="rotate(22 526 7)" fill="#6da54c"/>
+  </g>
+</svg>

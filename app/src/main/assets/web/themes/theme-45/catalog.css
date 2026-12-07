@@ -1,0 +1,16 @@
+#theme-list .brick45-card {
+  position:relative; isolation:isolate; overflow:hidden; display:flex; align-items:center; justify-content:space-between;
+  gap:.4rem; padding:.72rem 1rem .72rem 1.17rem; text-align:start; cursor:pointer;
+  color:#261e27; border:1px solid #d3c6b9; border-radius:1.12rem;
+  background:linear-gradient(100deg,#fffaf4 12%,#fffaf4e8 60%,#fff6 85%),url('assets/baseplate.svg') center/1.15rem;
+  box-shadow:inset 0 2px white,inset 0 -.18rem #e5d8cb,0 .12rem .32rem #543a291f;
+}
+.brick45-card::before {content:"";position:absolute;inset:0 auto 0 0;width:.38rem;background:url('assets/brick-course.svg') left top/auto 1rem;pointer-events:none}
+.brick45-card > div {min-width:0;display:grid;gap:.35rem}.brick45-card strong {font-size:1.02rem;line-height:1.4}
+.brick45-card b {display:inline-block;font-size:.7rem;line-height:1.5;padding:.05em .57em;color:#63398a;background:#efe2fb;border:1px solid #d7bfe9;border-radius:.35rem}
+.brick45-card [hidden] {display:none}.brick45-card > img {inline-size:27%;block-size:4.1rem;object-fit:contain;pointer-events:none}
+.brick45-card:focus-visible {outline:2px solid #73419c;outline-offset:2px}
+.brick45-skin-dot {background:linear-gradient(125deg,#ffce39 44%,#8244a3 45% 70%,#b4c6d4 71%)}
+#theme-preview[data-preview-theme="theme-45"] {background:#faf6f1}
+#t2-widget-wallpaper[data-preview-skin="brick_stud_vault"] :is(.t2-w-4x2,.t2-w-2x2,.t2-w-4x1) {background:linear-gradient(110deg,#fffcf9 48%,#fff9 88%),url('assets/baseplate.svg') center/1.15rem;border:1px solid #d5cabc;box-shadow:inset 0 2px white,inset 0 -.15rem #e9ddd2}
+#t2-widget-wallpaper[data-preview-skin="brick_stud_vault"] .t2-w-plus-orb {background:transparent url('assets/objects/plus.webp') center/contain no-repeat;color:transparent;box-shadow:none}

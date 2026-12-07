@@ -1,0 +1,22 @@
+#theme-list .willow-catalog {
+  position: relative; isolation: isolate; overflow: hidden;
+  display: flex; align-items: center; justify-content: space-between; gap: .35rem;
+  color: #213825; border: 1px solid #a8bb99; border-radius: 1rem;
+  padding: .65rem .85rem; text-align: start; cursor: pointer;
+  background: #f3f6ea; box-shadow: inset 0 2px #fff, inset 0 -3px #d2dfc8;
+}
+#theme-list .willow-catalog::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: linear-gradient(95deg,#f9f9f0 9%,#faf9f1ec 45%,#ffffff26 90%), url("assets/porch.webp") center 53% / cover;
+  background-image: linear-gradient(95deg,#f9f9f0 9%,#faf9f1ec 45%,#ffffff26 90%), image-set(url("assets/porch.webp") 1x,url("assets/porch@2x.webp") 2x);
+}
+#theme-list .willow-catalog-copy {min-width: 0; max-width: 71%; display: grid; gap: .32rem}
+#theme-list .willow-catalog-copy strong {font-size: 1rem; line-height: 1.28; color: #203425}
+#theme-list .willow-catalog-copy b {display: inline-block; border: 1px solid #adc2a4; border-radius: 1rem; padding: .12em .62em; font-size: .7rem; color: #31583d; background: #f6f9ef}
+#theme-list .willow-catalog-copy [hidden] {display: none}
+#theme-list .willow-catalog > img {height: 4.6rem; width: min(27%,6.5rem); object-fit: contain}
+#theme-list .willow-catalog:focus-visible {outline: 2px solid #285e53; outline-offset: 2px}
+#theme-preview[data-preview-theme="theme-willow-plumbob"] {background: linear-gradient(128deg,#f9faf3,#edf3ec 55%,#dcebec)}
+#theme-preview[data-preview-theme="theme-willow-plumbob"] #theme-preview-title {color: #24492e}
+#t2-widget-wallpaper[data-preview-skin="willow_plumbob"] [data-pin-widget] {background: linear-gradient(105deg,#fcfcf6 32%,#f5f7f0ad 80%),url("assets/objects/widget-mark.webp") right .4rem center / auto 80% no-repeat,#e2eedb; border-color: #a5b59a}
+

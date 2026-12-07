@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 110" fill="none">
+  <defs>
+    <linearGradient id="sb-gold" x1="0" y1="0" x2="260" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF2B2"/>
+      <stop offset="0.32" stop-color="#E7B54D"/>
+      <stop offset="0.68" stop-color="#B97D20"/>
+      <stop offset="1" stop-color="#F6D57A"/>
+    </linearGradient>
+    <linearGradient id="sb-wood" x1="0" y1="22" x2="0" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4A2714"/>
+      <stop offset="0.5" stop-color="#2E160A"/>
+      <stop offset="1" stop-color="#1E0D05"/>
+    </linearGradient>
+    <linearGradient id="sb-text" x1="0" y1="42" x2="0" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF7CE"/>
+      <stop offset="0.55" stop-color="#F3C55B"/>
+      <stop offset="1" stop-color="#C88B28"/>
+    </linearGradient>
+    <filter id="sb-drop" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#120702" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+  <g filter="url(#sb-drop)" transform="rotate(-4 130 58)">
+    <!-- Outer sculpted gold plaque frame with arched crown -->
+    <path d="M18 36 C18 28 24 24 32 24 L84 24 C96 10 112 4 130 4 C148 4 164 10 176 24 L228 24 C236 24 242 28 242 36 L246 84 C246 92 240 98 231 98 L29 98 C20 98 14 92 14 84 Z"
+          fill="url(#sb-gold)" stroke="#6A3F0B" stroke-width="2"/>
+    <!-- Inner dark rosewood recessed board -->
+    <path d="M25 39 C25 33 29 30 36 30 L89 30 C100 17 114 11 130 11 C146 11 160 17 171 30 L224 30 C231 30 235 33 235 39 L238 81 C238 87 234 91 227 91 L33 91 C26 91 22 87 22 81 Z"
+          fill="url(#sb-wood)" stroke="#F9DF8B" stroke-width="1.4"/>
+    <!-- Inner filigree corner lines -->
+    <path d="M32 37 H228 M30 84 H230" stroke="#A66E1E" stroke-width="1" stroke-opacity="0.65"/>
+    <!-- Cute golden steamed bun emblem + auspicious cloud swirls in crown -->
+    <path d="M104 28 C108 22 115 22 118 26 M156 28 C152 22 145 22 142 26" stroke="#F6CF71" stroke-width="2" stroke-linecap="round"/>
+    <path d="M117 29 C117 20 123 15 130 14 C137 15 143 20 143 29 Z" fill="#FFF2CA" stroke="#C88B28" stroke-width="1.4"/>
+    <path d="M126 18 C127 22 128 25 128 28 M130 16 V28 M134 18 C133 22 132 25 132 28" stroke="#C88B28" stroke-width="1.1" stroke-linecap="round"/>
+    <!-- Corner gold studs -->
+    <circle cx="31" cy="37" r="2.2" fill="#FFE89C"/>
+    <circle cx="229" cy="37" r="2.2" fill="#FFE89C"/>
+    <circle cx="29" cy="84" r="2.2" fill="#FFE89C"/>
+    <circle cx="231" cy="84" r="2.2" fill="#FFE89C"/>
+    <!-- Razor-sharp gilded calligraphy signboard text -->
+    <text x="130" y="73" text-anchor="middle"
+          font-family="'STKaiti','KaiTi','DFKai-SB','Noto Serif CJK SC','Songti SC',serif"
+          font-size="34" font-weight="900" letter-spacing="1.5"
+          fill="url(#sb-text)" stroke="#1A0A03" stroke-width="1.2" paint-order="stroke fill">翡翠包子铺</text>
+  </g>
+</svg>

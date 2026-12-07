@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="66" viewBox="0 0 92 66" preserveAspectRatio="none">
+<defs><linearGradient id="milk" x2=".3" y2="1"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#fbf3e2"/></linearGradient></defs>
+<path d="M14 1.5h64q-.1 5.2 4.2 5.7 1.8.3 3.3-1.7l2.4 2.5q-2.1 4.7 2.7 6.3v36q-4.8 1-3 5.7l-2.7 2.4q-6.5-3.6-7.4 5.6H14.1q.1-8.4-7.1-5.3l-2.6-2.5q2.2-4.1-3-6.2V14.1q5.2-1.3 3-6.4l2.7-2.5q5 4.1 6.9-3.7Z" fill="url(#milk)" stroke="#34251a" stroke-width="1.5"/>
+<path d="M17 4h57M17 61.5h57M4.5 17v30m83-30v30" stroke="#e6d4b3" fill="none" opacity=".8"/>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 716 84" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="bsWood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8d8b2"/>
+      <stop offset="52%" stop-color="#c6aa76"/>
+      <stop offset="100%" stop-color="#9e7f4d"/>
+    </linearGradient>
+    <linearGradient id="bsPaper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="70%" stop-color="#fdfbf4"/>
+      <stop offset="100%" stop-color="#f6f1e1"/>
+    </linearGradient>
+    <linearGradient id="bsJade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d8f6e5"/>
+      <stop offset="55%" stop-color="#9bd3b1"/>
+      <stop offset="100%" stop-color="#5da37b"/>
+    </linearGradient>
+    <linearGradient id="bsLeafA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8cd66c"/>
+      <stop offset="55%" stop-color="#53ab53"/>
+      <stop offset="100%" stop-color="#2f753b"/>
+    </linearGradient>
+    <linearGradient id="bsLeafB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a5e27b"/>
+      <stop offset="100%" stop-color="#5cb458"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Bamboo-Wood Frame -->
+  <rect x="18" y="6" width="680" height="72" rx="36" fill="url(#bsWood)" stroke="#6d522c" stroke-width="2.2"/>
+  <rect x="22" y="10" width="672" height="64" rx="32" fill="none" stroke="#f5ebd0" stroke-opacity="0.75" stroke-width="1.2"/>
+
+  <!-- Left & Right Auspicious Celadon Scroll Clasps -->
+  <path d="M26,20 C12,22 7,33 9,42 C7,51 12,62 26,64 C20,54 20,30 26,20 Z" fill="url(#bsJade)" stroke="#386b4b" stroke-width="1.8"/>
+  <path d="M690,20 C704,22 709,33 707,42 C709,51 704,62 690,64 C696,54 696,30 690,20 Z" fill="url(#bsJade)" stroke="#386b4b" stroke-width="1.8"/>
+
+  <!-- Inner Crisp White Rice-Paper Capsule -->
+  <rect x="25" y="11" width="666" height="62" rx="31" fill="url(#bsPaper)" stroke="#b79c6b" stroke-width="1.6"/>
+  <rect x="28" y="14" width="660" height="56" rx="28" fill="none" stroke="#efe8d3" stroke-width="1"/>
+
+  <!-- Left Fresh Bamboo Leaves -->
+  <g stroke="#23532d" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M26,18 C14,6 3,5 1,11 C7,18 16,23 26,24 Z" fill="url(#bsLeafB)"/>
+    <path d="M18,48 C6,54 1,67 4,78 C13,72 20,62 24,52 Z" fill="url(#bsLeafA)"/>
+    <path d="M28,58 C18,67 15,77 18,83 C25,79 30,70 33,61 Z" fill="url(#bsLeafB)"/>
+  </g>
+  <path d="M22,52 C14,60 9,68 6,75" fill="none" stroke="#23532d" stroke-width="1.1" stroke-linecap="round"/>
+
+  <!-- Right Fresh Bamboo Leaves -->
+  <g stroke="#23532d" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M690,18 C702,6 713,5 715,11 C709,18 700,23 690,24 Z" fill="url(#bsLeafB)"/>
+    <path d="M698,48 C710,54 715,67 712,78 C703,72 696,62 692,52 Z" fill="url(#bsLeafA)"/>
+    <path d="M688,58 C698,67 701,77 698,83 C691,79 686,70 683,61 Z" fill="url(#bsLeafB)"/>
+  </g>
+  <path d="M694,52 C702,60 707,68 710,75" fill="none" stroke="#23532d" stroke-width="1.1" stroke-linecap="round"/>
+</svg>

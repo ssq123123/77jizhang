@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 724 308" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="octBrass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f6df9d"/>
+      <stop offset="32%" stop-color="#cfa14f"/>
+      <stop offset="72%" stop-color="#9a6d26"/>
+      <stop offset="100%" stop-color="#6b4915"/>
+    </linearGradient>
+    <linearGradient id="octVelvet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7e1920"/>
+      <stop offset="50%" stop-color="#5a0f14"/>
+      <stop offset="100%" stop-color="#3e080c"/>
+    </linearGradient>
+    <linearGradient id="octParchment" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fcf5e3"/>
+      <stop offset="58%" stop-color="#f3e5c7"/>
+      <stop offset="100%" stop-color="#e6d0a6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Chamfered Octagonal Antique-Brass Bevel -->
+  <polygon points="36,4 688,4 720,36 720,272 688,304 36,304 4,272 4,36"
+           fill="url(#octBrass)" stroke="#170c06" stroke-width="3" stroke-linejoin="round"/>
+  <polyline points="8,269 8,38 38,8 686,8 716,38" fill="none" stroke="#fff3c4" stroke-opacity="0.58" stroke-width="1.6"/>
+
+  <!-- Crimson Velvet Mat Channel -->
+  <polygon points="40,11 684,11 713,40 713,268 684,297 40,297 11,268 11,40"
+           fill="url(#octVelvet)" stroke="#2b0608" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- Inner Antique-Brass Molding Ring -->
+  <polygon points="46,21 678,21 703,46 703,262 678,287 46,287 21,262 21,46"
+           fill="url(#octBrass)" stroke="#241108" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <!-- Warm Aged Vellum Parchment Stage (Generous corner room for Eyebrow & Story text) -->
+  <polygon points="49,26 675,26 698,49 698,259 675,282 49,282 26,259 26,49"
+           fill="url(#octParchment)" stroke="#6c4b1e" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="52,30 672,30 694,52 694,256 672,278 52,278 30,256 30,52"
+           fill="none" stroke="#cbb082" stroke-width="1.1" stroke-linejoin="round"/>
+
+  <!-- Brass Stud Rivets on Velvet/Brass Corners -->
+  <g fill="#f8e3a6" stroke="#2d1709" stroke-width="1.3">
+    <circle cx="38" cy="16" r="2.9"/>
+    <circle cx="686" cy="16" r="2.9"/>
+    <circle cx="708" cy="38" r="2.9"/>
+    <circle cx="708" cy="270" r="2.9"/>
+    <circle cx="686" cy="292" r="2.9"/>
+    <circle cx="38" cy="292" r="2.9"/>
+    <circle cx="16" cy="270" r="2.9"/>
+    <circle cx="16" cy="38" r="2.9"/>
+  </g>
+</svg>

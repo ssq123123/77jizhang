@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 656 44" fill="none">
+  <defs>
+    <linearGradient id="mf-gold" x1="0" y1="0" x2="0" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF5C2"/>
+      <stop offset="0.35" stop-color="#E4AE46"/>
+      <stop offset="0.72" stop-color="#9B6413"/>
+      <stop offset="1" stop-color="#FFE394"/>
+    </linearGradient>
+    <linearGradient id="mf-trough" x1="0" y1="8" x2="0" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#050F18"/>
+      <stop offset="0.5" stop-color="#0A1B28"/>
+      <stop offset="1" stop-color="#06121C"/>
+    </linearGradient>
+    <linearGradient id="mf-gem-l" x1="10" y1="4" x2="36" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A8FFFF"/>
+      <stop offset="0.45" stop-color="#35D6FF"/>
+      <stop offset="1" stop-color="#6A5BFF"/>
+    </linearGradient>
+    <linearGradient id="mf-gem-r" x1="24" y1="4" x2="42" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F2B8FF"/>
+      <stop offset="0.5" stop-color="#9A6BFF"/>
+      <stop offset="1" stop-color="#279BFF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Beveled metallic gold outer bar frame -->
+  <path d="M30 6H628L652 22L628 38H30L10 22L30 6Z" fill="url(#mf-gold)" stroke="#573307" stroke-width="1.2"/>
+
+  <!-- Dark obsidian mana trough -->
+  <path d="M36 10H622L638 22L622 34H36L22 22L36 10Z" fill="url(#mf-trough)" stroke="#FFE99E" stroke-opacity="0.35" stroke-width="0.9"/>
+
+  <!-- Right ornate golden wing finial -->
+  <path d="M620 4L654 22L620 40L631 22L620 4Z" fill="url(#mf-gold)" stroke="#573307" stroke-width="1"/>
+  <path d="M634 16L645 22L634 28L637 22L634 16Z" fill="#FFF7CC"/>
+
+  <!-- Left golden claw cradle + multifaceted glowing cyan-violet diamond crystal -->
+  <path d="M26 2L46 13L38 22L46 31L26 42L4 22L26 2Z" fill="url(#mf-gold)" stroke="#573307" stroke-width="1.1"/>
+  <!-- Diamond crystal facets -->
+  <path d="M25 5L40 22L25 39L10 22L25 5Z" fill="url(#mf-gem-l)"/>
+  <path d="M25 5L40 22L25 22V5Z" fill="#D6FFFF" fill-opacity="0.82"/>
+  <path d="M25 22L40 22L25 39V22Z" fill="url(#mf-gem-r)"/>
+  <path d="M25 11L33 22L25 33L17 22L25 11Z" stroke="#FFFFFF" stroke-opacity="0.75" stroke-width="0.9"/>
+</svg>

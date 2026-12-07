@@ -1,0 +1,17 @@
+<resources>
+    <style name="GummyAirshipWindow" parent="@style/ThemeTwoAppTheme">
+        <item name="android:colorAccent">#AC4023</item>
+        <item name="android:windowBackground">#FFF3E6</item>
+        <item name="android:statusBarColor">#BCE2FA</item>
+        <item name="android:navigationBarColor">#FFF3E6</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="GummyAirshipAlert" parent="@style/ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#AD4025</item>
+        <item name="android:colorBackground">#FFFAF2</item>
+        <item name="android:windowBackground">@drawable/gummy_airship_confirmation</item>
+        <item name="android:textColorPrimary">#342822</item>
+        <item name="android:textColorSecondary">#665446</item>
+    </style>
+</resources>

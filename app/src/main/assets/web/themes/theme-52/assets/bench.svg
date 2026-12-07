@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="270" viewBox="0 0 640 270" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wall" x2=".85" y2="1"><stop stop-color="#fff0d8"/><stop offset=".5" stop-color="#fff8ed"/><stop offset="1" stop-color="#f6e1cd"/></linearGradient>
+    <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#c78d62"/><stop offset=".06" stop-color="#f6d1a7"/><stop offset=".28" stop-color="#ffeed6"/><stop offset="1" stop-color="#fff6e9"/></linearGradient>
+    <pattern id="slats" width="68" height="11" patternUnits="userSpaceOnUse"><path d="M0 .5h68m-50 0v5m27 0v5.5" fill="none" stroke="#b47f58" opacity=".18" stroke-width=".9"/><path d="M4 7q15-1 35-.1" fill="none" stroke="#cb9b71" opacity=".22"/></pattern>
+  </defs>
+  <rect width="640" height="270" fill="url(#wall)"/>
+  <g opacity=".24" fill="none" stroke="#b4a391">
+    <path d="M131 22 415 9m-12 2 188-7M283 16v46m10-46v46m115-50v43m9-43v43" stroke-width="3"/>
+    <path d="M336 20h38v28h-38z" fill="#f4e9d8" stroke-width="3"/><path d="M345 30h15v11h-15z" stroke-width="1.7"/>
+    <ellipse cx="352" cy="42" rx="12" ry="2.4" stroke="#a94d33" stroke-width="2.5"/><path d="m341 43 5 13h12l5-13m-20 0 12 13m-6-13 10 10m-1-11-12 14m4-14-5 7" stroke="#a78776" stroke-width="1.1"/>
+    <path d="M388 134 640 113v49H388Z" fill="#cf8069" stroke-width="2"/><path d="m388 130 252-20m-253 13 253-23m-181 13v50m52-55v55m62-60v60" stroke="#706d60" stroke-width="2"/>
+  </g>
+  <path d="M0 169h640v101H0z" fill="url(#wood)"/><path d="M0 169h640v101H0z" fill="url(#slats)"/>
+  <path d="M0 168h640" stroke="#aa7e5f" stroke-width="1.5" opacity=".56"/><path d="M0 171h640" stroke="#fffbef" stroke-width="2"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="ry" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fadc58"/>
+      <stop offset="55%" stop-color="#f4c62f"/>
+      <stop offset="100%" stop-color="#e5b01c"/>
+    </linearGradient>
+  </defs>
+  <!-- Comic drop shadow -->
+  <path d="M6 7 L254 5 L241 34 L255 59 L6 61 L19 34 Z" fill="#1b140d" opacity="0.18"/>
+  <!-- Main notched yellow comic ribbon -->
+  <path d="M4 5 L252 3 L239 32 L253 57 L4 59 L17 32 Z"
+        fill="url(#ry)" stroke="#19130d" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Subtle comic top highlight -->
+  <path d="M12 9 L244 7" stroke="#fff3a8" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+</svg>

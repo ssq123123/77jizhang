@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 156" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="stoopTopStone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dab493"/>
+      <stop offset="45%" stop-color="#b48361"/>
+      <stop offset="100%" stop-color="#855539"/>
+    </linearGradient>
+    <linearGradient id="dockBrick" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8b3b29"/>
+      <stop offset="55%" stop-color="#722c1d"/>
+      <stop offset="100%" stop-color="#531e13"/>
+    </linearGradient>
+    <linearGradient id="ironPost" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#14161a"/>
+      <stop offset="38%" stop-color="#454952"/>
+      <stop offset="72%" stop-color="#22252b"/>
+      <stop offset="100%" stop-color="#0f1013"/>
+    </linearGradient>
+    <linearGradient id="plinthStone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e3be9c"/>
+      <stop offset="50%" stop-color="#be8e6a"/>
+      <stop offset="100%" stop-color="#8f5f41"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Warm brownstone ledge & red-brick base -->
+  <rect x="0" y="28" width="768" height="14" fill="url(#stoopTopStone)"/>
+  <line x1="0" y1="29.5" x2="768" y2="29.5" stroke="#f6dec5" stroke-opacity="0.65" stroke-width="1.6"/>
+  <rect x="0" y="42" width="768" height="114" fill="url(#dockBrick)"/>
+
+  <!-- Subtle mortar lines on brick dock -->
+  <g stroke="#be9578" stroke-opacity="0.35" stroke-width="1.5">
+    <line x1="0" y1="68" x2="768" y2="68"/>
+    <line x1="0" y1="96" x2="768" y2="96"/>
+    <line x1="0" y1="124" x2="768" y2="124"/>
+  </g>
+
+  <!-- Black wrought-iron brownstone railing across dock -->
+  <rect x="0" y="48" width="768" height="6.5" fill="#1e2026"/>
+  <line x1="0" y1="49" x2="768" y2="49" stroke="#555a66" stroke-width="1.2"/>
+  <rect x="0" y="108" width="768" height="6" fill="#181a1f"/>
+
+  <!-- Wrought-iron vertical pickets & ornamental rings -->
+  <g stroke="#1b1d22" stroke-width="4" fill="none">
+    <line x1="56" y1="50" x2="56" y2="112"/>
+    <line x1="128" y1="50" x2="128" y2="112"/>
+    <line x1="204" y1="50" x2="204" y2="112"/>
+    <line x1="268" y1="50" x2="268" y2="112"/>
+    <line x1="340" y1="50" x2="340" y2="112"/>
+    <line x1="428" y1="50" x2="428" y2="112"/>
+    <line x1="500" y1="50" x2="500" y2="112"/>
+    <line x1="564" y1="50" x2="564" y2="112"/>
+    <line x1="640" y1="50" x2="640" y2="112"/>
+    <line x1="712" y1="50" x2="712" y2="112"/>
+  </g>
+  <g stroke="#252830" stroke-width="2.6" fill="none">
+    <circle cx="92" cy="60" r="7"/>
+    <circle cx="236" cy="60" r="7"/>
+    <circle cx="532" cy="60" r="7"/>
+    <circle cx="676" cy="60" r="7"/>
+  </g>
+
+  <!-- 6 Turned cast-iron newel posts with round finials dividing the 5 nav slots -->
+  <g>
+    <!-- Post positions: x = 22, 162, 300, 468, 606, 746 -->
+    <g transform="translate(22, 0)">
+      <rect x="-7" y="34" width="14" height="96" rx="2" fill="url(#ironPost)"/>
+      <circle cx="0" cy="27" r="8.5" fill="url(#ironPost)"/>
+      <rect x="-10" y="36" width="20" height="4.5" rx="1.5" fill="#32363e"/>
+    </g>
+    <g transform="translate(160, 0)">
+      <rect x="-7" y="34" width="14" height="96" rx="2" fill="url(#ironPost)"/>
+      <circle cx="0" cy="27" r="8.5" fill="url(#ironPost)"/>
+      <rect x="-10" y="36" width="20" height="4.5" rx="1.5" fill="#32363e"/>
+    </g>
+    <g transform="translate(298, 0)">
+      <rect x="-7" y="34" width="14" height="96" rx="2" fill="url(#ironPost)"/>
+      <circle cx="0" cy="27" r="8.5" fill="url(#ironPost)"/>
+      <rect x="-10" y="36" width="20" height="4.5" rx="1.5" fill="#32363e"/>
+    </g>
+    <g transform="translate(470, 0)">
+      <rect x="-7" y="34" width="14" height="96" rx="2" fill="url(#ironPost)"/>
+      <circle cx="0" cy="27" r="8.5" fill="url(#ironPost)"/>
+      <rect x="-10" y="36" width="20" height="4.5" rx="1.5" fill="#32363e"/>
+    </g>
+    <g transform="translate(608, 0)">
+      <rect x="-7" y="34" width="14" height="96" rx="2" fill="url(#ironPost)"/>
+      <circle cx="0" cy="27" r="8.5" fill="url(#ironPost)"/>
+      <rect x="-10" y="36" width="20" height="4.5" rx="1.5" fill="#32363e"/>
+    </g>
+    <g transform="translate(746, 0)">
+      <rect x="-7" y="34" width="14" height="96" rx="2" fill="url(#ironPost)"/>
+      <circle cx="0" cy="27" r="8.5" fill="url(#ironPost)"/>
+      <rect x="-10" y="36" width="20" height="4.5" rx="1.5" fill="#32363e"/>
+    </g>
+  </g>
+
+  <!-- Stone stoop plinth ledges under the 5 navigation slots -->
+  <g fill="url(#plinthStone)" stroke="#532d19" stroke-width="1.5">
+    <rect x="40" y="103" width="102" height="16" rx="4"/>
+    <rect x="178" y="103" width="102" height="16" rx="4"/>
+    <rect x="318" y="101" width="132" height="18" rx="5"/>
+    <rect x="488" y="103" width="102" height="16" rx="4"/>
+    <rect x="626" y="103" width="102" height="16" rx="4"/>
+  </g>
+
+  <!-- Little corner greenery bushes at bottom-left and bottom-right -->
+  <g fill="#356e3c">
+    <circle cx="10" cy="128" r="14"/>
+    <circle cx="24" cy="136" r="12" fill="#295930"/>
+    <circle cx="758" cy="128" r="14"/>
+    <circle cx="744" cy="136" r="12" fill="#295930"/>
+  </g>
+</svg>

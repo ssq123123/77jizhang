@@ -1,0 +1,1078 @@
+/* Theme 05 ("白雪与独角兽号藏宝图" · theme-unicorn-chart-log) — Home (#home) & Bottom Navigation (#primary-navigation) Ultra-HD (@3x Retina) Rebuild.
+   Every selector is strictly scoped under html[data-ledger-theme="theme-unicorn-chart-log"]. */
+
+html[data-ledger-theme="theme-unicorn-chart-log"] {
+  --uu: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --uc-canvas: #f5ecda;
+  --uc-parchment: #fbf3df;
+  --uc-parchment-deep: #edd8a8;
+  --uc-mahogany: #68351a;
+  --uc-mahogany-dark: #431f0d;
+  --uc-brass: #ddb255;
+  --uc-crimson: #be2b20;
+  --uc-chart-ink: #19140e;
+  --uc-header-art: url('../assets/home-chart/harbour-study.webp');
+  --uc-nav-h: max(50px, calc(96 * var(--uu)));
+  --budget-nav-clearance: calc(var(--uc-nav-h) + 1.8rem);
+}
+
+/* ---------- 1. Scenic Harbor Study Window Header ---------- */
+html[data-ledger-theme="theme-unicorn-chart-log"] .tab-window.home-window {
+  --home-status-scene-content: none;
+  --home-status-scene-depth: 0px;
+  --home-status-tint: rgba(28, 18, 10, 0.18);
+  --hub-wash: var(--uc-canvas);
+  background:
+    var(--home-status-scrim),
+    var(--uc-header-art) center top / min(100%, var(--native-page-max-width, 560px)) auto no-repeat,
+    var(--uc-canvas);
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] .tab-window.home-window::before {
+  z-index: 1;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] .native-app .tab-window.home-window > #home.service-home,
+html[data-ledger-theme="theme-unicorn-chart-log"] .tab-window.home-window > #home.service-home {
+  top: 0;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home.service-home {
+  --hub-edge: calc(16 * var(--uu));
+  --hub-gap: calc(12 * var(--uu));
+  background: var(--uc-canvas);
+  color: var(--uc-chart-ink);
+  scroll-padding-top: calc(var(--home-status-inset, 0px) + var(--hub-search-height, 4.4rem) + .25rem);
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .uc-window-header {
+  display: block;
+  inline-size: 100%;
+  block-size: max(0px, calc(352 * var(--uu) - var(--home-status-inset, 0px)));
+  background: var(--uc-header-art) center bottom / 100% auto no-repeat;
+  pointer-events: none;
+}
+
+/* ---------- 2. Mahogany-and-Brass Search Plaque & Quick Rail ---------- */
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-search-zone {
+  top: var(--home-status-inset, 0px);
+  padding: 0 var(--hub-edge) calc(6 * var(--uu));
+  gap: calc(9 * var(--uu));
+  background:
+    linear-gradient(
+      180deg,
+      #5c2e16 0px,
+      #46200e calc(36 * var(--uu)),
+      #251006 calc(36 * var(--uu)),
+      #251006 calc(38.5 * var(--uu)),
+      var(--uc-canvas) calc(38.5 * var(--uu)),
+      var(--uc-canvas) 100%
+    );
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-search-capsule {
+  position: relative;
+  min-height: max(36px, calc(70 * var(--uu)));
+  padding: calc(7 * var(--uu)) calc(12 * var(--uu)) calc(7 * var(--uu)) calc(58 * var(--uu));
+  gap: calc(9 * var(--uu));
+  border: calc(2.4 * var(--uu)) solid #221208;
+  border-radius: calc(14 * var(--uu));
+  background:
+    radial-gradient(circle calc(2.8 * var(--uu)) at calc(11 * var(--uu)) calc(11 * var(--uu)), #fff1ab 45%, #231208 55%, transparent 72%),
+    radial-gradient(circle calc(2.8 * var(--uu)) at calc(100% - 11 * var(--uu)) calc(11 * var(--uu)), #fff1ab 45%, #231208 55%, transparent 72%),
+    radial-gradient(circle calc(2.8 * var(--uu)) at calc(11 * var(--uu)) calc(100% - 11 * var(--uu)), #fff1ab 45%, #231208 55%, transparent 72%),
+    radial-gradient(circle calc(2.8 * var(--uu)) at calc(100% - 11 * var(--uu)) calc(100% - 11 * var(--uu)), #fff1ab 45%, #231208 55%, transparent 72%),
+    linear-gradient(180deg, #ecd189 0%, #d4a64d 45%, #b3832c 100%);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 250, 224, 0.78),
+    0 calc(4 * var(--uu)) calc(8 * var(--uu)) rgba(42, 22, 10, 0.24);
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-omni-icon {
+  position: absolute;
+  left: calc(-14 * var(--uu));
+  top: 58%;
+  transform: translateY(-50%);
+  z-index: 3;
+  inline-size: max(42px, calc(88 * var(--uu)));
+  block-size: max(42px, calc(88 * var(--uu)));
+  border-radius: 0;
+  background: transparent url('../assets/home-chart/magnifying-glass.svg') center / contain no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-omni-icon svg,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-rail-face svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-omni-copy b {
+  color: #1b1611;
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-omni-copy {
+  display: block;
+  min-height: max(26px, calc(52 * var(--uu)));
+  line-height: max(22px, calc(48 * var(--uu)));
+  padding: 0 calc(14 * var(--uu)) 0 calc(26 * var(--uu));
+  border-radius: calc(9 * var(--uu));
+  border: calc(2 * var(--uu)) solid #2d1c0e;
+  background: linear-gradient(180deg, #f3ecdc 0%, #fdfaf2 24%, #faf6ea 100%);
+  box-shadow: inset 0 calc(2 * var(--uu)) calc(3 * var(--uu)) rgba(72, 48, 24, 0.14);
+  font-size: max(10.5px, calc(21.5 * var(--uu)));
+  letter-spacing: -0.015em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-omni-cta {
+  height: max(26px, calc(52 * var(--uu)));
+  padding: 0 calc(20 * var(--uu));
+  border-radius: calc(9 * var(--uu));
+  border: calc(2 * var(--uu)) solid #280c07;
+  background: linear-gradient(180deg, #da3c2e 0%, #bd281d 56%, #981b12 100%);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 198, 184, 0.52),
+    0 calc(2 * var(--uu)) 0 rgba(48, 18, 8, 0.25);
+  color: #fffdf8;
+  font-size: max(11.5px, calc(23.5 * var(--uu)));
+  font-weight: 860;
+  letter-spacing: 0.03em;
+  text-shadow: 0 1.2px 1.5px rgba(32, 6, 3, 0.65);
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-quick-rail {
+  display: flex;
+  align-items: center;
+  gap: calc(8 * var(--uu));
+  padding: 0 calc(4 * var(--uu));
+  overflow-x: auto;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-rail-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: max(20px, calc(39 * var(--uu)));
+  padding: 0 calc(16 * var(--uu));
+  margin-right: calc(2 * var(--uu));
+  background: transparent url('../assets/home-chart/crimson-tag.svg') center / 100% 100% no-repeat;
+  color: #fffcf5;
+  font-size: max(10.5px, calc(21 * var(--uu)));
+  font-weight: 860;
+  letter-spacing: 0.03em;
+  opacity: 1;
+  text-shadow: 0 1px 1.5px rgba(30, 6, 3, 0.6);
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-rail-chip {
+  flex: 1 1 auto;
+  justify-content: center;
+  min-height: max(21px, calc(40 * var(--uu)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-rail-face {
+  width: 100%;
+  justify-content: center;
+  height: max(20px, calc(39 * var(--uu)));
+  padding: 0 calc(12 * var(--uu));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-chart/parchment-tag.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: #1f170e;
+  font-size: max(10px, calc(19.5 * var(--uu)));
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+/* ---------- 3. Four Torn-Edge Antique Parchment Primary Cards ---------- */
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-primary {
+  padding: calc(2 * var(--uu)) var(--hub-edge) calc(8 * var(--uu));
+  gap: calc(8 * var(--uu));
+  background: var(--uc-canvas);
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-service {
+  min-height: 0;
+  padding: 0;
+  border-radius: calc(8 * var(--uu));
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-primary .hub-service {
+  justify-content: space-between;
+  gap: calc(2 * var(--uu));
+  padding: calc(8 * var(--uu)) calc(8 * var(--uu)) calc(11 * var(--uu));
+  background: transparent url('../assets/home-chart/parchment-card.svg') center / 100% 100% no-repeat;
+  color: var(--uc-chart-ink);
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-primary .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 158 / 118;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-primary .hub-icon > img {
+  width: 96%;
+  height: 98%;
+  object-fit: contain;
+  filter: drop-shadow(0 1.5px 2px rgba(42, 26, 10, 0.14));
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-primary .hub-label {
+  color: #19140e;
+  font-size: max(13px, calc(26.5 * var(--uu)));
+  font-weight: 880;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-badge:not([hidden]) {
+  z-index: 3;
+  top: 0;
+  right: 4%;
+  left: auto;
+  min-width: max(16px, calc(30 * var(--uu)));
+  height: max(16px, calc(30 * var(--uu)));
+  padding: 0 calc(6 * var(--uu));
+  border: 1.5px solid #fff7e2;
+  background: linear-gradient(180deg, #d8382c, #9b1d14);
+  color: #ffffff;
+  box-shadow: 0 2px 4px rgba(32, 10, 4, 0.38);
+}
+
+/* ---------- 4. Ocean-Blue Nautical Chart 5x2 Services Board ---------- */
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-body {
+  min-height: 0;
+  padding: 0 var(--hub-edge) calc(var(--budget-nav-clearance) + .45rem);
+  border: 0;
+  border-radius: 0;
+  background: var(--uc-canvas);
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-services {
+  position: relative;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: start;
+  column-gap: calc(6 * var(--uu));
+  row-gap: calc(6 * var(--uu));
+  margin: 0 calc(-1 * var(--hub-edge)) calc(6 * var(--uu));
+  padding: calc(20 * var(--uu)) calc(94 * var(--uu)) calc(52 * var(--uu)) calc(62 * var(--uu));
+  background: transparent url('../assets/home-chart/nautical-chart.svg') center / 100% 100% no-repeat;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-services .hub-service {
+  justify-content: flex-start;
+  gap: calc(2 * var(--uu));
+  min-width: 0;
+  color: #152128;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-services .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 118 / 98;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-services .hub-icon > img {
+  width: 96%;
+  height: 96%;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 3px rgba(18, 44, 58, 0.22));
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-services .hub-label {
+  color: #141f26;
+  font-size: clamp(10px, calc(20.5 * var(--uu)), 13.5px);
+  font-weight: 840;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  text-shadow:
+    0 1px 0 rgba(255, 252, 242, 0.85),
+    0 0 4px rgba(226, 244, 250, 0.65);
+}
+
+/* ---------- 5. Torn Antique Treasure-Map Wallet Cockpit (#hub-month-budget) ---------- */
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-cockpit {
+  margin: 0 calc(-4 * var(--uu)) calc(6 * var(--uu));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home #hub-month-budget,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-cockpit-stage.is-over {
+  position: relative;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-chart/treasure-cockpit.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-stage-btn {
+  position: relative;
+  padding: calc(18 * var(--uu)) calc(26 * var(--uu)) calc(17 * var(--uu));
+  border: 0;
+  background: transparent;
+  color: var(--uc-chart-ink);
+}
+
+/* Eyebrow: Title Plaque + Steady Parchment Pill + Total Budget Pill */
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-stage-eyebrow {
+  flex-wrap: nowrap;
+  gap: calc(8 * var(--uu));
+  margin-bottom: calc(8 * var(--uu));
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-eyebrow-left {
+  gap: calc(8 * var(--uu));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-stage-title {
+  display: inline-flex;
+  align-items: center;
+  padding: calc(4 * var(--uu)) calc(12 * var(--uu));
+  border: calc(1.6 * var(--uu)) solid #4b361a;
+  border-radius: calc(6 * var(--uu));
+  background: linear-gradient(180deg, #f3dfae 0%, #e7cd92 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 251, 236, 0.72);
+  color: #16110b;
+  font-size: max(13.5px, calc(28 * var(--uu)));
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-status-chip {
+  height: max(19px, calc(35 * var(--uu)));
+  padding: 0 calc(12 * var(--uu));
+  gap: calc(6 * var(--uu));
+  border-radius: 999px;
+  font-size: max(9.5px, calc(18.5 * var(--uu)));
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-status-chip.is-mint {
+  border: calc(1.5 * var(--uu)) solid #624c2b;
+  background: linear-gradient(180deg, #fdf7e6 0%, #f3e4be 100%);
+  color: #1f170e;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-status-chip.is-mint i {
+  inline-size: max(6px, calc(11 * var(--uu)));
+  block-size: max(6px, calc(11 * var(--uu)));
+  background: #c92d21;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-status-chip.is-butter {
+  border: calc(1.5 * var(--uu)) solid #9e6d1f;
+  background: #fdefc6;
+  color: #6b4307;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-status-chip.is-danger {
+  border: calc(1.5 * var(--uu)) solid #8d1c14;
+  background: #fde5e0;
+  color: #9e1e15;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-stage-total {
+  margin-inline-start: auto;
+  height: max(19px, calc(35 * var(--uu)));
+  padding: 0 calc(10 * var(--uu)) 0 calc(13 * var(--uu));
+  gap: calc(3 * var(--uu));
+  border: calc(1.5 * var(--uu)) solid #624c2b;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fdf7e6 0%, #f3e4be 100%);
+  color: #231a10;
+  font-size: max(10.5px, calc(20.5 * var(--uu)));
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-stage-total b {
+  color: #140f0a;
+  font-weight: 880;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-stage-total svg {
+  width: calc(20 * var(--uu));
+  height: calc(20 * var(--uu));
+  color: #3d2c19;
+}
+
+/* Two-Column Treasure Map Hero: Stacked Figures Left | Wide Unicorn Ship + Snowy Right */
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-cp-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+  grid-template-rows: auto auto;
+  align-items: center;
+  column-gap: calc(4 * var(--uu));
+  row-gap: calc(8 * var(--uu));
+  margin: calc(4 * var(--uu)) 0 calc(4 * var(--uu));
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-hero-main {
+  grid-column: 1;
+  grid-row: 1;
+  z-index: 2;
+  padding-inline-start: calc(6 * var(--uu));
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-hero-caption {
+  margin-bottom: calc(2 * var(--uu));
+  color: #241b12;
+  font-size: max(11px, calc(22 * var(--uu)));
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-hero-figure,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-safe-val {
+  font-variant-numeric: tabular-nums;
+  line-height: 1.02;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: #14100b;
+  font-size: max(23px, calc(52 * var(--uu)));
+  font-weight: 900;
+  letter-spacing: -0.03em;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-hero-figure.is-long .hub-fig-sym,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-hero-figure.is-long .hub-fig-int,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-hero-figure.is-long .hub-fig-dec {
+  font-size: max(18px, calc(38 * var(--uu)));
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-hero-figure.is-danger .hub-fig-sym,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-hero-figure.is-danger .hub-fig-int,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-hero-figure.is-danger .hub-fig-dec {
+  color: #b8261c;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-safe-plinth {
+  grid-column: 1;
+  grid-row: 2;
+  z-index: 2;
+  min-width: 0;
+  padding: 0 0 0 calc(6 * var(--uu));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-safe-top {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0;
+  margin-bottom: calc(2 * var(--uu));
+  color: #241b12;
+  font-size: max(10.5px, calc(21 * var(--uu)));
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-safe-top em.is-warn {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-style: normal;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.08em;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-safe-val {
+  justify-content: flex-start;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #14100b;
+  font-size: max(19px, calc(41 * var(--uu)));
+  font-weight: 900;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-clay-art,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-stage-btn.is-unconfigured .hub-unconf-art {
+  content: url('../assets/home-chart/unicorn-voyage.webp');
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-clay-art,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-stage-btn:has(.hub-hero-figure.is-long) .hub-clay-art {
+  display: block !important;
+  position: relative;
+  grid-column: 2;
+  grid-row: 1 / 3;
+  justify-self: end;
+  width: 108%;
+  max-width: calc(396 * var(--uu));
+  height: calc(204 * var(--uu));
+  max-height: none;
+  margin: calc(-14 * var(--uu)) calc(-8 * var(--uu)) calc(-28 * var(--uu)) calc(-20 * var(--uu));
+  object-fit: contain;
+  filter: drop-shadow(0 2px 4px rgba(38, 24, 10, 0.14));
+  pointer-events: none;
+}
+
+/* Red Dashed Sea-Route (20°37'N  o---o---o---X) + "今日 XX%" Flag + Centered Parchment Story Ribbon */
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .toy25-calendar-fill,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-ruler-burn,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-ruler-reserved,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-pin-dot {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-ruler-block {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: calc(6 * var(--uu));
+  padding-top: calc(10 * var(--uu));
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-ruler-wrap {
+  position: relative;
+  height: max(22px, calc(44 * var(--uu)));
+  margin: 0 calc(8 * var(--uu)) 0 calc(54 * var(--uu));
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-ruler-wrap::before {
+  content: "20°37'N";
+  position: absolute;
+  left: calc(-48 * var(--uu));
+  top: calc(-10 * var(--uu));
+  color: #1c150e;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: max(10.5px, calc(20.5 * var(--uu)));
+  font-weight: 700;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-ruler-track {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-chart/treasure-route.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-ruler-pin {
+  position: absolute;
+  z-index: 3;
+  left: 52% !important;
+  top: calc(-10 * var(--uu));
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-pin-tag {
+  position: relative;
+  margin: 0;
+  padding: calc(3 * var(--uu)) calc(12 * var(--uu));
+  border: calc(2.2 * var(--uu)) solid #c8291e;
+  border-radius: calc(7 * var(--uu));
+  background: #fffdf6;
+  box-shadow: 0 2px 4px rgba(48, 22, 10, 0.16);
+  color: #c4251b;
+  font-size: max(10px, calc(19.5 * var(--uu)));
+  font-weight: 880;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-pin-tag::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: calc(-6 * var(--uu));
+  transform: translateX(-50%) rotate(45deg);
+  width: calc(8 * var(--uu));
+  height: calc(8 * var(--uu));
+  background: #fffdf6;
+  border-right: calc(2.2 * var(--uu)) solid #c8291e;
+  border-bottom: calc(2.2 * var(--uu)) solid #c8291e;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-story-row {
+  align-self: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  min-height: max(21px, calc(40 * var(--uu)));
+  padding: calc(4 * var(--uu)) calc(24 * var(--uu));
+  gap: 0.22rem;
+  border: calc(1.5 * var(--uu)) solid #6e5735;
+  border-radius: calc(6 * var(--uu));
+  background: linear-gradient(180deg, #f7ebd0 0%, #ead6a6 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 252, 240, 0.72);
+  color: #1c150e;
+  font-size: max(10px, calc(19.5 * var(--uu)));
+  font-weight: 760;
+  line-height: 1.2;
+  white-space: nowrap;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-story-row b,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-story-row .is-sky b,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-story-row .is-coral b {
+  color: #140f0a;
+  font-weight: 880;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-story-row small,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-story-sep {
+  color: #3f3121;
+  font-size: inherit;
+}
+
+/* Pending Tasks Dock (when tasks exist) */
+html[data-ledger-theme="theme-unicorn-chart-log"] #home #hub-cockpit-seam {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home #hub-tasks-dock {
+  margin: calc(8 * var(--uu)) calc(4 * var(--uu)) 0;
+  padding: calc(12 * var(--uu)) calc(16 * var(--uu));
+  border: calc(1.8 * var(--uu)) solid #523b1e;
+  border-radius: calc(12 * var(--uu));
+  background: linear-gradient(180deg, #fbf3df 0%, #f1e1b8 100%);
+  box-shadow: 0 3px 8px rgba(56, 36, 14, 0.14);
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-dock-row {
+  background: rgba(255, 252, 244, 0.72);
+  border-color: #d7c59d;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-dock-ico {
+  background: transparent;
+  box-shadow: none;
+}
+
+/* ---------- 6. Brass-Ring-Bound Logbook Ongoing Channel (#hub-channel) ---------- */
+html[data-ledger-theme="theme-unicorn-chart-log"] #home.service-home .hub-channel {
+  position: relative;
+  margin: 0 calc(-4 * var(--uu));
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home.service-home .hub-sticky-head {
+  position: relative;
+  top: auto;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: calc(8 * var(--uu));
+  min-height: max(30px, calc(58 * var(--uu)));
+  margin: 0 0 calc(7 * var(--uu)) calc(18 * var(--uu));
+  padding: calc(5 * var(--uu)) calc(8 * var(--uu)) calc(5 * var(--uu)) calc(24 * var(--uu));
+  border: calc(1.9 * var(--uu)) solid #3a2713;
+  border-radius: calc(10 * var(--uu));
+  background: linear-gradient(180deg, #faf2de 0%, #efe0bb 100%);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 253, 245, 0.8),
+    0 2px 5px rgba(52, 34, 14, 0.12);
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home.service-home .hub-sticky-head::before {
+  content: "";
+  position: absolute;
+  left: calc(-22 * var(--uu));
+  top: 50%;
+  transform: translateY(-50%);
+  width: calc(44 * var(--uu));
+  height: calc(32 * var(--uu));
+  background: transparent url('../assets/home-chart/logbook-ring.svg') center / contain no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home.service-home .hub-channel::after {
+  content: "";
+  position: absolute;
+  z-index: 3;
+  left: calc(-4 * var(--uu));
+  top: calc(65 * var(--uu) + 9 * var(--uu));
+  width: calc(44 * var(--uu));
+  height: calc(32 * var(--uu));
+  background: transparent url('../assets/home-chart/logbook-ring.svg') center / contain no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home.service-home .hub-crown {
+  flex: none;
+  margin: 0;
+  padding: calc(6 * var(--uu)) calc(18 * var(--uu));
+  border: calc(1.8 * var(--uu)) solid #2a0d08;
+  border-radius: calc(8 * var(--uu));
+  background: linear-gradient(180deg, #cc3428 0%, #ab2117 100%);
+  box-shadow: inset 0 0 0 1.2px rgba(250, 222, 168, 0.55);
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home.service-home .hub-crown-title {
+  color: #fffcf5;
+  font-size: max(12px, calc(24.5 * var(--uu)));
+  font-weight: 880;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  text-shadow: 0 1px 1.5px rgba(28, 5, 2, 0.65);
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home.service-home .hub-crown-actions {
+  display: none;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home.service-home .hub-seg-bar {
+  flex: 1 1 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1.48fr;
+  gap: calc(6 * var(--uu));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home.service-home .hub-seg-btn {
+  min-width: 0;
+  min-height: max(22px, calc(42 * var(--uu)));
+  height: max(22px, calc(42 * var(--uu)));
+  padding: 0 calc(4 * var(--uu));
+  border: calc(1.6 * var(--uu)) solid #594325;
+  border-radius: calc(8 * var(--uu));
+  background: linear-gradient(180deg, #fcf5e4 0%, #eedbb0 100%);
+  color: #21180f;
+  font-size: max(10px, calc(19.5 * var(--uu)));
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  border-color: #35210d;
+  background: linear-gradient(180deg, #f8df9c 0%, #e6c372 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 252, 235, 0.85);
+  color: #150f08;
+  font-weight: 900;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+/* Ring-Bound Logbook Motto Strip (#hub-feed::before) & Ongoing Cards */
+html[data-ledger-theme="theme-unicorn-chart-log"] #home.service-home .hub-feed {
+  display: flex;
+  flex-direction: column;
+  gap: calc(10 * var(--uu));
+  padding: 0 0 calc(8 * var(--uu)) calc(18 * var(--uu));
+  border: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home.service-home .hub-feed::before {
+  content: "马林斯派克宫修缮与环球航行基金 · 像名记者一样严谨核实每一笔开销";
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: max(26px, calc(50 * var(--uu)));
+  height: auto;
+  padding: calc(6 * var(--uu)) calc(14 * var(--uu)) calc(6 * var(--uu)) calc(24 * var(--uu));
+  border: calc(1.9 * var(--uu)) solid #3a2713;
+  border-radius: calc(10 * var(--uu));
+  background: linear-gradient(180deg, #faf2de 0%, #efe0bb 100%);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 253, 245, 0.8),
+    0 2px 5px rgba(52, 34, 14, 0.12);
+  color: #19130d;
+  font-size: max(10px, calc(20.5 * var(--uu)));
+  font-weight: 860;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+  white-space: normal;
+  text-align: center;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-spotlight,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-ed-sheet,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-gauge-card,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-stage-hero,
+html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-empty-stage {
+  border: 1.6px solid #6e5735;
+  border-radius: calc(12 * var(--uu));
+  background: linear-gradient(180deg, #fdf7e7 0%, #f5e8c8 100%);
+  box-shadow: 0 2px 6px rgba(56, 38, 16, 0.1);
+}
+
+/* ---------- 7. Mahogany Ship-Cabin Timber Bottom Navigation Dock ---------- */
+html[data-ledger-theme="theme-unicorn-chart-log"] #primary-navigation.bottom-nav.budget-nav,
+html[data-ledger-theme="theme-unicorn-chart-log"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.16fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--uc-nav-h);
+  bottom: 0;
+  padding: 0 calc(10 * var(--uu)) max(2px, var(--safe-bottom, 0px));
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-chart/ship-dock.svg') center top / 100% 100% no-repeat;
+  box-shadow: 0 -4px 14px rgba(28, 12, 4, 0.34);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #primary-navigation .nav-item,
+html[data-ledger-theme="theme-unicorn-chart-log"] #primary-navigation .nav-item[aria-current] {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #1c140d;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-unicorn-chart-log"] #primary-navigation .nav-item .nav-face::before,
+html[data-ledger-theme="theme-unicorn-chart-log"] #primary-navigation [data-tab="settings"][aria-current="page"] .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(1 * var(--uu));
+  width: 100%;
+  height: 100%;
+  padding: 0 calc(3 * var(--uu)) calc(5 * var(--uu));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #primary-navigation .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(32px, calc(68 * var(--uu)));
+  height: max(32px, calc(68 * var(--uu)));
+  margin-top: calc(-24 * var(--uu));
+  stroke: none;
+  fill: none;
+  filter: drop-shadow(0 2px 4px rgba(22, 8, 2, 0.58));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #primary-navigation [data-tab="home"] .nav-face > svg {
+  width: max(35px, calc(74 * var(--uu)));
+  height: max(35px, calc(74 * var(--uu)));
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #primary-navigation #manual-add {
+  z-index: 2;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(42px, calc(88 * var(--uu)));
+  height: max(42px, calc(88 * var(--uu)));
+  margin-top: calc(-36 * var(--uu));
+  overflow: visible;
+  filter: drop-shadow(0 3px 6px rgba(22, 8, 2, 0.68));
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #primary-navigation .nav-face > span,
+html[data-ledger-theme="theme-unicorn-chart-log"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+  position: static;
+  inset: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: max(44px, calc(104 * var(--uu)));
+  height: max(16px, calc(30 * var(--uu)));
+  margin: calc(-4 * var(--uu)) 0 0;
+  padding: 0 calc(10 * var(--uu));
+  border-radius: calc(6 * var(--uu));
+  border: calc(1.6 * var(--uu)) solid #281307;
+  background: linear-gradient(180deg, #faf2df 0%, #ead4a3 100%);
+  box-shadow:
+    0 0 0 calc(1.2 * var(--uu)) #cda148,
+    0 2px 3px rgba(20, 8, 2, 0.45);
+  opacity: 1;
+  clip-path: none;
+  transform: none;
+  color: #19120b;
+  font-size: max(10px, calc(20.5 * var(--uu)));
+  font-weight: 880;
+  line-height: 1;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-unicorn-chart-log"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+  background: linear-gradient(180deg, #fff9ea 0%, #f6df9e 100%);
+  box-shadow:
+    0 0 0 calc(1.5 * var(--uu)) #ecc362,
+    0 2px 5px rgba(20, 8, 2, 0.55);
+  color: #120c06;
+}
+
+/* ---------- 8. Narrow 320px Viewport Adaptations (Zero Overflow) ---------- */
+@media (max-width: 365px) {
+  html[data-ledger-theme="theme-unicorn-chart-log"] #home .uc-window-header {
+    block-size: max(0px, calc(262 * var(--uu) - var(--home-status-inset, 0px)));
+  }
+  html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-omni-icon {
+    left: -6px;
+    inline-size: 38px;
+    block-size: 38px;
+  }
+  html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-search-capsule {
+    padding-inline: 24px 6px;
+    gap: 5px;
+  }
+  html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-omni-copy {
+    padding-inline: 14px 8px;
+    font-size: 9.8px;
+  }
+  html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-omni-cta {
+    padding-inline: 8px;
+    font-size: 10.5px;
+  }
+  html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-services {
+    column-gap: calc(4 * var(--uu));
+    padding: 8px 36px 24px 24px;
+  }
+  html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-services .hub-label {
+    font-size: 9px;
+  }
+  html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-clay-art {
+    width: 100%;
+    max-width: 150px;
+    height: 86px;
+    margin: -8px -4px -16px -10px;
+  }
+  html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-stage-eyebrow {
+    flex-wrap: wrap;
+    margin-bottom: 3px;
+  }
+  html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-stage-btn {
+    padding: 8px 12px;
+  }
+  html[data-ledger-theme="theme-unicorn-chart-log"] #home .hub-story-row {
+    padding-inline: 10px;
+    font-size: 9.2px;
+  }
+  html[data-ledger-theme="theme-unicorn-chart-log"] #home.service-home .hub-crown {
+    padding-inline: 7px;
+  }
+  html[data-ledger-theme="theme-unicorn-chart-log"] #home.service-home .hub-crown-title {
+    font-size: 10.5px;
+  }
+  html[data-ledger-theme="theme-unicorn-chart-log"] #home.service-home .hub-seg-btn {
+    font-size: 9px;
+    padding-inline: 2px;
+  }
+  html[data-ledger-theme="theme-unicorn-chart-log"] #home.service-home .hub-channel::after {
+    top: calc(65 * var(--uu) + 14px);
+  }
+  html[data-ledger-theme="theme-unicorn-chart-log"] #home.service-home .hub-feed::before {
+    content: "马林斯派克宫修缮与环球航行基金\A像名记者一样严谨核实每一笔开销";
+    white-space: pre-line;
+    font-size: 10px;
+    line-height: 1.36;
+    letter-spacing: 0;
+    padding: 6px 14px 6px 18px;
+  }
+  html[data-ledger-theme="theme-unicorn-chart-log"] #primary-navigation .nav-face > span,
+  html[data-ledger-theme="theme-unicorn-chart-log"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+    min-width: 38px;
+    padding-inline: 5px;
+    font-size: 9.5px;
+  }
+}

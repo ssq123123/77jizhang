@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 724 54" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="chWood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ECC793"/>
+      <stop offset="55%" stop-color="#D4A366"/>
+      <stop offset="100%" stop-color="#B07A3D"/>
+    </linearGradient>
+  </defs>
+  <path d="M12,3 L712,3 C718,3 722,8 722,15 L720,39 C720,46 716,51 709,51 L14,51 C7,51 2,46 2,39 L3,15 C3,8 7,3 12,3 Z"
+        fill="url(#chWood)" stroke="#5E3614" stroke-width="2.2"/>
+  <path d="M18,8 L706,8" stroke="#FFF6DF" stroke-width="1.8" opacity="0.65"/>
+  <path d="M22,44 Q360,39 702,44" fill="none" stroke="#8C5422" stroke-width="1.4" opacity="0.45"/>
+</svg>

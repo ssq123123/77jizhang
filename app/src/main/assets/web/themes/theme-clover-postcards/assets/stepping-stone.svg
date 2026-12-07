@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 188 63" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="clover-side" x2=".08" y2="1">
+      <stop stop-color="#d8a392"/><stop offset=".38" stop-color="#f4cfb4"/><stop offset=".84" stop-color="#f8e5c7"/><stop offset="1" stop-color="#dec4a7"/>
+    </linearGradient>
+    <filter id="clover-grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".29 .4" numOctaves="3" seed="6"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feBlend in2="SourceGraphic" mode="soft-light"/>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+  <g filter="url(#clover-grain)">
+    <path d="M12 11Q37 0 78 4L141 3Q167 4 177 11L185 38Q186 51 172 54Q131 59 100 60L42 58Q13 58 3 51L5 27Z" fill="url(#clover-side)" stroke="#ceae91" stroke-width="1.2"/>
+    <path d="M12 11Q29 4 77 4L139 3Q159 4 176 10L165 19Q126 23 88 20L40 22Q13 21 8 18Z" fill="#f4ddd0" stroke="#d7b3a5" stroke-width="1"/>
+    <path d="m17 24-4 10 2 10m152-19 3 6-1 12m-116 12 26 2 10-1" fill="none" stroke="#d2b39a" stroke-width="1.1" stroke-linecap="round"/>
+  </g>
+</svg>

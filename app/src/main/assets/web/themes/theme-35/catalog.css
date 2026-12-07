@@ -1,0 +1,11 @@
+#theme-list .court35-card {position:relative;isolation:isolate;display:flex;align-items:center;justify-content:space-between;gap:.45rem;overflow:hidden;border:1px solid #debe92;border-radius:1.2rem;padding:.72rem 1rem;color:#28202a;text-align:start;background:linear-gradient(100deg,#fffaf0 18%,#fff6e4ed 56%,#fff3d928),url('assets/court-frieze-1x.webp') 50% 72%/cover;box-shadow:inset 0 0 0 .18rem #fff7de;}
+.court35-card>div {display:grid;gap:.38rem;min-width:0;}
+.court35-card strong {font-size:1.05rem;color:#242c43;}
+.court35-card b {display:inline-block;border-radius:1rem;color:#6a440b;background:#f7e5b8;padding:.12em .63em;font-size:.7rem;}
+.court35-card [hidden] {display:none;}
+.court35-card>img {inline-size:clamp(4.7rem,27%,8rem);block-size:4.55rem;object-fit:contain;object-position:bottom;}
+#theme-preview[data-preview-theme="theme-35"] {background:linear-gradient(145deg,#fff3de,#fffdf9 40%,#e9eef7);}
+.court35-swatch {background:linear-gradient(115deg,#244c85 0 35%,#efc376 36% 65%,#ad403c 66%);}
+#t2-widget-wallpaper[data-preview-skin="ace_court"] :is(.t2-w-4x2,.t2-w-2x2) {background:linear-gradient(150deg,#fff6e5,#fffcf9 58%,#eaf0f8);border:1px solid #d7b783;box-shadow:inset .18rem 0 #35578a;}
+#t2-widget-wallpaper[data-preview-skin="ace_court"] .t2-w-plus-orb {background:transparent url('assets/objects/badge.webp') center/contain no-repeat;box-shadow:none;color:transparent;}
+#t2-widget-wallpaper[data-preview-skin="ace_court"] .t2-w-plus-orb>* {visibility:hidden;}

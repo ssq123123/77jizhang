@@ -1,0 +1,1073 @@
+/* Home artwork and typography use the 768px reference coordinate system. */
+html[data-ledger-theme="theme-xihong-chequebook"] {
+  --xh-ru:min(0.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --xh-ivory-paper:#f7f4e8;
+  --xh-cheque-ivory:#f8f5e9;
+  --xh-emerald:#365b40;
+  --xh-ink-hi:#11130e;
+  --xh-ink-mid:#33392e;
+  --xh-nav-dock-h:calc(106 * var(--xh-ru));
+  --xh-mansion-art:url("../assets/home-xihong/mansion-fountain.webp");
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] .tab-window.home-window {
+  --hub-wash:var(--xh-ivory-paper);
+  --home-status-scene-content:none;
+  --home-status-scene:none;
+  --home-status-tint:rgba(20,44,32,.12);
+  background:var(--home-status-scrim),var(--xh-mansion-art) center top / min(100%,var(--native-page-max-width,560px)) auto no-repeat,var(--xh-ivory-paper);
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] .home-window::after {
+  content:none!important;
+  display:none!important;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home.service-home {
+  --hub-edge:calc(24 * var(--xh-ru));
+  --hub-gap:calc(12 * var(--xh-ru));
+  --budget-nav-clearance:calc(var(--xh-nav-dock-h) + 1.5rem);
+  background:var(--xh-ivory-paper);
+  color:var(--xh-ink-hi);
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .xh-mansion-header {
+  display:block;
+  position:relative;
+  width:100%;
+  block-size:max(0px,calc(212 * var(--xh-ru) - var(--home-status-inset,0px)));
+  pointer-events:none;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .xh-mansion-header::after {
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  top:calc(212 * var(--xh-ru) - var(--home-status-inset,0px));
+  height:calc(36 * var(--xh-ru));
+  background:#204b2f;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .xh-mansion-header > img {
+  position:absolute;
+  inset:calc(0px - var(--home-status-inset,0px)) 0 auto;
+  width:100%;
+  height:calc(212 * var(--xh-ru));
+  max-width:none;
+  object-fit:fill;
+  filter:saturate(.83) brightness(.97);
+}
+
+/* Security-paper search stub. The live text remains outside the artwork. */
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-search-zone {
+  position:relative;
+  z-index:4;
+  isolation:isolate;
+  overflow:visible;
+  padding:0 var(--hub-edge) calc(4 * var(--xh-ru));
+  gap:calc(14 * var(--xh-ru));
+  background:transparent;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-search-capsule {
+  position:relative;
+  overflow:visible;
+  min-height:calc(90 * var(--xh-ru));
+  height:calc(90 * var(--xh-ru));
+  padding:calc(6 * var(--xh-ru)) calc(10 * var(--xh-ru)) calc(6 * var(--xh-ru)) calc(66 * var(--xh-ru));
+  gap:calc(10 * var(--xh-ru));
+  border:0;
+  border-radius:calc(7 * var(--xh-ru));
+  background:transparent url("../assets/home-xihong/cheque-search.svg") center / 100% 100% no-repeat;
+  box-shadow:0 1px 2px #2a372b40;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-omni-icon {
+  flex:none;
+  inline-size:calc(36 * var(--xh-ru));
+  block-size:calc(44 * var(--xh-ru));
+  border-radius:0;
+  background:transparent url("../assets/home-xihong/fountain-nib.webp") center / contain no-repeat;
+  color:transparent;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-omni-icon svg {
+  display:none;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-omni-copy b {
+  color:var(--xh-ink-hi);
+  font-size:calc(24.5 * var(--xh-ru));
+  font-weight:500;
+  letter-spacing:-.04em;
+  line-height:1.2;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-omni-cta {
+  position:relative;
+  z-index:2;
+  flex:none;
+  min-width:0;
+  width:calc(128 * var(--xh-ru));
+  height:calc(108 * var(--xh-ru));
+  margin:calc(-10 * var(--xh-ru)) calc(-4 * var(--xh-ru)) calc(-10 * var(--xh-ru)) 0;
+  padding:0;
+  border:0;
+  border-radius:0;
+  background:transparent url("../assets/home-xihong/wax-seal-cta.webp") center / 100% 100% no-repeat;
+  box-shadow:none;
+  color:#f3dc9c;
+  font-size:calc(26 * var(--xh-ru));
+  font-weight:600;
+  letter-spacing:.02em;
+  text-shadow:0 1px 1px #33080a;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-quick-rail {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:calc(12 * var(--xh-ru));
+  padding:0 calc(16 * var(--xh-ru)) 0 calc(24 * var(--xh-ru));
+  overflow:visible;
+  height:calc(46 * var(--xh-ru));
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-rail-label {
+  flex:none;
+  margin:0 calc(6 * var(--xh-ru)) 0 0;
+  color:var(--xh-ink-hi);
+  font-size:calc(29 * var(--xh-ru));
+  font-weight:700;
+  opacity:1;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-rail-face svg {
+  display:none;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-rail-chip {
+  flex:1 1 0;
+  min-width:0;
+  min-height:0;
+  height:calc(46 * var(--xh-ru));
+  padding:0;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-rail-chip:nth-child(3) {
+  flex-grow:.9;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-rail-face {
+  width:100%;
+  justify-content:center;
+  height:calc(46 * var(--xh-ru));
+  padding:0 calc(9 * var(--xh-ru));
+  border:0;
+  border-radius:0;
+  background:transparent url("../assets/home-xihong/coupon-chip.svg") center / 100% 100% no-repeat;
+  box-shadow:none;
+  color:var(--xh-ink-hi);
+  font-size:calc(24 * var(--xh-ru));
+  font-weight:600;
+  letter-spacing:-.025em;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-rail-face > span {
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+
+/* The four complete generated medallions include their own carved gold frames. */
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-primary {
+  align-items:start;
+  gap:0;
+  padding:calc(4 * var(--xh-ru)) var(--hub-edge) calc(12 * var(--xh-ru));
+  background:var(--xh-ivory-paper);
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-primary .hub-service {
+  position:relative;
+  gap:0;
+  min-height:0;
+  padding:0;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-primary .hub-icon {
+  position:relative;
+  width:90%;
+  height:auto;
+  aspect-ratio:1;
+  background:none;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-primary .hub-icon > img {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  filter:saturate(.85);
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-primary .hub-label {
+  position:relative;
+  z-index:2;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-width:calc(92 * var(--xh-ru));
+  height:calc(38 * var(--xh-ru));
+  margin-top:calc(-32 * var(--xh-ru));
+  padding:0 calc(12 * var(--xh-ru));
+  border:calc(1.5 * var(--xh-ru)) solid #927648;
+  border-radius:999px;
+  background:linear-gradient(#f8edcf,#f1dfb7);
+  box-shadow:inset 0 1px 0 #fff8e6;
+  color:var(--xh-ink-hi);
+  font-size:calc(28 * var(--xh-ru));
+  font-weight:700;
+  line-height:1.05;
+  white-space:nowrap;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-badge:not([hidden]) {
+  z-index:3;
+  top:4%;
+  left:auto;
+  right:6%;
+  border:1px solid #fff6dc;
+  background:#9e2422;
+  color:#fff;
+  box-shadow:0 1px 2px #30200a50;
+}
+
+/* Ten cells, matching the reference perforations and banknote mesh. */
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-body {
+  min-height:0;
+  padding:calc(2 * var(--xh-ru)) var(--hub-edge) var(--budget-nav-clearance);
+  border-radius:0;
+  background:var(--xh-ivory-paper);
+  box-shadow:none;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-services {
+  box-sizing:border-box;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  grid-template-rows:repeat(2,minmax(0,1fr));
+  align-items:stretch;
+  width:100%;
+  aspect-ratio:720 / 266;
+  margin:0 0 calc(14 * var(--xh-ru));
+  padding:calc(10 * var(--xh-ru)) calc(14 * var(--xh-ru));
+  column-gap:0;
+  row-gap:0;
+  border:0;
+  border-radius:0;
+  background:transparent url("../assets/home-xihong/perforated-sheet.svg") center / 100% 100% no-repeat;
+  box-shadow:0 1px 2px #38392735;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-services .hub-service {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:flex-end;
+  min-height:0;
+  height:100%;
+  padding:calc(2 * var(--xh-ru)) calc(3 * var(--xh-ru)) calc(5 * var(--xh-ru));
+  gap:calc(3 * var(--xh-ru));
+  border-radius:0;
+  background:transparent;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-services .hub-icon {
+  position:relative;
+  width:92%;
+  height:auto;
+  flex:1 1 auto;
+  min-height:0;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-services .hub-icon > img {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  filter:saturate(.84);
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-services .hub-label {
+  flex:none;
+  color:var(--xh-ink-hi);
+  font-size:calc(23.5 * var(--xh-ru));
+  font-weight:650;
+  line-height:1.18;
+  letter-spacing:-.035em;
+  white-space:nowrap;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-services [data-service="wishes"] .hub-icon {
+  width:68%;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-services [data-service="calendar"] .hub-icon {
+  width:76%;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-services [data-service="stats"] .hub-icon::after,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-services [data-service="cooling"] .hub-icon::after {
+  position:absolute;
+  bottom:calc(-2 * var(--xh-ru));
+  left:50%;
+  transform:translateX(-50%);
+  width:max-content;
+  max-width:100%;
+  padding:calc(1 * var(--xh-ru)) calc(5 * var(--xh-ru));
+  border:calc(.8 * var(--xh-ru)) solid #a08548;
+  border-radius:999px;
+  background:#f3dfaa;
+  color:#3e331e;
+  font-size:calc(9 * var(--xh-ru));
+  line-height:1.2;
+  white-space:nowrap;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-services [data-service="stats"] .hub-icon::after {
+  content:"不小心又赚了";
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-services [data-service="cooling"] .hub-icon::after {
+  content:"严禁违规玩币·冷静赚钱";
+}
+
+/* Monthly cheque: all budget amounts and the ruler percentage stay data-bound. */
+html[data-ledger-theme="theme-xihong-chequebook"] #home xihong-cheque-purse {
+  display:block;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-cockpit {
+  margin:0 0 calc(18 * var(--xh-ru));
+  border:0;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-cockpit-stage::before,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-cockpit-seam {
+  content:none!important;
+  display:none!important;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home #hub-month-budget {
+  position:relative;
+  overflow:visible;
+  border:0;
+  border-radius:0;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-cockpit-stage,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-cockpit-stage.is-over {
+  position:relative;
+  overflow:visible;
+  border:0;
+  border-radius:0;
+  background:transparent url("../assets/home-xihong/banknote-cockpit.svg") center / 100% 100% no-repeat;
+  box-shadow:0 2px 3px #34372a32;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-stage-btn {
+  position:relative;
+  min-height:calc(304 * var(--xh-ru));
+  padding:calc(22 * var(--xh-ru)) calc(26 * var(--xh-ru)) calc(22 * var(--xh-ru)) calc(64 * var(--xh-ru));
+  border:0;
+  background:transparent;
+  color:var(--xh-ink-hi);
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-stage-eyebrow {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:nowrap;
+  gap:calc(5 * var(--xh-ru));
+  height:calc(32 * var(--xh-ru));
+  margin:0 0 calc(14 * var(--xh-ru)) calc(-12 * var(--xh-ru));
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-eyebrow-left {
+  display:inline-flex;
+  align-items:center;
+  flex-wrap:nowrap;
+  gap:calc(10 * var(--xh-ru));
+  min-width:0;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-eyebrow-left::before {
+  content:"支票印";
+  flex:none;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  height:calc(29 * var(--xh-ru));
+  padding:0 calc(5 * var(--xh-ru));
+  background:transparent url("../assets/home-xihong/cheque-stamp-badge.svg") center / 100% 100% no-repeat;
+  color:#a83e39;
+  font-size:calc(20 * var(--xh-ru));
+  font-weight:600;
+  letter-spacing:.02em;
+  white-space:nowrap;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-stage-title {
+  color:var(--xh-ink-hi);
+  font-size:calc(29.5 * var(--xh-ru));
+  font-weight:700;
+  letter-spacing:-.03em;
+  white-space:nowrap;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-status-chip {
+  height:calc(27 * var(--xh-ru));
+  padding:0 calc(12 * var(--xh-ru));
+  gap:calc(5 * var(--xh-ru));
+  border-radius:999px;
+  font-size:calc(19 * var(--xh-ru));
+  font-weight:400;
+  letter-spacing:0;
+  white-space:nowrap;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-status-chip.is-mint {
+  background:#366548;
+  border:0;
+  color:#f7f4e8;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-status-chip.is-mint i {
+  inline-size:calc(9 * var(--xh-ru));
+  block-size:calc(9 * var(--xh-ru));
+  background:#fff;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-stage-total {
+  flex:none;
+  gap:calc(2 * var(--xh-ru));
+  color:var(--xh-ink-hi);
+  font-size:calc(21 * var(--xh-ru));
+  font-weight:550;
+  white-space:nowrap;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-stage-total b {
+  color:inherit;
+  font-weight:600;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-stage-total svg {
+  width:calc(17 * var(--xh-ru));
+  height:calc(22 * var(--xh-ru));
+  color:#182114;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-cp-hero {
+  position:relative;
+  display:grid;
+  grid-template-columns:calc(228 * var(--xh-ru)) minmax(0,1fr) calc(172 * var(--xh-ru));
+  align-items:center;
+  gap:0;
+  height:calc(134 * var(--xh-ru));
+  margin:0 0 calc(10 * var(--xh-ru));
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-hero-main {
+  grid-area:1 / 1;
+  min-width:0;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-hero-main::before {
+  content:"PAY TO THE\AORDER OF";
+  white-space:pre;
+  display:block;
+  margin-bottom:calc(10 * var(--xh-ru));
+  padding:0;
+  color:#172014;
+  font-family:"Times New Roman",serif;
+  font-size:calc(15.8 * var(--xh-ru));
+  font-weight:400;
+  line-height:1;
+  letter-spacing:0;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-hero-main::after {
+  content:"";
+  position:absolute;
+  top:calc(33 * var(--xh-ru));
+  left:calc(82 * var(--xh-ru));
+  width:calc(155 * var(--xh-ru));
+  border-top:calc(.6 * var(--xh-ru)) solid #b2b5a0;
+  pointer-events:none;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-hero-caption {
+  margin:0 0 calc(3 * var(--xh-ru));
+  color:var(--xh-ink-hi);
+  font-size:calc(24 * var(--xh-ru));
+  font-weight:600;
+  line-height:1.3;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-hero-figure {
+  color:var(--xh-ink-hi);
+  line-height:1.04;
+  white-space:nowrap;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-hero-figure .hub-fig-dec {
+  margin:0;
+  color:var(--xh-ink-hi);
+  font-family:Arial,"Microsoft YaHei",sans-serif;
+  font-size:calc(50 * var(--xh-ru));
+  font-weight:700;
+  letter-spacing:-.025em;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-hero-figure.is-long .hub-fig-sym,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-hero-figure.is-long .hub-fig-int,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-hero-figure.is-long .hub-fig-dec {
+  font-size:calc(38 * var(--xh-ru));
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-safe-cluster {
+  display:contents;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-clay-art,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-unconf-art {
+  content:url("../assets/home-xihong/duoyu-bust-gold.webp");
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-clay-art {
+  position:relative;
+  z-index:2;
+  grid-area:1 / 2;
+  justify-self:center;
+  width:calc(220 * var(--xh-ru));
+  max-width:none;
+  height:calc(140 * var(--xh-ru));
+  margin:calc(-6 * var(--xh-ru)) 0 0;
+  object-fit:fill;
+  filter:saturate(.82);
+  pointer-events:none;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-safe-plinth {
+  position:relative;
+  z-index:3;
+  grid-area:1 / 3;
+  min-width:0;
+  width:100%;
+  height:calc(74 * var(--xh-ru));
+  margin:0;
+  padding:calc(6 * var(--xh-ru)) calc(5 * var(--xh-ru));
+  border:0;
+  border-radius:0;
+  background:transparent url("../assets/home-xihong/safe-cheque-box.svg") center / 100% 100% no-repeat;
+  box-shadow:none;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  transform:translateY(calc(-10 * var(--xh-ru)));
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-safe-plinth::before {
+  content:"NO. 1000000000";
+  position:absolute;
+  right:0;
+  bottom:calc(100% + 5 * var(--xh-ru));
+  color:#11180f;
+  font-family:"Times New Roman",serif;
+  font-variant-numeric:lining-nums tabular-nums;
+  font-size:calc(22 * var(--xh-ru));
+  font-weight:600;
+  letter-spacing:-.01em;
+  white-space:nowrap;
+  pointer-events:none;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-safe-plinth::after {
+  content:"";
+  position:absolute;
+  right:0;
+  top:calc(100% + 4 * var(--xh-ru));
+  width:calc(130 * var(--xh-ru));
+  height:calc(38 * var(--xh-ru));
+  background:transparent url("../assets/home-xihong/signature-seal.webp") right center / contain no-repeat;
+  pointer-events:none;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-safe-top {
+  justify-content:center;
+  gap:0;
+  margin:0 0 calc(1 * var(--xh-ru));
+  color:var(--xh-ink-hi);
+  font-size:calc(21 * var(--xh-ru));
+  font-weight:500;
+  line-height:1.2;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-safe-top em.is-warn {
+  padding:0;
+  border:0;
+  background:transparent;
+  color:inherit;
+  font-size:inherit;
+  font-weight:inherit;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-safe-top em::before {
+  content:"·";
+  margin:0 .08em;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-safe-val {
+  justify-content:center;
+  line-height:1.05;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-safe-val .hub-fig-dec {
+  margin:0;
+  color:var(--xh-ink-hi);
+  font-family:"Times New Roman",serif;
+  font-size:calc(32 * var(--xh-ru));
+  font-weight:700;
+  letter-spacing:0;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-ruler-burn,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-ruler-reserved {
+  display:none!important;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-ruler-block {
+  position:relative;
+  padding:0;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-ruler-wrap {
+  position:relative;
+  display:flex;
+  align-items:center;
+  height:calc(34 * var(--xh-ru));
+  margin:0 0 calc(6 * var(--xh-ru));
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-ruler-wrap::after {
+  content:attr(data-day-pct);
+  position:absolute;
+  right:calc(5 * var(--xh-ru));
+  top:50%;
+  transform:translateY(-50%);
+  z-index:2;
+  color:var(--xh-ink-hi);
+  font-size:calc(23 * var(--xh-ru));
+  font-weight:500;
+  pointer-events:none;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-ruler-track {
+  position:relative;
+  z-index:1;
+  display:block;
+  width:100%;
+  height:100%;
+  overflow:visible;
+  border:0;
+  border-radius:calc(12 * var(--xh-ru));
+  background:linear-gradient(transparent 25%,#dcdfce 25%,#dcdfce 90%,transparent 90%);
+  box-shadow:none;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .toy25-calendar-fill {
+  position:absolute;
+  left:0;
+  top:0;
+  bottom:0;
+  display:block!important;
+  width:min(var(--xh-day,90%),calc(100% - 60 * var(--xh-ru)))!important;
+  background:transparent url("../assets/home-xihong/gold-bullion-tile.webp") left center / calc(26 * var(--xh-ru)) 100% repeat-x;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-ruler-pin {
+  position:static;
+  transform:none;
+  pointer-events:none;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-pin-dot {
+  position:absolute;
+  z-index:3;
+  top:calc(4 * var(--xh-ru));
+  bottom:calc(2 * var(--xh-ru));
+  left:min(var(--xh-day,90%),calc(100% - 60 * var(--xh-ru)));
+  transform:translateX(-50%);
+  width:calc(4 * var(--xh-ru));
+  height:auto;
+  border:calc(.6 * var(--xh-ru)) solid #5c5840;
+  border-radius:0;
+  background:linear-gradient(90deg,#737765,#ebebd7,#777d67);
+  box-shadow:none;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-pin-tag {
+  position:absolute;
+  z-index:3;
+  right:calc(7 * var(--xh-ru));
+  top:calc(100% + 6 * var(--xh-ru));
+  margin:0;
+  padding:0;
+  border-radius:0;
+  background:transparent;
+  color:var(--xh-ink-hi);
+  font-size:calc(23 * var(--xh-ru));
+  font-weight:500;
+  line-height:1.25;
+  white-space:nowrap;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-story-row {
+  padding-right:calc(120 * var(--xh-ru));
+  gap:0 calc(6 * var(--xh-ru));
+  color:var(--xh-ink-hi);
+  font-size:calc(23 * var(--xh-ru));
+  font-weight:500;
+  line-height:1.25;
+  flex-wrap:nowrap;
+  white-space:nowrap;
+  overflow:hidden;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-story-row b {
+  color:var(--xh-ink-hi);
+  font-weight:600;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-story-row small,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-story-sep {
+  color:var(--xh-ink-hi);
+  font-size:inherit;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-cockpit-dock {
+  margin-top:calc(10 * var(--xh-ru));
+  border:1px solid var(--xh-emerald);
+  border-radius:calc(6 * var(--xh-ru));
+  background:var(--xh-cheque-ivory);
+  box-shadow:none;
+}
+
+/* Existing live feed, with the reference heading and filter geometry. */
+html[data-ledger-theme="theme-xihong-chequebook"] #home.service-home .hub-channel {
+  margin:0 0 calc(0px - var(--budget-nav-clearance));
+  padding:0 calc(14 * var(--xh-ru)) calc(var(--budget-nav-clearance) + 1rem);
+  border:0;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home.service-home .hub-sticky-head {
+  margin:0 0 calc(10 * var(--xh-ru));
+  padding:0;
+  border-radius:0;
+  background:var(--xh-ivory-paper);
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home.service-home .hub-crown {
+  display:flex;
+  flex-wrap:nowrap;
+  align-items:baseline;
+  justify-content:flex-start;
+  gap:calc(4 * var(--xh-ru));
+  min-height:0;
+  margin:0 0 calc(10 * var(--xh-ru));
+  padding:0;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home.service-home .hub-crown-main {
+  flex:none;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home.service-home .hub-crown-title {
+  color:var(--xh-ink-hi);
+  font-size:calc(33 * var(--xh-ru));
+  font-weight:750;
+  letter-spacing:-.03em;
+  line-height:1.22;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home.service-home .hub-crown-title::before {
+  content:"「";
+  margin:0;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home.service-home .hub-crown-title::after {
+  content:"」";
+  margin-right:calc(-5 * var(--xh-ru));
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home.service-home .hub-crown::after {
+  content:"本月散财心愿清单 · 每一分开销都合规留痕";
+  flex:1 1 auto;
+  min-width:0;
+  color:var(--xh-ink-hi);
+  font-size:calc(23 * var(--xh-ru));
+  font-weight:550;
+  letter-spacing:-.04em;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-xihong-chequebook"] #home.service-home .hub-crown-actions {
+  display:none;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home.service-home .hub-seg-bar {
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr 1fr 1.22fr;
+  gap:calc(10 * var(--xh-ru));
+  padding:0;
+  background:transparent;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home.service-home .hub-seg-btn {
+  min-width:0;
+  min-height:0;
+  height:calc(42 * var(--xh-ru));
+  padding:0 calc(8 * var(--xh-ru));
+  border:calc(1.2 * var(--xh-ru)) solid #a4ab97;
+  border-radius:calc(15 * var(--xh-ru));
+  background:#f7f4e8;
+  box-shadow:none;
+  color:var(--xh-ink-hi);
+  font-size:calc(26 * var(--xh-ru));
+  font-weight:500;
+  white-space:nowrap;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  border-color:#45624a;
+  background:#d9dfcd;
+  box-shadow:none;
+  color:#102515;
+  font-weight:600;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home.service-home .hub-seg-btn i {
+  display:none;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-spotlight,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-ed-sheet,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-gauge-card,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-stage-hero,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-empty-stage {
+  border:1px solid #81957c;
+  border-radius:calc(5 * var(--xh-ru));
+  background:#f7f4e8;
+  box-shadow:none;
+  color:var(--xh-ink-hi);
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-spot-clay {
+  content:url("../assets/home-xihong/wishes.webp");
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-spot-bar,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-mini-track,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-dual-bar {
+  background:#dfe6d6;
+  border:1px solid #9aaa8d;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-spot-fill,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-mini-fill {
+  background:#3b704f;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-tag {
+  background:#e3e8d5;
+  border:1px solid #8b9b7a;
+  color:#294f33;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-spot-cta-face,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-pill-face.is-peach,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-pill-face.is-jelly {
+  border:1px solid #9b7d40;
+  background:linear-gradient(#f5df9a,#dec47e);
+  box-shadow:none;
+  color:#352c15;
+}
+
+/* Full-width emerald marble dock; retain FluidMotion's SVG origin nodes. */
+html[data-ledger-theme="theme-xihong-chequebook"] #primary-navigation.budget-nav {
+  grid-template-columns:1fr 1fr 1.25fr 1fr 1fr;
+  align-items:stretch;
+  width:min(100%,var(--native-page-max-width,560px));
+  max-width:var(--native-page-max-width,560px);
+  height:var(--xh-nav-dock-h);
+  bottom:0;
+  padding:0 calc(8 * var(--xh-ru));
+  gap:0;
+  overflow:visible;
+  contain:none;
+  border:0;
+  border-radius:0;
+  background:transparent url("../assets/home-xihong/emerald-marble-dock.webp") center top / 100% 100% no-repeat;
+  box-shadow:0 -2px 5px #22372e42;
+  -webkit-backdrop-filter:none;
+  backdrop-filter:none;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #primary-navigation.budget-nav:not([hidden]) {
+  display:grid;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #primary-navigation .nav-item,
+html[data-ledger-theme="theme-xihong-chequebook"] #primary-navigation .nav-item[aria-current="page"] {
+  position:relative;
+  display:flex;
+  align-items:stretch;
+  justify-content:center;
+  min-width:0;
+  min-height:0;
+  padding:0;
+  border:0;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+  color:#e8e7cf;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #primary-navigation .nav-item[aria-current="page"],
+html[data-ledger-theme="theme-xihong-chequebook"] #primary-navigation .nav-item[aria-current] {
+  background:transparent;
+  color:#efd991;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-xihong-chequebook"] #primary-navigation .nav-item .nav-face::before,
+html[data-ledger-theme="theme-xihong-chequebook"] #primary-navigation [data-tab="settings"][aria-current="page"] .nav-face::before {
+  content:none!important;
+  display:none!important;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #primary-navigation .nav-item .nav-face {
+  position:static;
+  inset:auto;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:flex-end;
+  gap:calc(2 * var(--xh-ru));
+  width:100%;
+  height:100%;
+  padding:calc(8 * var(--xh-ru)) 0 calc(8 * var(--xh-ru));
+  border:0;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+  transform:none!important;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #primary-navigation .nav-face > svg {
+  display:block;
+  flex:none;
+  width:calc(60 * var(--xh-ru));
+  height:calc(56 * var(--xh-ru));
+  stroke:none;
+  fill:none;
+  filter:drop-shadow(0 1px 1px #06100c60) saturate(.85);
+  pointer-events:none;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #primary-navigation .nav-face > span,
+html[data-ledger-theme="theme-xihong-chequebook"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+  position:static;
+  display:block!important;
+  margin:0;
+  opacity:1;
+  clip-path:none;
+  color:inherit;
+  font-size:calc(26 * var(--xh-ru));
+  font-weight:500;
+  line-height:1.15;
+  letter-spacing:.02em;
+  white-space:nowrap;
+  text-shadow:0 1px 1px #06100c90;
+  pointer-events:none;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #primary-navigation [aria-current] .nav-face > span,
+html[data-ledger-theme="theme-xihong-chequebook"] #primary-navigation #manual-add .nav-face > span {
+  color:#f1dc97;
+  font-weight:600;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #primary-navigation #manual-add {
+  z-index:3;
+  overflow:visible;
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #primary-navigation #manual-add .nav-face {
+  justify-content:flex-end;
+  padding-top:0;
+  padding-bottom:calc(8 * var(--xh-ru));
+  gap:calc(1 * var(--xh-ru));
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #primary-navigation #manual-add .nav-face > svg {
+  width:calc(170 * var(--xh-ru));
+  height:calc(102 * var(--xh-ru));
+  margin-top:calc(-31 * var(--xh-ru));
+  overflow:visible;
+  filter:drop-shadow(0 2px 2px #06100c80) saturate(.85);
+}
+
+@media (max-width:360px) {
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-omni-copy b {
+  font-size:calc(24 * var(--xh-ru));
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-stage-title {
+  font-size:calc(26 * var(--xh-ru));
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-status-chip {
+  padding-inline:calc(6 * var(--xh-ru));
+  font-size:calc(17 * var(--xh-ru));
+}
+
+html[data-ledger-theme="theme-xihong-chequebook"] #home .hub-story-row {
+  font-size:calc(22 * var(--xh-ru));
+}
+
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 74" fill="none">
+  <defs>
+    <linearGradient id="ctaHoney" x1="82" y1="4" x2="82" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF2A6"/>
+      <stop offset="28%" stop-color="#FFD857"/>
+      <stop offset="72%" stop-color="#F3A71E"/>
+      <stop offset="100%" stop-color="#D9810E"/>
+    </linearGradient>
+  </defs>
+  <!-- Main glossy golden honey pill with cute drip on bottom-right -->
+  <path d="M30 6 H134 C149 6, 158 16, 158 29 C158 39, 152 47, 143 50 C140 51, 140 56, 141 61 C142 66, 139 71, 134 71 C129 71, 127 65, 128 59 C129 54, 127 52, 121 52 H30 C15 52, 6 42, 6 29 C6 16, 15 6, 30 6 Z"
+        fill="url(#ctaHoney)" stroke="#69380B" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Inner golden rim & top white specular shine -->
+  <path d="M28 12 H134 C143 12, 149 17, 150 24" stroke="#FFFBE4" stroke-width="3.2" stroke-linecap="round" opacity="0.9"/>
+  <circle cx="134.5" cy="65" r="2.2" fill="#FFFBE2" opacity="0.85"/>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 96" fill="none">
+  <defs>
+    <linearGradient id="goldOuter" x1="0" y1="8" x2="0" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF0B5"/>
+      <stop offset="28%" stop-color="#DDA94B"/>
+      <stop offset="68%" stop-color="#98671B"/>
+      <stop offset="100%" stop-color="#EAC16D"/>
+    </linearGradient>
+    <linearGradient id="lacquerFace" x1="0" y1="12" x2="0" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#221811"/>
+      <stop offset="50%" stop-color="#100B07"/>
+      <stop offset="100%" stop-color="#1A120C"/>
+    </linearGradient>
+    <linearGradient id="textGold" x1="0" y1="24" x2="0" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF6CC"/>
+      <stop offset="45%" stop-color="#F3C867"/>
+      <stop offset="85%" stop-color="#BA8328"/>
+      <stop offset="100%" stop-color="#FAE094"/>
+    </linearGradient>
+    <filter id="plaqueShadow" x="-8%" y="-12%" width="116%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#050302" flood-opacity="0.85"/>
+    </filter>
+    <filter id="textEmboss" x="-10%" y="-15%" width="120%" height="135%">
+      <feDropShadow dx="0" dy="2" stdDeviation="1.4" flood-color="#050301" flood-opacity="0.95"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#plaqueShadow)">
+    <!-- Left Intricate Openwork Dragon-Cloud Fretwork Wing -->
+    <path d="M74 26 L46 26 L38 18 L22 18 L22 34 L34 34 L34 42 L12 42 L12 56 L30 56 L30 64 L18 64 L18 76 L48 76 L56 68 L74 68 Z"
+          fill="none" stroke="url(#goldOuter)" stroke-width="4.2" stroke-linejoin="miter"/>
+    <path d="M74 36 H50 V58 H74 M46 48 H24" stroke="#FCE59B" stroke-width="2.4"/>
+
+    <!-- Right Intricate Openwork Dragon-Cloud Fretwork Wing -->
+    <path d="M358 26 L386 26 L394 18 L410 18 L410 34 L398 34 L398 42 L420 42 L420 56 L402 56 L402 64 L414 64 L414 76 L384 76 L376 68 L358 68 Z"
+          fill="none" stroke="url(#goldOuter)" stroke-width="4.2" stroke-linejoin="miter"/>
+    <path d="M358 36 H382 V58 H358 M386 48 H408" stroke="#FCE59B" stroke-width="2.4"/>
+
+    <!-- Main Chamfered Imperial Signboard Outer Gold Frame -->
+    <polygon points="86,10 346,10 360,24 360,72 346,86 86,86 72,72 72,24"
+             fill="url(#goldOuter)" stroke="#4A2E07" stroke-width="1.6"/>
+    <!-- Inner Recessed Black-Lacquer Face -->
+    <polygon points="91,15 341,15 354,28 354,68 341,81 91,81 78,68 78,28"
+             fill="url(#lacquerFace)" stroke="#6E4914" stroke-width="1.2"/>
+    <!-- Fine Inner Gold Pinstripe & Corner Studs -->
+    <polygon points="96,20 336,20 348,32 348,64 336,76 96,76 84,64 84,32"
+             fill="none" stroke="#D9A84D" stroke-width="1.15" opacity="0.88"/>
+    <path d="M192 10 Q216 2 240 10 L232 15 Q216 10 200 15 Z" fill="#FCE69E" stroke="#5C3B0C" stroke-width="1"/>
+    <circle cx="95" cy="26" r="2.2" fill="#FCE59D"/>
+    <circle cx="337" cy="26" r="2.2" fill="#FCE59D"/>
+    <circle cx="95" cy="70" r="2.2" fill="#FCE59D"/>
+    <circle cx="337" cy="70" r="2.2" fill="#FCE59D"/>
+  </g>
+
+  <text x="216" y="60" text-anchor="middle" filter="url(#textEmboss)"
+        fill="url(#textGold)" stroke="#4A2E07" stroke-width="0.65" paint-order="stroke fill"
+        font-family="'Songti SC','STSong','Noto Serif CJK SC','SimSun',serif"
+        font-size="36" font-weight="900" letter-spacing="8">内库重地</text>
+</svg>

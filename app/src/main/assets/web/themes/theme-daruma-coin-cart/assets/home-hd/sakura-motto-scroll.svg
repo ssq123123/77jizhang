@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 696 66" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="scrollPaper" x1="348" y1="6" x2="348" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF5"/>
+      <stop offset="55%" stop-color="#FBF0D7"/>
+      <stop offset="100%" stop-color="#EED7A8"/>
+    </linearGradient>
+    <linearGradient id="scrollGold" x1="0" y1="0" x2="0" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF5D6"/>
+      <stop offset="50%" stop-color="#E5B758"/>
+      <stop offset="100%" stop-color="#AD761D"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sculpted golden cloud scroll ends -->
+  <path d="M22 8 C12 8 4 15 4 24 C0 28 0 38 4 42 C4 51 12 58 22 58 L674 58 C684 58 692 51 692 42 C696 38 696 28 692 24 C692 15 684 8 674 8 Z"
+        fill="url(#scrollGold)" stroke="#5B390C" stroke-width="1.8"/>
+  <rect x="16" y="8" width="664" height="50" rx="8" fill="url(#scrollPaper)" stroke="#B88228" stroke-width="1.6"/>
+  <rect x="21" y="13" width="654" height="40" rx="5" stroke="#DFB86B" stroke-width="1" stroke-opacity="0.8"/>
+
+  <!-- Left & Right Vermilion-Sakura Crests -->
+  <g transform="translate(46,33) scale(0.95)" fill="#D9534F">
+    <circle cx="0" cy="-7" r="4.6"/><circle cx="6.6" cy="-2.1" r="4.6"/><circle cx="4.1" cy="5.6" r="4.6"/><circle cx="-4.1" cy="5.6" r="4.6"/><circle cx="-6.6" cy="-2.1" r="4.6"/>
+    <circle cx="0" cy="0" r="2.4" fill="#FFE082"/>
+  </g>
+  <g transform="translate(650,33) scale(0.95)" fill="#D9534F">
+    <circle cx="0" cy="-7" r="4.6"/><circle cx="6.6" cy="-2.1" r="4.6"/><circle cx="4.1" cy="5.6" r="4.6"/><circle cx="-4.1" cy="5.6" r="4.6"/><circle cx="-6.6" cy="-2.1" r="4.6"/>
+    <circle cx="0" cy="0" r="2.4" fill="#FFE082"/>
+  </g>
+</svg>

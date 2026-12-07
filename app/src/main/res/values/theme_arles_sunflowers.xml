@@ -1,0 +1,15 @@
+<resources>
+    <style name="ArlesSunflowersWindow" parent="@style/ThemeTwoAppTheme">
+        <item name="android:colorAccent">#254E8A</item>
+        <item name="android:windowBackground">#FFF9EC</item>
+        <item name="android:statusBarColor">#FFF7E4</item>
+        <item name="android:navigationBarColor">#FFF9EC</item>
+    </style>
+    <style name="ArlesSunflowersAlert" parent="@style/ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#254E8A</item>
+        <item name="android:colorBackground">#FFFBF1</item>
+        <item name="android:windowBackground">@drawable/arles_sunflowers_confirmation</item>
+        <item name="android:textColorPrimary">#30291E</item>
+        <item name="android:textColorSecondary">#605440</item>
+    </style>
+</resources>

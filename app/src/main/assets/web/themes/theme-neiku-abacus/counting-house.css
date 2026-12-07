@@ -1,0 +1,221 @@
+/* The shared controllers own every row, amount, status, picker and form. */
+html[data-ledger-theme="theme-neiku-abacus"], html[data-ledger-theme="theme-neiku-abacus"] #first-use {
+  --nk-paper: #fcf2e6; --nk-card: #fffaf0; --nk-ink: #302118; --nk-red: #a53c27;
+  --nk-jade: #386455; --nk-rule: #c4a373; --nk-line: #dfceae;
+  --nk-paper-grain: url("/web/themes/theme-neiku-abacus/assets/xuan-paper.webp");
+  --nk-journal: url("assets/folio-journal.svg"); --nk-warrant: url("assets/folio-warrant.svg");
+  --nk-budget: url("assets/folio-budget.svg"); --nk-stats: url("assets/folio-stats.svg");
+  --nk-plans: url("assets/folio-plans.svg"); --nk-vault: url("assets/folio-treasury.svg");
+  --t2-canvas-base: #fcf4e9; --t2-canvas-flat: #fcf3e7; --t2-home-canvas: var(--nk-paper);
+  --t2-canvas-glow-peach: #f0d7ba; --t2-canvas-glow-cream: #fff1d7;
+  --t2-canvas-wash: linear-gradient(132deg,#f6ecdd,#fffbf3 55%,#f5e8d9);
+  --t2-canvas: var(--nk-paper-grain) repeat var(--nk-paper);
+  --t2-coastal-canvas: var(--t2-canvas-wash); --t2-coastal-card: linear-gradient(125deg,#fff9ec,#f3e4c8);
+  --t2-coastal-stage: linear-gradient(145deg,#cbd8c7,#eee0c7); --t2-coastal-pill-bg: #e4ede5; --t2-coastal-pill-ink: #31594d;
+  --t2-surface: #fffaf1; --t2-surface-soft: #fffbf5; --t2-surface-peach: linear-gradient(115deg,#fff9ec,#f7e5cc);
+  --t2-well: #f0e5d4; --t2-well-soft: #f9efe1; --t2-well-hover: #eee0c9; --t2-well-active: #e1cdb3; --t2-track: #e9dbc5;
+  --t2-glass: #fff9edee; --t2-glass-border: #e2cda8; --t2-ink: var(--nk-ink); --t2-ink-2: #614d3b;
+  --t2-muted: #786651; --t2-faint: #927d66; --t2-line: #eadfcd; --t2-line-strong: #ccb897;
+  --t2-accent: var(--nk-red); --t2-accent-strong: #963a28; --t2-accent-deep: #7b2e21;
+  --t2-accent-soft: #f9e6d6; --t2-accent-soft-2: #f4dbca; --t2-accent-border: #d5ab8c;
+  --t2-cta: linear-gradient(110deg,#b45534,#8d3424); --t2-cta-press: linear-gradient(110deg,#9f452b,#752c20);
+  --t2-cta-shadow: inset 0 1px #d6a373,0 .12rem .32rem #72452a39; --t2-cta-shadow-sm: var(--t2-cta-shadow);
+  --t2-focus-ring: 0 0 0 3px #4375604d;
+  --t2-peach-bg:#f9e1d2; --t2-peach-tint:#fdf0df; --t2-peach-ink:#963d29; --t2-peach-edge:#ddb79c;
+  --t2-mint-bg:#e2eddd; --t2-mint-tint:#f0f5e8; --t2-mint-ink:#2e614b; --t2-mint-edge:#adc3a9;
+  --t2-mint-cta:linear-gradient(115deg,#527760,#305a48); --t2-sky-bg:#e2e9e8; --t2-sky-ink:#355d6a; --t2-sky-edge:#b0c4c4;
+  --t2-butter-bg:#f4e6c6; --t2-butter-ink:#805622; --t2-butter-edge:#d1b589;
+  --t2-lavender-bg:#ebe0dc; --t2-lavender-ink:#6e4759; --t2-lavender-edge:#c4aab0;
+  --t2-danger:#b23924; --t2-danger-soft:#f8e1d3; --t2-danger-ink:#a13223;
+  --t2-heatmap-mint:#779a74; --t2-heatmap-peach:#e2ae86; --t2-heatmap-coral:#b25339; --t2-heatmap-empty:#e7dcca;
+  --t2-shadow-card:0 .13rem .38rem #754f2920; --t2-shadow-soft:0 .09rem .3rem #67462b24;
+  --t2-shadow-pill:inset 0 1px #fffaf1,0 1px 3px #66422224; --t2-scrim:#35282065; --t2-scrim-strong:#34261d80;
+  --nk-binding: inset .13rem 0 #e2c6a0, inset .24rem 0 #faf1dd, inset .29rem 0 #c58865;
+}
+html[data-ledger-theme="theme-neiku-abacus"] .tab-window:not(.home-window),
+html[data-ledger-theme="theme-neiku-abacus"] .screen.app:not(#home),
+html[data-ledger-theme="theme-neiku-abacus"] #first-use { background: var(--t2-canvas); }
+
+/* Zhu-ruled account book, travel reimbursement warrant, and green tally tray
+   deliberately use different bindings and ruling, not a single tinted card. */
+#ledger, #manual, .ledger-window, .manual-folder {
+  --folder-desk:#eee4d4; --folder-paper:#fff9e9; --folder-stock:#ebd9bb;
+  --folder-backing-deep:#304d58; --folder-backing-mid:#54717a; --folder-tear-dash:#b48d5c; --folder-accent:#9f432e;
+}
+#ledger .ledger-scroll { background: var(--nk-paper-grain) repeat var(--nk-paper); }
+#ledger .ledger-paper { background: var(--nk-card); box-shadow:var(--nk-binding),var(--t2-shadow-card); }
+#ledger .ledger-masthead-wrap {
+  background: linear-gradient(90deg,#fff8e3d9 12%,#fff9eac2 70%,#fff2dd60), var(--nk-journal) center/100% 100% no-repeat,
+    var(--nk-paper-grain) repeat #f8edd6;
+  border-block-end: 1px solid #c99573;
+}
+#ledger .ledger-day, #ledger .entry-group { border-color:#ddc9ab; }
+#ledger .ledger-flow-switch, #ledger .ledger-filter-pill, #ledger-book-chip { border-color:#c7ad87; }
+#ledger .transaction.entry { font-variant-numeric:tabular-nums; }
+#expense-category .expense-category-summary, #trend .trend-card, #stats .stats-overview-window, #monthly-review .mr2-hero {
+  background: var(--nk-stats) center/100% 100% no-repeat, linear-gradient(110deg,#fff9eb,#f2e9d6);
+  border: 1px solid #ceba97; box-shadow: inset 0 .14rem #e8d6b3,var(--t2-shadow-card);
+}
+#stats .stats-header h1::before, #trend .trend-header h1::before, #monthly-review .monthly-review-header h1::before,
+#reimbursements .rb-header h1::before, #budget-center .bc-header h1::before, #assets .assets-title::before {
+  display:inline-block; width:1.42em; height:1.3em; margin-inline-end:.23em; vertical-align:-.26em;
+  content:""; background:var(--nk-heading-art) center/contain no-repeat; pointer-events:none;
+}
+#stats,#trend { --nk-heading-art:url("assets/objects/suanpan.webp"); }
+#monthly-review { --nk-heading-art:url("assets/objects/counting-house.webp"); }
+#reimbursements { --nk-heading-art:url("assets/objects/travel-warrant.webp"); }
+#budget-center { --nk-heading-art:url("assets/objects/rods.webp"); }
+#assets { --nk-heading-art:url("assets/objects/treasury.webp"); }
+#reimbursements :is(.rb-stage,.rb-group,.rb-empty-stage,.rb-rule-summary),
+#sheet[data-sheet-variant*="reimb"] :is(.rb-sheet-summary,.rb-pdf-card) {
+  border:1px solid #d9b69d; border-inline-start:.22rem double #ae6d54;
+  border-radius:.35rem .8rem .35rem .8rem;
+  background: var(--nk-warrant) center/100% 100% no-repeat, #fff8ea;
+}
+#reimbursements .rb-group-head {background:#f6e7d7; color:#52382a;}
+#reimbursements .rb-stage-section.has-top-divider, #reimbursements .rb-row-proofs { border-top:1px dashed #cba388; }
+#budget-center :is(.bc-hero-card,.bc-pocket-card,.bc-recon-banner), #sheet :is(.bc-money-stage,.bc-rebalance-panel) {
+  border:1px solid #adbaa0; border-radius:.6rem;
+  background:var(--nk-budget) center/100% 100% no-repeat, linear-gradient(120deg,#f6f3e5,#fdf9ec);
+}
+#budget-center .bc-hero-stage { background-color:#e6ebdc; }
+#budget-center .bc-hero-kicker { color:#3d6452; }
+#budget-center .bc-pocket-card:focus-visible { outline-color:#386853; }
+
+/* The numbers are still live text on the original calculator keys. */
+#manual .manual-card.manual-folder-paper, #record-panel .record-check-summary, #import .record-check-summary,
+#screenshot-review .shot-paper {
+  background:var(--nk-journal) center/100% 100% no-repeat,#fffaed;
+  border-color:#d1b68b; box-shadow:var(--nk-binding),var(--t2-shadow-card);
+}
+#manual .manual-hero-ring {
+  border:1px solid #b68d53; background:radial-gradient(ellipse at 40% 28%,#fffced,#f1dab1 84%,#c39969);
+  box-shadow:inset 0 0 0 .13rem #fff4d8,0 .12rem .36rem #52311d2e;
+}
+#manual #manual-all .manual-all-orb {background:transparent url("assets/objects/cinnabar.webp") center/contain no-repeat;box-shadow:none;}
+#manual #manual-all .manual-all-dots { visibility:hidden; }
+#manual .manual-keypad-dock {
+  background:linear-gradient(90deg,#4f2c1d,#76452b 40%,#51301f),#583520;
+  border-block-start:.18rem double #d0a265; box-shadow:inset 0 2px #a67746;
+}
+#manual .manual-kp-ribbon {color:#fff3d9;}
+#manual .manual-kp-chip, #manual .manual-kp-again, #manual .manual-kp-collapse {color:#583724;background:#f7e9d1;border-color:#b89465;}
+#manual .manual-kp-chip[aria-pressed="true"] {color:white;background:#80432d;}
+#manual .manual-kp-grid {
+  background:repeating-linear-gradient(0deg,transparent 0,transparent calc(25% - 2px),#be9356 calc(25% - 2px),#b08048 25%);
+}
+#manual .manual-kp-key {
+  color:#332116; border:1px solid #ae7d40; border-radius:47% / 30%;
+  background:linear-gradient(180deg,#c49a62 0%,#fff0c6 15%,#f3d4a0 45%,#e1b57a 75%,#c2955d 100%);
+  box-shadow:inset 0 .09rem #fff2cb,inset 0 -.13rem #9d713e,0 .11rem .13rem #2a180f;
+}
+#manual .manual-kp-key:is(.is-op,.is-back), #manual[data-direction="income"] .manual-kp-key.is-op {
+  background:linear-gradient(#f5e6d3,#dfc3a3);color:#793c29;border-color:#ac8060;
+}
+#manual button.manual-kp-submit {border:1px solid #ddb778; border-radius:.6rem; color:#fff6dd; background:linear-gradient(140deg,#ad5034,#793523);box-shadow:inset 0 0 0 .1rem #bc855a;}
+#manual[data-direction="income"] button.manual-kp-submit {background:linear-gradient(140deg,#55745e,#35593e);}
+#manual .manual-kp-key:active, #manual .manual-kp-submit:active {box-shadow:inset 0 .12rem .25rem #572d1e88;}
+#record-panel .record-panel-content, #import #import-form, #screenshot-review .shot-summary {background-color:var(--nk-card);border-color:var(--nk-line);}
+#record-panel .voucher-card, #import .voucher-card, #asset-review-editor .voucher-card {
+  background:var(--nk-warrant) center/100% 100% no-repeat,var(--nk-card);
+  border-color:#c49b76;box-shadow:inset .15rem 0 #d4aa8d,var(--t2-shadow-card);
+}
+#record-panel .voucher-amount-stage {background-color:#faf0de;border-color:#d0b592;}
+#import .scanner {border-color:#ac835a;background-color:#f2e6cf;}
+.nk-posted-seal {width:1.7rem;height:1.7rem;object-fit:contain;vertical-align:middle;margin-inline-end:.4rem;pointer-events:none;}
+
+#plans :is(#plan-wishes,#plan-payments), #wish-savings :is(.ws-hero,.ws-vault-summary),
+#payment-plans :is(.pp-cockpit-card,.pp-hero), #goal-detail .wish-postcard, #wish-archive .wish-postcard {
+  background:var(--nk-plans) center/100% 100% no-repeat,var(--nk-card);
+  border:1px solid #c8b691; box-shadow:inset .14rem 0 #b9c3a4,var(--t2-shadow-card);
+}
+#plans :is(#plan-wishes-title,#plan-payments-title)::before {content:"";display:inline-block;width:1.5em;height:1.4em;vertical-align:-.32em;margin-inline-end:.2em;background:url("assets/objects/sycee-jar.webp") center/contain no-repeat;}
+#plans #plan-payments-title::before {background-image:url("assets/objects/edict.webp");}
+#plans [onclick*="'rent'"],[data-pp-preset="rent"]{--nk-preset:url("assets/category-icons/rent.png")}
+#plans [onclick*="'utilities'"],[data-pp-preset="utilities"]{--nk-preset:url("assets/category-icons/water-bill.png")}
+#plans [onclick*="'phone'"],[data-pp-preset="phone"]{--nk-preset:url("assets/category-icons/phone.png")}
+#plans [onclick*="'internet'"],[data-pp-preset="internet"]{--nk-preset:url("assets/category-icons/internet.png")}
+#plans [onclick*="'subscription'"],[data-pp-preset="subscription"]{--nk-preset:url("assets/category-icons/subscription.png")}
+[data-pp-preset="property"]{--nk-preset:url("assets/category-icons/property.png")}
+[data-pp-preset="investment"]{--nk-preset:url("assets/category-icons/investing.png")}
+[data-pp-preset="salary"]{--nk-preset:url("assets/category-icons/salary.png")}
+#plans .plan-presets .plan-pill>span[aria-hidden="true"],.pp-preset-chip[data-pp-preset]>span[aria-hidden="true"]{display:inline-block;width:1.16rem;height:1.16rem;font-size:0;vertical-align:middle;background:var(--nk-preset) center/contain no-repeat;}
+#assets :is(.assets-stage,.assets-hero,.assets-trend-panel,.assets-analysis-panel),#account-add .account-balance,
+#asset-checkup :is(.asset-checkup-card,.checkup-top-card),#account-profile .account-profile-vip-card {
+  border-color:#c1a070; background:var(--nk-vault) center/100% 100% no-repeat,var(--nk-card);
+}
+#settings .profile-account {
+  border:1px solid #bd9866; background:url("assets/river-ink.webp") right bottom/49% auto no-repeat,#fff5e3;
+  box-shadow:inset 0 0 0 .15rem #fff8e6,inset 0 0 0 .21rem #d9bd91;
+}
+#settings .profile-section {background:var(--nk-card);border-color:#dbc7a5;}
+#settings .nk-menu-piece {background:none;border:0;box-shadow:none;}
+#settings .nk-menu-piece img {width:100%;height:100%;object-fit:contain;pointer-events:none;}
+#settings .profile-membership-control {background:#74472e;color:#fff0c9;}
+#settings #profile-theme-name {white-space:normal;}
+#vip-benefits :is(.vip-card,.vip-panel),#vip-plans :is(.vip-card,.vip-panel),#account-profile .ap-identity-card {
+  background:url("assets/vip-damask.svg") right center/auto 100% no-repeat,linear-gradient(130deg,#fbecd0,#fff9e9);
+  border-color:#b99561;
+}
+#privacy-lock .privacy-hero-card,#data-privacy .privacy-card,#backup-center .import-white-card,
+#recognition-settings .smart-capsule-card,#help-feedback .support-vip-banner {border-color:var(--nk-line);background:var(--nk-vault) right center/auto 100% no-repeat,var(--nk-card);}
+#global-search :is(.gs-ask-stage,.gs-peek-card),#bill-search .bs-summary,#smart-entry .se-hero {
+  background:var(--nk-journal) center/100% 100% no-repeat,var(--nk-card);border-color:var(--nk-line);
+}
+
+/* Dynamic sections keep their own empty, error, selection and money semantics. */
+#shared-aa :is(.aa-hero,.aa-ticket-stage),#installments .ia-summary-panel,#social-ledger .sl-summary-panel,
+#gear-studio .gs-summary-panel,#cooling-pool .cp-hero,#credit-cycles .cc-hero,#cashflow-calendar .cc-hero,
+#ledger-books .lb-hero,#active-hub .ah-hero,#pending-hub .ph-hero {
+  background:var(--nk-warrant) center/100% 100% no-repeat,var(--nk-card);
+  border-color:var(--nk-rule);box-shadow:var(--t2-shadow-card);
+}
+#annual-bill .ab-hero,#invite-hub .ih-hero,#milestones .ms-hero,#memory-gallery .mg-hero,
+#goal-editor .wish-editor-stage,#payment-editor .payment-editor-card {background-color:var(--nk-card);border-color:var(--nk-rule);}
+#theme-preview,#themes {--t2-coastal-canvas:var(--t2-canvas-wash)}
+#account-profile .account-profile-membership {
+  background:url("assets/vip-damask.svg") right center/auto 100% no-repeat,linear-gradient(116deg,#58402b,#36291e 64%,#513521);
+}
+#trend .trend-month-card,#ledger-books .lb-detail-hero-card,#credit-cycles .cc-stage-card,
+#cooling-pool .cp-onboard-hero,#cooling-pool .cp-cockpit-stage,#active-hub .ah-pano-hero {
+  background:var(--nk-stats) center/100% 100% no-repeat,var(--nk-card);border-color:var(--nk-rule);
+}
+#bill-search .bs-ask-hero,#smart-entry .se-input-stage,#smart-entry .se-parsed-hero,#help-feedback .hf-hero-card,
+#help-feedback .hf-white-card,#about-app .ab-chapter-card,#about-updates .ab-release-card,
+#data-privacy .dp-hero-card,#support-ticket-detail .hf-detail-summary {
+  background:var(--nk-journal) center/100% 100% no-repeat,var(--nk-card);border-color:var(--nk-line);
+}
+#annual-bill :is(.ab-hero-stage,.ab-sheet-card),#credit-cycles .cc-wallet-card,#memory-gallery .ml-stamp-postage-rim,
+#pending-hub .ph-summary,#account-add .account-balance {border-color:var(--nk-rule);}
+#pending-hub .ph-stage,#milestones :is(.t2-ms-hero,.t2-ms-spot-stage),#recognition-settings :is(.sc-hero-card,.sc-showcase-stage),
+#invite-hub .ih-redeemed-banner,#memory-gallery :is(.ml-ticket-card,.ml-empty-card,.ml-polaroid-card) {
+  background:var(--nk-vault) center/100% 100% no-repeat,var(--nk-card);
+  border-color:var(--nk-rule);
+}
+#sheet, #detailDialog, #record-panel, #manual-panel {color:var(--nk-ink);}
+#sheet[open], #detailDialog[open], #record-panel .record-panel-content {
+  background:linear-gradient(#fffaf0f0,#fffaf0fa),var(--nk-paper-grain);border-color:var(--nk-rule);
+}
+#sheet #sheet-title, #record-page-title, #setup-title {color:var(--nk-ink);}
+#sheet .month-grid-picker .alm-stage {
+  background:var(--nk-journal) center/100% 100% no-repeat,var(--nk-card);border:1px solid #d5ba93;
+  border-radius:.75rem;box-shadow:var(--nk-binding);
+}
+#sheet .month-grid-picker :is(.alm-scene-chip,.alm-step-btn) {border-color:#c9a77c;color:#76492e;background:#f6e8ce;}
+#sheet .month-grid-picker [aria-pressed="true"] {border-color:#a96044;box-shadow:inset 0 0 0 1px #bc7e5f;}
+#sheet :is(.category-icon-tile,.selection-option,.t2-choice-row,.t2-grid-cell,.t2-ym-cell),
+#sheet-content fieldset {border-color:var(--nk-line);}
+#sheet :is(.t2-picker-head,.catmgr-head-stage,.t2-time-hero) {
+  background:var(--nk-plans) center/100% 100% no-repeat,var(--nk-card);border-color:var(--nk-line);
+}
+#sheet .category-icon-tile[aria-pressed="true"],#sheet .selection-option[aria-selected="true"] {
+  outline:1px solid #975335;outline-offset:-2px;
+}
+html[data-ledger-theme="theme-neiku-abacus"] dialog::backdrop {background:var(--t2-scrim);backdrop-filter:none;}
+.screen .empty-state::before,#ledger .empty-state::before {
+  display:block;position:static;content:"";width:4.75rem;height:3.3rem;margin:0 auto .38rem;border:0;border-radius:0;
+  background:transparent url("assets/empty.webp") center/contain no-repeat;box-shadow:none;pointer-events:none;
+}
+.screen :is(.bc-error-card,.aa-error-card,.cc-error-card,.mr2-error-card,.ab-state-card[role="alert"]) {
+  border-inline-start:.18rem solid #aa4a35; background-color:#fbede1;
+}

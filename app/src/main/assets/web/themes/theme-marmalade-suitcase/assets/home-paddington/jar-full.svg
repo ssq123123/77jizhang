@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 92" fill="none">
+  <defs>
+    <radialGradient id="jarJam" cx="0.42" cy="0.38" r="0.65">
+      <stop offset="0" stop-color="#FFD95E"/>
+      <stop offset="0.45" stop-color="#F78B1A"/>
+      <stop offset="0.82" stop-color="#D14A09"/>
+      <stop offset="1" stop-color="#9B2E04"/>
+    </radialGradient>
+    <linearGradient id="ginghamCap" x1="12" y1="6" x2="72" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FCF3E4"/>
+      <stop offset="0.5" stop-color="#F3DEC0"/>
+      <stop offset="1" stop-color="#E2C39B"/>
+    </linearGradient>
+  </defs>
+  <!-- Glass Jar Body Filled with Glowing Orange Marmalade -->
+  <rect x="15" y="28" width="54" height="56" rx="14" fill="url(#jarJam)" stroke="#7E330B" stroke-width="2.2"/>
+  <!-- Orange Peel Slices Inside -->
+  <path d="M26 52 C34 45 45 47 51 55" stroke="#A62F04" stroke-width="2.5" stroke-linecap="round" opacity="0.65"/>
+  <path d="M31 68 C40 63 50 65 56 71" stroke="#FFE680" stroke-width="2.2" stroke-linecap="round" opacity="0.7"/>
+  <!-- Glass Specular Highlights -->
+  <path d="M22 36 V74" stroke="#FFF9DE" stroke-width="4" stroke-linecap="round" opacity="0.62"/>
+  <path d="M62 38 V72" stroke="#FFD678" stroke-width="2.2" stroke-linecap="round" opacity="0.48"/>
+  <path d="M22 80 H62" stroke="#FFF1BA" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+  <!-- Pleated Red & Cream Gingham Fabric Lid -->
+  <path d="M14 26 C14 14 24 8 42 8 C60 8 70 14 70 26 L74 33 C64 36 54 33 42 35 C30 33 20 36 10 33 L14 26 Z" fill="url(#ginghamCap)" stroke="#6B2219" stroke-width="2"/>
+  <!-- Red Gingham Checks -->
+  <path d="M22 11 L19 32 M32 9 L31 33 M42 8 V34 M52 9 L53 33 M62 11 L65 32" stroke="#C42B2B" stroke-width="4.2" stroke-opacity="0.72"/>
+  <path d="M15 16 H69 M13 24 H71" stroke="#C42B2B" stroke-width="4" stroke-opacity="0.68"/>
+  <!-- Hemp Twine Tie & Bow -->
+  <path d="M15 26 C30 29 54 29 69 26" stroke="#C99B5E" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M15 26 C30 29 54 29 69 26" stroke="#6B431E" stroke-width="1.2" stroke-dasharray="3 2.5" stroke-linecap="round"/>
+</svg>

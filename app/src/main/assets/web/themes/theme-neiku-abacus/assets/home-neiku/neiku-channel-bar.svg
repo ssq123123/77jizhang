@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 724 58" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="barGold" x1="0" y1="0" x2="0" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBE6A2"/>
+      <stop offset="45%" stop-color="#CA963D"/>
+      <stop offset="100%" stop-color="#875B19"/>
+    </linearGradient>
+    <linearGradient id="barBg" x1="0" y1="2" x2="0" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#221913"/>
+      <stop offset="52%" stop-color="#120D09"/>
+      <stop offset="100%" stop-color="#1A120D"/>
+    </linearGradient>
+  </defs>
+  <polygon points="14,1.5 710,1.5 722.5,14 722.5,44 710,56.5 14,56.5 1.5,44 1.5,14"
+           fill="url(#barBg)" stroke="url(#barGold)" stroke-width="2.2"/>
+  <polygon points="17,5.5 707,5.5 718.5,17 718.5,41 707,52.5 17,52.5 5.5,41 5.5,17"
+           fill="none" stroke="#A67A30" stroke-width="0.85" opacity="0.62"/>
+  <path d="M8 20 L8 16 L16 8 L21 8" stroke="#FCE59E" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M716 20 L716 16 L708 8 L703 8" stroke="#FCE59E" stroke-width="1.3" stroke-linecap="round"/>
+</svg>

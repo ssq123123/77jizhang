@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 186" fill="none">
+  <defs>
+    <pattern id="gingham" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect width="24" height="24" fill="#FDF5E4"/>
+      <rect width="12" height="24" fill="#EED3A7" fill-opacity="0.45"/>
+      <rect width="24" height="12" fill="#EED3A7" fill-opacity="0.45"/>
+      <rect width="12" height="12" fill="#E2BC85" fill-opacity="0.35"/>
+    </pattern>
+    <filter id="clothShadow" x="-8%" y="-8%" width="118%" height="122%">
+      <feDropShadow dx="1" dy="4" stdDeviation="3.5" flood-color="#7A4E25" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <!-- Main stitched gingham cloth patch -->
+  <g filter="url(#clothShadow)">
+    <path d="M24 26 Q150 21 276 26 Q281 96 276 164 Q150 169 24 164 Q19 96 24 26 Z"
+          fill="url(#gingham)" stroke="#8B5A30" stroke-width="2.4" stroke-linejoin="round"/>
+    <!-- Scalloped/overcast thread ticks along outer border -->
+    <path d="M30 33 Q150 28.5 270 33 Q274.5 96 270 157 Q150 161.5 30 157 Q25.5 96 30 33 Z"
+          fill="none" stroke="#9B6B3E" stroke-width="1.8" stroke-dasharray="6 4.5" stroke-linecap="round"/>
+    <!-- Soft cream center wash for maximum text contrast -->
+    <rect x="38" y="42" width="224" height="104" rx="12" fill="#FFF9EE" fill-opacity="0.68"/>
+  </g>
+
+  <!-- Cute peeking cream-yellow tapioca friend in bottom-right of cloth patch -->
+  <g transform="translate(222, 128)">
+    <path d="M8 29 C8 13, 40 13, 40 29 Z" fill="#F8E2A2" stroke="#4C2D19" stroke-width="2.2" stroke-linejoin="round"/>
+    <ellipse cx="18" cy="21" rx="1.6" ry="1.8" fill="#4C2D19"/>
+    <ellipse cx="30" cy="21" rx="1.6" ry="1.8" fill="#4C2D19"/>
+    <path d="M22.5 23.2 Q24 24.5 25.5 23.2" stroke="#4C2D19" stroke-width="1.6" stroke-linecap="round"/>
+    <ellipse cx="14" cy="23.5" rx="2.6" ry="1.4" fill="#F2A79E" fill-opacity="0.65"/>
+    <ellipse cx="34" cy="23.5" rx="2.6" ry="1.4" fill="#F2A79E" fill-opacity="0.65"/>
+    <!-- Tiny stubby hands resting on stitch line -->
+    <ellipse cx="7" cy="28" rx="3.5" ry="2.5" fill="#F8E2A2" stroke="#4C2D19" stroke-width="2"/>
+    <ellipse cx="41" cy="28" rx="3.5" ry="2.5" fill="#F8E2A2" stroke="#4C2D19" stroke-width="2"/>
+  </g>
+
+  <!-- Top-Left Caramel Ribbon Bow -->
+  <g transform="translate(25, 25) rotate(-18)">
+    <path d="M-5 4 L-12 22 L-4 19 L0 24 Z" fill="#E3A86E" stroke="#5A341B" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M5 4 L12 22 L4 19 L0 24 Z" fill="#E3A86E" stroke="#5A341B" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M-2 0 C-18 -12, -24 6, -12 10 C-6 12, -2 5, -1 2 Z" fill="#F0BE8A" stroke="#5A341B" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M2 0 C18 -12, 24 6, 12 10 C6 12, 2 5, 1 2 Z" fill="#F0BE8A" stroke="#5A341B" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M-11 2 L-5 1" stroke="#8C5630" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M11 2 L5 1" stroke="#8C5630" stroke-width="1.4" stroke-linecap="round"/>
+    <ellipse cx="0" cy="1.5" rx="4.2" ry="3.8" fill="#E5A568" stroke="#5A341B" stroke-width="2"/>
+  </g>
+
+  <!-- Top-Right Caramel Ribbon Bow -->
+  <g transform="translate(274, 25) rotate(14)">
+    <path d="M-5 4 L-12 22 L-4 19 L0 24 Z" fill="#E3A86E" stroke="#5A341B" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M5 4 L12 22 L4 19 L0 24 Z" fill="#E3A86E" stroke="#5A341B" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M-2 0 C-18 -12, -24 6, -12 10 C-6 12, -2 5, -1 2 Z" fill="#F0BE8A" stroke="#5A341B" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M2 0 C18 -12, 24 6, 12 10 C6 12, 2 5, 1 2 Z" fill="#F0BE8A" stroke="#5A341B" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M-11 2 L-5 1" stroke="#8C5630" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M11 2 L5 1" stroke="#8C5630" stroke-width="1.4" stroke-linecap="round"/>
+    <ellipse cx="0" cy="1.5" rx="4.2" ry="3.8" fill="#E5A568" stroke="#5A341B" stroke-width="2"/>
+  </g>
+</svg>

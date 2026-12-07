@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 112" preserveAspectRatio="none">
+  <defs>
+    <radialGradient id="inkBody" cx="48%" cy="38%" r="66%">
+      <stop offset="0%" stop-color="#ffb228"/>
+      <stop offset="52%" stop-color="#ff6f0a"/>
+      <stop offset="88%" stop-color="#e34800"/>
+      <stop offset="100%" stop-color="#b83200"/>
+    </radialGradient>
+    <linearGradient id="inkRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd878"/>
+      <stop offset="100%" stop-color="#a82c00"/>
+    </linearGradient>
+    <filter id="drop" x="-6%" y="-6%" width="112%" height="116%">
+      <feDropShadow dx="0" dy="2.2" stdDeviation="1.8" flood-color="#090b0e" flood-opacity="0.72"/>
+    </filter>
+  </defs>
+  <g filter="url(#drop)">
+    <!-- Satellite ink droplets -->
+    <circle cx="9" cy="24" r="4.5" fill="#ff780f" stroke="#14161c" stroke-width="1.8"/>
+    <circle cx="201" cy="22" r="5" fill="#ff8414" stroke="#14161c" stroke-width="1.8"/>
+    <ellipse cx="202" cy="86" rx="5.5" ry="4.5" transform="rotate(24 202 86)" fill="#f25705" stroke="#14161c" stroke-width="1.8"/>
+    <circle cx="11" cy="88" r="4.2" fill="#f25705" stroke="#14161c" stroke-width="1.8"/>
+
+    <!-- Wide full-bleed central Splatoon orange ink splat body covering x=12..198 solidly -->
+    <path d="M22,28 C14,19 23,9 36,13 C48,17 58,21 69,17 C80,13 88,5 104,6 C120,7 126,16 139,17 C152,18 168,8 182,15 C194,21 189,33 195,40 C202,47 207,48 207,58 C207,68 197,70 193,78 C189,86 196,97 184,103 C172,109 158,97 144,98 C130,99 123,108 106,107 C90,106 84,97 70,98 C55,99 40,109 27,102 C15,96 22,84 16,77 C9,70 3,68 3,57 C3,46 13,46 18,38 C21,33 25,31 22,28 Z"
+          fill="url(#inkBody)" stroke="#14161c" stroke-width="2.8" stroke-linejoin="round"/>
+
+    <!-- Inner glossy 3D highlight rim across the wide upper ridge -->
+    <path d="M28,28 C48,21 76,22 105,18 C134,22 162,21 182,29 C190,34 194,44 192,55"
+          fill="none" stroke="url(#inkRim)" stroke-width="2.8" stroke-linecap="round" opacity="0.72"/>
+    <!-- Specular jelly highlights -->
+    <ellipse cx="56" cy="26" rx="16" ry="4.2" transform="rotate(-8 56 26)" fill="#fff3c4" opacity="0.58"/>
+    <circle cx="86" cy="23" r="3.2" fill="#fff8dc" opacity="0.65"/>
+    <ellipse cx="160" cy="27" rx="12" ry="3.4" transform="rotate(10 160 27)" fill="#ffe9a6" opacity="0.48"/>
+  </g>
+</svg>

@@ -1,0 +1,816 @@
+/* Theme 7 ("西游记 · 西行取经与通关文牒") — Home (#home) & Bottom Navigation (#primary-navigation) @3x 1:1 HD Rebuild.
+   Strictly scoped to html[data-ledger-theme="theme-7"]; non-home pages in journey.css remain intact. */
+
+html[data-ledger-theme="theme-7"] {
+  --ru: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --jw7-ink: #1e120b;
+  --jw7-nav-h: max(62px, calc(134 * var(--ru)));
+  --jw7-ongoing-h: calc(160 * var(--ru));
+  --budget-nav-clearance: calc(var(--jw7-nav-h) + 0.5rem);
+}
+
+html[data-ledger-theme="theme-7"] .tab-window.home-window {
+  --hub-wash: #8b1716;
+  --home-status-tint: rgba(255, 240, 205, 0.16);
+  background: var(--home-status-scrim), #8b1716;
+}
+
+html[data-ledger-theme="theme-7"] #home.service-home {
+  --hub-edge: 0px;
+  --hub-gap: 0px;
+  padding: 0;
+  background: #8b1716;
+  color: var(--jw7-ink);
+}
+
+html[data-ledger-theme="theme-7"] #home.service-home::before {
+  content: none !important;
+  display: none !important;
+}
+
+/* ---------- Zone 1: Monkey King 青绿山水 & Upper-Right Tang Seal Plaque (232ru) ---------- */
+html[data-ledger-theme="theme-7"] #home .jw7-scenic-header {
+  position: relative;
+  width: 100%;
+  height: calc(232 * var(--ru));
+  margin: 0;
+  background: url('../assets/home-journey/scenic-header.webp') center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-7"] #home .jw7-seal-plaque {
+  position: absolute;
+  right: 3.4%;
+  width: 10.2%;
+  top: 19%;
+  height: 70%;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: center;
+  gap: calc(4 * var(--ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-7"] #home .jw7-seal-plaque b {
+  display: block;
+  width: 1.05em;
+  color: #fff5d6;
+  font-family: "Noto Serif CJK SC", "Songti SC", "STSong", serif;
+  font-size: clamp(10px, calc(21 * var(--ru)), 14px);
+  font-weight: 900;
+  line-height: 1.1;
+  text-align: center;
+  word-break: break-all;
+  text-shadow: 0 1px 2px rgba(58, 8, 8, 0.88);
+}
+
+/* ---------- Zone 2: Gold-Dragon Xuan Scroll Search & Red-Tassel Quick Rail (148ru) ---------- */
+html[data-ledger-theme="theme-7"] #home .hub-search-zone {
+  position: relative;
+  width: 100%;
+  height: calc(148 * var(--ru));
+  margin: 0;
+  padding: calc(8 * var(--ru)) 0 calc(8 * var(--ru));
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0;
+  background: url('../assets/home-journey/search-zone-bg.webp') center / 100% 100% no-repeat;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-search-capsule {
+  width: 100%;
+  min-height: 0;
+  height: calc(64 * var(--ru));
+  margin: 0;
+  padding: 0 4.5% 0 5.5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(8 * var(--ru));
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-omni-icon {
+  flex: none;
+  inline-size: max(14px, calc(26 * var(--ru)));
+  block-size: max(14px, calc(26 * var(--ru)));
+  background: transparent;
+  color: #9e651e;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-omni-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-omni-icon svg path:last-child {
+  display: none;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-7"] #home .hub-omni-copy b {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: left;
+  color: #23130b;
+  font-size: clamp(10px, calc(21 * var(--ru)), 14.5px);
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-omni-cta {
+  flex: none;
+  width: 14.2%;
+  min-width: max(44px, calc(92 * var(--ru)));
+  height: calc(46 * var(--ru));
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #fff7e2;
+  font-size: clamp(10.5px, calc(21.5 * var(--ru)), 14.5px);
+  font-weight: 880;
+  text-shadow: 0 1px 2px rgba(58, 8, 8, 0.7);
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-quick-rail {
+  width: 100%;
+  height: calc(52 * var(--ru));
+  padding: 0 3.2% 0 3.5%;
+  display: grid;
+  grid-template-columns: 9.8% 1fr 1fr 1.12fr;
+  align-items: center;
+  column-gap: 2.6%;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-rail-label {
+  margin: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff6de;
+  font-size: clamp(10px, calc(20.5 * var(--ru)), 14px);
+  font-weight: 880;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-7"] #home .hub-rail-face svg {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-rail-chip {
+  min-width: 0;
+  min-height: 0;
+  height: calc(46 * var(--ru));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-rail-face {
+  width: 100%;
+  height: 100%;
+  padding: 0 calc(6 * var(--ru)) 0 calc(16 * var(--ru));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #24140c;
+  font-size: clamp(8.5px, calc(18.5 * var(--ru)), 12.5px);
+  font-weight: 840;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+/* ---------- Zone 3: Four Golden Auspicious-Cloud Medallions on Crimson Damask (236ru) ---------- */
+html[data-ledger-theme="theme-7"] #home .hub-primary {
+  width: 100%;
+  height: calc(236 * var(--ru));
+  margin: 0;
+  padding: calc(4 * var(--ru)) calc(16 * var(--ru)) calc(8 * var(--ru));
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: center;
+  gap: calc(6 * var(--ru));
+  background: url('../assets/home-journey/primary-bg.webp') center / 100% 100% no-repeat;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-service {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-primary .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-primary .hub-icon {
+  position: relative;
+  width: 100%;
+  height: calc(190 * var(--ru));
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-primary .hub-icon > img {
+  width: 106%;
+  height: 100%;
+  transform: none;
+  object-fit: contain;
+  filter: drop-shadow(0 5px 10px rgba(42, 4, 4, 0.45));
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-primary .hub-label {
+  position: relative;
+  z-index: 2;
+  min-width: calc(126 * var(--ru));
+  height: max(20px, calc(38 * var(--ru)));
+  margin-top: calc(-24 * var(--ru));
+  padding: 0 calc(18 * var(--ru));
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  border: 1.6px solid #d9a03b;
+  background: linear-gradient(180deg, #fffdf4 0%, #f5e5bd 100%);
+  box-shadow: inset 0 1px 0 #ffffff, 0 3px 6px rgba(48, 8, 8, 0.36);
+  color: #1f120b;
+  font-size: clamp(10.5px, calc(22.5 * var(--ru)), 15px);
+  font-weight: 880;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-badge:not([hidden]) {
+  z-index: 3;
+  top: 4%;
+  left: auto;
+  right: 8%;
+  min-width: max(16px, calc(28 * var(--ru)));
+  height: max(16px, calc(28 * var(--ru)));
+  padding: 0 calc(6 * var(--ru));
+  border: 1.5px solid #fde29b;
+  background: linear-gradient(180deg, #cb2924, #941512);
+  color: #fff9ec;
+}
+
+/* ---------- Zone 4: Unfolded 5-Panel Accordion Xuan-Paper Sutra Scroll (400ru) ---------- */
+html[data-ledger-theme="theme-7"] #home .hub-body {
+  min-height: 0;
+  margin: 0;
+  padding: 0 0 var(--budget-nav-clearance);
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-services {
+  position: relative;
+  width: 100%;
+  height: calc(400 * var(--ru));
+  margin: 0;
+  padding: calc(22 * var(--ru)) calc(26 * var(--ru)) calc(26 * var(--ru));
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: 1fr 1fr;
+  align-items: end;
+  column-gap: calc(6 * var(--ru));
+  row-gap: calc(10 * var(--ru));
+  border: 0;
+  background: url('../assets/home-journey/services-bg.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-services .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(2 * var(--ru));
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-services .hub-icon {
+  position: relative;
+  width: 100%;
+  height: calc(132 * var(--ru));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-services .hub-icon > img {
+  width: 96%;
+  height: 96%;
+  object-fit: contain;
+  clip-path: none;
+  filter: drop-shadow(0 3px 5px rgba(72, 44, 14, 0.24));
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-services .hub-label {
+  padding: calc(1 * var(--ru)) calc(4 * var(--ru));
+  color: #1b1009;
+  font-size: clamp(8.8px, calc(19 * var(--ru)), 12.8px);
+  font-weight: 880;
+  line-height: 1.16;
+  letter-spacing: -0.025em;
+  text-shadow: 0 1px 0 rgba(255, 250, 236, 0.94);
+  white-space: nowrap;
+}
+
+/* ---------- Zone 5: 3D Golden Tang Dragon-Eaves Roof, 青绿山水 & Ruyi Jingu Bang (342ru) ---------- */
+html[data-ledger-theme="theme-7"] #home .hub-cockpit {
+  margin: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-7"] #home #hub-month-budget,
+html[data-ledger-theme="theme-7"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-7"] #home .hub-cockpit-stage.is-over {
+  position: relative;
+  width: 100%;
+  min-height: calc(342 * var(--ru));
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: url('../assets/home-journey/cockpit-bg.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-7"] #home #hub-month-budget::before,
+html[data-ledger-theme="theme-7"] #home #hub-month-budget::after {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-stage-btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: calc(342 * var(--ru));
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #101916;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-stage-btn:not(.is-unconfigured) .hub-clay-art {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-unconf-art {
+  content: url('../assets/home-journey/cockpit-hero.webp');
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-stage-eyebrow,
+html[data-ledger-theme="theme-7"] #home .hub-eyebrow-left,
+html[data-ledger-theme="theme-7"] #home .hub-cp-hero,
+html[data-ledger-theme="theme-7"] #home .hub-safe-cluster,
+html[data-ledger-theme="theme-7"] #home .hub-ruler-block {
+  display: contents;
+}
+
+/* Centered inside painted deep lapis-blue palace eaves plaque (x=32%..68%, y=3%..21%) */
+html[data-ledger-theme="theme-7"] #home .hub-stage-title {
+  position: absolute;
+  left: 32%;
+  width: 36%;
+  top: 4%;
+  height: 17%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #fff4d2;
+  font-family: "Noto Serif CJK SC", "Songti SC", serif;
+  font-size: clamp(13px, calc(28.5 * var(--ru)), 19px);
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+  text-shadow: 0 2px 4px rgba(8, 16, 36, 0.72);
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-status-chip {
+  position: absolute;
+  left: 29.5%;
+  top: 24.5%;
+  height: max(18px, calc(33 * var(--ru)));
+  padding: 0 calc(13 * var(--ru));
+  gap: calc(5 * var(--ru));
+  border-radius: 999px;
+  border: 1.4px solid #cf993e;
+  background: linear-gradient(180deg, #fff9ea 0%, #efe0bb 100%);
+  color: #23150d;
+  font-size: clamp(8.5px, calc(17.5 * var(--ru)), 11.5px);
+  font-weight: 860;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-status-chip.is-mint i {
+  inline-size: max(6px, calc(10 * var(--ru)));
+  block-size: max(6px, calc(10 * var(--ru)));
+  background: #c52822;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-stage-total {
+  position: absolute;
+  right: 9.5%;
+  top: 24.5%;
+  height: max(18px, calc(33 * var(--ru)));
+  padding: 0 calc(13 * var(--ru));
+  gap: calc(3 * var(--ru));
+  border-radius: 999px;
+  border: 1.4px solid #cf993e;
+  background: linear-gradient(180deg, #fff9ea 0%, #efe0bb 100%);
+  color: #23150d;
+  font-size: clamp(8.5px, calc(17.5 * var(--ru)), 11.5px);
+  font-weight: 840;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-stage-total b {
+  color: #160c06;
+  font-weight: 900;
+}
+
+/* Hero Numbers over Teal Landscape (x=31%..91%, y=39%..65%) */
+html[data-ledger-theme="theme-7"] #home .hub-hero-main {
+  position: absolute;
+  left: 31%;
+  width: 30%;
+  top: 39%;
+  height: 26%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding-right: calc(14 * var(--ru));
+  border-right: 1.5px solid rgba(255, 244, 210, 0.52);
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-safe-plinth {
+  position: absolute;
+  left: 63.5%;
+  width: 28%;
+  top: 39%;
+  height: 26%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-hero-caption,
+html[data-ledger-theme="theme-7"] #home .hub-safe-top {
+  justify-content: flex-start;
+  gap: 0;
+  margin-bottom: calc(2 * var(--ru));
+  color: #101916;
+  font-size: clamp(9px, calc(19 * var(--ru)), 13px);
+  font-weight: 860;
+  text-shadow: 0 1px 4px rgba(255, 252, 236, 0.82);
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-safe-top em {
+  background: transparent;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-safe-top em::before {
+  content: " · ";
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-7"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-7"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: #101815;
+  font-size: clamp(16.5px, calc(39 * var(--ru)), 26px);
+  font-weight: 900;
+  letter-spacing: -0.025em;
+  text-shadow: 0 1px 5px rgba(255, 252, 236, 0.9);
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-7"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-7"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #101815;
+  font-size: clamp(15.5px, calc(35 * var(--ru)), 23.5px);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  text-shadow: 0 1px 5px rgba(255, 252, 236, 0.9);
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-7"] #home .hub-pin-dot {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-ruler-wrap {
+  position: absolute;
+  left: 26%;
+  right: 5%;
+  top: 67.5%;
+  height: 14%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-ruler-track {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-ruler-pin {
+  position: static !important;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-pin-tag {
+  position: static;
+  padding: 0 calc(8 * var(--ru));
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #ffffff;
+  font-size: clamp(9px, calc(19.5 * var(--ru)), 13px);
+  font-weight: 900;
+  text-shadow: 0 1px 3px rgba(68, 8, 4, 0.95);
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-7"] #home .hub-story-row {
+  position: absolute;
+  left: 28%;
+  right: 13%;
+  bottom: 4.5%;
+  height: 11%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.14rem 0.26rem;
+  padding: 0 calc(12 * var(--ru));
+  border-radius: 999px;
+  border: 1.2px solid #cfa048;
+  background: linear-gradient(180deg, #fffaf0 0%, #f1e2be 100%);
+  color: #23140b;
+  font-size: clamp(8.5px, calc(18 * var(--ru)), 12px);
+  font-weight: 840;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+/* ---------- Zone 6: Crimson-Gold Ongoing Scroll & Auspicious Cloud Banner (162ru) ---------- */
+html[data-ledger-theme="theme-7"] #home .hub-cockpit-seam,
+html[data-ledger-theme="theme-7"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-7"] #home.service-home .hub-crown-actions,
+html[data-ledger-theme="theme-7"] #home.service-home .hub-seg-btn i {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-7"] #home.service-home .hub-channel {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: url('../assets/home-journey/ongoing-bg.webp') center top / 100% var(--jw7-ongoing-h) no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-7"] #home.service-home .hub-sticky-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(10 * var(--ru));
+  height: calc(76 * var(--ru));
+  margin: 0;
+  padding: calc(8 * var(--ru)) 5% 0 4%;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-7"] #home.service-home .hub-crown {
+  flex: none;
+  width: 25%;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+html[data-ledger-theme="theme-7"] #home.service-home .hub-crown-title {
+  color: #1f1109;
+  font-size: clamp(11.5px, calc(24.5 * var(--ru)), 16.5px);
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-7"] #home.service-home .hub-seg-bar {
+  flex: 1 1 auto;
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr 0.88fr 0.88fr 1.44fr;
+  gap: calc(4 * var(--ru));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-7"] #home.service-home .hub-seg-btn {
+  min-width: 0;
+  min-height: 0;
+  height: max(20px, calc(38 * var(--ru)));
+  padding: 0 calc(4 * var(--ru));
+  border: 0;
+  border-radius: calc(10 * var(--ru));
+  background: transparent;
+  color: #29170d;
+  font-size: clamp(9px, calc(19 * var(--ru)), 12.5px);
+  font-weight: 860;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-7"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  border: 1.3px solid #dfa84a;
+  background: linear-gradient(180deg, #be2a24 0%, #921814 100%);
+  color: #fff8ea;
+  font-weight: 900;
+}
+
+html[data-ledger-theme="theme-7"] #home.service-home .hub-feed::before {
+  content: "十一月远行差旅盘缠储备 · 历经九九八十一诱惑分毫不乱";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(84 * var(--ru));
+  padding: 0 12% calc(10 * var(--ru));
+  background: transparent;
+  color: #21120a;
+  font-size: clamp(9.5px, calc(19.8 * var(--ru)), 13px);
+  font-weight: 880;
+  white-space: nowrap;
+  text-align: center;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-7"] #home.service-home .hub-feed > * {
+  margin: calc(16 * var(--ru)) calc(20 * var(--ru)) 0;
+  border: 2px solid #d59d3c !important;
+  border-radius: calc(16 * var(--ru)) !important;
+  background: linear-gradient(180deg, #fffaf0 0%, #f4e6c4 100%) !important;
+}
+
+/* ---------- Zone 7: Sweeping 24k-Gold Auspicious Clouds Bottom Dock (134ru) ---------- */
+html[data-ledger-theme="theme-7"] #primary-navigation.bottom-nav.budget-nav,
+html[data-ledger-theme="theme-7"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.34fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--jw7-nav-h);
+  bottom: 0;
+  padding: 0 calc(10 * var(--ru));
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: url('../assets/home-journey/dock-bg.webp') center top / 100% 100% no-repeat;
+  box-shadow: 0 -4px 16px rgba(42, 4, 4, 0.45);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-7"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-7"] #primary-navigation .nav-item,
+html[data-ledger-theme="theme-7"] #primary-navigation .nav-item[aria-current] {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #1f120b;
+}
+
+html[data-ledger-theme="theme-7"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-7"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-7"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  inset: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(1.5 * var(--ru));
+  width: 100%;
+  height: 100%;
+  padding: calc(2 * var(--ru)) 0 calc(5 * var(--ru));
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-7"] #primary-navigation .nav-face > svg,
+html[data-ledger-theme="theme-7"] #primary-navigation .nav-item[aria-current="page"] .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(38px, calc(80 * var(--ru)));
+  height: max(36px, calc(74 * var(--ru)));
+  margin-top: calc(-16 * var(--ru));
+  transform: none;
+  filter: drop-shadow(0 3px 6px rgba(42, 4, 4, 0.48));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-7"] #primary-navigation .nav-face > span,
+html[data-ledger-theme="theme-7"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+  position: static;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: calc(1.5 * var(--ru)) calc(14 * var(--ru));
+  border-radius: 999px;
+  border: 1.4px solid #d49d3b;
+  background: linear-gradient(180deg, #fffdf4 0%, #f3e2b6 100%);
+  opacity: 1;
+  clip-path: none;
+  color: #1f1109;
+  font-size: clamp(9.5px, calc(19.5 * var(--ru)), 13px);
+  font-weight: 880;
+  line-height: 1.15;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-7"] #primary-navigation #manual-add {
+  z-index: 2;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-7"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(58px, calc(122 * var(--ru)));
+  height: max(54px, calc(112 * var(--ru)));
+  margin-top: calc(-42 * var(--ru));
+  overflow: visible;
+}
+
+@media (max-width: 365px) {
+  html[data-ledger-theme="theme-7"] #home .hub-services {
+    padding-inline: 12px;
+    column-gap: 2px;
+  }
+  html[data-ledger-theme="theme-7"] #home .hub-services .hub-label {
+    font-size: 8px;
+  }
+  html[data-ledger-theme="theme-7"] #home .hub-story-row {
+    left: 16%;
+    right: 6%;
+  }
+}

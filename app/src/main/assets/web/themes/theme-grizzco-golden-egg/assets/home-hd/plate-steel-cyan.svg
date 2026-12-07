@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 188" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="steelBaseC" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#ced5dd"/>
+      <stop offset="38%" stop-color="#b3bbc5"/>
+      <stop offset="74%" stop-color="#939ca7"/>
+      <stop offset="100%" stop-color="#767f8a"/>
+    </linearGradient>
+    <linearGradient id="cyanSplash" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#20f6ee"/>
+      <stop offset="100%" stop-color="#06b5be"/>
+    </linearGradient>
+    <radialGradient id="rustC" cx="50%" cy="95%" r="52%">
+      <stop offset="0%" stop-color="#754123" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#754123" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="boltC" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#d5dce4"/>
+      <stop offset="55%" stop-color="#7d8692"/>
+      <stop offset="100%" stop-color="#3a404a"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="164" height="184" rx="16" fill="url(#steelBaseC)" stroke="#1b1f26" stroke-width="3"/>
+  <rect x="3.5" y="3.5" width="161" height="181" rx="14.5" fill="url(#rustC)"/>
+  <rect x="5" y="5" width="158" height="178" rx="13.5" fill="none" stroke="#eef3f8" stroke-opacity="0.55" stroke-width="1.4"/>
+  <path d="M26,5 L82,5 L30,183 L5,183 L5,108 Z" fill="#ffffff" opacity="0.13"/>
+
+  <!-- Vibrant cyan ink splash at top-right & bottom-left -->
+  <path d="M112,3.5 H153 C160,6 164,13 164,22 L164,54 C156,56 154,43 147,44 C140,45 141,58 134,56 C127,54 131,37 124,33 C117,29 113,14 112,3.5 Z"
+        fill="url(#cyanSplash)" opacity="0.9"/>
+  <path d="M5,126 C18,124 31,131 33,141 C35,151 22,158 14,159 L5,159 Z" fill="url(#cyanSplash)" opacity="0.78"/>
+  <circle cx="42" cy="148" r="3.2" fill="#12e6e0" opacity="0.86"/>
+
+  <!-- 4 Corner Hex Bolts -->
+  <g stroke="#1c2026" stroke-width="1.4">
+    <polygon points="18,11 23,14 23,20 18,23 13,20 13,14" fill="url(#boltC)"/>
+    <circle cx="18" cy="17" r="2.1" fill="#2c313a" stroke="none"/>
+    <polygon points="150,11 155,14 155,20 150,23 145,20 145,14" fill="url(#boltC)"/>
+    <circle cx="150" cy="17" r="2.1" fill="#2c313a" stroke="none"/>
+    <polygon points="18,165 23,168 23,174 18,177 13,174 13,168" fill="url(#boltC)"/>
+    <circle cx="18" cy="171" r="2.1" fill="#2c313a" stroke="none"/>
+    <polygon points="150,165 155,168 155,174 150,177 145,174 145,168" fill="url(#boltC)"/>
+    <circle cx="150" cy="171" r="2.1" fill="#2c313a" stroke="none"/>
+  </g>
+</svg>

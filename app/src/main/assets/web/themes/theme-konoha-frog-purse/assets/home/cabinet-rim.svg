@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="beam" x2="0" y2="1">
+      <stop stop-color="#48291a"/><stop offset=".12" stop-color="#966146"/><stop offset=".18" stop-color="#b57e52"/>
+      <stop offset=".28" stop-color="#52301d"/><stop offset=".78" stop-color="#653d2a"/><stop offset=".89" stop-color="#a56943"/><stop offset="1" stop-color="#3b2419"/>
+    </linearGradient>
+    <linearGradient id="plate" x2=".24" y2="1">
+      <stop stop-color="#77716a"/><stop offset=".42" stop-color="#3a3027"/>
+      <stop offset=".7" stop-color="#5b493c"/><stop offset="1" stop-color="#31261e"/>
+    </linearGradient>
+    <g id="corner">
+      <path d="M4 1h26l-5 5-8 4H9v8l-4 7-4 5V5Q1 1 4 1Z" fill="url(#plate)" stroke="#312015" stroke-width="2"/>
+      <path d="M6 3h20l-9 4H7v10l-4 9V7Z" fill="none" stroke="#c0a994" stroke-opacity=".53"/>
+      <path d="M5 18v5m14-18h5" stroke="#271e17" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <path d="M4 2h112l2 2v112l-2 2H4l-2-2V4Zm8 10v96h96V12Z" fill="url(#beam)" fill-rule="evenodd" stroke="#3f271a" stroke-width="1.1"/>
+  <path d="M14 7h92m-98 6v93m104-93v94m-98 5h92" stroke="#e3a46d" stroke-opacity=".55" stroke-width="1.8"/>
+  <use href="#corner"/><use href="#corner" transform="translate(120 0) scale(-1 1)"/>
+  <use href="#corner" transform="translate(0 120) scale(1 -1)"/><use href="#corner" transform="translate(120 120) scale(-1 -1)"/>
+</svg>

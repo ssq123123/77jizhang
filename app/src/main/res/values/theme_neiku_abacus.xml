@@ -1,0 +1,17 @@
+<resources>
+    <style name="NeikuAbacusTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#A13E29</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#FAF0E4</item>
+        <item name="android:navigationBarColor">#FCF2E6</item>
+        <item name="android:windowBackground">#FCF2E6</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="NeikuAbacusAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#A13E29</item>
+        <item name="android:colorBackground">#FFF7E8</item>
+        <item name="android:textColorPrimary">#312319</item>
+    </style>
+</resources>

@@ -1,0 +1,1018 @@
+/* Theme 09 ("罗小黑战记 · 妖灵会馆与黑咻账本") — Home & Bottom Navigation @3x 1:1 Hand-Painted Watercolor Overhaul.
+   Strictly scoped to html[data-ledger-theme="theme-forest-guild"] (.tab-window.home-window, #home, #primary-navigation).
+   Non-home chapters in foundation/guild.css remain 100% untouched. */
+
+html[data-ledger-theme="theme-forest-guild"] .tab-window.home-window,
+html[data-ledger-theme="theme-forest-guild"] #home,
+html[data-ledger-theme="theme-forest-guild"] #primary-navigation {
+  --ru: min(0.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --fg-hd-paper: #f7f4e6;
+  --fg-hd-cream: #fcfaf0;
+  --fg-hd-ink: #1a2b1f;
+  --fg-hd-forest: #143b24;
+  --fg-hd-emerald: #1d5838;
+  --fg-hd-sub: #4a5a4b;
+  --fg-hd-header-art: url('assets/home-hd/header-scene.webp');
+  --fg-hd-backdrop-art: url('assets/home-hd/forest-backdrop.webp');
+  --fg-hd-nav-h: max(56px, calc(116 * var(--ru)));
+  --budget-nav-clearance: calc(var(--fg-hd-nav-h) + 1.15rem);
+}
+
+/* ---------- 1. Sun-Dappled Forest Guild Header & Foliage Side Backdrop ---------- */
+html[data-ledger-theme="theme-forest-guild"] .tab-window.home-window {
+  --hub-wash: var(--fg-hd-paper);
+  --home-status-tint: rgba(235, 248, 228, 0.2);
+  background:
+    var(--home-status-scrim),
+    var(--fg-hd-header-art) center calc(-40 * var(--ru)) / min(100%, var(--native-page-max-width, 560px)) auto no-repeat,
+    linear-gradient(180deg, rgba(247, 244, 230, 0.54), rgba(247, 244, 230, 0.58)),
+    var(--fg-hd-backdrop-art) center calc(226 * var(--ru)) / min(100%, var(--native-page-max-width, 560px)) auto repeat-y,
+    var(--fg-hd-paper);
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home.service-home {
+  --hub-edge: calc(20 * var(--ru));
+  --hub-gap: calc(8 * var(--ru));
+  background:
+    var(--fg-hd-header-art) center calc(-40 * var(--ru) - var(--home-status-inset, 0px)) / 100% auto no-repeat,
+    linear-gradient(180deg, rgba(247, 244, 230, 0.54), rgba(247, 244, 230, 0.58)),
+    var(--fg-hd-backdrop-art) center calc(224 * var(--ru) - var(--home-status-inset, 0px)) / 100% auto repeat-y,
+    var(--fg-hd-paper);
+  color: var(--fg-hd-ink);
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home.service-home::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .fg-hd-header {
+  display: block;
+  block-size: max(0px, calc(224 * var(--ru) - var(--home-status-inset, 0px)));
+  background: transparent;
+  pointer-events: none;
+}
+
+/* ---------- 2. Hand-Painted Jade-Scroll & Draping-Leaf Search Bar + Leaf Quick Rail ---------- */
+html[data-ledger-theme="theme-forest-guild"] #home .hub-search-zone {
+  position: relative;
+  z-index: 3;
+  padding: 0 calc(24 * var(--ru)) calc(3 * var(--ru));
+  gap: calc(7 * var(--ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-search-capsule {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+  min-height: max(35px, calc(68 * var(--ru)));
+  padding: calc(6 * var(--ru)) calc(22 * var(--ru)) calc(6 * var(--ru)) calc(34 * var(--ru));
+  gap: calc(10 * var(--ru));
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-search-capsule::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: calc(-32 * var(--ru)) calc(-18 * var(--ru)) calc(-42 * var(--ru)) calc(-18 * var(--ru));
+  background: transparent url('assets/home-hd/search-frame.webp') center / 100% 100% no-repeat;
+  filter: drop-shadow(0 3px 6px rgba(34, 54, 28, 0.16));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-omni-icon {
+  inline-size: max(16px, calc(32 * var(--ru)));
+  block-size: max(16px, calc(32 * var(--ru)));
+  border-radius: 0;
+  background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' fill='none'%3E%3Ccircle cx='12.2' cy='12.2' r='8.2' stroke='%231d5839' stroke-width='2.8'/%3E%3Cpath d='M18.4 18.4L24.5 24.5' stroke='%231d5839' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-omni-icon svg {
+  visibility: hidden;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-forest-guild"] #home .hub-omni-copy b {
+  color: var(--fg-hd-ink);
+  font-size: max(11.5px, calc(23.5 * var(--ru)));
+  font-weight: 740;
+  letter-spacing: -0.01em;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-omni-cta {
+  height: max(24px, calc(46 * var(--ru)));
+  padding: 0 calc(24 * var(--ru));
+  border: 1.5px solid #154229;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #2d6f4b 0%, #194b2f 100%);
+  box-shadow: inset 0 1px 0 rgba(214, 248, 224, 0.45), 0 2px 4px rgba(22, 62, 39, 0.24);
+  color: #f9fdf9;
+  font-size: max(11px, calc(22.5 * var(--ru)));
+  font-weight: 780;
+  letter-spacing: 0.02em;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-quick-rail {
+  position: relative;
+  z-index: 2;
+  justify-content: space-between;
+  align-items: center;
+  gap: calc(6 * var(--ru));
+  padding: 0 calc(8 * var(--ru));
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-rail-label {
+  margin: 0 calc(2 * var(--ru)) 0 calc(8 * var(--ru));
+  color: var(--fg-hd-ink);
+  font-size: max(11.5px, calc(24 * var(--ru)));
+  font-weight: 820;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-rail-chip {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: max(21px, calc(38 * var(--ru)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-rail-face {
+  width: 100%;
+  justify-content: center;
+  height: max(21px, calc(38 * var(--ru)));
+  padding: 0 calc(18 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-hd/leaf-chip.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 1px 2px rgba(52, 76, 42, 0.12));
+  color: #1d3122;
+  font-size: max(10px, calc(20 * var(--ru)));
+  font-weight: 720;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-rail-face :is(svg, i, .hub-rail-dot) {
+  display: none !important;
+}
+
+/* ---------- 3. Primary 4 Glowing Cyan Spatial-Portal Rings + Watercolor Props ---------- */
+html[data-ledger-theme="theme-forest-guild"] #home .hub-primary {
+  position: relative;
+  z-index: 2;
+  padding: calc(1 * var(--ru)) calc(20 * var(--ru)) calc(3 * var(--ru));
+  gap: calc(6 * var(--ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-service {
+  min-height: 0;
+  padding: 0;
+  border-radius: calc(10 * var(--ru));
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-primary .hub-service {
+  gap: 0;
+  color: var(--fg-hd-forest);
+  font-size: max(12px, calc(26 * var(--ru)));
+  font-weight: 820;
+  line-height: 1.12;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-primary .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 480 / 370;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-primary .hub-icon img {
+  width: 102%;
+  height: 102%;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 5px rgba(32, 74, 58, 0.16));
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-primary .hub-label {
+  margin-top: calc(-4 * var(--ru));
+  color: var(--fg-hd-forest);
+  font-size: max(12px, calc(26.5 * var(--ru)));
+  font-weight: 840;
+  letter-spacing: 0.01em;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-badge:not([hidden]) {
+  z-index: 3;
+  top: 4%;
+  left: auto;
+  right: 8%;
+  min-width: max(16px, calc(28 * var(--ru)));
+  height: max(16px, calc(28 * var(--ru)));
+  padding: 0 calc(6 * var(--ru));
+  border: 1.5px solid #fffdf5;
+  background: linear-gradient(180deg, #df5536, #b8371c);
+  color: #ffffff;
+  box-shadow: 0 2px 4px rgba(58, 24, 12, 0.3);
+}
+
+/* ---------- 4. Ten Secondary Services: Hand-Painted Timber Board (会馆委托栏) ---------- */
+html[data-ledger-theme="theme-forest-guild"] #home .hub-body {
+  position: relative;
+  z-index: 2;
+  min-height: 0;
+  padding: calc(1 * var(--ru)) var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-services {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  aspect-ratio: 728 / 254;
+  margin: 0 0 calc(6 * var(--ru));
+  padding: calc(44 * var(--ru)) calc(30 * var(--ru)) calc(18 * var(--ru));
+  column-gap: calc(6 * var(--ru));
+  row-gap: calc(5 * var(--ru));
+  border: 0;
+  background: transparent url('assets/home-hd/guild-board.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 4px 10px rgba(68, 48, 20, 0.15));
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-services .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 calc(1 * var(--ru)) calc(1 * var(--ru));
+  gap: calc(1 * var(--ru));
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-services .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 92%;
+  height: auto;
+  flex: 1 1 auto;
+  min-height: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-services .hub-icon img {
+  width: 98%;
+  height: 98%;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 3px rgba(56, 44, 22, 0.15));
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-services .hub-label {
+  flex: none;
+  color: var(--fg-hd-ink);
+  font-size: clamp(10px, calc(20.5 * var(--ru)), 13px);
+  font-weight: 760;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  white-space: nowrap;
+}
+
+/* ---------- 5. Jade-Cloud & Sunlit Veranda Monthly Budget Cockpit (11月钱袋中枢) ---------- */
+html[data-ledger-theme="theme-forest-guild"] #home .hub-cockpit {
+  margin: 0 0 calc(7 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home #hub-month-budget,
+html[data-ledger-theme="theme-forest-guild"] #home .hub-cockpit-stage,
+html[data-ledger-theme="theme-forest-guild"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-forest-guild"] #home .hub-cockpit-stage.is-over {
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-hd/cockpit-scene.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 4px 12px rgba(48, 66, 40, 0.16));
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-stage-btn {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: calc(322 * var(--ru));
+  padding: calc(23 * var(--ru)) calc(34 * var(--ru)) calc(13 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--fg-hd-ink);
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-stage-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: calc(6 * var(--ru));
+  min-height: calc(42 * var(--ru));
+  padding-inline: calc(24 * var(--ru)) calc(14 * var(--ru));
+  margin-bottom: calc(4 * var(--ru));
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-eyebrow-left {
+  display: flex;
+  align-items: center;
+  gap: calc(8 * var(--ru));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-stage-title {
+  color: var(--fg-hd-forest);
+  font-size: max(13.5px, calc(29.5 * var(--ru)));
+  font-weight: 860;
+  letter-spacing: -0.015em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-status-chip {
+  height: max(19px, calc(34 * var(--ru)));
+  padding: 0 calc(13 * var(--ru));
+  gap: calc(6 * var(--ru));
+  border-radius: 999px;
+  font-size: max(10px, calc(19.5 * var(--ru)));
+  font-weight: 720;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-status-chip.is-mint {
+  background: linear-gradient(180deg, #ebf4e0 0%, #dcead0 100%);
+  border: 1px solid #8eb181;
+  color: #1b4328;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.75);
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-status-chip.is-mint i {
+  inline-size: max(6px, calc(12 * var(--ru)));
+  block-size: max(6px, calc(12 * var(--ru)));
+  background: #4ca347;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-status-chip.is-butter {
+  background: #f5ebd1;
+  border: 1px solid #c9a86a;
+  color: #6b491b;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-status-chip.is-danger {
+  background: #fae4dc;
+  border: 1px solid #d98e79;
+  color: #9e3520;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-stage-total {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  height: max(19px, calc(34 * var(--ru)));
+  padding: 0 calc(13 * var(--ru));
+  gap: calc(3 * var(--ru));
+  border: 1px solid #96b08e;
+  border-radius: 999px;
+  background: rgba(246, 250, 240, 0.92);
+  color: #1e3b27;
+  font-size: max(10.5px, calc(20.5 * var(--ru)));
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-stage-total b {
+  color: var(--fg-hd-forest);
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-stage-total svg {
+  width: calc(18 * var(--ru));
+  height: calc(18 * var(--ru));
+  color: #2c5238;
+}
+
+/* Left Stacked Amounts Over Painted Cream Zone (Right Half Shows Seamless Painted Veranda!) */
+html[data-ledger-theme="theme-forest-guild"] #home .hub-cp-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  width: 40%;
+  min-height: calc(148 * var(--ru));
+  gap: calc(6 * var(--ru));
+  padding-inline-start: calc(8 * var(--ru));
+  margin-bottom: calc(2 * var(--ru));
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-hero-main {
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-clay-art {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-unconf-art {
+  content: url('assets/home-hd/budget.webp');
+  width: calc(136 * var(--ru));
+  height: calc(124 * var(--ru));
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-hero-caption {
+  margin-bottom: calc(2 * var(--ru));
+  color: #1c3223;
+  font-size: max(11px, calc(22 * var(--ru)));
+  font-weight: 760;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-hero-figure {
+  color: var(--fg-hd-forest);
+  line-height: 1.02;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-forest-guild"] #home .hub-hero-figure .hub-fig-int {
+  margin: 0;
+  color: var(--fg-hd-forest);
+  font-size: max(21px, calc(50 * var(--ru)));
+  font-weight: 860;
+  letter-spacing: -0.03em;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: var(--fg-hd-forest);
+  font-size: max(15px, calc(36 * var(--ru)));
+  font-weight: 840;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-hero-figure.is-long .hub-fig-sym,
+html[data-ledger-theme="theme-forest-guild"] #home .hub-hero-figure.is-long .hub-fig-int,
+html[data-ledger-theme="theme-forest-guild"] #home .hub-hero-figure.is-long .hub-fig-dec {
+  font-size: max(16px, calc(35 * var(--ru)));
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-hero-figure.is-danger .hub-fig-sym,
+html[data-ledger-theme="theme-forest-guild"] #home .hub-hero-figure.is-danger .hub-fig-int,
+html[data-ledger-theme="theme-forest-guild"] #home .hub-hero-figure.is-danger .hub-fig-dec {
+  color: #b43b28;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-safe-plinth {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-safe-top {
+  justify-content: flex-start;
+  gap: 0;
+  margin-bottom: calc(2 * var(--ru));
+  color: #1e3424;
+  font-size: max(10.5px, calc(21 * var(--ru)));
+  font-weight: 740;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-forest-guild"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-forest-guild"] #home .hub-safe-top em.is-warn {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.08em;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-safe-val {
+  justify-content: flex-start;
+  color: var(--fg-hd-forest);
+  line-height: 1.06;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-forest-guild"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-forest-guild"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: var(--fg-hd-forest);
+  font-size: max(15px, calc(33 * var(--ru)));
+  font-weight: 850;
+  letter-spacing: -0.02em;
+}
+
+/* Hand-Painted Hopping Black Heixiu & Green Leaves Progress Track */
+html[data-ledger-theme="theme-forest-guild"] #home .toy25-calendar-fill,
+html[data-ledger-theme="theme-forest-guild"] #home .hub-ruler-ticks {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-ruler-block {
+  position: relative;
+  padding: 0 calc(6 * var(--ru));
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-ruler-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: max(22px, calc(45 * var(--ru)));
+  margin: 0 0 calc(8 * var(--ru));
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-ruler-track {
+  position: relative;
+  z-index: 1;
+  width: calc(100% - 134 * var(--ru));
+  height: 100%;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  background: transparent url('assets/home-hd/heixiu-track.webp') left center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-ruler-burn,
+html[data-ledger-theme="theme-forest-guild"] #home .hub-ruler-reserved {
+  opacity: 0;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-ruler-pin {
+  position: absolute;
+  z-index: 3;
+  top: 50%;
+  bottom: auto;
+  left: auto !important;
+  right: 0;
+  width: auto;
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-end;
+  transform: translateY(-42%);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-pin-dot {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-pin-tag {
+  position: static;
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--fg-hd-forest);
+  font-size: max(12px, calc(25.5 * var(--ru)));
+  font-weight: 860;
+  white-space: nowrap;
+  line-height: 1.1;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-story-row {
+  justify-content: center;
+  align-items: center;
+  min-height: calc(30 * var(--ru));
+  padding: calc(4 * var(--ru)) 0 0;
+  gap: 0.14rem 0.3rem;
+  color: #1b3323;
+  font-size: max(10.5px, calc(21.5 * var(--ru)));
+  font-weight: 740;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  flex-wrap: nowrap;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-story-row b,
+html[data-ledger-theme="theme-forest-guild"] #home .hub-story-row .is-sky b,
+html[data-ledger-theme="theme-forest-guild"] #home .hub-story-row .is-coral b {
+  color: var(--fg-hd-forest);
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-story-row small,
+html[data-ledger-theme="theme-forest-guild"] #home .hub-story-row .hub-story-sep {
+  color: #3a503e;
+  font-size: inherit;
+}
+
+/* Unconfigured Monthly Budget State */
+html[data-ledger-theme="theme-forest-guild"] #home .hub-stage-btn.is-unconfigured {
+  min-height: calc(196 * var(--ru));
+  flex-direction: row;
+  justify-content: flex-start;
+  padding: calc(28 * var(--ru)) calc(42 * var(--ru));
+  gap: calc(16 * var(--ru));
+  background: rgba(251, 248, 236, 0.92);
+  border-radius: calc(18 * var(--ru));
+}
+
+/* ---------- 6. Ongoing Accounts (#hub-channel) & Hand-Painted Motto Banner ---------- */
+html[data-ledger-theme="theme-forest-guild"] #home .hub-cockpit-seam {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-cockpit-dock {
+  margin: calc(10 * var(--ru)) calc(4 * var(--ru)) 0;
+  padding: calc(12 * var(--ru)) calc(18 * var(--ru));
+  border: 1.5px solid #bfa371;
+  border-radius: calc(12 * var(--ru));
+  background: var(--fg-hd-cream);
+  box-shadow: 0 3px 8px rgba(58, 72, 46, 0.1);
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home.service-home .hub-channel {
+  margin: 0 0 calc(0px - var(--budget-nav-clearance));
+  padding: 0 calc(14 * var(--ru)) calc(var(--budget-nav-clearance) + 1rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home.service-home .hub-sticky-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(10 * var(--ru));
+  margin: 0 0 calc(5 * var(--ru));
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home.service-home .hub-crown {
+  flex: none;
+  padding: 0;
+  margin: 0;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home.service-home .hub-crown-title {
+  display: inline-flex;
+  align-items: center;
+  color: var(--fg-hd-ink);
+  font-size: max(14.5px, calc(30.5 * var(--ru)));
+  font-weight: 860;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home.service-home .hub-crown-title::after {
+  content: "|";
+  margin-inline-start: calc(12 * var(--ru));
+  color: #84907d;
+  font-weight: 400;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-forest-guild"] #home.service-home .hub-crown-actions {
+  display: none;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home.service-home .hub-seg-bar {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(8 * var(--ru));
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home.service-home .hub-seg-btn {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: max(24px, calc(43 * var(--ru)));
+  height: max(24px, calc(43 * var(--ru)));
+  padding: 0 calc(10 * var(--ru));
+  border: 1px solid #d4dcc8;
+  border-radius: 999px;
+  background: rgba(229, 234, 219, 0.92);
+  box-shadow: none;
+  color: #1f3123;
+  font-size: max(10.5px, calc(21.5 * var(--ru)));
+  font-weight: 720;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  border-color: #17462c;
+  background: linear-gradient(180deg, #286643 0%, #19482e 100%);
+  box-shadow: 0 2px 5px rgba(24, 72, 44, 0.24);
+  color: #ffffff;
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home.service-home .hub-feed {
+  gap: calc(12 * var(--ru));
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home.service-home .hub-feed::before {
+  content: "全套周边与森林露营心愿单 · 在人类世界也要精明过好每一天";
+  display: flex;
+  align-items: center;
+  min-height: max(26px, calc(48 * var(--ru)));
+  margin-inline: calc(18 * var(--ru));
+  padding: calc(5 * var(--ru)) calc(24 * var(--ru)) calc(5 * var(--ru)) calc(88 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-hd/motto-banner.webp') center / 100% 100% no-repeat;
+  filter: drop-shadow(0 2px 5px rgba(72, 56, 26, 0.1));
+  color: var(--fg-hd-ink);
+  font-size: max(10px, calc(20.5 * var(--ru)));
+  font-weight: 760;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-spotlight,
+html[data-ledger-theme="theme-forest-guild"] #home .hub-ed-sheet,
+html[data-ledger-theme="theme-forest-guild"] #home .hub-gauge-card,
+html[data-ledger-theme="theme-forest-guild"] #home .hub-stage-hero,
+html[data-ledger-theme="theme-forest-guild"] #home .hub-empty-stage {
+  border: 1.5px solid #c6ae80;
+  border-radius: calc(14 * var(--ru));
+  background: linear-gradient(180deg, #fcfaf0 0%, #f4eedb 100%);
+  box-shadow: inset 0 1px 0 #ffffff, 0 3px 9px rgba(64, 52, 26, 0.1);
+  color: var(--fg-hd-ink);
+}
+
+html[data-ledger-theme="theme-forest-guild"] #home .hub-spot-fill,
+html[data-ledger-theme="theme-forest-guild"] #home .hub-mini-fill {
+  background: linear-gradient(90deg, #246844, #59b368);
+}
+
+/* ---------- 7. 3D Wooden Veranda Railing & Portal Bottom Navigation Dock ---------- */
+html[data-ledger-theme="theme-forest-guild"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.28fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--fg-hd-nav-h);
+  bottom: 0;
+  padding: 0 calc(20 * var(--ru));
+  isolation: isolate;
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+/* Render nav-dock.webp (1536x436 -> 768:218) shifted slightly down so handrail sits at 118*ru and bamboo leaves flank the motto banner */
+html[data-ledger-theme="theme-forest-guild"] #primary-navigation::before {
+  content: "" !important;
+  display: block !important;
+  position: absolute;
+  z-index: -1;
+  left: 0;
+  right: 0;
+  top: auto;
+  bottom: calc(-26 * var(--ru));
+  width: 100%;
+  height: calc(212 * var(--ru));
+  aspect-ratio: auto;
+  transform: none;
+  background: transparent url('assets/home-hd/nav-dock.webp') center bottom / 100% 100% no-repeat !important;
+  filter: drop-shadow(0 -3px 10px rgba(42, 32, 14, 0.2));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #primary-navigation::after {
+  content: none !important;
+  display: none !important;
+  background: none !important;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #primary-navigation .nav-item,
+html[data-ledger-theme="theme-forest-guild"] #primary-navigation .nav-item[aria-current="page"],
+html[data-ledger-theme="theme-forest-guild"] #primary-navigation .nav-item[aria-current] {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--fg-hd-ink);
+}
+
+html[data-ledger-theme="theme-forest-guild"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-forest-guild"] #primary-navigation .nav-item .nav-face::before,
+html[data-ledger-theme="theme-forest-guild"] #primary-navigation [data-tab="settings"][aria-current="page"] .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(1 * var(--ru));
+  width: 100%;
+  height: 100%;
+  padding: calc(4 * var(--ru)) 0 calc(5 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #primary-navigation .nav-face > svg,
+html[data-ledger-theme="theme-forest-guild"] #primary-navigation [data-tab="settings"] .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(32px, calc(68 * var(--ru)));
+  height: max(32px, calc(68 * var(--ru)));
+  stroke: none;
+  fill: none;
+  filter: drop-shadow(0 2px 4px rgba(40, 30, 12, 0.25));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #primary-navigation .nav-face > span,
+html[data-ledger-theme="theme-forest-guild"] #primary-navigation [aria-current="page"] .nav-face > span {
+  position: static;
+  display: block;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: #162e1e;
+  font-size: max(11px, calc(24 * var(--ru)));
+  font-weight: 840;
+  line-height: 1.1;
+  text-shadow: 0 1px 0 rgba(255, 250, 236, 0.9), 0 0 4px rgba(255, 248, 230, 0.65);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #primary-navigation [aria-current] .nav-face > span,
+html[data-ledger-theme="theme-forest-guild"] #primary-navigation #manual-add .nav-face > span {
+  color: #0f361e;
+  font-weight: 880;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #primary-navigation #manual-add {
+  z-index: 2;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-forest-guild"] #primary-navigation #manual-add .nav-face {
+  justify-content: flex-end;
+  padding-top: 0;
+  padding-bottom: calc(5 * var(--ru));
+  gap: calc(1 * var(--ru));
+}
+
+html[data-ledger-theme="theme-forest-guild"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(46px, calc(96 * var(--ru)));
+  height: max(46px, calc(96 * var(--ru)));
+  margin-top: calc(-26 * var(--ru));
+  overflow: visible;
+  transform: none;
+  filter: drop-shadow(0 3px 7px rgba(20, 56, 42, 0.34));
+}
+
+html[data-ledger-theme="theme-forest-guild"] #primary-navigation #manual-add:active .nav-face > svg {
+  transform: scale(0.95);
+}
+
+/* ---------- 8. Narrow 390px / 320px Zero-Overflow Viewport Adaptations ---------- */
+@media (max-width: 380px) {
+  html[data-ledger-theme="theme-forest-guild"] #home .hub-stage-eyebrow {
+    flex-wrap: wrap;
+    gap: calc(6 * var(--ru));
+  }
+  html[data-ledger-theme="theme-forest-guild"] #home .hub-cp-hero {
+    width: 44%;
+  }
+  html[data-ledger-theme="theme-forest-guild"] #home.service-home .hub-sticky-head {
+    flex-wrap: wrap;
+    gap: calc(8 * var(--ru));
+  }
+  html[data-ledger-theme="theme-forest-guild"] #home.service-home .hub-crown-title::after {
+    display: none;
+  }
+  html[data-ledger-theme="theme-forest-guild"] #home.service-home .hub-seg-bar {
+    width: 100%;
+    flex-basis: 100%;
+  }
+  html[data-ledger-theme="theme-forest-guild"] #home .hub-story-row .is-sky,
+  html[data-ledger-theme="theme-forest-guild"] #home .hub-story-row .is-sky + .hub-story-sep {
+    display: none;
+  }
+}
+
+@media (max-width: 360px) {
+  html[data-ledger-theme="theme-forest-guild"] #home .hub-search-zone {
+    padding-inline: calc(16 * var(--ru));
+  }
+  html[data-ledger-theme="theme-forest-guild"] #home .hub-search-capsule {
+    padding-inline: calc(24 * var(--ru)) calc(16 * var(--ru));
+  }
+  html[data-ledger-theme="theme-forest-guild"] #home .hub-omni-cta {
+    padding-inline: calc(14 * var(--ru));
+  }
+  html[data-ledger-theme="theme-forest-guild"] #home .hub-quick-rail {
+    gap: calc(4 * var(--ru));
+    padding-inline: calc(2 * var(--ru));
+  }
+  html[data-ledger-theme="theme-forest-guild"] #home .hub-rail-face {
+    padding-inline: calc(10 * var(--ru));
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-forest-guild"] #home .hub-body {
+    padding-inline: calc(14 * var(--ru));
+  }
+  html[data-ledger-theme="theme-forest-guild"] #home .hub-services {
+    padding-inline: calc(20 * var(--ru));
+    column-gap: calc(3 * var(--ru));
+  }
+  html[data-ledger-theme="theme-forest-guild"] #home .hub-services .hub-label {
+    font-size: 9px;
+  }
+  html[data-ledger-theme="theme-forest-guild"] #home .hub-stage-btn {
+    padding-inline: calc(22 * var(--ru));
+  }
+  html[data-ledger-theme="theme-forest-guild"] #home.service-home .hub-seg-bar {
+    gap: calc(4 * var(--ru));
+  }
+  html[data-ledger-theme="theme-forest-guild"] #home.service-home .hub-seg-btn {
+    padding-inline: calc(5 * var(--ru));
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-forest-guild"] #home.service-home .hub-feed::before {
+    padding-inline: calc(64 * var(--ru)) calc(16 * var(--ru));
+    font-size: 10px;
+  }
+  html[data-ledger-theme="theme-forest-guild"] #primary-navigation.budget-nav {
+    padding-inline: calc(12 * var(--ru));
+  }
+}

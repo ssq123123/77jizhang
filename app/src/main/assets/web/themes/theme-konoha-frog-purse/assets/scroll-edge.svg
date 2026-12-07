@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="116" viewBox="0 0 160 116"><defs>
+ <linearGradient id="wood" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#824325"/><stop offset=".22" stop-color="#d88c44"/><stop offset=".48" stop-color="#ffd989"/><stop offset=".77" stop-color="#dea358"/><stop offset="1" stop-color="#95512d"/></linearGradient>
+ <linearGradient id="cap" x2=".2" y2="1"><stop stop-color="#854323"/><stop offset=".38" stop-color="#dc8143"/><stop offset=".67" stop-color="#f0a85e"/><stop offset="1" stop-color="#8a4428"/></linearGradient>
+ <g id="rod" stroke="#77502f" stroke-linejoin="round">
+ <path d="M6 10Q37 6 77 8L153 7 154 15 83 17 7 18Z" fill="url(#wood)" stroke-width="1.7"/>
+ <path d="M14 12Q49 9 70 11T151 10M40 15Q76 13 113 14" fill="none" opacity=".48"/>
+ <path d="M2 5 8 3 12 4 14 19 10 22 4 21Z M148 5 154 4 158 6 157 19 153 21 147 18Z" fill="url(#cap)" stroke-width="1.7"/>
+ <path d="M15 8 16 18M144 7 143 18" fill="none" stroke="#70402a" stroke-width="2"/></g></defs>
+ <path d="M7 13Q15 10 26 13L148 11Q155 37 152 54T153 94Q133 100 102 99L8 102Q5 82 8 54T7 13Z" fill="none" stroke="#ad865c" stroke-width="2"/>
+ <path d="M10 17Q9 54 12 71T10 97M149 18Q153 43 149 59T150 94" stroke="#e2bd8b" stroke-width="1.2" fill="none"/>
+ <use href="#rod"/><use href="#rod" transform="translate(160 115) rotate(180)"/></svg>

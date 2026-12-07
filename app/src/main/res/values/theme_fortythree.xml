@@ -1,0 +1,18 @@
+<resources>
+    <style name="YorozuyaTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#28699F</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#C7E7FA</item>
+        <item name="android:navigationBarColor">#F5F8FC</item>
+        <item name="android:windowBackground">#F5F8FC</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="YorozuyaAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#28699F</item>
+        <item name="android:colorBackground">#FFFBFD</item>
+        <item name="android:textColorPrimary">#243247</item>
+    </style>
+</resources>
+

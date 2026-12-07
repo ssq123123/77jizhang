@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 163" preserveAspectRatio="none">
+  <defs><path id="s" d="m0-3 .8 1.9 2.1.4-1.6 1.3.3 2.1L0 1l-1.9 1 .4-2.1L-3-1.1l2.1-.5Z" fill="#f7df9d" stroke="#806d49" stroke-width=".65" stroke-linejoin="round"/></defs>
+  <g stroke="#ad9b72" stroke-width="1" fill="none" stroke-dasharray="1 2.7" stroke-linecap="round">
+    <path d="m6 84 31-35 51-17 32-16 43 7 28 23-8 20m7-19 31-20 41-7 18 20m-17-20 46-11 31-8 37 23 58 27-12 44-37 28"/>
+    <path d="m6 84 12 38 30 14m41-48 23 10 6 23 26 19 43-18m45-8 27 4 18 9 27-8 43-32"/>
+  </g>
+  <g><use href="#s" x="6" y="84"/><use href="#s" x="99" y="10"/><use href="#s" x="190" y="46"/>
+    <use href="#s" x="181" y="66"/><use href="#s" x="257" y="29"/><use href="#s" x="273" y="45" transform="translate(63 12) scale(.77)"/>
+    <use href="#s" x="340" y="8"/><use href="#s" x="433" y="57"/><use href="#s" x="421" y="100"/>
+    <use href="#s" x="109" y="99" transform="translate(13 9) scale(.9)"/><use href="#s" x="97" y="124"/>
+    <use href="#s" x="174" y="108"/><use href="#s" x="256" y="121"/><use href="#s" x="274" y="128"/><use href="#s" x="351" y="95"/></g>
+</svg>

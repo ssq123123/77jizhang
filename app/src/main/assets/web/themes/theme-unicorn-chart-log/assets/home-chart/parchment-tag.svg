@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 48" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="tagParch" x1="0" y1="2" x2="0" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6E6BA"/>
+      <stop offset="52%" stop-color="#EED8A1"/>
+      <stop offset="100%" stop-color="#E4C887"/>
+    </linearGradient>
+  </defs>
+  <path d="M7 5 L42 4 L47 8.2 L52 4.2 L114 4 L119 7.4 L124 4 L188 4.4 L194 7.8 L199 4.2 L233 5.2 L237 15 L232.5 23 L237.2 31.5 L233 42.8 L196 43.8 L190 40.2 L184 43.8 L112 44 L106 40.5 L101 44 L44 43.6 L38 40 L33 43.6 L7 42.8 L3 32 L7.5 24 L2.8 15.5 Z"
+        fill="url(#tagParch)" stroke="#3B2915" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M11 8.5 L229 8.5" stroke="#FFF8E3" stroke-width="1.2" stroke-linecap="round" opacity="0.65"/>
+</svg>

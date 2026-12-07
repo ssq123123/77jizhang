@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 156 58" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="rbGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff2ba"/>
+      <stop offset="45%" stop-color="#dca33d"/>
+      <stop offset="100%" stop-color="#8b5816"/>
+    </linearGradient>
+    <linearGradient id="rbBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff6ca5"/>
+      <stop offset="42%" stop-color="#df1f68"/>
+      <stop offset="100%" stop-color="#8e093d"/>
+    </linearGradient>
+    <linearGradient id="rbTable" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f33a82"/>
+      <stop offset="55%" stop-color="#cf165c"/>
+      <stop offset="100%" stop-color="#a10c46"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Golden Bezel -->
+  <rect x="1.5" y="1.5" width="153" height="55" rx="27.5" fill="url(#rbGold)" stroke="#6c3f10" stroke-width="1.2"/>
+  <!-- Ruby Crystal Base -->
+  <rect x="4.5" y="4.5" width="147" height="49" rx="24.5" fill="url(#rbBody)"/>
+
+  <!-- Top Crown Crystal Facets -->
+  <path d="M29,4.5 L127,4.5 L117,13.5 L39,13.5 Z" fill="#ff9bc2" fill-opacity="0.68"/>
+  <path d="M29,4.5 L39,13.5 L16,23 L7,16 C11,9 19,4.5 29,4.5 Z" fill="#ff7db0" fill-opacity="0.52"/>
+  <path d="M127,4.5 L149,16 L140,23 L117,13.5 Z" fill="#f74d8e" fill-opacity="0.45"/>
+
+  <!-- Bottom Pavilion Shadow Facets -->
+  <path d="M39,44.5 L117,44.5 L127,53.5 L29,53.5 Z" fill="#68042b" fill-opacity="0.65"/>
+  <path d="M7,42 L16,35 L39,44.5 L29,53.5 C19,53.5 11,49 7,42 Z" fill="#7d0735" fill-opacity="0.55"/>
+  <path d="M140,35 L149,42 C145,49 137,53.5 127,53.5 L117,44.5 Z" fill="#590324" fill-opacity="0.65"/>
+
+  <!-- Central Ruby Table Facet -->
+  <rect x="22" y="12.5" width="112" height="33" rx="16.5" fill="url(#rbTable)" stroke="#ff9dc4" stroke-opacity="0.55" stroke-width="1.1"/>
+  <!-- Top Gloss Highlight & Gem Sparkle -->
+  <path d="M38,9.5 L118,9.5" stroke="#ffffff" stroke-opacity="0.72" stroke-width="2" stroke-linecap="round"/>
+  <path d="M133,14 L134.3,17.2 L137.5,18.5 L134.3,19.8 L133,23 L131.7,19.8 L128.5,18.5 L131.7,17.2 Z" fill="#ffffff" fill-opacity="0.88"/>
+</svg>

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 296" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="cardPaper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdf9ee"/>
+      <stop offset="68%" stop-color="#fbf4e4"/>
+      <stop offset="100%" stop-color="#f3ead5"/>
+    </linearGradient>
+    <linearGradient id="cloverMid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#90c568"/>
+      <stop offset="100%" stop-color="#53893b"/>
+    </linearGradient>
+    <linearGradient id="cloverDeep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#74ac52"/>
+      <stop offset="100%" stop-color="#3e6e2c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft warm drop shadow -->
+  <rect x="12" y="10" width="682" height="280" rx="20" fill="#5e4a31" opacity=".12"/>
+
+  <!-- Cream Stationery Card Base -->
+  <rect x="10" y="6" width="684" height="280" rx="18" fill="url(#cardPaper)" stroke="#8b7355" stroke-width="2"/>
+  <rect x="14" y="10" width="676" height="272" rx="15" fill="none" stroke="#fffdf7" stroke-width="1.6"/>
+
+  <!-- Soft Moss Wash in Bottom-Left & Bottom-Right Corners -->
+  <ellipse cx="68" cy="268" rx="68" ry="22" fill="#cbe0a8" opacity=".48"/>
+  <ellipse cx="642" cy="272" rx="54" ry="16" fill="#cbe0a8" opacity=".42"/>
+
+  <!-- Bottom-Left Lush Clover Cluster -->
+  <g stroke="#3a2a1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Stems -->
+    <path d="M22 276 Q26 244 18 220" fill="none" stroke="#487534" stroke-width="2"/>
+    <path d="M36 280 Q44 256 54 244" fill="none" stroke="#487534" stroke-width="2"/>
+    <path d="M58 282 Q76 268 92 266" fill="none" stroke="#487534" stroke-width="1.8"/>
+
+    <!-- Tall left 4-leaf clover -->
+    <g transform="translate(18, 218)">
+      <path d="M0 0 C-9 -3, -12 -12, -4 -14 C-1 -15, 0 -9, 0 0 Z" fill="url(#cloverMid)"/>
+      <path d="M0 0 C3 -9, 12 -12, 14 -4 C15 -1, 9 0, 0 0 Z" fill="url(#cloverMid)"/>
+      <path d="M0 0 C9 3, 12 12, 4 14 C1 15, 0 9, 0 0 Z" fill="url(#cloverDeep)"/>
+      <path d="M0 0 C-3 9, -12 12, -14 4 C-15 1, -9 0, 0 0 Z" fill="url(#cloverDeep)"/>
+    </g>
+
+    <!-- Mid 4-leaf clover -->
+    <g transform="translate(52, 246) scale(1.12)">
+      <path d="M0 0 C-8 -4, -10 -12, -3 -13 C0 -14, 1 -8, 0 0 Z" fill="url(#cloverMid)"/>
+      <path d="M0 0 C4 -8, 12 -10, 13 -3 C14 0, 8 1, 0 0 Z" fill="url(#cloverMid)"/>
+      <path d="M0 0 C8 4, 10 12, 3 13 C0 14, -1 8, 0 0 Z" fill="url(#cloverDeep)"/>
+      <path d="M0 0 C-4 8, -12 10, -13 3 C-14 0, -8 -1, 0 0 Z" fill="url(#cloverDeep)"/>
+    </g>
+
+    <!-- Foreground foliage & clover leaves -->
+    <g transform="translate(28, 266)">
+      <circle cx="-7" cy="-4" r="8" fill="url(#cloverDeep)"/>
+      <circle cx="6" cy="-5" r="8" fill="url(#cloverMid)"/>
+      <circle cx="0" cy="5" r="8" fill="url(#cloverDeep)"/>
+    </g>
+    <g transform="translate(76, 271) scale(.88)">
+      <circle cx="-6" cy="-4" r="7.5" fill="url(#cloverMid)"/>
+      <circle cx="6" cy="-4" r="7.5" fill="url(#cloverMid)"/>
+      <circle cx="0" cy="5" r="7.5" fill="url(#cloverDeep)"/>
+    </g>
+    <g transform="translate(106, 276) scale(.68)">
+      <circle cx="-5" cy="-3" r="6.5" fill="url(#cloverMid)"/>
+      <circle cx="5" cy="-3" r="6.5" fill="url(#cloverDeep)"/>
+      <circle cx="0" cy="4" r="6.5" fill="url(#cloverDeep)"/>
+    </g>
+    <!-- Tiny white clover blossom -->
+    <circle cx="38" cy="249" r="3.6" fill="#fffdf6" stroke="#6c5a3e" stroke-width="1.2"/>
+    <circle cx="91" cy="264" r="3" fill="#fffdf6" stroke="#6c5a3e" stroke-width="1.1"/>
+  </g>
+
+  <!-- Bottom-Right Delicate Clover Cluster -->
+  <g stroke="#3a2a1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M674 280 Q666 262 654 256" fill="none" stroke="#487534" stroke-width="1.8"/>
+    <g transform="translate(656, 260) scale(.92)">
+      <path d="M0 0 C-8 -3, -10 -11, -3 -12 C0 -13, 1 -7, 0 0 Z" fill="url(#cloverMid)"/>
+      <path d="M0 0 C3 -8, 11 -10, 12 -3 C13 0, 7 1, 0 0 Z" fill="url(#cloverMid)"/>
+      <path d="M0 0 C8 3, 10 11, 3 12 C0 13, -1 7, 0 0 Z" fill="url(#cloverDeep)"/>
+      <path d="M0 0 C-3 8, -11 10, -12 3 C-13 0, -7 -1, 0 0 Z" fill="url(#cloverDeep)"/>
+    </g>
+    <g transform="translate(680, 271) scale(.82)">
+      <circle cx="-6" cy="-4" r="7" fill="url(#cloverMid)"/>
+      <circle cx="6" cy="-4" r="7" fill="url(#cloverDeep)"/>
+      <circle cx="0" cy="4" r="7" fill="url(#cloverDeep)"/>
+    </g>
+    <g transform="translate(626, 276) scale(.66)">
+      <circle cx="-5" cy="-3" r="6.5" fill="url(#cloverMid)"/>
+      <circle cx="5" cy="-3" r="6.5" fill="url(#cloverMid)"/>
+      <circle cx="0" cy="4" r="6.5" fill="url(#cloverDeep)"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142" height="91" viewBox="0 0 142 91" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="slate" x2="28%" y2="100%">
+      <stop stop-color="#adae97"/><stop offset=".48" stop-color="#898e76"/>
+      <stop offset=".7" stop-color="#606b62"/><stop offset="1" stop-color="#273832"/>
+    </linearGradient>
+    <pattern id="dust" width="27" height="17" patternUnits="userSpaceOnUse">
+      <path d="m3 2 3 1m12 1 2-1m2 8 3-1M4 14l4-1m6-3 1-2" fill="none" stroke="#ded9b9" stroke-opacity=".32"/>
+      <path d="m11 3 2 1m6 11 1-1M2 7l3 1" fill="none" stroke="#38483d" stroke-opacity=".53"/>
+    </pattern>
+  </defs>
+  <path d="M1 16 13 5l15-3 22 2 17-2 26 1 21-2 14 5 12 10-2 57-11 16H14L3 76Z" fill="url(#slate)" stroke="#364439" stroke-width="3"/>
+  <path d="M14 7 31 4l25 3 21-3 20 2 15-2 15 7 10 8-5 17-14 9-20-5-18 9-28-2-18 3L8 40 5 19Z" fill="url(#dust)" stroke="#b4b39a" stroke-opacity=".64" stroke-width="2"/>
+  <path d="m6 20 7-7 14-2 4 6-9 7-6 12-8-1Zm109-11 10 4 11 8-7 10-7-3-4-9-9-3ZM2 47l13 3 7 13-9-4-8 6Zm130-1 7-6-1 17-7 8-12-5 4-5Z" fill="#72844f" opacity=".82"/>
+  <path d="m33 5 10 7 13 1 9 9-4 10 8 8m28-35-11 12 3 8 12 6-2 9m30-24-13 9-5 14m-99-6 11 4 12-4 13 6 3 7" fill="none" stroke="#566052" stroke-opacity=".77" stroke-linejoin="round"/>
+  <path d="m37 11 7 4 12 1 7 7m24-4 3 5m21 17 8 2 9-8M12 40l13 5 8-2m20 7 18 1m12 2 11-3" fill="none" stroke="#c8c5a7" stroke-opacity=".54"/>
+</svg>

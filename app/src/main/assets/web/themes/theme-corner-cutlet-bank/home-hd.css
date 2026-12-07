@@ -1,0 +1,1087 @@
+/* Theme 05 ("墙角省钱团与炸猪排零钱罐" / theme-corner-cutlet-bank) — 1:1 Picture-Book Colored-Pencil @3x HD Rebuild.
+   Strictly scoped to .tab-window.home-window, #home, and #primary-navigation; non-home pages stay untouched. */
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] .tab-window.home-window,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #primary-navigation {
+  --ru: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --cc-ink: #472915;
+  --cc-sub: #6a482f;
+  --cc-cream: #fbf0dc;
+  --cc-oak: #ebd0a9;
+  --cc-nav-h: max(56px, calc(116 * var(--ru)));
+}
+
+/* ---------- 1. Sumikko Room-Corner Architecture & Scenic Header ---------- */
+html[data-ledger-theme="theme-corner-cutlet-bank"] .tab-window.home-window {
+  --hub-wash: var(--cc-cream);
+  --home-status-tint: rgba(110, 72, 34, 0.06);
+  background:
+    var(--home-status-scrim),
+    url('assets/home-hd/header-scene.webp') center calc(-12 * var(--ru)) / min(100%, var(--native-page-max-width, 560px)) auto no-repeat,
+    url('assets/home-hd/corner-room-bg.webp') center calc(-10 * var(--ru)) / min(100%, var(--native-page-max-width, 560px)) auto no-repeat,
+    var(--cc-oak);
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home.service-home {
+  --hub-edge: calc(20 * var(--ru));
+  --hub-gap: calc(8 * var(--ru));
+  --budget-nav-clearance: calc(var(--cc-nav-h) + 1.35rem);
+  background:
+    url('assets/home-hd/header-scene.webp') center calc(-12 * var(--ru) - var(--home-status-inset, 0px)) / 100% auto no-repeat,
+    url('assets/home-hd/corner-room-bg.webp') center calc(-10 * var(--ru) - var(--home-status-inset, 0px)) / 100% calc(1360 * var(--ru)) no-repeat,
+    linear-gradient(180deg, #f5e2c2 0%, #ebd0a6 100%);
+  color: var(--cc-ink);
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home.service-home::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .cutlet-wall {
+  position: relative;
+  display: block;
+  height: max(0px, calc(264 * var(--ru) - var(--home-status-inset, 0px)));
+  background: transparent;
+  pointer-events: none;
+}
+
+/* ---------- 2. Hand-Stitched Linen Search Capsule & Pastel Patch Quick Rail ---------- */
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-search-zone {
+  position: relative;
+  z-index: 4;
+  padding: 0 var(--hub-edge) calc(4 * var(--ru));
+  gap: calc(6 * var(--ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-search-capsule {
+  position: relative;
+  min-height: max(36px, calc(66 * var(--ru)));
+  padding: calc(7 * var(--ru)) calc(14 * var(--ru)) calc(7 * var(--ru)) calc(26 * var(--ru));
+  gap: calc(8 * var(--ru));
+  border: 0;
+  border-radius: 999px;
+  background: transparent url('assets/home-hd/search-capsule.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 5px rgba(92, 56, 22, 0.14));
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-search-capsule::after {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-omni-icon {
+  inline-size: max(16px, calc(30 * var(--ru)));
+  block-size: max(16px, calc(30 * var(--ru)));
+  border-radius: 0;
+  background: transparent;
+  color: var(--cc-ink);
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-omni-icon svg {
+  width: 100%;
+  height: 100%;
+  stroke-width: 2.6;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-omni-icon svg path:last-child,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-rail-face svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-omni-copy b {
+  color: var(--cc-ink);
+  font-size: max(11px, calc(23.5 * var(--ru)));
+  font-weight: 680;
+  letter-spacing: -0.015em;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-omni-cta {
+  position: relative;
+  height: max(24px, calc(46 * var(--ru)));
+  padding: 0 calc(22 * var(--ru));
+  border: 0;
+  border-radius: 999px;
+  background: transparent url('assets/home-hd/patch-butter.webp') center / 100% 100% no-repeat;
+  filter: saturate(1.38) brightness(0.95);
+  box-shadow: none;
+  color: var(--cc-ink);
+  font-size: max(10.5px, calc(21.5 * var(--ru)));
+  font-weight: 840;
+  letter-spacing: 0.02em;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-quick-rail {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: calc(14 * var(--ru));
+  padding: calc(1 * var(--ru)) calc(6 * var(--ru));
+  overflow-x: auto;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-rail-label {
+  margin: 0 calc(2 * var(--ru)) 0 calc(4 * var(--ru));
+  color: var(--cc-ink);
+  font-size: max(11.5px, calc(24.5 * var(--ru)));
+  font-weight: 860;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-rail-chip {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: max(22px, calc(42 * var(--ru)));
+  padding: 0;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-rail-chip + .hub-rail-chip::before {
+  content: "";
+  position: absolute;
+  left: calc(-8 * var(--ru));
+  top: 24%;
+  width: 1.3px;
+  height: 52%;
+  background: rgba(71, 41, 21, 0.55);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-rail-face {
+  width: 100%;
+  justify-content: center;
+  height: max(22px, calc(42 * var(--ru)));
+  padding: 0 calc(12 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-hd/patch-pink.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 1.5px 3px rgba(84, 50, 20, 0.1));
+  color: var(--cc-ink);
+  font-size: max(9.8px, calc(20 * var(--ru)));
+  font-weight: 740;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-rail-chip:nth-of-type(2) .hub-rail-face {
+  background-image: url('assets/home-hd/patch-sage.webp');
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-rail-chip:nth-of-type(3) .hub-rail-face {
+  background-image: url('assets/home-hd/patch-butter.webp');
+}
+
+/* ---------- 3. Four Primary Services on Hand-Drawn Golden Ruffled Coasters ---------- */
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-primary {
+  padding: calc(1 * var(--ru)) calc(16 * var(--ru)) calc(4 * var(--ru));
+  gap: calc(4 * var(--ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-service {
+  min-height: 0;
+  padding: 0;
+  border-radius: calc(12 * var(--ru));
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-primary .hub-service {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0;
+  gap: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-primary .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 480 / 374;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-primary .hub-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 3px 4px rgba(84, 50, 20, 0.16));
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-primary .hub-label {
+  position: relative;
+  z-index: 2;
+  margin-top: calc(-47 * var(--ru));
+  padding-bottom: calc(18 * var(--ru));
+  color: var(--cc-ink);
+  font-size: max(12px, calc(26 * var(--ru)));
+  font-weight: 860;
+  line-height: 1.08;
+  letter-spacing: 0.01em;
+  text-shadow: 0 1px 0 rgba(255, 252, 244, 0.92);
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-badge:not([hidden]) {
+  z-index: 3;
+  top: 6%;
+  left: auto;
+  right: 8%;
+  min-width: max(16px, calc(28 * var(--ru)));
+  height: max(16px, calc(28 * var(--ru)));
+  padding: 0 calc(6 * var(--ru));
+  border: 1.5px solid #fffaf0;
+  background: #c5533a;
+  color: #fffdf8;
+  box-shadow: 0 2px 4px rgba(76, 45, 25, 0.28);
+}
+
+/* ---------- 4. Ten Secondary Services: Fluffy Fringed Cream Rug & Gingham Plaque ---------- */
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-body {
+  min-height: 0;
+  padding: calc(15 * var(--ru)) var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-services {
+  position: relative;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  aspect-ratio: 724 / 238;
+  margin: 0 0 calc(6 * var(--ru));
+  padding: calc(19 * var(--ru)) calc(20 * var(--ru)) calc(15 * var(--ru));
+  column-gap: calc(5 * var(--ru));
+  row-gap: calc(3 * var(--ru));
+  background: transparent url('assets/home-hd/rug-frame.webp') center / 100% 100% no-repeat;
+  border: 0;
+  box-shadow: none;
+  filter: drop-shadow(0 4px 8px rgba(88, 54, 20, 0.14));
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-services::before {
+  content: "安心墙角小天地";
+  position: absolute;
+  z-index: 3;
+  top: calc(-20 * var(--ru));
+  left: 50%;
+  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: calc(248 * var(--ru));
+  height: max(22px, calc(44 * var(--ru)));
+  padding: 0 calc(30 * var(--ru));
+  background: transparent url('assets/home-hd/plaque-gingham.webp') center / 100% 100% no-repeat;
+  filter: drop-shadow(0 2px 3px rgba(84, 52, 20, 0.14));
+  color: var(--cc-ink);
+  font-size: max(11.5px, calc(23.5 * var(--ru)));
+  font-weight: 860;
+  letter-spacing: 0.03em;
+  text-shadow: 0 1px 0 rgba(255, 253, 248, 0.85);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-services .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: calc(1 * var(--ru)) calc(1 * var(--ru)) calc(2 * var(--ru));
+  gap: calc(1 * var(--ru));
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-services .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 96%;
+  height: auto;
+  flex: 1 1 auto;
+  min-height: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-services .hub-icon img {
+  width: 98%;
+  height: 98%;
+  object-fit: contain;
+  filter: drop-shadow(0 1.5px 2px rgba(76, 45, 25, 0.1));
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-services .hub-label {
+  flex: none;
+  color: var(--cc-ink);
+  font-size: clamp(9.8px, calc(20 * var(--ru)), 13px);
+  font-weight: 780;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+/* ---------- 5. Monthly Budget Cockpit: Ruffled Linen Card & Colored-Pencil Tapioca Bar ---------- */
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-cockpit {
+  margin: 0 0 calc(4 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home #hub-month-budget,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-cockpit-stage,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-cockpit-stage.is-over {
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-hd/cockpit-frame.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 4px 9px rgba(88, 54, 20, 0.14));
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-cockpit-stage::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-stage-btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: calc(23 * var(--ru)) calc(34 * var(--ru)) calc(22 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--cc-ink);
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-stage-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: calc(8 * var(--ru));
+  min-height: calc(38 * var(--ru));
+  margin-bottom: calc(3 * var(--ru));
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-eyebrow-left {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(10 * var(--ru));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-stage-title {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: max(24px, calc(44 * var(--ru)));
+  padding: 0 calc(20 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-hd/patch-butter.webp') center / 100% 100% no-repeat;
+  filter: saturate(1.28) brightness(0.97);
+  box-shadow: none;
+  color: var(--cc-ink);
+  font-size: max(12.5px, calc(26 * var(--ru)));
+  font-weight: 860;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-status-chip {
+  height: max(20px, calc(38 * var(--ru)));
+  padding: 0 calc(16 * var(--ru));
+  gap: calc(6 * var(--ru));
+  border-radius: 999px;
+  font-size: max(9.8px, calc(19.5 * var(--ru)));
+  font-weight: 760;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-status-chip.is-mint {
+  border: 0;
+  box-shadow: none;
+  background: transparent url('assets/home-hd/patch-sage.webp') center / 100% 100% no-repeat;
+  color: var(--cc-ink);
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-status-chip.is-mint i {
+  inline-size: max(6px, calc(11 * var(--ru)));
+  block-size: max(6px, calc(11 * var(--ru)));
+  background: #5b452f;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-status-chip.is-butter {
+  border: 0;
+  box-shadow: none;
+  background: transparent url('assets/home-hd/patch-butter.webp') center / 100% 100% no-repeat;
+  color: var(--cc-ink);
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-status-chip.is-danger {
+  border: 0;
+  box-shadow: none;
+  background: transparent url('assets/home-hd/patch-pink.webp') center / 100% 100% no-repeat;
+  color: #8f2a1d;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-stage-total {
+  gap: calc(2 * var(--ru));
+  color: var(--cc-ink);
+  font-size: max(11px, calc(23 * var(--ru)));
+  font-weight: 720;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-stage-total b {
+  color: var(--cc-ink);
+  font-weight: 840;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-stage-total svg {
+  width: calc(20 * var(--ru));
+  height: calc(20 * var(--ru));
+  color: var(--cc-ink);
+}
+
+/* Side-by-side amounts with soft butter-yellow marker underline + right Tonkatsu & Ebifurai hero */
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-cp-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: max-content max-content minmax(0, 1fr);
+  align-items: center;
+  column-gap: calc(18 * var(--ru));
+  margin: 0 0 calc(4 * var(--ru));
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-hero-main {
+  grid-area: 1 / 1;
+  padding-inline-end: calc(4 * var(--ru));
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-hero-caption {
+  display: block;
+  margin-bottom: calc(3 * var(--ru));
+  color: var(--cc-ink);
+  font-size: max(11px, calc(22 * var(--ru)));
+  font-weight: 740;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-hero-figure {
+  display: inline-flex;
+  align-items: baseline;
+  padding: 0 calc(4 * var(--ru));
+  border-radius: calc(4 * var(--ru));
+  background: linear-gradient(180deg, transparent 66%, #f7e199 66% 94%, transparent 94%);
+  color: var(--cc-ink);
+  line-height: 1.02;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-hero-figure .hub-fig-int {
+  margin: 0;
+  color: var(--cc-ink);
+  font-size: max(22px, calc(49 * var(--ru)));
+  font-weight: 860;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: var(--cc-ink);
+  font-size: max(18px, calc(41 * var(--ru)));
+  font-weight: 840;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-hero-figure.is-long .hub-fig-sym,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-hero-figure.is-long .hub-fig-int,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-hero-figure.is-long .hub-fig-dec {
+  font-size: max(17px, calc(36 * var(--ru)));
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-hero-figure.is-danger .hub-fig-sym,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-hero-figure.is-danger .hub-fig-int,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-hero-figure.is-danger .hub-fig-dec {
+  color: #a83424;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-safe-plinth {
+  grid-area: 1 / 2;
+  min-width: 0;
+  padding: 0 0 0 calc(18 * var(--ru));
+  border: 0;
+  border-inline-start: 1.5px solid #c9ae90;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  align-items: flex-start;
+  text-align: start;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-safe-top {
+  justify-content: flex-start;
+  gap: 0;
+  margin-bottom: calc(3 * var(--ru));
+  color: var(--cc-ink);
+  font-size: max(11px, calc(21.5 * var(--ru)));
+  font-weight: 740;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-safe-top em.is-warn {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-style: normal;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.08em;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-safe-val {
+  display: inline-flex;
+  align-items: baseline;
+  padding: 0 calc(4 * var(--ru));
+  border-radius: calc(4 * var(--ru));
+  background: linear-gradient(180deg, transparent 66%, #f7e199 66% 94%, transparent 94%);
+  color: var(--cc-ink);
+  line-height: 1.02;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-safe-val .hub-fig-int {
+  margin: 0;
+  color: var(--cc-ink);
+  font-size: max(20px, calc(44 * var(--ru)));
+  font-weight: 860;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: var(--cc-ink);
+  font-size: max(17px, calc(38 * var(--ru)));
+  font-weight: 840;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-clay-art,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-unconf-art {
+  content: url('assets/home-hd/cockpit-hero.webp');
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-clay-art {
+  position: relative;
+  z-index: 3;
+  grid-area: 1 / 3;
+  justify-self: end;
+  width: calc(214 * var(--ru));
+  max-width: none;
+  height: calc(168 * var(--ru));
+  margin: calc(-14 * var(--ru)) calc(-6 * var(--ru)) calc(-60 * var(--ru)) calc(-22 * var(--ru));
+  object-fit: contain;
+  filter: drop-shadow(0 2px 4px rgba(76, 45, 25, 0.14));
+  pointer-events: none;
+}
+
+/* Hand-Illustrated 9-Tapioca Progress Bar + Stitched "今日 XX%" Tag + Dashed Divider Story Row */
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .toy25-calendar-fill,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-pin-dot {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-ruler-block {
+  position: relative;
+  display: block;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-ruler-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: calc(8 * var(--ru));
+  width: calc(100% - 198 * var(--ru));
+  height: max(20px, calc(36 * var(--ru)));
+  margin: 0 0 calc(5 * var(--ru));
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-ruler-track {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 100%;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  background: transparent url('assets/home-hd/tapioca-track.webp') left center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-ruler-burn,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-ruler-reserved {
+  opacity: 0;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-ruler-pin {
+  position: static;
+  flex: none;
+  left: auto !important;
+  transform: none !important;
+  display: inline-flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-pin-tag {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: max(20px, calc(36 * var(--ru)));
+  margin: 0;
+  padding: 0 calc(14 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-hd/patch-butter.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: var(--cc-ink);
+  font-size: max(10px, calc(20 * var(--ru)));
+  font-weight: 820;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-story-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.14rem 0.34rem;
+  padding-top: calc(5 * var(--ru));
+  border-top: 1.4px dashed #c8ae90;
+  color: var(--cc-ink);
+  font-size: max(10px, calc(20.5 * var(--ru)));
+  font-weight: 680;
+  line-height: 1.18;
+  white-space: nowrap;
+  overflow: hidden;
+  flex-wrap: nowrap;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-story-row b,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-story-row .is-sky b,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-story-row .is-coral b {
+  color: var(--cc-ink);
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-story-row small,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-story-sep {
+  color: var(--cc-sub);
+  font-size: inherit;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-stage-btn.is-unconfigured {
+  display: flex;
+  align-items: center;
+  min-height: calc(184 * var(--ru));
+  padding: calc(24 * var(--ru)) calc(32 * var(--ru));
+  gap: calc(14 * var(--ru));
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-unconf-art {
+  width: calc(128 * var(--ru));
+  height: calc(104 * var(--ru));
+}
+
+/* ---------- 6. Ongoing Accounts (#hub-channel) & Ruffled Pink Kotatsu Motto Strip ---------- */
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-cockpit-seam {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-cockpit-dock {
+  margin: calc(10 * var(--ru)) calc(4 * var(--ru)) 0;
+  padding: calc(12 * var(--ru)) calc(18 * var(--ru));
+  border: 1.5px dashed #bc9162;
+  border-radius: calc(16 * var(--ru));
+  background: #fdf6e8;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home.service-home .hub-channel {
+  margin: 0 0 calc(0px - var(--budget-nav-clearance));
+  padding: 0 0 calc(var(--budget-nav-clearance) + 1rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home.service-home .hub-sticky-head {
+  position: static;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(10 * var(--ru));
+  margin: 0 0 calc(2 * var(--ru));
+  padding: 0 calc(2 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home.service-home .hub-crown {
+  flex: none;
+  padding: 0;
+  margin: 0;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home.service-home .hub-crown-title {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: max(23px, calc(42 * var(--ru)));
+  padding: 0 calc(20 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-hd/patch-butter.webp') center / 100% 100% no-repeat;
+  filter: saturate(1.3) brightness(0.96);
+  box-shadow: none;
+  color: var(--cc-ink);
+  font-size: max(11.5px, calc(23.5 * var(--ru)));
+  font-weight: 860;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home.service-home .hub-crown-actions,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home.service-home .hub-seg-bar {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home.service-home .hub-seg-btn {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: max(24px, calc(40 * var(--ru)));
+  height: max(24px, calc(40 * var(--ru)));
+  padding: 0 calc(6 * var(--ru));
+  border: 0;
+  border-left: 1.2px solid rgba(110, 74, 40, 0.45);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--cc-ink);
+  font-size: max(10.5px, calc(21.5 * var(--ru)));
+  font-weight: 740;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  box-shadow: none;
+  color: var(--cc-ink);
+  font-weight: 880;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home.service-home .hub-feed {
+  gap: calc(12 * var(--ru));
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home.service-home .hub-feed::before {
+  content: "角落小窝暖桌被炉储蓄心愿 · 待在家里不出门自然最省钱";
+  display: flex;
+  align-items: flex-end;
+  min-height: max(40px, calc(78 * var(--ru)));
+  margin-bottom: calc(20 * var(--ru));
+  padding: calc(16 * var(--ru)) calc(20 * var(--ru)) calc(20 * var(--ru)) calc(168 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background:
+    url('assets/home-hd/kotatsu.webp') left calc(16 * var(--ru)) bottom calc(3 * var(--ru)) / auto 98% no-repeat,
+    url('assets/home-hd/pink-lace-strip.webp') center bottom / 100% 80% no-repeat;
+  filter: drop-shadow(0 3px 6px rgba(96, 58, 28, 0.13));
+  color: var(--cc-ink);
+  font-size: max(10.5px, calc(21.5 * var(--ru)));
+  font-weight: 840;
+  letter-spacing: -0.01em;
+  line-height: 1.22;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-spotlight,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-ed-sheet,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-gauge-card,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-stage-hero,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-empty-stage {
+  border: 1.5px dashed #bf9668;
+  border-radius: calc(18 * var(--ru));
+  background: linear-gradient(180deg, #fffdf7 0%, #f9eed9 100%);
+  box-shadow: 0 0 0 3px #fdf6e8, 0 0 0 4px #d7b78e, 0 3px 8px rgba(88, 56, 22, 0.11);
+  color: var(--cc-ink);
+}
+
+/* ---------- 7. Hand-Illustrated Warm Oak Wood-Plank Bottom Dock ---------- */
+html[data-ledger-theme="theme-corner-cutlet-bank"] #primary-navigation.budget-nav {
+  --budget-nav-lift: 0px;
+  grid-template-columns: 1fr 1fr 1.38fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--cc-nav-h);
+  bottom: 0;
+  padding: 0 calc(8 * var(--ru));
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-hd/nav-dock.webp') center bottom / 106% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 -2px 8px rgba(88, 52, 18, 0.2));
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #primary-navigation.budget-nav::after {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #primary-navigation .nav-item {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--cc-ink);
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #primary-navigation .nav-item .nav-face::before,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #primary-navigation [data-tab="settings"][aria-current="page"] .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #primary-navigation .nav-item[aria-current="page"]:not(#manual-add)::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: calc(2 * var(--ru)) calc(4 * var(--ru)) calc(2 * var(--ru));
+  background: transparent url('assets/home-hd/nav-coaster.webp') center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #primary-navigation .nav-item .nav-face,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #primary-navigation .nav-item[aria-current] .nav-face {
+  position: relative;
+  z-index: 1;
+  top: auto;
+  left: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(1 * var(--ru));
+  width: 100%;
+  height: 100%;
+  padding: calc(4 * var(--ru)) 0 calc(10 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #primary-navigation .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(32px, calc(70 * var(--ru)));
+  height: max(32px, calc(70 * var(--ru)));
+  stroke: none;
+  fill: none;
+  filter: drop-shadow(0 2px 2.5px rgba(76, 45, 25, 0.16));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #primary-navigation .nav-face > span,
+html[data-ledger-theme="theme-corner-cutlet-bank"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+  position: static;
+  display: block;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: var(--cc-ink);
+  font-size: max(10.5px, calc(22 * var(--ru)));
+  font-weight: 860;
+  line-height: 1.1;
+  text-shadow: 0 1px 0 rgba(255, 252, 244, 0.88);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #primary-navigation #manual-add {
+  z-index: 2;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #primary-navigation #manual-add .nav-face {
+  justify-content: flex-end;
+  padding-top: 0;
+  padding-bottom: calc(8 * var(--ru));
+  gap: 0;
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(66px, calc(152 * var(--ru)));
+  height: max(54px, calc(124 * var(--ru)));
+  margin-top: calc(-48 * var(--ru));
+  margin-bottom: calc(-11 * var(--ru));
+  overflow: visible;
+  transform: none;
+  filter: drop-shadow(0 3px 5px rgba(76, 45, 25, 0.22));
+}
+
+html[data-ledger-theme="theme-corner-cutlet-bank"] #primary-navigation #manual-add:active .nav-face > svg {
+  transform: scale(0.95);
+}
+
+/* ---------- 8. Narrow 320px / 360px Viewport Adaptations (Zero Overflow) ---------- */
+@media (max-width: 380px) {
+  html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-cp-hero {
+    column-gap: calc(10 * var(--ru));
+  }
+  html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-safe-plinth {
+    padding-inline-start: calc(10 * var(--ru));
+  }
+  html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-hero-figure .hub-fig-sym,
+  html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-hero-figure .hub-fig-int {
+    font-size: max(18px, calc(42 * var(--ru)));
+  }
+  html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-hero-figure .hub-fig-dec {
+    font-size: max(14px, calc(34 * var(--ru)));
+  }
+  html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-safe-val .hub-fig-sym,
+  html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-safe-val .hub-fig-int {
+    font-size: max(16px, calc(38 * var(--ru)));
+  }
+  html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-safe-val .hub-fig-dec {
+    font-size: max(13px, calc(31 * var(--ru)));
+  }
+  html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-clay-art {
+    width: calc(158 * var(--ru));
+    height: calc(128 * var(--ru));
+    margin-bottom: calc(-40 * var(--ru));
+  }
+  html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-ruler-wrap {
+    width: calc(100% - 148 * var(--ru));
+  }
+  html[data-ledger-theme="theme-corner-cutlet-bank"] #home.service-home .hub-sticky-head {
+    flex-wrap: wrap;
+    gap: calc(6 * var(--ru));
+  }
+  html[data-ledger-theme="theme-corner-cutlet-bank"] #home.service-home .hub-seg-bar {
+    width: 100%;
+    flex-basis: 100%;
+  }
+  html[data-ledger-theme="theme-corner-cutlet-bank"] #home.service-home .hub-seg-btn:first-child {
+    border-left: 0;
+  }
+}
+
+@media (max-width: 355px) {
+  html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-search-zone {
+    padding-inline: calc(14 * var(--ru));
+  }
+  html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-quick-rail {
+    gap: calc(6 * var(--ru));
+  }
+  html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-rail-face {
+    padding-inline: calc(6 * var(--ru));
+    font-size: 9px;
+  }
+  html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-body {
+    padding-inline: calc(14 * var(--ru));
+  }
+  html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-services .hub-label {
+    font-size: 9px;
+  }
+  html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-stage-btn {
+    padding-inline: calc(18 * var(--ru));
+  }
+  html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-stage-eyebrow {
+    flex-wrap: wrap;
+    row-gap: calc(6 * var(--ru));
+  }
+  html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-cp-hero {
+    grid-template-columns: max-content minmax(0, 1fr);
+    row-gap: calc(6 * var(--ru));
+  }
+  html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-clay-art {
+    display: none;
+  }
+  html[data-ledger-theme="theme-corner-cutlet-bank"] #home .hub-ruler-wrap {
+    width: 100%;
+  }
+  html[data-ledger-theme="theme-corner-cutlet-bank"] #home.service-home .hub-feed::before {
+    padding-left: calc(124 * var(--ru));
+    font-size: 9.5px;
+  }
+}

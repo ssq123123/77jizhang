@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 66" preserveAspectRatio="none" fill="none">
+<defs>
+ <pattern id="mesh" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#fffaf8"/></pattern>
+ <g id="rig" stroke="#322f34" stroke-linejoin="round"><path fill="#cdc7c9" d="M-9 3L142 9 140 13-8 7zm0 16l149 3-1 4-148-3z"/><path d="M0 8l12 12L27 9l14 12L56 10l13 12 15-11 13 12 15-11 13 12 11-11" stroke-width="2.6"/></g>
+ <g id="lamp" stroke="#322d35" stroke-linejoin="round"><path d="M-11 3v10q1 10 12 10t12-12V3" stroke-width="3"/><path d="M-7 10q7-5 14 0l3 13q-10 5-20-1z" fill="#625861" stroke-width="2"/><path d="M-8 20q7-4 16 0l4 6q-11 7-23-1z" fill="#39353c"/><ellipse cx="0" cy="26" rx="10" ry="3.5" fill="currentColor" stroke-width="1.5"/></g>
+</defs>
+<path d="M0 27L47 12l39 54H0z" fill="#f5a8cb"/><path d="M66 26l32-8 37 48H51z" fill="#ffe094"/>
+<path d="M507 66l39-48 30 14 4 34z" fill="#9dceef"/><path d="M568 66l31-47 41 8v39z" fill="#ffaf9d"/>
+<path fill="url(#mesh)" d="M0 0h640v66H0z"/>
+<use xlink:href="#rig"/><use xlink:href="#rig" transform="translate(640) scale(-1 1)"/>
+<use xlink:href="#lamp" color="#ff91cb" transform="translate(28 6) rotate(-17)"/><use xlink:href="#lamp" color="#ffd54e" transform="translate(101 9) rotate(16)"/>
+<use xlink:href="#lamp" color="#71c6ff" transform="translate(539 9) rotate(-17)"/><use xlink:href="#lamp" color="#ff907d" transform="translate(614 6) rotate(17)"/>
+<g transform="translate(318 29) rotate(-6)">
+ <path fill="#312e34" d="M-65-17l10 1 6-2 13 2 16-2 12 2 17-2 12 1 14-2 11 2 14-1 2 8-2 5 3 8-3 13-13-1-10 2-15-1-13 2-11-2-16 2-14-2-18 1 1-7-4-3 2-8-2-7Z"/>
+ <g transform="skewX(-11)" fill="none" stroke="#fffaf8" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M-39-10q-15-3-16 5 0 4 9 6 9 3 5 8-4 5-15 2m22-21h17m-8 1v23"/>
+   <path stroke="#ff91b6" d="m-17 12 10-24 7 24m-13-7h11"/>
+   <path d="M6 12v-23h6q10 0 9 6-1 6-14 6l13 11m6 0v-23h6q10 0 9 6-1 6-14 6l13 11m4-23 7 11 8-11m-8 11v12"/>
+ </g>
+</g></svg>

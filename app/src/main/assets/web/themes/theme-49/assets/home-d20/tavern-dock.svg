@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 128" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="dockOak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#382114"/>
+      <stop offset="32%" stop-color="#28160d"/>
+      <stop offset="100%" stop-color="#150b06"/>
+    </linearGradient>
+    <linearGradient id="dockBrassRail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8c6323"/>
+      <stop offset="20%" stop-color="#dfb564"/>
+      <stop offset="50%" stop-color="#f7df9d"/>
+      <stop offset="80%" stop-color="#dfb564"/>
+      <stop offset="100%" stop-color="#8c6323"/>
+    </linearGradient>
+    <linearGradient id="dockCornerGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7df9d"/>
+      <stop offset="55%" stop-color="#c69646"/>
+      <stop offset="100%" stop-color="#7c551b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Carved Dark Oak Tavern Bar -->
+  <rect x="0" y="18" width="768" height="110" fill="url(#dockOak)"/>
+  <!-- Subtle Carved Horizontal Plank Grooves -->
+  <line x1="0" y1="32" x2="768" y2="32" stroke="#4a2c1b" stroke-opacity="0.55" stroke-width="1.2"/>
+  <line x1="0" y1="74" x2="768" y2="74" stroke="#120904" stroke-opacity="0.65" stroke-width="1.5"/>
+  <line x1="0" y1="76" x2="768" y2="76" stroke="#3c2315" stroke-opacity="0.38" stroke-width="1"/>
+
+  <!-- Top Antique-Brass Molding Bar -->
+  <rect x="0" y="15" width="768" height="6.5" fill="url(#dockBrassRail)" stroke="#140a05" stroke-width="1.8"/>
+
+  <!-- Center Carved Cradle Arch Accent Behind Raised Winged D20 -->
+  <path d="M294,21.5 L322,6 L446,6 L474,21.5 L458,29 L310,29 Z"
+        fill="#24130b" stroke="url(#dockBrassRail)" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <!-- Left & Right Ornate Brass Tavern Corner Brackets -->
+  <g stroke="#140a05" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M0,15 L44,15 C42,24 34,27 23,27 L14,27 C14,38 9,46 0,48 Z" fill="url(#dockCornerGold)"/>
+    <circle cx="10" cy="24" r="2.5" fill="#fff1be"/>
+  </g>
+  <g transform="translate(768,0) scale(-1,1)" stroke="#140a05" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M0,15 L44,15 C42,24 34,27 23,27 L14,27 C14,38 9,46 0,48 Z" fill="url(#dockCornerGold)"/>
+    <circle cx="10" cy="24" r="2.5" fill="#fff1be"/>
+  </g>
+</svg>

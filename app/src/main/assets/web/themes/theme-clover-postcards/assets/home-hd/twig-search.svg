@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 696 96" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="woodH" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b78f63"/>
+      <stop offset="52%" stop-color="#966e46"/>
+      <stop offset="100%" stop-color="#765332"/>
+    </linearGradient>
+    <linearGradient id="woodV" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b48c60"/>
+      <stop offset="55%" stop-color="#936b43"/>
+      <stop offset="100%" stop-color="#755231"/>
+    </linearGradient>
+    <linearGradient id="recessFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ccb189"/>
+      <stop offset="100%" stop-color="#dec8a4"/>
+    </linearGradient>
+    <linearGradient id="leafG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#98c96f"/>
+      <stop offset="100%" stop-color="#5d9142"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Inner warm wood backing inside the twig frame -->
+  <rect x="18" y="13" width="660" height="70" rx="14" fill="url(#recessFill)" stroke="#5b4129" stroke-width="1.6"/>
+
+  <!-- Left & Right vertical twigs -->
+  <path d="M16 5 C12 24, 13 70, 16 91 L26 90 C24 68, 24 26, 26 6 Z" fill="url(#woodV)" stroke="#432d1b" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M670 6 C672 28, 672 68, 670 90 L680 91 C683 70, 683 25, 680 5 Z" fill="url(#woodV)" stroke="#432d1b" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- Top horizontal rustic twig -->
+  <path d="M6 12 C95 9, 240 13, 352 11 C468 9, 598 13, 690 11 L691 20 C600 22, 468 18, 352 20 C238 22, 95 19, 7 21 Z" fill="url(#woodH)" stroke="#432d1b" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M88 15 Q145 13 204 16 M410 14 Q478 16 540 14" fill="none" stroke="#5c3e24" stroke-width="1.1" stroke-linecap="round" opacity=".65"/>
+
+  <!-- Bottom horizontal rustic twig -->
+  <path d="M7 76 C112 78, 252 75, 360 77 C480 79, 594 75, 689 77 L690 86 C594 84, 480 88, 360 86 C252 84, 112 87, 6 85 Z" fill="url(#woodH)" stroke="#432d1b" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M130 81 Q195 79 260 82 M455 81 Q525 83 590 80" fill="none" stroke="#5c3e24" stroke-width="1.1" stroke-linecap="round" opacity=".65"/>
+
+  <!-- Corner hemp twine lashings (4 corners) -->
+  <g fill="#d5b384" stroke="#47301d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Top-Left lashing -->
+    <path d="M13 10 L28 22 L24 25 L10 13 Z"/>
+    <path d="M27 9 L12 23 L16 26 L30 12 Z"/>
+    <!-- Top-Right lashing -->
+    <path d="M666 10 L683 23 L679 26 L663 13 Z"/>
+    <path d="M682 10 L666 23 L670 26 L685 13 Z"/>
+    <!-- Bottom-Left lashing -->
+    <path d="M12 73 L29 86 L25 89 L9 76 Z"/>
+    <path d="M28 73 L12 86 L16 89 L31 76 Z"/>
+    <!-- Bottom-Right lashing -->
+    <path d="M666 73 L683 86 L679 89 L663 76 Z"/>
+    <path d="M682 73 L666 86 L670 89 L685 76 Z"/>
+  </g>
+
+  <!-- Sprouting tiny clover leaves at corners -->
+  <g stroke="#3b2a1a" stroke-width="1.5" stroke-linejoin="round">
+    <!-- Top-Left sprout -->
+    <path d="M36 12 Q39 5 44 4" fill="none" stroke="#4d7736" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M44 4 C40 0, 33 2, 37 8 C33 11, 39 15, 44 9 Z" fill="url(#leafG)"/>
+    <path d="M44 4 C48 -1, 54 3, 49 8 C53 12, 47 15, 44 9 Z" fill="url(#leafG)"/>
+    <!-- Top-Right sprout -->
+    <path d="M652 12 Q650 5 645 4" fill="none" stroke="#4d7736" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M645 4 C640 -1, 634 3, 639 8 C636 12, 642 15, 645 9 Z" fill="url(#leafG)"/>
+    <path d="M645 4 C649 0, 656 2, 651 8 C655 11, 649 15, 645 9 Z" fill="url(#leafG)"/>
+    <!-- Bottom-Left sprout -->
+    <path d="M14 66 C6 63, 4 56, 11 55 C12 49, 19 52, 16 60 Z" fill="url(#leafG)"/>
+    <!-- Bottom-Right sprout -->
+    <path d="M682 66 C690 63, 692 56, 685 55 C684 49, 677 52, 680 60 Z" fill="url(#leafG)"/>
+  </g>
+</svg>

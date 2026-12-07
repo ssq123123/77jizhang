@@ -1,0 +1,988 @@
+/* Theme 45 ("颗粒积木金库与紫金圆币") — Ultra-HD 3D Molded ABS LEGO Home & Dock.
+   Matches theme-batch7-02-brick-studs.jpg 1:1 on 393x852 and 320w; non-home pages in brick.css stay untouched. */
+
+html[data-ledger-theme="theme-45"] {
+  --bu: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --bk-sheet: #f2f3f6;
+  --bk-sheet-hi: #f9fafc;
+  --bk-ink: #15171c;
+  --bk-ink-soft: #3a404b;
+  --budget-nav-height: max(3.65rem, calc(124 * var(--bu)));
+  --budget-nav-lift: 0px;
+  --budget-nav-clearance: calc(var(--budget-nav-height) + .85rem);
+}
+
+/* ---------- 1. Sunlit Modular LEGO BANK Panorama ---------- */
+html[data-ledger-theme="theme-45"] .tab-window.home-window {
+  --hub-wash: var(--bk-sheet);
+  --home-status-tint: transparent;
+  background:
+    url("../assets/home-hd/header-scene.webp") center top / min(100%, var(--native-page-max-width, 560px)) auto no-repeat,
+    var(--bk-sheet);
+}
+
+#home.service-home {
+  --hub-edge: calc(24 * var(--bu));
+  --hub-gap: calc(16 * var(--bu));
+  --hub-search-height: calc(144 * var(--bu));
+  background: transparent;
+  color: var(--bk-ink);
+}
+
+#home .bk-bank-scene {
+  display: block;
+  block-size: max(0px, calc(260 * var(--bu) - var(--home-status-inset, 0px)));
+  background:
+    url("../assets/home-hd/header-scene.webp")
+    center calc(0px - var(--home-status-inset, 0px)) / 100% auto no-repeat;
+  pointer-events: none;
+}
+
+/* ---------- 2. Curved Off-White ABS Sheet, 3D Search Brick Bar & Glossy Quick Tiles ---------- */
+#home .hub-search-zone {
+  position: sticky;
+  top: 0;
+  z-index: 6;
+  margin-top: calc(-18 * var(--bu));
+  padding: calc(20 * var(--bu)) var(--hub-edge) calc(16 * var(--bu));
+  gap: calc(16 * var(--bu));
+  border-radius: calc(30 * var(--bu)) calc(30 * var(--bu)) 0 0;
+  background: linear-gradient(180deg, var(--bk-sheet-hi) 0%, var(--bk-sheet) 100%);
+  box-shadow:
+    inset 0 1.5px 0 #ffffff,
+    0 calc(-4 * var(--bu)) calc(12 * var(--bu)) rgba(16, 22, 32, .12);
+}
+
+#home .hub-search-capsule {
+  position: relative;
+  display: grid;
+  grid-template-columns: 5.4% minmax(0, 1fr) 18.8%;
+  align-items: center;
+  gap: 0;
+  min-height: max(2.38rem, calc(74 * var(--bu)));
+  padding: 0;
+  border: 0;
+  border-radius: calc(12 * var(--bu));
+  background: transparent url("../assets/home-hd/search-brick-bar.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 calc(4 * var(--bu)) calc(8 * var(--bu)) rgba(16, 22, 34, .16));
+  overflow: visible;
+}
+
+#home .hub-omni-icon {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#home .hub-omni-icon svg {
+  display: none;
+}
+
+#home .hub-omni-copy,
+#home .hub-omni-copy b {
+  align-self: center;
+  padding: 0 calc(8 * var(--bu)) 0 calc(14 * var(--bu));
+  color: #14161b;
+  font-size: max(.68rem, calc(21.5 * var(--bu)));
+  font-weight: 820;
+  letter-spacing: -.015em;
+}
+
+#home .hub-omni-copy b {
+  padding: 0;
+}
+
+#home .hub-omni-cta {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  margin: 0;
+  padding: 0 calc(4 * var(--bu)) calc(2 * var(--bu)) 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #ffffff;
+  font-size: max(.72rem, calc(23 * var(--bu)));
+  font-weight: 840;
+  letter-spacing: .02em;
+  text-shadow: 0 1px 2.5px rgba(88, 8, 4, .58);
+}
+
+/* Quick Rail: 4 Molded Glossy 3D Beveled Plastic Tiles */
+#home .hub-quick-rail {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(9 * var(--bu));
+  padding: 0 calc(1 * var(--bu)) calc(4 * var(--bu));
+}
+
+#home .hub-rail-face svg,
+#home .hub-rail-dot {
+  display: none;
+}
+
+#home .hub-rail-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  height: max(1.48rem, calc(42 * var(--bu)));
+  margin-right: 0;
+  padding: 0 calc(20 * var(--bu));
+  border: 1px solid #d4dae3;
+  border-radius: calc(9 * var(--bu));
+  background: linear-gradient(180deg, #ffffff 0%, #eff2f6 82%, #e2e6ee 100%);
+  color: #14161b;
+  opacity: 1;
+  font-size: max(.65rem, calc(20 * var(--bu)));
+  font-weight: 840;
+  box-shadow:
+    inset 0 1.5px 0 #ffffff,
+    0 calc(3 * var(--bu)) 0 #cbd2dd,
+    0 calc(5 * var(--bu)) calc(8 * var(--bu)) rgba(18, 26, 38, .13);
+}
+
+#home .hub-rail-chip {
+  flex: 1 1 auto;
+  justify-content: center;
+  min-height: max(1.66rem, calc(46 * var(--bu)));
+  padding: calc(1 * var(--bu)) 0 calc(4 * var(--bu));
+}
+
+#home .hub-rail-face {
+  width: 100%;
+  justify-content: center;
+  height: max(1.48rem, calc(42 * var(--bu)));
+  padding: 0 calc(12 * var(--bu));
+  border-radius: calc(9 * var(--bu));
+  font-size: max(.64rem, calc(19.5 * var(--bu)));
+  font-weight: 820;
+  letter-spacing: -.01em;
+}
+
+/* Tile 1: Orange ABS Brick */
+#home .hub-quick-rail .hub-rail-chip:nth-of-type(1) .hub-rail-face {
+  border: 1px solid #c66b06;
+  background: linear-gradient(180deg, #ffab40 0%, #f39221 76%, #dc7b0d 100%);
+  color: #181004;
+  box-shadow:
+    inset 0 1.5px 0 #ffd59e,
+    0 calc(3 * var(--bu)) 0 #b86204,
+    0 calc(5 * var(--bu)) calc(8 * var(--bu)) rgba(76, 38, 4, .2);
+}
+
+/* Tile 2: Lime-Green ABS Brick */
+#home .hub-quick-rail .hub-rail-chip:nth-of-type(2) .hub-rail-face {
+  border: 1px solid #52982a;
+  background: linear-gradient(180deg, #93dc67 0%, #7bc74f 76%, #65b03a 100%);
+  color: #0e1b08;
+  box-shadow:
+    inset 0 1.5px 0 #cbf5b0,
+    0 calc(3 * var(--bu)) 0 #488a23,
+    0 calc(5 * var(--bu)) calc(8 * var(--bu)) rgba(24, 58, 10, .2);
+}
+
+/* Tile 3: Orchid-Pink ABS Brick */
+#home .hub-quick-rail .hub-rail-chip:nth-of-type(3) .hub-rail-face {
+  border: 1px solid #ad57aa;
+  background: linear-gradient(180deg, #efa0eb 0%, #dd85d9 76%, #c86ec4 100%);
+  color: #1d0d1d;
+  box-shadow:
+    inset 0 1.5px 0 #fcd6fa,
+    0 calc(3 * var(--bu)) 0 #9f499b,
+    0 calc(5 * var(--bu)) calc(8 * var(--bu)) rgba(64, 20, 62, .2);
+}
+
+/* ---------- 3. Primary 4 Glossy 3D Molded 2x2 Square LEGO Brick Tiles ---------- */
+#home .hub-primary {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: calc(12 * var(--bu));
+  padding: calc(6 * var(--bu)) var(--hub-edge) calc(22 * var(--bu));
+  background: var(--bk-sheet);
+}
+
+#home .hub-primary .hub-service {
+  position: relative;
+  aspect-ratio: 480 / 430;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: calc(14 * var(--bu));
+  background: transparent;
+  box-shadow: none;
+  filter: drop-shadow(0 calc(6 * var(--bu)) calc(10 * var(--bu)) rgba(14, 20, 30, .24));
+  overflow: visible;
+}
+
+#home .hub-primary .hub-service .hub-icon {
+  position: absolute;
+  inset: 0;
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  margin: 0;
+}
+
+#home .hub-primary .hub-service .hub-icon > img {
+  position: static;
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: fill;
+  filter: none;
+  pointer-events: none;
+}
+
+#home .hub-primary .hub-label {
+  position: absolute;
+  left: 16%;
+  right: 16%;
+  bottom: calc(13 * var(--bu));
+  z-index: 2;
+  color: #ffffff;
+  font-size: max(.74rem, calc(25 * var(--bu)));
+  font-weight: 880;
+  line-height: 1.1;
+  text-align: center;
+  white-space: nowrap;
+  text-shadow:
+    0 1px 2px rgba(8, 12, 18, .64),
+    0 2px 4px rgba(8, 12, 18, .44);
+}
+
+#home .hub-primary .hub-service[data-service="reimburse"] .hub-label {
+  color: #161309;
+  text-shadow: 0 1px 0 rgba(255, 248, 198, .85);
+}
+
+#home .hub-badge {
+  top: calc(-5 * var(--bu));
+  left: auto;
+  right: calc(-5 * var(--bu));
+  z-index: 4;
+  border: 1.5px solid #ffffff;
+  background: #d92319;
+  color: #ffffff;
+}
+
+/* ---------- 4. 10 Secondary Services on 3D Emerald-Green LEGO Baseplate ---------- */
+#home .hub-body {
+  padding: 0 var(--hub-edge) var(--budget-nav-clearance);
+  border-radius: 0;
+  background: var(--bk-sheet);
+  box-shadow: none;
+}
+
+#home .hub-services {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  column-gap: calc(4 * var(--bu));
+  row-gap: calc(18 * var(--bu));
+  margin: 0 0 calc(22 * var(--bu));
+  padding: calc(20 * var(--bu)) calc(10 * var(--bu)) calc(24 * var(--bu));
+  border: 0;
+  border-radius: calc(18 * var(--bu));
+  background: transparent url("../assets/home-hd/green-baseplate.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 calc(7 * var(--bu)) calc(13 * var(--bu)) rgba(8, 30, 14, .25));
+}
+
+#home .hub-services .hub-service {
+  min-height: 0;
+  padding: 0;
+  gap: calc(5 * var(--bu));
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#home .hub-services .hub-service .hub-icon {
+  position: relative;
+  display: grid;
+  place-items: center;
+  inline-size: calc(96 * var(--bu));
+  max-inline-size: 90%;
+  block-size: auto;
+  aspect-ratio: 1 / 1;
+}
+
+#home .hub-services .hub-service .hub-icon > img {
+  position: static;
+  inset: auto;
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: contain;
+  pointer-events: none;
+  filter: drop-shadow(0 calc(4 * var(--bu)) calc(5 * var(--bu)) rgba(4, 24, 10, .42));
+}
+
+#home .hub-services .hub-label {
+  color: #ffffff;
+  font-size: max(.63rem, calc(19.5 * var(--bu)));
+  font-weight: 820;
+  line-height: 1.18;
+  white-space: nowrap;
+  -webkit-text-stroke: .5px rgba(3, 34, 12, .82);
+  paint-order: stroke fill;
+  text-shadow:
+    0 1px 1.5px rgba(2, 26, 8, .95),
+    0 2px 4px rgba(3, 34, 12, .88);
+}
+
+/* ---------- 5. Yellow 3D LEGO Frame Cockpit & 12-Stud Progress Trough ---------- */
+#home .hub-cockpit {
+  margin: 0 0 calc(22 * var(--bu));
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#home .hub-cockpit-stage,
+#home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+  border-style: solid;
+  border-color: transparent;
+  border-width: calc(49 * var(--bu)) calc(40 * var(--bu)) calc(45 * var(--bu)) calc(42 * var(--bu));
+  border-image-source: url("../assets/home-hd/yellow-cockpit-frame.webp");
+  border-image-slice: 160 156 156 156 fill;
+  border-image-width: calc(80 * var(--bu)) calc(78 * var(--bu));
+  border-image-repeat: stretch;
+  border-radius: calc(22 * var(--bu));
+  background: transparent;
+  box-shadow: none;
+  filter: drop-shadow(0 calc(7 * var(--bu)) calc(14 * var(--bu)) rgba(16, 22, 34, .2));
+}
+
+#home .hub-stage-btn {
+  padding: calc(7 * var(--bu)) calc(8 * var(--bu)) calc(5 * var(--bu));
+  color: var(--bk-ink);
+  text-align: start;
+}
+
+#home .hub-stage-eyebrow {
+  flex-wrap: wrap;
+  gap: calc(4 * var(--bu)) calc(8 * var(--bu));
+  padding-bottom: calc(6 * var(--bu));
+  margin-bottom: calc(6 * var(--bu));
+  border-bottom: 1px solid #e2e6ee;
+}
+
+#home .hub-eyebrow-left {
+  gap: calc(8 * var(--bu));
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+#home .hub-stage-title {
+  color: #111318;
+  font-size: max(.88rem, calc(28 * var(--bu)));
+  font-weight: 880;
+  letter-spacing: -.02em;
+}
+
+#home .hub-status-chip {
+  height: max(1.24rem, calc(35 * var(--bu)));
+  padding: 0 calc(12 * var(--bu)) 0 calc(9 * var(--bu));
+  gap: calc(6 * var(--bu));
+  border-radius: 999px;
+  font-size: max(.6rem, calc(18 * var(--bu)));
+  font-weight: 800;
+}
+
+#home .hub-status-chip.is-mint {
+  border: 1px solid #0d6827;
+  background: linear-gradient(180deg, #229c44 0%, #12752d 100%);
+  color: #ffffff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .36);
+}
+
+#home .hub-status-chip.is-mint i {
+  width: calc(14 * var(--bu));
+  height: calc(14 * var(--bu));
+  min-width: .5rem;
+  min-height: .5rem;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #fff8bd 0%, #f6c42d 55%, #a56c04 100%);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .35);
+}
+
+#home .hub-stage-total {
+  margin-inline-start: auto;
+  color: #1b1f26;
+  font-size: max(.68rem, calc(21 * var(--bu)));
+  font-weight: 740;
+}
+
+#home .hub-stage-total b {
+  color: #101216;
+  font-weight: 840;
+}
+
+/* Cockpit Hero Row: Left Balance + Center 3D LEGO Vault + Right Glossy Yellow Capsule */
+#home .hub-cp-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: calc(6 * var(--bu));
+  margin: 0 0 calc(8 * var(--bu));
+}
+
+#home .hub-safe-cluster {
+  display: contents;
+}
+
+#home .hub-hero-caption {
+  margin-bottom: calc(2 * var(--bu));
+  color: #242932;
+  font-size: max(.65rem, calc(20 * var(--bu)));
+  font-weight: 760;
+}
+
+#home .hub-hero-figure {
+  color: #101216;
+  white-space: nowrap;
+}
+
+#home .hub-hero-figure .hub-fig-sym {
+  color: #101216;
+  font-size: max(.96rem, calc(31 * var(--bu)));
+  font-weight: 860;
+}
+
+#home .hub-hero-figure .hub-fig-int {
+  color: #101216;
+  font-size: max(1.3rem, calc(45 * var(--bu)));
+  font-weight: 900;
+}
+
+#home .hub-hero-figure .hub-fig-dec {
+  color: #1b1f26;
+  font-size: max(.92rem, calc(31 * var(--bu)));
+  font-weight: 840;
+}
+
+#home .hub-hero-figure.is-danger :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  color: #c92118;
+}
+
+#home .hub-clay-art {
+  position: static;
+  content: url("../assets/home-hd/cockpit-hero.webp");
+  width: calc(168 * var(--bu));
+  height: calc(116 * var(--bu));
+  min-width: 3.5rem;
+  margin: 0;
+  object-fit: contain;
+  filter: drop-shadow(0 calc(4 * var(--bu)) calc(6 * var(--bu)) rgba(16, 22, 32, .22));
+}
+
+#home .hub-safe-plinth {
+  align-items: center;
+  justify-content: center;
+  min-width: calc(176 * var(--bu));
+  min-height: calc(78 * var(--bu));
+  padding: calc(8 * var(--bu)) calc(16 * var(--bu));
+  border: 1px solid #c39500;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ffe53d 0%, #f8cb08 74%, #e0b100 100%);
+  box-shadow:
+    inset 0 2px 0 #fff8ba,
+    0 calc(3.5 * var(--bu)) 0 #b88b00,
+    0 calc(6 * var(--bu)) calc(10 * var(--bu)) rgba(44, 32, 0, .18);
+}
+
+#home .hub-safe-top {
+  justify-content: center;
+  gap: .14em;
+  margin-bottom: calc(2 * var(--bu));
+  color: #1b1505;
+  font-size: max(.58rem, calc(17.5 * var(--bu)));
+  font-weight: 800;
+}
+
+#home .hub-safe-top em {
+  padding: 0;
+  background: transparent;
+  color: #1b1505;
+  font-size: inherit;
+  font-weight: 800;
+}
+
+#home .hub-safe-top em::before {
+  content: "·";
+  margin-right: .12em;
+}
+
+#home .hub-safe-val,
+#home .hub-safe-val :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  color: #120e03;
+  font-size: max(.88rem, calc(26 * var(--bu)));
+  font-weight: 880;
+  margin: 0;
+  white-space: nowrap;
+}
+
+/* 12-Stud Recessed Trough Progress Bar (stud-progress-bar.webp) */
+#home .hub-ruler-block {
+  padding-top: calc(2 * var(--bu));
+}
+
+#home .hub-ruler-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0;
+  height: max(1.48rem, calc(48 * var(--bu)));
+  min-height: max(1.48rem, calc(48 * var(--bu)));
+  margin: 0 0 calc(8 * var(--bu));
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent url("../assets/home-hd/stud-progress-bar.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+#home .hub-ruler-track {
+  flex: 1 1 0;
+  height: 100%;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  pointer-events: none;
+}
+
+#home .hub-ruler-ticks,
+#home .hub-ruler-track .toy25-calendar-fill,
+#home .hub-ruler-burn,
+#home .hub-ruler-reserved,
+#home .hub-pin-dot {
+  display: none;
+}
+
+#home .hub-ruler-pin {
+  position: static;
+  transform: none;
+  flex: 0 0 22.8%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#home .hub-pin-tag {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  color: #14171c;
+  font-size: max(.66rem, calc(20.5 * var(--bu)));
+  font-weight: 860;
+  white-space: nowrap;
+}
+
+#home .hub-story-row {
+  justify-content: center;
+  color: #1f242c;
+  font-size: max(.64rem, calc(19.5 * var(--bu)));
+  font-weight: 760;
+}
+
+#home .hub-story-row b,
+#home .hub-story-row small {
+  color: #12151a;
+  font-size: inherit;
+}
+
+/* Unconfigured Cockpit & Tasks Dock */
+#home .hub-stage-btn.is-unconfigured {
+  display: flex;
+  align-items: center;
+  gap: calc(12 * var(--bu));
+  padding: calc(8 * var(--bu)) calc(10 * var(--bu));
+}
+
+#home .hub-unconf-art {
+  content: url("../assets/home-hd/cockpit-hero.webp");
+  width: calc(120 * var(--bu));
+  height: calc(84 * var(--bu));
+  min-width: 3.2rem;
+  object-fit: contain;
+}
+
+#home .hub-cockpit-seam {
+  display: none;
+}
+
+#home .hub-cockpit-dock {
+  margin-top: calc(10 * var(--bu));
+  padding: calc(12 * var(--bu)) calc(16 * var(--bu));
+  border: 1.5px solid #cfd6e0;
+  border-radius: calc(14 * var(--bu));
+  background: linear-gradient(180deg, #ffffff 0%, #f1f4f8 100%);
+  box-shadow:
+    inset 0 2px 0 #ffffff,
+    0 calc(4 * var(--bu)) 0 #cfd6e0,
+    0 calc(7 * var(--bu)) calc(14 * var(--bu)) rgba(18, 26, 38, .14);
+}
+
+/* ---------- 6. One-Row 6 Interlocking 3D LEGO Brick Tabs & White Studded Banner ---------- */
+#home.service-home .hub-channel {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#home.service-home .hub-channel[data-hub-objects] {
+  min-height: 0;
+}
+
+#home.service-home .hub-live-pill,
+#home.service-home .hub-crown-actions,
+#home.service-home .hub-seg-btn i {
+  display: none !important;
+}
+
+#home.service-home .hub-sticky-head {
+  position: relative;
+  top: auto;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 23.81fr 12.86fr 12.99fr 12.93fr 12.86fr 24.56fr;
+  align-items: stretch;
+  height: max(2.34rem, calc(92 * var(--bu)));
+  margin: 0 0 calc(16 * var(--bu));
+  padding: calc(15 * var(--bu)) 0 calc(11 * var(--bu));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("../assets/home-hd/brick-tabs-bar.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 calc(4 * var(--bu)) calc(8 * var(--bu)) rgba(16, 22, 34, .18));
+}
+
+#home.service-home .hub-crown,
+#home.service-home .hub-crown-main,
+#home.service-home .hub-seg-bar {
+  display: contents;
+}
+
+#home.service-home .hub-crown-title,
+#home.service-home .hub-seg-btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  margin: 0;
+  padding: 0 calc(2 * var(--bu));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  font-size: max(.66rem, calc(21.5 * var(--bu)));
+  font-weight: 860;
+  line-height: 1.1;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* [1] 进行中账务 (Yellow #facc15, dark text) */
+#home.service-home .hub-crown-title {
+  color: #161206;
+  text-shadow: 0 1px 0 rgba(255, 248, 190, .75);
+}
+
+/* [2] 全部 (Red #dc2626, white text) */
+#home.service-home .hub-seg-btn[data-hub-tab="all"],
+#home.service-home .hub-seg-btn[data-hub-tab="all"][aria-pressed="true"] {
+  background: transparent;
+  box-shadow: none;
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(84, 8, 4, .65);
+}
+
+/* [3] 心愿 (Orange #f97316, dark text) */
+#home.service-home .hub-seg-btn[data-hub-tab="wish"],
+#home.service-home .hub-seg-btn[data-hub-tab="wish"][aria-pressed="true"] {
+  background: transparent;
+  box-shadow: none;
+  color: #191004;
+  text-shadow: 0 1px 0 rgba(255, 226, 178, .55);
+}
+
+/* [4] 缴费 (Green #16a34a, dark text) */
+#home.service-home .hub-seg-btn[data-hub-tab="payment"],
+#home.service-home .hub-seg-btn[data-hub-tab="payment"][aria-pressed="true"] {
+  background: transparent;
+  box-shadow: none;
+  color: #071c0b;
+  text-shadow: 0 1px 0 rgba(162, 244, 184, .45);
+}
+
+/* [5] 往来 (Blue #2563eb, white text) */
+#home.service-home .hub-seg-btn[data-hub-tab="iou"],
+#home.service-home .hub-seg-btn[data-hub-tab="iou"][aria-pressed="true"] {
+  background: transparent;
+  box-shadow: none;
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(8, 28, 76, .65);
+}
+
+/* [6] 冷静·装备 (Sky #67b7dc, dark text) */
+#home.service-home .hub-seg-btn[data-hub-tab="coolgear"],
+#home.service-home .hub-seg-btn[data-hub-tab="coolgear"][aria-pressed="true"] {
+  background: transparent;
+  box-shadow: none;
+  color: #091d2b;
+  text-shadow: 0 1px 0 rgba(208, 242, 255, .6);
+}
+
+#home.service-home .hub-seg-btn[aria-pressed="true"] > span {
+  transform: translateY(calc(-1 * var(--bu)));
+}
+
+/* White 3D LEGO Studded Banner right above #primary-navigation; .hub-spotlight cleanly below 852px fold */
+#home.service-home .hub-feed {
+  display: flex;
+  flex-direction: column;
+  gap: calc(44 * var(--bu));
+  margin-top: 0;
+}
+
+#home.service-home #hub-feed::before {
+  content: "街景旗舰盒组心愿储蓄 · 每一颗紫金圆币都严丝合缝";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: max(2.22rem, calc(84 * var(--bu)));
+  margin: 0 0 calc(96 * var(--bu));
+  padding: 0 calc(90 * var(--bu)) 0 calc(54 * var(--bu));
+  background: transparent url("../assets/home-hd/white-stud-banner.webp") center / 100% 100% no-repeat;
+  color: #14171d;
+  font-size: max(.67rem, calc(21.8 * var(--bu)));
+  font-weight: 860;
+  letter-spacing: -.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  filter: drop-shadow(0 calc(4 * var(--bu)) calc(8 * var(--bu)) rgba(16, 22, 34, .15));
+}
+
+/* Below-the-fold scrolled cards styled cleanly in LEGO white molded plastic */
+#home .hub-feed :is(.hub-spotlight, .hub-ed-sheet, .hub-gauge-card, .hub-empty-stage) {
+  border: 1.5px solid #cfd6e2;
+  border-radius: calc(16 * var(--bu));
+  background: linear-gradient(180deg, #ffffff 0%, #f2f5f9 100%);
+  box-shadow:
+    inset 0 2px 0 #ffffff,
+    0 calc(5 * var(--bu)) 0 #cfd6e0,
+    0 calc(9 * var(--bu)) calc(16 * var(--bu)) rgba(18, 26, 38, .15);
+  color: var(--bk-ink);
+}
+
+#home .hub-spot-clay[src$="/wish-jar-clay.webp"] {
+  content: url("../assets/home-hd/sec-wishes.webp");
+}
+
+#home .hub-spot-cta-face {
+  border: 1px solid #a6130b;
+  background: linear-gradient(180deg, #f1362b 0%, #d42016 100%);
+  color: #ffffff;
+  box-shadow: inset 0 1.5px 0 #ff8d85, 0 2px 0 #991008;
+}
+
+/* ---------- 7. Multi-Color Interlocking 3D LEGO Dock (#primary-navigation) ---------- */
+.native-app #primary-navigation.budget-nav:not([hidden]),
+#primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+  grid-template-columns: 35fr 35fr 44fr 35fr 35fr;
+  align-items: stretch;
+  inset-inline: 0;
+  bottom: 0;
+  margin-inline: auto;
+  transform: none;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--budget-nav-height);
+  padding: 0 4%;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  background: transparent url("../assets/home-hd/lego-dock.webp") center bottom / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 calc(-4 * var(--bu)) calc(12 * var(--bu)) rgba(14, 22, 34, .22));
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+#primary-navigation .nav-item {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #16181d;
+}
+
+#primary-navigation #manual-add.nav-item {
+  color: #ffffff;
+}
+
+#primary-navigation .nav-item[aria-current]::before {
+  display: none;
+}
+
+#primary-navigation .nav-item .nav-face,
+#primary-navigation #manual-add .nav-face {
+  position: absolute;
+  inset: auto 0 calc(6 * var(--bu)) 0;
+  left: 0;
+  top: auto;
+  transform: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(2 * var(--bu));
+  width: 100%;
+  height: auto;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#primary-navigation .nav-face > svg {
+  display: block;
+  width: calc(60 * var(--bu));
+  height: calc(60 * var(--bu));
+  min-width: 1.78rem;
+  min-height: 1.78rem;
+  fill: none;
+  stroke: none;
+  filter: drop-shadow(0 calc(3 * var(--bu)) calc(4 * var(--bu)) rgba(16, 22, 34, .22));
+}
+
+#primary-navigation #manual-add .nav-face > svg {
+  width: calc(106 * var(--bu));
+  height: calc(106 * var(--bu));
+  min-width: 3.1rem;
+  min-height: 3.1rem;
+  margin-bottom: calc(2 * var(--bu));
+  filter: drop-shadow(0 calc(5 * var(--bu)) calc(8 * var(--bu)) rgba(8, 22, 50, .44));
+}
+
+#primary-navigation .nav-face > span {
+  display: block;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: inherit;
+  font-size: max(.67rem, calc(21 * var(--bu)));
+  font-weight: 840;
+  line-height: 1.12;
+  white-space: nowrap;
+}
+
+#primary-navigation #manual-add .nav-face > span {
+  color: #ffffff;
+  text-shadow: 0 1px 2.5px rgba(8, 28, 72, .72);
+}
+
+#primary-navigation .nav-item[aria-current="page"]:not(#manual-add) .nav-face > span {
+  color: #c91e14;
+}
+
+#primary-navigation [data-tab="settings"] .nav-face::before,
+#primary-navigation [data-tab="settings"][aria-current="page"] .nav-face::before {
+  content: none;
+  display: none;
+}
+
+/* ---------- 8. Narrow Viewport (<=360px / 320px) Safeguards ---------- */
+@media (max-width: 360px) {
+  #home .hub-omni-copy,
+  #home .hub-omni-copy b {
+    font-size: .62rem;
+  }
+  #home .hub-omni-cta {
+    font-size: .65rem;
+  }
+  #home .hub-rail-face,
+  #home .hub-rail-label {
+    padding: 0 .38rem;
+    font-size: .58rem;
+  }
+  #home .hub-primary .hub-label {
+    bottom: .24rem;
+    font-size: .63rem;
+  }
+  #home .hub-services .hub-label {
+    font-size: .57rem;
+  }
+  #home .hub-stage-title {
+    font-size: .78rem;
+  }
+  #home .hub-status-chip {
+    font-size: .54rem;
+  }
+  #home .hub-stage-total {
+    font-size: .6rem;
+  }
+  #home .hub-cp-hero {
+    gap: .14rem;
+  }
+  #home .hub-hero-figure .hub-fig-sym,
+  #home .hub-hero-figure .hub-fig-dec {
+    font-size: .78rem;
+  }
+  #home .hub-hero-figure .hub-fig-int {
+    font-size: 1.02rem;
+  }
+  #home .hub-clay-art {
+    display: block;
+    width: 3.1rem;
+    height: 2.15rem;
+    min-width: 2.75rem;
+  }
+  #home .hub-safe-plinth {
+    min-width: 4.45rem;
+    min-height: 2.05rem;
+    padding: .2rem .4rem;
+  }
+  #home .hub-safe-top {
+    font-size: .51rem;
+  }
+  #home .hub-safe-val,
+  #home .hub-safe-val :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+    font-size: .76rem;
+  }
+  #home .hub-pin-tag {
+    font-size: .56rem;
+  }
+  #home.service-home .hub-crown-title,
+  #home.service-home .hub-seg-btn {
+    padding-inline: 1px;
+    font-size: .55rem;
+  }
+  #home.service-home #hub-feed::before {
+    font-size: .58rem;
+  }
+  #primary-navigation .nav-face > span {
+    font-size: .61rem;
+  }
+}

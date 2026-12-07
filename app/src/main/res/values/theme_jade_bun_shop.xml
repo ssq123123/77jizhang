@@ -1,0 +1,13 @@
+<resources>
+    <style name="JadeBunShopTheme" parent="ThemeTwoAppTheme">
+        <item name="android:colorAccent">#416947</item>
+        <item name="android:windowBackground">#F3ECDF</item>
+        <item name="android:statusBarColor">#FFF8EC</item>
+        <item name="android:navigationBarColor">#F3ECDF</item>
+    </style>
+    <style name="JadeBunShopAlert" parent="ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#416947</item>
+        <item name="android:colorBackground">#FFFAED</item>
+        <item name="android:textColorPrimary">#302A20</item>
+    </style>
+</resources>

@@ -1,0 +1,19 @@
+#theme-list .v33-catalog-card {
+  position:relative; display:grid; grid-template-columns:minmax(0,1fr) minmax(3.5rem,21%); align-items:center; gap:.8rem;
+  padding:1rem 1.05rem; min-height:6.8rem; border-radius:1.35rem; border:1px solid #d5e0d1; overflow:hidden; cursor:pointer;
+  background:linear-gradient(90deg,#fffffaef 4%,#fffcf5e8 44%,#fffcf528 75%),#b9dff1 url('assets/village.webp') center bottom/cover;
+  color:#253027; text-align:start;
+}
+.v33-catalog-copy {display:grid;gap:.52em;position:relative}
+.v33-catalog-copy strong {font-size:1.03rem;line-height:1.35}
+.v33-catalog-copy b {display:inline-block;width:max-content;padding:.16em .62em;border-radius:1em;background:#fff4d1;color:#795021;font-size:.74rem}
+.v33-catalog-copy [hidden] {display:none}
+.v33-catalog-card > img {display:block;width:100%;height:3.6rem;object-fit:contain;pointer-events:none}
+.v33-catalog-card:focus-visible {outline:2px solid #286798;outline-offset:-3px}
+#theme-preview[data-preview-theme="theme-33"] {background:linear-gradient(#d9eff8,#fffcf5 54%,#ffede2)}
+.v33-skin-dot {background:linear-gradient(120deg,#f89856 0 34%,#ffe0a0 34% 65%,#498ec2 65%)}
+#t2-widget-wallpaper[data-preview-skin="village_till"] :is(.t2-w-4x2,.t2-w-2x2) {
+  background:linear-gradient(112deg,#fffaf0f7 45%,#ffffff49),#fcf7e9 url('assets/village.webp') bottom/auto 52% no-repeat;
+}
+#t2-widget-wallpaper[data-preview-skin="village_till"] .t2-w-plus-orb {background:transparent url('assets/objects/key.webp') center/contain no-repeat;color:transparent;box-shadow:none}
+

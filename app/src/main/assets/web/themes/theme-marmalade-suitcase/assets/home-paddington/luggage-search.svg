@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 716 74" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="lsBg" x1="0" y1="0" x2="0" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FDF5E6"/>
+      <stop offset="0.52" stop-color="#F7E8CE"/>
+      <stop offset="1" stop-color="#EBD4AF"/>
+    </linearGradient>
+    <linearGradient id="lsRim" x1="0" y1="0" x2="0" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#C89F6C"/>
+      <stop offset="1" stop-color="#8B5E34"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="712" height="70" rx="20" fill="url(#lsBg)" stroke="url(#lsRim)" stroke-width="3"/>
+  <rect x="4.5" y="4.5" width="707" height="65" rx="17.5" stroke="#FFFDF7" stroke-width="1.4" opacity="0.85"/>
+  <rect x="8.5" y="8.5" width="699" height="57" rx="14" stroke="#9D7344" stroke-width="1.6" stroke-dasharray="6.5 4.5" stroke-linecap="round"/>
+</svg>

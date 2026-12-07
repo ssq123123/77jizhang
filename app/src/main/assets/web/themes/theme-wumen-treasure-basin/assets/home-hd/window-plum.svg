@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="-22 -20 244 244">
+  <defs>
+    <linearGradient id="plumWood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#805e40"/>
+      <stop offset="50%" stop-color="#5d4129"/>
+      <stop offset="100%" stop-color="#3c2818"/>
+    </linearGradient>
+    <radialGradient id="plumSilk" cx="50%" cy="50%" r="54%">
+      <stop offset="0%" stop-color="#fcf8ee"/>
+      <stop offset="74%" stop-color="#f3ead7"/>
+      <stop offset="100%" stop-color="#e3d4b7"/>
+    </radialGradient>
+    <!-- Exact 72°-symmetric 5-petal Suzhou plum blossom window (五瓣梅花什锦窗) centered at (100,103)
+         Inner cusps at radius Rc=62 (angles -54°, 18°, 90°, 162°, 234°), petal arcs Rp=41 -->
+    <path id="plumOuter" d="
+      M 63.6,52.8
+      A 41,41 0 1 1 136.4,52.8
+      A 41,41 0 1 1 159.0,122.2
+      A 41,41 0 1 1 100.0,165.0
+      A 41,41 0 1 1 41.0,122.2
+      A 41,41 0 1 1 63.6,52.8 Z"/>
+    <path id="plumMid" d="
+      M 68.8,60.1
+      A 34,34 0 1 1 131.2,60.1
+      A 34,34 0 1 1 150.4,119.4
+      A 34,34 0 1 1 100.0,156.0
+      A 34,34 0 1 1 49.6,119.4
+      A 34,34 0 1 1 68.8,60.1 Z"/>
+    <path id="plumCore" d="
+      M 73.5,66.6
+      A 28,28 0 1 1 126.5,66.6
+      A 28,28 0 1 1 142.8,116.9
+      A 28,28 0 1 1 100.0,148.0
+      A 28,28 0 1 1 57.2,116.9
+      A 28,28 0 1 1 73.5,66.6 Z"/>
+    <clipPath id="plumMidClip">
+      <use href="#plumMid"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer carved 5-petal nanmu frame -->
+  <use href="#plumOuter" fill="url(#plumWood)" stroke="#2b1c11" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Mid 5-petal tracery ring -->
+  <use href="#plumMid" fill="url(#plumSilk)" stroke="#382415" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <!-- Radial wooden lattice struts at the 5 petal cusps & 5 petal crowns -->
+  <g clip-path="url(#plumMidClip)" stroke="#64462d" stroke-width="3.6" stroke-linecap="round">
+    <line x1="68.8" y1="60.1" x2="73.5" y2="66.6"/>
+    <line x1="131.2" y1="60.1" x2="126.5" y2="66.6"/>
+    <line x1="150.4" y1="119.4" x2="142.8" y2="116.9"/>
+    <line x1="100.0" y1="156.0" x2="100.0" y2="148.0"/>
+    <line x1="49.6" y1="119.4" x2="57.2" y2="116.9"/>
+    <!-- 5 outer petal apex frets -->
+    <line x1="100" y1="18" x2="100" y2="42"/>
+    <line x1="181" y1="77" x2="158" y2="84"/>
+    <line x1="150" y1="172" x2="136" y2="152"/>
+    <line x1="50" y1="172" x2="64" y2="152"/>
+    <line x1="19" y1="77" x2="42" y2="84"/>
+  </g>
+
+  <!-- Inner 5-petal silk aperture for Treasure Basin icon -->
+  <use href="#plumCore" fill="url(#plumSilk)" stroke="#62452c" stroke-width="4.6" stroke-linejoin="round"/>
+  <use href="#plumMid" fill="none" stroke="#382415" stroke-width="2.2" stroke-linejoin="round"/>
+</svg>

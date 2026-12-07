@@ -1,0 +1,7 @@
+#theme-list .k30-catalog {box-sizing:border-box;position:relative;display:grid;align-items:center;grid-template-columns:minmax(0,1fr) minmax(4.5rem,32%);gap:.5rem;padding:.85rem 1.22rem;border-radius:1.35rem;border:1px solid #edcbd7;color:#352333;text-align:start;cursor:pointer;background:linear-gradient(112deg,#fffbfdf5,#fffbfdd9 45%,#fff4fb19),#d7edf9 url('assets/dream-sky.webp') center/cover;box-shadow:0 .15rem .4rem #7c54651c}
+.k30-catalog::after {content:"";position:absolute;inset:.25rem;pointer-events:none;border:1px dashed #cba9bd;border-radius:1.1rem}
+.k30-copy {display:grid;gap:.42rem}.k30-copy strong {font-size:1.07rem;line-height:1.35;color:#352333}
+.k30-copy b {display:inline-block;background:#fbe1ed;color:#873554;padding:.14em .62em;border-radius:2em;font-size:.72rem}.k30-copy [hidden] {display:none}
+.k30-catalog>img {inline-size:100%;block-size:4.8rem;object-fit:contain}.k30-catalog:focus-visible {outline:2px solid #9b385d}
+#theme-preview[data-preview-theme="theme-30"] {background:linear-gradient(#d6edff,#fffbfd 47%,#ffecf2)}
+.k30-dot {background:linear-gradient(130deg,#ffb7ce 30%,#ffe270 32% 60%,#b8e6fe 62%)} 

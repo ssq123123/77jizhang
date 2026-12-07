@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 38" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="waveBase" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#103570"/>
+      <stop offset="32%" stop-color="#1d529c"/>
+      <stop offset="62%" stop-color="#2c6eb4"/>
+      <stop offset="80%" stop-color="#6fa08f"/>
+      <stop offset="91%" stop-color="#e3b62e"/>
+      <stop offset="100%" stop-color="#f7d54e"/>
+    </linearGradient>
+  </defs>
+  <!-- Swirling Starry Night Impasto Wave Body -->
+  <rect x="0" y="2" width="520" height="34" rx="17" fill="url(#waveBase)"/>
+  <!-- Dynamic Van Gogh Impasto Swirl Strokes -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M12 12 C52 3 92 24 142 11 C190 0 236 25 288 12 C338 1 382 22 430 11 C462 4 490 12 512 10"
+          stroke="#6ca5de" stroke-width="3.2" opacity="0.72"/>
+    <path d="M18 26 C66 33 114 14 168 25 C220 35 268 15 322 26 C370 35 415 16 468 25 C488 28 504 25 514 23"
+          stroke="#0d2a5c" stroke-width="3" opacity="0.65"/>
+    <path d="M36 19 C78 10 118 28 164 18 C212 8 254 27 304 17 C352 8 396 26 446 16"
+          stroke="#b8d9f4" stroke-width="2" stroke-dasharray="26 14 18 10" opacity="0.65"/>
+    <path d="M368 14 C408 6 446 24 488 14 C502 11 510 15 516 18"
+          stroke="#ffe878" stroke-width="3.2" opacity="0.85"/>
+    <path d="M396 27 C434 32 470 18 510 26"
+          stroke="#d99616" stroke-width="2.4" opacity="0.78"/>
+  </g>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <filter id="bookShadow" x="-18%" y="-15%" width="136%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#2c597d" flood-opacity="0.22"/>
+    </filter>
+    <linearGradient id="coverWhite" x1="0.15" y1="0.1" x2="0.85" y2="0.9">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#f0f8ff"/>
+      <stop offset="100%" stop-color="#dcecf8"/>
+    </linearGradient>
+    <linearGradient id="spineDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4e6a78"/>
+      <stop offset="50%" stop-color="#354d59"/>
+      <stop offset="100%" stop-color="#233742"/>
+    </linearGradient>
+    <linearGradient id="greenBase" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#26ba3c"/>
+      <stop offset="50%" stop-color="#47e043"/>
+      <stop offset="100%" stop-color="#1ca632"/>
+    </linearGradient>
+    <linearGradient id="pagesG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#cfdce6"/>
+    </linearGradient>
+    <linearGradient id="gemTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d7ff82"/>
+      <stop offset="55%" stop-color="#4ceb42"/>
+      <stop offset="100%" stop-color="#1cb533"/>
+    </linearGradient>
+    <linearGradient id="gemBot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#46df3c"/>
+      <stop offset="100%" stop-color="#0f8224"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#bookShadow)">
+    <!-- Bottom emerald hardcover board -->
+    <path d="M108 214 L222 170 C227 168 229 162 225 157 L154 68 L38 112 L100 211 C102 214 105 215 108 214 Z" fill="url(#greenBase)"/>
+    <!-- White stacked page block -->
+    <path d="M104 203 L216 160 L212 145 L100 188 Z" fill="url(#pagesG)"/>
+    <line x1="106" y1="193" x2="213" y2="152" stroke="#b9cad9" stroke-width="1.6"/>
+    <line x1="108" y1="198" x2="215" y2="157" stroke="#b9cad9" stroke-width="1.6"/>
+    <!-- Left dark slate-emerald bound spine -->
+    <path d="M32 94 C28 98 28 107 33 114 L93 206 C98 213 106 215 111 211 L115 194 L49 90 Z" fill="url(#spineDark)"/>
+    <ellipse cx="102" cy="201" rx="9" ry="11" transform="rotate(-18 102 201)" fill="#dce8f0" stroke="#354d59" stroke-width="3"/>
+    <!-- Spine top highlight -->
+    <path d="M48 87 L111 186 L97 192 L34 93 C37 88 43 86 48 87 Z" fill="#5e7c8c"/>
+    <!-- Crisp white front hardcover -->
+    <path d="M48 87 L150 48 C156 46 162 48 166 53 L223 142 C226 147 224 153 218 155 L111 195 L48 87 Z" fill="url(#coverWhite)" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Inner subtle green-silver frame on front cover -->
+    <path d="M65 92 L147 61 L199 142 L117 173 Z" fill="none" stroke="#b8d9eb" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Glowing Isometric Plumbob Emblem on Cover -->
+    <g transform="translate(133 116) rotate(-32)">
+      <polygon points="0,-36 22,0 0,36 -22,0" fill="url(#gemTop)" stroke="#199e30" stroke-width="1.5" stroke-linejoin="round"/>
+      <polygon points="0,-36 -22,0 -6,0" fill="#baff6b"/>
+      <polygon points="0,-36 -6,0 8,0" fill="#7cf74e"/>
+      <polygon points="0,-36 8,0 22,0" fill="#2cc93b"/>
+      <polygon points="-22,0 -6,0 0,36" fill="#32cf3c"/>
+      <polygon points="-6,0 8,0 0,36" fill="url(#gemBot)"/>
+      <polygon points="8,0 22,0 0,36" fill="#118725"/>
+      <line x1="-22" y1="0" x2="22" y2="0" stroke="#eaffad" stroke-width="1.5" opacity="0.9"/>
+      <line x1="0" y1="-36" x2="-6" y2="0" stroke="#f6ffd4" stroke-width="1.4" opacity="0.9"/>
+    </g>
+  </g>
+</svg>

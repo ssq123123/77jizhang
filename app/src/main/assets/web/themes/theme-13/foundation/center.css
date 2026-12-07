@@ -1,0 +1,82 @@
+html[data-ledger-theme="theme-13"], html[data-ledger-theme="theme-13"] #first-use {
+  color-scheme:light; accent-color:#bc3530;
+  --pc-red:#bc3530; --pc-ink:#202936; --pc-cyan:#31c7d9; --pc-steel:#b9c8d4;
+  --pc-enamel:linear-gradient(145deg,#fff 4%,#fffdfc 44%,#eef2f6 84%,#e1e7ec);
+  --pc-cta:linear-gradient(145deg,#ff7962 0%,#ef5144 51%,#c6332f);
+  --pc-screen:linear-gradient(155deg,#f8ffff,#effaff 66%,#d9eef3);
+  --t2-canvas-base:#eaf1f8; --t2-home-canvas:#e6eef7; --t2-canvas-flat:#e7eef5;
+  --t2-canvas-glow-peach:#fbe4dd; --t2-canvas-glow-cream:#e0f5fa;
+  --t2-canvas-wash:linear-gradient(160deg,#e2edf5,#f8fbfc 50%,#eaf1f7); --t2-canvas:var(--t2-canvas-wash);
+  --t2-surface:#fff; --t2-surface-soft:#fbfdff; --t2-surface-peach:var(--pc-enamel);
+  --t2-ink:var(--pc-ink); --t2-ink-2:#455362; --t2-muted:#5b6976; --t2-faint:#788591;
+  --t2-line:#dae2e8; --t2-line-strong:#bccbd6; --t2-grabber:#bbc8d2;
+  --t2-well:#edf2f6; --t2-well-soft:#f5f9fb; --t2-well-hover:#e2ebf1; --t2-well-active:#d6e2eb; --t2-track:#e1e9ee;
+  --t2-glass:#fffffff0; --t2-glass-border:#fffffff2; --t2-scrim:#1c2a3a62; --t2-scrim-strong:#16233783;
+  --t2-accent:var(--pc-red); --t2-accent-strong:#ae302c; --t2-accent-deep:#8d2424;
+  --t2-accent-soft:#ffebe5; --t2-accent-soft-2:#ffded6; --t2-accent-border:#f0b5a9;
+  --t2-cta:var(--pc-cta); --t2-cta-press:linear-gradient(145deg,#e65c4d,#b8322e);
+  --t2-cta-shadow:inset 0 1px #ffc1ae,0 3px 7px #9e473529; --t2-cta-shadow-sm:inset 0 1px #ffc8b8,0 2px 5px #ab4a3a28;
+  --t2-peach-bg:#ffe5de; --t2-peach-tint:#fff2ee; --t2-peach-ink:#aa352e; --t2-peach-edge:#f0b2a5;
+  --t2-mint-bg:#dcf4e9; --t2-mint-soft:#f1fbf5; --t2-mint-ink:#12664d; --t2-mint-edge:#99d0ba;
+  --t2-mint-cta:linear-gradient(115deg,#3ead89,#187859); --t2-mint-shadow:0 2px 4px #20775926;
+  --t2-sky-bg:#dcf1fa; --t2-sky-soft:#f0faff; --t2-sky-ink:#226782; --t2-sky-edge:#a4cfdf;
+  --t2-butter-bg:#fff1d4; --t2-butter-soft:#fff8e9; --t2-butter-ink:#835914; --t2-butter-edge:#e5c891;
+  --t2-butter-fill:#dfb55f; --t2-butter-cta:linear-gradient(110deg,#eac469,#c69339);
+  --t2-lavender-bg:#edf0fe; --t2-lavender-ink:#555880; --t2-lavender-edge:#c2c8df;
+  --t2-danger:#c33631; --t2-danger-ink:#a02c2a; --t2-danger-soft:#ffebe7; --t2-danger-press:#992725;
+  --t2-shadow-card:inset 0 1px white,0 3px 9px #425a7325; --t2-shadow-soft:0 2px 5px #415d731c;
+  --t2-shadow-pill:inset 0 1px white,0 3px 8px #3f526e28; --t2-shadow-modal:0 10px 30px #31475932;
+  --t2-focus-ring:0 0 0 3px #52bace5c; --hm-brand:var(--pc-red); --hm-brand-tint:var(--t2-peach-tint);
+}
+html[data-ledger-theme="theme-13"] .tab-window:not(.home-window),#manual .manual-toolbar {background:var(--t2-canvas-wash)}
+html[data-ledger-theme="theme-13"] .ledger-window,#ledger .ledger-folder,#manual .manual-folder {
+  --folder-desk:#e4edf5;--folder-paper:#fcfefe;--folder-stock:#d9e6ed;--folder-backing-deep:#44738c;--folder-backing-mid:#9ebfce;
+  --folder-tear-dash:#9cb4c0;--folder-accent:var(--pc-red);--folder-ink:var(--pc-ink);--folder-muted:var(--t2-muted);
+}
+#ledger .ledger-scroll,#manual,#plans,#settings.profile-page {background:var(--t2-canvas-wash);color:var(--pc-ink)}
+#ledger .ledger-folder .summary,#manual .manual-card.manual-folder-paper {background:var(--pc-screen)}
+#ledger .ledger-leaf path,#manual .manual-leaf path {stroke:#83adbb}
+#ledger #ledger-book-chip[data-book-icon="daily"] .book-chip-icon {background:transparent url('../assets/objects/notebook.webp') center/contain no-repeat}
+#ledger #ledger-book-chip[data-book-icon="daily"] .book-chip-icon > * {visibility:hidden}
+html[data-ledger-theme="theme-13"] .empty-state::before,#ledger .empty-state::before {content:"";background:transparent url('../assets/objects/books.webp') center/contain no-repeat;box-shadow:none}
+#manual .manual-keypad-dock {background:linear-gradient(145deg,#ecf3f8,#dce8ee);border-color:var(--pc-steel)}
+#manual .manual-kp-key {border-radius:.72rem;border:1px solid #bdcbd5;background:var(--pc-enamel);color:var(--pc-ink);box-shadow:inset 0 1px white,0 2px 0 #a3b5c2}
+#manual .manual-kp-key.is-op,#manual[data-direction="income"] .manual-kp-key.is-op {background:#d7f0f5;color:#215c71}
+#manual .manual-kp-key.is-back {background:#fce3df;color:#a33330}
+#manual button.manual-kp-submit,#manual button.manual-kp-submit[data-kp-mode="equals"] {background:var(--pc-cta);color:white;border:1px solid #b13c35;box-shadow:inset 0 1px #ffb7a5,0 2px 0 #a53b34}
+#manual .manual-hero-ring,#manual #manual-all .manual-all-orb {border-color:var(--pc-steel);background:var(--pc-screen)}
+#manual #manual-all .manual-all-dots {color:#31778d}
+#plans .card,#settings .profile-section {background:var(--t2-surface);border-color:var(--t2-line)}
+#plans .plan-no-goals::before {content:"";display:inline-block;width:2em;height:1.8em;margin-inline-end:.36em;vertical-align:middle;background:url('../assets/objects/wishes.webp') center/contain no-repeat}
+#plans .plan-presets [onclick*="'rent'"] {--pc-preset:url('../assets/category-icons/rent.png')}
+#plans .plan-presets [onclick*="'utilities'"] {--pc-preset:url('../assets/category-icons/power-bill.png')}
+#plans .plan-presets [onclick*="'phone'"] {--pc-preset:url('../assets/category-icons/phone.png')}
+#plans .plan-presets [onclick*="'internet'"] {--pc-preset:url('../assets/category-icons/internet.png')}
+#plans .plan-presets [onclick*="'subscription'"] {--pc-preset:url('../assets/category-icons/subscription.png')}
+#plans .plan-presets .plan-pill span[aria-hidden] {display:inline-block;width:1.2rem;height:1.2rem;vertical-align:middle;font-size:0;background:var(--pc-preset) center/contain no-repeat}
+#settings .profile-account {background:var(--pc-screen);border:1px solid #c2d3df}
+#settings .profile-avatar[src$="/profile-avatar.webp"] {object-fit:contain;background:#e2f1f6}
+#settings #profile-theme {grid-template-columns:var(--profile-icon-col) max-content minmax(0,1fr)}
+#settings #profile-theme .profile-tool-tail {min-width:0;justify-self:stretch;justify-content:flex-end}
+#settings #profile-theme-name {min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#profile-recognition-entry {--pc-object:url('../assets/objects/microphone.webp')}
+#profile-invite-entry,#profile-feedback {--pc-object:url('../assets/objects/refund.webp')}
+#profile-memory-lane {--pc-object:url('../assets/objects/notebook.webp')}
+#backup {--pc-object:url('../assets/objects/budget.webp')}
+#profile-theme {--pc-object:url('../assets/objects/recovery.webp')}
+#profile-app-lock,#profile-privacy {--pc-object:url('../assets/objects/credit.webp')}
+#profile-about {--pc-object:url('../assets/objects/center.webp')}
+#settings :is(#profile-recognition-entry,#profile-invite-entry,#profile-memory-lane,#backup,#profile-theme,#profile-app-lock,#profile-privacy,#profile-feedback,#profile-about) .profile-icon {background:var(--pc-object) center/contain no-repeat;box-shadow:none}
+#settings :is(#profile-recognition-entry,#profile-invite-entry,#profile-memory-lane,#backup,#profile-theme,#profile-app-lock,#profile-privacy,#profile-feedback,#profile-about) .profile-icon > * {visibility:hidden}
+#sheet,#sheet .fluid-surface,#record[open],#manual-panel .fluid-surface,.sheet-card,.modal-card {background-color:#fff;border-color:var(--t2-line)}
+#sheet .sheet-close,.sheet-close {background:var(--t2-well);color:var(--pc-ink)}
+#sheet .month-grid-cell.is-selected {background:var(--pc-cta);color:white}
+#sheet .month-grid-cell.is-selected :is(strong,b,span) {color:inherit}
+body.native-app .toast {background:#284153;color:white;border:1px solid #a9c3d0}
+.pc-skin-dot {background:linear-gradient(#ea5149 0 45%,#515c64 46% 54%,#f7fbfd 55%)}
+#t2-widget-wallpaper[data-preview-skin="pokemon_center"] {background:#e1ebf4 url('../assets/lobby.webp') center/cover}
+#t2-widget-wallpaper[data-preview-skin="pokemon_center"] :is(.t2-w-4x2,.t2-w-2x2) {background:var(--pc-enamel);border-color:var(--pc-steel);box-shadow:inset 0 -2px #b85b55}
+#t2-widget-wallpaper[data-preview-skin="pokemon_center"] .t2-w-plus-orb {background:transparent url('../assets/objects/plus.webp') center/contain no-repeat;color:transparent;box-shadow:none}
+#first-use img[src$="/first-use-mark.webp"] {content:url('../assets/first-use-mark.webp')}
+#first-use img[src$="/first-use-purse.webp"] {content:url('../assets/first-use-purse.webp')}
+#first-use img[src$="/first-use-lunch.webp"] {content:url('../assets/first-use-lunch.webp')}

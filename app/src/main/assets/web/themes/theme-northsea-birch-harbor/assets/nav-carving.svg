@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="64" viewBox="0 0 450 64" preserveAspectRatio="none">
+ <defs><g id="k" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M-3 0q9-1 16-8 5-4 9-1t-2 7L8 10q-3 3-5 1t0-4l14-14q5-5 8-3t0 6L11 9q-3 3-5 1m10-10h17" />
+ <path d="M5 0l7 6m1-13 9 8m-6 2 3 3"/><circle cx="36" cy="0" r="1.5"/></g></defs>
+ <g stroke="#ae7d45" stroke-width="1.2" opacity=".68">
+ <use href="#k" transform="translate(12 32) scale(.57)"/><use href="#k" transform="translate(438 32) scale(-.57 .57)"/>
+ <use href="#k" transform="translate(190 32) scale(-.9 .9)"/><use href="#k" transform="translate(260 32) scale(.9)"/>
+ </g>
+</svg>

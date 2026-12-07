@@ -1,0 +1,71 @@
+html[data-ledger-theme="theme-lunar-prism-ledger"], html[data-ledger-theme="theme-lunar-prism-ledger"] #first-use {
+  color-scheme:light;accent-color:#9c3764;
+  --lp-ink:#372834;--lp-muted:#735b68;--lp-paper:#fffaf7;--lp-gold:#c69a59;--lp-rim:#dfbba6;
+  --lp-berry:#a83158;--lp-emerald:#256a53;--lp-indigo:#5d4d83;
+  --lp-page:linear-gradient(147deg,#f2e7f6 0%,#fce8eb 46%,#fbf4f0);
+  --lp-enamel:linear-gradient(155deg,#fffefd,#fff8f4 54%,#f9e8ed);
+  --lp-bezel:inset 0 1px #fff,0 .12rem .36rem #80536820;
+  --lp-foil:url('assets/moon-thread.svg');--lp-orn:url('assets/corners.svg');
+  --t2-canvas-base:#faedf0;--t2-home-canvas:#fae0e9;--t2-canvas-flat:#fcf4f3;
+  --t2-canvas:var(--lp-page);--t2-canvas-wash:var(--lp-page);--t2-canvas-glow-peach:#f9dbe6;--t2-canvas-glow-cream:#eee6fa;
+  --t2-surface:var(--lp-paper);--t2-surface-soft:#fff5f7;--t2-surface-peach:var(--lp-enamel);
+  --t2-ink:var(--lp-ink);--t2-ink-2:#5b4052;--t2-muted:var(--lp-muted);--t2-faint:#836c79;
+  --t2-accent:var(--lp-berry);--t2-accent-strong:#952b50;--t2-accent-deep:#782442;--t2-accent-soft:#fbe6eb;--t2-accent-soft-2:#f7dce4;--t2-accent-border:#e6b9c3;
+  --t2-line:#ecdadc;--t2-line-strong:#d8b9c4;--t2-well:#f6eaf0;--t2-well-hover:#f1e2ed;--t2-well-active:#efdae4;--t2-track:#ebdae5;
+  --t2-glass:#fff9fbf5;--t2-glass-border:#f2d5d8;--t2-grabber:#d6b8c6;
+  --t2-cta:linear-gradient(120deg,#bb466f,#9c355e);--t2-cta-press:linear-gradient(120deg,#9f385f,#8a2a52);
+  --t2-cta-shadow:inset 0 1px #f4b8c5,0 .15rem .3rem #7b365027;--t2-cta-shadow-sm:var(--lp-bezel);
+  --t2-peach-ink:#97384c;--t2-peach-bg:#ffebe8;--t2-peach-edge:#e8b6b7;
+  --t2-mint-ink:var(--lp-emerald);--t2-mint-bg:#e2f3e9;--t2-mint-edge:#a9ceb9;--t2-mint-cta:linear-gradient(120deg,#3c8668,#286751);
+  --t2-sky-bg:#e8f0fc;--t2-sky-ink:#3a5b88;--t2-sky-edge:#bac9e4;--t2-butter-bg:#fff0d8;--t2-butter-ink:#825b35;
+  --t2-lavender-bg:#eee6f7;--t2-lavender-ink:var(--lp-indigo);--t2-danger:#b5374c;--t2-danger-ink:#9f2b40;--t2-danger-soft:#ffe7e9;
+  --t2-focus-ring:0 0 0 3px #74468d45;--t2-shadow-card:var(--lp-bezel);--t2-shadow-soft:0 .12rem .38rem #80405b18;
+  --t2-shadow-pill:inset 0 1px #fff,0 .09rem .24rem #92577823;--t2-scrim:#3926375c;--t2-scrim-strong:#3926378a;
+  --t2-coastal-canvas:var(--lp-page);--t2-coastal-card:var(--lp-enamel);--t2-coastal-stage:linear-gradient(145deg,#eadff5,#ffe4e5);
+  --t2-coastal-pill-bg:#eee4f6;--t2-coastal-pill-ink:var(--lp-indigo);
+}
+[data-lunar-chapter] {--lp-emblem:url('assets/objects/journal.webp');--lp-wash:#f5e0e8;--lp-thread:#bd849d}
+[data-lunar-chapter="letter"] {--lp-emblem:url('assets/entries/reimburse.webp');--lp-wash:#fce3e2;--lp-thread:#c9807c}
+[data-lunar-chapter="crystal"] {--lp-emblem:url('assets/objects/crystal.webp');--lp-wash:#e9e7fc;--lp-thread:#a29acb}
+[data-lunar-chapter="ephemeris"] {--lp-emblem:url('assets/entries/stats.webp');--lp-wash:#e3eafb;--lp-thread:#94a5cd}
+[data-lunar-chapter="vault"] {--lp-emblem:url('assets/objects/purse.webp');--lp-wash:#e3f1e8;--lp-thread:#8cbaa8}
+[data-lunar-chapter="calendar"] {--lp-emblem:url('assets/entries/calendar.webp');--lp-wash:#f6e6ed;--lp-thread:#c596ab}
+[data-lunar-chapter="brooch"] {--lp-emblem:url('assets/objects/brooch.webp');--lp-wash:#fce1ec;--lp-thread:#c485a1}
+[data-lunar-chapter="keepsake"] {--lp-emblem:url('assets/objects/bow.webp');--lp-wash:#f9e9dd;--lp-thread:#c79c82}
+[data-lunar-chapter="luna"] {--lp-emblem:url('assets/objects/luna.webp');--lp-wash:#e9e3f8;--lp-thread:#aca1c9}
+[data-lunar-chapter="locket"] {--lp-emblem:url('assets/objects/privacy-lock.webp');--lp-wash:#eee4f5;--lp-thread:#b199c2}
+html[data-ledger-theme="theme-lunar-prism-ledger"] .screen[data-lunar-chapter] {
+  background:var(--lp-foil) right .25rem top .2rem / 6.5rem auto no-repeat,
+    linear-gradient(150deg,var(--lp-wash),var(--lp-paper) 18rem,#fbf0f4);
+  color:var(--lp-ink)
+}
+.screen[data-lunar-chapter] :is(.lb-shelf-stage,.aa-hero-stage,.rb-hero-stage,.sl-hero-stage,.gs-hero-stage,
+.ia-stage,.cc-hero-stage,.bc-hero-stage,.pp-hero-stage,.ws-hero-stage,.ms-hero-stage,.cy-hero-stage,.ab-hero-stage,
+.dp-hero-card,.sc-hero-card,.gs-peek-card,.import-hero-stage,.mr2-ticket-card,.privacy-hero-card) {
+  background:var(--lp-foil) right top / 5rem auto no-repeat,linear-gradient(123deg,#fffdfb 12%,var(--lp-wash));
+  border-color:var(--lp-thread);box-shadow:inset 0 0 0 2px #fff9f5,var(--lp-bezel)
+}
+.screen[data-lunar-chapter] :is(.ia-detail-card,.gs-detail-card,.aa-content-sheet,.pp-detail-sheet,.cp-sheet-card,
+.sl-form-sheet,.sl-detail-hero,.ia-form-sheet,.lb-detail-card,.ws-wish-card,.bc-pocket-card,.ph-sheet-card,.rb-sheet,
+.cc-hist-list,.ml-ticket-card,.hf-white-card,.sc-white-card,.ab-chapter-card,.ab-release-card,.dp-card,.import-white-card) {
+  background-color:var(--lp-paper);border-color:var(--t2-line-strong)
+}
+.screen[data-lunar-chapter] :is(.rb-empty-stage,.sl-empty-stage,.ia-empty-stage,.gs-empty-stage,.pp-empty-stage,.ml-empty-card,
+.cp-inline-empty,.aa-tab-empty,.lb-section-empty,.cc-calm-empty,.ws-empty,.ph-zero-stage) {
+  background:var(--lp-foil) right top / 4.5rem auto no-repeat,var(--lp-paper);border-color:var(--t2-line-strong)
+}
+.screen[data-lunar-chapter] :is(.ia-error,.gs-error-sheet,.sl-error-sheet,.bs-state-card.is-error,.lb-error-card,.aa-error-card,
+.cc-error-card,.bc-error-card,.ml-error-card,.mr2-error-card) {color:var(--t2-danger-ink);background-color:#fff2f3;border-color:#deb1b8}
+#home .hub-error,#plans #plans-error:not([hidden]) {padding:.65rem .8rem;border:1px solid #e2afbd;border-radius:.8rem;
+  border-inline-start:.2rem solid #a33555;color:#8b2943;background:#fff4f5}
+#home .hub-error button,#plans #plans-error button {color:#8a3050;background:#fffafb;border:1px solid #d6a4b2;border-radius:.7rem;padding-inline:.65rem}
+.lpr-stamped {width:1.65em;height:1.5em;vertical-align:-.32em;object-fit:contain;margin-right:.35em}
+html[data-ledger-theme="theme-lunar-prism-ledger"] .toast {color:#fff8ef;background:#4c334d;border:1px solid #cfad85}
+@media (prefers-reduced-motion:no-preference) {
+  .toast .lpr-stamped {animation:lpr-imprint .23s ease-out both}
+  @keyframes lpr-imprint {from {opacity:.3;transform:scale(.83)} to {opacity:1;transform:scale(1)}}
+}
+html[data-ledger-theme="theme-lunar-prism-ledger"] :focus-visible {outline-color:#8c3967}
+@media(forced-colors:active) {
+  [data-lunar-chapter] button:focus-visible,#sheet [aria-selected=true] {outline:2px solid Highlight}
+}

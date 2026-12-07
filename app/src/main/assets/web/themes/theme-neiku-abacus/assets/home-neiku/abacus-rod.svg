@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 32" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="rodCylinder" x1="0" y1="9" x2="0" y2="23" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#583E1B"/>
+      <stop offset="22%" stop-color="#D7B26A"/>
+      <stop offset="42%" stop-color="#FFF0BE"/>
+      <stop offset="68%" stop-color="#9A7234"/>
+      <stop offset="100%" stop-color="#33220D"/>
+    </linearGradient>
+    <linearGradient id="endCap" x1="0" y1="6" x2="0" y2="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCE79F"/>
+      <stop offset="48%" stop-color="#C9943A"/>
+      <stop offset="100%" stop-color="#5B3B0F"/>
+    </linearGradient>
+  </defs>
+  <!-- Dark Recessed Trough Shadow -->
+  <rect x="4" y="11" width="552" height="12" rx="6" fill="#070503" opacity="0.82"/>
+  <!-- Cylindrical Metallic Bronze-Gold Abacus Rod -->
+  <rect x="8" y="10" width="544" height="12" rx="4" fill="url(#rodCylinder)" stroke="#2A1B09" stroke-width="0.8"/>
+  <!-- Left & Right Turned Brass Rod End-Caps -->
+  <rect x="2" y="7" width="10" height="18" rx="3" fill="url(#endCap)" stroke="#382308" stroke-width="0.9"/>
+  <rect x="548" y="7" width="10" height="18" rx="3" fill="url(#endCap)" stroke="#382308" stroke-width="0.9"/>
+</svg>

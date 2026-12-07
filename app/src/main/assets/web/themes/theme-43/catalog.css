@@ -1,0 +1,23 @@
+#theme-list .yorozuya-card {
+  box-sizing:border-box; display:flex; position:relative; isolation:isolate; align-items:center; justify-content:space-between;
+  min-inline-size:0; padding:.66rem 1rem; gap:.7rem; text-align:start; color:#243246; cursor:pointer; overflow:hidden;
+  border:1px solid #b4c9db; border-radius:1.15rem; background:linear-gradient(108deg,#fffcfd,#fff2f5 53%,#e6f2fb);
+  box-shadow:0 .13rem .48rem #45729126,inset 0 1px white;
+}
+.yorozuya-card::after {content:"";position:absolute;z-index:-1;inset:auto 0 0;block-size:.47rem;background:#81b7e0 url('assets/seigaiha.svg') left bottom/2.75rem auto repeat-x}
+.yorozuya-card-copy {min-width:0;display:grid;gap:.3rem}
+.yorozuya-card-copy strong {font-size:1.02rem;line-height:1.4}
+.yorozuya-card-copy b {display:inline-block;padding:.12em .64em;border-radius:2em;background:#e2edf8;color:#285679;font-size:.71rem}
+.yorozuya-card-copy b[data-theme-vip] {color:#983858;background:#ffe1e9}
+.yorozuya-card-copy [hidden] {display:none}
+.yorozuya-card > img {align-self:end;width:30%;height:4.5rem;object-fit:contain;object-position:center bottom;pointer-events:none}
+.yorozuya-card:focus-visible {outline:2px solid #28699e;outline-offset:2px}
+.yorozuya-skin-dot {background:linear-gradient(135deg,#ffd0df 0 48%,#fdfcff 49% 58%,#599ed6 59%)}
+#theme-preview[data-preview-theme="theme-43"] {background:linear-gradient(#e0eef9,#fffafc 41%,#ffe6ee)}
+#t2-widget-wallpaper[data-preview-skin="yorozuya_wave"] :is(.t2-w-4x2,.t2-w-2x2) {
+  background:linear-gradient(135deg,#fff8fa,#fff1f5 56%,#e5f2fd);border:1px solid #bfd3e4;
+}
+#t2-widget-wallpaper[data-preview-skin="yorozuya_wave"] .t2-w-plus-orb {
+  color:transparent;box-shadow:none;background:transparent url('assets/objects/plus.webp') center/contain no-repeat
+}
+

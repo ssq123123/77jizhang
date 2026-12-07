@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 42 56" fill="none">
+  <defs>
+    <linearGradient id="pole" x1="2" y1="28" x2="7.5" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ded3ff"/>
+      <stop offset=".5" stop-color="#a792f2"/>
+      <stop offset="1" stop-color="#7c65d6"/>
+    </linearGradient>
+    <clipPath id="flagWave">
+      <path d="M6.8 5.2C13.5 3.4 20.5 7.4 27.2 5.6C31.5 4.5 35.2 3.8 38.5 5.2V24.6C35.2 23.2 31.5 23.9 27.2 25C20.5 26.8 13.5 22.8 6.8 24.6Z"/>
+    </clipPath>
+  </defs>
+  <!-- Waving Checkered Flag -->
+  <g clip-path="url(#flagWave)">
+    <rect x="6" y="2" width="34" height="26" fill="#ffffff"/>
+    <!-- Row 1 -->
+    <rect x="6.5" y="3" width="8" height="7.2" fill="#181928"/>
+    <rect x="22.5" y="3" width="8" height="7.2" fill="#181928"/>
+    <!-- Row 2 -->
+    <rect x="14.5" y="10.2" width="8" height="7.2" fill="#181928"/>
+    <rect x="30.5" y="10.2" width="8.5" height="7.2" fill="#181928"/>
+    <!-- Row 3 -->
+    <rect x="6.5" y="17.4" width="8" height="8" fill="#181928"/>
+    <rect x="22.5" y="17.4" width="8" height="8" fill="#181928"/>
+  </g>
+  <path d="M6.8 5.2C13.5 3.4 20.5 7.4 27.2 5.6C31.5 4.5 35.2 3.8 38.5 5.2V24.6C35.2 23.2 31.5 23.9 27.2 25C20.5 26.8 13.5 22.8 6.8 24.6Z" stroke="#cfc6ea" stroke-width=".9"/>
+  <!-- 3D Lilac Flagpole -->
+  <rect x="3.2" y="4.2" width="3.8" height="49.5" rx="1.9" fill="url(#pole)"/>
+  <circle cx="5.1" cy="3.8" r="2.8" fill="url(#pole)"/>
+  <circle cx="4.3" cy="3" r="1" fill="#fff" fill-opacity=".8"/>
+</svg>

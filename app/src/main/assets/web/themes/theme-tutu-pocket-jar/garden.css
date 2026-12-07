@@ -1,0 +1,1124 @@
+/* Theme 04 ("动耳神功零花钱罐" · theme-tutu-pocket-jar) — Ultra-HD (@3x Retina) Home & Bottom Navigation.
+   Every selector is strictly scoped under html[data-ledger-theme="theme-tutu-pocket-jar"]. */
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] {
+  --tu-u: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --tu-cream: #fdf6e2;
+  --tu-cream-warm: #fbf1d6;
+  --tu-ink-deep: #24170f;
+  --tu-ink-soft: #594331;
+  --tu-header-art: url('assets/home-tutu/tutu-header.webp');
+  --tu-nav-h: max(54px, calc(104 * var(--tu-u)));
+  --budget-nav-height: var(--tu-nav-h);
+  --budget-nav-lift: 0px;
+  --budget-nav-clearance: calc(var(--tu-nav-h) + 1.85rem);
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"].native-app .tab-window.home-window > #home.service-home,
+html[data-ledger-theme="theme-tutu-pocket-jar"] .native-app .tab-window.home-window > #home.service-home {
+  top: 0;
+}
+
+/* ---------- 1. Sunny Courtyard Header (翻斗花园二号楼) ---------- */
+html[data-ledger-theme="theme-tutu-pocket-jar"] .tab-window.home-window {
+  --frieze: none;
+  --hub-wash: var(--tu-cream);
+  --home-status-scene-content: "";
+  --home-status-scene-depth: 0px;
+  --home-status-tint: rgba(255, 252, 236, 0.16);
+  background:
+    var(--home-status-scrim),
+    var(--tu-header-art) center top / min(100%, var(--native-page-max-width, 560px)) auto no-repeat,
+    var(--tu-cream);
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] .tab-window.home-window::before {
+  z-index: 1;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home {
+  --hub-edge: calc(18 * var(--tu-u));
+  --hub-gap: calc(12 * var(--tu-u));
+  background: var(--tu-cream);
+  color: var(--tu-ink-deep);
+  scroll-padding-top: calc(var(--home-status-inset, 0px) + var(--hub-search-height) + .25rem);
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .tutu-courtyard-header {
+  display: block;
+  width: 100%;
+  block-size: max(0px, calc(256 * var(--tu-u) - var(--home-status-inset, 0px)));
+  background: var(--tu-header-art) center calc(0px - var(--home-status-inset, 0px)) / 100% auto no-repeat;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* ---------- 2. Giant Yellow Wooden Pencil Search Bar & Pastel Crayon Quick Rail ---------- */
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-search-zone {
+  top: var(--home-status-inset, 0px);
+  margin-top: calc(-6 * var(--tu-u));
+  padding: calc(1 * var(--tu-u)) calc(20 * var(--tu-u)) calc(4 * var(--tu-u));
+  gap: calc(7 * var(--tu-u));
+  background: linear-gradient(180deg, rgba(253, 246, 226, 0.94) 0%, var(--tu-cream) 28%, var(--tu-cream) 100%);
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-search-capsule {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: max(38px, calc(72 * var(--tu-u)));
+  padding: calc(7 * var(--tu-u)) max(8px, calc(13 * var(--tu-u))) calc(7 * var(--tu-u)) max(36px, calc(74 * var(--tu-u)));
+  gap: max(4px, calc(6 * var(--tu-u)));
+  border: 0;
+  border-radius: 999px;
+  background: transparent url('assets/home-tutu/pencil-search.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: var(--tu-ink-deep);
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-omni-icon {
+  flex: none;
+  width: max(16px, calc(30 * var(--tu-u)));
+  height: max(16px, calc(30 * var(--tu-u)));
+  border-radius: 0;
+  background: transparent;
+  color: #2f1d11;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-omni-icon svg {
+  width: max(14.5px, calc(27 * var(--tu-u)));
+  height: max(14.5px, calc(27 * var(--tu-u)));
+  stroke-width: 2.6;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-omni-copy {
+  flex: 1 1 0;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding-right: 6px;
+  color: #261810;
+  font-size: max(10.6px, calc(21.4 * var(--tu-u)));
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-omni-cta {
+  position: static;
+  right: auto;
+  top: auto;
+  transform: none;
+  flex: none;
+  min-width: max(52px, calc(106 * var(--tu-u)));
+  height: max(25px, calc(48 * var(--tu-u)));
+  padding: 0 max(10px, calc(14 * var(--tu-u)));
+  border: calc(2.2 * var(--tu-u)) solid #57150f;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ee4b3e 0%, #d83127 56%, #bd2219 100%);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 214, 206, 0.65),
+    0 2px 3px rgba(92, 34, 14, 0.28);
+  color: #ffffff;
+  font-size: max(11.5px, calc(23 * var(--tu-u)));
+  font-weight: 860;
+  letter-spacing: 0.02em;
+  text-shadow: 0 1px 1px rgba(72, 12, 8, 0.55);
+}
+
+/* Quick Rail: 快搜 + Yellow Rays + 3 Pastel Hand-Drawn Pills */
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-quick-rail {
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(8 * var(--tu-u));
+  padding: 0 calc(2 * var(--tu-u));
+  overflow-x: auto;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-rail-label {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(3 * var(--tu-u));
+  margin: 0;
+  color: #21150e;
+  font-size: max(13px, calc(27 * var(--tu-u)));
+  font-weight: 900;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-rail-label::after {
+  content: "";
+  display: inline-block;
+  width: max(11px, calc(20 * var(--tu-u)));
+  height: max(13px, calc(24 * var(--tu-u)));
+  background: url('assets/home-tutu/spark-rays.svg') center / contain no-repeat;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-rail-chip {
+  flex: 1 1 auto;
+  min-height: max(22px, calc(42 * var(--tu-u)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-rail-face > svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-rail-face {
+  width: 100%;
+  justify-content: center;
+  gap: calc(5 * var(--tu-u));
+  height: max(22px, calc(42 * var(--tu-u)));
+  padding: 0 calc(11 * var(--tu-u));
+  border-radius: 999px;
+  border: calc(1.9 * var(--tu-u)) solid #b96073;
+  background: linear-gradient(180deg, #fde0e7 0%, #f8c6d3 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.72),
+    0 calc(2 * var(--tu-u)) 0 rgba(145, 72, 88, 0.16);
+  color: #251710;
+  font-size: max(10px, calc(20.5 * var(--tu-u)));
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-rail-face::before {
+  content: "";
+  flex: none;
+  width: max(13px, calc(26 * var(--tu-u)));
+  height: max(13px, calc(26 * var(--tu-u)));
+  background: url('assets/home-tutu/rail-pill.svg') center / contain no-repeat;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-rail-chip:nth-of-type(2) .hub-rail-face {
+  border-color: #5b8fb3;
+  background: linear-gradient(180deg, #dcf1fd 0%, #bce1fa 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.75),
+    0 calc(2 * var(--tu-u)) 0 rgba(68, 118, 154, 0.16);
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-rail-chip:nth-of-type(2) .hub-rail-face::before {
+  background-image: url('assets/home-tutu/rail-wechat.svg');
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-rail-chip:nth-of-type(3) .hub-rail-face::before {
+  background-image: url('assets/home-tutu/rail-flower.svg');
+}
+
+/* ---------- 3. Four Scalloped Red Kindergarten Reward Flower Primary Cards ---------- */
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-primary {
+  position: relative;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: calc(8 * var(--tu-u));
+  padding: calc(1 * var(--tu-u)) calc(20 * var(--tu-u)) calc(4 * var(--tu-u));
+  background: var(--tu-cream);
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-primary::before,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-primary::after {
+  content: "";
+  position: absolute;
+  top: calc(2 * var(--tu-u));
+  width: calc(24 * var(--tu-u));
+  height: calc(26 * var(--tu-u));
+  background: url('assets/home-tutu/spark-rays.svg') center / contain no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-primary::before {
+  left: calc(10 * var(--tu-u));
+  transform: scaleX(-1) rotate(24deg);
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-primary::after {
+  right: calc(10 * var(--tu-u));
+  transform: rotate(24deg);
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-service {
+  min-width: 0;
+  min-height: 0;
+  gap: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-primary .hub-service {
+  position: relative;
+  aspect-ratio: 180 / 156;
+  justify-content: flex-end;
+  padding: calc(11 * var(--tu-u)) calc(12 * var(--tu-u)) calc(11 * var(--tu-u));
+  background: transparent url('assets/home-tutu/red-flower-badge.svg') center / 100% 100% no-repeat;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: none;
+  padding: 0;
+  background: none;
+  border: 0;
+  box-shadow: none;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-primary .hub-icon {
+  flex: 1 1 auto;
+  width: 84%;
+  height: auto;
+  min-height: 0;
+  margin-bottom: calc(-4 * var(--tu-u));
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-icon > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-primary .hub-label {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 68%;
+  height: max(18px, calc(34 * var(--tu-u)));
+  padding: 0 calc(14 * var(--tu-u));
+  border-radius: 999px;
+  border: calc(2 * var(--tu-u)) solid #6e1c15;
+  background: linear-gradient(180deg, #fffdf4 0%, #f8eccb 100%);
+  box-shadow: 0 calc(2 * var(--tu-u)) 0 rgba(94, 24, 16, 0.26);
+  color: #23160f;
+  font-size: max(11.5px, calc(24.5 * var(--tu-u)));
+  font-weight: 900;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-badge:not([hidden]) {
+  z-index: 3;
+  top: 2%;
+  right: 6%;
+  left: auto;
+  min-width: max(16px, calc(30 * var(--tu-u)));
+  height: max(16px, calc(30 * var(--tu-u)));
+  padding: 0 calc(6 * var(--tu-u));
+  border: 1.5px solid #fffdf2;
+  background: linear-gradient(180deg, #f54a3d, #be2218);
+  color: #ffffff;
+  box-shadow: 0 2px 4px rgba(64, 16, 10, 0.35);
+}
+
+/* ---------- 4. 5x2 Interlocking Pastel EVA Foam Jigsaw Puzzle Mat ---------- */
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-body {
+  position: relative;
+  min-height: 0;
+  padding: calc(2 * var(--tu-u)) 0 calc(var(--budget-nav-clearance) + .5rem);
+  border: 0;
+  border-radius: 0;
+  background: var(--tu-cream);
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-services {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0;
+  margin: 0 calc(8 * var(--tu-u)) calc(4 * var(--tu-u));
+  padding: calc(12 * var(--tu-u)) calc(15 * var(--tu-u)) calc(13 * var(--tu-u));
+  background: transparent url('assets/home-tutu/puzzle-mat.svg') center / 100% 100% no-repeat;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-services .hub-service {
+  aspect-ratio: 146 / 142;
+  justify-content: space-between;
+  padding: calc(7 * var(--tu-u)) calc(4 * var(--tu-u)) calc(9 * var(--tu-u));
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-services .hub-icon {
+  flex: 1 1 auto;
+  width: 82%;
+  height: auto;
+  min-height: 0;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-services .hub-service[data-service="gift"] .hub-icon,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-services .hub-service[data-service="cooling"] .hub-icon {
+  width: 92%;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-services .hub-icon > img {
+  filter: drop-shadow(0 2px 2px rgba(46, 28, 14, 0.16));
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-services .hub-label {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: max(16px, calc(30 * var(--tu-u)));
+  padding: 0 calc(10 * var(--tu-u));
+  border-radius: 999px;
+  border: calc(1.4 * var(--tu-u)) solid rgba(68, 43, 26, 0.28);
+  background: rgba(255, 253, 248, 0.96);
+  box-shadow: 0 calc(1.6 * var(--tu-u)) 0 rgba(68, 43, 26, 0.14);
+  color: #20150e;
+  font-size: clamp(9.5px, calc(19.5 * var(--tu-u)), 13px);
+  font-weight: 860;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+/* ---------- 5. Windowsill Backdrop & Spiral Notebook Wallet Cockpit ---------- */
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-cockpit {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  padding: calc(4 * var(--tu-u)) calc(34 * var(--tu-u)) calc(12 * var(--tu-u)) calc(42 * var(--tu-u));
+  border: 0;
+  border-radius: 0;
+  background: url('assets/home-tutu/windowsill-scene.svg') center top / 100% auto no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home #hub-month-budget,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-cockpit-stage.is-over {
+  overflow: visible;
+  border: 0;
+  border-radius: calc(16 * var(--tu-u));
+  background: transparent url('assets/home-tutu/notebook-cockpit.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-stage-btn {
+  position: relative;
+  padding: calc(13 * var(--tu-u)) calc(22 * var(--tu-u)) calc(22 * var(--tu-u)) calc(62 * var(--tu-u));
+  border: 0;
+  background: transparent;
+  color: var(--tu-ink-deep);
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-stage-eyebrow {
+  flex-wrap: nowrap;
+  gap: calc(6 * var(--tu-u));
+  margin-bottom: calc(6 * var(--tu-u));
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-eyebrow-left {
+  gap: calc(8 * var(--tu-u));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-stage-title {
+  color: #21150e;
+  font-size: max(13.5px, calc(28 * var(--tu-u)));
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-status-chip {
+  height: max(18px, calc(34 * var(--tu-u)));
+  padding: 0 calc(11 * var(--tu-u));
+  gap: calc(5 * var(--tu-u));
+  border-radius: 999px;
+  font-size: max(9.5px, calc(18.5 * var(--tu-u)));
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-status-chip.is-mint {
+  border: calc(1.5 * var(--tu-u)) solid #df8c9e;
+  background: linear-gradient(180deg, #fde2e8 0%, #f9cad5 100%);
+  color: #7d2331;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-status-chip.is-mint i {
+  width: max(6px, calc(11 * var(--tu-u)));
+  height: max(6px, calc(11 * var(--tu-u)));
+  background: #e13932;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-status-chip.is-butter {
+  border: 1px solid #d49b35;
+  background: #fff1bf;
+  color: #784b0c;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-status-chip.is-danger {
+  border: 1px solid #b92d24;
+  background: #ffe3e0;
+  color: #9e1f17;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-stage-total {
+  margin-inline-start: auto;
+  height: max(19px, calc(36 * var(--tu-u)));
+  padding: 0 calc(10 * var(--tu-u)) 0 calc(12 * var(--tu-u));
+  gap: calc(3 * var(--tu-u));
+  border-radius: 999px;
+  border: calc(1.6 * var(--tu-u)) solid #caa246;
+  background: linear-gradient(180deg, #fff5b2 0%, #fbe47d 100%);
+  color: #2a1d11;
+  font-size: max(10.5px, calc(20.5 * var(--tu-u)));
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-stage-total b {
+  color: #1c1209;
+  font-weight: 900;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-stage-total svg {
+  width: calc(18 * var(--tu-u));
+  height: calc(18 * var(--tu-u));
+  color: #4f3820;
+}
+
+/* Cockpit Hero Figures (Left & Middle) + Right Gingham Jar & Tabby Cat Duo */
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-cp-hero {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: start;
+  gap: calc(14 * var(--tu-u));
+  padding-inline-end: calc(214 * var(--tu-u));
+  margin: calc(4 * var(--tu-u)) 0 calc(8 * var(--tu-u));
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-hero-main {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-hero-caption {
+  margin-bottom: calc(4 * var(--tu-u));
+  color: #2f2117;
+  font-size: max(10.5px, calc(21 * var(--tu-u)));
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-hero-figure {
+  display: inline-flex;
+  align-items: baseline;
+  padding: 0 calc(4 * var(--tu-u));
+  border-radius: calc(4 * var(--tu-u));
+  background: linear-gradient(180deg, transparent 56%, #fdee73 56%, #fdee73 94%, transparent 94%);
+  color: #1c130c;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.04;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: #1c130c;
+  font-size: max(19px, calc(43 * var(--tu-u)));
+  font-weight: 900;
+  letter-spacing: -0.03em;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-hero-figure.is-long .hub-fig-sym,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-hero-figure.is-long .hub-fig-int,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-hero-figure.is-long .hub-fig-dec {
+  font-size: max(16px, calc(34 * var(--tu-u)));
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-hero-figure.is-danger .hub-fig-sym,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-hero-figure.is-danger .hub-fig-int,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-hero-figure.is-danger .hub-fig-dec {
+  color: #bf261c;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-safe-plinth {
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 0;
+  padding: 0 0 0 calc(14 * var(--tu-u));
+  border: 0;
+  border-inline-start: calc(1.8 * var(--tu-u)) solid #cbbba0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-safe-top {
+  justify-content: flex-start;
+  gap: 0;
+  margin-bottom: calc(4 * var(--tu-u));
+  color: #2f2117;
+  font-size: max(10.5px, calc(20.5 * var(--tu-u)));
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-safe-top em.is-warn {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.12em;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-safe-val {
+  color: #1c130c;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.06;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #1c130c;
+  font-size: max(17px, calc(37 * var(--tu-u)));
+  font-weight: 900;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-clay-art,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-stage-btn.is-unconfigured .hub-unconf-art {
+  content: url('assets/home-tutu/jar-cat-duo.webp');
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-cp-hero .hub-clay-art {
+  position: absolute;
+  right: calc(10 * var(--tu-u));
+  bottom: calc(12 * var(--tu-u));
+  z-index: 2;
+  width: calc(228 * var(--tu-u));
+  height: calc(176 * var(--tu-u));
+  margin: 0;
+  object-fit: contain;
+  object-position: right bottom;
+  filter: none;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-unconf-art {
+  width: clamp(3.8rem, 20vw, 5.8rem);
+  height: auto;
+  object-fit: contain;
+}
+
+/* 5 Kindergarten Red Reward Flowers Progress Bar + Pink 今日 XX% Pill */
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .toy25-calendar-fill,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-ruler-reserved,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-pin-dot {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-ruler-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: calc(8 * var(--tu-u));
+  padding-top: 0;
+  padding-inline-end: calc(214 * var(--tu-u));
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-ruler-wrap {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  gap: calc(10 * var(--tu-u));
+  margin: 0;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-ruler-track {
+  position: relative;
+  display: block;
+  width: max(108px, calc(214 * var(--tu-u)));
+  height: max(20px, calc(40 * var(--tu-u)));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-tutu/flowers-filled.svg') left center / 100% 100% no-repeat;
+  box-shadow: none;
+  overflow: hidden;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-ruler-burn {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: auto;
+  min-width: 20%;
+  border-radius: 0;
+  background: transparent url('assets/home-tutu/flowers-empty.svg') right center / max(108px, calc(214 * var(--tu-u))) 100% no-repeat;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-ruler-burn[style*="width:0.0%"],
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-ruler-burn[style*="width: 0%"] {
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-ruler-pin {
+  position: static;
+  top: auto;
+  left: auto !important;
+  transform: none;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-pin-tag {
+  margin: 0;
+  padding: calc(4 * var(--tu-u)) calc(12 * var(--tu-u));
+  border-radius: 999px;
+  border: calc(1.6 * var(--tu-u)) solid #df8c9e;
+  background: linear-gradient(180deg, #fde0e7 0%, #f9c8d4 100%);
+  color: #24160e;
+  font-size: max(10px, calc(19.5 * var(--tu-u)));
+  font-weight: 860;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-story-row {
+  display: inline-flex;
+  align-items: center;
+  padding: calc(3 * var(--tu-u)) calc(10 * var(--tu-u));
+  gap: 0.14rem 0.26rem;
+  border-radius: calc(8 * var(--tu-u));
+  border: 1px solid #eadcc2;
+  background: #fdf7e6;
+  color: #2c1f15;
+  font-size: max(9.8px, calc(19.5 * var(--tu-u)));
+  font-weight: 740;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-story-row b {
+  color: #1c130b;
+  font-weight: 880;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-story-row small,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-story-sep {
+  color: #5a4634;
+  font-size: inherit;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home #hub-cockpit-seam {
+  display: none;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home #hub-tasks-dock {
+  margin-top: calc(10 * var(--tu-u));
+  border: calc(2 * var(--tu-u)) solid #6b4c30;
+  border-radius: calc(14 * var(--tu-u));
+  background: #fffdf6;
+  box-shadow: 0 3px 8px rgba(68, 42, 18, 0.14);
+}
+
+/* ---------- 6. Ongoing Channel (#hub-channel): Pinned Sticky Notes + Toy Racecar Motto Banner ---------- */
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-channel {
+  position: relative;
+  z-index: 1;
+  margin: calc(-4 * var(--tu-u)) 0 0;
+  padding: 0 calc(20 * var(--tu-u)) calc(16 * var(--tu-u));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-sticky-head {
+  position: static;
+  display: flex;
+  align-items: center;
+  gap: calc(10 * var(--tu-u));
+  margin: 0 0 calc(12 * var(--tu-u));
+  padding: calc(6 * var(--tu-u)) 0 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-crown {
+  position: relative;
+  flex: none;
+  margin: 0;
+  padding: calc(10 * var(--tu-u)) calc(18 * var(--tu-u)) calc(8 * var(--tu-u));
+  border: calc(2 * var(--tu-u)) solid #6e4e2a;
+  border-radius: calc(8 * var(--tu-u));
+  background: linear-gradient(180deg, #fff4ae 0%, #fae382 100%);
+  box-shadow: 0 calc(3 * var(--tu-u)) calc(4 * var(--tu-u)) rgba(64, 38, 12, 0.2);
+  transform: rotate(-1.2deg);
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-crown::before,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-seg-btn::before {
+  content: "";
+  position: absolute;
+  top: calc(-6 * var(--tu-u));
+  left: 50%;
+  transform: translateX(-50%);
+  width: max(6px, calc(11 * var(--tu-u)));
+  height: max(6px, calc(11 * var(--tu-u)));
+  border-radius: 50%;
+  border: 1.4px solid #4a2a14;
+  background: radial-gradient(circle at 35% 35%, #fff8c4 0%, #f5be28 65%, #b87e12 100%);
+  box-shadow: 0 1.5px 2px rgba(42, 22, 8, 0.35);
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-crown-title {
+  color: #1f140c;
+  font-size: max(13px, calc(26 * var(--tu-u)));
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-crown-actions {
+  display: none;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-seg-bar {
+  flex: 1 1 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1.42fr;
+  gap: calc(8 * var(--tu-u));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-seg-btn {
+  position: relative;
+  min-width: 0;
+  min-height: max(23px, calc(44 * var(--tu-u)));
+  height: max(23px, calc(44 * var(--tu-u)));
+  padding: calc(2 * var(--tu-u)) calc(4 * var(--tu-u)) 0;
+  border: calc(1.8 * var(--tu-u)) solid #7a5c3c;
+  border-radius: calc(8 * var(--tu-u));
+  background: linear-gradient(180deg, #fffdf4 0%, #f7edd4 100%);
+  box-shadow: 0 calc(2.5 * var(--tu-u)) calc(4 * var(--tu-u)) rgba(64, 38, 12, 0.16);
+  color: #24170f;
+  font-size: max(10px, calc(20 * var(--tu-u)));
+  font-weight: 820;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  border-color: #9e3d52;
+  background: linear-gradient(180deg, #fdd3df 0%, #f7b0c4 100%);
+  color: #1f120b;
+  font-weight: 900;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-seg-btn:nth-child(1)::before {
+  background: radial-gradient(circle at 35% 35%, #ffc5c2 0%, #eb3e36 65%, #9e1b15 100%);
+}
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-seg-btn:nth-child(2)::before {
+  background: radial-gradient(circle at 35% 35%, #fff8c4 0%, #f5c62c 65%, #ab7c10 100%);
+}
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-seg-btn:nth-child(3)::before {
+  background: radial-gradient(circle at 35% 35%, #d0f8c2 0%, #58c042 65%, #2b751c 100%);
+}
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-seg-btn:nth-child(4)::before {
+  background: radial-gradient(circle at 35% 35%, #d6efff 0%, #4ea3ef 65%, #1e5f9c 100%);
+}
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-seg-btn:nth-child(5)::before {
+  background: radial-gradient(circle at 35% 35%, #ffc8c2 0%, #ee4c42 65%, #a1221a 100%);
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+/* Toy #1 Red Racecar + Dashed Paper Motto Strip */
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-feed {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: calc(10 * var(--tu-u));
+  padding-top: calc(2 * var(--tu-u));
+  background:
+    url('assets/home-tutu/spark-rays.svg') calc(2 * var(--tu-u)) calc(2 * var(--tu-u)) / calc(20 * var(--tu-u)) auto no-repeat,
+    url('assets/home-tutu/racecar.webp') calc(12 * var(--tu-u)) calc(0 * var(--tu-u)) / calc(104 * var(--tu-u)) auto no-repeat;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-feed::before {
+  content: "心爱的超级飞车玩具储蓄罐 · 每天攒下一枚硬币换朵大红花";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: max(28px, calc(52 * var(--tu-u)));
+  margin-inline: calc(120 * var(--tu-u)) calc(2 * var(--tu-u));
+  padding: calc(6 * var(--tu-u)) calc(10 * var(--tu-u));
+  border-radius: calc(13 * var(--tu-u));
+  border: calc(1.9 * var(--tu-u)) dashed #8b6f52;
+  background: #fffdf8;
+  box-shadow: 0 calc(2 * var(--tu-u)) calc(6 * var(--tu-u)) rgba(78, 52, 24, 0.1);
+  color: #21150e;
+  font-size: max(9.8px, calc(19.6 * var(--tu-u)));
+  font-weight: 860;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  text-align: center;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-spotlight,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-ed-sheet,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-gauge-card,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-stage-hero,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-empty-stage {
+  border: calc(1.8 * var(--tu-u)) solid #cbb693;
+  border-radius: calc(14 * var(--tu-u));
+  background: #fffdf7;
+  box-shadow: 0 3px 8px rgba(72, 48, 22, 0.08);
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-error {
+  border-inline-start: .22rem solid #ca5236;
+  background: #fff8ee;
+  color: #923621;
+}
+
+/* ---------- 7. Warm Wooden Floorboard Bottom Navigation Dock ---------- */
+html[data-ledger-theme="theme-tutu-pocket-jar"] #primary-navigation.bottom-nav.budget-nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.16fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--tu-nav-h);
+  bottom: 0;
+  padding: 0 calc(12 * var(--tu-u)) env(safe-area-inset-bottom, 0px);
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-tutu/wood-nav-dock.svg') center top / 100% 100% no-repeat;
+  box-shadow: 0 -4px 12px rgba(68, 38, 12, 0.24);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #primary-navigation.budget-nav::before,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #primary-navigation.budget-nav::after,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #primary-navigation.budget-nav .nav-item,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #primary-navigation.budget-nav .nav-item[aria-current] {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #primary-navigation.budget-nav .nav-face {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(3 * var(--tu-u));
+  width: 100%;
+  height: 100%;
+  padding: 0 0 calc(8 * var(--tu-u));
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #primary-navigation.budget-nav .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(34px, calc(74 * var(--tu-u)));
+  height: max(34px, calc(74 * var(--tu-u)));
+  margin: calc(-26 * var(--tu-u)) 0 0;
+  filter: drop-shadow(0 2px 3px rgba(52, 26, 8, 0.34));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #primary-navigation.budget-nav [data-tab="home"] .nav-face > svg {
+  width: max(38px, calc(82 * var(--tu-u)));
+  height: max(38px, calc(82 * var(--tu-u)));
+  margin-top: calc(-30 * var(--tu-u));
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #primary-navigation.budget-nav #manual-add {
+  z-index: 2;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #primary-navigation.budget-nav #manual-add .nav-face > svg {
+  width: max(46px, calc(96 * var(--tu-u)));
+  height: max(46px, calc(96 * var(--tu-u)));
+  margin-top: calc(-42 * var(--tu-u));
+  filter: drop-shadow(0 3px 5px rgba(58, 24, 8, 0.42));
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #primary-navigation.budget-nav .nav-face > span,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #primary-navigation.budget-nav .nav-item:not([aria-current]) .nav-face > span,
+html[data-ledger-theme="theme-tutu-pocket-jar"] #primary-navigation.budget-nav [aria-current="page"] .nav-face > span {
+  position: static;
+  inset: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: max(44px, calc(96 * var(--tu-u)));
+  height: max(18px, calc(34 * var(--tu-u)));
+  margin: 0;
+  padding: 0 calc(10 * var(--tu-u));
+  border-radius: 999px;
+  border: calc(1.9 * var(--tu-u)) solid #5a3518;
+  background: linear-gradient(180deg, #fff7db 0%, #f5df9f 100%);
+  box-shadow: 0 calc(2 * var(--tu-u)) 0 rgba(68, 36, 10, 0.34);
+  opacity: 1;
+  clip-path: none;
+  transform: none;
+  color: #21140b;
+  font-size: max(10.5px, calc(22 * var(--tu-u)));
+  font-weight: 880;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #primary-navigation.budget-nav #manual-add .nav-face > span {
+  min-width: max(54px, calc(118 * var(--tu-u)));
+  background: linear-gradient(180deg, #ffefb4 0%, #f4cd6d 100%);
+}
+
+html[data-ledger-theme="theme-tutu-pocket-jar"] #primary-navigation.budget-nav [aria-current="page"] .nav-face > span {
+  background: linear-gradient(180deg, #fff5bf 0%, #f6d57c 100%);
+  color: #190e06;
+  font-weight: 900;
+}
+
+/* ---------- 8. Narrow 320px Viewport Adaptations (Zero Overflow) ---------- */
+@media (max-width: 365px) {
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-search-zone {
+    padding-inline: calc(12 * var(--tu-u));
+  }
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-search-capsule {
+    padding-inline: 35px 7px;
+    gap: 5px;
+  }
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-omni-copy {
+    padding-right: 6px;
+    font-size: 10.5px;
+  }
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-omni-cta {
+    min-width: 52px;
+    height: 25px;
+    padding-inline: 9px;
+    font-size: 11px;
+  }
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-rail-face {
+    padding-inline: 6px;
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-services {
+    margin-inline: 4px;
+    padding-inline: 8px;
+  }
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-services .hub-label {
+    padding-inline: 4px;
+    font-size: 9px;
+  }
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-cockpit {
+    padding-inline: 10px 8px;
+  }
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-stage-btn {
+    padding: 12px 10px 19px 30px;
+  }
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-stage-eyebrow {
+    flex-wrap: wrap;
+  }
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-cp-hero,
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-ruler-block {
+    padding-inline-end: 92px;
+  }
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-cp-hero .hub-clay-art {
+    display: block !important;
+    width: 88px;
+    height: 72px;
+    right: 4px;
+    bottom: 8px;
+  }
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-feed::before {
+    white-space: normal;
+  }
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-hero-figure .hub-fig-sym,
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-hero-figure .hub-fig-int,
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-hero-figure .hub-fig-dec {
+    font-size: 16.5px;
+  }
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-safe-val .hub-fig-sym,
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-safe-val .hub-fig-int,
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-safe-val .hub-fig-dec {
+    font-size: 14.5px;
+  }
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home .hub-story-row {
+    white-space: normal;
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-channel {
+    padding-inline: 8px;
+  }
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-sticky-head {
+    gap: 4px;
+  }
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-crown {
+    padding-inline: 6px;
+  }
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-crown-title {
+    font-size: 11px;
+  }
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-seg-bar {
+    gap: 3px;
+  }
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-seg-btn {
+    font-size: 9px;
+    padding-inline: 2px;
+  }
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-feed {
+    background-size: 12px auto, 56px auto;
+    background-position: 2px 4px, 8px 4px;
+  }
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #home.service-home .hub-feed::before {
+    margin-inline: 68px 2px;
+    padding-inline: 8px;
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #primary-navigation.budget-nav .nav-face > span,
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #primary-navigation.budget-nav .nav-item:not([aria-current]) .nav-face > span,
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #primary-navigation.budget-nav [aria-current="page"] .nav-face > span {
+    min-width: 38px;
+    padding-inline: 5px;
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-tutu-pocket-jar"] #primary-navigation.budget-nav #manual-add .nav-face > span {
+    min-width: 46px;
+  }
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 96" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#67c6f0"/><stop offset="1" stop-color="#c5eee0"/></linearGradient>
+    <linearGradient id="wood"><stop stop-color="#ddd9cd"/><stop offset=".19" stop-color="#fcf7ed"/><stop offset=".71" stop-color="#f4ebdd"/><stop offset="1" stop-color="#d7d0c1"/></linearGradient>
+    <pattern id="pickets" width="29.8" height="78" patternUnits="userSpaceOnUse" x="-7" y="30">
+      <path d="M0 16h30v6H0zm0 18h30v5H0z" fill="#eee9dc" stroke="#9d9b89" stroke-width=".8"/>
+      <path d="M2 55V14L10 3q1-2 3 0l8 10v42l-3-2-2 5-5-4-3 3-2-4Z" fill="url(#wood)" stroke="#827866" stroke-width="1.1" stroke-linejoin="round"/>
+      <path d="M4 48V14l7-9m5 16-.4 15m2 6v6" fill="none" stroke="#fffaf0" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h480v96H0z"/>
+  <g fill="#eefaff">
+    <path d="M71 14q4-7 13-6 4-5 12-4 4-6 12-5 4-3 8 0 8-4 14 2 7-3 12 3 9-2 13 5 9-1 13 5 12-3 19 4 6-1 9 4-21 3-43 0-13 1-27-3-27 3-55-1Z"/>
+    <path d="M303 14q5-8 14-6 7-8 16-7 6-4 11-1 6-5 12 0 11 0 15 8 9-2 12 6-8 5-26 3-21 3-54 0Z"/>
+    <path d="M202 23q8-5 15 0-5 3-15 1Z"/>
+  </g>
+  <g fill="#cfebef"><path d="M75 17q14 1 26-2 10-4 15-2 11-3 17 2 10-3 17 1 13-3 24 2l20 2q-24 3-47 0-17 2-28-2-24 4-44 1Z"/><path d="M313 15q10-1 18-4 11 3 19 0 11-2 19 1l11 3q-25 5-67 2Z"/></g>
+  <g stroke-linejoin="round" stroke-width=".8">
+    <path fill="#7db841" stroke="#75b14c" d="M0 0H36q7 0 12 4 7-5 12 3 10-2 13 6 12 0 13 11 7 3 6 11 13-3 17 5 9-4 14 2 14-4 23 5v24H0Z"/>
+    <path fill="#69a83e" stroke="#65a744" d="M0 7q10 3 12 12 6-2 11 6 8-6 13 1 12-2 15 6 9-2 15 5l8 15-74 8Z"/>
+    <path fill="#8abc47" stroke="#6fa53d" d="M288 57q1-10 10-11-1-9 9-12 0-9 10-8 6-10 15-4 6-8 14-2 11-5 15 4 9-5 17 4 11-1 18 16l15 18Z"/>
+    <path fill="#579e38" stroke="#4b983e" d="M375 51q2-12 13-12 0-9 9-10 2-10 14-8 1-12 13-13 2-7 10-4 8-7 14 2 9-3 14 7 8-3 13 5l8-2v52H375Z"/>
+    <path fill="#388735" stroke="#37813a" d="M0 53q7-5 12-2 3-8 10-7 7-7 13 0 4-8 12-3 6-8 13-2 8-4 12 4 9-5 14 3 11-1 16 8 7-2 12 5v27H0Z"/>
+  </g>
+  <g fill="#91c252" opacity=".8"><path d="M2 4q4-3 8 0 0 2-2 3-3-3-6-1zm12 6q4-4 8-1l-1 3-5-1zm15 12q2-5 7-3l1 3-4-1zm18-11q3-4 8-1-1 3-4 3zm-5 20q2-3 6-3l2 3-4 1zm278-6q3-4 7-2l1 3-5 1zm23 1q4-4 8-1l-2 3-4-1z"/></g>
+  <g fill="#6faa43"><path d="M417 17q1-5 7-5l3 3-3 2-3-1zm13-7q2-3 7-3l2 3-4 2zm22 4q3-3 7 0l-1 2-4-1zm-4 10q1-3 5-4l3 2-4 3zm19 0q3-3 7-1l1 3-4 0z"/></g>
+  <path fill="url(#pickets)" d="M0 31h480v55H0z"/>
+  <path fill="#398c37" d="M0 54q4-5 9-2 1-7 8-6 3-6 9-3 2-7 8-4 6-5 11 0 7-4 10 2 7-3 10 3 7-3 11 4 5-2 8 3 7-3 11 4 6-2 11 5l5 4v10H0Z"/>
+  <path fill="#509e3c" d="M2 53q4-3 7-1l-1 5-4 1zm10-3q2-4 6-3l3 3-3 2zm13-6q3-4 8-3l2 3-5 2zm11 2q3-4 8-4l2 2-3 2zm11 2q4-4 8-2l2 3-5-1zm16 3q3-2 7 0l1 3-5-1z"/>
+  <path fill="#5baa34" d="M0 76l6-1 2 4 5-3 2 4 5-3 2 3 4-4 3 5 6-3 5 2 4-6 4 6 5-4 4 5 5-5 7 6 5-3 6 2 7-5 6 6 5-3 6 2 7-5 7 6 8-4 8 4 8-4 6 4 9-4 6 3 8-4 10 5 9-4 12 3 10-4 8 4 10-3 10 4 9-5 13 3 9-4 9 4 11-3 13 4 9-4 8 3 11-3 11 4 11-4 7 3 9-3 12 3 7-4 8 4 7-5 8 5 8-3 5 4 6-4 8 4 8-6 4 5 5-4 5 6 5-5 6 5 5-5 5 4 5-5 5 4 10-4 13 2v20H0Z"/>
+</svg>

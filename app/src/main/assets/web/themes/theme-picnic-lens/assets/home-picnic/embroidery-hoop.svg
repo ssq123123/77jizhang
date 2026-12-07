@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 232">
+  <defs>
+    <linearGradient id="ehWoodOuter" x1="0" y1="16" x2="220" y2="226" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f5d39e"/>
+      <stop offset="35%" stop-color="#d8a263"/>
+      <stop offset="72%" stop-color="#a86d34"/>
+      <stop offset="100%" stop-color="#7c4b1e"/>
+    </linearGradient>
+    <linearGradient id="ehWoodInner" x1="220" y1="16" x2="0" y2="226" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9e642d"/>
+      <stop offset="50%" stop-color="#deb075"/>
+      <stop offset="100%" stop-color="#f7daab"/>
+    </linearGradient>
+    <radialGradient id="ehCloth" cx="45%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#fffdf9"/>
+      <stop offset="72%" stop-color="#f8ecdc"/>
+      <stop offset="100%" stop-color="#e5d0ba"/>
+    </radialGradient>
+    <linearGradient id="ehBrass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c4e12"/>
+      <stop offset="35%" stop-color="#fff0ad"/>
+      <stop offset="68%" stop-color="#c9902e"/>
+      <stop offset="100%" stop-color="#6b410c"/>
+    </linearGradient>
+    <pattern id="ehAida" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 3.5 H7 M3.5 0 V7" stroke="#cfb69c" stroke-width="0.65" opacity="0.34"/>
+    </pattern>
+    <filter id="ehShadow" x="-10%" y="-8%" width="120%" height="122%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4.5" flood-color="#5a341c" flood-opacity="0.26"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#ehShadow)">
+    <!-- Brass Tension Screw & L-Brackets at Top -->
+    <rect x="82" y="8" width="56" height="7" rx="3" fill="url(#ehBrass)" stroke="#583408" stroke-width="1.2"/>
+    <rect x="76" y="4" width="9" height="15" rx="2.5" fill="url(#ehBrass)" stroke="#583408" stroke-width="1.2"/>
+    <rect x="135" y="4" width="11" height="15" rx="3" fill="url(#ehBrass)" stroke="#583408" stroke-width="1.2"/>
+    <!-- Wooden Hoop Lugs -->
+    <path d="M97 22 L97 5 Q97 2 101 2 L106 2 L106 22 Z" fill="url(#ehWoodOuter)" stroke="#6e4119" stroke-width="1.4"/>
+    <path d="M114 22 L114 2 L119 2 Q123 2 123 5 L123 22 Z" fill="url(#ehWoodOuter)" stroke="#6e4119" stroke-width="1.4"/>
+
+    <!-- Outer Wooden Hoop Ring -->
+    <circle cx="110" cy="122" r="102" fill="url(#ehWoodOuter)" stroke="#6e4119" stroke-width="2"/>
+    <!-- Gap at top lug -->
+    <rect x="106" y="18" width="8" height="10" fill="#8b5624"/>
+
+    <!-- Inner Wooden Hoop Ring -->
+    <circle cx="110" cy="122" r="93.5" fill="url(#ehWoodInner)" stroke="#7c4a1d" stroke-width="1.6"/>
+
+    <!-- Stretched Linen Embroidery Cloth -->
+    <circle cx="110" cy="122" r="86.5" fill="url(#ehCloth)" stroke="#b5885c" stroke-width="1.4"/>
+    <circle cx="110" cy="122" r="86.5" fill="url(#ehAida)"/>
+    <!-- Subtle inner tension shadow + running stitch ring -->
+    <circle cx="110" cy="122" r="81" fill="none" stroke="#d5b89c" stroke-width="1.5" stroke-dasharray="5 4"/>
+  </g>
+</svg>

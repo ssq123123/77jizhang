@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 96" width="192" height="96">
+  <defs>
+    <linearGradient id="mortar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c8a286"/>
+      <stop offset="100%" stop-color="#b48b6e"/>
+    </linearGradient>
+    <linearGradient id="b1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#984532"/>
+      <stop offset="55%" stop-color="#843625"/>
+      <stop offset="100%" stop-color="#6f2b1c"/>
+    </linearGradient>
+    <linearGradient id="b2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8b3a28"/>
+      <stop offset="55%" stop-color="#782e1f"/>
+      <stop offset="100%" stop-color="#642417"/>
+    </linearGradient>
+    <linearGradient id="b3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a34e39"/>
+      <stop offset="55%" stop-color="#8e3d2b"/>
+      <stop offset="100%" stop-color="#773020"/>
+    </linearGradient>
+    <linearGradient id="b4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#813423"/>
+      <stop offset="55%" stop-color="#6f2a1b"/>
+      <stop offset="100%" stop-color="#5c2014"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="96" fill="url(#mortar)"/>
+  <!-- Row 1 (y=2..21) -->
+  <g stroke="#561f14" stroke-width="0.6">
+    <rect x="2" y="2" width="60" height="20" rx="1.8" fill="url(#b1)"/>
+    <rect x="66" y="2" width="60" height="20" rx="1.8" fill="url(#b3)"/>
+    <rect x="130" y="2" width="60" height="20" rx="1.8" fill="url(#b2)"/>
+    <!-- Row 2 (y=26..45, offset by 32) -->
+    <rect x="-30" y="26" width="60" height="20" rx="1.8" fill="url(#b2)"/>
+    <rect x="34" y="26" width="60" height="20" rx="1.8" fill="url(#b4)"/>
+    <rect x="98" y="26" width="60" height="20" rx="1.8" fill="url(#b1)"/>
+    <rect x="162" y="26" width="60" height="20" rx="1.8" fill="url(#b2)"/>
+    <!-- Row 3 (y=50..69) -->
+    <rect x="2" y="50" width="60" height="20" rx="1.8" fill="url(#b3)"/>
+    <rect x="66" y="50" width="60" height="20" rx="1.8" fill="url(#b2)"/>
+    <rect x="130" y="50" width="60" height="20" rx="1.8" fill="url(#b4)"/>
+    <!-- Row 4 (y=74..93, offset by 32) -->
+    <rect x="-30" y="74" width="60" height="20" rx="1.8" fill="url(#b1)"/>
+    <rect x="34" y="74" width="60" height="20" rx="1.8" fill="url(#b3)"/>
+    <rect x="98" y="74" width="60" height="20" rx="1.8" fill="url(#b2)"/>
+    <rect x="162" y="74" width="60" height="20" rx="1.8" fill="url(#b1)"/>
+  </g>
+  <!-- Top warm sunlight bevel on bricks -->
+  <g stroke="#e6ab8e" stroke-opacity="0.28" stroke-width="1" fill="none">
+    <path d="M4 3.2h56M68 3.2h56M132 3.2h56"/>
+    <path d="M2 27.2h26M36 27.2h56M100 27.2h56M164 27.2h26"/>
+    <path d="M4 51.2h56M68 51.2h56M132 51.2h56"/>
+    <path d="M2 75.2h26M36 75.2h56M100 75.2h56M164 75.2h26"/>
+  </g>
+</svg>

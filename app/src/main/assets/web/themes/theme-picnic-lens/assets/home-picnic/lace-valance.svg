@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 824 26" preserveAspectRatio="none">
+  <defs>
+    <pattern id="lvScallop" width="24" height="26" patternUnits="userSpaceOnUse">
+      <path d="M0 0 H24 V11 Q12 25 0 11 Z" fill="#fffaf3" stroke="#dec7b4" stroke-width="1.4"/>
+      <circle cx="12" cy="11" r="2.6" fill="#b4927e" opacity="0.45"/>
+      <line x1="0" y1="3" x2="24" y2="3" stroke="#d8beaa" stroke-width="1.2" stroke-dasharray="4 3"/>
+    </pattern>
+  </defs>
+  <rect width="824" height="26" fill="url(#lvScallop)"/>
+</svg>

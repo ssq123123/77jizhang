@@ -1,0 +1,832 @@
+/* Theme 07 (theme-6): QQ农场红土地菜园 — 768-wide design master coordinate scale */
+html[data-ledger-theme="theme-6"],
+html[data-ledger-theme="theme-6"] body.native-app {
+  --fu: calc(min(100vw, var(--native-page-max-width, 100vw)) / 768);
+  --farm-meadow: #74ae47;
+  --farm-ink: #261509;
+  --farm-ink-soft: #4a311b;
+  --farm-paper: linear-gradient(180deg, #faefcf 0%, #fef9e8 22%, #fdf6e2 100%);
+  --farm-scene: url('../assets/home-farm/farmstead.webp');
+  --farm-scene-h: calc(490 * var(--fu));
+  --budget-nav-height: max(48px, calc(99 * var(--fu)));
+  --budget-nav-lift: 0px;
+  --budget-nav-clearance: calc(var(--budget-nav-height) + 1.45rem);
+}
+
+/* ---------- 1. Top Scenic Backdrop (Status Bar + Home Scrollport + Sticky Search) ---------- */
+html[data-ledger-theme="theme-6"] .tab-window.home-window {
+  background: var(--farm-scene) center top / min(100%, var(--native-page-max-width, 100vw)) var(--farm-scene-h) no-repeat,
+    var(--farm-meadow);
+}
+
+html[data-ledger-theme="theme-6"] #home.service-home {
+  --hub-edge: calc(24 * var(--fu));
+  --hub-gap: calc(14 * var(--fu));
+  --hub-search-height: calc(186 * var(--fu));
+  background: var(--farm-meadow) var(--farm-scene) center calc(0px - var(--home-status-inset, 0px)) / 100% var(--farm-scene-h) no-repeat;
+  color: var(--farm-ink);
+}
+
+/* ---------- 2. Search Zone & Quick Rail ---------- */
+html[data-ledger-theme="theme-6"] #home .hub-search-zone {
+  gap: calc(13 * var(--fu));
+  padding: max(4px, calc(100 * var(--fu) - var(--home-status-inset, 0px))) calc(34 * var(--fu)) calc(8 * var(--fu));
+  background: #87d5f9 var(--farm-scene) center calc(0px - var(--home-status-inset, 0px)) / 100% var(--farm-scene-h) no-repeat;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-search-capsule {
+  min-height: max(2.35rem, calc(75 * var(--fu)));
+  height: calc(75 * var(--fu));
+  padding: 0 calc(11 * var(--fu)) 0 calc(22 * var(--fu));
+  gap: calc(11 * var(--fu));
+  border: calc(6 * var(--fu)) solid #ac703e;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fcefd0 0%, #fefae8 24%, #fff9e8 76%, #f8e5c3 100%);
+  box-shadow:
+    0 0 0 1.5px #573216,
+    inset 0 0 0 1.5px #7c4c22,
+    inset 0 2px 0 #fffef6,
+    0 calc(3 * var(--fu)) calc(7 * var(--fu)) rgba(42, 70, 22, 0.18);
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-omni-icon {
+  width: calc(34 * var(--fu));
+  height: calc(34 * var(--fu));
+  background: none;
+  color: #3a2717;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-omni-icon svg {
+  width: calc(30 * var(--fu));
+  height: calc(30 * var(--fu));
+  stroke-width: 2.5;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-omni-icon svg path:last-child {
+  display: none;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-6"] #home .hub-omni-copy b {
+  color: #2b1c0f;
+  font-size: max(.65rem, calc(24.5 * var(--fu)));
+  font-weight: 680;
+  letter-spacing: -.01em;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-omni-cta {
+  height: max(1.55rem, calc(49 * var(--fu)));
+  padding: 0 calc(22 * var(--fu));
+  border: 1px solid #8f2d17;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #d35433 0%, #c13f22 55%, #ac351c 100%);
+  box-shadow: inset 0 1px 1px rgba(255, 220, 194, 0.55), 0 1px 2px rgba(88, 32, 14, 0.24);
+  color: #fffaf2;
+  font-size: max(.66rem, calc(23.5 * var(--fu)));
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-quick-rail {
+  gap: calc(10 * var(--fu));
+  padding: 0 calc(20 * var(--fu));
+  align-items: center;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-rail-label {
+  margin-right: calc(4 * var(--fu));
+  color: #1c2212;
+  opacity: 1;
+  font-size: max(.66rem, calc(25 * var(--fu)));
+  font-weight: 850;
+  text-shadow: 0 1px 2px rgba(240, 252, 236, 0.9);
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-rail-chip {
+  min-height: calc(44 * var(--fu));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-rail-face {
+  height: max(1.28rem, calc(43 * var(--fu)));
+  padding: 0 calc(19 * var(--fu));
+  border: 1.5px solid rgba(255, 255, 255, 0.92);
+  border-radius: 999px;
+  background: rgba(235, 248, 239, 0.88);
+  box-shadow: 0 2px 5px rgba(42, 78, 28, 0.12), inset 0 1px 0 #ffffff;
+  color: #1c2114;
+  font-size: max(.59rem, calc(22 * var(--fu)));
+  font-weight: 680;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-rail-face svg,
+html[data-ledger-theme="theme-6"] #home .hub-rail-dot {
+  display: none;
+}
+
+/* ---------- 3. 4 Primary Isometric Red-Soil Plots ---------- */
+html[data-ledger-theme="theme-6"] #home .hub-primary {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding: calc(46 * var(--fu)) calc(18 * var(--fu)) calc(12 * var(--fu));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-primary .hub-service {
+  --icon-size: calc(174 * var(--fu));
+  gap: calc(4 * var(--fu));
+  min-height: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-primary .hub-icon {
+  position: relative;
+  width: min(100%, calc(176 * var(--fu)));
+  height: calc(136 * var(--fu));
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-primary .hub-icon > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-primary .hub-label {
+  color: #1e280f;
+  font-size: max(.72rem, calc(26 * var(--fu)));
+  font-weight: 800;
+  line-height: 1.18;
+  text-shadow: 0 1px 2px rgba(218, 244, 165, 0.65);
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-primary .hub-badge {
+  top: calc(4 * var(--fu));
+  left: auto;
+  right: calc(12 * var(--fu));
+  z-index: 2;
+  background: #c53e22;
+  border-color: #fffaf0;
+}
+
+/* ---------- 4. 10 Secondary Services — Wooden-Posted Farm Noticeboard ---------- */
+html[data-ledger-theme="theme-6"] #home .hub-body {
+  min-height: auto;
+  padding: 0 var(--hub-edge) var(--budget-nav-clearance);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-services {
+  position: relative;
+  isolation: isolate;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  row-gap: calc(12 * var(--fu));
+  column-gap: 0;
+  margin: calc(-2 * var(--fu)) calc(-12 * var(--fu)) var(--hub-gap);
+  padding: calc(40 * var(--fu)) calc(26 * var(--fu)) calc(22 * var(--fu));
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-services::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  border-style: solid;
+  border-color: transparent;
+  border-width: calc(92 * var(--fu)) calc(44 * var(--fu)) calc(38 * var(--fu)) calc(44 * var(--fu));
+  border-image: url('../assets/home-farm/noticeboard.svg') 92 44 38 44 fill stretch;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-services .hub-service {
+  --icon-size: calc(96 * var(--fu));
+  gap: calc(5 * var(--fu));
+  min-height: max(2.6rem, calc(122 * var(--fu)));
+  padding: calc(2 * var(--fu)) 0;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-services .hub-icon {
+  width: min(100%, calc(98 * var(--fu)));
+  height: calc(88 * var(--fu));
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-services .hub-label {
+  color: #21150a;
+  font-size: max(.58rem, calc(22 * var(--fu)));
+  font-weight: 760;
+  line-height: 1.2;
+  letter-spacing: -.02em;
+}
+
+/* ---------- 5. Monthly Budget Cockpit (#hub-month-budget) ---------- */
+html[data-ledger-theme="theme-6"] #home .hub-cockpit {
+  margin: 0 0 var(--hub-gap);
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-cockpit-seam {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-6"] #home #hub-month-budget {
+  display: block;
+  position: relative;
+  overflow: visible;
+  border: calc(6.5 * var(--fu)) solid #b57b45;
+  border-radius: calc(22 * var(--fu));
+  background: linear-gradient(
+    180deg,
+    #f8e9ca 0%,
+    #f8ebcc calc(60 * var(--fu)),
+    #fdf6e4 calc(61 * var(--fu)),
+    #fef8e7 76%,
+    #fcf3dc 100%
+  );
+  box-shadow:
+    0 0 0 1.5px #5e3c15,
+    inset 0 0 0 1.5px #7c5021,
+    inset 0 0 0 calc(3.5 * var(--fu)) #fff7e2,
+    0 calc(4 * var(--fu)) calc(10 * var(--fu)) rgba(45, 72, 24, 0.16);
+}
+
+html[data-ledger-theme="theme-6"] #home #hub-month-budget[hidden] {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-cockpit-stage::after,
+html[data-ledger-theme="theme-6"] #home .hub-ruler-wrap::before {
+  content: none !important;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-stage-btn:not(.is-unconfigured) {
+  padding: calc(16 * var(--fu)) calc(26 * var(--fu)) calc(18 * var(--fu));
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-stage-eyebrow {
+  min-height: calc(44 * var(--fu));
+  margin-bottom: calc(12 * var(--fu));
+  gap: calc(8 * var(--fu));
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-eyebrow-left {
+  gap: calc(10 * var(--fu));
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-stage-title {
+  color: #29160a;
+  font-size: max(.82rem, calc(32 * var(--fu)));
+  font-weight: 850;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-status-chip {
+  height: calc(36 * var(--fu));
+  padding: 0 calc(14 * var(--fu));
+  gap: calc(7 * var(--fu));
+  font-size: max(.58rem, calc(21 * var(--fu)));
+  font-weight: 760;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-status-chip i {
+  width: calc(12 * var(--fu));
+  height: calc(12 * var(--fu));
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-status-chip.is-mint {
+  border: 1px solid #bbd792;
+  background: #cce3a8;
+  color: #26541c;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-status-chip.is-mint i {
+  background: #2f7a24;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-stage-total {
+  gap: calc(4 * var(--fu));
+  color: #362111;
+  font-size: max(.66rem, calc(24 * var(--fu)));
+  font-weight: 660;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-stage-total b {
+  color: #241307;
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-stage-total svg {
+  width: calc(20 * var(--fu));
+  height: calc(20 * var(--fu));
+  color: #6b4222;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-cp-hero {
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(6 * var(--fu));
+  margin-bottom: calc(8 * var(--fu));
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-hero-main {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding-bottom: calc(10 * var(--fu));
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-hero-caption {
+  margin-bottom: calc(5 * var(--fu));
+  color: #382515;
+  font-size: max(.64rem, calc(24.5 * var(--fu)));
+  font-weight: 650;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-hero-figure {
+  color: #291507;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-hero-figure .hub-fig-sym {
+  margin-right: calc(3 * var(--fu));
+  color: #291507;
+  font-size: max(.92rem, calc(40 * var(--fu)));
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-6"] #home .hub-hero-figure .hub-fig-dec {
+  margin-left: 0;
+  color: #291507;
+  font-size: max(1.18rem, calc(51 * var(--fu)));
+  font-weight: 850;
+  letter-spacing: -.025em;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-hero-figure.is-long .hub-fig-int,
+html[data-ledger-theme="theme-6"] #home .hub-hero-figure.is-long .hub-fig-dec {
+  font-size: max(.98rem, calc(40 * var(--fu)));
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-hero-figure.is-danger :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  color: #b4341e;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-safe-cluster {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(12 * var(--fu));
+  padding: 0;
+  min-width: 0;
+  flex: 0 1 auto;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-clay-art {
+  content: url('../assets/home-farm/penguin-harvest.webp');
+  display: block;
+  position: relative;
+  z-index: 2;
+  width: calc(162 * var(--fu));
+  height: calc(155 * var(--fu));
+  aspect-ratio: auto;
+  margin: calc(-32 * var(--fu)) calc(-4 * var(--fu)) calc(-28 * var(--fu)) 0;
+  object-fit: contain;
+  filter: none;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-safe-plinth {
+  align-items: center;
+  justify-content: center;
+  min-width: calc(184 * var(--fu));
+  min-height: calc(84 * var(--fu));
+  padding: calc(10 * var(--fu)) calc(14 * var(--fu));
+  border: 1.5px solid #dfcca1;
+  border-radius: calc(18 * var(--fu));
+  background: #f5e6c3;
+  box-shadow: inset 0 1px 0 #fff9ea;
+  text-align: center;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-safe-top {
+  justify-content: center;
+  gap: 0;
+  margin-bottom: calc(3 * var(--fu));
+  color: #2d1b0d;
+  font-size: max(.56rem, calc(22 * var(--fu)));
+  font-weight: 680;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-safe-top em {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-safe-top em::before {
+  content: "·";
+  padding: 0 .08em;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-safe-val,
+html[data-ledger-theme="theme-6"] #home .hub-safe-val :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  margin: 0;
+  color: #261407;
+  font-size: max(.76rem, calc(30 * var(--fu)));
+  font-weight: 820;
+  letter-spacing: -.015em;
+}
+
+/* Tilled soil furrow + golden harvest bar + growing sprouts + white QQ Farm harvest glove */
+html[data-ledger-theme="theme-6"] #home .hub-ruler-block {
+  padding-top: calc(10 * var(--fu));
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-ruler-wrap {
+  position: relative;
+  margin-bottom: calc(11 * var(--fu));
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-ruler-track {
+  box-sizing: border-box;
+  height: calc(28 * var(--fu));
+  overflow: hidden;
+  border: calc(4.5 * var(--fu)) solid #764123;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #4b2109 0%, #5d2b11 55%, #481f09 100%);
+  box-shadow: inset 0 2px 3px rgba(24, 8, 0, 0.65), 0 1px 0 #fff9ea;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-ruler-track::before {
+  content: "";
+  position: absolute;
+  left: calc(1.5 * var(--fu));
+  top: calc(1.5 * var(--fu));
+  bottom: calc(1.5 * var(--fu));
+  width: calc(clamp(28%, var(--farm-pin, 86%), 86.5%) - 1.5 * var(--fu));
+  border: 1.5px solid #6b2f04;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ffe88b 0%, #f6ca49 52%, #e09d23 100%);
+  box-shadow: inset 0 1px 0 #fff7c2;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-ruler-ticks {
+  display: none;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-ruler-burn {
+  position: relative;
+  z-index: 1;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-ruler-reserved {
+  display: none;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-ruler-pin {
+  inset: 0 !important;
+  display: block;
+  transform: none;
+  pointer-events: none;
+  z-index: 3;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-pin-tag {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 4 * var(--fu));
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  color: #2b190b;
+  font-size: max(.62rem, calc(22 * var(--fu)));
+  font-weight: 760;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-pin-dot {
+  position: absolute;
+  left: clamp(32%, var(--farm-pin, 86%), 83.5%);
+  top: 50%;
+  width: 0;
+  height: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-pin-dot::before {
+  content: "";
+  position: absolute;
+  right: calc(-8 * var(--fu));
+  bottom: calc(-12 * var(--fu));
+  width: calc(138 * var(--fu));
+  height: calc(67 * var(--fu));
+  background: url('../assets/home-farm/crops-trio.webp') right bottom / contain no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-pin-dot::after {
+  content: "";
+  position: absolute;
+  left: calc(-10 * var(--fu));
+  top: calc(-4 * var(--fu));
+  width: calc(53 * var(--fu));
+  height: calc(59 * var(--fu));
+  background: url('../assets/home-farm/glove-pin.webp') left top / contain no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-story-row {
+  justify-content: flex-start;
+  padding-right: calc(62 * var(--fu));
+  gap: .08rem .22rem;
+  color: #2b190c;
+  font-size: max(.58rem, calc(20.5 * var(--fu)));
+  font-weight: 660;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-story-row :is(b, small),
+html[data-ledger-theme="theme-6"] #home .hub-story-sep {
+  color: inherit;
+  font-size: inherit;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-stage-btn.is-unconfigured {
+  gap: calc(14 * var(--fu));
+  padding: calc(20 * var(--fu)) calc(24 * var(--fu));
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-unconf-art {
+  content: url('../assets/home-farm/penguin-harvest.webp');
+  width: calc(108 * var(--fu));
+  height: calc(104 * var(--fu));
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-unconf-title {
+  color: #29160a;
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-unconf-sub {
+  color: #4f3620;
+}
+
+html[data-ledger-theme="theme-6"] #home .is-unconfigured .hub-micro-pill {
+  border: 1px solid #8f2d17;
+  background: linear-gradient(180deg, #d35433 0%, #b53a1e 100%);
+  color: #fffaf2;
+  box-shadow: inset 0 1px 0 rgba(255, 224, 196, 0.5);
+}
+
+/* ---------- 6. Pending Tasks (#hub-tasks-dock) & Active Accounts (#hub-channel) ---------- */
+html[data-ledger-theme="theme-6"] #home .hub-cockpit-dock,
+html[data-ledger-theme="theme-6"] #home.service-home .hub-channel,
+html[data-ledger-theme="theme-6"] #home .home-ops-notice {
+  border: 1.5px solid #cbb587;
+  border-radius: calc(22 * var(--fu));
+  background: var(--farm-paper);
+  box-shadow:
+    inset 0 0 0 2px #fffdf5,
+    0 calc(4 * var(--fu)) calc(10 * var(--fu)) rgba(45, 72, 24, 0.14);
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-cockpit-dock {
+  margin-top: var(--hub-gap);
+  padding: calc(14 * var(--fu)) calc(24 * var(--fu)) calc(16 * var(--fu));
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-dock-head {
+  border-bottom-color: #e4d4b0;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-dock-title {
+  color: var(--farm-ink);
+  font-size: max(.76rem, calc(26 * var(--fu)));
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-6"] #home .hub-dock-enter {
+  border: 1px solid #d5ba8d;
+  background: #f5e2c0;
+  color: #3a2210;
+}
+
+html[data-ledger-theme="theme-6"] #home.service-home .hub-channel {
+  margin: 0 0 calc(20 * var(--fu));
+  padding: calc(16 * var(--fu)) calc(24 * var(--fu)) calc(26 * var(--fu));
+}
+
+html[data-ledger-theme="theme-6"] #home.service-home .hub-sticky-head {
+  position: relative;
+  top: auto;
+  margin: 0 0 calc(14 * var(--fu));
+  padding: calc(2 * var(--fu)) 0 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-6"] #home.service-home .hub-crown {
+  padding: 0;
+  margin-bottom: calc(14 * var(--fu));
+}
+
+html[data-ledger-theme="theme-6"] #home.service-home .hub-crown-title {
+  color: #1f1308;
+  font-size: max(.84rem, calc(31 * var(--fu)));
+  font-weight: 850;
+}
+
+html[data-ledger-theme="theme-6"] #home.service-home .hub-crown-chip-face {
+  height: max(1.45rem, calc(44 * var(--fu)));
+  padding: 0 calc(20 * var(--fu));
+  border: 1.5px solid #d5ba8d;
+  border-radius: 999px;
+  background: #f5e2c0;
+  color: #28170a;
+  font-size: max(.64rem, calc(22 * var(--fu)));
+  font-weight: 760;
+}
+
+html[data-ledger-theme="theme-6"] #home.service-home .hub-crown-link {
+  color: #28170a;
+  font-size: max(.66rem, calc(23 * var(--fu)));
+  font-weight: 720;
+}
+
+html[data-ledger-theme="theme-6"] #home.service-home .hub-seg-bar {
+  gap: calc(6 * var(--fu));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-6"] #home.service-home .hub-seg-btn {
+  min-height: max(1.65rem, calc(46 * var(--fu)));
+  height: max(1.65rem, calc(46 * var(--fu)));
+  padding: 0 calc(14 * var(--fu));
+  border: 1.5px solid transparent;
+  border-radius: 999px;
+  background: transparent;
+  color: #24160a;
+  font-size: max(.64rem, calc(24 * var(--fu)));
+  font-weight: 680;
+}
+
+html[data-ledger-theme="theme-6"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  border-color: #d5bd91;
+  background: #eedbb7;
+  box-shadow: none;
+  color: #1e1207;
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-6"] #home.service-home .hub-feed :is(.hub-spotlight, .hub-ed-sheet, .hub-gauge-card, .hub-empty-stage) {
+  border-color: #dfd0ae;
+  background: #fffcf2;
+  box-shadow: 0 2px 6px rgba(92, 62, 24, 0.06);
+}
+
+html[data-ledger-theme="theme-6"] #home.service-home .hub-spot-clay {
+  content: url('../assets/home-farm/wishes.webp');
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-6"] #home.service-home .hub-empty-clay {
+  content: url('../assets/home-farm/penguin-harvest.webp');
+  object-fit: contain;
+}
+
+/* ---------- 7. Bottom Navigation (#primary-navigation) — Wooden Boardwalk Dock ---------- */
+html[data-ledger-theme="theme-6"] body.native-app #primary-navigation.budget-nav {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: stretch;
+  contain: none;
+  box-sizing: border-box;
+  width: min(100%, var(--native-page-max-width, 100vw));
+  height: var(--budget-nav-height);
+  bottom: 0;
+  padding: 0 calc(10 * var(--fu)) calc(12 * var(--fu));
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: url('../assets/home-farm/dock-boardwalk.svg') center top / 100% 100% no-repeat;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: 0 -2px 8px rgba(42, 22, 6, 0.16);
+}
+
+html[data-ledger-theme="theme-6"] body.native-app #primary-navigation[hidden] {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-6"] #primary-navigation.budget-nav::before {
+  content: "";
+  position: absolute;
+  left: calc(10 * var(--fu));
+  right: calc(10 * var(--fu));
+  bottom: calc(100% - 2 * var(--fu));
+  height: calc(36 * var(--fu));
+  background:
+    url('../assets/home-farm/dock-post.svg') left bottom / calc(34 * var(--fu)) calc(36 * var(--fu)) no-repeat,
+    url('../assets/home-farm/dock-post.svg') right bottom / calc(34 * var(--fu)) calc(36 * var(--fu)) no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-6"] #primary-navigation .nav-item,
+html[data-ledger-theme="theme-6"] #primary-navigation .nav-item[aria-current="page"],
+html[data-ledger-theme="theme-6"] #primary-navigation .nav-item[aria-pressed="true"] {
+  display: flex;
+  flex-grow: 1;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  color: #291305;
+}
+
+html[data-ledger-theme="theme-6"] #primary-navigation .nav-item .nav-face,
+html[data-ledger-theme="theme-6"] #primary-navigation .nav-item[aria-current] .nav-face,
+html[data-ledger-theme="theme-6"] #primary-navigation .nav-item[aria-pressed="true"] .nav-face {
+  position: relative;
+  top: auto;
+  left: auto;
+  transform: none !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(2 * var(--fu));
+  width: 100%;
+  height: 100%;
+  padding-bottom: calc(6 * var(--fu));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-6"] #primary-navigation .nav-item .nav-face > svg {
+  display: block;
+  flex: none;
+  width: calc(72 * var(--fu));
+  height: calc(67 * var(--fu));
+  margin-top: calc(-30 * var(--fu));
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-6"] #primary-navigation #manual-add {
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-6"] #primary-navigation #manual-add .nav-face > svg {
+  width: calc(88 * var(--fu));
+  height: calc(88 * var(--fu));
+  margin-top: calc(-50 * var(--fu));
+  filter: drop-shadow(0 calc(2 * var(--fu)) calc(3 * var(--fu)) rgba(42, 22, 6, 0.26));
+}
+
+html[data-ledger-theme="theme-6"] #primary-navigation .nav-item .nav-face > span {
+  display: block;
+  margin: 0;
+  opacity: 1 !important;
+  clip-path: none !important;
+  color: #281204;
+  font-size: max(.64rem, calc(23 * var(--fu)));
+  font-weight: 860;
+  line-height: 1.15;
+  letter-spacing: .01em;
+  -webkit-text-stroke: calc(4.6 * var(--fu)) #fff9ec;
+  paint-order: stroke fill;
+}
+
+/* ---------- Narrow 320px Viewport Safeguards ---------- */
+@media (max-width: 355px) {
+  html[data-ledger-theme="theme-6"] #home .hub-quick-rail {
+    padding: 0 calc(10 * var(--fu));
+    gap: calc(6 * var(--fu));
+  }
+  html[data-ledger-theme="theme-6"] #home .hub-cp-hero {
+    gap: calc(4 * var(--fu));
+  }
+  html[data-ledger-theme="theme-6"] #home .hub-clay-art {
+    display: block !important;
+    width: calc(116 * var(--fu));
+    height: calc(112 * var(--fu));
+    margin: calc(-20 * var(--fu)) calc(-4 * var(--fu)) calc(-18 * var(--fu)) 0;
+  }
+  html[data-ledger-theme="theme-6"] #home .hub-safe-plinth {
+    min-width: calc(156 * var(--fu));
+    padding: calc(8 * var(--fu)) calc(8 * var(--fu));
+  }
+  html[data-ledger-theme="theme-6"] #home .hub-story-row {
+    padding-right: calc(105 * var(--fu));
+  }
+  html[data-ledger-theme="theme-6"] #home.service-home .hub-seg-btn {
+    padding: 0 calc(8 * var(--fu));
+    font-size: .62rem;
+  }
+}

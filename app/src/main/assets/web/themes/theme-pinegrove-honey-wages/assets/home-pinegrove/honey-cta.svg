@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 74" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="hcFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF59D"/>
+      <stop offset="28%" stop-color="#FACC15"/>
+      <stop offset="68%" stop-color="#E5850B"/>
+      <stop offset="100%" stop-color="#A14605"/>
+    </linearGradient>
+    <linearGradient id="hcRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="100%" stop-color="#7C2D12"/>
+    </linearGradient>
+  </defs>
+  <!-- Glossy Honey Pill + Syrupy Hanging Drips -->
+  <path d="M30,5 L154,5 C170,5 180,16 180,31 C180,44 173,53 163,56 C161,64 159,71 154,71 C149,71 148,62 145,57 L128,57 C125,62 124,67 120,67 C116,67 115,61 112,57 L48,57 C45,61 44,66 40,66 C36,66 35,60 32,57 C14,56 4,46 4,31 C4,16 14,5 30,5 Z"
+        fill="url(#hcFill)" stroke="url(#hcRim)" stroke-width="2.4"/>
+  <!-- Inner Amber Glow & Top Curved Glass Highlight -->
+  <rect x="12" y="10" width="160" height="40" rx="20" fill="none" stroke="#FDE047" stroke-width="1.6" opacity="0.75"/>
+  <path d="M28,13 Q92,9 156,13" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" opacity="0.82"/>
+  <circle cx="154" cy="66" r="2.2" fill="#FFFBEB" opacity="0.9"/>
+</svg>

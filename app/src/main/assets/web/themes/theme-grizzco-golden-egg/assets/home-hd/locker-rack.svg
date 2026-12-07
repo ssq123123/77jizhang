@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 300" preserveAspectRatio="none">
+  <defs>
+    <pattern id="mesh" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M0,9 L9,0 L18,9 L9,18 Z" fill="none" stroke="#363c46" stroke-width="1.1" stroke-opacity="0.55"/>
+    </pattern>
+    <linearGradient id="rackFrame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#383e48"/>
+      <stop offset="50%" stop-color="#252931"/>
+      <stop offset="100%" stop-color="#191c22"/>
+    </linearGradient>
+  </defs>
+  <!-- Heavy industrial steel rack frame -->
+  <rect x="1.5" y="1.5" width="737" height="297" rx="12" fill="#14171d" stroke="url(#rackFrame)" stroke-width="3"/>
+  <!-- Wire mesh interior -->
+  <rect x="8" y="8" width="724" height="284" rx="8" fill="url(#mesh)"/>
+  <!-- Side vertical steel stanchion bars with bolts -->
+  <rect x="2" y="2" width="18" height="296" rx="6" fill="url(#rackFrame)" stroke="#101217" stroke-width="1"/>
+  <rect x="720" y="2" width="18" height="296" rx="6" fill="url(#rackFrame)" stroke="#101217" stroke-width="1"/>
+  <g fill="#6d7684" stroke="#12151a" stroke-width="1.2">
+    <circle cx="11" cy="24" r="4.5"/>
+    <circle cx="11" cy="150" r="4.5"/>
+    <circle cx="11" cy="276" r="4.5"/>
+    <circle cx="729" cy="24" r="4.5"/>
+    <circle cx="729" cy="150" r="4.5"/>
+    <circle cx="729" cy="276" r="4.5"/>
+  </g>
+</svg>

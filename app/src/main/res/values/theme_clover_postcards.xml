@@ -1,0 +1,13 @@
+<resources>
+    <style name="CloverPostcardsTheme" parent="ThemeTwoAppTheme">
+        <item name="android:colorAccent">#4C703F</item>
+        <item name="android:windowBackground">#FFF5E7</item>
+        <item name="android:statusBarColor">#FFF5E7</item>
+        <item name="android:navigationBarColor">#FFF5E7</item>
+    </style>
+    <style name="CloverPostcardsAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#45673D</item>
+        <item name="android:colorBackground">#FFF8E9</item>
+        <item name="android:textColorPrimary">#382E22</item>
+    </style>
+</resources>

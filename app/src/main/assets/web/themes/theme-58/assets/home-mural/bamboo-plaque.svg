@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 44" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="bpWood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ebd19e"/>
+      <stop offset="50%" stop-color="#dfc189"/>
+      <stop offset="100%" stop-color="#cfa96a"/>
+    </linearGradient>
+    <linearGradient id="bpGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3d68e"/>
+      <stop offset="100%" stop-color="#986d28"/>
+    </linearGradient>
+  </defs>
+  <!-- Main gilt-edged wood/bamboo slip -->
+  <rect x="1.5" y="1.5" width="209" height="41" rx="6" fill="url(#bpWood)" stroke="#9a702d" stroke-width="1.8"/>
+  <!-- Left & right malachite/gold end caps -->
+  <path d="M7.5,2.5 L15,2.5 L15,41.5 L7.5,41.5 Q2.5,41.5 2.5,36.5 L2.5,7.5 Q2.5,2.5 7.5,2.5 Z" fill="#2c786c"/>
+  <path d="M204.5,2.5 L197,2.5 L197,41.5 L204.5,41.5 Q209.5,41.5 209.5,36.5 L209.5,7.5 Q209.5,2.5 204.5,2.5 Z" fill="#2c786c"/>
+  <!-- Gold binding cord verticals -->
+  <line x1="15.5" y1="2" x2="15.5" y2="42" stroke="url(#bpGold)" stroke-width="2.2"/>
+  <line x1="196.5" y1="2" x2="196.5" y2="42" stroke="url(#bpGold)" stroke-width="2.2"/>
+  <!-- Subtle inner highlight -->
+  <rect x="18" y="4" width="176" height="36" fill="none" stroke="#f7e5be" stroke-opacity="0.65" stroke-width="1"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 78" fill="none">
+  <defs>
+    <linearGradient id="dh-gold" x1="6" y1="6" x2="84" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF7C4"/>
+      <stop offset="0.38" stop-color="#FFD454"/>
+      <stop offset="0.78" stop-color="#DF951D"/>
+      <stop offset="1" stop-color="#9E5E0A"/>
+    </linearGradient>
+    <filter id="dh-glow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="1" stdDeviation="2.5" flood-color="#FFD44D" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+  <g filter="url(#dh-glow)">
+    <!-- Sculpted auspicious golden dragon head & curving scaled neck leading into progress bar -->
+    <path d="M88 44 H44 C30 44 22 50 24 58 C26 65 38 66 56 64 L52 72 C28 74 12 68 10 54 C8 42 16 32 28 28
+             L14 24 L26 18 L16 10 L34 14 L42 4 L46 15 L62 12 L52 21 L70 22 L58 29 L72 32 L54 36 C44 37 40 38 88 38 Z"
+          fill="url(#dh-gold)" stroke="#7A4505" stroke-width="1.4" stroke-linejoin="round"/>
+    <!-- Dragon eye & whiskers -->
+    <circle cx="48" cy="23" r="2.3" fill="#FFFBE0"/>
+    <circle cx="48.5" cy="23" r="1.1" fill="#781808"/>
+    <path d="M66 24 C76 20 82 14 86 8 M62 32 C72 31 80 28 86 24" stroke="#FFF1A8" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+</svg>

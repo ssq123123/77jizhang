@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 190" preserveAspectRatio="none" fill="none">
+  <defs>
+    <radialGradient id="cardParch" cx="92" cy="92" r="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBF3DF"/>
+      <stop offset="68%" stop-color="#F3E3BD"/>
+      <stop offset="100%" stop-color="#E5CE9A"/>
+    </radialGradient>
+  </defs>
+  <!-- Subtle warm shadow -->
+  <path d="M10 9 L54 7 L60 12.5 L66 7.5 L126 7 L132 11.8 L137 7.5 L175 9.5 L179 44 L173.5 51 L179 58 L178 128 L173 135 L178.5 142 L175 181 L136 183 L130 177.5 L124 183 L62 183.5 L56 178.5 L50 183 L9 181 L5.5 138 L11 131 L5.5 124 L6 56 L11.5 49 L6 42 Z"
+        transform="translate(1.5, 2.5)" fill="#583E1E" opacity="0.16"/>
+  <!-- Torn parchment sheet -->
+  <path d="M10 9 L54 7 L60 12.5 L66 7.5 L126 7 L132 11.8 L137 7.5 L175 9.5 L179 44 L173.5 51 L179 58 L178 128 L173 135 L178.5 142 L175 181 L136 183 L130 177.5 L124 183 L62 183.5 L56 178.5 L50 183 L9 181 L5.5 138 L11 131 L5.5 124 L6 56 L11.5 49 L6 42 Z"
+        fill="url(#cardParch)" stroke="#3A2814" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Faint antique paper crease & inner highlight -->
+  <path d="M14 13.5 L170 14" stroke="#FFFDF5" stroke-width="1.3" opacity="0.7"/>
+  <path d="M16 142 C58 140 126 143 168 141" stroke="#CFAF75" stroke-width="0.9" stroke-dasharray="5 5" opacity="0.45"/>
+</svg>

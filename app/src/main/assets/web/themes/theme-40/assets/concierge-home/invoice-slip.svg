@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 132">
+  <defs>
+    <linearGradient id="invPaper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fceede"/>
+      <stop offset="100%" stop-color="#f6e2d2"/>
+    </linearGradient>
+  </defs>
+  <!-- Notched hotel voucher outer pink frame -->
+  <path d="M12 2 H228
+           L228 18 A8 8 0 0 0 228 34 V52 A11 11 0 0 0 228 78 V96 A8 8 0 0 0 228 112 V130
+           H12
+           V112 A8 8 0 0 0 12 96 V78 A11 11 0 0 0 12 52 V34 A8 8 0 0 0 12 18 Z"
+        fill="#f1c1ca" stroke="#241219" stroke-width="2.1" stroke-linejoin="round"/>
+  <!-- Inner cream invoice sheet -->
+  <rect x="24" y="10" width="188" height="112" rx="2" fill="url(#invPaper)" stroke="#b58d7e" stroke-width="1.2" stroke-dasharray="3 2.5"/>
+  <!-- Vertical INVOICE watermark on right margin -->
+  <text x="216" y="66" text-anchor="middle" transform="rotate(90 216 66)"
+        font-family="Georgia, serif" font-size="8.5" font-weight="700" letter-spacing="1.6" fill="#8b626c" opacity="0.72">INVOICE</text>
+</svg>

@@ -1,0 +1,942 @@
+/* Theme 35 ("成步堂消费审判庭") — Home & Bottom Navigation Ultra-HD Rebuild.
+   Coordinates follow the 768x1376 courtroom master; non-home pages in court.css stay untouched. */
+
+html[data-ledger-theme="theme-35"] {
+  --cu: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --court-parchment: #f8f5ec;
+  --court-parchment-warm: #f3ede0;
+  --court-mahogany: #5e341e;
+  --court-mahogany-deep: #3b1c0e;
+  --court-slate-green: #264737;
+  --court-brass: #d4b878;
+  --court-header-art: url('../assets/home-court/courtroom-point.webp');
+  --court-nav-h: max(50px, calc(96 * var(--cu)));
+  --budget-nav-clearance: calc(var(--court-nav-h) + 1.85rem);
+}
+
+/* ---------- 1. Top Scenic Courtroom Header ---------- */
+html[data-ledger-theme="theme-35"] .tab-window.home-window {
+  --frieze: none;
+  --hub-wash: var(--court-parchment);
+  --home-status-tint: rgba(24, 12, 5, 0.22);
+  background:
+    var(--home-status-scrim),
+    var(--court-header-art) center top / min(100%, var(--native-page-max-width, 560px)) auto no-repeat,
+    var(--court-parchment);
+}
+
+html[data-ledger-theme="theme-35"] #home.service-home {
+  --hub-edge: calc(18 * var(--cu));
+  --hub-gap: calc(14 * var(--cu));
+  background: var(--court-parchment);
+  color: #1e1712;
+}
+
+html[data-ledger-theme="theme-35"] #home .court-scenic-header {
+  display: block;
+  block-size: max(0px, calc(272 * var(--cu) - var(--home-status-inset, 0px)));
+  background: var(--court-header-art) center calc(0px - var(--home-status-inset, 0px)) / 100% auto no-repeat;
+  pointer-events: none;
+}
+
+/* ---------- 2. Carved Mahogany Search Bar & Evidence Tag Quick Rail ---------- */
+html[data-ledger-theme="theme-35"] #home .hub-search-zone {
+  padding: 0 calc(20 * var(--cu)) calc(3 * var(--cu));
+  gap: calc(8 * var(--cu));
+  background: linear-gradient(180deg, #562f1d 0px, #562f1d calc(35 * var(--cu)), var(--court-parchment) calc(35 * var(--cu)), var(--court-parchment) 100%);
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-search-capsule {
+  position: relative;
+  min-height: max(37px, calc(74 * var(--cu)));
+  padding: calc(8 * var(--cu)) calc(122 * var(--cu)) calc(8 * var(--cu)) calc(80 * var(--cu));
+  gap: 0;
+  border: calc(2.6 * var(--cu)) solid #1d0903;
+  border-radius: calc(13 * var(--cu));
+  background:
+    linear-gradient(180deg, #753e26 0%, #63311d 22%, #592b19 82%, #421c0e 100%);
+  box-shadow:
+    inset 0 calc(2 * var(--cu)) 0 rgba(186, 118, 82, 0.45),
+    0 calc(4 * var(--cu)) calc(8 * var(--cu)) rgba(45, 22, 10, 0.26);
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-omni-icon {
+  position: absolute;
+  left: calc(10 * var(--cu));
+  top: 50%;
+  transform: translateY(-50%);
+  inline-size: max(30px, calc(62 * var(--cu)));
+  block-size: max(30px, calc(62 * var(--cu)));
+  border-radius: 0;
+  background: transparent url('../assets/home-court/attorney-badge.svg') center / contain no-repeat;
+  filter: drop-shadow(0 2px 3px rgba(20, 8, 2, 0.55));
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-omni-icon svg,
+html[data-ledger-theme="theme-35"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-35"] #home .hub-rail-face svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-omni-copy {
+  display: flex;
+  align-items: center;
+  min-height: max(26px, calc(52 * var(--cu)));
+  padding: 0 calc(18 * var(--cu)) 0 calc(14 * var(--cu));
+  border-radius: calc(7 * var(--cu));
+  border: calc(1.8 * var(--cu)) solid #33170b;
+  background: linear-gradient(180deg, #ebe5d6 0%, #faf7ed 20%, #f8f4e8 100%);
+  box-shadow: inset 0 calc(2 * var(--cu)) calc(3 * var(--cu)) rgba(74, 48, 28, 0.18);
+  color: #1f1914;
+  font-size: max(11px, calc(22.5 * var(--cu)));
+  font-weight: 740;
+  letter-spacing: -0.01em;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-omni-cta {
+  position: absolute;
+  right: calc(-8 * var(--cu));
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  min-width: max(62px, calc(136 * var(--cu)));
+  height: max(38px, calc(78 * var(--cu)));
+  padding: 0 calc(18 * var(--cu));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-court/objection-burst.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: #ffffff;
+  font-size: max(12px, calc(24.5 * var(--cu)));
+  font-weight: 860;
+  letter-spacing: 0.02em;
+  text-shadow:
+    0 1.5px 0 #2b0603,
+    1.5px 0 0 #2b0603,
+    -1.5px 0 0 #2b0603,
+    0 -1.5px 0 #2b0603,
+    0 2px 4px rgba(26, 4, 2, 0.55);
+  filter: drop-shadow(0 2px 4px rgba(32, 8, 4, 0.42));
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-quick-rail {
+  justify-content: flex-start;
+  gap: calc(10 * var(--cu));
+  padding: 0 calc(6 * var(--cu));
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-rail-label {
+  margin: 0 calc(4 * var(--cu)) 0 calc(6 * var(--cu));
+  color: #19130e;
+  font-size: max(12.5px, calc(26 * var(--cu)));
+  font-weight: 860;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-rail-chip {
+  flex: 1 1 auto;
+  justify-content: center;
+  min-height: max(21px, calc(39 * var(--cu)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-rail-face {
+  width: 100%;
+  justify-content: center;
+  height: max(20px, calc(38 * var(--cu)));
+  padding: 0 calc(14 * var(--cu)) 0 calc(30 * var(--cu));
+  border: 0;
+  border-radius: 999px;
+  background: transparent url('../assets/home-court/evidence-tag.svg') center / 100% 100% no-repeat;
+  box-shadow: 0 calc(2 * var(--cu)) calc(4 * var(--cu)) rgba(112, 86, 16, 0.18);
+  color: #1e1608;
+  font-size: max(10.5px, calc(21 * var(--cu)));
+  font-weight: 780;
+}
+
+/* ---------- 3. Four Primary Mahogany Witness-Stand Pedestals ---------- */
+html[data-ledger-theme="theme-35"] #home .hub-primary {
+  padding: calc(2 * var(--cu)) calc(20 * var(--cu)) calc(5 * var(--cu));
+  gap: calc(8 * var(--cu));
+  background: var(--court-parchment);
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-service {
+  min-height: 0;
+  padding: 0;
+  border-radius: calc(8 * var(--cu));
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-primary .hub-service {
+  gap: 0;
+  color: #fff6e0;
+  font-size: max(13px, calc(27 * var(--cu)));
+  font-weight: 860;
+  line-height: 1.12;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-primary .hub-icon {
+  position: relative;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 174 / 146;
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-primary .hub-icon > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-primary .hub-label {
+  position: relative;
+  z-index: 2;
+  min-width: 0;
+  margin-top: calc(-40 * var(--cu));
+  padding: 0 0 calc(8 * var(--cu));
+  background: none;
+  color: #fff7e2;
+  font-size: max(13px, calc(27.5 * var(--cu)));
+  font-weight: 860;
+  letter-spacing: 0.02em;
+  text-shadow:
+    0 1.6px 0 #240f05,
+    1.6px 0 0 #240f05,
+    -1.6px 0 0 #240f05,
+    0 -1.6px 0 #240f05,
+    0 2px 4px rgba(18, 6, 2, 0.78);
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-badge:not([hidden]) {
+  z-index: 3;
+  top: 4%;
+  left: auto;
+  right: 8%;
+  min-width: max(16px, calc(30 * var(--cu)));
+  height: max(16px, calc(30 * var(--cu)));
+  padding: 0 calc(6 * var(--cu));
+  border: 1.5px solid #fff6df;
+  background: linear-gradient(180deg, #dc382c, #991a12);
+  color: #ffffff;
+  box-shadow: 0 2px 5px rgba(28, 8, 3, 0.45);
+}
+
+/* ---------- 4. Ten Secondary Services: Dark-Green "法庭纪录" Evidence Board ---------- */
+html[data-ledger-theme="theme-35"] #home .hub-body {
+  min-height: 0;
+  padding: 0 calc(14 * var(--cu)) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: linear-gradient(180deg, var(--court-parchment) 0%, #f1eadb 100%);
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-services {
+  position: relative;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: start;
+  column-gap: calc(12 * var(--cu));
+  row-gap: calc(7 * var(--cu));
+  margin: 0 0 calc(9 * var(--cu));
+  padding: calc(49 * var(--cu)) calc(14 * var(--cu)) calc(9 * var(--cu));
+  border: calc(2.4 * var(--cu)) solid #281d10;
+  border-radius: calc(14 * var(--cu));
+  background:
+    linear-gradient(180deg, #f5efe1 0%, #f1ead8 100%);
+  box-shadow:
+    inset 0 0 0 calc(2.5 * var(--cu)) #cbb582,
+    0 calc(4 * var(--cu)) calc(10 * var(--cu)) rgba(52, 36, 18, 0.14);
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-services::before {
+  content: "法庭纪录";
+  position: absolute;
+  top: calc(-2.4 * var(--cu));
+  left: calc(-2.4 * var(--cu));
+  right: calc(-2.4 * var(--cu));
+  height: calc(44 * var(--cu));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent url('../assets/home-court/evidence-board.svg') center / 100% 100% no-repeat;
+  color: #fbf5e4;
+  font-size: max(13px, calc(26 * var(--cu)));
+  font-weight: 840;
+  letter-spacing: 0.08em;
+  text-shadow: 0 1.5px 2px #0f1f17;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-services .hub-service {
+  justify-content: flex-start;
+  gap: calc(4 * var(--cu));
+  min-width: 0;
+  color: #1e1813;
+  font-size: clamp(10px, calc(20.5 * var(--cu)), 13.5px);
+  font-weight: 780;
+  line-height: 1.16;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-services .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 130 / 88;
+  border: 0;
+  border-radius: calc(6 * var(--cu));
+  background: transparent url('../assets/home-court/evidence-slot.svg') center / 100% 100% no-repeat;
+  box-shadow: 0 calc(2 * var(--cu)) calc(4 * var(--cu)) rgba(26, 36, 28, 0.18);
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-services .hub-icon > img {
+  position: absolute;
+  width: 92%;
+  height: 92%;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 3px rgba(14, 24, 18, 0.42));
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-services .hub-label {
+  color: #1d1712;
+  font-size: clamp(10px, calc(20.5 * var(--cu)), 13.5px);
+  font-weight: 780;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+/* ---------- 5. Monthly Budget Cockpit: Mahogany Frame & Courtroom Credibility Bar ---------- */
+html[data-ledger-theme="theme-35"] #home .hub-cockpit {
+  margin: 0 calc(4 * var(--cu)) calc(9 * var(--cu));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-35"] #home #hub-month-budget,
+html[data-ledger-theme="theme-35"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-35"] #home .hub-cockpit-stage.is-over {
+  overflow: visible;
+  border: 0;
+  border-radius: calc(14 * var(--cu));
+  background: transparent url('../assets/home-court/cockpit-frame.svg') center / 100% 100% no-repeat;
+  box-shadow: 0 calc(5 * var(--cu)) calc(12 * var(--cu)) rgba(58, 30, 14, 0.22);
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-stage-btn {
+  position: relative;
+  padding: calc(13 * var(--cu)) calc(26 * var(--cu)) calc(12 * var(--cu));
+  border: 0;
+  border-radius: calc(14 * var(--cu));
+  background: transparent;
+  color: #1d1611;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-stage-eyebrow {
+  gap: calc(6 * var(--cu));
+  min-height: calc(35 * var(--cu));
+  margin-bottom: calc(6 * var(--cu));
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-eyebrow-left {
+  gap: calc(6 * var(--cu));
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-stage-title {
+  display: inline-flex;
+  align-items: center;
+  padding-inline-start: calc(29 * var(--cu));
+  background: url('../assets/home-court/scales-mark.svg') left center / calc(28 * var(--cu)) calc(28 * var(--cu)) no-repeat;
+  color: #19130f;
+  font-size: max(13px, calc(26.5 * var(--cu)));
+  font-weight: 860;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-stage-title::before {
+  content: "「";
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-stage-title::after {
+  content: "」";
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-status-chip {
+  height: max(18px, calc(34 * var(--cu)));
+  padding: 0 calc(12 * var(--cu));
+  gap: calc(6 * var(--cu));
+  border-radius: 999px;
+  font-size: max(10px, calc(19.5 * var(--cu)));
+  font-weight: 760;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-status-chip.is-mint {
+  background: linear-gradient(180deg, #32ad6b, #20874f);
+  border: 1px solid #17693c;
+  color: #ffffff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-status-chip.is-mint i {
+  inline-size: max(6px, calc(10 * var(--cu)));
+  block-size: max(6px, calc(10 * var(--cu)));
+  background: #ffffff;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-status-chip.is-butter {
+  background: #fff0c2;
+  border: 1px solid #c9972c;
+  color: #704908;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-status-chip.is-danger {
+  background: #c93328;
+  border: 1px solid #801811;
+  color: #ffffff;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-stage-total {
+  gap: calc(3 * var(--cu));
+  color: #292019;
+  font-size: max(11px, calc(21.5 * var(--cu)));
+  font-weight: 700;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-stage-total b {
+  color: #16110d;
+  font-weight: 840;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-stage-total svg {
+  width: calc(20 * var(--cu));
+  height: calc(20 * var(--cu));
+  color: #4f3c2e;
+}
+
+/* 3-Column Hero: Left Remaining | Center Chibi Face-off | Right Safe-to-Spend */
+html[data-ledger-theme="theme-35"] #home .hub-cp-hero {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr) max-content;
+  align-items: center;
+  gap: calc(4 * var(--cu));
+  margin-bottom: calc(8 * var(--cu));
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-hero-main {
+  padding-inline-start: calc(2 * var(--cu));
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-hero-caption {
+  display: block;
+  margin-bottom: calc(4 * var(--cu));
+  color: #261e18;
+  font-size: max(11px, calc(21.5 * var(--cu)));
+  font-weight: 720;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-hero-figure {
+  color: #120e0b;
+  line-height: 1.02;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-35"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-35"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: #120e0b;
+  font-size: max(21px, calc(48 * var(--cu)));
+  font-weight: 860;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-hero-figure.is-long .hub-fig-sym,
+html[data-ledger-theme="theme-35"] #home .hub-hero-figure.is-long .hub-fig-int,
+html[data-ledger-theme="theme-35"] #home .hub-hero-figure.is-long .hub-fig-dec {
+  font-size: max(17px, calc(36 * var(--cu)));
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-hero-figure.is-danger .hub-fig-sym,
+html[data-ledger-theme="theme-35"] #home .hub-hero-figure.is-danger .hub-fig-int,
+html[data-ledger-theme="theme-35"] #home .hub-hero-figure.is-danger .hub-fig-dec {
+  color: #b8281e;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-clay-art,
+html[data-ledger-theme="theme-35"] #home .hub-stage-btn.is-unconfigured .hub-unconf-art {
+  content: url('../assets/home-court/court-duo.webp');
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-clay-art {
+  justify-self: center;
+  width: 100%;
+  max-width: calc(238 * var(--cu));
+  height: calc(116 * var(--cu));
+  max-height: calc(116 * var(--cu));
+  margin: calc(-16 * var(--cu)) 0 calc(-12 * var(--cu));
+  object-fit: contain;
+  filter: drop-shadow(0 2px 3px rgba(34, 18, 8, 0.18));
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-safe-plinth {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-safe-top {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0;
+  margin-bottom: calc(4 * var(--cu));
+  color: #261e18;
+  font-size: max(10.5px, calc(20.5 * var(--cu)));
+  font-weight: 720;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-35"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-35"] #home .hub-safe-top em.is-warn {
+  font-style: normal;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.1em;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-safe-val {
+  justify-content: flex-end;
+  color: #120e0b;
+  line-height: 1.05;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-35"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-35"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #120e0b;
+  font-size: max(17px, calc(37 * var(--cu)));
+  font-weight: 860;
+  letter-spacing: -0.02em;
+}
+
+/* Segmented Glowing Emerald Courtroom Credibility Bar (10 Segments) + Gavel Pin */
+html[data-ledger-theme="theme-35"] #home .toy25-calendar-fill,
+html[data-ledger-theme="theme-35"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-35"] #home .hub-pin-tag {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-ruler-block {
+  display: grid;
+  grid-template-columns: max-content minmax(96px, 1fr) max-content;
+  align-items: center;
+  gap: calc(12 * var(--cu));
+  padding-top: calc(7 * var(--cu));
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-ruler-block::before {
+  content: "庭审信誉";
+  color: #3a3026;
+  font-size: max(10.5px, calc(20 * var(--cu)));
+  font-weight: 740;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-ruler-wrap {
+  position: relative;
+  height: max(13px, calc(24 * var(--cu)));
+  margin: 0 calc(16 * var(--cu)) 0 0;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-ruler-track {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 999px;
+  border: calc(2 * var(--cu)) solid #173b25;
+  transform: scaleX(-1);
+  background:
+    repeating-linear-gradient(
+      90deg,
+      transparent 0,
+      transparent calc(10% - 1.6px),
+      rgba(16, 56, 33, 0.72) calc(10% - 1.6px),
+      rgba(16, 56, 33, 0.72) 10%
+    ),
+    linear-gradient(180deg, #6ef7a7 0%, #2be07a 48%, #149e4f 100%);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.55),
+    0 0 calc(6 * var(--cu)) rgba(43, 224, 122, 0.35);
+  overflow: hidden;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-ruler-burn {
+  background: #233b2c;
+  border-radius: 0;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-ruler-reserved {
+  background: repeating-linear-gradient(45deg, #2b4a37 0 3px, #3b634b 3px 6px);
+  border-radius: 0;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-ruler-pin {
+  position: absolute;
+  z-index: 3;
+  top: 50%;
+  left: auto !important;
+  right: calc(-14 * var(--cu));
+  transform: translateY(-54%);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-pin-dot {
+  display: block;
+  width: max(26px, calc(54 * var(--cu)));
+  height: max(22px, calc(45 * var(--cu)));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-court/gavel-pin.svg') center / contain no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 3px rgba(28, 12, 4, 0.42));
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-story-row {
+  gap: 0.1rem 0.22rem;
+  color: #2b221b;
+  font-size: max(10px, calc(19.5 * var(--cu)));
+  font-weight: 660;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-story-row b {
+  color: #16110d;
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-story-row small,
+html[data-ledger-theme="theme-35"] #home .hub-story-sep {
+  color: #4f4236;
+  font-size: inherit;
+}
+
+/* ---------- 6. Ongoing Accounts (#hub-channel): Manilla Court Dossier Folder ---------- */
+html[data-ledger-theme="theme-35"] #home.service-home .hub-channel {
+  margin: 0 calc(4 * var(--cu)) calc(0px - var(--budget-nav-clearance));
+  padding: 0 0 calc(var(--budget-nav-clearance) + 1rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-35"] #home.service-home .hub-sticky-head {
+  position: static;
+  top: auto;
+  z-index: 2;
+  display: flex;
+  align-items: flex-end;
+  gap: calc(5 * var(--cu));
+  margin: 0;
+  padding: 0 calc(8 * var(--cu)) 0 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-35"] #home.service-home .hub-crown {
+  flex: none;
+  margin: 0;
+  padding: calc(9 * var(--cu)) calc(18 * var(--cu)) calc(8 * var(--cu)) calc(14 * var(--cu));
+  border: calc(2.2 * var(--cu)) solid #3b2814;
+  border-bottom: 0;
+  border-radius: calc(12 * var(--cu)) calc(16 * var(--cu)) 0 0;
+  background: linear-gradient(180deg, #e8cb96 0%, #dfc088 100%);
+  box-shadow: inset 0 1.5px 0 rgba(255, 250, 232, 0.65);
+}
+
+html[data-ledger-theme="theme-35"] #home.service-home .hub-crown-title {
+  color: #1b140d;
+  font-size: max(13px, calc(26 * var(--cu)));
+  font-weight: 860;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-35"] #home.service-home .hub-crown-title::before {
+  content: "「";
+}
+
+html[data-ledger-theme="theme-35"] #home.service-home .hub-crown-title::after {
+  content: "」";
+}
+
+html[data-ledger-theme="theme-35"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-35"] #home.service-home .hub-crown-actions {
+  display: none;
+}
+
+html[data-ledger-theme="theme-35"] #home.service-home .hub-seg-bar {
+  flex: 1 1 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1.42fr;
+  gap: calc(5 * var(--cu));
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-35"] #home.service-home .hub-seg-btn {
+  min-width: 0;
+  min-height: max(22px, calc(40 * var(--cu)));
+  height: max(22px, calc(40 * var(--cu)));
+  padding: 0 calc(4 * var(--cu));
+  border: calc(2 * var(--cu)) solid #4a351d;
+  border-bottom: 0;
+  border-radius: calc(9 * var(--cu)) calc(9 * var(--cu)) 0 0;
+  background: linear-gradient(180deg, #edd8b1 0%, #dfc392 100%);
+  color: #2b1f14;
+  font-size: max(10px, calc(20 * var(--cu)));
+  font-weight: 760;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-35"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  background: linear-gradient(180deg, #f5cf76 0%, #e6be63 100%);
+  box-shadow: inset 0 1.5px 0 rgba(255, 251, 224, 0.8);
+  color: #171009;
+  font-weight: 860;
+}
+
+html[data-ledger-theme="theme-35"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+/* Manilla Folder Body & Courtroom Notice Sheet */
+html[data-ledger-theme="theme-35"] #home.service-home .hub-feed {
+  gap: calc(12 * var(--cu));
+  padding: calc(10 * var(--cu)) calc(12 * var(--cu)) calc(16 * var(--cu));
+  border: calc(2.2 * var(--cu)) solid #3b2814;
+  border-radius: 0 calc(12 * var(--cu)) calc(12 * var(--cu)) calc(12 * var(--cu));
+  background: linear-gradient(180deg, #e2c48e 0%, #ead2a4 100%);
+  box-shadow: 0 calc(4 * var(--cu)) calc(10 * var(--cu)) rgba(58, 38, 16, 0.14);
+}
+
+html[data-ledger-theme="theme-35"] #home.service-home .hub-feed::before {
+  content: "待审理大额心愿委托 · 所有账期证物链完整无误";
+  display: flex;
+  align-items: center;
+  min-height: max(28px, calc(52 * var(--cu)));
+  padding: calc(8 * var(--cu)) calc(20 * var(--cu));
+  border-radius: calc(8 * var(--cu));
+  border: calc(1.6 * var(--cu)) solid #cbbca0;
+  background: linear-gradient(180deg, #fffdf8 0%, #f8f4ea 100%);
+  box-shadow:
+    0 calc(2 * var(--cu)) 0 #e6decb,
+    inset 0 1px 0 #ffffff;
+  color: #1c1610;
+  font-size: max(11.5px, calc(22.5 * var(--cu)));
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-35"] #home .hub-spotlight,
+html[data-ledger-theme="theme-35"] #home .hub-ed-sheet,
+html[data-ledger-theme="theme-35"] #home .hub-gauge-card,
+html[data-ledger-theme="theme-35"] #home .hub-stage-hero,
+html[data-ledger-theme="theme-35"] #home .hub-empty-stage {
+  border: 1.5px solid #c7b491;
+  border-radius: calc(10 * var(--cu));
+  background: #fffdf8;
+  box-shadow: 0 2px 6px rgba(68, 46, 22, 0.08);
+}
+
+/* ---------- 7. Mahogany Courtroom Balustrade Navigation Dock ---------- */
+html[data-ledger-theme="theme-35"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.18fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--court-nav-h);
+  bottom: 0;
+  padding: 0 calc(8 * var(--cu));
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-court/court-dock.svg') center top / 100% 100% no-repeat;
+  box-shadow: 0 -4px 14px rgba(28, 12, 4, 0.36);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-35"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-35"] #primary-navigation .nav-item,
+html[data-ledger-theme="theme-35"] #primary-navigation .nav-item[aria-current] {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #f6ead2;
+}
+
+html[data-ledger-theme="theme-35"] #primary-navigation .nav-item[aria-current="page"],
+html[data-ledger-theme="theme-35"] #primary-navigation .nav-item[aria-current] {
+  color: #fff8e6;
+}
+
+html[data-ledger-theme="theme-35"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-35"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-35"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(2 * var(--cu));
+  width: 100%;
+  height: 100%;
+  padding: 0 0 calc(7 * var(--cu));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-35"] #primary-navigation .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(30px, calc(66 * var(--cu)));
+  height: max(30px, calc(66 * var(--cu)));
+  margin-top: calc(-20 * var(--cu));
+  stroke: none;
+  fill: none;
+  filter: drop-shadow(0 2px 4px rgba(18, 6, 2, 0.68));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-35"] #primary-navigation [data-tab="home"] .nav-face > svg {
+  width: max(32px, calc(72 * var(--cu)));
+  height: max(32px, calc(72 * var(--cu)));
+}
+
+html[data-ledger-theme="theme-35"] #primary-navigation #manual-add {
+  z-index: 2;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-35"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(42px, calc(90 * var(--cu)));
+  height: max(42px, calc(90 * var(--cu)));
+  margin-top: calc(-34 * var(--cu));
+  filter: drop-shadow(0 3px 6px rgba(20, 6, 2, 0.72));
+}
+
+html[data-ledger-theme="theme-35"] #primary-navigation .nav-face > span,
+html[data-ledger-theme="theme-35"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+  position: static;
+  inset: auto;
+  display: block;
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  opacity: 1;
+  clip-path: none;
+  transform: none;
+  color: inherit;
+  font-size: max(11px, calc(23.5 * var(--cu)));
+  font-weight: 800;
+  line-height: 1.12;
+  text-shadow: 0 1.5px 2px #140702;
+  pointer-events: none;
+}
+
+/* ---------- 8. Narrow 320px Viewport Adaptations ---------- */
+@media (max-width: 375px) {
+  html[data-ledger-theme="theme-35"] #home .hub-ruler-block {
+    grid-template-columns: max-content minmax(0, 1fr);
+    row-gap: calc(6 * var(--cu));
+  }
+  html[data-ledger-theme="theme-35"] #home .hub-story-row {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 360px) {
+  html[data-ledger-theme="theme-35"] #home .hub-search-zone {
+    padding-inline: calc(12 * var(--cu));
+  }
+  html[data-ledger-theme="theme-35"] #home .hub-search-capsule {
+    padding-inline: calc(68 * var(--cu)) calc(98 * var(--cu));
+  }
+  html[data-ledger-theme="theme-35"] #home .hub-omni-cta {
+    min-width: 54px;
+    padding-inline: 8px;
+  }
+  html[data-ledger-theme="theme-35"] #home .hub-rail-face {
+    padding-inline: 20px 10px;
+  }
+  html[data-ledger-theme="theme-35"] #home .hub-services {
+    column-gap: calc(6 * var(--cu));
+    padding-inline: calc(8 * var(--cu));
+  }
+  html[data-ledger-theme="theme-35"] #home .hub-services .hub-label {
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-35"] #home .hub-stage-btn {
+    padding-inline: calc(18 * var(--cu));
+  }
+  html[data-ledger-theme="theme-35"] #home .hub-clay-art {
+    max-width: calc(160 * var(--cu));
+    height: calc(86 * var(--cu));
+  }
+  html[data-ledger-theme="theme-35"] #home.service-home .hub-crown {
+    padding-inline: 8px;
+  }
+  html[data-ledger-theme="theme-35"] #home.service-home .hub-seg-btn {
+    font-size: 9.5px;
+    padding-inline: 2px;
+  }
+}

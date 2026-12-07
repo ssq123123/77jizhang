@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <defs>
+    <radialGradient id="goldCore" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#fff4b8"/>
+      <stop offset="45%" stop-color="#eab949"/>
+      <stop offset="85%" stop-color="#b57d1e"/>
+      <stop offset="100%" stop-color="#7c500c"/>
+    </radialGradient>
+    <linearGradient id="petalGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff2ad"/>
+      <stop offset="48%" stop-color="#e3ad3b"/>
+      <stop offset="100%" stop-color="#8f5d10"/>
+    </linearGradient>
+    <linearGradient id="wellGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8f5e12"/>
+      <stop offset="50%" stop-color="#c9952e"/>
+      <stop offset="100%" stop-color="#fce38a"/>
+    </linearGradient>
+  </defs>
+  <!-- 16-Petal Sunflower Starburst Attorney Badge -->
+  <g stroke="#241305" stroke-width="2.4" stroke-linejoin="round">
+    <path fill="url(#petalGrad)" d="
+      M48,4 L54,16 L65,7 L66,20 L79,16 L75,29 L89,30 L80,41
+      L92,48 L80,55 L89,66 L75,67 L79,80 L66,76 L65,89 L54,80
+      L48,92 L42,80 L31,89 L30,76 L17,80 L21,67 L7,66 L16,55
+      L4,48 L16,41 L7,30 L21,29 L17,16 L30,20 L31,7 L42,16 Z"/>
+  </g>
+  <!-- Petal inner crease rays -->
+  <g stroke="#7a4c0a" stroke-width="1.3" stroke-linecap="round" opacity="0.7">
+    <line x1="48" y1="12" x2="48" y2="22"/><line x1="48" y1="74" x2="48" y2="84"/>
+    <line x1="12" y1="48" x2="22" y2="48"/><line x1="74" y1="48" x2="84" y2="48"/>
+    <line x1="22" y1="22" x2="30" y2="30"/><line x1="66" y1="66" x2="74" y2="74"/>
+    <line x1="74" y1="22" x2="66" y2="30"/><line x1="30" y1="66" x2="22" y2="74"/>
+  </g>
+  <!-- Outer embossed gold ring -->
+  <circle cx="48" cy="48" r="26" fill="url(#goldCore)" stroke="#241305" stroke-width="2.3"/>
+  <circle cx="48" cy="48" r="21.5" fill="url(#wellGrad)" stroke="#613b07" stroke-width="1.4"/>
+  <circle cx="48" cy="48" r="18.5" fill="url(#goldCore)" stroke="#4f3006" stroke-width="1.2"/>
+  <!-- Embossed Scales of Justice -->
+  <g fill="none" stroke="#3b2204" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="48" y1="34" x2="48" y2="60"/>
+    <path d="M41,60 H55"/>
+    <path d="M36,40 Q48,37 60,40"/>
+    <path d="M37,40 L33.5,49.5 H40.5 Z" fill="#fff0ad"/>
+    <path d="M59,40 L55.5,49.5 H62.5 Z" fill="#fff0ad"/>
+  </g>
+  <circle cx="48" cy="34.5" r="2.2" fill="#fff6c7" stroke="#3b2204" stroke-width="1.4"/>
+  <!-- Specular highlight arc -->
+  <path d="M34,34 A19,19 0 0,1 57,31" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" opacity="0.72"/>
+</svg>

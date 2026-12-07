@@ -1,0 +1,16 @@
+#theme-list .onsen55-card {
+  display:flex; align-items:center; justify-content:space-between; gap:.6rem; text-align:start;
+  color:#262d27; padding:.55rem 1rem; border-radius:1.25rem; border:1px solid #c0e1e1;
+  background:radial-gradient(ellipse at 82% 15%,#fffaf0 5%,transparent 52%),linear-gradient(110deg,#e3f7f8,#d1eeee 65%,#cae9e4);
+  box-shadow:inset 0 1px #fff,0 .17rem .48rem #527d7220; cursor:pointer;
+}
+.onsen55-card > div {display:grid;gap:.27rem;min-width:0}
+.onsen55-card strong {font-size:1.04rem;line-height:1.4}
+.onsen55-card b {display:inline-block;color:#814820;background:#fff3de;padding:.16em .65em;border-radius:1em;font-size:.73rem}
+.onsen55-card [hidden] {display:none}
+.onsen55-card > img {inline-size:29%;block-size:4.75rem;object-fit:contain}
+.onsen55-card:focus-visible {outline:2px solid #287479;outline-offset:2px}
+.onsen55-skin-dot {background:linear-gradient(132deg,#d3eeed 0 39%,#dfb67f 40% 61%,#ffa03a 62%)}
+#theme-preview[data-preview-theme="theme-55"] {background:linear-gradient(146deg,#dcf3f2,#fffdf7 64%,#ffefdc)}
+#t2-widget-wallpaper[data-preview-skin="yuzu_onsen"] :is(.t2-w-4x2,.t2-w-2x2,.t2-w-4x1) {background:linear-gradient(122deg,#fff8e9,#f2fbfb 56%,#c8e9e8);border:1px solid #a5d0ce;box-shadow:inset 0 2px #fff,0 .2rem .52rem #4b777a26}
+#t2-widget-wallpaper[data-preview-skin="yuzu_onsen"] .t2-w-plus-orb {color:transparent;background:transparent url('assets/objects/plus.webp') center/contain no-repeat;box-shadow:none}

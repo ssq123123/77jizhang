@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 824 168" preserveAspectRatio="none">
+  <defs>
+    <pattern id="wdWicker" width="44" height="24" patternUnits="userSpaceOnUse">
+      <rect width="44" height="24" fill="#6b3d18"/>
+      <!-- Row 1 reed -->
+      <rect x="1" y="1" width="41" height="10" rx="4.5" fill="url(#wdReed)"/>
+      <line x1="6" y1="4" x2="37" y2="4" stroke="#fff2cf" stroke-width="1.4" opacity="0.55"/>
+      <!-- Row 2 offset reeds -->
+      <rect x="-21" y="13" width="41" height="10" rx="4.5" fill="url(#wdReed)"/>
+      <line x1="-16" y1="16" x2="15" y2="16" stroke="#fff2cf" stroke-width="1.4" opacity="0.55"/>
+      <rect x="23" y="13" width="41" height="10" rx="4.5" fill="url(#wdReed)"/>
+      <line x1="28" y1="16" x2="59" y2="16" stroke="#fff2cf" stroke-width="1.4" opacity="0.55"/>
+      <!-- Vertical binding ribs -->
+      <rect x="19" y="0" width="5" height="12" rx="2" fill="#b87632" stroke="#5c3210" stroke-width="0.8"/>
+      <rect x="41" y="12" width="5" height="12" rx="2" fill="#b87632" stroke="#5c3210" stroke-width="0.8"/>
+    </pattern>
+    <linearGradient id="wdReed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eec17d"/>
+      <stop offset="50%" stop-color="#c6853c"/>
+      <stop offset="100%" stop-color="#874e1c"/>
+    </linearGradient>
+    <pattern id="wdLaceValance" width="28" height="36" patternUnits="userSpaceOnUse">
+      <path d="M0 0 H28 V20 Q14 36 0 20 Z" fill="#fffaf3" stroke="#dec7b4" stroke-width="1.6"/>
+      <circle cx="14" cy="18" r="3.4" fill="#855022" opacity="0.65"/>
+      <circle cx="7" cy="10" r="1.8" fill="#855022" opacity="0.45"/>
+      <circle cx="21" cy="10" r="1.8" fill="#855022" opacity="0.45"/>
+      <line x1="0" y1="5" x2="28" y2="5" stroke="#d9bfaa" stroke-width="1.4" stroke-dasharray="4 3"/>
+    </pattern>
+    <filter id="wdLaceDrop" x="0%" y="-10%" width="100%" height="135%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#4b280d" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+
+  <!-- Woven Wicker Basket Rim Dock Body -->
+  <rect x="0" y="10" width="824" height="158" fill="url(#wdWicker)"/>
+  <!-- Subtle warm vignette at bottom -->
+  <rect x="0" y="132" width="824" height="36" fill="#3e200a" opacity="0.24"/>
+
+  <!-- Braided Top Basket Rim -->
+  <rect x="0" y="4" width="824" height="14" rx="6" fill="url(#wdReed)" stroke="#623612" stroke-width="1.5"/>
+
+  <!-- Top Scalloped Crochet Eyelet-Lace Valance -->
+  <rect x="0" y="10" width="824" height="36" fill="url(#wdLaceValance)" filter="url(#wdLaceDrop)"/>
+</svg>

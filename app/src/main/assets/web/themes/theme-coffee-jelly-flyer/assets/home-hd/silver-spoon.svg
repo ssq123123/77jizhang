@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 48">
+  <defs>
+    <linearGradient id="spoonBowl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#cfd8e3"/>
+      <stop offset="85%" stop-color="#7b8798"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="spoonHandle" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(-7 72 24)">
+    <!-- Handle -->
+    <path d="M48,23 C78,21 108,16 130,15 C138,14.5 141,19 139,23 C137,27 131,27.5 123,27 C102,25.5 76,27 48,28 Z"
+          fill="url(#spoonHandle)" stroke="#1d151c" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M118,20 C125,19.5 131,20 133,21.5" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="round"/>
+    <!-- Spoon Bowl -->
+    <ellipse cx="29" cy="26" rx="24" ry="12.5" fill="url(#spoonBowl)" stroke="#1d151c" stroke-width="2.3"/>
+    <ellipse cx="28" cy="25" rx="18" ry="8" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-opacity="0.85"/>
+  </g>
+</svg>

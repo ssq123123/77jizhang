@@ -1,0 +1,17 @@
+<resources>
+    <style name="MilkyCatAppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#52659B</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#E0E5FA</item>
+        <item name="android:navigationBarColor">#F6F5FB</item>
+        <item name="android:windowBackground">#F6F5FB</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="MilkyCatAlertDialog" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#52659B</item>
+        <item name="android:colorBackground">#FFFCF8</item>
+        <item name="android:textColorPrimary">#2C2B37</item>
+    </style>
+</resources>

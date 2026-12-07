@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 824 168" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="dockWood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ecc796"/>
+      <stop offset="48%" stop-color="#e1b67e"/>
+      <stop offset="100%" stop-color="#d5a468"/>
+    </linearGradient>
+    <linearGradient id="circleWood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dba86c"/>
+      <stop offset="100%" stop-color="#cd9658"/>
+    </linearGradient>
+    <pattern id="dockPlanks" width="206" height="34" patternUnits="userSpaceOnUse">
+      <rect width="206" height="17" fill="#f2d2a7" fill-opacity=".22"/>
+      <path d="M0 17h206M0 34h206M74 0v17M164 17v17" fill="none" stroke="#b37f46" stroke-width="1.2" opacity=".38"/>
+    </pattern>
+  </defs>
+  <rect width="824" height="168" fill="url(#dockWood)"/>
+  <rect width="824" height="168" fill="url(#dockPlanks)"/>
+  <!-- Subtle perspective hardwood court grain lines -->
+  <g stroke="#b27d45" stroke-width="1.2" opacity=".34">
+    <line x1="96" y1="3" x2="46" y2="168"/>
+    <line x1="238" y1="3" x2="206" y2="168"/>
+    <line x1="586" y1="3" x2="618" y2="168"/>
+    <line x1="728" y1="3" x2="778" y2="168"/>
+  </g>
+  <!-- Center-court jump circle sweeping behind the central basketball + button -->
+  <ellipse cx="412" cy="182" rx="198" ry="138" fill="url(#circleWood)" opacity=".58"/>
+  <ellipse cx="412" cy="182" rx="198" ry="138" fill="none" stroke="#fff6e6" stroke-width="14" opacity=".6"/>
+  <ellipse cx="412" cy="182" rx="198" ry="138" fill="none" stroke="#c92e28" stroke-width="10"/>
+  <!-- Top crisp manga border -->
+  <line x1="0" y1="2.2" x2="824" y2="2.2" stroke="#141414" stroke-width="4.4"/>
+</svg>

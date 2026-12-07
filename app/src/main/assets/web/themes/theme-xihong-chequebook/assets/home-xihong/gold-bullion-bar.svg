@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 38">
+  <defs>
+    <linearGradient id="barTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff9cf"/>
+      <stop offset="48%" stop-color="#f4cb58"/>
+      <stop offset="100%" stop-color="#d19622"/>
+    </linearGradient>
+    <linearGradient id="barFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe78c"/>
+      <stop offset="48%" stop-color="#d89e25"/>
+      <stop offset="100%" stop-color="#8f5b0a"/>
+    </linearGradient>
+    <linearGradient id="barSide" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b87e15"/>
+      <stop offset="100%" stop-color="#613b04"/>
+    </linearGradient>
+  </defs>
+  <!-- Tightly packed 3D diagonal gold bullion ingot -->
+  <polygon points="9,4 24,4 15,22 0,22" fill="url(#barTop)" stroke="#543405" stroke-width="0.95" stroke-linejoin="round"/>
+  <polygon points="10.6,6.4 21.4,6.4 14.2,19.6 3.4,19.6" fill="none" stroke="#fffbe0" stroke-width="0.75" opacity="0.82"/>
+  <polygon points="0,22 15,22 13.8,34 -1.2,34" fill="url(#barFront)" stroke="#543405" stroke-width="0.95" stroke-linejoin="round"/>
+  <polygon points="15,22 24,4 25.2,16 13.8,34" fill="url(#barSide)" stroke="#543405" stroke-width="0.95" stroke-linejoin="round"/>
+  <line x1="0.5" y1="22" x2="14.8" y2="22" stroke="#fffce3" stroke-width="1.25" stroke-linecap="round"/>
+</svg>

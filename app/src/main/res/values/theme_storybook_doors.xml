@@ -1,0 +1,17 @@
+<resources>
+    <style name="StorybookDoorsTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#277C71</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#FFFAF3</item>
+        <item name="android:navigationBarColor">#F5EFE7</item>
+        <item name="android:windowBackground">#F5EFE7</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="StorybookDoorsAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#277C71</item>
+        <item name="android:colorBackground">#FFFAF3</item>
+        <item name="android:textColorPrimary">#392C23</item>
+    </style>
+</resources>

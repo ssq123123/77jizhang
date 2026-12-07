@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 62" fill="none">
+  <!-- Steam puffs -->
+  <circle cx="31" cy="12" r="4.2" fill="#fffdf9" stroke="#cfc7b8" stroke-width="1.4"/>
+  <circle cx="40" cy="6.5" r="5.5" fill="#fffdf9" stroke="#cfc7b8" stroke-width="1.4"/>
+  <!-- Yellow cowcatcher -->
+  <path d="M12 46 L4 56 H14 V46 Z" fill="#f6cf46" stroke="#353734" stroke-width="2.2" stroke-linejoin="round"/>
+  <line x1="9.5" y1="49" x2="7.5" y2="56" stroke="#353734" stroke-width="1.6"/>
+  <!-- Chimney -->
+  <rect x="21" y="19" width="9" height="12" fill="#3288d1" stroke="#353734" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="18.5" y="15" width="14" height="5.5" rx="2.5" fill="#3288d1" stroke="#353734" stroke-width="2.2"/>
+  <!-- Yellow steam dome -->
+  <path d="M36 30 A5.5 5.5 0 0 1 47 30 Z" fill="#f7d348" stroke="#353734" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Front blue nose + red boiler -->
+  <rect x="13" y="30" width="6" height="17" rx="1.5" fill="#3288d1" stroke="#353734" stroke-width="2.2"/>
+  <rect x="18" y="30" width="32" height="17" fill="#ef5c57" stroke="#353734" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Cab -->
+  <rect x="49" y="16" width="25" height="33" fill="#ef5c57" stroke="#353734" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Cab roof -->
+  <rect x="46" y="11.5" width="31" height="5.8" rx="2.8" fill="#3288d1" stroke="#353734" stroke-width="2.2"/>
+  <!-- Cab window -->
+  <rect x="55" y="21" width="14" height="13" rx="2" fill="#a2e5fc" stroke="#353734" stroke-width="2.1"/>
+  <!-- Blue undercarriage -->
+  <rect x="14" y="46.5" width="36" height="6.5" fill="#3288d1" stroke="#353734" stroke-width="2.1"/>
+  <!-- Wheels -->
+  <circle cx="24" cy="53.5" r="5.5" fill="#464844" stroke="#353734" stroke-width="2.2"/>
+  <circle cx="24" cy="53.5" r="2" fill="#f9f5eb"/>
+  <circle cx="38" cy="53.5" r="5.5" fill="#464844" stroke="#353734" stroke-width="2.2"/>
+  <circle cx="38" cy="53.5" r="2" fill="#f9f5eb"/>
+  <circle cx="61" cy="51.5" r="7.5" fill="#464844" stroke="#353734" stroke-width="2.2"/>
+  <circle cx="61" cy="51.5" r="3" fill="#f9f5eb"/>
+</svg>

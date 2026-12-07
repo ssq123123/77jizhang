@@ -1,0 +1,15 @@
+<resources>
+    <style name="GooseCityWindow" parent="@style/ThemeTwoAppTheme">
+        <item name="android:colorAccent">#A2371E</item>
+        <item name="android:windowBackground">#FFF4E3</item>
+        <item name="android:statusBarColor">#C5E3F1</item>
+        <item name="android:navigationBarColor">#E8D6B4</item>
+    </style>
+    <style name="GooseCityAlert" parent="@style/ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#A2371E</item>
+        <item name="android:colorBackground">#FFF7E9</item>
+        <item name="android:windowBackground">@drawable/goosecity_account_slip</item>
+        <item name="android:textColorPrimary">#2C2822</item>
+        <item name="android:textColorSecondary">#655341</item>
+    </style>
+</resources>

@@ -1,0 +1,306 @@
+/* Forest-guild field notes. The inherited layout owns hit targets, charts and amount formatting. */
+html[data-ledger-theme="theme-forest-guild"],
+html[data-ledger-theme="theme-forest-guild"] #first-use {
+  color-scheme: light;
+  accent-color: #365f47;
+  --fg-field: #f2f5e9; --fg-page: #fffdf3; --fg-ink: #302e26; --fg-secondary: #5e6557;
+  --fg-leaf: #356348; --fg-seal: #b44f39; --fg-rule: #c5cdb7; --fg-gold: #c5a46b;
+  --fg-stock: #efe6cf; --fg-soft: #e6eedd; --fg-air: #dceced;
+  --t2-canvas-base: var(--fg-field); --t2-canvas-flat: #faf9ee; --t2-home-canvas: var(--fg-field);
+  --t2-canvas-wash: linear-gradient(155deg, #eff5e9, #fbfaf0 60%, #eaf0df);
+  --t2-canvas: var(--t2-canvas-wash); --t2-canvas-glow-peach: #e3ebcf; --t2-canvas-glow-cream: #f8f1db;
+  --t2-surface: var(--fg-page); --t2-surface-soft: #faf9ec;
+  --t2-surface-peach: linear-gradient(125deg, #fffff6, #f6efd9 72%, #e8edd8);
+  --t2-well: #ecede0; --t2-well-soft: #f4f4e9; --t2-well-hover: #e0e7d5; --t2-well-active: #d4dfca;
+  --t2-glass: #fffdf4f2; --t2-glass-border: #e2dfcb; --t2-track: #e5e8da;
+  --t2-ink: var(--fg-ink); --t2-ink-2: var(--fg-secondary); --t2-muted: #647263; --t2-faint: #89907d;
+  --t2-line: #dfe1d1; --t2-line-strong: var(--fg-rule);
+  --t2-accent: var(--fg-leaf); --t2-accent-strong: #2d5c43; --t2-accent-deep: #204b34;
+  --t2-accent-soft: #edf2e5; --t2-accent-soft-2: #e1ecd8; --t2-accent-border: #a8be9c;
+  --t2-cta: linear-gradient(120deg, #547b58, #365f47);
+  --t2-cta-press: linear-gradient(120deg, #456749, #2a503e);
+  --t2-cta-shadow: inset 0 1px #ffffff36, 0 .15rem .42rem #4967442e;
+  --t2-cta-shadow-sm: inset 0 1px #ffffff41, 0 .09rem .24rem #48684233;
+  --t2-focus-ring: 0 0 0 3px #3c78584d;
+  --t2-peach-bg: #fae4d6; --t2-peach-tint: #fcf3e8; --t2-peach-ink: #a94731; --t2-peach-edge: #e6b6a1;
+  --t2-mint-bg: #dfedd8; --t2-mint-soft: #eff5e8; --t2-mint-ink: #296849; --t2-mint-edge: #a4c6a4;
+  --t2-mint-cta: linear-gradient(135deg, #518366, #35674d);
+  --t2-sky-bg: #dfedef; --t2-sky-soft: #eef5f5; --t2-sky-ink: #3a6574; --t2-sky-edge: #aec7cc;
+  --t2-butter-bg: #f4e9cb; --t2-butter-soft: #faf3dc; --t2-butter-ink: #805a28; --t2-butter-edge: #d9c298;
+  --t2-lavender-bg: #ebe5ef; --t2-lavender-ink: #715d80; --t2-lavender-edge: #cbc0d1;
+  --t2-danger: #ba4f38; --t2-danger-soft: #fae6dc; --t2-danger-ink: #9f3e2c;
+  --t2-scrim: #27382e59; --t2-scrim-strong: #25322a79;
+  --t2-shadow-card: 0 .15rem .5rem #485e3920; --t2-shadow-soft: 0 .1rem .27rem #4b5e3b1c;
+  --t2-shadow-pill: inset 0 1px #fffff7, 0 .08rem .2rem #455b3621;
+  --t2-coastal-canvas: var(--t2-canvas-wash); --t2-coastal-card: linear-gradient(138deg, #f8f5e3, #e8efe4);
+  --t2-coastal-stage: linear-gradient(135deg, #d7e7e5, #ecf2db);
+  --t2-coastal-pill-bg: #dce9d7; --t2-coastal-pill-ink: var(--fg-leaf);
+}
+html[data-ledger-theme="theme-forest-guild"] .tab-window:not(.home-window),
+html[data-ledger-theme="theme-forest-guild"] [data-fg-chapter] {
+  background: var(--t2-canvas-wash);
+  color: var(--fg-ink);
+}
+[data-fg-chapter="journal"] { --fg-mark: url('../assets/objects/commission-book.webp'); }
+[data-fg-chapter="survey"] { --fg-mark: url('../assets/objects/forest-map.webp'); }
+[data-fg-chapter="ink"] { --fg-mark: url('../assets/objects/ink-stone.webp'); }
+[data-fg-chapter="garden"] { --fg-mark: url('../assets/objects/wish-jar.webp'); }
+[data-fg-chapter="treasury"] { --fg-mark: url('../assets/objects/vault.webp'); }
+[data-fg-chapter="archive"] { --fg-mark: url('../assets/objects/archive.webp'); }
+[data-fg-chapter="compass"] { --fg-mark: url('../assets/objects/search-lens.webp'); }
+[data-fg-chapter="lodge"] { --fg-mark: url('../assets/objects/guild-token.webp'); }
+[data-fg-chapter="seal"] { --fg-mark: url('../assets/objects/privacy-lock.webp'); }
+
+/* Each chapter has a different fore-edge stamp. It stays behind the title, back and action controls. */
+html[data-ledger-theme="theme-forest-guild"] [data-fg-chapter] :is(.v21-header, .ledger-title-bar,
+  .expense-category-header, .trend-header, .stats-header, .record-page-toolbar, .bc-header, .cc-header,
+  .aa-header, .ah-header, .rb-header, .pp-header, .gs-header, .bs-header, .ws-header, .sl-header, .ia-header,
+  .lb-header, .cp-header, .se-topbar, .t2-ms-header, .ml-header, .ab-header, .ab-topbar, .ih-header,
+  .dp-header, .shot-header, .recognition-settings-header, .wish-editor-header, .privacy-lock-header,
+  .account-add-header, .account-profile-header, .hf-header) {
+  background: linear-gradient(95deg, #f5f9edee, #fffdf3f2 53%, #eef4e7d9),
+    var(--fg-mark) right 15% center / auto 92% no-repeat, #eef3e7;
+  border-block-end-color: var(--fg-rule);
+}
+html[data-ledger-theme="theme-forest-guild"] [data-fg-chapter] h1 {
+  color: var(--fg-ink);
+}
+
+/* The register: cloth backing, paper leaves and a real bookmark above each day's entries. */
+html[data-ledger-theme="theme-forest-guild"] :is(.ledger-window, #ledger, #manual, .ledger-folder, .manual-folder) {
+  --folder-desk: #dee7db; --folder-paper: #fffdf1; --folder-stock: #e7dbc0;
+  --folder-backing-deep: #4d7058; --folder-backing-mid: #88a482;
+  --folder-ink: var(--fg-ink); --folder-muted: var(--fg-secondary); --folder-date-ink: #4f7256;
+  --folder-day-rule: #bfcbb8; --folder-row-rule: #e0dfcd; --folder-edge: #d1c6ad;
+  --folder-accent: var(--fg-seal); --folder-accent-strong: #9d442e; --folder-income: #307051;
+  --folder-tear-dash: #b8ac89; --folder-hero-wash: #f0ebd8;
+}
+#ledger .ledger-scroll { background: var(--fg-field); }
+html[data-ledger-theme="theme-forest-guild"] #ledger .ledger-scroll,
+html[data-ledger-theme="theme-forest-guild"] #plans[data-fg-chapter] {
+  background:
+    linear-gradient(180deg, #f4f6eaff 0%, #f4f6eaff 50%, #f4f6eae8 67%, #f4f6ea3b 86%, #f4f6ea0a),
+    url('../assets/forest-clearing.webp') center bottom / 100% auto no-repeat, var(--fg-field);
+}
+#ledger .ledger-paper {
+  background: #fffdf2;
+  border-color: #d8cbb0;
+  box-shadow: inset .16rem 0 #a0b49a, inset .26rem 0 #f6efde;
+}
+#ledger .ledger-masthead-wrap {
+  background: linear-gradient(95deg, #fffaf0 32%, #fffaf0e6 69%, #fffaf057),
+    url('../assets/objects/commission-book.webp') right .35rem bottom / auto 92% no-repeat, #f3ead4;
+  border-bottom-color: #d2c7ad;
+}
+#ledger .ledger-day { border-color: #d5d6bf; }
+#ledger :is(.transaction.entry, .summary-amount), #record-page-summary, #stats-total {
+  font-variant-numeric: tabular-nums;
+}
+#ledger .ledger-day :is(.day-heading, .entry-day-head),
+#expense-category .expense-category-summary {
+  background: linear-gradient(100deg, #f4f7e9, #fffdfa 82%); border-color: var(--fg-rule);
+}
+#ledger .batch-icon-idle, #ledger .ledger-stats-icon { color: var(--fg-leaf); }
+
+/* Recognition and detail remain the same form and controls, printed on a commission receipt. */
+html[data-ledger-theme="theme-forest-guild"] :is(#record-panel, #manual-panel) {
+  background: var(--fg-page); color: var(--fg-ink);
+}
+#record-panel .record-page-toolbar, #screenshot-review .shot-header { background-color: #edf4e9; border-color: var(--fg-rule); }
+#record-panel .record-paper {
+  background: linear-gradient(100deg, #fffcf0 32%, #fffbeded 76%, #fffbed99),
+    url('../assets/objects/receipt-seal.webp') right .32rem bottom .28rem / auto 4rem no-repeat, #f5e7ca;
+  border: 1px solid #d6c8a8;
+  box-shadow: inset .15rem 0 #a8b799, 0 .15rem .45rem #6875551a;
+}
+#record-panel .record-extensions-hub, #record-panel .record-quiet-footer { border-color: var(--fg-rule); }
+html[data-ledger-theme="theme-forest-guild"] #stats {
+  --stats-ink: var(--fg-ink); --stats-muted: var(--fg-secondary); --stats-card: var(--fg-page);
+  --stats-rule: var(--fg-rule); --stats-expense: var(--fg-seal); --stats-income: #387353;
+  --stats-accent: #44765e; --stats-tone-0: #507b65; --stats-tone-1: #95ad79; --stats-tone-2: #b88b54;
+  --stats-tone-3: #729ba9; --stats-tone-4: #bc8679; --stats-tone-5: #8b80a0;
+  --stats-tone-6: #c1b16b; --stats-tone-7: #688d85; --stats-shadow: var(--t2-shadow-card);
+}
+#stats :is(.stats-overview-window, .stats-card), #trend .trend-month-head, #trend-weeks .trend-week,
+#expense-category .expense-category-overview {
+  border-color: var(--fg-rule); background-color: var(--fg-page);
+}
+#stats .stats-overview-ink {
+  background: linear-gradient(100deg, #fcfbef 41%, #fbf8ebeb 76%, #fbf8eb95),
+    url('../assets/objects/forest-map.webp') right bottom / auto 90% no-repeat;
+}
+
+/* Ink table: digits keep their original operator, submit, hold and accessibility semantics. */
+#manual .manual-card.manual-folder-paper {
+  background: linear-gradient(110deg, #fffdf1, #faf4de); border-color: #cfc4a9;
+}
+#manual .manual-hero-ring {
+  background: radial-gradient(ellipse at 40% 32%, #fffff2, #e6ead5 74%, #d0deca);
+  border: 1px solid #a7bda0;
+}
+#manual .manual-stage {
+  background: linear-gradient(90deg, #faf6e6f5 20%, #faf6e650 48%, #faf6e65e 61%, #faf6e6f2 78%),
+    url('../assets/objects/ink-stone.webp') 53% center / auto 84% no-repeat, #fbf6e7;
+}
+#manual .manual-toolbar {
+  background: linear-gradient(95deg, #f3f6e8d9, #f3f6e89c),
+    url('../assets/blossom-bough.webp') right bottom / auto 100% no-repeat, #f4f5e5;
+}
+#manual .manual-all-orb {
+  background: transparent url('../assets/objects/ink-stone.webp') center / contain no-repeat;
+  border: 0; box-shadow: none;
+}
+#manual .manual-all-dots { visibility: hidden; }
+#manual #manual-keypad-dock {
+  background: linear-gradient(98deg, #e5ebdbed, #f7f4e8f2 54%, #e4ecdef0),
+    url('../assets/forest-clearing.webp') center bottom / cover;
+  border-top: 1px solid #bac9b0; box-shadow: inset 0 .12rem #fffbed;
+}
+#manual .manual-kp-key {
+  color: var(--fg-ink); font-variant-numeric: tabular-nums;
+  background: linear-gradient(150deg, #fffdf4c7 15%, #fff9e47a), url('../assets/paper.webp') center / 4.4rem auto, #faf3df;
+  border: 1px solid #d5c9a7; border-radius: .7rem .73rem .64rem .76rem;
+  box-shadow: inset 0 1px #fffff7, 0 .1rem #c7c4a8;
+}
+#manual .manual-kp-key:is(.is-op, .is-back), #manual[data-direction="income"] .manual-kp-key.is-op {
+  background: linear-gradient(140deg, #edf4e2, #d9e5cc); color: #345d46; border-color: #b4c5a8;
+}
+#manual button.manual-kp-submit, #manual button.manual-kp-submit[data-kp-mode="equals"] {
+  background: linear-gradient(135deg, #486e57cc, #365d48ec), url('../assets/objects/receipt-seal.webp') right .14rem top .14rem / 1.55rem auto no-repeat, #476d51;
+  color: #fffdf0; border: 1px solid #41634b; border-radius: .75rem; box-shadow: inset 0 1px #b7cda6, 0 .12rem #38533e;
+}
+#manual .manual-kp-key:active, #manual button.manual-kp-submit:active { box-shadow: inset 0 .12rem .22rem #354a393d; }
+#manual :is(.manual-shelf-head, .manual-note-row) { border-color: #d6d9c7; }
+
+/* Treasuries, scheduled commissions, wish jars and their actual state-specific panels. */
+html[data-ledger-theme="theme-forest-guild"] #assets {
+  --assets-ground: var(--fg-field); --assets-paper: var(--fg-page); --assets-ink: var(--fg-ink);
+  --assets-muted: var(--fg-secondary); --assets-line: var(--fg-rule); --assets-accent: #3d6a50; --assets-cta: var(--t2-cta);
+}
+#assets .assets-stage-upper, #asset-checkup .asset-checkup-deck-stage,
+#monthly-review .studio-cover, #budget-center .bc-hero-card {
+  border-color: #c3cbb0;
+  background: linear-gradient(103deg, #fcfbeb 37%, #f5f5eadd 72%, #f5f5eab5),
+    var(--fg-mark) right .5rem bottom .3rem / auto 79% no-repeat, #edead2;
+}
+#asset-checkup { --fg-mark: url('../assets/objects/health-kit.webp'); }
+#asset-review-editor { --fg-mark: url('../assets/objects/receipt-seal.webp'); }
+#account-add :is(.account-add-card, .account-add-summary-dock), #assets .assets-metrics-strip {
+  border-color: var(--fg-rule); background-color: var(--fg-page);
+}
+#plans :is(#plan-wishes, #plan-payments), #goal-detail .wish-postcard, #payment-editor .plan-detail-card,
+#wish-archive .wish-archive-card, #payment-plans .pp-cockpit-card {
+  background-color: var(--fg-page); border-color: #c9ccb4; box-shadow: var(--t2-shadow-soft);
+}
+#plans :is(#plan-wishes-title, #plan-payments-title)::before {
+  content: ""; display: inline-block; width: 1.45em; height: 1.45em; margin-inline-end: .22em;
+  vertical-align: -.33em; background: url('../assets/objects/wish-jar.webp') center / contain no-repeat;
+}
+#plans #plan-payments-title::before { background-image: url('../assets/objects/date-stand.webp'); }
+#plans [onclick*="'rent'"], [data-pp-preset="rent"] { --fg-preset: url('../assets/category-icons/rent.png'); }
+#plans [onclick*="'utilities'"], [data-pp-preset="utilities"] { --fg-preset: url('../assets/category-icons/water-bill.png'); }
+#plans [onclick*="'phone'"] { --fg-preset: url('../assets/category-icons/phone.png'); }
+#plans [onclick*="'internet'"] { --fg-preset: url('../assets/category-icons/internet.png'); }
+#plans [onclick*="'subscription'"], [data-pp-preset="subscription"] { --fg-preset: url('../assets/category-icons/subscription.png'); }
+[data-pp-preset="property"] { --fg-preset: url('../assets/category-icons/property.png'); }
+[data-pp-preset="investment"] { --fg-preset: url('../assets/category-icons/investing.png'); }
+[data-pp-preset="salary"] { --fg-preset: url('../assets/category-icons/salary.png'); }
+#plans .plan-presets .plan-pill > span[aria-hidden="true"], .pp-preset-chip[data-pp-preset] > span[aria-hidden="true"] {
+  display: inline-block; width: 1.15rem; height: 1.15rem; font-size: 0;
+  vertical-align: middle; background: var(--fg-preset) center / contain no-repeat;
+}
+#wish-savings { --ws-stage-bg: var(--t2-surface-peach); }
+#milestones { --ms-stage-bg: var(--t2-surface-peach); }
+#credit-cycles { --fg-mark: url('../assets/credit.webp'); }
+#reimbursements { --fg-mark: url('../assets/objects/receipt-seal.webp'); }
+#payment-plans, #payment-editor, #cashflow-calendar { --fg-mark: url('../assets/objects/date-stand.webp'); }
+#installments { --fg-mark: url('../assets/installment.webp'); }
+#gear-studio { --fg-mark: url('../assets/gear.webp'); }
+#cooling-pool { --fg-mark: url('../assets/cooling.webp'); }
+#shared-aa { --fg-mark: url('../assets/aa.webp'); }
+#social-ledger { --fg-mark: url('../assets/iou.webp'); }
+#active-hub .ah-pano-hero, #pending-hub .ph-cockpit, #shared-aa .aa-hero-sheet, #cooling-pool .cp-onboard-card,
+#social-ledger .sl-summary-panel, #gear-studio .gs-deck-sheet, #installments .ia-deck-sheet,
+#reimbursements .rb-empty-stage, #cashflow-calendar .cc-stage-hero, #milestones .t2-ms-shelf-card,
+#ledger-books .ca-empty-box, #credit-cycles .cc-stage-card, #annual-bill .ab-sheet-card {
+  background-color: var(--fg-page); border-color: var(--fg-rule);
+}
+
+/* The guild lodge: identity, journals, member token, correspondence, privacy and import. */
+#settings .profile-account {
+  background: linear-gradient(90deg, #f7f9ebfa 18%, #f7f9ebd9 67%, #f7f9eb5c),
+    url('../assets/forest-clearing.webp') right 73% / cover no-repeat, #e3eddf;
+  border-color: var(--fg-rule); box-shadow: inset .15rem 0 #a9bb8a;
+}
+#settings .profile-section { border-color: var(--fg-rule); background: var(--fg-page); }
+#settings .fg-menu-art { background: transparent; border: 0; box-shadow: none; }
+#settings .fg-menu-art img { display: block; width: 100%; height: 100%; object-fit: contain; }
+#settings .profile-membership, #account-profile .account-profile-membership {
+  background-color: #365948; color: #fff3ca; border-color: #b8995b;
+}
+#global-search .gs-peek-card, #bill-search .bs-ask-hero, #help-feedback .hf-hero-card,
+#import .import-hero-stage, #backup-center .import-hero-stage, #data-privacy .dp-hero-card, #privacy-lock .privacy-hero-card,
+#vip-benefits .vip-trial-banner, #about-app .ab-hero-stage, #memory-gallery .ml-polaroid-card {
+  background-color: #f6f5e6; border-color: var(--fg-rule);
+}
+#account-profile .account-profile-membership {
+  background-image: url('../assets/vip-damask.svg'), linear-gradient(110deg, #355445, #465d4b);
+  background-position: right center, center; background-size: auto 100%, cover; background-repeat: no-repeat;
+}
+#themes .t2-hero-layout, #theme-preview[data-preview-theme="theme-forest-guild"] .t2-device-stage {
+  background: linear-gradient(132deg, #eff5e8e8, #fbf8e7ab), url('../assets/forest-clearing.webp') center / cover no-repeat;
+}
+
+/* Receipt sheets and index cards. The stateful picker remains responsible for all values. */
+html[data-ledger-theme="theme-forest-guild"] dialog::backdrop { background: var(--t2-scrim); backdrop-filter: none; }
+html[data-ledger-theme="theme-forest-guild"] #sheet,
+html[data-ledger-theme="theme-forest-guild"] :is(.sheet-body, .sheet-panel, .selection-list) {
+  background-color: var(--fg-page); color: var(--fg-ink); border-color: var(--fg-rule);
+}
+#sheet .sheet-heading {
+  background: linear-gradient(100deg, #f2f5e8 15%, #faf8e9f5 68%, #faf8e9a8),
+    url('../assets/objects/bookmark.svg') right 14% top / auto 88% no-repeat, #ebedda;
+  border-bottom-color: #d4dac7;
+}
+#sheet .month-grid-picker { --mp-paper: var(--fg-page); --mp-accent: var(--fg-leaf); --mp-line: var(--fg-rule); }
+#sheet .month-grid-cell { border-color: #d7ddc9; }
+#sheet .month-grid-cell.is-selected, #sheet .month-grid-cell[aria-pressed="true"] {
+  border-color: #42654e; background: #456d52; color: #fffdf2; box-shadow: inset .13rem 0 #a4bd8c;
+}
+#sheet :is(.selection-list, .category-icon-picker, .month-grid-picker) :focus-visible { outline-color: var(--fg-leaf); }
+html[data-ledger-theme="theme-forest-guild"] .empty-state::before,
+html[data-ledger-theme="theme-forest-guild"] #ledger .empty-state::before {
+  content: ""; display: block; position: static; width: 5.4rem; height: 3.6rem; margin: 0 auto .35rem;
+  border: 0; border-radius: 0; box-shadow: none;
+  background: transparent url('../assets/empty.webp') center / contain no-repeat;
+  background-image: image-set(url('../assets/empty-1x.webp') 1x, url('../assets/empty.webp') 2x);
+}
+html[data-ledger-theme="theme-forest-guild"] [data-fg-chapter] [role="alert"]:not(:empty) {
+  border-inline-start-color: #b9654c; color: #95412d;
+}
+html[data-ledger-theme="theme-forest-guild"] :is(.lb-error-card, .aa-error-card, .cc-error-card,
+  .bs-state-card.is-error, .ml-error-card, .sl-error-sheet, .gs-error-sheet, .hub-error) {
+  background-color: #fcf2e9; border-color: #dbb8a6;
+}
+#ledger-books .lb-error-card::before, #bill-search .bs-state-card.is-error::before,
+#memory-gallery .ml-error-card::before {
+  content: ""; display: block; width: 3rem; height: 2.4rem; margin-block-end: .22rem;
+  background: url('../assets/objects/error-mark.webp') center / contain no-repeat; pointer-events: none;
+}
+html[data-ledger-theme="theme-forest-guild"] .toast {
+  background: #334e3e; color: #fffdf1; border: 1px solid #aeae7e;
+}
+.fg-posted-seal { width: 1.55em; height: 1.5em; margin-inline-end: .3em; object-fit: contain; vertical-align: middle; }
+/* First-use creates its own dialog after the shell. Never replace an uploaded picture. */
+#first-use img[src="themes/theme-2/assets/app-icon.webp"] { content: url('../assets/app-icon.webp'); }
+#first-use img[src="themes/theme-2/assets/smart-capsule-clay.webp"] { content: url('../assets/smart-capsule-clay.webp'); }
+#first-use img[src="themes/theme-2/assets/category-icons/coffee.png"] { content: url('../assets/category-icons/coffee.png'); }
+#first-use img[src="themes/theme-2/assets/privacy-shield.webp"] { content: url('../assets/privacy-shield.webp'); }
+#first-use img[src="themes/theme-2/assets/first-use-purse.webp"] { content: url('../assets/first-use-purse.webp'); }
+#first-use img[src="themes/theme-2/assets/first-use-mark.webp"] { content: url('../assets/first-use-mark.webp'); }
+#first-use img[src="themes/theme-2/assets/first-use-lunch.webp"] { content: url('../assets/first-use-lunch.webp'); }
+#first-use img[src="themes/theme-2/assets/wish-jar-clay.webp"] { content: url('../assets/wish-jar-clay.webp'); }
+@media (prefers-reduced-motion: no-preference) {
+  .fg-posted-seal { animation: fg-imprint 155ms ease-out both; }
+  @keyframes fg-imprint { from { transform: translateY(-.14em) rotate(-7deg); opacity: .5; } to { transform: none; opacity: 1; } }
+}

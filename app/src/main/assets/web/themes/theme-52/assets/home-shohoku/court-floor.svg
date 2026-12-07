@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="woodBase" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e5bc86"/>
+      <stop offset="50%" stop-color="#deb379"/>
+      <stop offset="100%" stop-color="#d5a568"/>
+    </linearGradient>
+    <pattern id="planks" width="180" height="31" patternUnits="userSpaceOnUse">
+      <rect width="180" height="15.5" fill="#e6be88" fill-opacity=".28"/>
+      <rect y="15.5" width="180" height="15.5" fill="#cf9c5e" fill-opacity=".18"/>
+      <path d="M0 15.5h180M0 31h180M62 0v15.5M142 15.5V31" fill="none" stroke="#b37f46" stroke-width="1.1" opacity=".42"/>
+      <path d="M12 7q22-1.6 44 0M84 9q26 1.6 58 0M24 23q34-1.6 76 0" fill="none" stroke="#f6dcb4" stroke-width="1" opacity=".35"/>
+    </pattern>
+  </defs>
+  <rect width="720" height="310" fill="url(#woodBase)"/>
+  <rect width="720" height="310" fill="url(#planks)"/>
+  <!-- Court painted white lines -->
+  <g fill="none" stroke="#fff6e6" stroke-width="4.2" opacity=".86" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Center line & jump circle -->
+    <line x1="360" y1="0" x2="360" y2="310"/>
+    <circle cx="360" cy="155" r="54"/>
+    <!-- Left 3-point arc & free-throw key -->
+    <path d="M0 24 C 148 24, 232 78, 232 155 C 232 232, 148 286, 0 286"/>
+    <rect x="-4" y="96" width="150" height="118" fill="#d39e60" fill-opacity=".24"/>
+    <path d="M146 96 A 59 59 0 0 1 146 214"/>
+    <!-- Right 3-point arc & free-throw key -->
+    <path d="M720 24 C 572 24, 488 78, 488 155 C 488 232, 572 286, 720 286"/>
+    <rect x="574" y="96" width="150" height="118" fill="#d39e60" fill-opacity=".24"/>
+    <path d="M574 96 A 59 59 0 0 0 574 214"/>
+  </g>
+</svg>

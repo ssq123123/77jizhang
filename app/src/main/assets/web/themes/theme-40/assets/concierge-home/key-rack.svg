@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 264" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="rackPink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#efb9c1"/>
+      <stop offset="18%" stop-color="#f4c7ce"/>
+      <stop offset="100%" stop-color="#eebec6"/>
+    </linearGradient>
+    <linearGradient id="pilasterBlue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9cb7d9"/>
+      <stop offset="50%" stop-color="#b6cde9"/>
+      <stop offset="100%" stop-color="#8faad0"/>
+    </linearGradient>
+    <g id="hook">
+      <circle cx="0" cy="12" r="5.5" fill="#d3ab62" stroke="#231219" stroke-width="1.8"/>
+      <path d="M0 2 V13.5" stroke="#231219" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M0 3.5 V12.5" stroke="#f6dc9f" stroke-width="1" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <!-- Top cornice bar -->
+  <rect x="0" y="0" width="768" height="8" fill="#a5bfe0" stroke="#211118" stroke-width="2"/>
+  <!-- Left & right powder-blue pilasters -->
+  <rect x="0" y="8" width="42" height="246" fill="#ecc0c8" stroke="#211118" stroke-width="2"/>
+  <rect x="0" y="24" width="30" height="96" fill="url(#pilasterBlue)" stroke="#211118" stroke-width="2"/>
+  <rect x="4" y="31" width="21" height="82" fill="#c4d8f0" stroke="#536b8a" stroke-width="1.2"/>
+  <rect x="0" y="140" width="30" height="98" fill="url(#pilasterBlue)" stroke="#211118" stroke-width="2"/>
+  <rect x="4" y="147" width="21" height="84" fill="#c4d8f0" stroke="#536b8a" stroke-width="1.2"/>
+
+  <rect x="726" y="8" width="42" height="246" fill="#ecc0c8" stroke="#211118" stroke-width="2"/>
+  <rect x="738" y="24" width="30" height="96" fill="url(#pilasterBlue)" stroke="#211118" stroke-width="2"/>
+  <rect x="743" y="31" width="21" height="82" fill="#c4d8f0" stroke="#536b8a" stroke-width="1.2"/>
+  <rect x="738" y="140" width="30" height="98" fill="url(#pilasterBlue)" stroke="#211118" stroke-width="2"/>
+  <rect x="743" y="147" width="21" height="84" fill="#c4d8f0" stroke="#536b8a" stroke-width="1.2"/>
+
+  <!-- Main 5x2 pigeonhole interior (x=42..726, width=684 -> 5 cols of 136.8; y=8..254, height=246 -> 2 rows of 123) -->
+  <rect x="42" y="8" width="684" height="246" fill="url(#rackPink)" stroke="#211118" stroke-width="2.2"/>
+  <!-- Vertical pigeonhole bevel dividers -->
+  <g stroke-width="2.2">
+    <line x1="178.8" y1="8" x2="178.8" y2="254" stroke="#d5a0aa"/>
+    <line x1="181" y1="8" x2="181" y2="254" stroke="#fae1e5"/>
+    <line x1="315.6" y1="8" x2="315.6" y2="254" stroke="#d5a0aa"/>
+    <line x1="317.8" y1="8" x2="317.8" y2="254" stroke="#fae1e5"/>
+    <line x1="452.4" y1="8" x2="452.4" y2="254" stroke="#d5a0aa"/>
+    <line x1="454.6" y1="8" x2="454.6" y2="254" stroke="#fae1e5"/>
+    <line x1="589.2" y1="8" x2="589.2" y2="254" stroke="#d5a0aa"/>
+    <line x1="591.4" y1="8" x2="591.4" y2="254" stroke="#fae1e5"/>
+    <!-- Horizontal mid shelf -->
+    <line x1="42" y1="130" x2="726" y2="130" stroke="#d19ba5" stroke-width="2.6"/>
+    <line x1="42" y1="132.5" x2="726" y2="132.5" stroke="#fbe3e7" stroke-width="2"/>
+  </g>
+  <!-- 10 Brass Key Hooks centered in each cell -->
+  <use href="#hook" x="110.4" y="10"/>
+  <use href="#hook" x="247.2" y="10"/>
+  <use href="#hook" x="384.0" y="10"/>
+  <use href="#hook" x="520.8" y="10"/>
+  <use href="#hook" x="657.6" y="10"/>
+  <use href="#hook" x="110.4" y="133"/>
+  <use href="#hook" x="247.2" y="133"/>
+  <use href="#hook" x="384.0" y="133"/>
+  <use href="#hook" x="520.8" y="133"/>
+  <use href="#hook" x="657.6" y="133"/>
+
+  <!-- Bottom stepped cornice sill -->
+  <rect x="0" y="254" width="768" height="10" fill="#a8c1e0" stroke="#211118" stroke-width="2"/>
+</svg>

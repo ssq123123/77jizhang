@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 44" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="plateCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf6ec"/>
+      <stop offset="30%" stop-color="#ebe3d3"/>
+      <stop offset="85%" stop-color="#d7cbb6"/>
+      <stop offset="100%" stop-color="#bfb097"/>
+    </linearGradient>
+  </defs>
+  <polygon points="9,2 211,2 218,9 218,35 211,42 9,42 2,35 2,9" fill="url(#plateCream)" stroke="#3f372d" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="10,4.8 210,4.8 215.2,10 215.2,34 210,39.2 10,39.2 4.8,34 4.8,10" fill="none" stroke="rgba(255,255,255,0.72)" stroke-width="1.2"/>
+  <circle cx="7.5" cy="22" r="1.7" fill="#9e927f" stroke="#3f372d" stroke-width="0.85"/>
+  <circle cx="212.5" cy="22" r="1.7" fill="#9e927f" stroke="#3f372d" stroke-width="0.85"/>
+</svg>

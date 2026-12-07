@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 226" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="hudBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7fcff"/>
+      <stop offset="60%" stop-color="#eff8fe"/>
+      <stop offset="100%" stop-color="#e5f3fd"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="698" height="224" rx="16" fill="url(#hudBg)" stroke="#cde3f6" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+  <rect x="3" y="3" width="694" height="220" rx="14" fill="none" stroke="#ffffff" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
+  <g stroke="#78cae6" stroke-width="1.5" stroke-linecap="round" fill="none" vector-effect="non-scaling-stroke">
+    <!-- 4 Corner HUD Brackets -->
+    <path d="M12 23 V12 H23 M677 12 H688 V23 M12 203 V214 H23 M677 214 H688 V203"/>
+    <!-- Top & Bottom T-Ticks at 20%, 40%, 60%, 80% -->
+    <path d="M134 12 H148 M141 12 V20 M273 12 H287 M280 12 V20 M413 12 H427 M420 12 V20 M552 12 H566 M559 12 V20"/>
+    <path d="M134 214 H148 M141 206 V214 M273 214 H287 M280 206 V214 M413 214 H427 M420 206 V214 M552 214 H566 M559 206 V214"/>
+    <!-- Left & Right Mid T-Ticks -->
+    <path d="M12 110 V124 M12 117 H20 M688 110 V124 M680 117 H688"/>
+    <!-- 4 Interior Crosshairs (+) -->
+    <path d="M132 117 H150 M141 108 V126"/>
+    <path d="M271 117 H289 M280 108 V126"/>
+    <path d="M411 117 H429 M420 108 V126"/>
+    <path d="M550 117 H568 M559 108 V126"/>
+  </g>
+</svg>

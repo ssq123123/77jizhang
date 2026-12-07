@@ -1,0 +1,134 @@
+/* The art follows the business section. Attached covers, photos, amounts and state badges remain controller-owned. */
+#budget-center { --ccv-emblem: url("assets/services/budget.webp"); }
+#ledger-books { --ccv-emblem: url("assets/services/books.webp"); }
+#shared-aa { --ccv-emblem: url("assets/services/aa.webp"); }
+#reimbursements { --ccv-emblem: url("assets/services/reimburse.webp"); }
+#social-ledger { --ccv-emblem: url("assets/services/iou.webp"); }
+#installments { --ccv-emblem: url("assets/services/installment.webp"); }
+#payment-plans,#payment-editor { --ccv-emblem: url("assets/services/subscriptions.webp"); }
+#wish-savings,#goal-editor,#goal-detail,#wish-archive { --ccv-emblem: url("assets/services/wishes.webp"); }
+#cashflow-calendar { --ccv-emblem: url("assets/services/calendar.webp"); }
+#gear-studio { --ccv-emblem: url("assets/services/gear.webp"); }
+#credit-cycles { --ccv-emblem: url("assets/services/credit.webp"); }
+#cooling-pool { --ccv-emblem: url("assets/services/cooling.webp"); }
+#stats,#expense-category,#trend { --ccv-emblem: url("assets/services/stats.webp"); }
+#assets,#account-add { --ccv-emblem: url("assets/objects/vault-pet.webp"); }
+#asset-checkup,#asset-review-editor { --ccv-emblem: url("assets/assets-checkup-clay.webp"); }
+#active-hub,#pending-hub { --ccv-emblem: url("assets/objects/crystal-receipt.webp"); }
+#monthly-review,#annual-bill,#memory-gallery { --ccv-emblem: url("assets/objects/case.webp"); }
+#invite-hub,#vip-benefits,#vip-plans { --ccv-emblem: url("assets/objects/crystal.svg"); }
+#import,#backup-center { --ccv-emblem: url("assets/services/books.webp"); }
+#recognition-settings,#screenshot-review,#smart-entry { --ccv-emblem: url("assets/objects/furnace.webp"); }
+#help-feedback,#support-ticket-detail,#about-app,#about-updates,#about-licenses-page { --ccv-emblem: url("assets/objects/alchemist.webp"); }
+#data-privacy,#privacy-lock { --ccv-emblem: url("assets/category-icons/insurance.png"); }
+#global-search,#bill-search { --ccv-emblem: url("assets/objects/camera.webp"); }
+#milestones { --ccv-emblem: url("assets/services/gear.webp"); }
+html[data-ledger-theme="theme-changan-crystal-vault"] :is(#budget-center,#ledger-books,#shared-aa,#reimbursements,#social-ledger,#installments,#payment-plans,#payment-editor,#wish-savings,#goal-editor,#goal-detail,#wish-archive,#cashflow-calendar,#gear-studio,#credit-cycles,#cooling-pool,#stats,#expense-category,#trend,#assets,#account-add,#asset-checkup,#asset-review-editor,#active-hub,#pending-hub,#monthly-review,#annual-bill,#memory-gallery,#invite-hub,#vip-benefits,#vip-plans,#import,#backup-center,#recognition-settings,#screenshot-review,#smart-entry,#help-feedback,#support-ticket-detail,#about-app,#about-updates,#about-licenses-page,#data-privacy,#privacy-lock,#global-search,#bill-search,#milestones) header h1::before {
+  display: inline-block; width: 1.36em; height: 1.32em; margin-inline-end: .23em; vertical-align: -.32em;
+  content: ""; background: var(--ccv-emblem) center/contain no-repeat; pointer-events: none;
+}
+#budget-center :is(.bc-hero-card,.bc-pocket-sheet,.bc-rank-sheet,.bc-rhythm-sheet,.bc-history-sheet,.bc-bills-sheet),
+#assets :is(.assets-hero-grid,.assets-analysis-panel,.assets-empty-card),#asset-checkup .asset-checkup-card,#account-add .account-add-card {
+  border: 1px solid #d8bc92; background: url("assets/gold-filigree.svg") right top/10rem auto no-repeat,var(--ccv-lacquer); box-shadow: var(--ccv-trim);
+}
+#budget-center .bc-hero-stage { background: linear-gradient(114deg,#edf7ef 0%,#fff9ec 71%,#f6e6eb); }
+#budget-center :is(.bc-pocket-card,.bc-recon-banner), #sheet :is(.bc-money-stage,.bc-rebalance-panel,.bc-safe-result-card) {
+  border-color: #c8c5a5; box-shadow: inset .14rem 0 #9fbca8,var(--ccv-trim);
+}
+#assets .assets-summary-pair, #asset-checkup .asset-checkup-header { border-color: #cab9ce; }
+#account-add .account-balance,#asset-review-editor :is(.voucher-card,.assets-analysis-panel) { border-color: var(--ccv-gold); background-color: var(--ccv-paper); }
+
+/* Gilt ledgers and stamped counterfoils for borrowing, expenses, instalments and claims. */
+:is(#social-ledger .sl-summary-panel,#gear-studio .gs-summary-panel,#installments .ia-summary-panel,#shared-aa .aa-ticket-stage,#shared-aa .aa-hero-sheet,#reimbursements .rb-folio,#ledger-books .lb-detail-hero-card) {
+  border: 1px solid #d7b591; background: url("assets/gold-filigree.svg") right top/12rem auto no-repeat,var(--ccv-lacquer);
+  box-shadow: inset .17rem 0 #d2af7e,inset .31rem 0 #ffeedb,var(--ccv-trim);
+}
+:is(#social-ledger .sl-deck-sheet,#gear-studio .gs-deck-sheet,#installments .ia-deck-sheet,#shared-aa .aa-content-sheet,#reimbursements .rb-sheet,#ledger-books .lb-detail-card) {
+  border-color: var(--ccv-silk-line); background-color: var(--ccv-paper); box-shadow: var(--ccv-trim);
+}
+:is(.gs-detail-card,.ia-detail-card,.sl-detail-head,.rb-group,.rb-empty-stage,.aa-stage-sheet,.s3-form-sheet,.s3-collab-panel) { border-color: #dfc8ad; }
+#reimbursements :is(.rb-group-head,.rb-batch-head),#shared-aa .aa-ticket-head { background-color: #f8ecdf; color: #503846; }
+:is(.rb-stage-section,.rb-row-proofs,.sl-iou-row,.ia-plan-row,.gs-item-row,.aa-bill-row) { border-color: var(--ccv-silk-line); }
+:is(.sl-form-sheet,.sl-sheet-form,.gs-form-sheet,.gs-bill-sheet,.ia-form-sheet,.ia-bill-sheet,.aa-form-sheet,.aa-import-sheet,.rb-sheet-summary,.rb-pdf-card) {
+  background: url("assets/gold-filigree.svg") right top/9rem auto no-repeat,var(--ccv-lacquer); border-color: #d4b08a;
+}
+:is(.sl-line-field,.sl-sheet-field,.gs-line-field,.ia-line-field,.aa-line-field,.rb-field-head) { border-color: #e3cebc; }
+
+/* Treasury: violet crystal wishes, celadon timetables, rose-gold budget and credit seals. */
+#plans #plan-wishes-title::before, #plans #plan-payments-title::before {
+  content: ""; display: inline-block; width: 1.45em; height: 1.42em; margin-inline-end: .18em; vertical-align: -.31em;
+  background: url("assets/services/wishes.webp") center/contain no-repeat; pointer-events: none;
+}
+#plans #plan-payments-title::before { background-image: url("assets/services/calendar.webp"); }
+#plans .budget-heading { flex-wrap: wrap; column-gap: .55rem; }
+#plans .plan-heading-actions { margin-inline-start: auto; }
+#plans .plan-goal,#wish-savings :is(.ws-sheet,.ws-vault-sheet),#goal-detail .wish-postcard,#wish-archive .wish-archive-card,
+#goal-editor .wish-editor-stage {
+  border-color: #cfb1cf; background: url("assets/gold-filigree.svg") right top/10rem auto no-repeat,linear-gradient(120deg,#fffcf9,#fff8f2 66%,#f8ecf8);
+  box-shadow: inset .12rem 0 #d8b6dc,var(--ccv-trim);
+}
+#plans #plan-payments,#payment-plans :is(.pp-cockpit-card,.pp-ledger-sheet),#payment-editor .payment-editor-card,
+#cashflow-calendar .cc-stage {
+  border-color: #c2ccb1; background: url("assets/gold-filigree.svg") right top/10rem auto no-repeat,linear-gradient(120deg,#fcfff9,#fffaf0 75%,#f1ece3);
+  box-shadow: inset .12rem 0 #aec7b7,var(--ccv-trim);
+}
+#cashflow-calendar .cc-stage-hero,#payment-plans .pp-cockpit-stage { border-color: #c7d3b9; }
+#plans [onclick*="'rent'"],[data-pp-preset="rent"] { --ccv-preset: url("assets/category-icons/rent.png"); }
+#plans [onclick*="'utilities'"],[data-pp-preset="utilities"] { --ccv-preset: url("assets/category-icons/water-bill.png"); }
+#plans [onclick*="'phone'"],[data-pp-preset="phone"] { --ccv-preset: url("assets/category-icons/phone.png"); }
+#plans [onclick*="'internet'"],[data-pp-preset="internet"] { --ccv-preset: url("assets/category-icons/internet.png"); }
+#plans [onclick*="'subscription'"],[data-pp-preset="subscription"] { --ccv-preset: url("assets/category-icons/subscription.png"); }
+[data-pp-preset="property"] { --ccv-preset: url("assets/category-icons/property.png"); }
+[data-pp-preset="investment"] { --ccv-preset: url("assets/category-icons/investing.png"); }
+[data-pp-preset="salary"] { --ccv-preset: url("assets/category-icons/salary.png"); }
+#plans .plan-presets .plan-pill > span[aria-hidden="true"],.pp-preset-chip[data-pp-preset] > span[aria-hidden="true"] {
+  display: inline-block; width: 1.2em; height: 1.2em; vertical-align: -.22em; color: transparent; background: var(--ccv-preset) center/contain no-repeat;
+}
+#credit-cycles :is(.cc-wallet-card,.cc-dock-panel,.cc-other-panel),#cooling-pool :is(.cp-onboard-card,.cp-cockpit-stage,.cp-victory-sheet),
+#cashflow-calendar :is(.cc-mint-stamp-card,.cc-calm-empty) { border-color: #d0b5c2; box-shadow: var(--ccv-trim); }
+#cooling-pool .cp-onboard-hero { background: url("assets/gold-filigree.svg") right top/10rem auto no-repeat,linear-gradient(124deg,#fbf6ff,#fff9ef); }
+:is(.cp-editor-stage,.cp-sheet-card,.cc-repay-sheet,.pp-detail-sheet,.pp-confirm-form,.wish-rhythm-well) { background-color: var(--ccv-paper); border-color: var(--ccv-silk-line); }
+#stats :is(.stats-card,.stats-overview-window),.trend-month-card,.expense-category-summary,.expense-category-breakdown,
+#monthly-review :is(.mr2-card,.mr2-header),#annual-bill :is(.ab-hero-stage,.ab-sheet-card) {
+  border-color: #d7bca1; background: url("assets/gold-filigree.svg") right top/9rem auto no-repeat,var(--ccv-lacquer); box-shadow: var(--ccv-trim);
+}
+
+/* Palace residence and service desks. Privilege badges retain their actual state. */
+#settings .profile-account {
+  border: 1px solid #cca671;
+  background: linear-gradient(100deg,#fff9f3f5 28%,#fffaf1d6 72%,#fff5edd6),url("assets/market-sky.webp") center/cover;
+  box-shadow: inset 0 0 0 2px #fffcf3,inset 0 0 0 3px #ecd2a8,0 2px 5px #664c5921;
+}
+#settings .profile-section { background: var(--ccv-lacquer); border-color: #dfcdbb; box-shadow: var(--ccv-trim); }
+#settings .ccv-profile-tool { background: none; border: none; box-shadow: none; }
+#settings .ccv-profile-tool img { width: 100%; height: 100%; object-fit: contain; pointer-events: none; }
+#settings .profile-membership-control { color: white; background: var(--ccv-seal); }
+#settings #profile-theme { grid-template-columns: var(--profile-icon-col) max-content minmax(0,1fr); }
+#settings #profile-theme :is(.profile-tool-tail,#profile-theme-name) { min-width: 0; max-width: 100%; }
+#settings #profile-theme-name { font-size: clamp(.7rem,3.15vw,.88rem); white-space: normal; line-height: 1.25; }
+#account-profile .account-profile-membership { background: url("assets/vip-damask.svg") right center/auto 100% no-repeat,linear-gradient(126deg,#53374e,#3e354f 75%,#59415f); }
+:is(.vip-card,.vip-panel,.ap-identity-card,.dp-hero-card,.sc-hero-card,.hf-hero-card,.hf-white-card,.ab-chapter-card,.ab-release-card,
+    .ih-redeemed-banner,.ml-ticket-card,.ml-empty-card,.t2-ms-hero,.ar-hero,.ah-pano-hero,.ph-stage,.bs-ask-hero,.gs-ask-stage,.se-input-stage,.gs-peek-card) {
+  border-color: #dcc4a6; box-shadow: var(--ccv-trim);
+}
+:is(.dp-hero-card,.hf-detail-summary,.sc-showcase-stage,.ar-sheet-panel,.import-hero-stage,.import-step-card,.se-parsed-hero,.gs-sheet,.bs-foot-card) {
+  background: url("assets/gold-filigree.svg") right top/9rem auto no-repeat,var(--ccv-lacquer);
+}
+#themes,#theme-preview { --t2-coastal-canvas: var(--ccv-page); }
+
+/* Keep a failed book read actionable. A broken read is never drawn as an empty purse. */
+#plans #plan-wish-summary:empty { visibility: hidden; }
+#plans #plans-error:not([hidden]), #home #hub-data-error:not([hidden]) > .hub-error {
+  display: grid; grid-template-columns: auto minmax(0,1fr) auto; align-items: center; gap: .62rem;
+  margin-block: .32rem .6rem; padding: .78rem .68rem; border: 1px solid #d4b292; border-inline-start: .2rem solid #b84e40;
+  border-radius: .95rem; background: url("assets/gold-filigree.svg") right top/8rem auto no-repeat,var(--ccv-lacquer);
+  color: var(--t2-danger-ink); box-shadow: var(--ccv-trim);
+}
+#plans #plans-error::before, #home #hub-data-error > .hub-error::before {
+  content: ""; inline-size: clamp(2.5rem,14vw,4.7rem); aspect-ratio: 1.25;
+  background: url("assets/objects/vault-pet.webp") center/contain no-repeat; pointer-events: none;
+}
+#plans #plans-error button, #home #hub-data-error > .hub-error button {
+  min-height: 2.75rem; margin: 0; padding: .35rem .85rem; border: 1px solid #e4bcab; border-radius: 999px;
+  color: var(--t2-danger-ink); background: #fff4ed; box-shadow: inset 0 1px white;
+}

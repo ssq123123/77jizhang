@@ -1,0 +1,15 @@
+<resources>
+    <style name="AtticTandemTheme" parent="ThemeTwoAppTheme">
+        <item name="android:colorAccent">#AC3C29</item>
+        <item name="android:windowBackground">#FAF3E9</item>
+        <item name="android:statusBarColor">#F4E2CE</item>
+        <item name="android:navigationBarColor">#F4E2CE</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="AtticTandemAlert" parent="ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#295675</item>
+        <item name="android:colorBackground">#FFFBF5</item>
+        <item name="android:textColorPrimary">#2D241E</item>
+    </style>
+</resources>

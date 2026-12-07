@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 56" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="capMetal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#686058"/>
+      <stop offset="22%" stop-color="#b8aba0"/>
+      <stop offset="48%" stop-color="#7c736b"/>
+      <stop offset="78%" stop-color="#48423e"/>
+      <stop offset="100%" stop-color="#262321"/>
+    </linearGradient>
+    <linearGradient id="capRing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9aa3b0"/>
+      <stop offset="45%" stop-color="#dce3ec"/>
+      <stop offset="100%" stop-color="#3c424c"/>
+    </linearGradient>
+    <linearGradient id="glassSpec" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.52"/>
+      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer cylindrical glass wall border & subtle bottom reflection -->
+  <rect x="18" y="6" width="624" height="44" rx="12" fill="none" stroke="#8a95a5" stroke-opacity="0.55" stroke-width="1.8"/>
+  <rect x="22" y="10" width="616" height="12" rx="6" fill="url(#glassSpec)"/>
+  <line x1="26" y1="46.5" x2="634" y2="46.5" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <!-- Subtle glass gauge ticks -->
+  <g stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.2">
+    <line x1="172" y1="8" x2="172" y2="17"/>
+    <line x1="330" y1="8" x2="330" y2="20"/>
+    <line x1="488" y1="8" x2="488" y2="17"/>
+  </g>
+
+  <!-- Left Heavy Bronze-Steel Ribbed End Cap -->
+  <rect x="2" y="3" width="20" height="50" rx="6" fill="url(#capMetal)" stroke="#121418" stroke-width="2"/>
+  <rect x="17" y="4.5" width="7" height="47" rx="2.5" fill="url(#capRing)" stroke="#14171c" stroke-width="1.4"/>
+  <line x1="8" y1="6" x2="8" y2="50" stroke="#231f1d" stroke-width="1.6"/>
+  <line x1="13" y1="6" x2="13" y2="50" stroke="#d5c8bc" stroke-opacity="0.45" stroke-width="1.2"/>
+
+  <!-- Right Heavy Bronze-Steel Ribbed End Cap -->
+  <rect x="638" y="3" width="20" height="50" rx="6" fill="url(#capMetal)" stroke="#121418" stroke-width="2"/>
+  <rect x="636" y="4.5" width="7" height="47" rx="2.5" fill="url(#capRing)" stroke="#14171c" stroke-width="1.4"/>
+  <line x1="652" y1="6" x2="652" y2="50" stroke="#231f1d" stroke-width="1.6"/>
+  <line x1="647" y1="6" x2="647" y2="50" stroke="#d5c8bc" stroke-opacity="0.45" stroke-width="1.2"/>
+</svg>

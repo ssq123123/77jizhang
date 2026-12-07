@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 188" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="woodBase" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e5c193"/>
+      <stop offset="38%" stop-color="#d7ae7b"/>
+      <stop offset="76%" stop-color="#c89a65"/>
+      <stop offset="100%" stop-color="#b5854f"/>
+    </linearGradient>
+    <linearGradient id="orangeInk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff8c1a"/>
+      <stop offset="100%" stop-color="#ea4c06"/>
+    </linearGradient>
+    <radialGradient id="boltHead" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#bcc4ce"/>
+      <stop offset="55%" stop-color="#757e8a"/>
+      <stop offset="100%" stop-color="#3c424c"/>
+    </radialGradient>
+  </defs>
+  <!-- Outer beveled wood plate -->
+  <rect x="2" y="2" width="164" height="184" rx="16" fill="url(#woodBase)" stroke="#241a12" stroke-width="3"/>
+  <rect x="5" y="5" width="158" height="178" rx="13.5" fill="none" stroke="#f7dfc0" stroke-opacity="0.52" stroke-width="1.5"/>
+
+  <!-- Wood plank seams & subtle grain -->
+  <g stroke="#8e6235" stroke-opacity="0.32" stroke-width="1.3" fill="none">
+    <line x1="5" y1="50" x2="163" y2="50"/>
+    <line x1="5" y1="102" x2="163" y2="102"/>
+    <line x1="5" y1="148" x2="163" y2="148"/>
+    <path d="M14,26 Q56,21 98,27 T156,24"/>
+    <path d="M12,74 Q64,80 112,72 T158,76"/>
+    <path d="M16,126 Q52,120 94,127 T154,124"/>
+    <ellipse cx="42" cy="126" rx="11" ry="4.5" stroke-opacity="0.25"/>
+  </g>
+
+  <!-- Glossy Grizzco orange ink drips from top left & right -->
+  <path d="M14,3.5 H52 C49,13 43,14 42,24 C41,34 45,45 39,46 C33,47 35,33 32,25 C29,18 25,31 21,31 C16,31 18,17 14,15 Z"
+        fill="url(#orangeInk)" opacity="0.95"/>
+  <path d="M126,3.5 H156 C158,10 156,22 152,24 C148,26 149,16 145,18 C141,20 144,44 139,45 C134,46 135,22 131,15 C128,10 126,7 126,3.5 Z"
+        fill="url(#orangeInk)" opacity="0.95"/>
+  <circle cx="139" cy="54" r="3" fill="#eb5008"/>
+
+  <!-- Cyan ink splash at bottom right -->
+  <path d="M132,162 C138,153 149,151 154,158 C159,165 155,176 146,178 C137,180 127,171 132,162 Z" fill="#12e0d8" opacity="0.82"/>
+  <path d="M124,174 L156,150 M128,154 L155,175" stroke="#12e0d8" stroke-width="3.2" stroke-linecap="round" opacity="0.78"/>
+
+  <!-- 4 Corner Hex Bolts -->
+  <g stroke="#1c2026" stroke-width="1.4">
+    <polygon points="18,11 23,14 23,20 18,23 13,20 13,14" fill="url(#boltHead)"/>
+    <circle cx="18" cy="17" r="2.1" fill="#2d323a" stroke="none"/>
+    <polygon points="150,11 155,14 155,20 150,23 145,20 145,14" fill="url(#boltHead)"/>
+    <circle cx="150" cy="17" r="2.1" fill="#2d323a" stroke="none"/>
+    <polygon points="18,165 23,168 23,174 18,177 13,174 13,168" fill="url(#boltHead)"/>
+    <circle cx="18" cy="171" r="2.1" fill="#2d323a" stroke="none"/>
+    <polygon points="150,165 155,168 155,174 150,177 145,174 145,168" fill="url(#boltHead)"/>
+    <circle cx="150" cy="171" r="2.1" fill="#2d323a" stroke="none"/>
+  </g>
+</svg>

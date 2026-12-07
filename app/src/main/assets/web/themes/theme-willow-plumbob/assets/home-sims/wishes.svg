@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <filter id="cowSh" x="-16%" y="-14%" width="132%" height="136%">
+      <feDropShadow dx="0" dy="9" stdDeviation="7" flood-color="#2c4e6b" flood-opacity="0.22"/>
+    </filter>
+    <linearGradient id="woodTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2c894"/>
+      <stop offset="100%" stop-color="#cf9658"/>
+    </linearGradient>
+    <linearGradient id="woodRim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a86d34"/>
+      <stop offset="50%" stop-color="#d49859"/>
+      <stop offset="100%" stop-color="#8c5623"/>
+    </linearGradient>
+    <radialGradient id="cowBody" cx="38%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="58%" stop-color="#eef4fa"/>
+      <stop offset="100%" stop-color="#c6d5e3"/>
+    </radialGradient>
+    <radialGradient id="snoutG" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#ffd9e0"/>
+      <stop offset="55%" stop-color="#ffaec0"/>
+      <stop offset="100%" stop-color="#e37d94"/>
+    </radialGradient>
+    <clipPath id="cowClip">
+      <ellipse cx="132" cy="126" rx="68" ry="58"/>
+    </clipPath>
+  </defs>
+  <g filter="url(#cowSh)">
+    <!-- Round Crafted Oak Wooden Base -->
+    <ellipse cx="128" cy="196" rx="82" ry="26" fill="url(#woodRim)"/>
+    <ellipse cx="128" cy="186" rx="82" ry="25" fill="url(#woodTop)" stroke="#fae0bd" stroke-width="2"/>
+    <ellipse cx="128" cy="186" rx="64" ry="16" fill="#be8449" opacity="0.32"/>
+
+    <!-- Four Cute Chubby Ceramic Hooves/Feet -->
+    <ellipse cx="92" cy="178" rx="14" ry="12" fill="#dce6f0"/>
+    <ellipse cx="164" cy="178" rx="14" ry="12" fill="#cfdbe8"/>
+    <ellipse cx="114" cy="184" rx="14" ry="12" fill="#e6eff7"/>
+    <ellipse cx="148" cy="182" rx="14" ry="12" fill="#d7e3ef"/>
+
+    <!-- Plump Ceramic Cow Body -->
+    <ellipse cx="132" cy="126" rx="68" ry="58" fill="url(#cowBody)"/>
+    <!-- Dairy Cow Black/Charcoal Spots Clipped to Body -->
+    <g clip-path="url(#cowClip)" fill="#2d343d">
+      <ellipse cx="162" cy="96" rx="24" ry="18" transform="rotate(22 162 96)"/>
+      <ellipse cx="182" cy="144" rx="22" ry="19" transform="rotate(-15 182 144)"/>
+      <ellipse cx="122" cy="158" rx="18" ry="13" transform="rotate(10 122 158)"/>
+      <circle cx="96" cy="78" r="16"/>
+    </g>
+
+    <!-- Cute Cow Ears & Little Golden Horns -->
+    <ellipse cx="72" cy="82" rx="16" ry="10" transform="rotate(-28 72 82)" fill="#2d343d"/>
+    <ellipse cx="148" cy="78" rx="17" ry="10" transform="rotate(24 148 78)" fill="#f0f5fa" stroke="#ccd9e6" stroke-width="1.5"/>
+    <ellipse cx="148" cy="79" rx="10" ry="5.5" transform="rotate(24 148 79)" fill="#ffb5c5"/>
+    <!-- Little Horns -->
+    <path d="M88 68 C84 52 94 46 100 58 Z" fill="#f2d59b" stroke="#cfa663" stroke-width="1.5"/>
+    <path d="M132 66 C136 50 126 45 120 58 Z" fill="#f2d59b" stroke="#cfa663" stroke-width="1.5"/>
+
+    <!-- Coin Slot on Back with Gold Coin Peeking -->
+    <rect x="128" y="68" width="28" height="6" rx="3" transform="rotate(8 142 71)" fill="#3b4654"/>
+    <path d="M132 69 A12 12 0 0 1 154 71 Z" fill="#ffcc29" stroke="#d98600" stroke-width="1.5"/>
+
+    <!-- Cow Head & Glossy Eyes (Front-Left 3/4) -->
+    <ellipse cx="104" cy="112" rx="44" ry="40" fill="url(#cowBody)"/>
+    <ellipse cx="126" cy="92" rx="12" ry="9" transform="rotate(18 126 92)" fill="#2d343d"/>
+    <!-- Glossy Eyes -->
+    <circle cx="84" cy="102" r="6.2" fill="#1e242b"/>
+    <circle cx="82" cy="100" r="2.2" fill="#ffffff"/>
+    <circle cx="116" cy="104" r="6.5" fill="#1e242b"/>
+    <circle cx="114" cy="102" r="2.2" fill="#ffffff"/>
+
+    <!-- Cute Plump Rosy Pink Snout -->
+    <ellipse cx="94" cy="130" rx="30" ry="21" transform="rotate(-5 94 130)" fill="url(#snoutG)" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.65"/>
+    <ellipse cx="83" cy="128" rx="4.2" ry="5.8" transform="rotate(-10 83 128)" fill="#8c3549"/>
+    <ellipse cx="105" cy="129" rx="4.2" ry="5.8" transform="rotate(10 105 129)" fill="#8c3549"/>
+    <!-- Ceramic Studio Highlight -->
+    <ellipse cx="146" cy="106" rx="18" ry="9" transform="rotate(-24 146 106)" fill="#ffffff" opacity="0.65"/>
+  </g>
+</svg>

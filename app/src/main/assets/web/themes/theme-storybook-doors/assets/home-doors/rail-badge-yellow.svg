@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 44" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="yelTag" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffed69"/>
+      <stop offset="25%" stop-color="#ffd429"/>
+      <stop offset="85%" stop-color="#e3a40d"/>
+      <stop offset="100%" stop-color="#be8206"/>
+    </linearGradient>
+  </defs>
+  <polygon points="9,2 99,2 106,9 106,35 99,42 9,42 2,35 2,9" fill="url(#yelTag)" stroke="#3a2a07" stroke-width="2.3" stroke-linejoin="round"/>
+  <polygon points="10,4.8 98,4.8 103.2,10 103.2,34 98,39.2 10,39.2 4.8,34 4.8,10" fill="none" stroke="rgba(255,255,255,0.58)" stroke-width="1.2"/>
+  <circle cx="7.5" cy="22" r="1.7" fill="#bd850c" stroke="#3a2a07" stroke-width="0.85"/>
+  <circle cx="100.5" cy="22" r="1.7" fill="#bd850c" stroke="#3a2a07" stroke-width="0.85"/>
+</svg>

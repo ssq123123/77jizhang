@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 54">
+  <defs>
+    <linearGradient id="gWood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b8703b"/>
+      <stop offset="48%" stop-color="#874820"/>
+      <stop offset="100%" stop-color="#4f250d"/>
+    </linearGradient>
+    <linearGradient id="gBrass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff0a6"/>
+      <stop offset="55%" stop-color="#dba93b"/>
+      <stop offset="100%" stop-color="#8c6114"/>
+    </linearGradient>
+  </defs>
+  <!-- Sound Block Base -->
+  <ellipse cx="40" cy="45" rx="18" ry="5.5" fill="#4d240e" stroke="#1c0a03" stroke-width="2.2"/>
+  <path d="M22,41.5 C22,45 58,45 58,41.5 L56,38.5 C56,41.5 24,41.5 24,38.5 Z" fill="#7d431e" stroke="#1c0a03" stroke-width="2"/>
+  <ellipse cx="40" cy="38.5" rx="16" ry="4.5" fill="#a86232" stroke="#1c0a03" stroke-width="2"/>
+  <!-- Angled Handle -->
+  <g transform="rotate(-34 30 26)">
+    <rect x="6" y="23" width="34" height="6.5" rx="3" fill="url(#gWood)" stroke="#1c0a03" stroke-width="2.2"/>
+    <!-- Gavel Mallet Head -->
+    <rect x="33" y="12" width="14" height="28" rx="3.5" fill="url(#gWood)" stroke="#1c0a03" stroke-width="2.3"/>
+    <rect x="31.5" y="10.5" width="17" height="4.5" rx="2" fill="#9c592b" stroke="#1c0a03" stroke-width="2"/>
+    <rect x="31.5" y="37.5" width="17" height="4.5" rx="2" fill="#6b3716" stroke="#1c0a03" stroke-width="2"/>
+    <!-- Brass Center Band -->
+    <rect x="37.2" y="12.5" width="5.6" height="27" fill="url(#gBrass)" stroke="#1c0a03" stroke-width="1.6"/>
+  </g>
+</svg>

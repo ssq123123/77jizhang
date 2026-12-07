@@ -1,0 +1,14 @@
+#theme-list .hyrule-cover {
+  position:relative; isolation:isolate; display:flex; align-items:center; overflow:hidden; min-height:8.7rem;
+  text-align:start; padding:.8rem 1rem; border:1px solid #b19955; border-radius:1.2rem;
+  background:#cae8ea url('assets/sky.webp') center 65%/cover; box-shadow:inset 0 0 0 2px #fff5ceaa;
+}
+.hyrule-cover .hyrule-cover-label {
+  position:relative; z-index:1; display:grid; justify-items:start; gap:.25rem; max-width:63%;
+  padding:.5rem .72rem; border:1px solid #c9ad6a; border-radius:.72rem; background:#fffaf0f5; color:#263326;
+}
+.hyrule-cover strong {font:750 1.05rem/1.25 system-ui,sans-serif}
+.hyrule-cover b:not([hidden]) {display:inline-block; color:#205c39; background:#dff0cf; padding:.11rem .46rem; border-radius:1rem; font-size:.7rem}
+.hyrule-cover small {color:#50664c; font-size:.71rem; font-weight:650}
+#theme-list .hyrule-cover img {position:absolute; inset:auto 2% 3% auto; width:37%; max-height:90%; object-fit:contain; pointer-events:none}
+#theme-preview[data-preview-theme="theme-18"] .t2-stage-aura {background:#c5e5e8 url('assets/sky.webp') center/cover}

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <filter id="subSh" x="-16%" y="-14%" width="132%" height="136%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6.5" flood-color="#225078" flood-opacity="0.22"/>
+    </filter>
+    <linearGradient id="woodP" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#dfa366"/>
+      <stop offset="100%" stop-color="#995b24"/>
+    </linearGradient>
+    <linearGradient id="mbG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#dceaf7"/>
+      <stop offset="100%" stop-color="#aec5dc"/>
+    </linearGradient>
+    <linearGradient id="sheetG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="70%" stop-color="#f0f7fe"/>
+      <stop offset="100%" stop-color="#d7e8f7"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#subSh)">
+    <!-- Mailbox Wooden Post -->
+    <rect x="96" y="128" width="22" height="84" rx="5" fill="url(#woodP)"/>
+    <!-- Suburban Mailbox -->
+    <path d="M40 94 C40 66 60 50 84 48 L146 38 C166 36 180 50 180 74 L180 116 L86 142 L40 128 Z" fill="url(#mbG)" stroke="#ffffff" stroke-width="2"/>
+    <path d="M40 94 C40 70 56 56 74 60 C88 64 94 82 94 104 L94 138 L40 124 Z" fill="#52687f" stroke="#e2effa" stroke-width="2.5"/>
+    <!-- Green check envelope peeking -->
+    <g transform="translate(58 106) rotate(-10)">
+      <rect x="-32" y="-20" width="62" height="40" rx="5" fill="#ccf7d7" stroke="#33c452" stroke-width="2"/>
+      <polyline points="-12,1 -2,11 16,-8" fill="none" stroke="#159932" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- Red Flag -->
+    <path d="M122 46 L140 42 L140 62 L129 65 L129 98 L122 100 Z" fill="#eb2f28"/>
+    <circle cx="125.5" cy="98" r="5" fill="#90a6bd" stroke="#ffffff" stroke-width="1.4"/>
+
+    <!-- Floating Crisp Utility Bill Sheet (Front-Right) -->
+    <g transform="translate(166 148) rotate(8)">
+      <path d="M-44,-56 L24,-56 L44,-36 L44,56 C44,61 40,65 35,65 L-35,65 C-40,65 -44,61 -44,56 Z" fill="url(#sheetG)" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round"/>
+      <!-- Folded dog-ear corner -->
+      <path d="M24,-56 L24,-36 L44,-36 Z" fill="#bed8ef"/>
+      <!-- Mini header & bill lines -->
+      <rect x="-30" y="-40" width="38" height="10" rx="5" fill="#3b96f5"/>
+      <rect x="-30" y="-18" width="58" height="6" rx="3" fill="#8ea7bf"/>
+      <rect x="-30" y="-3" width="58" height="6" rx="3" fill="#a8bed4"/>
+      <rect x="-30" y="12" width="58" height="6" rx="3" fill="#a8bed4"/>
+      <rect x="-30" y="27" width="36" height="6" rx="3" fill="#a8bed4"/>
+      <circle cx="22" cy="36" r="11" fill="#29cc47"/>
+      <polyline points="17,36 21,40 28,32" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="sun" x1=".1" y1=".15" x2=".9" y2=".83" gradientUnits="objectBoundingBox">
+      <stop stop-color="#f8ffac"/><stop offset=".46" stop-color="#bdff37"/><stop offset="1" stop-color="#52bc05"/>
+    </linearGradient>
+    <linearGradient id="leaf" x2=".9" y2=".84"><stop stop-color="#b7f01b"/><stop offset="1" stop-color="#267000"/></linearGradient>
+    <linearGradient id="cut" x2=".2" y2="1"><stop stop-color="#88e817"/><stop offset=".52" stop-color="#4caa05"/><stop offset="1" stop-color="#baff31"/></linearGradient>
+    <radialGradient id="caustic"><stop stop-color="#dbff65" stop-opacity=".9"/><stop offset=".53" stop-color="#b4f65a" stop-opacity=".52"/><stop offset="1" stop-color="#75bf3d" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="50" cy="90" rx="40" ry="8" fill="url(#caustic)"/>
+  <ellipse cx="50" cy="90" rx="16" ry="2" fill="#809a52" opacity=".35"/>
+  <path d="M50 2 78 49 50 93 22 49Z" fill="#89cd14" stroke="#f1ffb1" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M50 4 23 49l14-4Z" fill="#a7ee26"/><path d="m50 4-13 41 24 1Z" fill="url(#sun)"/>
+  <path d="m50 4 11 42 16 3Z" fill="url(#leaf)"/>
+  <path d="M23 49 37 45 50 91Z" fill="#448f07"/><path d="M37 45 61 46 50 91Z" fill="url(#cut)"/>
+  <path d="M61 46 77 49 50 91Z" fill="#327e08"/>
+  <path d="m50 6-13 39 24 1" fill="none" stroke="#f7ff9b" stroke-width="1.2" opacity=".94"/>
+  <path d="M61 46 50 89" stroke="#b4f838" fill="none" opacity=".78"/>
+</svg>
+

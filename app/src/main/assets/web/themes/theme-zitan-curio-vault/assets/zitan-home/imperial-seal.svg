@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect x="2" y="2" width="60" height="60" rx="6" fill="#fcf3e1" stroke="#a62c1e" stroke-width="3.2"/>
+  <rect x="6.5" y="6.5" width="51" height="51" rx="3" fill="none" stroke="#b93827" stroke-width="1.4"/>
+  <path d="M32 8v48M8 32h48" stroke="#b93827" stroke-width="1" opacity=".42"/>
+  <g fill="#a62c1e" font-family="'Noto Serif CJK SC','Songti SC','STSong',serif" font-weight="900" font-size="20" text-anchor="middle">
+    <text x="20" y="27">御</text>
+    <text x="44" y="27">宝</text>
+    <text x="20" y="51">宝</text>
+    <text x="44" y="51">印</text>
+  </g>
+</svg>

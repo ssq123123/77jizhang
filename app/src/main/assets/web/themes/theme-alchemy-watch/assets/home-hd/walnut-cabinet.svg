@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 344" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="mahoganyBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2e2118"/>
+      <stop offset="48%" stop-color="#241a13"/>
+      <stop offset="52%" stop-color="#1f1610"/>
+      <stop offset="100%" stop-color="#18110c"/>
+    </linearGradient>
+    <linearGradient id="brassFrame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dec07c"/>
+      <stop offset="35%" stop-color="#b48d44"/>
+      <stop offset="75%" stop-color="#7d5e26"/>
+      <stop offset="100%" stop-color="#573f17"/>
+    </linearGradient>
+    <linearGradient id="brassBracket" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0d493"/>
+      <stop offset="45%" stop-color="#bf964a"/>
+      <stop offset="100%" stop-color="#755621"/>
+    </linearGradient>
+    <radialGradient id="rivetCap" cx="38%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#fff0c2"/>
+      <stop offset="50%" stop-color="#c99f50"/>
+      <stop offset="100%" stop-color="#4f3914"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer Brass Molding & Dark Mahogany Cabinet Box -->
+  <rect x="3" y="3" width="698" height="338" rx="14" fill="url(#mahoganyBody)" stroke="url(#brassFrame)" stroke-width="5"/>
+  <rect x="9" y="9" width="686" height="326" rx="10" fill="none" stroke="#110b07" stroke-width="2.2"/>
+  <rect x="12" y="12" width="680" height="320" rx="8" fill="none" stroke="#856530" stroke-opacity="0.42" stroke-width="1"/>
+
+  <!-- Subtle Horizontal Wood Grain & Center Shelf Divider -->
+  <g stroke="#3d2c20" stroke-opacity="0.32" stroke-width="1.2">
+    <line x1="18" y1="48" x2="686" y2="48"/>
+    <line x1="18" y1="96" x2="686" y2="96"/>
+    <line x1="18" y1="142" x2="686" y2="142"/>
+    <line x1="18" y1="216" x2="686" y2="216"/>
+    <line x1="18" y1="268" x2="686" y2="268"/>
+    <line x1="18" y1="308" x2="686" y2="308"/>
+  </g>
+  <!-- Subtle Shelf Ledge Between Row 1 and Row 2 -->
+  <line x1="16" y1="172" x2="688" y2="172" stroke="#120c08" stroke-opacity="0.65" stroke-width="2"/>
+  <line x1="16" y1="174" x2="688" y2="174" stroke="#473324" stroke-opacity="0.35" stroke-width="1"/>
+
+  <!-- 4 Riveted Antique Brass Corner L-Brackets -->
+  <!-- Top-Left -->
+  <path d="M2,14 Q2,2 14,2 L58,2 L58,15 L17,15 L17,56 L2,56 Z" fill="url(#brassBracket)" stroke="#3b290e" stroke-width="1.5"/>
+  <circle cx="10" cy="10" r="3.4" fill="url(#rivetCap)"/>
+  <circle cx="48" cy="8.5" r="3.1" fill="url(#rivetCap)"/>
+  <circle cx="9.5" cy="46" r="3.1" fill="url(#rivetCap)"/>
+
+  <!-- Top-Right -->
+  <path d="M702,14 Q702,2 690,2 L646,2 L646,15 L687,15 L687,56 L702,56 Z" fill="url(#brassBracket)" stroke="#3b290e" stroke-width="1.5"/>
+  <circle cx="694" cy="10" r="3.4" fill="url(#rivetCap)"/>
+  <circle cx="656" cy="8.5" r="3.1" fill="url(#rivetCap)"/>
+  <circle cx="694.5" cy="46" r="3.1" fill="url(#rivetCap)"/>
+
+  <!-- Bottom-Left -->
+  <path d="M2,330 Q2,342 14,342 L58,342 L58,329 L17,329 L17,288 L2,288 Z" fill="url(#brassBracket)" stroke="#3b290e" stroke-width="1.5"/>
+  <circle cx="10" cy="334" r="3.4" fill="url(#rivetCap)"/>
+  <circle cx="48" cy="335.5" r="3.1" fill="url(#rivetCap)"/>
+  <circle cx="9.5" cy="298" r="3.1" fill="url(#rivetCap)"/>
+
+  <!-- Bottom-Right -->
+  <path d="M702,330 Q702,342 690,342 L646,342 L646,329 L687,329 L687,288 L702,288 Z" fill="url(#brassBracket)" stroke="#3b290e" stroke-width="1.5"/>
+  <circle cx="694" cy="334" r="3.4" fill="url(#rivetCap)"/>
+  <circle cx="656" cy="335.5" r="3.1" fill="url(#rivetCap)"/>
+  <circle cx="694.5" cy="298" r="3.1" fill="url(#rivetCap)"/>
+</svg>

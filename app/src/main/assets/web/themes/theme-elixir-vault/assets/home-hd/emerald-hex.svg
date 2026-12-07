@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28">
+  <defs>
+    <radialGradient id="emGem" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#b8ffcf"/>
+      <stop offset="45%" stop-color="#2ee86c"/>
+      <stop offset="88%" stop-color="#0e9940"/>
+      <stop offset="100%" stop-color="#065e25"/>
+    </radialGradient>
+  </defs>
+  <polygon points="14,2 24,8 24,20 14,26 4,20 4,8" fill="url(#emGem)" stroke="#053d18" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="14,6 20,9.8 20,18.2 14,22 8,18.2 8,9.8" fill="#5cff95" opacity="0.45"/>
+  <polygon points="14,2 24,8 20,9.8 14,6 8,9.8 4,8" fill="#ffffff" opacity="0.58"/>
+</svg>

@@ -1,0 +1,12 @@
+#theme-list .yard-catalog {
+  position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;text-align:start;
+  min-height:8.4rem;padding:1rem 1.1rem;box-sizing:border-box;border-radius:1.1rem;
+  border:1px solid #b3b773;background:#bad76b url('assets/yard-1x.webp') center/cover;
+  box-shadow:inset 0 0 0 2px #fff7ceaa;
+}
+.yard-catalog .yard-title {z-index:1;display:grid;justify-items:start;gap:.24rem;max-width:62%;padding:.53rem .72rem;border:1px solid #cfb976;border-radius:.64rem .84rem .61rem .73rem;background:#fffae7f5;box-shadow:0 2px 0 #61763745;color:#392d1b}
+.yard-catalog strong {font:750 1.04rem/1.24 system-ui,sans-serif}
+.yard-catalog b:not([hidden]) {display:inline-block;padding:.07rem .4rem;border-radius:.4rem;background:#e1efbc;color:#365e2c;font-size:.67rem}
+.yard-catalog small {color:#536b2a;font-size:.7rem;font-weight:650}
+#theme-list .yard-catalog img {position:absolute;right:1%;bottom:4%;width:39%;max-height:88%;object-fit:contain;pointer-events:none}
+#theme-preview[data-preview-theme="theme-14"] .t2-stage-aura {background:#9fc54c url('assets/yard-1x.webp') center/cover}

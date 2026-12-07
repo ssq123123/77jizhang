@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36">
+  <!-- Perfectly circular brass eyelet grommet + tied hemp twine knot -->
+  <circle cx="23" cy="18" r="5.6" fill="#d49e42" stroke="#47260b" stroke-width="1.8"/>
+  <circle cx="23" cy="18" r="2.5" fill="#4f2d12"/>
+  <path d="M21 18 C13 14, 4 15, 2.5 20 C1.5 24.5, 10 26.5, 18 20.5" fill="none" stroke="#43240b" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M21 18 C13 14, 4 15, 2.5 20 C1.5 24.5, 10 26.5, 18 20.5" fill="none" stroke="#e2ba76" stroke-width="1.9" stroke-linecap="round"/>
+  <path d="M14 15.5 C9.5 10.5, 4 11, 2.5 14" fill="none" stroke="#43240b" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M14 15.5 C9.5 10.5, 4 11, 2.5 14" fill="none" stroke="#cfa25c" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

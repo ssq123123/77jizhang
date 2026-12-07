@@ -1,0 +1,20 @@
+#theme-list .bb54-card {
+  position:relative; isolation:isolate; overflow:hidden; display:flex; align-items:center; justify-content:space-between;
+  gap:.65rem; padding:.9rem 1rem .47rem; border:1px solid #e5d7b9; border-radius:1.28rem; text-align:start;
+  color:#37271a; background:linear-gradient(115deg,#fff9e9,#fff2d8 60%,#edf2d9);
+  box-shadow:inset 0 0 0 .12rem #fffbef,0 .16rem .38rem #a884461a; cursor:pointer;
+}
+.bb54-card::before { content:""; position:absolute; inset:0 0 auto; height:.7rem; z-index:-1; background:url('assets/awning.svg') left bottom/2rem 1.36rem repeat-x }
+.bb54-card>div { min-inline-size:0; display:grid; gap:.3rem }
+.bb54-card strong {font-size:1rem; line-height:1.32}
+.bb54-card b {display:inline-block; color:#49592b; background:#e7edcb; border-radius:1rem; padding:.15em .62em; font-size:.72rem}
+.bb54-card b[data-theme-vip] {color:#97502c; background:#ffe8cc}
+.bb54-card [hidden] {display:none}
+.bb54-card>img {width:26%;height:4.15rem;object-fit:contain}
+.bb54-card:focus-visible {outline:2px solid #687e39;outline-offset:2px}
+.bb54-skin-dot {background:linear-gradient(118deg,#bbcc89 0 42%,#fff2d6 42% 72%,#dfa458 72%)}
+#theme-preview[data-preview-theme="theme-54"] {background:linear-gradient(140deg,#e2e8c6,#fff8e9 54%,#ffead4)}
+#t2-widget-wallpaper[data-preview-skin="butterbear_bakery"] :is(.t2-w-4x2,.t2-w-2x2,.t2-w-4x1) {
+  background:linear-gradient(135deg,#fff9eb,#fff4df 60%,#edf3d8);border:1px solid #d5c59f;box-shadow:inset 0 0 0 2px #fffaea
+}
+#t2-widget-wallpaper[data-preview-skin="butterbear_bakery"] .t2-w-plus-orb {color:transparent;box-shadow:none;background:transparent url('assets/objects/plus.webp') center/contain no-repeat}

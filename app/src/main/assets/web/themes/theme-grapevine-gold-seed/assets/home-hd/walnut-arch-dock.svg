@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 134" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wdWalnut" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e3f1f"/>
+      <stop offset="35%" stop-color="#522c14"/>
+      <stop offset="100%" stop-color="#351b0b"/>
+    </linearGradient>
+    <linearGradient id="wdGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7d684"/>
+      <stop offset="52%" stop-color="#cf8e30"/>
+      <stop offset="100%" stop-color="#875414"/>
+    </linearGradient>
+    <pattern id="wdTile" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect width="20" height="20" fill="#0d747d"/>
+      <polygon points="10,1 19,10 10,19 1,10" fill="#1b4d89" stroke="#f2c86b" stroke-width="0.9"/>
+      <circle cx="10" cy="10" r="2.1" fill="#4fd0c9"/>
+      <circle cx="0" cy="0" r="1.5" fill="#f7d684"/>
+      <circle cx="20" cy="0" r="1.5" fill="#f7d684"/>
+      <circle cx="0" cy="20" r="1.5" fill="#f7d684"/>
+      <circle cx="20" cy="20" r="1.5" fill="#f7d684"/>
+    </pattern>
+  </defs>
+
+  <!-- Main carved walnut dock body (top y=14 leaves headroom for raised center arch) -->
+  <rect x="0" y="14" width="768" height="120" fill="url(#wdWalnut)"/>
+
+  <!-- Top carved walnut & burnished brass cornice -->
+  <rect x="0" y="14" width="768" height="8" fill="url(#wdGold)" stroke="#4c280e" stroke-width="1"/>
+  <rect x="0" y="22" width="768" height="6" fill="#7c4722" stroke="#3c1e0b" stroke-width="0.8"/>
+
+  <!-- Glazed turquoise & cobalt Majolica mosaic spandrel inlay band -->
+  <rect x="6" y="30" width="756" height="96" rx="6" fill="url(#wdTile)" stroke="#c78b32" stroke-width="1.4"/>
+
+  <!-- Carved walnut pilaster dividers between the 5 arches -->
+  <g fill="url(#wdWalnut)" stroke="#cf9135" stroke-width="1">
+    <rect x="0" y="28" width="12" height="106"/>
+    <rect x="146" y="28" width="10" height="106"/>
+    <rect x="292" y="28" width="10" height="106"/>
+    <rect x="466" y="28" width="10" height="106"/>
+    <rect x="612" y="28" width="10" height="106"/>
+    <rect x="756" y="28" width="12" height="106"/>
+  </g>
+</svg>

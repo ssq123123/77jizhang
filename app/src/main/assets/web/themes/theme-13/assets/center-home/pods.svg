@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="iv" cx=".36" cy=".25" r=".83"><stop stop-color="white"/><stop offset=".72" stop-color="#fff"/><stop offset=".91" stop-color="#eff3f6"/><stop offset="1" stop-color="#cfdae4"/></radialGradient>
+    <linearGradient id="cavity" x2=".4" y2="1"><stop stop-color="#3c4958"/><stop offset=".45" stop-color="#34404e"/><stop offset="1" stop-color="#202a38"/></linearGradient>
+    <linearGradient id="ruby" x2=".27" y2="1"><stop stop-color="#ff8075"/><stop offset=".27" stop-color="#f54340"/><stop offset=".74" stop-color="#dd2b30"/><stop offset="1" stop-color="#991f2b"/></linearGradient>
+    <linearGradient id="redEdge" x2="1" y2="1"><stop stop-color="#cd282c"/><stop offset="1" stop-color="#721421"/></linearGradient>
+    <linearGradient id="glass" x2=".65" y2="1"><stop stop-color="#ecfaff"/><stop offset=".42" stop-color="#97e7f8"/><stop offset="1" stop-color="#51b7d6"/></linearGradient>
+    <linearGradient id="blue" x2=".35" y2="1"><stop stop-color="#52d9fa"/><stop offset=".36" stop-color="#168dcc"/><stop offset="1" stop-color="#18538e"/></linearGradient>
+    <linearGradient id="white" x2=".36" y2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#e9f1f5"/><stop offset="1" stop-color="#9bafbf"/></linearGradient>
+    <linearGradient id="grey" x2=".4" y2="1"><stop stop-color="#c4d3dc"/><stop offset="1" stop-color="#76899b"/></linearGradient>
+    <linearGradient id="aqua" x2=".3" y2="1"><stop stop-color="#beffff"/><stop offset=".65" stop-color="#62d9e4"/><stop offset="1" stop-color="#2495ae"/></linearGradient>
+    <linearGradient id="gold" x2=".36" y2="1"><stop stop-color="#fff39a"/><stop offset=".4" stop-color="#ffd554"/><stop offset="1" stop-color="#eda51a"/></linearGradient>
+    <linearGradient id="coinEdge"><stop stop-color="#b77110"/><stop offset=".26" stop-color="#f6bf33"/><stop offset=".65" stop-color="#fac947"/><stop offset="1" stop-color="#a4660e"/></linearGradient>
+    <g id="chassis">
+      <ellipse cx="52" cy="45" rx="49" ry="43.4" fill="url(#iv)" stroke="#bdcad5" stroke-width="1"/>
+      <ellipse cx="52" cy="43.7" rx="47.6" ry="41.8" fill="none" stroke="white" stroke-width="1.4"/>
+      <ellipse cx="52" cy="45.5" rx="38" ry="38.2" fill="#65798b"/><ellipse cx="52" cy="46" rx="35.7" ry="36" fill="url(#cavity)" stroke="#293645"/>
+      <path id="arc" d="M20.5 14C5 31 5 57 21 75.5" fill="none" stroke="#8a2630" stroke-width="7.2" stroke-linecap="round"/>
+      <path d="M20 14.4C6.1 31.2 6 56.4 20.4 73.9" fill="none" stroke="url(#ruby)" stroke-width="5.4" stroke-linecap="round"/>
+      <path d="M19.5 14.6C13 22 10.2 28 8.7 36" fill="none" stroke="#ffaaa0" stroke-width="1.4" stroke-linecap="round"/>
+      <g transform="translate(104) scale(-1 1)"><use href="#arc"/><path d="M20 14.4C6.1 31.2 6 56.4 20.4 73.9" fill="none" stroke="url(#ruby)" stroke-width="5.4" stroke-linecap="round"/><path d="M19.4 14.5C15 20.8 10.2 28 9.1 36" fill="none" stroke="#ffaaa0" stroke-width="1.3" stroke-linecap="round"/></g>
+    </g>
+    <g id="coin"><path d="M-8.5 0v3c0 5.5 17 5.5 17 0V0" fill="url(#coinEdge)" stroke="#986110" stroke-width=".8"/><ellipse rx="8.5" ry="4" fill="url(#gold)" stroke="#b97a13" stroke-width=".9"/><ellipse rx="6.5" ry="2.7" fill="none" stroke="#fff5a8" stroke-width=".8"/></g>
+    <g id="redTray"><path d="m2 26 26-24 25 5 1 4-23 27-28-6Z" fill="url(#redEdge)" stroke="#621c24" stroke-width="1.5"/><path d="M2 25 26 1q1-1 5 0l19 5q4 1 3 3L30 33l-25-5Z" fill="url(#ruby)" stroke="#91232b" stroke-width="1.5"/><path d="m9 24 19-18 17 4-18 18Z" fill="#a92029" stroke="#ff8c77" stroke-width="1.2"/></g>
+  </defs>
+  <symbol id="books" viewBox="0 0 104 90" stroke-linejoin="round" stroke-linecap="round">
+      <use href="#chassis"/>
+      <path d="m27 47-7-29q0-3 3-4l37-8q4-.9 5 3l7 30-2 5-38 10Z" fill="url(#redEdge)" stroke="#671e29" stroke-width="1.7"/>
+      <path d="m30 47-6-28 36-8 7 29Z" fill="url(#ruby)" stroke="#ff9b89" stroke-width="1.2"/>
+      <path d="m31.5 20 25.8-5.7 4.5 21.4-25.7 6Z" fill="url(#glass)" stroke="#3a515c" stroke-width="2"/>
+      <path d="m35 23 20-4m-19 8 15-3.2m-14.2 6.3 17.5-4m-16.5 7.7 10-2.3" fill="none" stroke="#5aa0b1" stroke-width="1"/>
+      <path d="m31 50.7 39-9.8 12 15.4-.2 5.2-35 15.8-15.4-18Z" fill="#aa252d" stroke="#71202a" stroke-width="1.8"/>
+      <path d="m30.8 51 38-9.5 13.6 15.3-36.3 15.6Z" fill="url(#ruby)" stroke="#dc5149" stroke-width="1.35"/>
+      <path d="m36 53 24-7.1 8.1 8.4-23.4 8.3Z" fill="#4fc7db" stroke="#3c6677" stroke-width="1"/>
+      <g fill="none" stroke="#d4f7f7" stroke-width=".9"><path d="m39.3 54 21.4-6.5m-19.5 8.9L63 49.6M43.1 59l21.7-7.4m-23.4 1.6 5.7 6.1m-.7-7.8 5.5 6m-.7-7.7 5.3 6.2m-.4-7.6 5.1 5.7"/></g>
+      <path d="m57.5 62 9.2-3.4 3.8 3.2-9.7 4.3Z" fill="#bf3840" stroke="#7d2731" stroke-width=".7"/><ellipse cx="72.8" cy="55.7" rx="2.4" ry="1.6" fill="#ffe6a7"/>
+  </symbol>
+  <symbol id="aa" viewBox="0 0 104 90" stroke-linejoin="round" stroke-linecap="round">
+      <use href="#chassis"/><use href="#redTray" transform="translate(14 17) scale(.91)"/>
+      <use href="#coin" transform="translate(43 33) rotate(-14) scale(.8)"/><use href="#coin" transform="translate(36 38) rotate(-14) scale(.85)"/>
+      <path d="M25 47c-10 1-7 14 3 16l17 3q7-.5 12 4" fill="none" stroke="#152738" stroke-width="3.5"/>
+      <path d="M25 47c-10 1-7 13 3 15l17 3q7-.5 12 4" fill="none" stroke="#c2dce5" stroke-width="2"/>
+      <path d="m44 50 24-23 21 5 .6 5.4-22.8 26.2-23.2-8Z" fill="#144f85" stroke="#112f52" stroke-width="1.6"/>
+      <path d="m43.1 50.4 23.3-22.7q1-1 4-.4l16.9 4.4q2 .6 1 3L66.2 58.5l-21-5.4Z" fill="url(#blue)" stroke="#55b6dc" stroke-width="1.1"/>
+      <path d="m49 49 19.3-18 15.4 4.3L65 54.5Z" fill="#287bb4" stroke="#145d97"/>
+      <use href="#coin" transform="translate(67 42.5) rotate(-11) scale(.8)"/><use href="#coin" transform="translate(28 65) rotate(-7) scale(.87)"/>
+      <path d="m54 66 6-5 11 5-7 6Z" fill="url(#blue)" stroke="#1b587e"/><path d="m65 71 4-4 8 3.7-4.5 5Z" fill="#a7c0cf" stroke="#51677a"/><path d="m56 67 4-3" stroke="#bdf3ff" stroke-width="1.5"/>
+  </symbol>
+  <symbol id="reimburse" viewBox="0 0 104 90" stroke-linejoin="round" stroke-linecap="round">
+      <use href="#chassis"/>
+      <path d="m25 50 21-27 28 5.5q4 1 5.5 6l3 15.4L68 70.7l-39-7Z" fill="url(#grey)" stroke="#263847" stroke-width="2"/>
+      <path d="m25.2 50 22.7 4.2 15.3 3 13.7-23.1q-1.4-2.2-4.8-3.3l-25.1-5Z" fill="url(#white)" stroke="#8c9fa9" stroke-width="1.1"/>
+      <path d="m25.4 50.5 36.7 6.4-1 13.4-32-5.6q-4-.5-4-3.6Z" fill="url(#white)" stroke="#8a9ba8" stroke-width="1.2"/>
+      <path d="m30.8 59.5 24.2 4.2-.2 4.4-24.1-4.2Z" fill="#4c5865" stroke="#333e49"/>
+      <path d="m66.3 55 8.2-13q3-1 4 .9l.5 8.2-10.7 12.4-3-.9Z" fill="url(#ruby)" stroke="#8b2630" stroke-width="1.2"/>
+      <path d="m40.5 34.6 23 4.5-3.7 4.6-23.5-4.4Z" fill="#293747"/>
+      <path d="m42 34.5 7.6-19.1q.7-1.4 2.3-1.1l19.8 4q2.1.5 1.3 2l-8.2 18.5Z" fill="url(#white)" stroke="#879fab" stroke-width="1"/>
+      <g fill="none" stroke="#8ca5b0" stroke-width=".9"><path d="m51 18.1 15 3.3m-14.1.1 4.4 1m2.4.5 4.9 1.1m-14.2.7 13 2.8m-14.1.2 8.8 2m-10 1.1 12 2.6"/></g>
+      <path d="m39.3 42.3 12.4 2.3-3.8 4.4-12.5-2.4Z" fill="url(#glass)" stroke="#427482" stroke-width="1.5"/><ellipse cx="57.9" cy="49.2" rx="3.3" ry="2.2" fill="#d74c4c" stroke="#834347"/>
+  </symbol>
+  <symbol id="budget" viewBox="0 0 104 90" stroke-linejoin="round" stroke-linecap="round">
+      <use href="#chassis"/>
+      <path d="m20 52 18-22 42.7 8.5 2.1 5.2-12.3 27.8q-2.3 3.6-6 2.5l-40.8-9.6q-3.3-.8-3.4-4Z" fill="#2f99ab" stroke="#23586a" stroke-width="1.7"/>
+      <path d="m20 52.2 17.1-22.1q1-1.1 4.4-.6l37.3 8.1q3.3 1 2.3 3.5L68.6 66q-1 2-3.6 1.4l-42.7-9.8q-4.3-1-2.3-5.4Z" fill="url(#aqua)" stroke="#91eff0" stroke-width="1.4"/>
+      <path d="m23 51.5 14.7-18.8q1.2-2 4-1.4l32.6 7q3.3.8 1.7 3.4l-12 20.1Z" fill="#cceff0" stroke="#7fb9c2" stroke-width=".95"/>
+      <g fill="#577782" stroke="#dafeff" stroke-width="1.1"><ellipse cx="48.5" cy="53.1" rx="7.8" ry="4.8" transform="rotate(10 48.5 53.1)"/><ellipse cx="65.6" cy="56.3" rx="7.7" ry="4.8" transform="rotate(10 65.6 56.3)"/></g>
+      <use href="#coin" transform="translate(32.8 47.8) scale(.9)"/>
+      <use href="#coin" transform="translate(40.8 38) scale(.92)"/><use href="#coin" transform="translate(40.8 34.7) scale(.92)"/>
+      <use href="#coin" transform="translate(55 37.6)"/><use href="#coin" transform="translate(55 34)"/><use href="#coin" transform="translate(55 30.2)"/><use href="#coin" transform="translate(55 26.4)"/><use href="#coin" transform="translate(55 22.6)"/><use href="#coin" transform="translate(55 18.8)"/>
+      <use href="#coin" transform="translate(70 42)"/><use href="#coin" transform="translate(70 38.3)"/><use href="#coin" transform="translate(70 34.6)"/>
+  </symbol>
+</svg>

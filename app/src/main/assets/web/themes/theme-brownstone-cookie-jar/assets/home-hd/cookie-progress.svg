@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 382 48">
+  <defs>
+    <radialGradient id="ck" cx="42%" cy="36%" r="62%">
+      <stop offset="0%" stop-color="#f7c873"/>
+      <stop offset="62%" stop-color="#e19d40"/>
+      <stop offset="100%" stop-color="#b46b1b"/>
+    </radialGradient>
+    <g id="wholeCookie">
+      <circle cx="1" cy="2.5" r="20.5" fill="#6b3a12" fill-opacity="0.24"/>
+      <circle cx="0" cy="0" r="20" fill="url(#ck)" stroke="#965413" stroke-width="1.5"/>
+      <circle cx="-6.5" cy="-7.5" r="2.9" fill="#3b1f11"/>
+      <circle cx="6.2" cy="-8.2" r="2.6" fill="#3b1f11"/>
+      <circle cx="-10" cy="3.2" r="2.7" fill="#3b1f11"/>
+      <circle cx="0.8" cy="0.8" r="3.1" fill="#3b1f11"/>
+      <circle cx="9.8" cy="3.5" r="2.7" fill="#3b1f11"/>
+      <circle cx="-3.5" cy="10.5" r="2.8" fill="#3b1f11"/>
+      <circle cx="6.2" cy="10.2" r="2.4" fill="#3b1f11"/>
+      <circle cx="-7.2" cy="-8.2" r="0.8" fill="#8b5c3e"/>
+      <circle cx="0.1" cy="0.1" r="0.9" fill="#8b5c3e"/>
+    </g>
+  </defs>
+
+  <!-- 7 whole cookies + 8th explicit-path bitten cookie overlapping in a neat bakery row -->
+  <use href="#wholeCookie" x="22" y="24"/>
+  <use href="#wholeCookie" x="60" y="24"/>
+  <use href="#wholeCookie" x="98" y="24"/>
+  <use href="#wholeCookie" x="136" y="24"/>
+  <use href="#wholeCookie" x="174" y="24"/>
+  <use href="#wholeCookie" x="212" y="24"/>
+  <use href="#wholeCookie" x="250" y="24"/>
+
+  <!-- 8th cookie with direct vector semicircular bite marks on right edge (zero SVG mask quirks) -->
+  <g transform="translate(288, 24)">
+    <path d="M 14.5 -13.8
+             A 20 20 0 1 0 13.8 14.5
+             A 8.5 8.5 0 0 1 8.5 1.5
+             A 9.5 9.5 0 0 1 14.5 -13.8 Z"
+          fill="url(#ck)" stroke="#965413" stroke-width="1.5" stroke-linejoin="round"/>
+    <circle cx="-6.5" cy="-7.5" r="2.9" fill="#3b1f11"/>
+    <circle cx="4.2" cy="-9.2" r="2.5" fill="#3b1f11"/>
+    <circle cx="-10" cy="3.2" r="2.7" fill="#3b1f11"/>
+    <circle cx="0.2" cy="0.8" r="3.0" fill="#3b1f11"/>
+    <circle cx="-3.5" cy="10.5" r="2.8" fill="#3b1f11"/>
+    <circle cx="4.8" cy="10.8" r="2.3" fill="#3b1f11"/>
+  </g>
+
+  <!-- Crisp scattered golden cookie crumbs & chocolate specks to the right of bite -->
+  <g>
+    <circle cx="314" cy="28" r="3.6" fill="#d99236" stroke="#965413" stroke-width="0.9"/>
+    <circle cx="324" cy="20" r="2.4" fill="#e5a54a"/>
+    <circle cx="329" cy="32" r="4.2" fill="#d48b30" stroke="#965413" stroke-width="1"/>
+    <circle cx="330" cy="32" r="1.5" fill="#3b1f11"/>
+    <circle cx="341" cy="25" r="2.1" fill="#3b1f11"/>
+    <circle cx="348" cy="34" r="2.8" fill="#e09b3e" stroke="#965413" stroke-width="0.8"/>
+    <circle cx="358" cy="30" r="1.8" fill="#d48b30"/>
+  </g>
+</svg>

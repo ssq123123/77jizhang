@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 102" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="burstRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f24433"/>
+      <stop offset="52%" stop-color="#cf261b"/>
+      <stop offset="100%" stop-color="#8f130d"/>
+    </linearGradient>
+    <linearGradient id="burstGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff4b8"/>
+      <stop offset="55%" stop-color="#ffd154"/>
+      <stop offset="100%" stop-color="#e39622"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Spiky Crimson Shout Burst -->
+  <polygon fill="url(#burstRed)" stroke="#1e0603" stroke-width="3.2" stroke-linejoin="miter" stroke-miterlimit="6" points="
+    90,3 103,18 122,5 126,21 151,10 144,28 173,24 156,42
+    178,51 156,60 173,78 144,74 151,92 126,81 122,97 103,84
+    90,99 77,84 58,97 54,81 29,92 36,74 7,78 24,60
+    2,51 24,42 7,24 36,28 29,10 54,21 58,5 77,18"/>
+  <!-- Inner Gold Rim Highlight Spikes -->
+  <polygon fill="none" stroke="url(#burstGold)" stroke-width="2.1" stroke-linejoin="miter" opacity="0.92" points="
+    90,11 101,23 118,13 122,26 143,18 138,32 161,29 148,43
+    166,51 148,59 161,73 138,70 143,84 122,76 118,89 101,79
+    90,91 79,79 62,89 58,76 37,84 42,70 19,73 32,59
+    14,51 32,43 19,29 42,32 37,18 58,26 62,13 79,23"/>
+</svg>

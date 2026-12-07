@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 84">
+  <defs>
+    <linearGradient id="lpGoldRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff3be"/>
+      <stop offset="35%" stop-color="#f2c15a"/>
+      <stop offset="72%" stop-color="#c98e2c"/>
+      <stop offset="100%" stop-color="#8b5915"/>
+    </linearGradient>
+    <linearGradient id="lpCrescentGold" x1="0.15" y1="0.05" x2="0.85" y2="0.95">
+      <stop offset="0%" stop-color="#fff8d2"/>
+      <stop offset="32%" stop-color="#fbd26b"/>
+      <stop offset="68%" stop-color="#d69830"/>
+      <stop offset="100%" stop-color="#946016"/>
+    </linearGradient>
+    <linearGradient id="lpCapsuleCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffdf7"/>
+      <stop offset="55%" stop-color="#fcf4e4"/>
+      <stop offset="100%" stop-color="#f5e7cf"/>
+    </linearGradient>
+    <radialGradient id="lpSilverMoon" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#e5e8f8"/>
+      <stop offset="100%" stop-color="#b5bce0"/>
+    </radialGradient>
+    <linearGradient id="lpHeartGem" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#ff9ec7"/>
+      <stop offset="45%" stop-color="#ee347c"/>
+      <stop offset="100%" stop-color="#a31049"/>
+    </linearGradient>
+    <linearGradient id="lpWingShade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="70%" stop-color="#f3eefb"/>
+      <stop offset="100%" stop-color="#d7cef0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Warm Pearl-Cream Search Capsule -->
+  <rect x="54" y="10" width="662" height="64" rx="32" fill="url(#lpCapsuleCream)" stroke="url(#lpGoldRim)" stroke-width="3.2"/>
+  <rect x="58" y="14" width="654" height="56" rx="28" fill="none" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1.4"/>
+  <rect x="59.5" y="15.5" width="651" height="53" rx="26.5" fill="none" stroke="#e4c68e" stroke-opacity="0.55" stroke-width="1"/>
+
+  <!-- Left Golden Crescent Moon Cradle -->
+  <path d="M58,8 C28,5 5,22 5,42 C5,62 28,79 58,76 C37,71 25,58 25,42 C25,26 37,13 58,8 Z"
+        fill="url(#lpCrescentGold)" stroke="#684111" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Inner specular gold crescent highlight -->
+  <path d="M49,11 C25,12 10,25 10,42 C10,56 21,68 41,72 C24,65 18,54 18,42 C18,28 28,16 49,11 Z"
+        fill="#fff8d8" fill-opacity="0.55"/>
+
+  <!-- Pearlescent Silver Orb inside Crescent -->
+  <circle cx="38" cy="43" r="8.5" fill="url(#lpSilverMoon)" stroke="#8b7da8" stroke-width="1.1"/>
+  <circle cx="35.5" cy="40.5" r="2.4" fill="#ffffff" fill-opacity="0.9"/>
+
+  <!-- Feathered White Angel Wings (Upper & Lower) -->
+  <g stroke="#6c4d6e" stroke-width="1.25" stroke-linejoin="round">
+    <!-- Upper wing feathers -->
+    <path d="M74,32 C68,20 71,9 80,5 C82,12 81,20 79,27 Z" fill="url(#lpWingShade)"/>
+    <path d="M78,34 C76,22 81,12 90,9 C90,17 87,24 83,30 Z" fill="url(#lpWingShade)"/>
+    <path d="M82,36 C83,26 89,18 97,17 C95,24 91,30 85,34 Z" fill="url(#lpWingShade)"/>
+    <!-- Lower wing feathers -->
+    <path d="M74,52 C68,64 71,75 80,79 C82,72 81,64 79,57 Z" fill="url(#lpWingShade)"/>
+    <path d="M78,50 C76,62 81,72 90,75 C90,67 87,60 83,54 Z" fill="url(#lpWingShade)"/>
+    <path d="M82,48 C83,58 89,66 97,67 C95,60 91,54 85,50 Z" fill="url(#lpWingShade)"/>
+  </g>
+
+  <!-- Golden Heart Bezel + Faceted Pink Crystal Heart Gem -->
+  <path d="M82,57 C72,49 67,42 67,35.5 C67,29.5 71.8,25.5 77,25.5 C80,25.5 82,27.2 83.5,29.4 C85,27.2 87,25.5 90,25.5 C95.2,25.5 100,29.5 100,35.5 C100,42 95,49 85,57 Z"
+        fill="url(#lpGoldRim)" stroke="#684111" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M83.5,53.2 C75.5,46.8 71.2,41 71.2,36 C71.2,31.8 74.6,29 78.2,29 C80.6,29 82.3,30.3 83.5,32.2 C84.7,30.3 86.4,29 88.8,29 C92.4,29 95.8,31.8 95.8,36 C95.8,41 91.5,46.8 83.5,53.2 Z"
+        fill="url(#lpHeartGem)" stroke="#7c0c38" stroke-width="1"/>
+  <!-- Heart crystal facets & shine -->
+  <polygon points="83.5,35 89.5,32.5 92,38 83.5,47.5 75,38 77.5,32.5" fill="#ff73ab" fill-opacity="0.42"/>
+  <ellipse cx="77.5" cy="34" rx="3.2" ry="1.9" transform="rotate(-28 77.5 34)" fill="#ffffff" fill-opacity="0.85"/>
+
+  <!-- Subtle 4-point sparkle accents -->
+  <path d="M18,22 L19.4,25.6 L23,27 L19.4,28.4 L18,32 L16.6,28.4 L13,27 L16.6,25.6 Z" fill="#fffbe0"/>
+</svg>

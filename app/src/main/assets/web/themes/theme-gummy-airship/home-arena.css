@@ -1,0 +1,364 @@
+/* The original illustration is a 1024 x 1536 elevation. All artwork scales uniformly;
+   a taller viewport reveals the real stream beneath the motto, not a stretched illustration. */
+html[data-ledger-theme="theme-gummy-airship"] {
+  --u: min(calc(100vw / 1024), calc(var(--native-page-max-width, 560px) / 1024));
+  --ga-nav-height: calc(224 * var(--u));
+  --budget-nav-clearance: calc(var(--ga-nav-height) + .7rem);
+}
+html[data-ledger-theme="theme-gummy-airship"] :is(.tab-window.home-window, #home, #primary-navigation) {
+  --ga-cream: #fff2c5;
+  --ga-dark-ink: #271809;
+  --ga-glint: 0 .045em .09em #261504, 0 .015em .035em #2b180c;
+}
+html[data-ledger-theme="theme-gummy-airship"] .tab-window.home-window {
+  --hub-wash: #283d40;
+  --home-status-scene-content: none;
+  background: #283d40 url('./assets/home-arena/scene-header.webp') center top /
+    min(100%, var(--native-page-max-width, 560px)) auto no-repeat;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home.service-home {
+  --hub-edge: 0px;
+  --hub-gap: calc(12 * var(--u));
+  padding: 0;
+  background: #284044 url('./assets/home-arena/wallpaper.webp') center top / 100% auto repeat-y;
+  color: var(--ga-cream);
+  font-family: var(--t2-font-sans);
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .ga-arena-header {
+  position: relative;
+  height: max(0px, calc(184 * var(--u) - var(--home-status-inset, 0px)));
+  overflow: hidden;
+  pointer-events: none;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .ga-arena-sky { position: absolute; inset: auto 0 0; width: 100%; height: auto; aspect-ratio: 2172 / 391; }
+
+/* The blank ivory field, CTA and four rail labels share one registered piece of hardware. */
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-search-zone {
+  position: sticky; top: 0; z-index: 5; isolation: isolate; display: block;
+  height: calc(125 * var(--u)); padding: 0;
+  background: url('./assets/home-arena/sky-rail.webp') center top / cover no-repeat;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-search-zone::before {
+  content: ''; position: absolute; z-index: -1; pointer-events: none;
+  left: 1%; right: 1%; top: calc(-7 * var(--u)); aspect-ratio: 2140 / 294;
+  background: url('./assets/home-arena/frame-search.webp') center / contain no-repeat;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-search-capsule {
+  position: relative; display: block; width: 100%; height: calc(78 * var(--u));
+  min-height: 0; margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; background: none;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-omni-icon, html[data-ledger-theme="theme-gummy-airship"] #home .hub-rail-face :is(svg, .hub-rail-dot) { display: none; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-omni-copy, html[data-ledger-theme="theme-gummy-airship"] #home .hub-omni-cta {
+  position: absolute; top: 0; bottom: 0; display: flex; align-items: center;
+  height: auto; padding: 0; border: 0; background: none; box-shadow: none;
+  font-weight: 900; line-height: 1.1; white-space: nowrap;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-omni-copy {
+  left: 15.65%; right: 21%; color: var(--ga-dark-ink);
+  font-size: clamp(.58rem,calc(30.5 * var(--u)),1.13rem); letter-spacing: -.035em;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-omni-cta {
+  left: 79.4%; right: 4.8%; justify-content: center; color: #fff5da;
+  font-size: clamp(.67rem,calc(31 * var(--u)),1.15rem); text-shadow: var(--ga-glint);
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-quick-rail {
+  position: relative; display: block; height: calc(47 * var(--u)); padding: 0; overflow: visible;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-rail-label, html[data-ledger-theme="theme-gummy-airship"] #home .hub-rail-chip, html[data-ledger-theme="theme-gummy-airship"] #home .hub-rail-face {
+  display: flex; align-items: center; justify-content: center; min-width: 0; min-height: 0;
+  width: 100%; height: 100%; margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none;
+  background: none; color: #fff7e6; opacity: 1; font-size: clamp(.48rem,calc(24 * var(--u)),.92rem);
+  font-weight: 850; line-height: 1.1; white-space: nowrap; text-shadow: var(--ga-glint);
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-rail-label { color: #ffe5a5; font-size: clamp(.56rem,calc(28 * var(--u)),1rem); }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-quick-rail > * { position: absolute; top: calc(-1 * var(--u)); }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-quick-rail > .hub-rail-label { left: 8%; width: 10%; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-quick-rail > button:nth-of-type(1) { left: 18.1%; width: 23.3%; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-quick-rail > button:nth-of-type(2) { left: 41.7%; width: 22.2%; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-quick-rail > button:nth-of-type(3) { left: 64.4%; width: 28%; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-rail-chip::before {
+  content: ''; position: absolute; inset: min(0px,calc((100% - 24px) / 2)) 0;
+}
+
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-primary {
+  position: relative; isolation: isolate; z-index: 2; box-sizing: border-box;
+  display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); align-items: stretch;
+  height: calc(225 * var(--u)); padding: 0 calc(24 * var(--u)); gap: 0;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-primary::before {
+  content: ''; position: absolute; z-index: -1; pointer-events: none;
+  inset: calc(-13 * var(--u)) 0 auto; aspect-ratio: 2048 / 477;
+  background: url('./assets/home-arena/deck-ports.webp') center / contain no-repeat;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-primary .hub-service {
+  position: relative; display: block; padding: 0; min-height: 0; height: 100%;
+  background: url('./assets/home-arena/plaque.webp') center / auto calc(100% - 4 * var(--u)) no-repeat;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-primary .hub-icon, html[data-ledger-theme="theme-gummy-airship"] #home .hub-services .hub-icon {
+  position: absolute; left: 50%; transform: translateX(-50%); display: block; margin: 0; padding: 0;
+  border: 0; box-shadow: none; background: none; pointer-events: none;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-primary .hub-icon { bottom: calc(var(--prop-base) * var(--u)); width: calc(var(--prop-w) * var(--u)); height: calc(var(--prop-h) * var(--u)); }
+html[data-ledger-theme="theme-gummy-airship"] #home [data-service="books"] { --prop-w: 158; --prop-h: 143; --prop-base: 44; }
+html[data-ledger-theme="theme-gummy-airship"] #home [data-service="aa"] { --prop-w: 183; --prop-h: 150; --prop-base: 45; }
+html[data-ledger-theme="theme-gummy-airship"] #home [data-service="reimburse"] { --prop-w: 180; --prop-h: 125; --prop-base: 49; }
+html[data-ledger-theme="theme-gummy-airship"] #home [data-service="budget"] { --prop-w: 143; --prop-h: 165; --prop-base: 36; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-service .hub-icon > img { width: 100%; height: 100%; object-fit: contain; object-position: center bottom; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-primary .hub-label, html[data-ledger-theme="theme-gummy-airship"] #home .hub-services .hub-label {
+  position: absolute; display: grid; place-items: center; left: 0; right: 0;
+  padding: 0; margin: 0; line-height: 1; white-space: nowrap; overflow-wrap: normal; pointer-events: none;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-primary .hub-label {
+  left: 50%; right: auto; bottom: calc(2 * var(--u)); transform: translateX(-50%);
+  width: calc(175 * var(--u)); height: calc(50 * var(--u)); color: var(--ga-dark-ink);
+  background: url('./assets/home-arena/plaque-name.webp') center / contain no-repeat;
+  font-size: clamp(.66rem,calc(34 * var(--u)),1.25rem); font-weight: 900;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-primary .hub-badge:not([hidden]) {
+  left: auto; top: 0; right: 0; z-index: 2; min-width: 1.25em; height: 1.25em; padding: 0 .15em;
+  border-color: #f5d997; color: white; background-color: #ab281e; font: 750 max(.63rem,calc(22 * var(--u)))/1 var(--t2-font-sans);
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-body {
+  position: relative; min-height: 0; margin: calc(-22 * var(--u)) 0 0; padding: 0 0 var(--budget-nav-clearance);
+  border: 0; border-radius: 0; box-shadow: none; background: transparent;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-services {
+  position: relative; box-sizing: border-box; display: grid;
+  grid-template: repeat(2,calc(154 * var(--u))) / repeat(5,minmax(0,1fr));
+  align-items: stretch; gap: 0; height: calc(343 * var(--u)); margin: 0; padding: calc(24 * var(--u)) calc(38 * var(--u)) 0;
+  border: 0; border-radius: 0; box-shadow: none;
+  background: url('./assets/home-arena/board-services.webp') center top / 100% auto no-repeat;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-services .hub-service { position: relative; display: block; height: 100%; min-height: 0; padding: 0; background: none; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-services .hub-icon { bottom: calc(34 * var(--u)); width: calc(var(--sw) * var(--u)); height: calc(var(--sh) * var(--u)); }
+html[data-ledger-theme="theme-gummy-airship"] #home [data-service="iou"] { --sw: 108; --sh: 109; }
+html[data-ledger-theme="theme-gummy-airship"] #home [data-service="installment"] { --sw: 162; --sh: 114; }
+html[data-ledger-theme="theme-gummy-airship"] #home [data-service="subscriptions"] { --sw: 154; --sh: 116; }
+html[data-ledger-theme="theme-gummy-airship"] #home [data-service="wishes"] { --sw: 152; --sh: 124; }
+html[data-ledger-theme="theme-gummy-airship"] #home [data-service="calendar"] { --sw: 153; --sh: 113; }
+html[data-ledger-theme="theme-gummy-airship"] #home [data-service="gift"] { --sw: 159; --sh: 121; }
+html[data-ledger-theme="theme-gummy-airship"] #home [data-service="gear"] { --sw: 167; --sh: 120; }
+html[data-ledger-theme="theme-gummy-airship"] #home [data-service="stats"] { --sw: 142; --sh: 117; }
+html[data-ledger-theme="theme-gummy-airship"] #home [data-service="credit"] { --sw: 168; --sh: 113; }
+html[data-ledger-theme="theme-gummy-airship"] #home [data-service="cooling"] { --sw: 207; --sh: 118; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-services .hub-label {
+  bottom: calc(4 * var(--u)); height: calc(36 * var(--u)); color: #fff9e8;
+  font-size: clamp(.48rem,calc(22 * var(--u)),.85rem); font-weight: 850; text-shadow: var(--ga-glint);
+}
+
+/* The labels are independent raster plates so long/empty/error states do not show phantom amounts. */
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-cockpit { z-index: 1; margin: calc(-9 * var(--u)) 0 0; border-radius: 0; box-shadow: none; }
+html[data-ledger-theme="theme-gummy-airship"] #home gummy-airship-purse, html[data-ledger-theme="theme-gummy-airship"] #home .hub-cockpit-stage { display: block; min-width: 0; }
+html[data-ledger-theme="theme-gummy-airship"] #home #hub-month-budget, html[data-ledger-theme="theme-gummy-airship"] #home .hub-cockpit[data-has-dock] .hub-cockpit-stage {
+  overflow: visible; border: 0; border-radius: 0; background: none; box-shadow: none;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-cockpit-stage::before, html[data-ledger-theme="theme-gummy-airship"] #home .hub-cockpit[data-has-dock="false"]::after, html[data-ledger-theme="theme-gummy-airship"] #home .hub-cockpit-seam { display: none; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-stage-btn {
+  position: relative; display: block; box-sizing: border-box; width: 100%; min-height: 0; margin: 0;
+  padding: calc(365 * var(--u)) 0 0; color: var(--ga-cream); border: 0; box-shadow: none; line-height: 0;
+  background: url('./assets/home-arena/frame-cockpit.webp') center top / 100% auto no-repeat;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-stage-eyebrow, html[data-ledger-theme="theme-gummy-airship"] #home .hub-eyebrow-left, html[data-ledger-theme="theme-gummy-airship"] #home .hub-cp-hero, html[data-ledger-theme="theme-gummy-airship"] #home .hub-hero-main,
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-safe-cluster, html[data-ledger-theme="theme-gummy-airship"] #home .hub-safe-plinth, html[data-ledger-theme="theme-gummy-airship"] #home .hub-ruler-block { display: contents; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-stage-title, html[data-ledger-theme="theme-gummy-airship"] #home .hub-status-chip, html[data-ledger-theme="theme-gummy-airship"] #home .hub-stage-total, html[data-ledger-theme="theme-gummy-airship"] #home .hub-hero-caption, html[data-ledger-theme="theme-gummy-airship"] #home .hub-safe-top,
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-story-row {
+  position: absolute; display: flex; align-items: center; justify-content: center; gap: .12em;
+  box-sizing: border-box; margin: 0; padding: 0; line-height: 1.1; white-space: nowrap;
+  border: 0; border-radius: 0; box-shadow: none; font-weight: 850;
+  background-color: transparent; background-position: center; background-repeat: no-repeat; background-size: contain;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-stage-title {
+  top: calc(7 * var(--u)); left: 5.2%; width: 28.52%; height: calc(63 * var(--u));
+  background-image: url('./assets/home-arena/wallet-title.webp'); color: #ffebae;
+  font-size: clamp(.68rem,calc(35 * var(--u)),1.3rem); text-shadow: var(--ga-glint); font-weight: 900;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-status-chip {
+  left: 34.65%; top: calc(15 * var(--u)); width: 27.35%; height: calc(49 * var(--u)); gap: .28em;
+  background-image: url('./assets/home-arena/wallet-status.webp'); color: #fff3d5;
+  font-size: clamp(.44rem,calc(23.5 * var(--u)),.9rem); text-shadow: var(--ga-glint);
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-status-chip i { width: auto; height: auto; background: none; font-style: normal; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-status-chip i::after { content: '●'; font-size: .82em; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-status-chip.is-butter { color: #fff2a3; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-status-chip.is-danger { color: #fff; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-stage-total {
+  left: 72.35%; top: calc(16 * var(--u)); width: 24.42%; height: calc(48 * var(--u));
+  background-image: url('./assets/home-arena/wallet-total.webp'); color: var(--ga-dark-ink); gap: .16em;
+  font-size: clamp(.48rem,calc(25 * var(--u)),.95rem);
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-stage-total b { font-size: 1.14em; color: inherit; margin: 0; font-weight: 900; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-stage-total svg { width: .74em; height: .74em; color: inherit; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-hero-caption, html[data-ledger-theme="theme-gummy-airship"] #home .hub-safe-top {
+  left: 6.6%; height: calc(33 * var(--u)); font-size: clamp(.44rem,calc(21 * var(--u)),.82rem);
+  color: var(--ga-dark-ink); text-shadow: none;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-hero-caption { top: calc(78 * var(--u)); width: 16.5%; background-image: url('./assets/home-arena/wallet-month.webp'); }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-safe-top { top: calc(174 * var(--u)); width: 20.7%; gap: 0; background-image: url('./assets/home-arena/wallet-daily.webp'); }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-safe-top em { font: inherit; color: inherit; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-safe-top em::before { content: '·'; margin-inline: .1em; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-hero-figure, html[data-ledger-theme="theme-gummy-airship"] #home .hub-safe-val {
+  position: absolute; display: inline-flex; align-items: baseline; gap: 0; margin: 0; padding: 0; line-height: 1;
+  color: #ffe8a9; font-weight: 900; text-shadow: 0 .045em .09em #100d09; white-space: nowrap; letter-spacing: .012em;
+  -webkit-text-stroke: .012em currentColor;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-hero-figure { left: 8.65%; top: calc(105 * var(--u)); font-size: calc(65 * var(--u)); }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-safe-val { left: 9.7%; top: calc(204 * var(--u)); font-size: calc(52 * var(--u)); }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-hero-figure.is-long { font-size: calc(48 * var(--u)); }
+html[data-ledger-theme="theme-gummy-airship"] #home :is(.hub-hero-figure,.hub-safe-val) :is(.hub-fig-sym,.hub-fig-int,.hub-fig-dec) {
+  font: inherit; line-height: inherit; color: inherit; margin: 0; letter-spacing: inherit;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-hero-figure .hub-fig-sym, html[data-ledger-theme="theme-gummy-airship"] #home .hub-safe-val .hub-fig-sym { font-size: .8em; margin-right: .04em; }
+html[data-ledger-theme="theme-gummy-airship"] #home .is-over .hub-hero-caption { width: 35%; background-size: 100% 100%; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-hero-figure.is-danger { color: #ffb3a1; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-clay-art {
+  position: absolute; display: block; left: 47.2%; top: calc(31 * var(--u)); width: 48%; height: calc(227 * var(--u));
+  margin: 0; padding: 0; z-index: 1; object-fit: contain; object-position: center bottom; filter: none; pointer-events: none;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-ruler-wrap {
+  position: absolute; z-index: 2; left: 4.9%; right: 4.9%; top: calc(255 * var(--u));
+  display: block; height: calc(69 * var(--u)); margin: 0;
+  background: url('./assets/home-arena/ruler-anchor.webp') center / contain no-repeat;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-ruler-track {
+  position: absolute; left: 20%; right: 1.6%; top: 9%; bottom: 9%; height: auto; border: 0; border-radius: 0; box-shadow: none;
+  background: url('./assets/home-arena/ruler-pin.webp') left center / calc(100% / 14) auto repeat-x;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-ruler-track::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: url('./assets/home-arena/ruler-fill.webp') center / 100% auto no-repeat;
+  clip-path: inset(0 calc(100% - var(--ga-lit)) 0 0);
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .toy25-calendar-fill, html[data-ledger-theme="theme-gummy-airship"] #home .hub-ruler-ticks, html[data-ledger-theme="theme-gummy-airship"] #home .hub-pin-dot, html[data-ledger-theme="theme-gummy-airship"] #home .hub-ruler-burn { display: none; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-ruler-reserved {
+  position: absolute; inset-block: auto 0; height: calc(5 * var(--u)); z-index: 1; box-shadow: none;
+  background: url('./assets/home-arena/wallet-total.webp') center / 100% auto no-repeat;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-ruler-pin {
+  position: absolute; inset: 0 auto 0 1% !important; width: 18%; transform: none; display: grid; place-items: center;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-pin-tag {
+  padding: 0; margin: 0; line-height: 1; color: #ffeba7; font-size: calc(35 * var(--u)); font-weight: 900;
+  background: none; text-shadow: var(--ga-glint); white-space: nowrap;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-story-row {
+  left: 50%; transform: translateX(-50%); top: calc(320 * var(--u)); width: 54.68%; height: calc(39 * var(--u));
+  gap: .18em; flex-wrap: nowrap; color: var(--ga-dark-ink); background-image: url('./assets/home-arena/wallet-summary.webp');
+  font-size: clamp(.44rem,calc(22.5 * var(--u)),.86rem);
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-story-row :is(b,small,.hub-story-sep,.is-sky,.is-coral) { color: inherit; font-size: inherit; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-story-row.ga-wide-story { width: 90%; font-size: max(.48rem,calc(19 * var(--u))); background-size: 100% 100%; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-env-strip { margin: 0 calc(28 * var(--u)) calc(7 * var(--u)); line-height: 1.25; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-stage-btn.is-unconfigured {
+  display: flex; align-items: center; gap: 0; min-height: calc(365 * var(--u));
+  padding: calc(48 * var(--u)) 47% calc(86 * var(--u)) 7%; line-height: 1.4;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-unconf-art { position: absolute; right: 4%; bottom: 12%; width: 43%; height: 68%; object-fit: contain; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-unconf-copy { z-index: 1; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-unconf-title { color: var(--ga-cream); font-size: max(.73rem,calc(31 * var(--u))); }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-unconf-sub { color: #f7e4c3; font-size: max(.6rem,calc(22 * var(--u))); }
+html[data-ledger-theme="theme-gummy-airship"] #home .is-unconfigured .hub-micro-pill {
+  position: absolute; bottom: 10%; left: 7%; padding: .35em 1.15em; background: url('./assets/home-arena/wallet-status.webp') center / 100% 100% no-repeat;
+  border: 0; color: #fff6df;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-cockpit-dock { margin: .3rem .45rem; background: #273e40 url('./assets/home-arena/wallpaper.webp') center / cover; border-color: #bd934f; }
+html[data-ledger-theme="theme-gummy-airship"] #home :is(.hub-dock-title,.hub-dock-line1 strong,.hub-task-amt,.hub-dock-summary,.hub-dock-line2) { color: #fff1ce; }
+
+html[data-ledger-theme="theme-gummy-airship"] #home.service-home .hub-channel { margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; background: none; }
+html[data-ledger-theme="theme-gummy-airship"] #home.service-home .hub-sticky-head {
+  position: sticky; top: var(--hub-search-height); z-index: 3; isolation: isolate; box-sizing: border-box;
+  display: grid; grid-template-columns: 24% 76%; align-items: stretch; gap: 0; min-height: 0; height: calc(53 * var(--u));
+  margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none;
+  background: url('./assets/home-arena/rail-ongoing.webp') center / 100% auto no-repeat;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home.service-home .hub-crown, html[data-ledger-theme="theme-gummy-airship"] #home.service-home .hub-crown-main {
+  display: grid; place-items: center; justify-content: center; width: 100%; gap: 0; margin: 0; padding: 0; min-height: 0;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home.service-home .hub-crown-title {
+  padding-left: .7em; color: #ffebaf; font-size: clamp(.55rem,calc(28 * var(--u)),1.04rem);
+  font-weight: 900; line-height: 1; white-space: nowrap; text-shadow: var(--ga-glint);
+}
+html[data-ledger-theme="theme-gummy-airship"] #home.service-home .hub-seg-bar {
+  display: grid; grid-template-columns: 19.2% 16.6% 18.1% 17.6% 28.5%; align-items: stretch; gap: 0;
+  padding: 0 2.5% 0 0; margin: 0; border: 0; border-radius: 0; box-shadow: none; background: none;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home.service-home .hub-seg-btn {
+  position: relative; display: grid; place-items: center; height: 100%; min-height: 0; margin: 0; padding: 0;
+  border: 0; border-radius: 0; color: #fff5da; background: none; box-shadow: none;
+  font-size: clamp(.49rem,calc(27 * var(--u)),1rem); font-weight: 850; line-height: 1; white-space: nowrap; text-shadow: var(--ga-glint);
+}
+html[data-ledger-theme="theme-gummy-airship"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  background: url('./assets/home-arena/plate-active.webp') center / min(94%,calc(119 * var(--u))) auto no-repeat;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home.service-home .hub-seg-btn i { display: none; }
+html[data-ledger-theme="theme-gummy-airship"] #home.service-home .ga-motto {
+  position: relative; display: flex; align-items: center; justify-content: center; box-sizing: border-box;
+  height: calc(64 * var(--u)); margin: calc(-2 * var(--u)) 5.75% 0; padding: 0 5.7% 0 10.3%;
+  color: #fff0c2; font-size: clamp(.46rem,calc(25.2 * var(--u)),.94rem); font-weight: 850; line-height: 1; white-space: nowrap;
+  text-shadow: var(--ga-glint); background: url('./assets/home-arena/motto-banner.webp') center / 100% auto no-repeat;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home.service-home .hub-feed { margin: calc(8 * var(--u)) calc(26 * var(--u)) 0; gap: .4rem; }
+html[data-ledger-theme="theme-gummy-airship"] #home.service-home .hub-crown-actions { padding: .35rem .75rem; justify-content: flex-end; }
+html[data-ledger-theme="theme-gummy-airship"] #home.service-home .hub-crown-chip-face, html[data-ledger-theme="theme-gummy-airship"] #home .hub-spot-cta-face {
+  background: url('./assets/home-arena/wallet-status.webp') center / 100% 100% no-repeat; border: 0; box-shadow: none; color: #fff3cf;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home.service-home .hub-crown-link { color: #ffe6aa; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-spotlight .hub-tag { color: #ffeab9; background: none; border: 0; padding-inline: 0; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-spot-orb { background: none; border: 0; box-shadow: none; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-spot-open[data-card^="wish:"] .hub-spot-orb img[src$="/savings.png"] { content: url('./assets/home-arena/wishes.webp'); }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-spot-clay { display: none; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-spot-bar {
+  background: url('./assets/home-arena/wallpaper.webp') center / cover no-repeat; box-shadow: none;
+}
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-spot-fill { background: url('./assets/home-arena/wallet-total.webp') center / cover no-repeat; }
+html[data-ledger-theme="theme-gummy-airship"] #home .hub-crown-actions .hub-live-pill { margin-inline-end: auto; }
+html[data-ledger-theme="theme-gummy-airship"] #home :is(.hub-spotlight,.hub-ed-sheet,.hub-gauge-card,.hub-stage-hero,.hub-empty-stage) {
+  border: 0; border-radius: .55rem; background: #273e40 url('./assets/home-arena/deck-ports.webp') center / cover; box-shadow: none; color: var(--ga-cream);
+}
+html[data-ledger-theme="theme-gummy-airship"] #home :is(.hub-spot-name,.hub-ed-title,.hub-ed-amt,.hub-gauge-name,.hub-empty-copy h3,.hub-stage-amount,.hub-wish-figs b,.hub-spot-figs strong,.hub-spot-pct,.hub-mini-pct) { color: #ffecb2; }
+html[data-ledger-theme="theme-gummy-airship"] #home :is(.hub-spot-side,.hub-spot-figs,.hub-ed-meta,.hub-sheet-subhead,.hub-gauge-sub,.hub-empty-copy p,.hub-stage-kicker,.hub-stage-foot,.hub-wish-figs) { color: #f5e9d3; }
+
+html[data-ledger-theme="theme-gummy-airship"] #primary-navigation.budget-nav:not([hidden]) {
+  position: fixed; display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); align-items: stretch;
+  inset: auto 0 0; transform: none; box-sizing: border-box; margin: 0 auto;
+  width: min(100%,var(--native-page-max-width, 560px)); max-width: none; height: var(--ga-nav-height);
+  gap: 0; padding: 0 calc(36 * var(--u)); overflow: visible; contain: none; border: 0; border-radius: 0; box-shadow: none;
+  background: url('./assets/home-arena/dock-nav.webp') center bottom / 100% auto no-repeat;
+  -webkit-backdrop-filter: none; backdrop-filter: none;
+}
+html[data-ledger-theme="theme-gummy-airship"] #primary-navigation.budget-nav::before, html[data-ledger-theme="theme-gummy-airship"] #primary-navigation .nav-face::before, html[data-ledger-theme="theme-gummy-airship"] #primary-navigation .nav-item::before { content: none; display: none; }
+html[data-ledger-theme="theme-gummy-airship"] #primary-navigation .nav-item {
+  position: relative; display: block; min-width: 0; min-height: 0; width: auto; padding: 0;
+  border: 0; border-radius: 0; box-shadow: none; background: none; color: var(--ga-dark-ink); overflow: visible;
+}
+html[data-ledger-theme="theme-gummy-airship"] #primary-navigation .nav-item .nav-face {
+  position: absolute; inset: 0; width: auto; height: auto; display: block; padding: 0;
+  transform: none; transition: none; color: inherit;
+}
+html[data-ledger-theme="theme-gummy-airship"] #primary-navigation .nav-face > svg {
+  position: absolute; left: 50%; bottom: calc(69 * var(--u)); width: calc(var(--nw) * var(--u)); height: calc(var(--nh) * var(--u));
+  transform: translateX(-50%); stroke: none; fill: none; overflow: visible;
+}
+html[data-ledger-theme="theme-gummy-airship"] #primary-navigation [data-tab="home"] { --nw: 157; --nh: 113; }
+html[data-ledger-theme="theme-gummy-airship"] #primary-navigation [data-tab="ledger"] { --nw: 125; --nh: 103; }
+html[data-ledger-theme="theme-gummy-airship"] #primary-navigation [data-tab="plans"] { --nw: 119; --nh: 106; }
+html[data-ledger-theme="theme-gummy-airship"] #primary-navigation [data-tab="settings"] { --nw: 125; --nh: 105; }
+html[data-ledger-theme="theme-gummy-airship"] #primary-navigation #manual-add { --nw: 151; --nh: 147; }
+html[data-ledger-theme="theme-gummy-airship"] #primary-navigation .nav-face > span {
+  display: grid; place-items: center; position: absolute; left: 50%; bottom: calc(27 * var(--u)); transform: translateX(-50%);
+  width: calc(145 * var(--u)); height: calc(49 * var(--u)); margin: 0; padding: 0;
+  color: var(--ga-dark-ink); font: 900 clamp(.64rem,calc(33 * var(--u)),1.23rem)/1 var(--t2-font-sans);
+  opacity: 1; clip-path: none; white-space: nowrap;
+}
+html[data-ledger-theme="theme-gummy-airship"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+  color: #fff1c7; text-shadow: var(--ga-glint);
+  background: url('./assets/home-arena/plate-active.webp') center / contain no-repeat;
+}
+html[data-ledger-theme="theme-gummy-airship"] #primary-navigation #manual-add .nav-face > span { color: #fff1c7; text-shadow: var(--ga-glint); }
+html[data-ledger-theme="theme-gummy-airship"] #primary-navigation .nav-item:focus-visible, html[data-ledger-theme="theme-gummy-airship"] #home button:focus-visible { outline: 2px solid #fff1ba; outline-offset: -2px; }
+
+@media (max-width: 350px) {
+  html[data-ledger-theme="theme-gummy-airship"] #home .hub-omni-copy { letter-spacing: -.05em; }
+  html[data-ledger-theme="theme-gummy-airship"] #home .hub-spot-name { white-space: normal; overflow-wrap: anywhere; }
+  html[data-ledger-theme="theme-gummy-airship"] #home .hub-services .hub-label, html[data-ledger-theme="theme-gummy-airship"] #home.service-home .ga-motto { letter-spacing: -.035em; }
+}
+

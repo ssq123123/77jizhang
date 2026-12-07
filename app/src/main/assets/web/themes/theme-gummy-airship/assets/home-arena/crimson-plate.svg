@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 46">
+  <defs>
+    <linearGradient id="cpRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff2c0"/>
+      <stop offset="52%" stop-color="#d29839"/>
+      <stop offset="100%" stop-color="#6f420b"/>
+    </linearGradient>
+    <linearGradient id="cpFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e34a38"/>
+      <stop offset="45%" stop-color="#b9261f"/>
+      <stop offset="100%" stop-color="#7f120e"/>
+    </linearGradient>
+    <linearGradient id="cpGloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="156" height="42" rx="21" fill="url(#cpRim)" stroke="#442505" stroke-width="1.8"/>
+  <rect x="6" y="6" width="148" height="34" rx="17" fill="url(#cpFace)" stroke="#f9dc91" stroke-width="1" stroke-opacity="0.65"/>
+  <rect x="12" y="8" width="136" height="14" rx="7" fill="url(#cpGloss)"/>
+</svg>

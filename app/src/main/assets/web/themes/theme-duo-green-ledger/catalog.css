@@ -1,0 +1,18 @@
+/* Loaded from every appearance: keep these selectors local to this catalog card or its preview. */
+.theme-card.duo-green-ledger-card {
+  position:relative; isolation:isolate; display:flex; align-items:center; justify-content:space-between;
+  overflow:hidden; min-block-size:6.25rem; padding:.78rem 1rem; gap:.55rem; text-align:start;
+  border:1px solid #acd36e; border-radius:1.2rem;
+  background:radial-gradient(ellipse at 97% 120%,#a4db75 0 20%,transparent 21%),linear-gradient(115deg,#f6ffdf,#e4f7c3 68%,#d1eea5);
+  color:#25391c; box-shadow:0 3px 0 #a5c67e,inset 0 1px #fff;
+}
+.duo-green-ledger-card:focus-visible { outline:3px solid #367913; outline-offset:2px; }
+.duo-green-ledger-card:active { box-shadow:0 1px 0 #a5c67e,inset 0 1px #fff; }
+.duo-green-ledger-card .duo-catalog-copy { display:grid; gap:.36rem; align-content:center; min-width:0; }
+.duo-green-ledger-card strong { font-size:clamp(.95rem,4vw,1.15rem); line-height:1.28; max-inline-size:12em; text-wrap:balance; color:#233915; }
+.duo-green-ledger-card .duo-catalog-copy b { padding:.1rem .5rem; border:1px solid #afcc88; border-radius:999px; color:#315816; background:#fffef6; font-size:.65rem; }
+.duo-green-ledger-card b[hidden] { display:none; }
+.duo-green-ledger-card > img { display:block; flex:none; width:clamp(3.9rem,22%,6.4rem); height:4.9rem; object-fit:contain; }
+#theme-preview[data-preview-theme="theme-duo-green-ledger"] .t2-device-stage { background:radial-gradient(ellipse at 20% 0,#effbd1,transparent 65%),#e9f5dd; }
+#theme-preview[data-preview-theme="theme-duo-green-ledger"] .t2-dock-dot { background:#599f21; }
+

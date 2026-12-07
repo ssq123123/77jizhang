@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="180" viewBox="0 0 240 180">
+  <defs>
+    <linearGradient id="boardTimber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9e6e46"/>
+      <stop offset="50%" stop-color="#835836"/>
+      <stop offset="100%" stop-color="#684326"/>
+    </linearGradient>
+    <linearGradient id="boardSide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#986942"/>
+      <stop offset="55%" stop-color="#7d5332"/>
+      <stop offset="100%" stop-color="#644024"/>
+    </linearGradient>
+    <linearGradient id="washiCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf3e3"/>
+      <stop offset="60%" stop-color="#f5ebd6"/>
+      <stop offset="100%" stop-color="#ede0c5"/>
+    </linearGradient>
+    <radialGradient id="pegHead" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#e7ba88"/>
+      <stop offset="55%" stop-color="#bd8550"/>
+      <stop offset="100%" stop-color="#7c4f29"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Dark Timber Noticeboard Outer Frame (starts at y=8 so top pegs protrude cleanly) -->
+  <rect x="2" y="8" width="236" height="170" rx="7" fill="url(#boardSide)" stroke="#231711" stroke-width="3"/>
+  <!-- Top & Bottom Horizontal Rails with Mitered Join Lines -->
+  <path d="M4,10 L236,10 L222,24 L18,24 Z" fill="url(#boardTimber)" stroke="#231711" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M18,164 L222,164 L236,176 L4,176 Z" fill="#6b4528" stroke="#231711" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="8" y1="12.5" x2="232" y2="12.5" stroke="#c49368" stroke-width="1.2" opacity="0.7"/>
+
+  <!-- Cream Washi Paper Interior -->
+  <rect x="16" y="23" width="208" height="142" rx="3" fill="url(#washiCream)" stroke="#231711" stroke-width="2.4"/>
+  <!-- Subtle inner paper frame shadow -->
+  <rect x="18.5" y="25.5" width="203" height="137" rx="2" fill="none" stroke="#e4d4b7" stroke-width="1.4"/>
+
+  <!-- Left Turned Wooden Peg (inside 88px left 9-slice corner so it NEVER stretches) -->
+  <g>
+    <ellipse cx="52" cy="18.5" rx="8.5" ry="4" fill="#231711" opacity="0.38"/>
+    <path d="M46,16 L46,10 C46,5 58,5 58,10 L58,16 C58,19 46,19 46,16 Z" fill="#8f5c34" stroke="#231711" stroke-width="2.2"/>
+    <ellipse cx="52" cy="9.5" rx="7.2" ry="5.8" fill="url(#pegHead)" stroke="#231711" stroke-width="2.2"/>
+  </g>
+
+  <!-- Right Turned Wooden Peg (inside 88px right 9-slice corner so it NEVER stretches) -->
+  <g>
+    <ellipse cx="188" cy="18.5" rx="8.5" ry="4" fill="#231711" opacity="0.38"/>
+    <path d="M182,16 L182,10 C182,5 194,5 194,10 L194,16 C194,19 182,19 182,16 Z" fill="#8f5c34" stroke="#231711" stroke-width="2.2"/>
+    <ellipse cx="188" cy="9.5" rx="7.2" ry="5.8" fill="url(#pegHead)" stroke="#231711" stroke-width="2.2"/>
+  </g>
+</svg>

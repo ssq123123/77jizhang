@@ -1,0 +1,13 @@
+<resources>
+    <style name="StarryPaydayTheme" parent="ThemeTwoAppTheme">
+        <item name="android:colorAccent">#B93B54</item>
+        <item name="android:statusBarColor">#FFFBF7</item>
+        <item name="android:navigationBarColor">#FFFBF7</item>
+        <item name="android:windowBackground">#FFFBF7</item>
+    </style>
+    <style name="StarryPaydayAlert" parent="ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#A42C4A</item>
+        <item name="android:colorBackground">#FFFDFB</item>
+        <item name="android:textColorPrimary">#282530</item>
+    </style>
+</resources>

@@ -1,0 +1,53 @@
+/* Deck canvas, leather piping, rubber controls and the financial state colours. */
+html[data-ledger-theme="theme-gummy-airship"],html[data-ledger-theme="theme-gummy-airship"] #first-use {
+  --ga-ink:#342822; --ga-secondary:#5c4b3f; --ga-muted:#706054; --ga-sky:#c6eafa;
+  --ga-paper:#fffbf5; --ga-cream:#fff3e3; --ga-seam:#dab797; --ga-rim:#ca9971;
+  --ga-coral:#ad3d20; --ga-ocean:#235d82; --ga-mint:#246645;
+  --ga-leather:linear-gradient(124deg,#fffaf1 0%,#fff5e7 63%,#ffead4);
+  --ga-cloth:url('assets/canvas-weave.svg'),linear-gradient(135deg,#fffaf4,#fff4e8);
+  --ga-wood:repeating-linear-gradient(178deg,transparent 0 .64rem,#bf81572a .69rem,transparent .75rem),
+    linear-gradient(156deg,#edc09d,#f6d6b8 48%,#f8dfc7);
+  --ga-relief:inset 0 .115rem .08rem #fffdf8, inset 0 -.09rem .1rem #c28a5e38, 0 .12rem .32rem #89523825;
+  --t2-ink:var(--ga-ink); --t2-ink-2:var(--ga-secondary); --t2-muted:var(--ga-muted); --t2-faint:#8c7968;
+  --t2-canvas-base:#fff3e6; --t2-canvas-flat:#fff6ec; --t2-home-canvas:#fff4ea;
+  --t2-canvas-glow-peach:#f8cfad; --t2-canvas-glow-cream:#fff3d8;
+  --t2-canvas-wash:linear-gradient(#fff6ed,#fffaf4 55%,#fcebdd);
+  --t2-canvas:var(--t2-canvas-wash); --t2-surface:var(--ga-paper); --t2-surface-soft:#fff8ef; --t2-surface-peach:var(--ga-leather);
+  --t2-well:#f4e5d5; --t2-well-soft:#fff3e7; --t2-well-hover:#f3dcc7; --t2-well-active:#efd2b8; --t2-track:#ebdbcb;
+  --t2-line:#e9d6c4; --t2-line-strong:#d7b395; --t2-glass:#fffaf3f5; --t2-glass-border:#fffcf8;
+  --t2-accent:#bc4524; --t2-accent-strong:#aa361c; --t2-accent-deep:#8e301c; --t2-accent-soft:#fff0df;
+  --t2-accent-soft-2:#ffdfc1; --t2-accent-border:#dfaa83; --t2-cta:linear-gradient(110deg,#c95526,#ab351e);
+  --t2-cta-press:linear-gradient(110deg,#b14924,#923221); --t2-focus-ring:0 0 0 .16rem #235d825c;
+  --t2-peach-bg:#ffe3cf; --t2-peach-tint:#fff4e8; --t2-peach-edge:#e9bfa0; --t2-peach-ink:var(--ga-coral);
+  --t2-sky-bg:#e0eff6; --t2-sky-soft:#f0f9fc; --t2-sky-ink:var(--ga-ocean); --t2-sky-edge:#a6c8d8;
+  --t2-mint-bg:#d9efda; --t2-mint-soft:#eff8ec; --t2-mint-ink:var(--ga-mint); --t2-mint-edge:#aed3b5;
+  --t2-mint-cta:linear-gradient(108deg,#3a825b,#276b48);
+  --t2-butter-bg:#ffedc6; --t2-butter-soft:#fff7e3; --t2-butter-ink:#855521; --t2-butter-edge:#ebc995;
+  --t2-lavender-bg:#eee5f7; --t2-lavender-ink:#694880; --t2-lavender-edge:#cfc0db;
+  --t2-danger:#bb402d; --t2-danger-ink:#a63020; --t2-danger-soft:#ffe9dd;
+  --t2-shadow-card:0 .16rem .55rem #83533824; --t2-shadow-soft:0 .1rem .37rem #83533820;
+  --t2-shadow-pill:var(--ga-relief); --t2-r-card:1.25rem;
+  --budget-nav-height:clamp(3.25rem,13.8vw,4rem); --budget-nav-lift:clamp(.35rem,1.7vw,.75rem);
+}
+html[data-ledger-theme="theme-gummy-airship"] {background:var(--t2-canvas-base)}
+html[data-ledger-theme="theme-gummy-airship"] .tab-window:not(.home-window) {background:var(--t2-canvas)}
+[data-ga-cabin="log"] {--ga-insignia:url('assets/objects/journal.webp');--ga-thread:#c18866}
+[data-ga-cabin="dispatch"] {--ga-insignia:url('assets/objects/calendar.webp');--ga-thread:#d39764}
+[data-ga-cabin="locker"] {--ga-insignia:url('assets/objects/budget.webp');--ga-thread:#99bbb0}
+[data-ga-cabin="wishes"] {--ga-insignia:url('assets/objects/wishes.webp');--ga-thread:#d2a198}
+[data-ga-cabin="gym"] {--ga-insignia:url('assets/objects/gear.webp');--ga-thread:#87a8bf}
+[data-ga-cabin="radio"] {--ga-insignia:url('assets/objects/lens.webp');--ga-thread:#8fb1c6}
+[data-ga-cabin="cabin"] {--ga-insignia:url('assets/objects/corgi.webp');--ga-thread:#ca986c}
+[data-ga-cabin="safe"] {--ga-insignia:url('assets/objects/privacy-lock.webp');--ga-thread:#b59b81}
+[data-ga-cabin].screen {color:var(--ga-ink);background-color:var(--t2-canvas-base)}
+[data-ga-cabin] > header:not(.ledger-header) {border-bottom-color:var(--ga-thread)}
+[data-ga-cabin] :is(.empty-state,.empty-note,.plan-empty,.bs-empty,.gs-empty-copy,.ph-feed-empty,.mr2-empty) {
+  color:var(--ga-muted);font-variant-numeric:tabular-nums;
+}
+:is(#home,#plans) :is(.hub-error,#plans-error:not([hidden])),#ledger #entries > .sheet-copy[role="alert"] {
+  min-height:3rem;box-sizing:border-box;padding:.65rem .7rem .65rem 3.4rem;color:var(--t2-danger-ink);
+  border:1px dashed #c99271;border-radius:.9rem;background:#fff3e9 url('assets/objects/cone.webp') .55rem center/2.3rem auto no-repeat;
+}
+#home .hub-error button,#plans #plans-error button {min-height:2.75rem;padding:0 .7rem;color:#793c28;background:#ffe1c9;border-radius:.75rem}
+.ga-posted {display:inline-block;vertical-align:middle;height:1.65em;width:1.65em;object-fit:contain;margin-inline-end:.27em}
+:is(#home,#primary-navigation,#manual,#sheet,#theme-two-picker) button:focus-visible {outline:2px solid var(--ga-ocean);outline-offset:1px}

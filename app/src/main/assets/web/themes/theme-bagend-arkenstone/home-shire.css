@@ -1,0 +1,823 @@
+/* Theme Bag End & Arkenstone ("夏尔绿门小屋与孤山阿肯宝石") — Home (#home) & Bottom Navigation (#primary-navigation) @3x 1:1 HD Rebuild.
+   Strictly scoped to html[data-ledger-theme="theme-bagend-arkenstone"]; non-home pages in folio.css & surfaces.css remain intact. */
+
+html[data-ledger-theme="theme-bagend-arkenstone"] {
+  --ru: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --be10-ink: #22140b;
+  --be10-nav-h: max(62px, calc(134 * var(--ru)));
+  --be10-ongoing-h: calc(160 * var(--ru));
+  --budget-nav-clearance: calc(var(--be10-nav-h) + 0.5rem);
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] .tab-window.home-window {
+  --hub-wash: #3b3225;
+  --home-status-scene: none;
+  --home-status-scene-depth: 0px;
+  --home-status-tint: rgba(252, 244, 214, 0.16);
+  background: var(--home-status-scrim), #3b3225;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home.service-home {
+  --hub-edge: 0px;
+  --hub-gap: 0px;
+  padding: 0;
+  background: #3b3225;
+  color: var(--be10-ink);
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home.service-home::before,
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .be-vista {
+  content: none !important;
+  display: none !important;
+}
+
+/* ---------- Zone 1: Bag End Round Green Door & Lonely Mountain Scenic Header (228ru) ---------- */
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .be-scenic-header {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: calc(228 * var(--ru));
+  margin: 0;
+  background: url('assets/home-shire/scenic-header.webp') center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+/* ---------- Zone 2: Carved Shire Oak & Brass Filigree Search Zone (148ru) ---------- */
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-search-zone {
+  position: relative;
+  width: 100%;
+  height: calc(148 * var(--ru));
+  margin: 0;
+  padding: calc(8 * var(--ru)) 0 calc(8 * var(--ru));
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0;
+  background: url('assets/home-shire/search-zone-bg.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-search-capsule {
+  width: 100%;
+  min-height: 0;
+  height: calc(68 * var(--ru));
+  margin: 0;
+  padding: 0 7% 0 11%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(8 * var(--ru));
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-omni-icon {
+  flex: none;
+  inline-size: max(14px, calc(26 * var(--ru)));
+  block-size: max(14px, calc(26 * var(--ru)));
+  background: transparent;
+  color: #7c5325;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-omni-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-omni-icon svg path:last-child {
+  display: none;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-omni-copy b {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: left;
+  color: #25170c;
+  font-size: clamp(10px, calc(21 * var(--ru)), 14.5px);
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-omni-cta {
+  flex: none;
+  width: 16.5%;
+  min-width: max(46px, calc(96 * var(--ru)));
+  height: calc(46 * var(--ru));
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #fff8e4;
+  font-size: clamp(10.5px, calc(21.5 * var(--ru)), 14.5px);
+  font-weight: 880;
+  text-shadow: 0 1px 2px rgba(8, 26, 14, 0.78);
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-quick-rail {
+  width: 100%;
+  height: calc(50 * var(--ru));
+  padding: 0 6.5% 0 7.2%;
+  display: grid;
+  grid-template-columns: 10.5% 1fr 1fr 1.08fr;
+  align-items: center;
+  column-gap: 4.5%;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-rail-label {
+  margin: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff7e2;
+  font-size: clamp(9.5px, calc(19.5 * var(--ru)), 13.5px);
+  font-weight: 880;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-rail-face svg {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-rail-chip {
+  min-width: 0;
+  min-height: 0;
+  height: calc(44 * var(--ru));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-rail-face {
+  width: 100%;
+  height: 100%;
+  padding: 0 calc(4 * var(--ru));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #26170c;
+  font-size: clamp(8.2px, calc(18 * var(--ru)), 12.5px);
+  font-weight: 840;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+/* ---------- Zone 3: Four Round Emerald Hobbit-Door Medallions on Mossy Flower Stone Wall (240ru) ---------- */
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-primary {
+  width: 100%;
+  height: calc(240 * var(--ru));
+  margin: 0;
+  padding: calc(6 * var(--ru)) calc(18 * var(--ru)) calc(10 * var(--ru));
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: center;
+  gap: calc(6 * var(--ru));
+  background: url('assets/home-shire/primary-bg.webp') center / 100% 100% no-repeat;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-service {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-primary .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-primary .hub-icon {
+  position: relative;
+  width: 100%;
+  height: calc(190 * var(--ru));
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-primary .hub-icon > img {
+  width: 104%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 5px 10px rgba(14, 10, 6, 0.56));
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-primary .hub-label {
+  position: relative;
+  z-index: 2;
+  min-width: calc(134 * var(--ru));
+  height: max(22px, calc(42 * var(--ru)));
+  margin-top: calc(-26 * var(--ru));
+  padding: 0 calc(20 * var(--ru));
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: url('assets/home-shire/tag-brass.webp') center / 100% 100% no-repeat;
+  color: #22140a;
+  font-family: "Noto Serif CJK SC", "Songti SC", serif;
+  font-size: clamp(10.5px, calc(22.5 * var(--ru)), 15px);
+  font-weight: 900;
+  text-shadow: 0 1px 0 rgba(255, 250, 232, 0.85);
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-primary .hub-badge:not([hidden]),
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-badge:not([hidden]) {
+  z-index: 3;
+  top: 4%;
+  left: auto;
+  right: 8%;
+  min-width: max(16px, calc(28 * var(--ru)));
+  height: max(16px, calc(28 * var(--ru)));
+  padding: 0 calc(6 * var(--ru));
+  border: 1.5px solid #fae19e;
+  background: linear-gradient(180deg, #b8332a, #841d17);
+  color: #fff8ea;
+}
+
+/* ---------- Zone 4: Ten Tolkien Artifacts on Middle-earth Cartography Parchment Map (400ru) ---------- */
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-body {
+  min-height: 0;
+  margin: 0;
+  padding: 0 0 var(--budget-nav-clearance);
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-services {
+  position: relative;
+  width: 100%;
+  height: calc(400 * var(--ru));
+  margin: 0;
+  padding: calc(26 * var(--ru)) calc(28 * var(--ru)) calc(24 * var(--ru));
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: 1fr 1fr;
+  align-items: end;
+  column-gap: calc(6 * var(--ru));
+  row-gap: calc(10 * var(--ru));
+  border: 0;
+  background: url('assets/home-shire/services-bg.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-services .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(2 * var(--ru));
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-services .hub-icon {
+  position: relative;
+  width: 100%;
+  height: calc(130 * var(--ru));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-services .hub-icon > img {
+  width: 96%;
+  height: 96%;
+  object-fit: contain;
+  clip-path: none;
+  filter: drop-shadow(0 3px 5px rgba(58, 36, 14, 0.28));
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-services .hub-label {
+  padding: calc(1 * var(--ru)) calc(4 * var(--ru));
+  color: #20130a;
+  font-family: "Noto Serif CJK SC", "Songti SC", serif;
+  font-size: clamp(8.8px, calc(19 * var(--ru)), 12.8px);
+  font-weight: 900;
+  line-height: 1.16;
+  letter-spacing: -0.025em;
+  text-shadow: 0 1px 0 rgba(255, 248, 228, 0.96);
+  white-space: nowrap;
+}
+
+/* ---------- Zone 5: 3D Open Red Book of Westmarch, Fireplace Hearth & Sapphire Elven Bar (342ru) ---------- */
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-cockpit {
+  margin: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home #hub-month-budget,
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-cockpit-stage.is-over {
+  position: relative;
+  width: 100%;
+  min-height: calc(342 * var(--ru));
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: url('assets/home-shire/cockpit-bg.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home #hub-month-budget::before,
+html[data-ledger-theme="theme-bagend-arkenstone"] #home #hub-month-budget::after,
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-cockpit-stage::before,
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-cockpit-stage::after {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-stage-btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: calc(342 * var(--ru));
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--be10-ink);
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-stage-btn:not(.is-unconfigured) .hub-clay-art {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-unconf-art {
+  content: url('assets/home-shire/cockpit-hero.webp');
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-stage-eyebrow,
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-eyebrow-left,
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-cp-hero,
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-safe-cluster,
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-ruler-block {
+  display: contents;
+}
+
+/* Title on left page (x=16%..39%, y=8%..21%) */
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-stage-title {
+  position: absolute;
+  left: 16%;
+  top: 8.5%;
+  height: 13%;
+  display: flex;
+  align-items: center;
+  color: #23150b;
+  font-family: "Noto Serif CJK SC", "Songti SC", serif;
+  font-size: clamp(13px, calc(28.5 * var(--ru)), 19px);
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+/* Inside painted emerald hexagonal plaque (x=40.5%..65.5%, y=8.5%..21.5%) */
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-status-chip {
+  position: absolute;
+  left: 40.2%;
+  width: 25.5%;
+  top: 8.5%;
+  height: 13%;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(4 * var(--ru));
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #fff8e2;
+  font-size: clamp(7.8px, calc(16.5 * var(--ru)), 11.5px);
+  font-weight: 860;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-status-chip.is-mint i {
+  inline-size: max(5px, calc(9 * var(--ru)));
+  block-size: max(5px, calc(9 * var(--ru)));
+  background: #f6d57e;
+}
+
+/* Inside painted brass frame (x=67.5%..87.5%, y=8.5%..21.5%) */
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-stage-total {
+  position: absolute;
+  left: 67.5%;
+  width: 20%;
+  top: 8.5%;
+  height: 13%;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #311d0e;
+  font-size: clamp(8px, calc(17 * var(--ru)), 11.5px);
+  font-weight: 860;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-stage-total b {
+  color: #1c1007;
+  font-weight: 900;
+}
+
+/* Hero Numbers on Open Parchment Pages (x=15.5%..64%, y=25%..57%) */
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-hero-main {
+  position: absolute;
+  left: 15.5%;
+  width: 26.5%;
+  top: 25%;
+  height: 31%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding-right: calc(12 * var(--ru));
+  border-right: 1.4px solid #c9b086;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-safe-plinth {
+  position: absolute;
+  left: 44%;
+  width: 21%;
+  top: 25%;
+  height: 31%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-hero-caption,
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-safe-top {
+  justify-content: flex-start;
+  gap: 0;
+  margin-bottom: calc(2 * var(--ru));
+  color: #3d2614;
+  font-size: clamp(8.5px, calc(18.5 * var(--ru)), 12.5px);
+  font-weight: 840;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-safe-top em {
+  background: transparent;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-safe-top em::before {
+  content: "·";
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: #1f1209;
+  font-family: "Times New Roman", "Noto Serif CJK SC", serif;
+  font-variant-numeric: lining-nums;
+  font-size: clamp(16px, calc(38 * var(--ru)), 25px);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #1f1209;
+  font-family: "Times New Roman", "Noto Serif CJK SC", serif;
+  font-variant-numeric: lining-nums;
+  font-size: clamp(15px, calc(35 * var(--ru)), 23px);
+  font-weight: 900;
+  letter-spacing: -0.015em;
+}
+
+/* Sapphire Elven Bar (y=60%..75%): Today% inside brass end-plate x=56.5%..70% */
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-pin-dot {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-ruler-wrap {
+  position: absolute;
+  left: 13.5%;
+  right: 29%;
+  top: 61.5%;
+  height: 14.5%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin: 0;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-ruler-track {
+  flex: 1 1 auto;
+  height: 100%;
+  opacity: 0;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-ruler-pin {
+  position: static !important;
+  width: 24%;
+  display: flex;
+  justify-content: center;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-pin-tag {
+  position: static;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #23140a;
+  font-size: clamp(8.5px, calc(18.5 * var(--ru)), 12.5px);
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-story-row {
+  position: absolute;
+  left: 16%;
+  right: 16%;
+  bottom: 11%;
+  height: 11%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.14rem 0.26rem;
+  color: #2b1a0e;
+  font-size: clamp(8.5px, calc(18.5 * var(--ru)), 12.5px);
+  font-weight: 860;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+/* ---------- Zone 6: Ragged Parchment Ongoing Scroll & Bag End / Erebor Vignettes (162ru) ---------- */
+html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-cockpit-seam,
+html[data-ledger-theme="theme-bagend-arkenstone"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-bagend-arkenstone"] #home.service-home .hub-crown-actions,
+html[data-ledger-theme="theme-bagend-arkenstone"] #home.service-home .hub-seg-btn i {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home.service-home .hub-channel {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: url('assets/home-shire/ongoing-bg.webp') center top / 100% var(--be10-ongoing-h) no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home.service-home .hub-sticky-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.5%;
+  height: calc(76 * var(--ru));
+  margin: 0;
+  padding: calc(4 * var(--ru)) 5% 0 4%;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home.service-home .hub-crown {
+  flex: none;
+  width: 24.5%;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home.service-home .hub-crown-title {
+  color: #fff8e2;
+  font-family: "Noto Serif CJK SC", "Songti SC", serif;
+  font-size: clamp(11px, calc(23.5 * var(--ru)), 16px);
+  font-weight: 900;
+  white-space: nowrap;
+  text-shadow: 0 1px 2px rgba(8, 24, 12, 0.8);
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home.service-home .hub-seg-bar {
+  flex: 1 1 auto;
+  display: grid;
+  grid-template-columns: 1.05fr 0.9fr 0.9fr 0.9fr 1.45fr;
+  gap: calc(4 * var(--ru));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home.service-home .hub-seg-btn {
+  min-width: 0;
+  min-height: 0;
+  height: max(20px, calc(38 * var(--ru)));
+  padding: 0 calc(4 * var(--ru));
+  border: 0;
+  border-radius: calc(8 * var(--ru));
+  background: transparent;
+  color: #29190d;
+  font-size: clamp(9px, calc(19 * var(--ru)), 12.5px);
+  font-weight: 860;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  color: #fff8e4;
+  font-weight: 900;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home.service-home .hub-feed::before {
+  content: "夏尔花园修葺与远行干粮储备 · 守住孤山十四分之一丰厚结余";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(84 * var(--ru));
+  padding: 0 11.5% calc(12 * var(--ru));
+  background: transparent;
+  color: #20130a;
+  font-family: "Noto Serif CJK SC", "Songti SC", serif;
+  font-size: clamp(8.5px, calc(18.5 * var(--ru)), 12.5px);
+  font-weight: 900;
+  white-space: nowrap;
+  text-align: center;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #home.service-home .hub-feed > * {
+  margin: calc(16 * var(--ru)) calc(20 * var(--ru)) 0;
+  border: 1.8px solid #c99d4b !important;
+  border-radius: calc(16 * var(--ru)) !important;
+  background: linear-gradient(180deg, #faf1dc 0%, #ead6b0 100%) !important;
+}
+
+/* ---------- Zone 7: Carved Dark Shire Oak Arch Bottom Dock (134ru) ---------- */
+html[data-ledger-theme="theme-bagend-arkenstone"] #primary-navigation.bottom-nav.budget-nav,
+html[data-ledger-theme="theme-bagend-arkenstone"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.34fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--be10-nav-h);
+  bottom: 0;
+  padding: 0 calc(10 * var(--ru));
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: url('assets/home-shire/dock-bg.webp') center top / 100% 100% no-repeat;
+  box-shadow: 0 -4px 16px rgba(14, 10, 6, 0.55);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #primary-navigation.budget-nav::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #primary-navigation .nav-item,
+html[data-ledger-theme="theme-bagend-arkenstone"] #primary-navigation .nav-item[aria-current],
+html[data-ledger-theme="theme-bagend-arkenstone"] #primary-navigation .nav-item[aria-current="page"] {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #fff6e0;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-bagend-arkenstone"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  inset: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(1.5 * var(--ru));
+  width: 100%;
+  height: 100%;
+  padding: calc(2 * var(--ru)) 0 calc(5 * var(--ru));
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #primary-navigation .nav-face > svg,
+html[data-ledger-theme="theme-bagend-arkenstone"] #primary-navigation .nav-item[aria-current="page"] .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(38px, calc(80 * var(--ru)));
+  height: max(36px, calc(74 * var(--ru)));
+  margin-top: calc(-14 * var(--ru));
+  transform: none;
+  filter: drop-shadow(0 3px 6px rgba(12, 8, 4, 0.6));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #primary-navigation .nav-face > span,
+html[data-ledger-theme="theme-bagend-arkenstone"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+  position: static;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0 calc(6 * var(--ru));
+  opacity: 1;
+  clip-path: none;
+  color: #fff6df;
+  font-family: "Noto Serif CJK SC", "Songti SC", serif;
+  font-size: clamp(9.5px, calc(20 * var(--ru)), 13px);
+  font-weight: 880;
+  line-height: 1.12;
+  text-shadow: 0 2px 3px rgba(10, 6, 3, 0.9);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #primary-navigation [aria-current="page"] .nav-face > span {
+  padding: calc(1 * var(--ru)) calc(12 * var(--ru));
+  border-radius: calc(8 * var(--ru));
+  border: 1.2px solid #f0ca75;
+  background: linear-gradient(180deg, #276339 0%, #174224 100%);
+  box-shadow: 0 0 10px rgba(246, 212, 126, 0.55);
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #primary-navigation #manual-add {
+  z-index: 2;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(58px, calc(122 * var(--ru)));
+  height: max(54px, calc(112 * var(--ru)));
+  margin-top: calc(-38 * var(--ru));
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-bagend-arkenstone"] #primary-navigation #manual-add .nav-face > span {
+  padding: calc(1 * var(--ru)) calc(14 * var(--ru));
+  border-radius: calc(8 * var(--ru));
+  border: 1.2px solid #cfa049;
+  background: linear-gradient(180deg, #f9ecc8 0%, #dfc082 100%);
+  color: #211309;
+  text-shadow: none;
+  font-weight: 900;
+}
+
+@media (max-width: 365px) {
+  html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-services {
+    padding-inline: 12px;
+    column-gap: 2px;
+  }
+  html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-services .hub-label {
+    font-size: 8px;
+  }
+  html[data-ledger-theme="theme-bagend-arkenstone"] #home .hub-story-row {
+    left: 14%;
+    right: 12%;
+  }
+}

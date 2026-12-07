@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 48" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="hbLiquid" x1="0" y1="4" x2="0" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF59D"/>
+      <stop offset="32%" stop-color="#FACC15"/>
+      <stop offset="72%" stop-color="#E07A08"/>
+      <stop offset="100%" stop-color="#9A4200"/>
+    </linearGradient>
+  </defs>
+  <!-- Flowing Liquid Amber Honey Stream + Trailing Meniscus & Drips -->
+  <path d="M0,6 L538,6 C552,6 559,13 559,21 C559,29 552,36 538,36 L526,36 C523,41 521,46 517,46 C513,46 512,40 509,36 L342,36 C339,40 338,44 334,44 C330,44 329,39 326,36 L146,36 C143,40 142,45 138,45 C134,45 133,39 130,36 L0,36 Z"
+        fill="url(#hbLiquid)" stroke="#92400E" stroke-width="1.8"/>
+  <!-- Continuous Specular Honey Ribbon -->
+  <path d="M8,12 L538,12" stroke="#FFFBEB" stroke-width="4" stroke-linecap="round" opacity="0.86"/>
+  <circle cx="546" cy="18" r="3.5" fill="#FFFFFF" opacity="0.85"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <defs>
+    <linearGradient id="metal" x2="0.85" y2="1">
+      <stop stop-color="#fff0ae"/>
+      <stop offset=".43" stop-color="#f8d281"/>
+      <stop offset=".66" stop-color="#bd8e44"/>
+      <stop offset="1" stop-color="#fff1a4"/>
+    </linearGradient>
+  </defs>
+  <path d="M4 14V7h8m16 0h8v7m0 12v7h-8m-16 0H4v-7" fill="none" stroke="#ad8748" stroke-width="1.6" opacity=".72"/>
+  <path d="m20 2 4.2 13.8L38 20l-13.8 4.2L20 38l-4.2-13.8L2 20l13.8-4.2Z" fill="url(#metal)" stroke="#8f632f" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="m20 7 2.85 10.15L33 20l-10.15 2.85L20 33l-2.85-10.15L7 20l10.15-2.85Z" fill="#fff2cc"/>
+  <path d="m20 7 2.85 10.15L20 20V7Zm13 13-10.15 2.85L20 20h13Zm-13 13-2.85-10.15L20 20v13ZM7 20l10.15-2.85L20 20H7Z" fill="#e4b45f"/>
+</svg>

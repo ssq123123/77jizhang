@@ -1,0 +1,17 @@
+<resources>
+    <style name="SundayLasagnaWindow" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#B34518</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#FFEDC8</item>
+        <item name="android:navigationBarColor">#FFF4DB</item>
+        <item name="android:windowBackground">#FFF4DB</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="SundayLasagnaAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#A23C15</item>
+        <item name="android:colorBackground">#FFF6E3</item>
+        <item name="android:textColorPrimary">#251C15</item>
+    </style>
+</resources>

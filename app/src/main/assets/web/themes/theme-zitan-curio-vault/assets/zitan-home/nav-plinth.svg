@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 112" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="topLedge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5c3a24"/>
+      <stop offset="28%" stop-color="#3f2517"/>
+      <stop offset="100%" stop-color="#26150d"/>
+    </linearGradient>
+    <linearGradient id="frontFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c0f09"/>
+      <stop offset="22%" stop-color="#2b180f"/>
+      <stop offset="100%" stop-color="#150b07"/>
+    </linearGradient>
+  </defs>
+  <!-- Sloped top shelf surface -->
+  <polygon points="0,12 18,0 750,0 768,12 768,54 0,54" fill="url(#topLedge)"/>
+  <line x1="16" y1="1.5" x2="752" y2="1.5" stroke="#a67c46" stroke-width="1.6" opacity=".65"/>
+  <!-- Molded front edge & recessed label rail -->
+  <rect x="0" y="52" width="768" height="60" fill="url(#frontFace)"/>
+  <line x1="0" y1="52.5" x2="768" y2="52.5" stroke="#8c6438" stroke-width="1.5" opacity=".65"/>
+  <line x1="0" y1="56" x2="768" y2="56" stroke="#100805" stroke-width="2"/>
+  <rect x="14" y="61" width="740" height="44" rx="4" fill="none" stroke="#4c2e1d" stroke-width="1" opacity=".65"/>
+</svg>

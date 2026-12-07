@@ -1,0 +1,38 @@
+#theme-list .picnic-lens-card {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .65rem;
+  overflow: hidden;
+  padding: .48rem .82rem .48rem 1.12rem;
+  border: 1px solid #e9afbb;
+  border-radius: 1.25rem;
+  color: #402c30;
+  background:
+    linear-gradient(90deg, #fffaf5 28%, #fff6f2d9 65%, transparent),
+    repeating-linear-gradient(90deg, transparent 0 .43rem, #e788a44a .43rem .86rem),
+    repeating-linear-gradient(0deg, transparent 0 .43rem, #e788a44a .43rem .86rem), #ffefe9;
+  box-shadow: inset 0 0 0 2px #fff9f4, 0 .12rem .32rem #7844561f;
+  text-align: start;
+  cursor: pointer;
+}
+.picnic-lens-card::before {
+  content: "";
+  position: absolute;
+  inset: .16rem;
+  border: 1px dashed #dca5b2;
+  border-radius: 1.06rem;
+  pointer-events: none;
+}
+.picnic-lens-copy {display: grid; min-width: 0; gap: .28rem;}
+.picnic-lens-copy strong {font-size: 1.02rem; line-height: 1.35;}
+.picnic-lens-copy b {padding: .1em .62em; border-radius: 1em; color: #704372; background: #f3e3ef; font-size: .7rem;}
+.picnic-lens-copy [data-theme-current] {color: #255f48; background: #daefe3;}
+.picnic-lens-copy [hidden] {display: none;}
+.picnic-lens-card > img {width: min(27%,5.3rem); height: 4.4rem; object-fit: contain;}
+.picnic-lens-card:focus-visible {outline: 2px solid #774477; outline-offset: 2px;}
+#theme-preview[data-preview-theme="theme-picnic-lens"] .t2-ts-topbar {grid-template-columns: auto minmax(0,1fr) auto;}
+#theme-preview[data-preview-theme="theme-picnic-lens"] #theme-preview-title {white-space: normal; font-size: clamp(.9rem, 4vw, 1.08rem);}
+#theme-preview[data-preview-theme="theme-picnic-lens"] img[src$="/theme-picnic-lens/previews/home.webp"] {object-fit: contain; background-color: #fff2ed;}

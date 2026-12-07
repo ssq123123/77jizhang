@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 104" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wb-dock-deck" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6f9fc"/>
+      <stop offset=".68" stop-color="#eaeff6"/>
+      <stop offset="1" stop-color="#dce4ef"/>
+    </linearGradient>
+    <linearGradient id="wb-dock-blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#356ae0"/>
+      <stop offset="1" stop-color="#1d46ab"/>
+    </linearGradient>
+    <linearGradient id="wb-dock-red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dc3830"/>
+      <stop offset="1" stop-color="#b8241d"/>
+    </linearGradient>
+  </defs>
+  <!-- Main white-steel console deck -->
+  <rect x="0" y="2" width="768" height="102" fill="url(#wb-dock-deck)"/>
+  <!-- Bottom recessed metallic rail -->
+  <rect x="0" y="95" width="768" height="9" fill="#c3cedc"/>
+  <line x1="0" y1="2.2" x2="768" y2="2.2" stroke="#1b2330" stroke-width="2.5"/>
+  <line x1="0" y1="5" x2="768" y2="5" stroke="#ffffff" stroke-width="1.8"/>
+
+  <!-- Left & Right Gundam Cobalt-Blue Side Bumpers -->
+  <polygon points="0,2 34,2 10,30 10,76 32,104 0,104" fill="url(#wb-dock-blue)" stroke="#142347" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="768,2 734,2 758,30 758,76 736,104 768,104" fill="url(#wb-dock-blue)" stroke="#142347" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <!-- Yellow V-collar top & bottom accents -->
+  <polygon points="44,2 84,2 78,9 50,9" fill="#f3b227" stroke="#1b2330" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="684,2 724,2 718,9 690,9" fill="#f3b227" stroke="#1b2330" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="138,104 176,104 170,96 144,96" fill="#f3b227" stroke="#1b2330" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="592,104 630,104 624,96 598,96" fill="#f3b227" stroke="#1b2330" stroke-width="1.8" stroke-linejoin="round"/>
+
+  <!-- Subtle vertical bay dividers between outer tabs -->
+  <line x1="160" y1="16" x2="160" y2="88" stroke="#c3cedc" stroke-width="1.5"/>
+  <line x1="608" y1="16" x2="608" y2="88" stroke="#c3cedc" stroke-width="1.5"/>
+
+  <!-- Center RX-78-2 Collar Cradle & Red Waist Nameplate -->
+  <!-- Blue outer V-shoulders -->
+  <polygon points="301,2 467,2 436,104 332,104" fill="url(#wb-dock-blue)" stroke="#142347" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Yellow angled V-fins -->
+  <polygon points="315,24 332,20 347,76 334,76" fill="#f4b528" stroke="#1b2330" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="453,24 436,20 421,76 434,76" fill="#f4b528" stroke="#1b2330" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Federation Red lower trapezoid for '记一笔' -->
+  <polygon points="331,56 437,56 426,103 342,103" fill="url(#wb-dock-red)" stroke="#1b2330" stroke-width="2.2" stroke-linejoin="round"/>
+  <line x1="336" y1="59" x2="432" y2="59" stroke="#ff8278" stroke-width="1.4" opacity=".65"/>
+</svg>

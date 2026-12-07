@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 186 52" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="chPlq" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF9E6"/>
+      <stop offset="60%" stop-color="#F7DFAC"/>
+      <stop offset="100%" stop-color="#E2BA74"/>
+    </linearGradient>
+    <linearGradient id="chGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="55%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#78350F"/>
+    </linearGradient>
+  </defs>
+  <path d="M14,2 L172,2 L183,13 L183,39 L172,50 L14,50 L3,39 L3,13 Z"
+        fill="url(#chPlq)" stroke="url(#chGold)" stroke-width="3.4" stroke-linejoin="round"/>
+  <circle cx="14" cy="26" r="3.6" fill="#574638" stroke="#261B12" stroke-width="1.2"/>
+  <circle cx="172" cy="26" r="3.6" fill="#574638" stroke="#261B12" stroke-width="1.2"/>
+</svg>

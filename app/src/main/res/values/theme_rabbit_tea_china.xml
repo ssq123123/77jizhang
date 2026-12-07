@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="RabbitTeaChinaTheme" parent="ThemeTwoAppTheme">
+        <item name="android:colorAccent">#41667B</item>
+        <item name="android:windowBackground">#FAE9E4</item>
+        <item name="android:statusBarColor">#F4E3DC</item>
+        <item name="android:navigationBarColor">#FAE9E4</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="RabbitTeaChinaAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#355D70</item>
+        <item name="android:colorBackground">#FFF9EF</item>
+        <item name="android:textColorPrimary">#322A26</item>
+        <item name="android:textColorSecondary">#705E55</item>
+    </style>
+</resources>

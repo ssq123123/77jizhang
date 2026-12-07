@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 72" fill="none">
+  <defs>
+    <radialGradient id="fpHead" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#ff8079"/>
+      <stop offset="36%" stop-color="#e32e29"/>
+      <stop offset="78%" stop-color="#ad1917"/>
+      <stop offset="100%" stop-color="#780e0d"/>
+    </radialGradient>
+    <linearGradient id="fpSkirt" x1="36" y1="22" x2="54" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#eb3f39"/>
+      <stop offset="55%" stop-color="#bd1f1c"/>
+      <stop offset="100%" stop-color="#78100f"/>
+    </linearGradient>
+  </defs>
+  <!-- Red investigation yarn trailing off bottom-left as in mockup -->
+  <path d="M40 34 L2 65" stroke="#2c120c" stroke-opacity="0.22" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M40 32.5 L2 63.5" stroke="#c82320" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M40 34 L29 70" stroke="#2c120c" stroke-opacity="0.2" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M40 32.5 L29 68.5" stroke="#b91d1a" stroke-width="2.8" stroke-linecap="round"/>
+  <!-- Pin shadow & needle -->
+  <ellipse cx="42" cy="36" rx="8.5" ry="3.8" fill="#23140d" fill-opacity="0.26"/>
+  <path d="M41 29L37.5 37.5L43.5 30.5Z" fill="#7c858e" stroke="#2c2220" stroke-width="1.1"/>
+  <ellipse cx="43.5" cy="27" rx="9" ry="5.5" transform="rotate(22 43.5 27)" fill="url(#fpSkirt)" stroke="#3b1110" stroke-width="1.4"/>
+  <path d="M41 16.5L38.6 24C38.2 25.8 40.4 27.8 43.5 28.8C46.5 29.8 49.3 29.2 50 27.4L52.6 20.5Z" fill="#b91d1b" stroke="#3b1110" stroke-width="1.2"/>
+  <ellipse cx="47.8" cy="14" rx="9.4" ry="7.2" transform="rotate(22 47.8 14)" fill="url(#fpHead)" stroke="#3b1110" stroke-width="1.4"/>
+  <ellipse cx="45.2" cy="11.2" rx="3.7" ry="2" transform="rotate(15 45.2 11.2)" fill="#ffdcd8" fill-opacity="0.84"/>
+</svg>

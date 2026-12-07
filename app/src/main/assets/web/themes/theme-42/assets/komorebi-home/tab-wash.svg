@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 42" preserveAspectRatio="none">
+  <path fill="#cadbc0" opacity="0.88"
+    d="M16,6 Q42,3 68,4.5 Q98,3.2 116,7 Q128,11 129,21 Q128,32 114,36 Q88,39 62,37.8 Q32,39 15,35 Q4,31 3.5,21 Q4,10 16,6 Z"/>
+  <path fill="#dce9d4" opacity="0.55"
+    d="M22,9 Q66,6 109,10 Q121,14 121,21 Q120,29 106,32 Q64,35 22,32 Q10,28 10,20 Q11,12 22,9 Z"/>
+</svg>

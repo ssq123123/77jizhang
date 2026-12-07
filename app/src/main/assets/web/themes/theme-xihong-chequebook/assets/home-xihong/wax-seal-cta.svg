@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 156 106">
+  <defs>
+    <radialGradient id="waxOuter" cx="36%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#c94145"/>
+      <stop offset="38%" stop-color="#961e22"/>
+      <stop offset="78%" stop-color="#691013"/>
+      <stop offset="100%" stop-color="#420709"/>
+    </radialGradient>
+    <linearGradient id="waxRimHi" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eb7d80" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#a12327" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#2e0406" stop-opacity="0.85"/>
+    </linearGradient>
+    <radialGradient id="waxWell" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#9e2428"/>
+      <stop offset="65%" stop-color="#781518"/>
+      <stop offset="100%" stop-color="#540b0e"/>
+    </radialGradient>
+    <filter id="waxShadow" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="2.5" stdDeviation="2.4" flood-color="#290607" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+  <!-- Organic molten sealing-wax outer silhouette -->
+  <g filter="url(#waxShadow)">
+    <path d="M78 4 C95 3, 111 7, 124 14 C137 21, 149 32, 151 47 C153 60, 148 74, 138 84 C128 94, 112 100, 94 102 C77 104, 58 102, 41 96 C25 90, 10 79, 6 63 C2 48, 8 31, 20 20 C33 9, 58 5, 78 4 Z"
+          fill="url(#waxOuter)" stroke="#380608" stroke-width="1.3"/>
+    <!-- Molten rim specular bevel -->
+    <path d="M78 6.5 C94 5.5, 109 9.5, 122 16 C134 22.5, 145.5 33, 147.5 47 C149.2 59, 144.5 72, 135 81.5 C125.5 91, 110.5 96.8, 93.5 98.8 C77 100.5, 59 98.8, 42.5 93 C27.5 87.5, 13.5 77, 9.8 62 C6.2 48, 11.8 32.5, 23 22 C35 11.5, 59 7.5, 78 6.5 Z"
+          fill="none" stroke="url(#waxRimHi)" stroke-width="3.2"/>
+    <!-- Recessed wax stamp impression trough -->
+    <ellipse cx="78" cy="53" rx="58" ry="37" fill="url(#waxWell)" stroke="#440709" stroke-width="2.2"/>
+    <!-- Raised inner wax ridge -->
+    <ellipse cx="78" cy="53" rx="54.5" ry="33.8" fill="none" stroke="#c84c50" stroke-width="1.3" opacity="0.78"/>
+    <!-- Fine engraved brass-die beaded ring -->
+    <ellipse cx="78" cy="53" rx="50.5" ry="30" fill="none" stroke="#e48b8e" stroke-width="0.85" stroke-dasharray="2.2 2.2" opacity="0.55"/>
+    <!-- Subtle top wax gloss arc -->
+    <path d="M32 34 C46 21, 74 17, 104 22" fill="none" stroke="#f7a8ab" stroke-width="2.2" stroke-linecap="round" opacity="0.32"/>
+  </g>
+</svg>

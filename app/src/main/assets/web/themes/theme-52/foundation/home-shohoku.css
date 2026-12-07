@@ -1,0 +1,941 @@
+/* Theme 52 ("镰仓高校前路口与30日元战靴") — Ultra-HD @3x Home & Bottom Navigation Rebuild.
+   Strictly scoped to html[data-ledger-theme="theme-52"]; non-home pages in shohoku.css remain untouched. */
+
+html[data-ledger-theme="theme-52"] {
+  --su: min(0.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --sh52-ink: #141414;
+  --sh52-red: #cf2a2a;
+  --sh52-red-deep: #a61e1e;
+  --sh52-crossing-art: url('../assets/home-shohoku/kamakura-crossing.webp');
+  --sh52-nav-h: max(56px, calc(112 * var(--su)));
+  --budget-nav-clearance: calc(var(--sh52-nav-h) + 1.65rem);
+}
+
+/* ---------- 1. Top Scenic Kamakura Railway Crossing Header ---------- */
+html[data-ledger-theme="theme-52"] .tab-window.home-window {
+  --hub-wash: #ffffff;
+  --home-status-tint: rgba(18, 128, 212, 0.16);
+  background:
+    var(--home-status-scrim),
+    var(--sh52-crossing-art) center top / min(100%, var(--native-page-max-width, 560px)) auto no-repeat,
+    #ffffff;
+}
+
+html[data-ledger-theme="theme-52"] #home.service-home {
+  --hub-edge: calc(24 * var(--su));
+  --hub-gap: calc(16 * var(--su));
+  background: #ffffff;
+  color: var(--sh52-ink);
+}
+
+html[data-ledger-theme="theme-52"] #home.service-home::before {
+  display: none !important;
+  content: none !important;
+}
+
+html[data-ledger-theme="theme-52"] #home .sh52-crossing-header {
+  display: block;
+  block-size: max(94px, calc(228 * var(--su) - var(--home-status-inset, 0px)));
+  border-bottom: 2.5px solid var(--sh52-ink);
+  background: var(--sh52-crossing-art) center calc(0px - var(--home-status-inset, 0px)) / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+/* ---------- 2. Manga Search Capsule & Parallelogram Speed-Chip Quick Rail ---------- */
+html[data-ledger-theme="theme-52"] #home .hub-search-zone {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  margin-top: calc(-32 * var(--su));
+  padding: 0 var(--hub-edge) calc(8 * var(--su));
+  gap: calc(9 * var(--su));
+  background: linear-gradient(180deg, transparent 0 calc(32 * var(--su)), #ffffff calc(32 * var(--su)) 100%);
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-search-capsule {
+  width: calc(100% - 62 * var(--su));
+  margin-inline: auto;
+  min-height: max(35px, calc(62 * var(--su)));
+  padding: calc(5 * var(--su)) calc(9 * var(--su)) calc(5 * var(--su)) calc(14 * var(--su));
+  gap: calc(10 * var(--su));
+  border: 2.5px solid var(--sh52-ink);
+  border-radius: calc(12 * var(--su));
+  background: #ffffff;
+  box-shadow: 0 calc(3 * var(--su)) 0 rgba(20, 20, 20, 0.14);
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-omni-icon {
+  position: relative;
+  inline-size: max(20px, calc(38 * var(--su)));
+  block-size: max(20px, calc(38 * var(--su)));
+  margin-right: calc(6 * var(--su));
+  border-radius: 50%;
+  background: transparent url('../assets/home-shohoku/basketball-mini.svg') center / contain no-repeat;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-omni-icon::after {
+  content: "";
+  position: absolute;
+  right: calc(-9 * var(--su));
+  top: 12%;
+  bottom: 12%;
+  width: 2px;
+  background: var(--sh52-ink);
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-omni-icon svg,
+html[data-ledger-theme="theme-52"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-52"] #home .hub-rail-face svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-52"] #home .hub-omni-copy b {
+  color: var(--sh52-ink);
+  font-size: max(11px, calc(22 * var(--su)));
+  font-weight: 820;
+  letter-spacing: -0.01em;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-omni-cta {
+  height: max(24px, calc(46 * var(--su)));
+  padding: 0 calc(20 * var(--su));
+  border: 1.5px solid #961818;
+  border-radius: calc(8 * var(--su));
+  background: linear-gradient(180deg, #df3434 0%, var(--sh52-red) 58%, #b82020 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.32);
+  color: #ffffff;
+  font-size: max(11px, calc(22 * var(--su)));
+  font-weight: 820;
+  letter-spacing: 0.02em;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-quick-rail {
+  justify-content: center;
+  align-items: center;
+  gap: calc(8 * var(--su));
+  padding: calc(2 * var(--su)) calc(4 * var(--su));
+  overflow-x: auto;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-rail-label {
+  margin: 0 calc(4 * var(--su)) 0 0;
+  color: var(--sh52-ink);
+  font-size: max(11.5px, calc(23.5 * var(--su)));
+  font-weight: 860;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-rail-chip {
+  min-height: max(22px, calc(40 * var(--su)));
+  padding: 0;
+  gap: calc(8 * var(--su));
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-rail-chip + .hub-rail-chip::before {
+  content: "·";
+  color: var(--sh52-ink);
+  font-size: calc(22 * var(--su));
+  font-weight: 900;
+  line-height: 1;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-rail-face {
+  height: max(21px, calc(38 * var(--su)));
+  padding: 0 calc(16 * var(--su));
+  border: 2px solid var(--sh52-ink);
+  border-radius: calc(6 * var(--su));
+  background: linear-gradient(180deg, #ffffff 0%, #eff2f6 100%);
+  box-shadow: 1px 1.5px 0 rgba(20, 20, 20, 0.16);
+  transform: skewX(-12deg);
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-rail-face > span {
+  display: inline-block;
+  transform: skewX(12deg);
+  color: var(--sh52-ink);
+  font-size: max(10.5px, calc(20.5 * var(--su)));
+  font-weight: 820;
+  letter-spacing: -0.01em;
+}
+
+/* ---------- 3. Four Numbered Manga Comic Panels (.hub-primary) ---------- */
+html[data-ledger-theme="theme-52"] #home .hub-primary {
+  padding: calc(3 * var(--su)) var(--hub-edge) calc(11 * var(--su));
+  gap: calc(14 * var(--su));
+  background: #ffffff;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-primary .hub-service {
+  position: relative;
+  overflow: hidden;
+  min-height: 0;
+  padding: 0;
+  gap: 0;
+  border: 2.5px solid var(--sh52-ink);
+  border-radius: calc(8 * var(--su));
+  background: #ffffff;
+  box-shadow: 0 calc(3 * var(--su)) 0 rgba(20, 20, 20, 0.12);
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-primary .hub-service::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  width: max(16px, calc(30 * var(--su)));
+  height: max(15px, calc(28 * var(--su)));
+  border-bottom-right-radius: calc(5 * var(--su));
+  background: var(--sh52-ink);
+  color: #ffffff;
+  font-size: max(10.5px, calc(19.5 * var(--su)));
+  font-weight: 860;
+  line-height: 1;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-primary .hub-service:nth-child(1)::before { content: "1"; }
+html[data-ledger-theme="theme-52"] #home .hub-primary .hub-service:nth-child(2)::before { content: "2"; }
+html[data-ledger-theme="theme-52"] #home .hub-primary .hub-service:nth-child(3)::before { content: "3"; }
+html[data-ledger-theme="theme-52"] #home .hub-primary .hub-service:nth-child(4)::before { content: "4"; }
+
+html[data-ledger-theme="theme-52"] #home .hub-primary .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 168 / 130;
+  padding: calc(3 * var(--su));
+  border: 0;
+  box-shadow: none;
+  /* Fine classic manga Ben-Day screentone halftone dots fading upward into bright white */
+  background:
+    radial-gradient(circle at 50% 42%, #ffffff 0 46%, rgba(255, 255, 255, 0.42) 74%, transparent 100%),
+    radial-gradient(rgba(20, 20, 20, 0.28) 0.75px, transparent 0.98px) 0 0 / 2.7px 2.7px,
+    #f5f7fa;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-primary .hub-icon > img {
+  position: relative;
+  inset: auto;
+  width: 92%;
+  height: 92%;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-primary .hub-label {
+  display: block;
+  width: 100%;
+  padding: calc(7 * var(--su)) calc(4 * var(--su)) calc(8 * var(--su));
+  border-top: 2px solid var(--sh52-ink);
+  background: #ffffff;
+  color: var(--sh52-ink);
+  font-size: max(11.5px, calc(23 * var(--su)));
+  font-weight: 860;
+  line-height: 1.15;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-badge:not([hidden]) {
+  z-index: 4;
+  top: calc(4 * var(--su));
+  right: calc(4 * var(--su));
+  left: auto;
+  min-width: max(16px, calc(28 * var(--su)));
+  height: max(16px, calc(28 * var(--su)));
+  padding: 0 calc(6 * var(--su));
+  border: 1.5px solid #ffffff;
+  background: var(--sh52-red);
+  color: #ffffff;
+}
+
+/* ---------- 4. Ten Secondary Props on Maple Basketball Court Panel ---------- */
+html[data-ledger-theme="theme-52"] #home .hub-body {
+  min-height: 0;
+  padding: calc(2 * var(--su)) var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: #ffffff;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-services {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: start;
+  column-gap: calc(6 * var(--su));
+  row-gap: calc(10 * var(--su));
+  margin: 0 0 calc(16 * var(--su));
+  padding: calc(12 * var(--su)) calc(10 * var(--su)) calc(13 * var(--su));
+  border: 2.5px solid var(--sh52-ink);
+  border-radius: calc(10 * var(--su));
+  background: #deb47a url('../assets/home-shohoku/court-floor.svg') center / 100% 100% no-repeat;
+  box-shadow: 0 calc(3 * var(--su)) 0 rgba(20, 20, 20, 0.12);
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-services .hub-service {
+  min-height: 0;
+  padding: 0;
+  gap: calc(3 * var(--su));
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-services .hub-icon {
+  position: relative;
+  inline-size: calc(104 * var(--su));
+  block-size: calc(86 * var(--su));
+  max-inline-size: 100%;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-services .hub-icon > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 2px rgba(42, 22, 4, 0.22));
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-services .hub-label {
+  color: var(--sh52-ink);
+  font-size: clamp(10px, calc(20.5 * var(--su)), 13.5px);
+  font-weight: 860;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  text-shadow: 0 1px 0 rgba(255, 245, 226, 0.68);
+}
+
+/* ---------- 5. Monthly Budget Cockpit: Arena Electronic Scoreboard ---------- */
+html[data-ledger-theme="theme-52"] #home .hub-cockpit {
+  margin: 0 0 calc(16 * var(--su));
+  border: 0;
+  border-radius: calc(14 * var(--su));
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-52"] #home #hub-month-budget,
+html[data-ledger-theme="theme-52"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-52"] #home .hub-cockpit-stage.is-over {
+  position: relative;
+  overflow: visible;
+  border: 2.5px solid var(--sh52-ink);
+  border-radius: calc(14 * var(--su));
+  background: linear-gradient(180deg, #242932 0%, #1c1f24 48%, #16191e 100%);
+  box-shadow:
+    inset 0 0 0 2px #3b424d,
+    inset 0 1px 0 #5b6575,
+    0 calc(4 * var(--su)) calc(10 * var(--su)) rgba(0, 0, 0, 0.2);
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-stage-btn {
+  position: relative;
+  padding: calc(14 * var(--su)) calc(20 * var(--su)) calc(14 * var(--su));
+  color: #ffffff;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-stage-eyebrow {
+  gap: calc(8 * var(--su));
+  padding-bottom: calc(10 * var(--su));
+  margin-bottom: calc(10 * var(--su));
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-eyebrow-left {
+  gap: calc(8 * var(--su));
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-stage-title {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(8 * var(--su));
+  color: #ffffff;
+  font-size: max(13px, calc(27.5 * var(--su)));
+  font-weight: 860;
+  letter-spacing: -0.01em;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-stage-title::before {
+  content: "10号";
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: calc(2 * var(--su)) calc(9 * var(--su));
+  border: 1.5px solid #cf3b3b;
+  border-radius: calc(6 * var(--su));
+  background: rgba(186, 36, 36, 0.25);
+  color: #f45b5b;
+  font-size: max(10px, calc(18 * var(--su)));
+  font-weight: 820;
+  line-height: 1.15;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-status-chip {
+  height: max(18px, calc(32 * var(--su)));
+  padding: 0 calc(11 * var(--su));
+  gap: calc(6 * var(--su));
+  border-radius: 999px;
+  font-size: max(9.5px, calc(18.5 * var(--su)));
+  font-weight: 760;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-status-chip.is-mint {
+  background: rgba(20, 88, 50, 0.48);
+  border: 1px solid #29ab62;
+  color: #44f288;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-status-chip.is-mint i {
+  inline-size: max(6px, calc(10 * var(--su)));
+  block-size: max(6px, calc(10 * var(--su)));
+  background: #38f27f;
+  box-shadow: 0 0 6px #38f27f;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-status-chip.is-butter {
+  background: rgba(102, 72, 18, 0.55);
+  border: 1px solid #e0a838;
+  color: #ffd978;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-status-chip.is-danger {
+  background: rgba(112, 26, 24, 0.6);
+  border: 1px solid #ef5850;
+  color: #ff9e98;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-stage-total {
+  gap: calc(4 * var(--su));
+  color: #d6dde6;
+  font-size: max(10.5px, calc(20.5 * var(--su)));
+  font-weight: 680;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-stage-total b {
+  color: #ffffff;
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-stage-total svg {
+  width: calc(20 * var(--su));
+  height: calc(20 * var(--su));
+  color: #aeb7c4;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-cp-hero {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(6 * var(--su));
+  min-height: calc(114 * var(--su));
+  margin: 0 0 calc(10 * var(--su));
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-hero-main {
+  flex: 0 1 auto;
+  min-width: 0;
+  align-items: flex-start;
+  z-index: 2;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-hero-caption {
+  margin-bottom: calc(6 * var(--su));
+  color: #b4bcc8;
+  font-size: max(10.5px, calc(20 * var(--su)));
+  font-weight: 660;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-hero-figure {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  color: #ffffff;
+  line-height: 1;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-hero-figure::before {
+  display: none !important;
+  content: none !important;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-52"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-52"] #home .hub-hero-figure .hub-fig-dec {
+  display: inline;
+  padding: 0;
+  margin: 0;
+  background: none;
+  color: #ffffff;
+  font-family: 'Bahnschrift', 'DIN Alternate', 'Arial Narrow', ui-sans-serif, system-ui, sans-serif;
+  font-size: max(24px, calc(54 * var(--su)));
+  font-weight: 860;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-hero-figure.is-long .hub-fig-sym,
+html[data-ledger-theme="theme-52"] #home .hub-hero-figure.is-long .hub-fig-int,
+html[data-ledger-theme="theme-52"] #home .hub-hero-figure.is-long .hub-fig-dec {
+  font-size: max(18px, calc(40 * var(--su)));
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-hero-figure.is-danger .hub-fig-sym,
+html[data-ledger-theme="theme-52"] #home .hub-hero-figure.is-danger .hub-fig-int,
+html[data-ledger-theme="theme-52"] #home .hub-hero-figure.is-danger .hub-fig-dec {
+  color: #ff7e75;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-safe-cluster {
+  display: flex;
+  align-items: center;
+  gap: calc(6 * var(--su));
+  flex: none;
+  margin-inline-start: auto;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-clay-art,
+html[data-ledger-theme="theme-52"] #home .hub-unconf-art {
+  content: url('../assets/home-shohoku/sakuragi-sneakers.webp');
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-clay-art {
+  flex: none;
+  align-self: center;
+  width: calc(214 * var(--su));
+  max-width: none;
+  min-width: 0;
+  height: calc(128 * var(--su));
+  margin: calc(-14 * var(--su)) calc(-4 * var(--su)) calc(-10 * var(--su));
+  object-fit: contain;
+  object-position: center;
+  z-index: 1;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-safe-plinth {
+  min-width: calc(168 * var(--su));
+  margin: 0;
+  padding: calc(10 * var(--su)) calc(14 * var(--su));
+  border: 1.5px solid #3c434f;
+  border-radius: calc(8 * var(--su));
+  background: #121519;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.75);
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-safe-top {
+  justify-content: center;
+  gap: 0;
+  margin-bottom: calc(4 * var(--su));
+  color: #c5ceda;
+  font-size: max(9.5px, calc(18.5 * var(--su)));
+  font-weight: 660;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-52"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-52"] #home .hub-safe-top em.is-warn {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.1em;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-safe-val {
+  justify-content: center;
+  color: #ffffff;
+  line-height: 1.05;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-52"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-52"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #ffffff;
+  font-family: 'Bahnschrift', 'DIN Alternate', 'Arial Narrow', ui-sans-serif, system-ui, sans-serif;
+  font-size: max(15px, calc(33 * var(--su)));
+  font-weight: 860;
+  letter-spacing: -0.02em;
+}
+
+/* Glowing Segmented Orange-Red LED Scoreboard Bar + Basketball Hoop Net */
+html[data-ledger-theme="theme-52"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-52"] #home .hub-pin-dot {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-ruler-block {
+  position: relative;
+  border-top: 0;
+  padding-top: calc(2 * var(--su));
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-ruler-block::after {
+  content: "";
+  position: absolute;
+  right: calc(-4 * var(--su));
+  top: calc(28 * var(--su));
+  width: calc(108 * var(--su));
+  height: calc(84 * var(--su));
+  background: url('../assets/home-shohoku/hoop-net.svg') center / contain no-repeat;
+  pointer-events: none;
+  z-index: 3;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-ruler-wrap {
+  position: static;
+  display: block;
+  height: max(13px, calc(24 * var(--su)));
+  margin: 0 calc(118 * var(--su)) calc(10 * var(--su)) 0;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-ruler-track {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: calc(3 * var(--su));
+  border: 1.5px solid #353b45;
+  border-radius: 999px;
+  background: #0d0f13;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.9);
+  overflow: hidden;
+}
+
+html[data-ledger-theme="theme-52"] #home .toy25-calendar-fill {
+  position: absolute;
+  left: calc(3 * var(--su));
+  top: calc(3 * var(--su));
+  bottom: calc(3 * var(--su));
+  border-radius: 999px;
+  opacity: 1 !important;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      transparent 0 calc(14 * var(--su)),
+      rgba(16, 12, 12, 0.55) calc(14 * var(--su)) calc(17.5 * var(--su))
+    ),
+    linear-gradient(90deg, #b81e18 0%, #e53824 48%, #ff7029 86%, #ffd982 100%) !important;
+  box-shadow:
+    0 0 calc(10 * var(--su)) rgba(255, 98, 40, 0.78),
+    inset 0 1px 0 rgba(255, 224, 178, 0.52);
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-ruler-burn {
+  display: none;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-ruler-pin {
+  position: absolute;
+  left: auto !important;
+  right: 0;
+  top: calc(1 * var(--su));
+  transform: none !important;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-pin-tag {
+  position: static;
+  display: block;
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  color: #ffffff;
+  font-size: max(11px, calc(21.5 * var(--su)));
+  font-weight: 820;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-story-row {
+  padding-right: calc(118 * var(--su));
+  gap: 0.1rem 0.25rem;
+  color: #bec6d2;
+  font-size: max(10px, calc(19.5 * var(--su)));
+  font-weight: 640;
+  line-height: 1.25;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-story-row b {
+  color: #ffffff;
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-story-row small,
+html[data-ledger-theme="theme-52"] #home .hub-story-sep {
+  color: #9ba4b2;
+  font-size: inherit;
+}
+
+/* Unconfigured Monthly Budget State */
+html[data-ledger-theme="theme-52"] #home .hub-stage-btn.is-unconfigured {
+  min-height: calc(176 * var(--su));
+  border-color: transparent;
+  background: transparent;
+  color: #ffffff;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-unconf-art {
+  width: calc(156 * var(--su));
+  height: calc(96 * var(--su));
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-unconf-title { color: #ffffff; }
+html[data-ledger-theme="theme-52"] #home .hub-unconf-sub { color: #b8c1ce; }
+
+/* ---------- 6. Ongoing Accounts Manga Halftone Panel (#hub-channel) ---------- */
+html[data-ledger-theme="theme-52"] #home.service-home .hub-channel {
+  margin: 0;
+  padding: calc(13 * var(--su)) calc(18 * var(--su)) calc(22 * var(--su));
+  border: 2.5px solid var(--sh52-ink);
+  border-radius: calc(10 * var(--su));
+  background:
+    linear-gradient(180deg, #ffffff 0%, rgba(255, 255, 255, 0.88) 44%, rgba(242, 244, 248, 0.42) 100%),
+    radial-gradient(rgba(20, 20, 20, 0.2) 0.72px, transparent 0.95px) 0 0 / 2.7px 2.7px,
+    #f5f6f8;
+  box-shadow: 0 calc(3 * var(--su)) 0 rgba(20, 20, 20, 0.1);
+}
+
+html[data-ledger-theme="theme-52"] #home.service-home .hub-sticky-head {
+  position: static;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(10 * var(--su));
+  margin: 0 0 calc(12 * var(--su));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-52"] #home.service-home .hub-crown {
+  flex: none;
+  padding: 0;
+  margin: 0;
+}
+
+html[data-ledger-theme="theme-52"] #home.service-home .hub-crown-title {
+  color: var(--sh52-ink);
+  font-size: max(14.5px, calc(29 * var(--su)));
+  font-weight: 880;
+  letter-spacing: -0.01em;
+}
+
+html[data-ledger-theme="theme-52"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-52"] #home.service-home .hub-crown-actions,
+html[data-ledger-theme="theme-52"] #home.service-home .hub-seg-btn i {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-52"] #home.service-home .hub-seg-bar {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(8 * var(--su));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-52"] #home.service-home .hub-seg-btn {
+  flex: 0 1 auto;
+  min-width: 0;
+  min-height: max(24px, calc(42 * var(--su)));
+  height: max(24px, calc(42 * var(--su)));
+  padding: 0 calc(15 * var(--su));
+  border: 1.5px solid #c5cbd4;
+  border-radius: calc(8 * var(--su));
+  background: #e6e9ee;
+  box-shadow: none;
+  color: var(--sh52-ink);
+  font-size: max(10.5px, calc(21 * var(--su)));
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-52"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  border-color: #9e1b1b;
+  background: linear-gradient(180deg, #dc3333 0%, var(--sh52-red) 100%);
+  color: #ffffff;
+  font-weight: 860;
+}
+
+html[data-ledger-theme="theme-52"] #home.service-home .hub-feed {
+  gap: calc(12 * var(--su));
+}
+
+html[data-ledger-theme="theme-52"] #home.service-home .hub-feed::before {
+  content: "全国大赛远征路费与新战靴心愿 · 绝不乱花一分钱";
+  display: block;
+  padding: calc(2 * var(--su)) 0 calc(34 * var(--su));
+  color: var(--sh52-ink);
+  font-size: max(11.5px, calc(23 * var(--su)));
+  font-weight: 860;
+  letter-spacing: -0.01em;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-52"] #home .hub-spotlight,
+html[data-ledger-theme="theme-52"] #home .hub-ed-sheet,
+html[data-ledger-theme="theme-52"] #home .hub-gauge-card,
+html[data-ledger-theme="theme-52"] #home .hub-stage-hero,
+html[data-ledger-theme="theme-52"] #home .hub-empty-stage {
+  border: 2px solid var(--sh52-ink);
+  border-radius: calc(8 * var(--su));
+  background: #ffffff;
+  box-shadow: 0 2px 0 rgba(20, 20, 20, 0.1);
+}
+
+/* ---------- 7. Maple Basketball Court Bottom Navigation Dock ---------- */
+html[data-ledger-theme="theme-52"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.24fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--sh52-nav-h);
+  bottom: 0;
+  padding: 0 calc(8 * var(--su));
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-shohoku/court-dock.svg') center top / 100% 100% no-repeat;
+  box-shadow: 0 -3px 12px rgba(20, 20, 20, 0.18);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-52"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-52"] #primary-navigation .nav-item {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--sh52-ink);
+}
+
+html[data-ledger-theme="theme-52"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-52"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-52"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(2 * var(--su));
+  width: 100%;
+  height: 100%;
+  padding: calc(4 * var(--su)) 0 calc(7 * var(--su));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-52"] #primary-navigation .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(26px, calc(62 * var(--su)));
+  height: max(26px, calc(62 * var(--su)));
+  stroke: none;
+  fill: none;
+  filter: drop-shadow(0 2px 2px rgba(45, 24, 4, 0.24));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-52"] #primary-navigation .nav-face > span {
+  position: static;
+  display: block !important;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: var(--sh52-ink);
+  font-size: max(11px, calc(22 * var(--su)));
+  font-weight: 860;
+  line-height: 1.12;
+  text-shadow: 0 1px 0 rgba(255, 244, 224, 0.72);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-52"] #primary-navigation #manual-add {
+  z-index: 3;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-52"] #primary-navigation #manual-add .nav-face {
+  justify-content: flex-end;
+  padding-bottom: calc(7 * var(--su));
+  gap: calc(3 * var(--su));
+}
+
+html[data-ledger-theme="theme-52"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(50px, calc(114 * var(--su)));
+  height: max(50px, calc(114 * var(--su)));
+  margin-top: calc(-52 * var(--su));
+  filter: drop-shadow(0 3px 6px rgba(20, 12, 4, 0.38));
+}
+
+html[data-ledger-theme="theme-52"] #primary-navigation #manual-add:active .nav-face > svg {
+  transform: scale(0.95);
+}
+
+/* ---------- 8. Narrow 320px Viewport Adaptations ---------- */
+@media (max-width: 375px) {
+  html[data-ledger-theme="theme-52"] #home .hub-clay-art {
+    width: calc(168 * var(--su));
+    height: calc(104 * var(--su));
+  }
+  html[data-ledger-theme="theme-52"] #home.service-home .hub-seg-bar {
+    justify-content: flex-start;
+    gap: calc(5 * var(--su));
+  }
+  html[data-ledger-theme="theme-52"] #home.service-home .hub-seg-btn {
+    padding-inline: calc(10 * var(--su));
+  }
+}
+
+@media (max-width: 350px) {
+  html[data-ledger-theme="theme-52"] #home .hub-search-capsule {
+    width: 100%;
+  }
+  html[data-ledger-theme="theme-52"] #home .hub-clay-art {
+    width: calc(128 * var(--su));
+    height: calc(84 * var(--su));
+  }
+  html[data-ledger-theme="theme-52"] #home .hub-safe-plinth {
+    min-width: calc(140 * var(--su));
+    padding-inline: calc(8 * var(--su));
+  }
+  html[data-ledger-theme="theme-52"] #home .hub-services .hub-label {
+    font-size: 9.5px;
+  }
+}

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 104" fill="none">
+  <defs>
+    <linearGradient id="sealWing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f3d6e0"/>
+    </linearGradient>
+    <linearGradient id="sealRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff0b8"/>
+      <stop offset="50%" stop-color="#e8b85c"/>
+      <stop offset="100%" stop-color="#c98c32"/>
+    </linearGradient>
+    <linearGradient id="sealPink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f9b3c6"/>
+      <stop offset="100%" stop-color="#de7594"/>
+    </linearGradient>
+    <linearGradient id="starBright" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff6c9"/>
+      <stop offset="55%" stop-color="#f5ca69"/>
+      <stop offset="100%" stop-color="#d69634"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Upper & Lower Sweeping White Angel Wings -->
+  <g stroke="#784926" stroke-width="2" stroke-linejoin="round">
+    <path d="M38 34 C34 20 39 8 47 4 C49 4 49 11 46 18 C51 11 57 7 60 9 C62 11 58 19 52 25 C57 20 62 18 64 21 C65 24 58 31 49 36 Z"
+          fill="url(#sealWing)"/>
+    <path d="M38 70 C34 84 39 96 47 100 C49 100 49 93 46 86 C51 93 57 97 60 95 C62 93 58 85 52 79 C57 84 62 86 64 83 C65 80 58 73 49 68 Z"
+          fill="url(#sealWing)"/>
+  </g>
+
+  <!-- Left Golden Wand Collar Ferrule -->
+  <rect x="6" y="46" width="14" height="12" rx="4" fill="url(#sealRim)" stroke="#784926" stroke-width="1.9"/>
+
+  <!-- Double-Rimmed Golden Star Medallion -->
+  <circle cx="46" cy="52" r="29" fill="url(#sealRim)" stroke="#784926" stroke-width="2.2"/>
+  <circle cx="46" cy="52" r="24" fill="url(#sealPink)" stroke="#8b5927" stroke-width="1.6"/>
+
+  <!-- Faceted 5-Point Golden Star -->
+  <polygon points="46,27 52.2,43.4 69.8,44.3 56.1,55.3 60.7,72.2 46,62.6 31.3,72.2 35.9,55.3 22.2,44.3 39.8,43.4"
+           fill="url(#starBright)" stroke="#784926" stroke-width="1.9" stroke-linejoin="round"/>
+  <!-- 3D Star Facet Lines -->
+  <path d="M46 27 L46 52 M69.8 44.3 L46 52 M60.7 72.2 L46 52 M31.3 72.2 L46 52 M22.2 44.3 L46 52"
+        stroke="#b67a24" stroke-width="1.2" opacity="0.72"/>
+  <circle cx="46" cy="52" r="2.2" fill="#fff9df"/>
+</svg>

@@ -1,0 +1,13 @@
+<resources>
+    <style name="DuoGreenLedgerAppTheme" parent="@style/ThemeTwoAppTheme">
+        <item name="android:colorAccent">#387A16</item>
+        <item name="android:statusBarColor">#E1F5C7</item>
+        <item name="android:navigationBarColor">#F6FAEF</item>
+        <item name="android:windowBackground">#F6FAEF</item>
+    </style>
+    <style name="DuoGreenLedgerAlert" parent="@style/ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#387A16</item>
+        <item name="android:colorBackground">#FFFFFF</item>
+        <item name="android:textColorPrimary">#1E2D18</item>
+    </style>
+</resources>

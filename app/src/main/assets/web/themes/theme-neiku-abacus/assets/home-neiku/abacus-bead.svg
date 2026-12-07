@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 32" fill="none">
+  <defs>
+    <radialGradient id="beadUpper" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#FFFBE0"/>
+      <stop offset="26%" stop-color="#FCE28C"/>
+      <stop offset="64%" stop-color="#D19834"/>
+      <stop offset="100%" stop-color="#6B440E"/>
+    </radialGradient>
+    <linearGradient id="beadRim" x1="2" y1="16" x2="26" y2="16" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7B4F12"/>
+      <stop offset="32%" stop-color="#FFF5C3"/>
+      <stop offset="65%" stop-color="#DDA643"/>
+      <stop offset="100%" stop-color="#59370B"/>
+    </linearGradient>
+    <filter id="beadDrop" x="-15%" y="-12%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.1" flood-color="#050301" flood-opacity="0.78"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#beadDrop)">
+    <!-- 3D Bicone Imperial Golden Abacus Bead Silhouette -->
+    <path d="M8.5 3.5 C11 2.2, 17 2.2, 19.5 3.5 L26 14.2 C26.8 15.3, 26.8 16.7, 26 17.8 L19.5 28.5 C17 29.8, 11 29.8, 8.5 28.5 L2 17.8 C1.2 16.7, 1.2 15.3, 2 14.2 Z"
+          fill="url(#beadUpper)" stroke="#472C07" stroke-width="0.9"/>
+    <!-- Lower Cone Subtle Warm Shadow Wash -->
+    <path d="M2 16.5 L26 16.5 L19.5 28.2 C17 29.5, 11 29.5, 8.5 28.2 Z"
+          fill="#4A2C06" opacity="0.28"/>
+    <!-- Crisp Equatorial Ridge Highlight -->
+    <path d="M2.2 16 Q14 14.8 25.8 16" stroke="url(#beadRim)" stroke-width="1.6" stroke-linecap="round"/>
+    <!-- Specular Star Glint -->
+    <ellipse cx="11" cy="9.5" rx="3.8" ry="2.1" transform="rotate(-18 11 9.5)" fill="#FFFFFF" opacity="0.65"/>
+  </g>
+</svg>

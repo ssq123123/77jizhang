@@ -1,0 +1,13 @@
+<resources>
+    <style name="PalicoCanteenTheme" parent="@style/ThemeTwoAppTheme">
+        <item name="android:colorAccent">#A5472A</item>
+        <item name="android:statusBarColor">#F6E8D0</item>
+        <item name="android:navigationBarColor">#FFF6E7</item>
+        <item name="android:windowBackground">#FFF6E7</item>
+    </style>
+    <style name="PalicoCanteenAlert" parent="@style/ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#934226</item>
+        <item name="android:colorBackground">#FFFAEF</item>
+        <item name="android:textColorPrimary">#32241B</item>
+    </style>
+</resources>

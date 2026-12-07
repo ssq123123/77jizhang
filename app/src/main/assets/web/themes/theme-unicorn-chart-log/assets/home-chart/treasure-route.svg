@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 52" preserveAspectRatio="none" fill="none">
+  <!-- Subtle pale ocean/shoal wash under the eastern route & island -->
+  <path d="M478 39 C512 23 582 20 634 39 C612 49 518 50 478 39 Z" fill="#B6DCE8" opacity="0.62"/>
+  <!-- Small rocky treasure islet around the X -->
+  <path d="M572 43 L586 27 L596 34 L608 22 L622 36 L630 31 L637 43 Z" fill="#CFE0B4" stroke="#2D4A3E" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Red dashed sea route -->
+  <path d="M16 35 C74 39 118 25 170 29 C226 33 274 40 330 35 C392 29 452 39 512 31 C544 27 568 23 594 29"
+        stroke="#C8281E" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="10 8"/>
+  <!-- Three red-ringed waypoint circles (o) -->
+  <circle cx="16" cy="35" r="6" fill="#FFF9EA" stroke="#C8281E" stroke-width="3.2"/>
+  <circle cx="170" cy="29" r="6" fill="#FFF9EA" stroke="#C8281E" stroke-width="3.2"/>
+  <circle cx="330" cy="35" r="6" fill="#FFF9EA" stroke="#C8281E" stroke-width="3.2"/>
+  <!-- Bold treasure map crimson X mark at destination -->
+  <g transform="translate(598, 29)">
+    <path d="M-11 -10 L11 10 M11 -10 L-11 10" stroke="#280D08" stroke-width="7.2" stroke-linecap="round"/>
+    <path d="M-11 -10 L11 10 M11 -10 L-11 10" stroke="#D32B20" stroke-width="4.6" stroke-linecap="round"/>
+  </g>
+</svg>

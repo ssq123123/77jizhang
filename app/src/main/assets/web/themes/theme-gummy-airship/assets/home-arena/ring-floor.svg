@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 292" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="steelFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5d6a77"/>
+      <stop offset="22%" stop-color="#717f8d"/>
+      <stop offset="68%" stop-color="#525f6c"/>
+      <stop offset="100%" stop-color="#3a4550"/>
+    </linearGradient>
+    <linearGradient id="ropeGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe291"/>
+      <stop offset="45%" stop-color="#e59228"/>
+      <stop offset="100%" stop-color="#874508"/>
+    </linearGradient>
+    <linearGradient id="postMetal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#583309"/>
+      <stop offset="45%" stop-color="#e4b050"/>
+      <stop offset="100%" stop-color="#693e0b"/>
+    </linearGradient>
+    <pattern id="diamondTread" width="44" height="28" patternUnits="userSpaceOnUse">
+      <!-- Raised industrial diamond treads -->
+      <path d="M8,14 L15,10 L22,14 L15,18 Z" fill="#8292a1" opacity="0.55"/>
+      <path d="M8,14 L15,18 L22,14" fill="none" stroke="#28323c" stroke-width="1.3" opacity="0.65"/>
+      <path d="M8,14 L15,10 L22,14" fill="none" stroke="#b6c5d4" stroke-width="1" opacity="0.65"/>
+
+      <path d="M30,27 L37,23 L44,27 L37,31 Z" fill="#8292a1" opacity="0.55"/>
+      <path d="M30,27 L37,31 L44,27" fill="none" stroke="#28323c" stroke-width="1.3" opacity="0.65"/>
+      <path d="M30,27 L37,23 L44,27" fill="none" stroke="#b6c5d4" stroke-width="1" opacity="0.65"/>
+
+      <path d="M30,-1 L37,-5 L44,-1 L37,3 Z" fill="#8292a1" opacity="0.55"/>
+      <path d="M30,-1 L37,3 L44,-1" fill="none" stroke="#28323c" stroke-width="1.3" opacity="0.65"/>
+    </pattern>
+  </defs>
+
+  <!-- Main Industrial Steel Deck -->
+  <rect x="0" y="10" width="768" height="282" fill="url(#steelFloor)"/>
+  <rect x="0" y="16" width="768" height="272" fill="url(#diamondTread)"/>
+
+  <!-- Subtle Arena Vignette & Perspective Side Aprons -->
+  <polygon points="0,12 28,22 14,290 0,290" fill="#242e38" opacity="0.72"/>
+  <polygon points="768,12 740,22 754,290 768,290" fill="#242e38" opacity="0.72"/>
+
+  <!-- Top Wrestling Ring Rope + Shadow -->
+  <rect x="0" y="15" width="768" height="7" fill="#172028" opacity="0.52"/>
+  <rect x="14" y="6" width="740" height="10" rx="5" fill="url(#ropeGold)" stroke="#4f2704" stroke-width="1.4"/>
+  <!-- Rope Twist Striations -->
+  <path d="M40,6 L48,16 M80,6 L88,16 M120,6 L128,16 M160,6 L168,16 M200,6 L208,16 M240,6 L248,16 M280,6 L288,16 M320,6 L328,16 M360,6 L368,16 M400,6 L408,16 M440,6 L448,16 M480,6 L488,16 M520,6 L528,16 M560,6 L568,16 M600,6 L608,16 M640,6 L648,16 M680,6 L688,16 M720,6 L728,16" stroke="#7d3f06" stroke-width="1.3" opacity="0.55"/>
+
+  <!-- Left & Right Angled Perspective Ring Ropes & Brass Corner Turnbuckles -->
+  <path d="M0,48 L22,12 M0,118 L20,38" stroke="url(#ropeGold)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M768,48 L746,12 M768,118 L748,38" stroke="url(#ropeGold)" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Corner Turnbuckle Clamps -->
+  <rect x="8" y="2" width="18" height="22" rx="4" fill="url(#postMetal)" stroke="#3e2204" stroke-width="1.5"/>
+  <rect x="742" y="2" width="18" height="22" rx="4" fill="url(#postMetal)" stroke="#3e2204" stroke-width="1.5"/>
+  <rect x="6" y="30" width="16" height="18" rx="4" fill="#b42b24" stroke="#f2be5c" stroke-width="1.3"/>
+  <rect x="746" y="30" width="16" height="18" rx="4" fill="#b42b24" stroke="#f2be5c" stroke-width="1.3"/>
+
+  <!-- Bottom Steel Curb Seam -->
+  <line x1="0" y1="290" x2="768" y2="290" stroke="#1d262f" stroke-width="3"/>
+</svg>

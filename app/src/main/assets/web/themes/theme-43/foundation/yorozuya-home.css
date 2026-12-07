@@ -1,0 +1,1070 @@
+/* Yorozuya Rent Defense Ultra-HD Skeuomorphic Home Skin — Kabukicho Machiya, Ema, Shoji, Tatami & Kakejiku */
+html[data-ledger-theme="theme-43"] {
+  --yu: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --yz-banner-h: calc(440 * var(--yu));
+  --yz-pillar-w: calc(28 * var(--yu));
+  --yz-ink: #1c130b;
+  --yz-ink-soft: #4c3928;
+  --yz-timber-dark: #2b1d14;
+  --yz-washi: #f4ecda;
+  --yz-crimson: #b52823;
+  --budget-nav-height: max(3.52rem, calc(114 * var(--yu)));
+  --budget-nav-lift: 0px;
+  --budget-nav-clearance: calc(var(--budget-nav-height) + 1.1rem);
+  --yz-machiya-pillars: linear-gradient(90deg,
+    #24160e 0,
+    #523622 calc(6 * var(--yu)),
+    #66442c calc(12 * var(--yu)),
+    #492f1d calc(24 * var(--yu)),
+    #1a100a calc(28 * var(--yu)),
+    rgba(26, 16, 10, .32) calc(32 * var(--yu)),
+    rgba(26, 16, 10, 0) calc(40 * var(--yu)),
+    rgba(26, 16, 10, 0) calc(100% - 40 * var(--yu)),
+    rgba(26, 16, 10, .32) calc(100% - 32 * var(--yu)),
+    #1a100a calc(100% - 28 * var(--yu)),
+    #492f1d calc(100% - 24 * var(--yu)),
+    #66442c calc(100% - 12 * var(--yu)),
+    #523622 calc(100% - 6 * var(--yu)),
+    #24160e 100%);
+}
+
+/* Seamless Kabukicho Evening Banner Behind Android Status Bar + Dark Timber Architecture */
+html[data-ledger-theme="theme-43"] .tab-window.home-window {
+  --hub-wash: var(--yz-timber-dark);
+  --home-status-tint: rgba(16, 20, 32, .18);
+  background:
+    var(--home-status-scrim),
+    url("../assets/home-hd/header-scene.webp") center top / min(100%, var(--native-page-max-width, 560px)) var(--yz-banner-h) no-repeat,
+    var(--yz-machiya-pillars),
+    var(--yz-timber-dark);
+}
+
+html[data-ledger-theme="theme-43"] .tab-window.home-window::after,
+#home.service-home::before {
+  content: none;
+  display: none;
+}
+
+#home.service-home {
+  --hub-edge: var(--yz-pillar-w);
+  --hub-gap: 0px;
+  color: var(--yz-ink);
+  background:
+    var(--yz-machiya-pillars),
+    var(--yz-timber-dark);
+}
+
+#home .yz-street-banner {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: max(calc(236 * var(--yu)), calc(var(--yz-banner-h) - var(--home-status-inset, 0px)));
+  background: url("../assets/home-hd/header-scene.webp") center bottom / 100% var(--yz-banner-h) no-repeat #232c3d;
+  pointer-events: none;
+}
+
+/* ---------- 1. 3D Carved Cedar Ema Plaque Search Zone & Quick Chips ---------- */
+#home .hub-search-zone {
+  position: relative;
+  top: auto;
+  z-index: 6;
+  width: min(100%, calc(752 * var(--yu)));
+  margin: calc(-90 * var(--yu)) auto 0;
+  gap: calc(9 * var(--yu));
+  padding: calc(108 * var(--yu)) calc(56 * var(--yu)) calc(25 * var(--yu));
+  border: 0;
+  background: transparent url("../assets/home-hd/ema-search-plaque.webp") center top / 100% 100% no-repeat;
+  filter: drop-shadow(0 calc(4 * var(--yu)) calc(8 * var(--yu)) rgba(18, 10, 5, .45));
+}
+
+#home .hub-search-capsule {
+  gap: calc(8 * var(--yu));
+  min-height: calc(54 * var(--yu));
+  padding: calc(4 * var(--yu)) calc(7 * var(--yu)) calc(4 * var(--yu)) calc(16 * var(--yu));
+  border: calc(2.2 * var(--yu)) solid #22160f;
+  border-radius: calc(11 * var(--yu));
+  background: linear-gradient(180deg, #fcf7eb 0%, #f1e4ca 100%);
+  box-shadow:
+    inset 0 1px 0 #ffffff,
+    0 calc(2 * var(--yu)) 0 rgba(52, 32, 16, .22);
+}
+
+#home .hub-omni-icon {
+  display: none;
+}
+
+#home .hub-omni-copy,
+#home .hub-omni-copy b {
+  color: var(--yz-ink);
+  font-size: clamp(10px, calc(21.2 * var(--yu)), 14px);
+  font-weight: 860;
+  letter-spacing: -.02em;
+}
+
+#home .hub-omni-cta {
+  flex: none;
+  height: calc(40 * var(--yu));
+  min-height: 1.5rem;
+  padding: 0 calc(16 * var(--yu));
+  border: 1.5px solid #6b1411;
+  border-radius: calc(8 * var(--yu));
+  background: linear-gradient(180deg, #c9332b 0%, #9b1d19 100%);
+  color: #fffaf2;
+  font-size: clamp(10.5px, calc(19.5 * var(--yu)), 13px);
+  font-weight: 860;
+  box-shadow: inset 0 1px 0 rgba(255, 218, 210, .48), 0 1px 2px rgba(32, 18, 11, .3);
+}
+
+#home .hub-quick-rail {
+  display: flex;
+  align-items: center;
+  gap: calc(8 * var(--yu));
+  padding: 0 calc(4 * var(--yu));
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+#home .hub-quick-rail::-webkit-scrollbar {
+  display: none;
+}
+
+#home .hub-rail-label {
+  flex: none;
+  margin-right: calc(2 * var(--yu));
+  color: var(--yz-ink);
+  opacity: 1;
+  font-size: clamp(11px, calc(21.5 * var(--yu)), 14px);
+  font-weight: 880;
+}
+
+#home .hub-rail-dot,
+#home .hub-rail-face svg {
+  display: none;
+}
+
+#home .hub-rail-chip {
+  flex: 1 1 auto;
+  min-width: max-content;
+  min-height: calc(36 * var(--yu));
+  padding: 0;
+}
+
+#home .hub-rail-face {
+  justify-content: center;
+  width: 100%;
+  height: calc(35 * var(--yu));
+  min-height: 1.32rem;
+  padding: 0 calc(12 * var(--yu));
+  border: 1px solid #c6a87b;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #e7d4b3 0%, #d8bf95 100%);
+  color: #21160e;
+  font-size: clamp(9.5px, calc(18 * var(--yu)), 12.5px);
+  font-weight: 800;
+  box-shadow: inset 0 1px 0 rgba(255, 250, 238, .66);
+}
+
+/* ---------- 2. 4 Complete Shoji Wooden Sliding-Door Primary Cards ---------- */
+#home .hub-primary {
+  position: relative;
+  z-index: 3;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: calc(9 * var(--yu));
+  margin: 0 var(--yz-pillar-w);
+  padding: calc(11 * var(--yu)) calc(10 * var(--yu)) calc(12 * var(--yu));
+  border-top: calc(4 * var(--yu)) solid #573822;
+  border-bottom: calc(6 * var(--yu)) solid #573822;
+  background: linear-gradient(180deg, #352114 0%, #442b1b 50%, #2f1d12 100%);
+  box-shadow:
+    inset 0 2px 0 #1c110a,
+    inset 0 -2px 0 #1c110a;
+}
+
+#home .hub-primary .hub-service {
+  position: relative;
+  display: block;
+  width: 100%;
+  min-height: 0;
+  aspect-ratio: 480 / 524;
+  padding: 0;
+  border: 0;
+  border-radius: calc(4 * var(--yu));
+  background: transparent;
+  box-shadow: 0 calc(3 * var(--yu)) calc(7 * var(--yu)) rgba(16, 9, 4, .46);
+  overflow: visible;
+}
+
+#home .hub-service .hub-icon::before {
+  content: none;
+  display: none;
+}
+
+#home .hub-primary .hub-icon {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+#home .hub-primary .hub-icon > img {
+  position: static;
+  inset: auto;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  filter: none;
+  pointer-events: none;
+}
+
+#home .hub-primary .hub-label {
+  position: absolute;
+  inset: 71.2% 4% 4.8% 4%;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  color: #191008;
+  font-size: clamp(12px, calc(28.5 * var(--yu)), 18px);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -.01em;
+  text-shadow: 0 1px 0 rgba(255, 236, 200, .52);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+#home .hub-badge {
+  top: calc(-4 * var(--yu));
+  left: auto;
+  right: calc(-4 * var(--yu));
+  z-index: 4;
+  border: 1.5px solid #fff9ee;
+  background: var(--yz-crimson);
+  color: #ffffff;
+}
+
+/* ---------- 3. Machiya Body & 10 Secondary Services on Woven Sage Tatami ---------- */
+#home .hub-body {
+  padding: 0;
+  border-top: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#home .hub-services {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  column-gap: calc(5 * var(--yu));
+  row-gap: calc(14 * var(--yu));
+  margin: 0 var(--yz-pillar-w);
+  padding: calc(19 * var(--yu)) calc(34 * var(--yu)) calc(18 * var(--yu));
+  border: 0;
+  border-bottom: calc(5 * var(--yu)) solid #22150d;
+  border-radius: 0;
+  background: #bac79b url("../assets/home-hd/tatami-board.webp") center / 100% 100% no-repeat;
+  box-shadow: 0 calc(3 * var(--yu)) calc(8 * var(--yu)) rgba(20, 12, 6, .35);
+}
+
+#home .hub-services .hub-service {
+  gap: calc(4 * var(--yu));
+  min-height: 0;
+  padding: 0;
+}
+
+#home .hub-services .hub-icon {
+  width: calc(92 * var(--yu));
+  max-width: 92%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  display: grid;
+  place-items: center;
+}
+
+#home .hub-services .hub-icon > img {
+  position: static;
+  inset: auto;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 calc(2 * var(--yu)) calc(2.5 * var(--yu)) rgba(30, 20, 12, .24));
+  pointer-events: none;
+}
+
+#home .hub-services .hub-label {
+  color: #191109;
+  font-size: clamp(9.5px, calc(20.2 * var(--yu)), 13px);
+  font-weight: 860;
+  line-height: 1.15;
+  letter-spacing: -.02em;
+  text-shadow: 0 1px 0 rgba(246, 244, 224, .45);
+  white-space: nowrap;
+}
+
+/* ---------- 4. 4-Peg Wooden Kanban Purse Cockpit (#hub-month-budget) ---------- */
+#home .hub-cockpit {
+  margin: 0 var(--yz-pillar-w);
+  padding: calc(10 * var(--yu)) calc(10 * var(--yu)) calc(11 * var(--yu));
+  border-radius: 0;
+  border-bottom: calc(5 * var(--yu)) solid #1d120b;
+  background: linear-gradient(180deg, #3c2719 0%, #2e1d12 100%);
+  box-shadow: inset 0 1px 0 rgba(128, 86, 54, .35);
+}
+
+#home .hub-cockpit-stage,
+#home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+  border: 0;
+  border-radius: calc(8 * var(--yu));
+  background: transparent url("../assets/home-hd/cockpit-frame.webp") center / 100% 100% no-repeat;
+  box-shadow: 0 calc(5 * var(--yu)) calc(12 * var(--yu)) rgba(18, 10, 5, .42);
+}
+
+#home .hub-stage-btn {
+  width: 100%;
+  padding: calc(25 * var(--yu)) calc(30 * var(--yu)) calc(23 * var(--yu));
+  color: var(--yz-ink);
+  text-align: start;
+}
+
+#home .hub-stage-eyebrow {
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: calc(6 * var(--yu));
+  padding-bottom: calc(7 * var(--yu));
+  margin-bottom: calc(5 * var(--yu));
+  border-bottom: 1px solid rgba(178, 152, 114, .48);
+}
+
+#home .hub-eyebrow-left {
+  gap: calc(7 * var(--yu));
+  flex-wrap: nowrap;
+  min-width: 0;
+}
+
+#home .hub-stage-title {
+  color: #181009;
+  font-size: clamp(12.5px, calc(26.5 * var(--yu)), 17px);
+  font-weight: 880;
+  white-space: nowrap;
+}
+
+#home .hub-status-chip {
+  height: calc(32 * var(--yu));
+  min-height: 1.18rem;
+  padding: 0 calc(11 * var(--yu));
+  border-radius: 999px;
+  font-size: clamp(9px, calc(17 * var(--yu)), 11.5px);
+  font-weight: 780;
+  white-space: nowrap;
+}
+
+#home .hub-status-chip.is-mint {
+  border: 1px solid #4d6838;
+  background: linear-gradient(180deg, #7d9d63 0%, #63824a 100%);
+  color: #fcf9f0;
+}
+
+#home .hub-status-chip.is-mint i {
+  width: calc(8.5 * var(--yu));
+  height: calc(8.5 * var(--yu));
+  background: #fffdf6;
+}
+
+#home .hub-stage-total {
+  margin-inline-start: auto;
+  flex: none;
+  color: #241910;
+  font-size: clamp(10px, calc(20 * var(--yu)), 13px);
+  font-weight: 740;
+  white-space: nowrap;
+}
+
+#home .hub-stage-total b {
+  color: #160f09;
+  font-weight: 840;
+}
+
+/* Hero Metric + Sadaharu Parfait Illustration + Dog-Eared Kraft Safe-to-Spend Note */
+#home .hub-cp-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: calc(6 * var(--yu));
+  margin: 0 0 calc(6 * var(--yu));
+}
+
+#home .hub-safe-cluster {
+  display: contents;
+}
+
+#home .hub-hero-caption {
+  margin-bottom: calc(2 * var(--yu));
+  color: #2b1f15;
+  font-size: clamp(10px, calc(19.5 * var(--yu)), 13px);
+  font-weight: 740;
+}
+
+#home .hub-hero-figure {
+  color: #160f09;
+  white-space: nowrap;
+}
+
+#home .hub-hero-figure .hub-fig-sym {
+  color: #160f09;
+  font-size: clamp(14px, calc(31 * var(--yu)), 20px);
+  font-weight: 860;
+}
+
+#home .hub-hero-figure .hub-fig-int {
+  color: #160f09;
+  font-size: clamp(19px, calc(43 * var(--yu)), 28px);
+  font-weight: 900;
+}
+
+#home .hub-hero-figure.is-long .hub-fig-int {
+  font-size: clamp(15px, calc(34 * var(--yu)), 22px);
+}
+
+#home .hub-hero-figure .hub-fig-dec {
+  color: #22180f;
+  font-size: clamp(13px, calc(29 * var(--yu)), 19px);
+  font-weight: 840;
+}
+
+#home .hub-hero-figure.is-danger :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  color: var(--yz-crimson);
+}
+
+#home .hub-clay-art {
+  position: static;
+  content: url("../assets/home-hd/cockpit-hero.webp");
+  width: calc(150 * var(--yu));
+  height: calc(104 * var(--yu));
+  min-width: 3.1rem;
+  margin: calc(-4 * var(--yu)) 0;
+  align-self: center;
+  object-fit: contain;
+  filter: drop-shadow(0 calc(2 * var(--yu)) calc(3 * var(--yu)) rgba(35, 22, 12, .18));
+}
+
+#home .hub-safe-plinth {
+  align-items: center;
+  justify-content: center;
+  min-width: calc(192 * var(--yu));
+  min-height: calc(84 * var(--yu));
+  padding: calc(9 * var(--yu)) calc(14 * var(--yu)) calc(11 * var(--yu));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("../assets/home-hd/safe-note.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 calc(2 * var(--yu)) calc(3 * var(--yu)) rgba(35, 22, 12, .18));
+}
+
+#home .hub-safe-top {
+  justify-content: center;
+  gap: .12em;
+  margin-bottom: calc(1 * var(--yu));
+  color: #261b10;
+  font-size: clamp(9px, calc(17.5 * var(--yu)), 11.5px);
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+#home .hub-safe-top em {
+  color: #261b10;
+  font-size: inherit;
+  font-weight: 800;
+}
+
+#home .hub-safe-top em::before {
+  content: "·";
+  margin-right: .08em;
+}
+
+#home .hub-safe-val,
+#home .hub-safe-val :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  color: #171009;
+  font-size: clamp(12.5px, calc(25 * var(--yu)), 16.5px);
+  font-weight: 880;
+  margin: 0;
+  white-space: nowrap;
+}
+
+/* 3-Color Hanami Dango Skewer + Matcha 86% Progress Bar (.hub-ruler-block) */
+#home .hub-ruler-block {
+  padding-top: calc(2 * var(--yu));
+}
+
+#home .hub-ruler-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: calc(10 * var(--yu));
+  min-height: calc(40 * var(--yu));
+  margin: 0 0 calc(5 * var(--yu));
+}
+
+#home .hub-ruler-track {
+  position: relative;
+  flex: 1 1 0;
+  height: calc(28 * var(--yu));
+  min-height: 1rem;
+  border: calc(2.2 * var(--yu)) solid #22160f;
+  border-radius: 999px;
+  background: #dfd1b5;
+  box-shadow: inset 0 1px 2px rgba(35, 23, 17, .24);
+  overflow: visible;
+}
+
+#home .hub-ruler-ticks {
+  display: none;
+}
+
+/* Matcha-sage fill bar spanning the 86% calendar progress just like the reference! */
+#home .hub-ruler-track .toy25-calendar-fill {
+  display: block;
+  position: absolute;
+  inset: 0 auto 0 0;
+  max-width: 100%;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #87ae54 0%, #98bd64 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 240, .35);
+  z-index: 1;
+}
+
+#home .hub-ruler-burn {
+  position: absolute;
+  inset: 0 auto 0 0;
+  max-width: 100%;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #779d46 0%, #8cb359 100%);
+  z-index: 1;
+}
+
+#home .hub-ruler-reserved {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-radius: 0 999px 999px 0;
+  background: repeating-linear-gradient(135deg, rgba(102, 140, 66, .35) 0 4px, rgba(255, 250, 238, .35) 4px 8px);
+  z-index: 1;
+}
+
+/* Ultra-HD 3-Color Hanami Dango Skewer Overlapping Left Side of Track */
+#home .hub-ruler-track::after {
+  content: "";
+  position: absolute;
+  left: calc(-4 * var(--yu));
+  top: 50%;
+  width: calc(148 * var(--yu));
+  height: calc(44 * var(--yu));
+  min-width: 3.9rem;
+  min-height: 1.2rem;
+  transform: translateY(-50%);
+  background: url("../assets/home-hd/dango-skewer.webp") left center / contain no-repeat;
+  filter: drop-shadow(0 1px 2px rgba(28, 18, 10, .28));
+  pointer-events: none;
+  z-index: 3;
+}
+
+#home .hub-ruler-pin {
+  position: static;
+  transform: none;
+  flex: none;
+}
+
+#home .hub-pin-dot {
+  display: none;
+}
+
+#home .hub-pin-tag {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  color: #1b120b;
+  font-size: clamp(10.5px, calc(20.5 * var(--yu)), 13.5px);
+  font-weight: 840;
+  white-space: nowrap;
+}
+
+#home .hub-story-row {
+  justify-content: center;
+  color: #20160d;
+  font-size: clamp(9.5px, calc(19 * var(--yu)), 12.5px);
+  font-weight: 760;
+}
+
+#home .hub-story-row b,
+#home .hub-story-row small {
+  color: #160f09;
+  font-size: inherit;
+}
+
+/* Unconfigured Budget & Tasks Dock States */
+#home .hub-stage-btn.is-unconfigured {
+  display: flex;
+  align-items: center;
+  gap: calc(12 * var(--yu));
+  padding: calc(24 * var(--yu)) calc(28 * var(--yu));
+}
+
+#home .hub-unconf-art {
+  content: url("../assets/home-hd/cockpit-hero.webp");
+  width: calc(124 * var(--yu));
+  height: calc(86 * var(--yu));
+  min-width: 3.1rem;
+  object-fit: contain;
+}
+
+#home .hub-unconf-title {
+  color: #1a120a;
+  font-size: max(.82rem, calc(22 * var(--yu)));
+}
+
+#home .hub-unconf-sub {
+  color: #4d3b2a;
+}
+
+#home .is-unconfigured .hub-micro-pill {
+  border: 1.5px solid #6b1411;
+  background: linear-gradient(180deg, #c9332b, #9b1d19);
+  color: #fffaf2;
+}
+
+#home .hub-cockpit-seam {
+  display: none;
+}
+
+#home .hub-cockpit-dock {
+  margin-top: calc(10 * var(--yu));
+  padding: calc(10 * var(--yu)) calc(18 * var(--yu));
+  border: calc(2 * var(--yu)) solid #573822;
+  border-radius: calc(10 * var(--yu));
+  background: linear-gradient(180deg, #faf3e3 0%, #efe3c8 100%);
+  box-shadow: 0 calc(4 * var(--yu)) calc(10 * var(--yu)) rgba(24, 14, 7, .28);
+  color: var(--yz-ink);
+}
+
+/* ---------- 5. Single-Row Active Hub Header + Kakejiku Motto Scroll (#hub-channel) ---------- */
+#home.service-home .hub-channel {
+  margin: 0 var(--yz-pillar-w);
+  padding: calc(9 * var(--yu)) calc(14 * var(--yu)) calc(var(--budget-nav-clearance) + 1.2rem);
+  border-radius: 0;
+  background: linear-gradient(180deg, #f5eedc 0%, #efe4cb 100%);
+  box-shadow:
+    inset calc(2 * var(--yu)) 0 0 #1b1009,
+    inset calc(-2 * var(--yu)) 0 0 #1b1009;
+}
+
+#home.service-home .hub-live-pill,
+#home.service-home .hub-crown-actions,
+#home.service-home .hub-seg-btn i {
+  display: none !important;
+}
+
+#home.service-home .hub-sticky-head {
+  position: static;
+  top: auto;
+  inset: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(12 * var(--yu));
+  margin: 0 0 calc(7 * var(--yu));
+  padding: calc(2 * var(--yu)) calc(4 * var(--yu));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#home.service-home .hub-crown {
+  flex: none;
+  margin: 0;
+  padding: 0;
+}
+
+#home.service-home .hub-crown-main {
+  gap: 0;
+}
+
+#home.service-home .hub-crown-title {
+  color: #171009;
+  font-size: clamp(13.5px, calc(28 * var(--yu)), 18px);
+  font-weight: 900;
+  letter-spacing: -.01em;
+  white-space: nowrap;
+}
+
+#home.service-home .hub-seg-bar {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(4 * var(--yu));
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+#home.service-home .hub-seg-bar::-webkit-scrollbar {
+  display: none;
+}
+
+#home.service-home .hub-seg-btn {
+  flex: 0 0 auto;
+  min-height: calc(36 * var(--yu));
+  height: auto;
+  padding: calc(2 * var(--yu)) calc(6 * var(--yu)) calc(4 * var(--yu));
+  border: 0;
+  border-bottom: calc(3.5 * var(--yu)) solid transparent;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #2b1f14;
+  font-size: clamp(11px, calc(22 * var(--yu)), 14.5px);
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+#home.service-home .hub-seg-btn[aria-pressed="true"] {
+  border-bottom-color: var(--yz-crimson);
+  background: transparent;
+  box-shadow: none;
+  color: #160f09;
+  font-weight: 900;
+}
+
+/* Horizontal Japanese Kakejiku Motto Scroll Right Above Dock; Wish Cards Below 852px Fold */
+#home.service-home .hub-feed {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: calc(188 * var(--yu));
+}
+
+#home.service-home #hub-feed::before {
+  grid-column: 1 / -1;
+  content: "二楼房租与草莓牛奶储备金 · 绝不拖欠登势酒馆一分钱";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(72 * var(--yu));
+  padding: calc(7 * var(--yu)) calc(46 * var(--yu));
+  border: 0;
+  border-radius: 0;
+  background: transparent url("../assets/home-hd/motto-scroll.webp") center / 100% 100% no-repeat;
+  filter: drop-shadow(0 calc(3 * var(--yu)) calc(5 * var(--yu)) rgba(26, 16, 9, .26));
+  color: #19110a;
+  font-size: clamp(9.2px, calc(21 * var(--yu)), 13.8px);
+  font-weight: 880;
+  letter-spacing: -.01em;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: none;
+}
+
+/* Warm Yorozuya Washi & Cedar Cards When Scrolled Below Fold */
+#home .hub-feed :is(.hub-spotlight, .hub-ed-sheet, .hub-gauge-card, .hub-empty-stage) {
+  border: calc(2.4 * var(--yu)) solid #5c3c24;
+  border-radius: calc(12 * var(--yu));
+  background: linear-gradient(180deg, #fcf6e8 0%, #efe2c6 100%);
+  box-shadow:
+    inset 0 1px 0 #ffffff,
+    0 calc(4 * var(--yu)) calc(10 * var(--yu)) rgba(35, 23, 17, .2);
+  color: var(--yz-ink);
+  overflow: hidden;
+}
+
+#home .hub-spot-clay {
+  display: none !important;
+}
+
+#home .hub-spot-name,
+#home .hub-ed-title,
+#home .hub-empty-title {
+  color: #1a120b;
+  font-weight: 840;
+}
+
+#home .hub-spot-side,
+#home .hub-spot-figs,
+#home .hub-ed-meta,
+#home .hub-empty-sub {
+  color: #4e3c2a;
+}
+
+#home .hub-spot-figs strong {
+  color: var(--yz-crimson);
+}
+
+#home .hub-spot-fill,
+#home .hub-mini-fill {
+  background: linear-gradient(90deg, #86ae53 0%, #9ac066 100%);
+}
+
+#home .hub-spot-cta-face {
+  border: 1px solid #6b1411;
+  background: linear-gradient(180deg, #c9332b 0%, #9b1d19 100%);
+  color: #fffaf2;
+}
+
+/* ---------- 6. Dark Roasted-Cedar Beam Dock & Unclipped Raised Wood Coaster ---------- */
+.native-app #primary-navigation.budget-nav:not([hidden]),
+#primary-navigation.budget-nav:not([hidden]) {
+  position: fixed;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.24fr 1fr 1fr;
+  align-items: stretch;
+  inset-inline: 0;
+  bottom: 0;
+  margin-inline: auto;
+  transform: none;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--budget-nav-height);
+  padding: 0 calc(8 * var(--yu));
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  contain: none;
+  background: transparent;
+  box-shadow: none;
+  filter: drop-shadow(0 -3px 8px rgba(16, 9, 4, .48));
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+/* Render wood-dock.webp via ::before so the raised circular center medallion is 100% unclipped above the bar! */
+.native-app #primary-navigation.budget-nav:not([hidden])::before,
+#primary-navigation.budget-nav:not([hidden])::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: max(4.15rem, calc(140 * var(--yu)));
+  background: transparent url("../assets/home-hd/wood-dock.webp") center bottom / 100% 100% no-repeat;
+  pointer-events: none;
+  z-index: 0;
+}
+
+#primary-navigation .nav-item {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+  min-height: 0;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #f5e7ce;
+}
+
+#primary-navigation .nav-item[aria-current]::before {
+  display: none;
+}
+
+#primary-navigation .nav-item[aria-current="page"] {
+  color: #fff5dc;
+}
+
+#primary-navigation .nav-item .nav-face {
+  position: absolute;
+  inset: auto 0 calc(7 * var(--yu)) 0;
+  left: 0;
+  top: auto;
+  transform: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(2 * var(--yu));
+  width: 100%;
+  height: auto;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#primary-navigation .nav-face > span {
+  display: block;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: inherit;
+  font-size: clamp(10.5px, calc(20 * var(--yu)), 13.5px);
+  font-weight: 820;
+  line-height: 1.12;
+  white-space: nowrap;
+  text-shadow: 0 1.5px 2px #140b05;
+}
+
+#primary-navigation [data-tab="settings"] .nav-face::before,
+#primary-navigation [data-tab="settings"][aria-current="page"] .nav-face::before {
+  content: none;
+  display: none;
+}
+
+#primary-navigation .nav-face > svg,
+#primary-navigation .budget-icon {
+  display: block;
+  width: calc(66 * var(--yu));
+  height: calc(66 * var(--yu));
+  min-width: 1.9rem;
+  min-height: 1.9rem;
+  max-width: 84%;
+  transform: none;
+  fill: none;
+  stroke: none;
+  filter: drop-shadow(0 calc(2 * var(--yu)) calc(3 * var(--yu)) rgba(16, 9, 4, .52));
+}
+
+#primary-navigation [data-tab="home"][aria-current="page"] .budget-icon {
+  filter:
+    drop-shadow(0 0 calc(12 * var(--yu)) rgba(255, 206, 118, .66))
+    drop-shadow(0 calc(2 * var(--yu)) calc(3 * var(--yu)) rgba(16, 9, 4, .52));
+}
+
+/* Center Raised Wooden Medallion (#manual-add: 记一笔) */
+#primary-navigation #manual-add {
+  color: #1d1209;
+}
+
+#primary-navigation #manual-add .nav-face {
+  inset: auto 0 calc(11 * var(--yu)) 0;
+  gap: calc(1 * var(--yu));
+}
+
+#primary-navigation #manual-add .nav-face > svg,
+#primary-navigation #manual-add .nav-face > svg.budget-icon {
+  width: calc(78 * var(--yu));
+  height: calc(78 * var(--yu));
+  min-width: 2.18rem;
+  min-height: 2.18rem;
+  max-width: 88%;
+  filter: drop-shadow(0 calc(2 * var(--yu)) calc(2 * var(--yu)) rgba(35, 22, 12, .22));
+}
+
+#primary-navigation #manual-add .nav-face > span {
+  color: #1c1108;
+  font-size: clamp(10.5px, calc(19.5 * var(--yu)), 13px);
+  font-weight: 900;
+  line-height: 1.05;
+  text-shadow: 0 1px 0 rgba(255, 244, 218, .72);
+}
+
+/* ---------- 7. Narrow 320px–360px Viewport Safeguards ---------- */
+@media (max-width: 360px) {
+  html[data-ledger-theme="theme-43"] {
+    --yz-banner-h: calc(402 * var(--yu));
+    --yz-pillar-w: calc(20 * var(--yu));
+    --budget-nav-height: 3.18rem;
+  }
+  #home .yz-street-banner {
+    height: max(calc(206 * var(--yu)), calc(var(--yz-banner-h) - var(--home-status-inset, 0px)));
+  }
+  .native-app #primary-navigation.budget-nav:not([hidden])::before,
+  #primary-navigation.budget-nav:not([hidden])::before {
+    height: 3.82rem;
+  }
+  #home .hub-search-zone {
+    padding: calc(100 * var(--yu)) calc(46 * var(--yu)) calc(22 * var(--yu));
+  }
+  #home .hub-primary {
+    padding: calc(8 * var(--yu)) calc(7 * var(--yu)) calc(8 * var(--yu));
+    gap: calc(6 * var(--yu));
+  }
+  #home .hub-primary .hub-label {
+    font-size: 11px;
+  }
+  #home .hub-services {
+    padding: calc(15 * var(--yu)) calc(34 * var(--yu)) calc(14 * var(--yu));
+    column-gap: calc(3 * var(--yu));
+    row-gap: calc(10 * var(--yu));
+  }
+  #home .hub-services .hub-label {
+    font-size: 9px;
+    letter-spacing: -.04em;
+  }
+  #home .hub-cockpit {
+    padding: calc(8 * var(--yu)) calc(9 * var(--yu)) calc(9 * var(--yu));
+  }
+  #home .hub-stage-btn {
+    padding: calc(20 * var(--yu)) calc(22 * var(--yu)) calc(18 * var(--yu));
+  }
+  #home .hub-stage-eyebrow {
+    gap: calc(4 * var(--yu));
+  }
+  #home .hub-stage-title {
+    font-size: 12px;
+  }
+  #home .hub-status-chip {
+    padding-inline: 6px;
+    font-size: 8.5px;
+  }
+  #home .hub-stage-total {
+    font-size: 9.5px;
+  }
+  #home .hub-cp-hero {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  #home .hub-clay-art {
+    display: none;
+  }
+  #home .hub-safe-plinth {
+    min-width: 0;
+    padding-inline: calc(10 * var(--yu));
+  }
+  #home .hub-ruler-track::after {
+    min-width: 3.3rem;
+    min-height: 1.02rem;
+  }
+  #home.service-home .hub-channel {
+    padding-top: calc(7 * var(--yu));
+  }
+  #home.service-home .hub-sticky-head {
+    gap: calc(6 * var(--yu));
+    margin-bottom: calc(5 * var(--yu));
+  }
+  #home.service-home .hub-crown-title {
+    font-size: 12.5px;
+  }
+  #home.service-home .hub-seg-btn {
+    padding-inline: 4px;
+    font-size: 10px;
+  }
+  #home.service-home #hub-feed::before {
+    min-height: calc(62 * var(--yu));
+    padding-inline: calc(46 * var(--yu));
+    font-size: 8.5px;
+  }
+  #primary-navigation .nav-face > span,
+  #primary-navigation #manual-add .nav-face > span {
+    font-size: 9.8px;
+  }
+  #primary-navigation .nav-face > svg,
+  #primary-navigation .budget-icon {
+    min-width: 1.68rem;
+    min-height: 1.68rem;
+  }
+  #primary-navigation #manual-add .nav-face > svg,
+  #primary-navigation #manual-add .nav-face > svg.budget-icon {
+    min-width: 1.98rem;
+    min-height: 1.98rem;
+  }
+}

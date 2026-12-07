@@ -1,0 +1,17 @@
+<resources>
+    <style name="BellsIslandTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#377950</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#B6DFF1</item>
+        <item name="android:navigationBarColor">#F8FAF3</item>
+        <item name="android:windowBackground">#F8FAF3</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="BellsIslandAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#377950</item>
+        <item name="android:colorBackground">#FFFCF5</item>
+        <item name="android:textColorPrimary">#312D27</item>
+    </style>
+</resources>

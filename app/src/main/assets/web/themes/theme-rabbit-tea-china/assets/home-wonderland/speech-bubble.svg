@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 288 132">
+  <defs>
+    <linearGradient id="sb_cream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="62%" stop-color="#FAF0DC"/>
+      <stop offset="100%" stop-color="#EAD8B8"/>
+    </linearGradient>
+    <linearGradient id="sb_gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF4BE"/>
+      <stop offset="35%" stop-color="#D7A442"/>
+      <stop offset="70%" stop-color="#8F6116"/>
+      <stop offset="100%" stop-color="#F2CF78"/>
+    </linearGradient>
+    <filter id="sb_sh" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#1E2C1A" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+  <g filter="url(#sb_sh)">
+    <!-- Scalloped Rococo Speech Bubble with Right-Pointing Tail -->
+    <path d="M144 10 C172 10, 194 17, 214 20 C244 25, 270 42, 270 66 C270 82, 258 95, 242 103 C248 112, 260 118, 272 120 C252 123, 232 118, 218 110 C196 116, 172 120, 144 120 C106 120, 74 113, 50 104 C26 95, 14 82, 14 66 C14 42, 38 25, 68 20 C90 17, 114 10, 144 10 Z"
+          fill="url(#sb_cream)" stroke="url(#sb_gold)" stroke-width="3.6" stroke-linejoin="round"/>
+    <path d="M144 17 C170 17, 192 23, 210 26 C237 30, 261 45, 261 66 C261 80, 250 91, 234 99 L246 112 L221 104 C199 110, 174 113, 144 113 C108 113, 78 107, 56 99 C35 91, 23 80, 23 66 C23 45, 46 30, 74 26 C94 23, 116 17, 144 17 Z"
+          fill="none" stroke="#C5963E" stroke-width="1.3"/>
+    <!-- Top Gold Scroll Finial -->
+    <path d="M116 12 Q144 2 172 12" fill="none" stroke="url(#sb_gold)" stroke-width="2.6" stroke-linecap="round"/>
+    <!-- Delicate Top-Left & Bottom-Center Rose Garnishes -->
+    <g transform="translate(56, 23)">
+      <ellipse cx="-10" cy="2" rx="8" ry="3.6" transform="rotate(-24 -10 2)" fill="#3E6B38"/>
+      <ellipse cx="10" cy="-1" rx="8" ry="3.6" transform="rotate(20 10 -1)" fill="#3E6B38"/>
+      <circle cx="0" cy="0" r="7.5" fill="#DF6B7B" stroke="#8C2D3B" stroke-width="0.9"/>
+      <circle cx="0" cy="0" r="4" fill="#F9B8C2"/>
+    </g>
+    <g transform="translate(148, 115)">
+      <ellipse cx="-12" cy="1" rx="9" ry="3.8" transform="rotate(-15 -12 1)" fill="#3E6B38"/>
+      <ellipse cx="12" cy="1" rx="9" ry="3.8" transform="rotate(15 12 1)" fill="#3E6B38"/>
+      <circle cx="-4" cy="0" r="6.5" fill="#D95D6E" stroke="#8C2D3B" stroke-width="0.8"/>
+      <circle cx="5" cy="1" r="5.5" fill="#F5A8B4" stroke="#8C2D3B" stroke-width="0.8"/>
+    </g>
+  </g>
+</svg>

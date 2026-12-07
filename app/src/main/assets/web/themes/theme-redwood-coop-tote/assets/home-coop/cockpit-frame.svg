@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 248" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="cockpitCanvas" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF6EA"/>
+      <stop offset="58%" stop-color="#F2EAD8"/>
+      <stop offset="100%" stop-color="#E7DEC8"/>
+    </linearGradient>
+    <pattern id="cockpitWeave" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 3h6M3 0v6" stroke="#D5C8AE" stroke-width="0.55" stroke-opacity="0.42"/>
+    </pattern>
+    <radialGradient id="rivetC" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFF1AD"/>
+      <stop offset="42%" stop-color="#D7A84A"/>
+      <stop offset="82%" stop-color="#8F6319"/>
+      <stop offset="100%" stop-color="#533709"/>
+    </radialGradient>
+  </defs>
+  <rect x="2.5" y="2.5" width="735" height="243" rx="18" fill="url(#cockpitCanvas)" stroke="#958971" stroke-width="2"/>
+  <rect x="2.5" y="2.5" width="735" height="243" rx="18" fill="url(#cockpitWeave)"/>
+  <rect x="5" y="5" width="730" height="238" rx="16" fill="none" stroke="#FFFDF5" stroke-width="1.2" stroke-opacity="0.7"/>
+  <rect x="10" y="10" width="720" height="228" rx="12" fill="none"
+        stroke="#6B624E" stroke-width="1.95" stroke-dasharray="6.2 4.2" stroke-linecap="round"/>
+  <g transform="translate(20,20)">
+    <circle cx="0" cy="1.4" r="6.2" fill="#3B260C" fill-opacity="0.28"/>
+    <circle cx="0" cy="0" r="5.6" fill="url(#rivetC)" stroke="#4F3409" stroke-width="0.95"/>
+    <circle cx="-1.7" cy="-1.7" r="1.4" fill="#FFF9DE" fill-opacity="0.82"/>
+  </g>
+  <g transform="translate(720,20)">
+    <circle cx="0" cy="1.4" r="6.2" fill="#3B260C" fill-opacity="0.28"/>
+    <circle cx="0" cy="0" r="5.6" fill="url(#rivetC)" stroke="#4F3409" stroke-width="0.95"/>
+    <circle cx="-1.7" cy="-1.7" r="1.4" fill="#FFF9DE" fill-opacity="0.82"/>
+  </g>
+  <g transform="translate(20,228)">
+    <circle cx="0" cy="1.4" r="6.2" fill="#3B260C" fill-opacity="0.28"/>
+    <circle cx="0" cy="0" r="5.6" fill="url(#rivetC)" stroke="#4F3409" stroke-width="0.95"/>
+    <circle cx="-1.7" cy="-1.7" r="1.4" fill="#FFF9DE" fill-opacity="0.82"/>
+  </g>
+  <g transform="translate(720,228)">
+    <circle cx="0" cy="1.4" r="6.2" fill="#3B260C" fill-opacity="0.28"/>
+    <circle cx="0" cy="0" r="5.6" fill="url(#rivetC)" stroke="#4F3409" stroke-width="0.95"/>
+    <circle cx="-1.7" cy="-1.7" r="1.4" fill="#FFF9DE" fill-opacity="0.82"/>
+  </g>
+</svg>

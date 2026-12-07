@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 156" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="walnutTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9e6d3d"/>
+      <stop offset="65%" stop-color="#7a4e26"/>
+      <stop offset="100%" stop-color="#533214"/>
+    </linearGradient>
+    <linearGradient id="walnutLip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#683f1c"/>
+      <stop offset="100%" stop-color="#3c210c"/>
+    </linearGradient>
+    <linearGradient id="linenTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ede3cf"/>
+      <stop offset="35%" stop-color="#f8f2e4"/>
+      <stop offset="92%" stop-color="#fdfaf2"/>
+      <stop offset="100%" stop-color="#e5d9c0"/>
+    </linearGradient>
+    <linearGradient id="linenSkirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbf6ea"/>
+      <stop offset="22%" stop-color="#f2e9d6"/>
+      <stop offset="78%" stop-color="#e7dcc5"/>
+      <stop offset="100%" stop-color="#d5c6a9"/>
+    </linearGradient>
+    <linearGradient id="pleatShade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#cbbba0" stop-opacity="0"/>
+      <stop offset="48%" stop-color="#bfa987" stop-opacity="0.34"/>
+      <stop offset="72%" stop-color="#fffdf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#cbbba0" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Warm Walnut Bistro Counter Ledge Visible at Sides -->
+  <path d="M0,26 H768 V96 H0 Z" fill="url(#walnutTop)"/>
+  <rect x="0" y="94" width="768" height="22" fill="url(#walnutLip)"/>
+  <line x1="0" y1="26.8" x2="768" y2="26.8" stroke="#c3925d" stroke-width="1.4" opacity="0.65"/>
+
+  <!-- Soft Drop Shadow Cast by Draped Tablecloth onto Burgundy Wall Below -->
+  <rect x="14" y="138" width="740" height="16" rx="8" fill="#180407" opacity="0.52"/>
+
+  <!-- Top Surface of Draped Ivory Linen Tablecloth (Perspective Trapezoid) -->
+  <path d="M30,18 H738 L756,94 H12 Z" fill="url(#linenTop)" stroke="#dfd1b6" stroke-width="1"/>
+
+  <!-- Subtle Damask Woven Border Band on Tablecloth Top -->
+  <path d="M34,86 H734" fill="none" stroke="#d8c39b" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.7"/>
+
+  <!-- Draped Pleated Front Skirt of Ivory Linen Tablecloth -->
+  <path d="M12,94 H756 V134 Q756,146 743,146 H25 Q12,146 12,134 Z" fill="url(#linenSkirt)" stroke="#cbb999" stroke-width="1.1"/>
+
+  <!-- Top Fold Crease Highlight -->
+  <line x1="13" y1="95.2" x2="755" y2="95.2" stroke="#ffffff" stroke-width="2" opacity="0.88"/>
+
+  <!-- Soft Vertical Pleat Folds Across the Linen Skirt -->
+  <rect x="76" y="95" width="32" height="50" fill="url(#pleatShade)"/>
+  <rect x="192" y="95" width="36" height="50" fill="url(#pleatShade)"/>
+  <rect x="366" y="95" width="38" height="50" fill="url(#pleatShade)"/>
+  <rect x="542" y="95" width="36" height="50" fill="url(#pleatShade)"/>
+  <rect x="662" y="95" width="32" height="50" fill="url(#pleatShade)"/>
+
+  <!-- Fine Gold-Thread Bistro Hem Stitch Along Bottom Skirt -->
+  <line x1="22" y1="138" x2="746" y2="138" stroke="#c6a972" stroke-width="1.1" stroke-dasharray="3.2 2.4" opacity="0.82"/>
+</svg>

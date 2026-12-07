@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 712 316" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="fcStone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a2adbe"/>
+      <stop offset="12%" stop-color="#808c9e"/>
+      <stop offset="88%" stop-color="#5d6778"/>
+      <stop offset="100%" stop-color="#434b59"/>
+    </linearGradient>
+    <linearGradient id="fcBlueHead" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3577d4"/>
+      <stop offset="48%" stop-color="#1f53a3"/>
+      <stop offset="100%" stop-color="#143978"/>
+    </linearGradient>
+    <linearGradient id="fcSand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8d6b3"/>
+      <stop offset="8%" stop-color="#fcf3de"/>
+      <stop offset="88%" stop-color="#f4e4c1"/>
+      <stop offset="100%" stop-color="#e5cfa2"/>
+    </linearGradient>
+    <radialGradient id="fcRivet" cx="36%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#fff5bd"/>
+      <stop offset="45%" stop-color="#e6b347"/>
+      <stop offset="85%" stop-color="#9c6a1c"/>
+      <stop offset="100%" stop-color="#59390a"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer Heavy Chiseled Grey Stone Fortress Frame -->
+  <path d="M22,4 L218,4 L224,8 L230,4 L490,4 L496,8 L502,4 L690,4 Q708,4 708,22 L708,142 L704,148 L708,154 L708,294 Q708,312 690,312 L462,312 L456,308 L450,312 L248,312 L242,308 L236,312 L22,312 Q4,312 4,294 L4,166 L8,160 L4,154 L4,22 Q4,4 22,4 Z"
+        fill="url(#fcStone)" stroke="#1d2430" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- Stone Top Bevel & Chiseled Mortar Joints -->
+  <path d="M24,8 L688,8 Q703,8 703,23 L703,292 Q703,307 688,307 L24,307 Q9,307 9,292 L9,23 Q9,8 24,8 Z"
+        fill="none" stroke="#c3cede" stroke-opacity="0.55" stroke-width="2"/>
+  <path d="M126,5 L126,18 M356,5 L356,18 M586,5 L586,18 M152,296 L152,310 M368,296 L368,310 M574,296 L574,310 M5,96 L19,96 M5,224 L19,224 M693,96 L707,96 M693,224 L707,224"
+        stroke="#434c5c" stroke-width="2.2"/>
+
+  <!-- Corner Stone Bosses -->
+  <rect x="6" y="6" width="32" height="32" rx="8" fill="#8b97a8" stroke="#2c3442" stroke-width="2"/>
+  <rect x="674" y="6" width="32" height="32" rx="8" fill="#8b97a8" stroke="#2c3442" stroke-width="2"/>
+  <rect x="6" y="278" width="32" height="32" rx="8" fill="#727e90" stroke="#2c3442" stroke-width="2"/>
+  <rect x="674" y="278" width="32" height="32" rx="8" fill="#727e90" stroke="#2c3442" stroke-width="2"/>
+
+  <!-- Inner Frame Cutout Well -->
+  <rect x="21" y="19" width="670" height="278" rx="14" fill="#232c3b" stroke="#18202c" stroke-width="2.5"/>
+
+  <!-- Royal Blue Header Banner -->
+  <path d="M35,22 L677,22 Q688,22 688,33 L688,78 L24,78 L24,33 Q24,22 35,22 Z"
+        fill="url(#fcBlueHead)"/>
+  <path d="M36,25 L676,25" stroke="#6aa6ff" stroke-width="2" stroke-linecap="round" opacity="0.72"/>
+  <line x1="24" y1="78" x2="688" y2="78" stroke="#0f2957" stroke-width="3"/>
+
+  <!-- Warm Sandstone / Parchment Interior Body -->
+  <path d="M24,80 L688,80 L688,283 Q688,294 677,294 L35,294 Q24,294 24,283 Z"
+        fill="url(#fcSand)"/>
+  <!-- Subtle inner parchment border line -->
+  <rect x="29" y="84" width="654" height="205" rx="9" fill="none" stroke="#d4bc8e" stroke-width="1.5"/>
+
+  <!-- 4 Golden Corner Rivets -->
+  <g>
+    <circle cx="22" cy="22" r="6" fill="url(#fcRivet)" stroke="#3d2708" stroke-width="1.3"/>
+    <circle cx="690" cy="22" r="6" fill="url(#fcRivet)" stroke="#3d2708" stroke-width="1.3"/>
+    <circle cx="22" cy="294" r="6" fill="url(#fcRivet)" stroke="#3d2708" stroke-width="1.3"/>
+    <circle cx="690" cy="294" r="6" fill="url(#fcRivet)" stroke="#3d2708" stroke-width="1.3"/>
+  </g>
+</svg>

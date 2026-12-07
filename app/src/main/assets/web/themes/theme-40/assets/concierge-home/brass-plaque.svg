@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 56">
+  <defs>
+    <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dec183"/>
+      <stop offset="48%" stop-color="#c69f59"/>
+      <stop offset="100%" stop-color="#9e7838"/>
+    </linearGradient>
+  </defs>
+  <path d="M18 3 H262 L276 17 V39 L262 53 H18 L4 39 V17 Z"
+        fill="url(#brass)" stroke="#23120c" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M21 8 H259 L270 19 V37 L259 48 H21 L10 37 V19 Z"
+        fill="none" stroke="#6d4f1d" stroke-width="1.3"/>
+  <!-- Left & right engraved laurel sprigs -->
+  <g fill="#5b3f14" opacity="0.82">
+    <path d="M32 42 C24 34 24 21 32 13 C29 22 29 33 35 41 Z"/>
+    <ellipse cx="26" cy="34" rx="4.2" ry="2" transform="rotate(-35 26 34)"/>
+    <ellipse cx="25" cy="26" rx="4.2" ry="2" transform="rotate(-15 25 26)"/>
+    <ellipse cx="28" cy="18" rx="4.2" ry="2" transform="rotate(15 28 18)"/>
+    <path d="M248 42 C256 34 256 21 248 13 C251 22 251 33 245 41 Z"/>
+    <ellipse cx="254" cy="34" rx="4.2" ry="2" transform="rotate(35 254 34)"/>
+    <ellipse cx="255" cy="26" rx="4.2" ry="2" transform="rotate(15 255 26)"/>
+    <ellipse cx="252" cy="18" rx="4.2" ry="2" transform="rotate(-15 252 18)"/>
+  </g>
+</svg>

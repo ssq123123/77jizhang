@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 92" preserveAspectRatio="none">
+  <defs>
+    <clipPath id="plinthClip">
+      <rect x="2" y="2" width="206" height="88" rx="13"/>
+    </clipPath>
+  </defs>
+  <rect x="3" y="4" width="205" height="87" rx="13" fill="#234a42" fill-opacity="0.12"/>
+  <g clip-path="url(#plinthClip)">
+    <rect x="2" y="2" width="206" height="88" rx="13" fill="#ffffff" fill-opacity="0.95"/>
+    <!-- Soft green tropical palm leaf silhouettes on bottom-left & top-right -->
+    <g fill="#9ed4aa" fill-opacity="0.52">
+      <path d="M0,90 Q12,66 36,58 Q20,72 14,90 Z"/>
+      <path d="M0,90 Q4,60 22,48 Q12,66 8,90 Z"/>
+      <path d="M4,90 Q24,74 46,74 Q26,82 16,90 Z"/>
+      <path d="M210,0 Q192,20 170,24 Q188,12 196,0 Z"/>
+      <path d="M210,8 Q194,28 176,36 Q194,22 210,18 Z"/>
+    </g>
+  </g>
+  <rect x="2" y="2" width="206" height="88" rx="13" fill="none" stroke="#3c554c" stroke-width="1.8"/>
+</svg>

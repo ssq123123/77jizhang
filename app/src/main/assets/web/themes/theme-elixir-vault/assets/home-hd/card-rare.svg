@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 206">
+  <defs>
+    <linearGradient id="raFrame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd075"/>
+      <stop offset="20%" stop-color="#f28c28"/>
+      <stop offset="78%" stop-color="#b8540e"/>
+      <stop offset="100%" stop-color="#7a3205"/>
+    </linearGradient>
+    <radialGradient id="raWell" cx="50%" cy="38%" r="64%">
+      <stop offset="0%" stop-color="#b5682a"/>
+      <stop offset="56%" stop-color="#753d14"/>
+      <stop offset="100%" stop-color="#452108"/>
+    </radialGradient>
+    <linearGradient id="raFoot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#361805" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#2e1404" stop-opacity="0.74"/>
+      <stop offset="100%" stop-color="#210d02" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+  <!-- Subtle warm amber Rare aura -->
+  <rect x="2" y="2" width="168" height="202" rx="20" fill="none" stroke="#ff9838" stroke-opacity="0.38" stroke-width="3"/>
+  <!-- Outer Rare Orange-Bronze Card Frame -->
+  <rect x="5" y="5" width="162" height="196" rx="17" fill="url(#raFrame)" stroke="#2b1203" stroke-width="3.4"/>
+  <!-- Top golden-amber rim highlight -->
+  <path d="M22,9.5 L150,9.5 Q162.5,9.5 162.5,22" fill="none" stroke="#ffebb0" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
+  <!-- Inner warm bronze chamber -->
+  <rect x="14" y="14" width="144" height="178" rx="11.5" fill="url(#raWell)" stroke="#381805" stroke-width="2.4"/>
+  <rect x="15.5" y="126" width="141" height="64.5" rx="10" fill="url(#raFoot)"/>
+  <!-- Inner warm gold filigree hairline -->
+  <rect x="16.5" y="16.5" width="139" height="173" rx="9.5" fill="none" stroke="#ffbe6b" stroke-opacity="0.46" stroke-width="1.35"/>
+  <rect x="68" y="6.5" width="36" height="4" rx="2" fill="#ffe9ad" opacity="0.72"/>
+</svg>

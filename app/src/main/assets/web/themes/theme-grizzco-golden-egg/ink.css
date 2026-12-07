@@ -1,0 +1,45 @@
+/* Dark ink is the foreground. Lemon and cyan are printing inks, not text colours. */
+html[data-ledger-theme="theme-grizzco-golden-egg"], html[data-ledger-theme="theme-grizzco-golden-egg"] #first-use {
+  color-scheme:light; accent-color:#09646b;
+  --gz-ink:#181a22; --gz-text:#41414b; --gz-muted:#60606a;
+  --gz-paper:#fffdf7; --gz-edge:#beb9b0; --gz-cyan:#0cd8dd; --gz-lemon:#e1f500;
+  --gz-orange:#a63318; --gz-deep:#075860;
+  --gz-stock:#fbf8f2 url("/web/themes/theme-grizzco-golden-egg/assets/paper.svg") center/15.5rem 12.5rem repeat;
+  --gz-shell:inset 0 1px 0 white,0 .12rem 0 #302d3230,0 .16rem .42rem #413e4520;
+  --gz-hazard:repeating-linear-gradient(128deg,#161820 0 .38rem,#e1f500 .39rem .78rem);
+  --gz-key:inset 0 .08rem 0 #fff,0 .13rem 0 #383840;
+  --t2-canvas-base:#fbf8f2; --t2-home-canvas:#fbf8f2; --t2-canvas-flat:#fffdf7;
+  --t2-canvas-wash:linear-gradient(150deg,#fbf9f3,#faf8f4 60%,#f4f5ef); --t2-canvas:var(--t2-canvas-wash);
+  --t2-canvas-glow-peach:#f5f6c8; --t2-canvas-glow-cream:#def6f0;
+  --t2-coastal-canvas:var(--gz-stock); --t2-coastal-card:linear-gradient(125deg,#eeefdb,#fffdf7 70%);
+  --t2-coastal-stage:linear-gradient(125deg,#e4ede5,#fffdf7); --t2-coastal-pill-bg:#daf6f1; --t2-coastal-pill-ink:#065b65;
+  --t2-coastal-sec-bg:#efeee7; --t2-coastal-sec-ink:#41414b; --t2-coastal-muted:#605d68;
+  --t2-surface:#fffdf9; --t2-surface-soft:#fffdf6; --t2-surface-peach:linear-gradient(135deg,#f4f69d,#fffcf2 68%,#d6f6f1);
+  --t2-well:#f2f0e9; --t2-well-soft:#faf7f0; --t2-well-hover:#e9e6df; --t2-well-active:#d9e5df;
+  --t2-track:#e5e2da; --t2-grabber:#9c9993; --t2-glass:#fffdf9f5; --t2-glass-border:#d4cfc6;
+  --t2-ink:var(--gz-ink); --t2-ink-2:var(--gz-text); --t2-muted:var(--gz-muted); --t2-faint:#716d72;
+  --t2-line:#d9d5cd; --t2-line-strong:#aba6a3; --t2-accent:#af371b; --t2-accent-strong:#9b2d16; --t2-accent-deep:#7a2819;
+  --t2-accent-soft:#ffeadc; --t2-accent-soft-2:#ffdcc7; --t2-accent-border:#dbad94;
+  --t2-cta:linear-gradient(150deg,#bc411c,#a82c17); --t2-cta-press:linear-gradient(145deg,#9f341c,#832815);
+  --t2-cta-shadow:inset 0 .08rem #e39a71,0 .13rem 0 #552a2566; --t2-cta-shadow-sm:var(--t2-cta-shadow);
+  --t2-focus-ring:0 0 0 .17rem #10758366; --t2-scrim:rgb(25 27 39 / .45); --t2-scrim-strong:rgb(25 27 39 / .55);
+  --t2-peach-bg:#ffe3d6; --t2-peach-tint:#fff2e9; --t2-peach-ink:#9e331b; --t2-peach-edge:#d99b81;
+  --t2-mint-bg:#d8f5df; --t2-mint-soft:#eef8eb; --t2-mint-ink:#165b3c; --t2-mint-edge:#93c6a7;
+  --t2-mint-cta:linear-gradient(135deg,#227d59,#196045); --t2-mint-shadow:0 .12rem 0 #0d533449;
+  --t2-sky-bg:#d3f6f3; --t2-sky-soft:#ecfbf9; --t2-sky-ink:#065a65; --t2-sky-edge:#87c3c2;
+  --t2-butter-bg:#f4f5ac; --t2-butter-soft:#fbfbdc; --t2-butter-ink:#615315; --t2-butter-edge:#bcb978;
+  --t2-butter-fill:#dfe82b; --t2-lavender-bg:#ebe3ff; --t2-lavender-ink:#56377b; --t2-lavender-edge:#b7a5d3;
+  --t2-danger:#ad3022; --t2-danger-press:#8f241c; --t2-danger-ink:#95261b; --t2-danger-soft:#ffebe4; --t2-danger-shadow:0 .12rem 0 #7b28234a;
+  --t2-shadow-card:var(--gz-shell); --t2-shadow-soft:0 .1rem .28rem #332f3820;
+  --t2-shadow-pill:inset 0 .08rem white,0 .08rem .15rem #38323a21;
+  --t2-r-sm:.55rem; --t2-r-md:.8rem; --t2-r-lg:1rem; --t2-r-card:1.18rem;
+  --hm-brand-tint:#fff2e7;
+}
+html[data-ledger-theme="theme-grizzco-golden-egg"] :is(.grizzco-posted,.grizzco-badge img) {object-fit:contain;pointer-events:none}
+html[data-ledger-theme="theme-grizzco-golden-egg"] .grizzco-posted {inline-size:1.6em;block-size:1.6em;vertical-align:middle;margin-inline-end:.35em}
+html[data-ledger-theme="theme-grizzco-golden-egg"] #settings .grizzco-badge {border:0;box-shadow:none;background:none}
+html[data-ledger-theme="theme-grizzco-golden-egg"] .grizzco-badge img {width:100%;height:100%}
+html[data-ledger-theme="theme-grizzco-golden-egg"] .toast {background:#24262e;color:white;border:1px solid #14151b;box-shadow:inset .22rem 0 var(--gz-cyan)}
+html[data-ledger-theme="theme-grizzco-golden-egg"] :is(button,[role="button"],input,select,textarea):focus-visible {outline:2px solid #075860;outline-offset:1px}
+html[data-ledger-theme="theme-grizzco-golden-egg"] dialog::backdrop {background:var(--t2-scrim);backdrop-filter:none}
+

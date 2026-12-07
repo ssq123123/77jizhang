@@ -1,0 +1,17 @@
+<resources>
+    <style name="WorldPropertyBankTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#CE402E</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#DCDFFC</item>
+        <item name="android:navigationBarColor">#EEF3F8</item>
+        <item name="android:windowBackground">#EEF3F8</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="WorldPropertyBankAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#CE402E</item>
+        <item name="android:colorBackground">#FFFBF5</item>
+        <item name="android:textColorPrimary">#30282C</item>
+    </style>
+</resources>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 136" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="dockBark" x1="0" y1="14" x2="0" y2="136" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7D4C27"/>
+      <stop offset="32%" stop-color="#583217"/>
+      <stop offset="76%" stop-color="#3B1F0C"/>
+      <stop offset="100%" stop-color="#241105"/>
+    </linearGradient>
+    <linearGradient id="mossTop" x1="0" y1="4" x2="0" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9CCC65"/>
+      <stop offset="55%" stop-color="#558B2F"/>
+      <stop offset="100%" stop-color="#2E5718"/>
+    </linearGradient>
+  </defs>
+  <!-- Rugged Pine Bark Log Spanning Bottom Dock -->
+  <path d="M0,18 Q96,12 192,18 T384,15 T576,18 T768,15 L768,136 L0,136 Z"
+        fill="url(#dockBark)" stroke="#231004" stroke-width="2.5"/>
+  <!-- Deep Bark Ridges -->
+  <g fill="none" stroke="#261205" stroke-width="3" opacity="0.72" stroke-linecap="round">
+    <path d="M18,46 Q120,38 230,48 T460,44 T748,48"/>
+    <path d="M12,82 Q160,74 310,84 T610,78 T756,84"/>
+    <path d="M24,114 Q210,108 410,116 T744,112"/>
+  </g>
+  <g fill="none" stroke="#9C6538" stroke-width="1.8" opacity="0.38" stroke-linecap="round">
+    <path d="M32,32 Q150,27 270,34 M490,32 Q610,27 736,34"/>
+  </g>
+  <!-- Lush Woodland Moss Cushions Along Top Edge -->
+  <path d="M0,11 Q36,2 72,15 Q98,25 54,31 Q22,35 0,29 Z" fill="url(#mossTop)"/>
+  <path d="M132,15 Q168,5 204,15 Q196,27 166,27 Q140,27 132,15 Z" fill="url(#mossTop)"/>
+  <path d="M278,13 Q316,4 352,15 Q342,26 314,26 Q286,26 278,13 Z" fill="url(#mossTop)"/>
+  <path d="M422,13 Q458,4 494,15 Q486,26 458,26 Q430,26 422,13 Z" fill="url(#mossTop)"/>
+  <path d="M566,15 Q602,5 638,15 Q628,27 600,27 Q574,27 566,15 Z" fill="url(#mossTop)"/>
+  <path d="M694,15 Q732,2 768,11 L768,31 Q736,35 706,29 Q684,23 694,15 Z" fill="url(#mossTop)"/>
+</svg>

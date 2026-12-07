@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 256">
+  <defs>
+    <!-- Woven Sage-Green Tatami Straw Pattern -->
+    <pattern id="tatamiWeave" width="24" height="7" patternUnits="userSpaceOnUse">
+      <rect width="24" height="7" fill="#beca9d"/>
+      <line x1="0" y1="1.8" x2="24" y2="1.8" stroke="#cbd6ab" stroke-width="1.3"/>
+      <line x1="0" y1="5.2" x2="24" y2="5.2" stroke="#aebc8d" stroke-width="1.3"/>
+      <line x1="12" y1="0" x2="12" y2="3.5" stroke="#b3c192" stroke-width="0.9" opacity="0.65"/>
+      <line x1="23" y1="3.5" x2="23" y2="7" stroke="#b3c192" stroke-width="0.9" opacity="0.65"/>
+    </pattern>
+
+    <!-- Traditional Dark-Green Geometric Brocade (Tatami Beri) Pattern -->
+    <pattern id="beriPattern" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect width="20" height="20" fill="#466f4f"/>
+      <path d="M10,1.5 L18.5,10 L10,18.5 L1.5,10 Z" fill="none" stroke="#7aa582" stroke-width="1.4"/>
+      <path d="M10,5.5 L14.5,10 L10,14.5 L5.5,10 Z" fill="#315239" stroke="#96be9c" stroke-width="1"/>
+      <circle cx="10" cy="10" r="1.5" fill="#c3dec0"/>
+    </pattern>
+
+    <radialGradient id="tatamiSun" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#dce6be" stop-opacity="0.36"/>
+      <stop offset="65%" stop-color="#c3cfa2" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#87966a" stop-opacity="0.28"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer Dark Timber Frame -->
+  <rect x="1.5" y="1.5" width="701" height="253" rx="4" fill="#5b3d27" stroke="#231711" stroke-width="3"/>
+
+  <!-- Woven Sage-Green Tatami Mat Interior -->
+  <rect x="25" y="7" width="654" height="242" fill="url(#tatamiWeave)"/>
+  <rect x="25" y="7" width="654" height="242" fill="url(#tatamiSun)"/>
+
+  <!-- Left & Right Geometric Green Brocade Borders (Beri) -->
+  <rect x="4" y="7" width="21" height="242" fill="url(#beriPattern)" stroke="#231711" stroke-width="2.4"/>
+  <rect x="679" y="7" width="21" height="242" fill="url(#beriPattern)" stroke="#231711" stroke-width="2.4"/>
+
+  <!-- Top & Bottom Dark Wood Threshold Trim -->
+  <rect x="3" y="3" width="698" height="5.5" fill="#7c5334" stroke="#231711" stroke-width="2"/>
+  <rect x="3" y="247.5" width="698" height="5.5" fill="#4f331f" stroke="#231711" stroke-width="2"/>
+</svg>

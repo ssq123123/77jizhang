@@ -1,0 +1,16 @@
+/* This card is available before the selected pack has been applied. */
+#theme-list .qqfarm-catalog {
+  position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: center;
+  min-height: 8rem; padding: .95rem 1.15rem; gap: .65rem;
+  border: 1px solid #b5ce95; border-radius: 1.25rem;
+  background: #e2f5b4 url('assets/orchard.webp') center 58%/cover; text-align: start;
+}
+.qqfarm-catalog::before {content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,#fffff4f5 3%,#ffffeddb 32%,#ffffed09 80%)}
+.qqfarm-catalog .qqfarm-sign {display:grid;justify-items:start;gap:.18rem;color:#253716}
+.qqfarm-sign strong {font:800 1.34rem/1.18 system-ui,sans-serif;color:#263b18}
+.qqfarm-sign .qqfarm-edition {font-size:.7rem;font-weight:700;color:#477035;letter-spacing:.1em}
+.qqfarm-catalog .qqfarm-badges {display:flex;gap:.25rem;margin-block:.18rem}
+.qqfarm-badges span:not([hidden]) {padding:.05rem .45rem;border:1px solid #b8cf91;border-radius:1rem;background:#f6ffe9;color:#395327;font-size:.65rem;font-weight:650}
+.qqfarm-catalog .qqfarm-look {font-size:.76rem;font-weight:700;color:#983e22}
+#theme-list .qqfarm-catalog > img {position:absolute;inset:auto 5% 3% auto;width:31%;height:90%;object-fit:contain;pointer-events:none}
+#theme-preview[data-preview-theme="theme-6"] .t2-stage-aura {background:#cce99f url('assets/orchard.webp') center/cover}

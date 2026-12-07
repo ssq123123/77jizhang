@@ -1,0 +1,813 @@
+/* Theme 39 ("姆明 · 姆明妈妈的条纹手提包") — Home (#home) & Bottom Navigation (#primary-navigation) @3x 1:1 HD Rebuild.
+   Strictly scoped to html[data-ledger-theme="theme-39"]; non-home pages in paper.css & handbag.css remain intact. */
+
+html[data-ledger-theme="theme-39"] {
+  --ru: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --m39-ink: #221d17;
+  --m39-sub: #53483b;
+  --m39-nav-h: max(62px, calc(134 * var(--ru)));
+  --m39-ongoing-h: calc(166 * var(--ru));
+  --budget-nav-clearance: calc(var(--m39-nav-h) + 0.5rem);
+}
+
+html[data-ledger-theme="theme-39"] .tab-window.home-window {
+  --hub-wash: #f5efe0;
+  --home-status-tint: rgba(255, 252, 244, 0.16);
+  background: var(--home-status-scrim), #f5efe0;
+}
+
+html[data-ledger-theme="theme-39"] #home.service-home {
+  --hub-edge: 0px;
+  --hub-gap: 0px;
+  padding: 0;
+  background: #f5efe0;
+  color: var(--m39-ink);
+}
+
+html[data-ledger-theme="theme-39"] #home.service-home::before {
+  content: none !important;
+  display: none !important;
+}
+
+/* ---------- Zone 1: Moominvalley & Handbag Kiss-Lock Rim Scenic Header (236ru) ---------- */
+html[data-ledger-theme="theme-39"] #home .m39-scenic-header {
+  position: relative;
+  width: 100%;
+  height: calc(236 * var(--ru));
+  margin: 0;
+  background: url('../assets/home-handbag/scenic-header.webp') center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-39"] #home .m39-storybook-plaque {
+  position: absolute;
+  left: 27%;
+  right: 30%;
+  top: 26%;
+  height: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-39"] #home .m39-storybook-plaque b {
+  color: #211c16;
+  font-size: clamp(10.5px, calc(22.5 * var(--ru)), 15.5px);
+  font-weight: 880;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  text-shadow: 0 1px 0 #ffffff;
+}
+
+/* ---------- Zone 2: Stitched Cream Linen Search & Brass-Rivet Quick Rail (156ru) ---------- */
+html[data-ledger-theme="theme-39"] #home .hub-search-zone {
+  position: relative;
+  width: 100%;
+  height: calc(156 * var(--ru));
+  margin: 0;
+  padding: calc(12 * var(--ru)) 0 calc(10 * var(--ru));
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0;
+  background: url('../assets/home-handbag/search-zone-bg.webp') center / 100% 100% no-repeat;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-search-capsule {
+  width: 100%;
+  min-height: 0;
+  height: calc(68 * var(--ru));
+  margin: 0;
+  padding: 0 4.2% 0 6.5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(8 * var(--ru));
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-omni-icon {
+  flex: none;
+  inline-size: max(14px, calc(26 * var(--ru)));
+  block-size: max(14px, calc(26 * var(--ru)));
+  background: transparent;
+  color: #262019;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-omni-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-omni-icon svg path:last-child {
+  display: none;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-39"] #home .hub-omni-copy b {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: left;
+  color: #211c16;
+  font-size: clamp(10px, calc(21 * var(--ru)), 14.5px);
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-omni-cta {
+  flex: none;
+  width: 15.5%;
+  min-width: max(46px, calc(96 * var(--ru)));
+  height: calc(46 * var(--ru));
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #221a10;
+  font-size: clamp(10.5px, calc(21.5 * var(--ru)), 14.5px);
+  font-weight: 880;
+  text-shadow: 0 1px 0 rgba(255, 246, 214, 0.75);
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-quick-rail {
+  width: 100%;
+  height: calc(52 * var(--ru));
+  padding: 0 4.5% 0 4.5%;
+  display: grid;
+  grid-template-columns: 9.5% 1fr 1fr 1fr;
+  align-items: center;
+  column-gap: 1.8%;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-rail-label {
+  margin: 0;
+  color: #211c16;
+  font-size: clamp(10.5px, calc(22.5 * var(--ru)), 15px);
+  font-weight: 880;
+  text-align: center;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-39"] #home .hub-rail-face svg {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-rail-chip {
+  min-width: 0;
+  min-height: 0;
+  height: calc(46 * var(--ru));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-rail-face {
+  width: 100%;
+  height: 100%;
+  padding: 0 calc(10 * var(--ru));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #221c16;
+  font-size: clamp(8.5px, calc(18.5 * var(--ru)), 12.5px);
+  font-weight: 820;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+/* ---------- Zone 3: Four Wide Twin-Ball Brass Kiss-Lock Coin Purse Icons (230ru) ---------- */
+html[data-ledger-theme="theme-39"] #home .hub-primary {
+  width: 100%;
+  height: calc(230 * var(--ru));
+  margin: 0;
+  padding: calc(4 * var(--ru)) calc(18 * var(--ru)) calc(8 * var(--ru));
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: center;
+  gap: calc(6 * var(--ru));
+  background: url('../assets/home-handbag/primary-bg.webp') center / 100% 100% no-repeat;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-service {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-primary .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-primary .hub-icon {
+  position: relative;
+  width: 100%;
+  height: calc(186 * var(--ru));
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-primary .hub-icon::before {
+  content: none !important;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-primary .hub-icon > img {
+  width: 108%;
+  height: 100%;
+  object-fit: contain;
+  clip-path: none;
+  filter: drop-shadow(0 4px 8px rgba(52, 40, 26, 0.22));
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-primary .hub-label {
+  position: relative;
+  z-index: 2;
+  min-width: calc(128 * var(--ru));
+  height: max(20px, calc(38 * var(--ru)));
+  margin-top: calc(-28 * var(--ru));
+  padding: 0 calc(18 * var(--ru));
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: url('../assets/home-handbag/banner-ribbon.webp') center / 100% 100% no-repeat;
+  color: #211c16;
+  font-size: clamp(10.5px, calc(22.5 * var(--ru)), 15px);
+  font-weight: 880;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-badge:not([hidden]) {
+  z-index: 3;
+  top: 4%;
+  left: auto;
+  right: 8%;
+  min-width: max(16px, calc(28 * var(--ru)));
+  height: max(16px, calc(28 * var(--ru)));
+  padding: 0 calc(6 * var(--ru));
+  border: 1.5px solid #fffdf6;
+  background: linear-gradient(180deg, #cf5344, #a43528);
+  color: #ffffff;
+}
+
+/* ---------- Zone 4: Ten Nordic Ink Services on Red-and-White Striped Cotton Apron (398ru) ---------- */
+html[data-ledger-theme="theme-39"] #home .hub-body {
+  min-height: 0;
+  margin: 0;
+  padding: 0 0 var(--budget-nav-clearance);
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-services {
+  position: relative;
+  width: 100%;
+  height: calc(398 * var(--ru));
+  margin: 0;
+  padding: calc(18 * var(--ru)) calc(26 * var(--ru)) calc(22 * var(--ru));
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: 1fr 1fr;
+  align-items: end;
+  column-gap: calc(6 * var(--ru));
+  row-gap: calc(8 * var(--ru));
+  border: 0;
+  background: url('../assets/home-handbag/services-bg.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-services .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(2 * var(--ru));
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-services .hub-icon {
+  position: relative;
+  width: 100%;
+  height: calc(132 * var(--ru));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-services .hub-icon > img {
+  width: 96%;
+  height: 96%;
+  object-fit: contain;
+  clip-path: none;
+  filter: drop-shadow(0 3px 5px rgba(42, 32, 22, 0.24));
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-services .hub-label {
+  padding: calc(2 * var(--ru)) calc(8 * var(--ru));
+  border-radius: calc(8 * var(--ru));
+  border: 1.2px dashed #9b8466;
+  background: #fcf9f0;
+  box-shadow: 0 0 0 1.5px #fcf9f0, 0 2px 4px rgba(58, 42, 28, 0.18);
+  color: #201b15;
+  font-size: clamp(8.5px, calc(18.5 * var(--ru)), 12.5px);
+  font-weight: 860;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  white-space: nowrap;
+}
+
+/* ---------- Zone 5: Wide Engraved Antique-Brass Kiss-Lock Purse Cockpit (328ru) ---------- */
+html[data-ledger-theme="theme-39"] #home .hub-cockpit {
+  margin: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-39"] #home #hub-month-budget,
+html[data-ledger-theme="theme-39"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-39"] #home .hub-cockpit-stage.is-over {
+  position: relative;
+  width: 100%;
+  min-height: calc(328 * var(--ru));
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: url('../assets/home-handbag/cockpit-bg.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-39"] #home #hub-month-budget::before,
+html[data-ledger-theme="theme-39"] #home #hub-month-budget::after {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-stage-btn {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  min-height: calc(328 * var(--ru));
+  padding: calc(64 * var(--ru)) calc(42 * var(--ru)) calc(14 * var(--ru));
+  border: 0;
+  background: transparent;
+  color: var(--m39-ink);
+  text-align: left;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-stage-btn:not(.is-unconfigured) .hub-clay-art {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-unconf-art {
+  content: url('../assets/home-handbag/cockpit-hero.webp');
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-stage-eyebrow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: calc(8 * var(--ru));
+  padding-left: 34%;
+  margin: 0;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-eyebrow-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: calc(4 * var(--ru));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-stage-title {
+  color: #1e1914;
+  font-size: clamp(13.5px, calc(29.5 * var(--ru)), 19.5px);
+  font-weight: 900;
+  line-height: 1.08;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-status-chip {
+  height: max(17px, calc(31 * var(--ru)));
+  padding: 0 calc(12 * var(--ru));
+  gap: calc(5 * var(--ru));
+  border-radius: 999px;
+  border: 1.2px dashed #a89375;
+  background: #fbf7ec;
+  color: #352c23;
+  font-size: clamp(8.5px, calc(17.5 * var(--ru)), 11.5px);
+  font-weight: 820;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-status-chip.is-mint i {
+  inline-size: max(5px, calc(9 * var(--ru)));
+  block-size: max(5px, calc(9 * var(--ru)));
+  background: #c94e3f;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-stage-total {
+  flex: none;
+  padding: calc(4 * var(--ru)) calc(12 * var(--ru));
+  gap: calc(2 * var(--ru));
+  border-radius: 999px;
+  border: 1.2px dashed #a48e70;
+  background: #fbf7ec;
+  color: #393026;
+  font-size: clamp(9px, calc(19 * var(--ru)), 13px);
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-stage-total b {
+  color: #1e1914;
+  font-weight: 900;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-cp-hero {
+  display: grid;
+  grid-template-columns: max-content max-content;
+  align-items: end;
+  column-gap: calc(22 * var(--ru));
+  padding-left: 34%;
+  margin: calc(2 * var(--ru)) 0 calc(2 * var(--ru));
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-hero-main {
+  padding-right: calc(20 * var(--ru));
+  border-right: 1.4px solid #cfc1a9;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-safe-plinth {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  align-items: flex-start;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-hero-caption,
+html[data-ledger-theme="theme-39"] #home .hub-safe-top {
+  justify-content: flex-start;
+  gap: 0;
+  margin-bottom: calc(2 * var(--ru));
+  color: #4b4034;
+  font-size: clamp(9px, calc(19 * var(--ru)), 13px);
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-safe-top em {
+  background: transparent;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-safe-top em::before {
+  content: " · ";
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-39"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-39"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: #1b1611;
+  font-size: clamp(16.5px, calc(38 * var(--ru)), 25px);
+  font-weight: 900;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-39"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-39"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #1b1611;
+  font-size: clamp(15.5px, calc(35 * var(--ru)), 23px);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-39"] #home .hub-pin-dot {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-ruler-block {
+  width: 100%;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-ruler-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-left: 34%;
+  height: calc(34 * var(--ru));
+  margin: 0 0 calc(2 * var(--ru));
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-ruler-track {
+  flex: 1 1 auto;
+  height: 100%;
+  opacity: 0;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-ruler-pin {
+  position: static !important;
+  flex: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-pin-tag {
+  position: static;
+  padding: 0 calc(4 * var(--ru));
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #1e1914;
+  font-size: clamp(9.5px, calc(20 * var(--ru)), 13.5px);
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-story-row {
+  justify-content: center;
+  gap: 0.14rem 0.28rem;
+  color: #362d23;
+  font-size: clamp(9px, calc(19 * var(--ru)), 13px);
+  font-weight: 800;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+html[data-ledger-theme="theme-39"] #home .hub-story-row b {
+  color: #1b1611;
+  font-weight: 900;
+}
+
+/* ---------- Zone 6: Stitched Linen Ongoing Frame & Daisy Motto Banner (168ru) ---------- */
+html[data-ledger-theme="theme-39"] #home .hub-cockpit-seam,
+html[data-ledger-theme="theme-39"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-39"] #home.service-home .hub-crown-actions,
+html[data-ledger-theme="theme-39"] #home.service-home .hub-seg-btn i {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-39"] #home.service-home .hub-channel {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: url('../assets/home-handbag/ongoing-bg.webp') center top / 100% var(--m39-ongoing-h) no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-39"] #home.service-home .hub-sticky-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(8 * var(--ru));
+  height: calc(82 * var(--ru));
+  margin: 0;
+  padding: calc(14 * var(--ru)) 6% 0 6.5%;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-39"] #home.service-home .hub-crown {
+  flex: none;
+  margin: 0;
+  padding-right: calc(12 * var(--ru));
+  border-right: 1.4px solid #bfb09a;
+}
+
+html[data-ledger-theme="theme-39"] #home.service-home .hub-crown-title {
+  color: #211c16;
+  font-size: clamp(12px, calc(26 * var(--ru)), 17.5px);
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-39"] #home.service-home .hub-seg-bar {
+  flex: 1 1 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1.48fr;
+  gap: calc(4 * var(--ru));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-39"] #home.service-home .hub-seg-btn {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  height: max(22px, calc(38 * var(--ru)));
+  padding: 0 calc(4 * var(--ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #3d3328;
+  font-size: clamp(9px, calc(19.5 * var(--ru)), 13px);
+  font-weight: 820;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-39"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  color: #1c1712;
+  font-weight: 900;
+}
+
+html[data-ledger-theme="theme-39"] #home.service-home .hub-seg-btn[aria-pressed="true"]::after {
+  content: "";
+  position: absolute;
+  left: 14%;
+  right: 14%;
+  bottom: 2px;
+  height: 3px;
+  border-radius: 999px;
+  background: #c89d4c;
+}
+
+html[data-ledger-theme="theme-39"] #home.service-home .hub-feed::before {
+  content: "仲夏节花园茶会采购心愿 · 妈妈的手提包里永远有安心结余";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(84 * var(--ru));
+  padding: 0 10% calc(12 * var(--ru));
+  background: transparent;
+  color: #221d17;
+  font-size: clamp(8.5px, calc(18.5 * var(--ru)), 12.5px);
+  font-weight: 860;
+  white-space: nowrap;
+  text-align: center;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-39"] #home.service-home .hub-feed > * {
+  margin: calc(16 * var(--ru)) calc(24 * var(--ru)) 0;
+  border: 1.5px dashed #a89375 !important;
+  border-radius: calc(18 * var(--ru)) !important;
+  background: #fcf8ee !important;
+}
+
+/* ---------- Zone 7: Black Pebble-Leather & Antique-Brass Kiss-Lock Bottom Dock (134ru) ---------- */
+html[data-ledger-theme="theme-39"] .native-app #primary-navigation.budget-nav,
+html[data-ledger-theme="theme-39"] #primary-navigation.bottom-nav.budget-nav,
+html[data-ledger-theme="theme-39"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.32fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--m39-nav-h);
+  bottom: 0;
+  padding: 0 calc(12 * var(--ru));
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: url('../assets/home-handbag/dock-bg.webp') center top / 100% 100% no-repeat;
+  box-shadow: 0 -4px 14px rgba(24, 20, 16, 0.36);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-39"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-39"] #primary-navigation .nav-item,
+html[data-ledger-theme="theme-39"] #primary-navigation .nav-item[aria-current] {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #fffaf0;
+}
+
+html[data-ledger-theme="theme-39"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-39"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-39"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  inset: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(1.5 * var(--ru));
+  width: 100%;
+  height: 100%;
+  padding: calc(2 * var(--ru)) 0 calc(4 * var(--ru));
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-39"] #primary-navigation .nav-face > svg,
+html[data-ledger-theme="theme-39"] #primary-navigation .nav-item[aria-current="page"] .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(36px, calc(78 * var(--ru)));
+  height: max(34px, calc(72 * var(--ru)));
+  margin-top: calc(-14 * var(--ru));
+  transform: none;
+  filter: drop-shadow(0 2px 4px rgba(10, 8, 6, 0.55));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-39"] #primary-navigation .nav-face > span,
+html[data-ledger-theme="theme-39"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+  position: static;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0 calc(6 * var(--ru));
+  border: 0;
+  background: transparent;
+  opacity: 1;
+  clip-path: none;
+  color: #fff9ec;
+  font-size: clamp(9.5px, calc(20 * var(--ru)), 13px);
+  font-weight: 860;
+  line-height: 1.15;
+  text-shadow: 0 1.5px 3px rgba(0, 0, 0, 0.85);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-39"] #primary-navigation #manual-add {
+  z-index: 2;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-39"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(54px, calc(114 * var(--ru)));
+  height: max(50px, calc(106 * var(--ru)));
+  margin-top: calc(-34 * var(--ru));
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-39"] #primary-navigation #manual-add .nav-face > span {
+  color: #fff9eb;
+  text-shadow: 0 1.5px 3px rgba(0, 0, 0, 0.92), 0 0 6px rgba(34, 24, 10, 0.85);
+  font-weight: 900;
+}
+
+@media (max-width: 365px) {
+  html[data-ledger-theme="theme-39"] #home .hub-stage-eyebrow,
+  html[data-ledger-theme="theme-39"] #home .hub-cp-hero,
+  html[data-ledger-theme="theme-39"] #home .hub-ruler-wrap {
+    padding-left: 30%;
+  }
+  html[data-ledger-theme="theme-39"] #home .hub-cp-hero {
+    column-gap: 8px;
+  }
+  html[data-ledger-theme="theme-39"] #home .hub-hero-main {
+    padding-right: 8px;
+  }
+  html[data-ledger-theme="theme-39"] #home .hub-services {
+    padding-inline: 12px;
+    column-gap: 3px;
+  }
+  html[data-ledger-theme="theme-39"] #home .hub-services .hub-label {
+    padding-inline: 4px;
+    font-size: 8px;
+  }
+}

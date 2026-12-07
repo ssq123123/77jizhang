@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 56" fill="none">
+  <defs>
+    <linearGradient id="iceRib" x1="124" y1="6" x2="124" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22A9FF"/>
+      <stop offset="55%" stop-color="#0B7EE0"/>
+      <stop offset="100%" stop-color="#0659AD"/>
+    </linearGradient>
+  </defs>
+  <!-- Left & right ribbon tails -->
+  <path d="M3 22L23 14L21 46L3 48L11 34L3 22Z" fill="#044285"/>
+  <path d="M245 22L225 14L227 46L245 48L237 34L245 22Z" fill="#044285"/>
+  <!-- Main arched ribbon -->
+  <path d="M15 13C86 6 162 6 233 13L227 41C160 35 88 35 21 41L15 13Z" fill="url(#iceRib)" stroke="#E3F6FF" stroke-width="2" stroke-linejoin="round"/>
+  <text x="124" y="31" text-anchor="middle" fill="#FFFFFF" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="19.5" font-weight="900" letter-spacing="-0.4">连胜冻结冰晶·冷静</text>
+</svg>

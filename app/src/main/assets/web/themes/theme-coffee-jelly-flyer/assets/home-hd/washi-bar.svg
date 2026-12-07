@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 46" preserveAspectRatio="none">
+  <polygon points="6,4 514,4 510,13 516,23 510,33 515,42 5,42 9,33 4,23 9,13"
+           fill="#fffaf4" stroke="#6e535d" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- 4 Crisp Vertical Pipe Dividers matching grid-template-columns: 1fr 1fr 1fr 1fr 1.32fr (pad 10px each side -> 500px inner) -->
+  <g stroke="#7a5e6b" stroke-width="1.8" stroke-linecap="round">
+    <line x1="104" y1="13" x2="104" y2="33"/>
+    <line x1="198" y1="13" x2="198" y2="33"/>
+    <line x1="292" y1="13" x2="292" y2="33"/>
+    <line x1="386" y1="13" x2="386" y2="33"/>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 204">
+  <defs>
+    <linearGradient id="strap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff9ad7"/>
+      <stop offset="42%" stop-color="#ff39a3"/>
+      <stop offset="100%" stop-color="#bd0e6a"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9cfbff"/>
+      <stop offset="35%" stop-color="#28e5ff"/>
+      <stop offset="82%" stop-color="#0abde8"/>
+      <stop offset="100%" stop-color="#068cb5"/>
+    </linearGradient>
+    <radialGradient id="face" cx="50%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#8bf9ff"/>
+      <stop offset="55%" stop-color="#24e1ff"/>
+      <stop offset="100%" stop-color="#0cb9e6"/>
+    </radialGradient>
+  </defs>
+  <rect x="76" y="2" width="28" height="32" rx="10" fill="url(#strap)" stroke="#a50a5a" stroke-width="1.5"/>
+  <rect x="81" y="5" width="7" height="22" rx="3.5" fill="#ffffff" opacity="0.52"/>
+  <rect x="6" y="24" width="168" height="172" rx="48" fill="url(#rim)" stroke="#0685ad" stroke-width="2"/>
+  <g stroke="#089bc7" stroke-width="2" opacity="0.5" stroke-linecap="round">
+    <line x1="54" y1="25" x2="58" y2="38"/><line x1="126" y1="25" x2="122" y2="38"/>
+    <line x1="20" y1="44" x2="31" y2="53"/><line x1="160" y1="44" x2="149" y2="53"/>
+    <line x1="7" y1="84" x2="20" y2="86"/><line x1="173" y1="84" x2="160" y2="86"/>
+    <line x1="7" y1="134" x2="20" y2="132"/><line x1="173" y1="134" x2="160" y2="132"/>
+    <line x1="22" y1="176" x2="33" y2="166"/><line x1="158" y1="176" x2="147" y2="166"/>
+    <line x1="60" y1="195" x2="63" y2="182"/><line x1="120" y1="195" x2="117" y2="182"/>
+  </g>
+  <rect x="19" y="37" width="142" height="146" rx="36" fill="url(#face)" stroke="#abfcff" stroke-width="1.8"/>
+  <path d="M46,32 H134" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" opacity="0.68"/>
+</svg>

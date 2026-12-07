@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 712 256" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="jc-gold-outer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbe29c"/>
+      <stop offset="45%" stop-color="#dca23e"/>
+      <stop offset="100%" stop-color="#9e6816"/>
+    </linearGradient>
+    <linearGradient id="jc-cobalt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#285394"/>
+      <stop offset="50%" stop-color="#19396d"/>
+      <stop offset="100%" stop-color="#11284f"/>
+    </linearGradient>
+    <radialGradient id="jc-sun" cx="56%" cy="47%" r="62%">
+      <stop offset="0%" stop-color="#fffdf0"/>
+      <stop offset="35%" stop-color="#fff2c2"/>
+      <stop offset="72%" stop-color="#f7dc96"/>
+      <stop offset="100%" stop-color="#eec66e"/>
+    </radialGradient>
+    <clipPath id="jc-inner-clip">
+      <path d="M26 12 H686 C689 19, 693 23, 700 26 V230 C693 233, 689 237, 686 244 H26 C23 237, 19 233, 12 230 V26 C19 23, 23 19, 26 12 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer burnished gold plaque -->
+  <rect x="1.5" y="1.5" width="709" height="253" rx="25" fill="url(#jc-cobalt)" stroke="url(#jc-gold-outer)" stroke-width="3"/>
+  <!-- Cobalt border ring -->
+  <rect x="5" y="5" width="702" height="246" rx="21.5" fill="url(#jc-cobalt)" stroke="#4c7bc0" stroke-width="1"/>
+
+  <!-- Cusped warm golden-cream interior -->
+  <g clip-path="url(#jc-inner-clip)">
+    <rect x="10" y="10" width="692" height="236" fill="url(#jc-sun)"/>
+    <!-- Subtle culinary light sunburst radiating from behind chibi chef Mao (x=398, y=118) -->
+    <g fill="#fffbe3" opacity="0.52">
+      <polygon points="398,118 120,-20 190,-20"/>
+      <polygon points="398,118 250,-20 310,-20"/>
+      <polygon points="398,118 365,-20 420,-20"/>
+      <polygon points="398,118 475,-20 540,-20"/>
+      <polygon points="398,118 600,-20 680,-20"/>
+      <polygon points="398,118 720,25 720,75"/>
+      <polygon points="398,118 720,120 720,170"/>
+      <polygon points="398,118 700,260 620,260"/>
+      <polygon points="398,118 540,260 470,260"/>
+      <polygon points="398,118 415,260 355,260"/>
+      <polygon points="398,118 290,260 215,260"/>
+      <polygon points="398,118 140,260 50,260"/>
+      <polygon points="398,118 -10,185 -10,130"/>
+      <polygon points="398,118 -10,75 -10,20"/>
+    </g>
+    <!-- Soft warm vignette along bottom for crisp dark text contrast -->
+    <rect x="10" y="175" width="692" height="72" fill="#edd087" opacity="0.28"/>
+  </g>
+
+  <!-- Inner metallic gold cusped border + corner fretwork -->
+  <path d="M26 12 H686 C689 19, 693 23, 700 26 V230 C693 233, 689 237, 686 244 H26 C23 237, 19 233, 12 230 V26 C19 23, 23 19, 26 12 Z"
+        fill="none" stroke="url(#jc-gold-outer)" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M30 16 H682 C685 22, 689 26, 696 29 V227 C689 230, 685 234, 682 240 H30 C27 234, 23 230, 16 227 V29 C23 26, 27 22, 30 16 Z"
+        fill="none" stroke="#c89235" stroke-width="0.9" opacity="0.65" stroke-linejoin="round"/>
+</svg>

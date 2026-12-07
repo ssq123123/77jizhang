@@ -1,0 +1,43 @@
+/* The app keypad is a rubber number pad, not an Android input-method skin. */
+#manual-panel {background:var(--ga-cloth);border-color:var(--ga-seam)}
+#manual .manual-card.manual-folder-paper {border:1px solid #d2ac88;background:var(--ga-cloth);box-shadow:inset .2rem 0 #dbac81,var(--ga-relief)}
+#manual .manual-hero-ring {background:linear-gradient(140deg,#fff8e6,#fcdfba);border:1px dashed #bf8f60;box-shadow:inset 0 0 0 .16rem #fff3dd}
+#manual .manual-hero-edit-badge {color:#fff;background:#a34c29}
+#manual .manual-hero-swap-chip {color:#884625;border:1px dashed #cd9d73;background:#fff4df}
+#manual #manual-all .manual-all-orb {border:0;box-shadow:none;background:transparent url('assets/objects/gear.webp') center/contain no-repeat}
+#manual #manual-all .manual-all-dots {visibility:hidden}
+#manual .manual-object img,#sheet .manual-object img,#sheet .category-icon-tile img {object-fit:contain}
+#manual .manual-option.active .manual-object,#sheet .manual-option.active .manual-object,#sheet .manual-catalog label:has(input:checked) .manual-object {outline:2px solid #bc602e;outline-offset:1px;background-color:#fff0d8}
+#manual .manual-keypad-dock {background:linear-gradient(130deg,#f1d5b6,#fae9d5 47%,#f6dac2);border-top:1px solid var(--ga-rim);box-shadow:inset 0 .15rem #fff7eb,0 -.12rem .36rem #7b563323}
+#manual .manual-kp-key {color:var(--ga-ink);font-variant-numeric:tabular-nums;border-radius:.7rem;border:1px solid #cca887;background:linear-gradient(150deg,#fffdf6,#fff5e7 65%,#f4dcca);box-shadow:inset .04rem .09rem #fff,0 .12rem #c39e80}
+#manual .manual-kp-key:is(.is-op,.is-back) {color:#244e71;background:linear-gradient(145deg,#e6f4fc,#bdd8e6);border-color:#98b7c7;box-shadow:inset 0 .09rem #f4fcff,0 .12rem #92acba}
+#manual .manual-kp-chip.is-active {color:#874424;border:1px dashed #c99566;background:#fff1d7}
+#manual button.manual-kp-submit,#manual button.manual-kp-submit[data-kp-mode="equals"] {color:white;border:1px solid #b85a2e;border-radius:.9rem;background:var(--t2-cta);box-shadow:inset 0 .12rem #f39359,0 .13rem #945634}
+#manual[data-direction="income"] .manual-kp-key.is-op {background:var(--t2-mint-bg);color:var(--t2-mint-ink);border-color:var(--t2-mint-edge)}
+#manual[data-direction="income"] button.manual-kp-submit {background:var(--t2-mint-cta);border-color:#548a66;box-shadow:inset 0 .1rem #93bfa2,0 .13rem #41734e}
+#manual :is(.manual-kp-key,.manual-kp-submit):active {box-shadow:inset 0 .1rem .16rem #71442a55}
+#manual :is(.manual-kp-key,.manual-kp-submit):disabled {opacity:.54}
+
+#sheet[open],#detailDialog[open],#theme-two-picker[open] {background-color:var(--ga-paper);color:var(--ga-ink);border-color:var(--ga-seam)}
+#sheet .sheet-heading,#detailDialog .sheet-heading,#theme-two-picker .t2-picker-head {background:var(--ga-cloth);border-block-end:1px dashed var(--ga-seam)}
+#sheet .sheet-close,#theme-two-picker .t2-picker-close {background:#f7e6d3;color:#644b39;border:1px solid var(--ga-seam)}
+#sheet :is(.selection-list,.category-picker,.record-picker-subs,.manual-catalog) {background-color:var(--ga-paper)}
+#sheet :is(.selection-row,.sheet-row,.category-picker-section),#theme-two-picker .t2-choice-row {border-color:var(--ga-seam)}
+#sheet .selection-row[aria-selected="true"],#sheet .sheet-row[aria-pressed="true"],#theme-two-picker .t2-choice-row.is-selected {background:#fff0da;border:1px solid #bf8b62;color:#7b4626}
+#sheet .manual-check,#theme-two-picker .t2-choice-row.is-selected .t2-choice-check {background:#934822;color:white}
+#sheet .month-grid-picker .alm-summary-row {border:1px dashed var(--ga-rim);background:linear-gradient(95deg,#ffeed7 45%,#fff1dfe6 70%,#fff3e8a6),url('assets/objects/calendar.webp') right .5rem center/auto 87% no-repeat,#ffecd2}
+#sheet .alm-year-text {color:var(--ga-ink)}
+#sheet :is(.alm-year-step-btn,.alm-mode-seg) {border-color:var(--ga-seam);background:var(--ga-cream)}
+#sheet .alm-mode-seg > .is-active,#sheet .alm-dir-pill.is-active {background:#daebf5;border-color:#9dbfce;color:#254e69}
+#sheet .month-grid-cell {background:var(--ga-leather);border:1px solid var(--ga-seam);box-shadow:inset 0 .06rem #fff}
+#sheet .month-grid-cell.is-selected,#sheet .yr-row.is-selected,#sheet .yr-grid-pill.is-selected {background:var(--t2-cta);border:1px solid #b45b30;color:white;box-shadow:inset 0 0 0 1px #f1ad7d}
+#sheet .month-grid-cell:disabled {background:#f2e7db;color:#8b796c;border-color:#e1d1c1}
+#sheet .month-grid-picker .alm-footer {border-top:1px dashed var(--ga-seam);background:var(--ga-paper)}
+#sheet[open]:has(.action-confirm-art) {background:var(--ga-cloth);border-color:var(--ga-rim)}
+#sheet .sheet-actions.action-confirm-actions > .danger {background:var(--t2-danger);color:white}
+:is(#theme-two-picker,#sheet) .t2-cal-day.is-selected {background:var(--t2-cta)}
+:is(#theme-two-picker,#sheet) .t2-cal-day.is-selected :is(b,small) {color:white}
+:is(#theme-two-picker,#sheet) .t2-cal-day.is-today:not(.is-selected) {border:1px dashed #bb8158}
+:is(#theme-two-picker,#sheet) .t2-wheel-lens {border-block:1px dashed #ceab8d;background:#e9d7bd52}
+:is(#theme-two-picker,#sheet) .t2-wheel-item.is-selected {color:#874623;font-weight:700}
+#theme-two-picker .t2-choice-sub {color:var(--ga-muted)}

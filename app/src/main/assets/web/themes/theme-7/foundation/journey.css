@@ -1,0 +1,104 @@
+/* Mineral green landscape, ruled sutra paper, cinnabar seals. Layout and tap targets are shared. */
+html[data-ledger-theme="theme-7"] {
+  color-scheme:light;
+  --jw-ink:#21332e; --jw-muted:#54645a; --jw-jade:#226354; --jw-paper:#fffcf3;
+  --jw-vermilion:#ab3824; --jw-bronze:#c9ad70; --jw-hair:#dcdac7; --jw-wash:#f4f6ef;
+  --jw-mountains:url('../assets/mountains.webp');
+  --t2-canvas-base:var(--jw-wash); --t2-canvas-flat:var(--jw-wash); --t2-home-canvas:#edf4f2;
+  --t2-canvas-glow-peach:#dbeae0; --t2-canvas-glow-cream:#eef0df;
+  --t2-canvas-wash:linear-gradient(158deg,#e4f0e8 0%,#f5f6ec 35%,#f9f8f0 84%);
+  --t2-canvas:var(--t2-canvas-wash); --t2-surface:#fffef8; --t2-surface-soft:#fffcf3;
+  --t2-surface-peach:linear-gradient(125deg,#fffdf2,#fff9ea 64%,#e9f1e6);
+  --t2-well:#edf0e6; --t2-well-soft:#f6f6ed; --t2-well-hover:#e5ebe1; --t2-well-active:#d9e6da;
+  --t2-track:#e5e9dc; --t2-grabber:#acb9ab; --t2-line:#e2e2d5; --t2-line-strong:#c9cebc;
+  --t2-glass:rgba(255,254,247,.94); --t2-glass-border:rgba(255,255,252,.96);
+  --t2-scrim:rgba(24,44,39,.4); --t2-scrim-strong:rgba(24,44,39,.48);
+  --t2-ink:var(--jw-ink); --t2-ink-2:#48564e; --t2-muted:var(--jw-muted); --t2-faint:#627068;
+  --t2-accent:var(--jw-vermilion); --t2-accent-strong:#a63120; --t2-accent-deep:#862a1d;
+  --t2-accent-soft:#fff0df; --t2-accent-soft-2:#fbe4d1; --t2-accent-border:#dcb295;
+  --t2-cta:linear-gradient(110deg,#c34f2b,#ab3824); --t2-cta-press:linear-gradient(110deg,#ac3f25,#902e1d);
+  --t2-cta-shadow:inset 0 1px 0 #edbc8c,0 3px 7px #854c2924; --t2-cta-shadow-sm:inset 0 1px 0 #edbc8c,0 1px 3px #854c291b;
+  --t2-focus-ring:0 0 0 3px #25776555;
+  --t2-peach-bg:#fae6d8; --t2-peach-tint:#fff7ea; --t2-peach-ink:#a33925; --t2-peach-edge:#dfb79a;
+  --t2-mint-bg:#dceee3; --t2-mint-soft:#eff7ec; --t2-mint-ink:#21624b; --t2-mint-edge:#a8cab4;
+  --t2-mint-cta:linear-gradient(115deg,#397c62,#216453); --t2-mint-shadow:0 2px 5px #1d5c3824;
+  --t2-sky-bg:#deedee; --t2-sky-soft:#f1f7f4; --t2-sky-ink:#275f70; --t2-sky-edge:#a2c6c7;
+  --t2-butter-bg:#faecc9; --t2-butter-soft:#fff7df; --t2-butter-ink:#76501d; --t2-butter-edge:#d7bd81;
+  --t2-butter-fill:#c19a4d; --t2-butter-cta:linear-gradient(110deg,#e7c775,#c5a054);
+  --t2-lavender-bg:#ede5ef; --t2-lavender-ink:#694676; --t2-lavender-edge:#d2bbd5;
+  --t2-danger:#aa3028; --t2-danger-press:#902722; --t2-danger-ink:#9f2d26; --t2-danger-soft:#fbe5dd;
+  --t2-heatmap-mint:#4c8f75; --t2-heatmap-peach:#e5bf85; --t2-heatmap-coral:#b84d32; --t2-heatmap-empty:#e9e8d8;
+  --t2-r-sm:.65rem; --t2-r-md:.85rem; --t2-r-card:1.15rem;
+  --t2-shadow-card:0 2px 8px #2e4b3f12,inset 0 1px 0 #fffdf7;
+  --t2-shadow-soft:0 2px 6px #2e4b3f12; --t2-shadow-pill:0 1px 4px #3a584521,inset 0 1px 0 #fff;
+  --t2-wallpaper-stage:linear-gradient(120deg,#e7efe3,#f7f1df);
+}
+
+html[data-ledger-theme="theme-7"] .tab-window.home-window {
+  --hub-wash:#edf4ea;
+  background:#e5efe6 var(--jw-mountains) center top / 100% auto no-repeat;
+}
+#home.service-home {background:linear-gradient(#f5f3e5,#edf3eb 12rem,#edf4f2 16rem)}
+#home .hub-search-zone {
+  background:#ebf1e7 var(--jw-mountains) center calc(0px - var(--home-status-inset, 0px)) / 100% auto no-repeat;
+}
+#home .hub-search-capsule {border-color:#d3c9a6;background:#fffef9;box-shadow:0 2px 5px #23423518}
+#home .hub-rail-face {border-color:#e7e4d3;background:#fffdf3f4}
+#home .hub-primary {background:linear-gradient(#f6f4e9,#eaf1e9)}
+#home .hub-body {background:linear-gradient(#edf5f4,#f5f5ea 25rem,#eff3ec);border-top:1px solid #fffef5}
+#home .hub-service .hub-icon img {filter:none;pointer-events:none}
+#home .hub-primary .hub-icon img {transform:scale(1.13);transform-origin:center 62%}
+#home .hub-rail-label,#home .hub-fig-sym {color:var(--jw-vermilion)}
+#home .hub-label {color:#26342c;font-weight:670}
+#home .hub-cockpit-stage, #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage {
+  border-color:#cfb982;
+  background:linear-gradient(90deg,#fffcf3 5%,#fffcf3fa 45%,#fffcf3de 81%,#fffcf398),var(--jw-mountains) center / cover;
+  box-shadow:inset 0 0 0 2px #fffef7,inset 0 0 0 3px #e9dbb7;
+}
+#home .hub-cockpit-stage.is-over {background:linear-gradient(120deg,#fff5e8,#fffcf3 60%,#fbe3d6)}
+#home .hub-safe-plinth {background:#fffdf4f5;border-color:#dfd4ae}
+#home .hub-hero-figure, #home .hub-stage-title,#home .hub-safe-val {color:var(--jw-ink)}
+#home .hub-hero-figure.is-danger {color:var(--t2-danger-ink)}
+#home .hub-clay-art {filter:none;object-fit:contain}
+@media (min-width:350px) {
+  #home .hub-cp-hero:has(.hub-hero-figure:not(.is-long)) .hub-clay-art {transform:scale(1.32);transform-origin:right center}
+}
+#home .is-unconfigured .hub-unconf-art {content:url('../assets/budget-cockpit-clay.webp');object-fit:contain}
+#home .hub-ruler-track {border-color:var(--jw-bronze);background:#fffaf0}
+#home .hub-ruler-burn {background:linear-gradient(90deg,#e48d48,#bd482a)}
+#home .hub-pin-tag {background:#303a2e;color:#fffaf0}
+#home .hub-cockpit-dock {border-color:#d8c49d;background:#fffdf6}
+#home .hub-cockpit-seam {background-color:#fffaf0}
+#primary-navigation.budget-nav {background:#fffcf4f5;border:1px solid #d5c6a6;box-shadow:0 3px 10px #273f311f,inset 0 1px 0 #fff}
+#primary-navigation .nav-item {color:var(--jw-ink)}
+#primary-navigation .nav-face > svg {filter:none}
+#primary-navigation .nav-face {color:var(--jw-ink)}
+#ledger, #manual, #plans, #settings.profile-page {color:var(--jw-ink);background:var(--t2-canvas)}
+#ledger .ledger-folder, #manual .manual-folder, #ledger:not(.expense-detail) {
+  --folder-paper:var(--jw-paper); --folder-stock:#d6e6d7; --folder-backing-deep:#bdd5c5; --folder-backing-mid:#e4ebe0;
+  --folder-tear-dash:#daceab; --folder-hero-wash:linear-gradient(#fff9eb,#fffdf6);
+}
+#ledger .ledger-leaf path,#manual .manual-leaf path {stroke:#bdba96}
+#ledger .ledger-paper,#manual .manual-folder-paper {background:var(--jw-paper);border-color:#d5c6a1}
+#ledger .ledger-scroll {background:transparent}
+#ledger .ledger-folder .summary {background:linear-gradient(95deg,#fffdf5 10%,#fffdf2f0 70%,#fffbefc4),var(--jw-mountains) center / cover}
+#manual .manual-hero-ring {background:#f8efda;border-color:#d3c299}
+#manual .manual-kp-key {border:1px solid #cdc9ad;border-radius:var(--t2-r-sm);background:#fffcf1;color:var(--jw-ink);box-shadow:0 1px 0 #b9bba3}
+#manual .manual-kp-key.is-op {background:#e1ede0;border-color:#a5bfad;color:#234f41}
+#manual .manual-kp-key.is-back {background:#f5ebd5;color:#735728}
+#manual button.manual-kp-submit {background:var(--t2-cta);border:1px solid #9d4228;border-radius:var(--t2-r-sm);color:white;box-shadow:inset 0 0 0 1px #df9b62}
+#manual[data-direction="income"] button.manual-kp-submit {background:var(--t2-mint-cta);border-color:#33644c;box-shadow:inset 0 0 0 1px #83aa87}
+#manual .manual-kp-key:active, #manual button.manual-kp-submit:active {box-shadow:none}
+#plans .plan-section .card,#settings .profile-section {border-color:var(--jw-hair);background-color:var(--jw-paper)}
+#settings .profile-account {border:1px solid #dbccaa;background:linear-gradient(90deg,#fffcf2 0%,#fffcf2ec 60%,#fffcf1a8),var(--jw-mountains) center / cover}
+#settings .profile-tool-icon {background:#ebf1e3;color:var(--jw-jade)}
+#ledger .empty-state:before,#wish-archive-empty:not([hidden]):before {content:"";display:block;margin:0 auto .45rem;inline-size:3.1rem;block-size:2.2rem;background:url('../assets/objects/scroll.webp') center / contain no-repeat;pointer-events:none}
+#sheet[open],#record[open] {background-color:var(--jw-paper);border-color:var(--jw-bronze)}
+#sheet[open]::backdrop,#record[open]::backdrop,#manual-panel[open]::backdrop {background-color:var(--t2-scrim)}
+#sheet .sheet-heading {border-color:var(--jw-hair)}
+body.native-app .toast {background:#244b40;color:#fffdf2;border:1px solid #c8b17b}
+#home .hub-hero-figure,#home .hub-safe-val,#ledger,#manual,#plans {font-variant-numeric:lining-nums tabular-nums}
+.jw-skin-dot {background:linear-gradient(145deg,#74a995,#266952 65%,#d3aa66)}
+#t2-widget-wallpaper[data-preview-skin="journey_west"] {background:#e2eede var(--jw-mountains) center / cover}
+#t2-widget-wallpaper[data-preview-skin="journey_west"] :is(.t2-w-4x2,.t2-w-2x2,.t2-w-4x1) {border:1px solid var(--jw-bronze);background:var(--jw-paper);box-shadow:inset 0 0 0 2px #fcf4dc}
+#t2-widget-wallpaper[data-preview-skin="journey_west"] .t2-w-plus-orb {background:var(--t2-cta)}

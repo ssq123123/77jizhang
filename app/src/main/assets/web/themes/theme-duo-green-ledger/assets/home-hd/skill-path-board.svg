@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 716 286" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="boardFill" x1="358" y1="4" x2="358" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5FDF8"/>
+      <stop offset="48%" stop-color="#E9FAF0"/>
+      <stop offset="100%" stop-color="#DBF5E7"/>
+    </linearGradient>
+    <linearGradient id="boardRim" x1="358" y1="2" x2="358" y2="284" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ADEACA"/>
+      <stop offset="100%" stop-color="#76CFA0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 3D bottom mint-jade bevel lip -->
+  <rect x="3" y="9" width="710" height="275" rx="34" fill="#6FC796"/>
+  <!-- Main rounded board -->
+  <rect x="3" y="3" width="710" height="275" rx="34" fill="url(#boardFill)" stroke="url(#boardRim)" stroke-width="3"/>
+  <!-- Inner white specular highlight -->
+  <rect x="6" y="6" width="704" height="269" rx="31" stroke="#FFFFFF" stroke-width="2.2" opacity="0.9"/>
+
+  <!-- Subtle frosted shelf divider between Row 1 and Row 2 -->
+  <line x1="24" y1="142" x2="692" y2="142" stroke="#C5ECD6" stroke-width="1.8"/>
+  <line x1="24" y1="144.2" x2="692" y2="144.2" stroke="#FFFFFF" stroke-width="1.8" opacity="0.88"/>
+
+  <!-- Skill-path green dotted trails between the 5 columns (Row 1: y=68, Row 2: y=204) -->
+  <g fill="#52C41A">
+    <!-- Row 1 trails -->
+    <circle cx="147" cy="68" r="3.3"/><circle cx="154" cy="68" r="3.3"/><circle cx="161" cy="68" r="3.3"/>
+    <circle cx="283" cy="68" r="3.3"/><circle cx="290" cy="68" r="3.3"/><circle cx="297" cy="68" r="3.3"/>
+    <circle cx="419" cy="68" r="3.3"/><circle cx="426" cy="68" r="3.3"/><circle cx="433" cy="68" r="3.3"/>
+    <circle cx="555" cy="68" r="3.3"/><circle cx="562" cy="68" r="3.3"/><circle cx="569" cy="68" r="3.3"/>
+    <!-- Row 2 trails -->
+    <circle cx="147" cy="204" r="3.3"/><circle cx="154" cy="204" r="3.3"/><circle cx="161" cy="204" r="3.3"/>
+    <circle cx="283" cy="204" r="3.3"/><circle cx="290" cy="204" r="3.3"/><circle cx="297" cy="204" r="3.3"/>
+    <circle cx="419" cy="204" r="3.3"/><circle cx="426" cy="204" r="3.3"/><circle cx="433" cy="204" r="3.3"/>
+    <circle cx="555" cy="204" r="3.3"/><circle cx="562" cy="204" r="3.3"/><circle cx="569" cy="204" r="3.3"/>
+  </g>
+</svg>

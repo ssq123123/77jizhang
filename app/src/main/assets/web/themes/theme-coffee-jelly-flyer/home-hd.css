@@ -1,0 +1,1215 @@
+/* Theme 04 ("298日元咖啡果冻精算师 · theme-coffee-jelly-flyer") — @3x 1:1 Anime Fidelity Home & Bottom-Nav Rebuild.
+   Every rule is strictly scoped under html[data-ledger-theme="theme-coffee-jelly-flyer"] and ONLY targets
+   .tab-window.home-window, #home, and #primary-navigation so ledger/manual/plans/settings stay untouched. */
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] .tab-window.home-window,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #primary-navigation {
+  --cjf-ru: min(0.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --cjf-hd-canvas: #fce2ef;
+  --cjf-hd-pink: #ff3898;
+  --cjf-hd-mint: #6fe6cc;
+  --cjf-hd-yellow: #ffe81f;
+  --cjf-hd-ink: #1d151c;
+  --cjf-nav-dock-h: max(54px, calc(104 * var(--cjf-ru)));
+}
+
+/* ---------- 1. Pastel Pink-Lavender Canvas & @3x Sunlit Café Scenic Header ---------- */
+html[data-ledger-theme="theme-coffee-jelly-flyer"] .tab-window.home-window {
+  --hub-wash: #fce2ef;
+  --home-status-scene: none;
+  --home-status-scene-height: 0px;
+  background: #fce2ef;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home::before,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-ruler-block::after {
+  content: none !important;
+  display: none !important;
+  background: none !important;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home.service-home {
+  --hub-edge: calc(24 * var(--cjf-ru));
+  --hub-gap: calc(10 * var(--cjf-ru));
+  --budget-nav-clearance: calc(var(--cjf-nav-dock-h) + 1.35rem);
+  padding-top: 0;
+  overflow-x: clip;
+  background:
+    radial-gradient(circle at 14% 30%, rgba(255, 255, 255, 0.55), transparent 44%),
+    radial-gradient(circle at 86% 62%, rgba(255, 178, 220, 0.42), transparent 48%),
+    linear-gradient(180deg, #fbdfee 0%, #fde6f2 38%, #fbe1ef 72%, #fce7f2 100%);
+  color: var(--cjf-hd-ink);
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .cjf-hd-header {
+  position: relative;
+  width: 100%;
+  height: calc(258 * var(--cjf-ru));
+  overflow: hidden;
+  pointer-events: none;
+  background: #7c4d3a;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .cjf-hd-scene {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 56%;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .cjf-hd-decor {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+/* ---------- 2. Mint Flyer Omni Search & Torn Washi-Tape Quick Rail ---------- */
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-search-zone {
+  position: relative;
+  z-index: 2;
+  isolation: isolate;
+  overflow: visible;
+  margin-top: calc(-26 * var(--cjf-ru));
+  padding: 0 var(--hub-edge) calc(5 * var(--cjf-ru));
+  gap: calc(6 * var(--cjf-ru));
+  background: linear-gradient(180deg, rgba(252, 224, 238, 0) 0%, rgba(252, 224, 238, 0.92) 44%, rgba(253, 230, 242, 0) 100%);
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-search-capsule {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: max(36px, calc(66 * var(--cjf-ru)));
+  height: max(36px, calc(66 * var(--cjf-ru)));
+  padding: 0 calc(2 * var(--cjf-ru)) 0 calc(15 * var(--cjf-ru));
+  gap: calc(9 * var(--cjf-ru));
+  border: 0;
+  border-radius: calc(18 * var(--cjf-ru));
+  background: transparent url("assets/home-hd/mint-flyer-search.svg") center / 100% 100% no-repeat;
+  box-shadow: 0 calc(4 * var(--cjf-ru)) calc(10 * var(--cjf-ru)) rgba(64, 24, 46, 0.18);
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-omni-icon {
+  flex: none;
+  inline-size: max(16px, calc(30 * var(--cjf-ru)));
+  block-size: max(16px, calc(30 * var(--cjf-ru)));
+  margin-right: calc(4 * var(--cjf-ru));
+  background: none;
+  color: #115e4e;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-omni-icon svg {
+  width: 100%;
+  height: 100%;
+  stroke-width: 2.7;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-omni-icon svg path:last-child {
+  display: none;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-omni-copy b {
+  flex: 1 1 auto;
+  min-width: 0;
+  color: #1d151c;
+  font-size: max(10px, calc(19.6 * var(--cjf-ru)));
+  font-weight: 860;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: left;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-omni-cta {
+  position: relative;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: max(72px, calc(142 * var(--cjf-ru)));
+  height: max(40px, calc(76 * var(--cjf-ru)));
+  margin: calc(-7 * var(--cjf-ru)) calc(-5 * var(--cjf-ru)) calc(-4 * var(--cjf-ru)) auto;
+  padding: calc(3 * var(--cjf-ru)) calc(8 * var(--cjf-ru)) 0 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/omni-cta-tag.svg") center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: #1d151c;
+  font-size: max(12px, calc(24.5 * var(--cjf-ru)));
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.72);
+  transform: rotate(-1.5deg);
+}
+
+/* Quick Search Rail: Torn Washi-Tape Strips + Pink Pipe Separators */
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-quick-rail {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: calc(6 * var(--cjf-ru));
+  padding: 0 calc(2 * var(--cjf-ru));
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-rail-label {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: max(23px, calc(42 * var(--cjf-ru)));
+  padding: 0 calc(16 * var(--cjf-ru)) calc(3 * var(--cjf-ru));
+  margin: 0;
+  background: transparent url("assets/home-hd/washi-fast.svg") center / 100% 100% no-repeat;
+  color: #181116;
+  font-size: max(12px, calc(24 * var(--cjf-ru)));
+  font-weight: 900;
+  opacity: 1;
+  transform: rotate(-2deg);
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-rail-face svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-rail-chip {
+  position: relative;
+  flex: 0 1 auto;
+  min-width: 0;
+  min-height: max(22px, calc(39 * var(--cjf-ru)));
+  padding: 0;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-rail-chip + .hub-rail-chip::before {
+  content: "|";
+  position: absolute;
+  left: calc(-5.5 * var(--cjf-ru));
+  top: 50%;
+  transform: translate(-50%, -52%);
+  color: #d93c88;
+  font-size: max(11px, calc(22 * var(--cjf-ru)));
+  font-weight: 900;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-rail-face {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  height: max(22px, calc(39 * var(--cjf-ru)));
+  padding: 0 calc(15 * var(--cjf-ru));
+  border: 0;
+  border-radius: 0;
+  box-shadow: 0 1px 3px rgba(96, 38, 68, 0.12);
+  color: #21161d;
+  font-size: max(10.5px, calc(20.5 * var(--cjf-ru)));
+  font-weight: 840;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-rail-face > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-rail-chip:nth-of-type(1) .hub-rail-face {
+  background: transparent url("assets/home-hd/washi-yellow.svg") center / 100% 100% no-repeat;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-rail-chip:nth-of-type(2) .hub-rail-face {
+  background: transparent url("assets/home-hd/washi-blue.svg") center / 100% 100% no-repeat;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-rail-chip:nth-of-type(3) .hub-rail-face {
+  background: transparent url("assets/home-hd/washi-pink.svg") center / 100% 100% no-repeat;
+}
+
+/* ---------- 3. Four Primary Services: Canary-Yellow Top Header + Pink Anime Speedline Body ---------- */
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-primary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding: calc(1 * var(--cjf-ru)) var(--hub-edge) calc(8 * var(--cjf-ru));
+  gap: calc(11 * var(--cjf-ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-primary .hub-service {
+  position: relative;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  justify-content: space-between;
+  min-height: calc(188 * var(--cjf-ru));
+  height: calc(188 * var(--cjf-ru));
+  padding: calc(13 * var(--cjf-ru)) calc(4 * var(--cjf-ru)) calc(5 * var(--cjf-ru));
+  gap: 0;
+  border: 0;
+  border-radius: calc(12 * var(--cjf-ru));
+  background: transparent url("assets/home-hd/flyer-ticket-card.svg") center / 100% 100% no-repeat;
+  filter: drop-shadow(0 calc(3 * var(--cjf-ru)) calc(5 * var(--cjf-ru)) rgba(122, 28, 74, 0.2));
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-primary .hub-label {
+  flex: none;
+  color: #181015;
+  font-size: max(14px, calc(28.5 * var(--cjf-ru)));
+  font-weight: 900;
+  line-height: 1.06;
+  letter-spacing: 0.01em;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.65);
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-primary .hub-icon {
+  position: relative;
+  width: calc(158 * var(--cjf-ru));
+  height: calc(138 * var(--cjf-ru));
+  max-width: 96%;
+  margin-bottom: calc(-2 * var(--cjf-ru));
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-primary .hub-icon > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 4px rgba(56, 12, 34, 0.25));
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-badge:not([hidden]) {
+  top: calc(-6 * var(--cjf-ru));
+  left: auto;
+  right: calc(-2 * var(--cjf-ru));
+  z-index: 4;
+  border: 1.5px solid #ffffff;
+  background: #e51738;
+  color: #ffffff;
+  font-weight: 800;
+  box-shadow: 0 2px 5px rgba(72, 12, 28, 0.35);
+}
+
+/* ---------- 4. Ten Secondary Services: Mint Graph-Paper 5x2 Board + 4 Protruding Pink Orb Pins ---------- */
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-body {
+  min-height: 0;
+  padding: 0 var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-services {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  /* Expand 12ru on each side so the 720ru mint board aligns flush while 4 pink thumbtacks protrude outside corners! */
+  width: calc(100% + 24 * var(--cjf-ru));
+  max-width: none;
+  height: calc(318 * var(--cjf-ru));
+  margin: calc(-4 * var(--cjf-ru)) calc(-12 * var(--cjf-ru)) calc(6 * var(--cjf-ru));
+  padding: calc(24 * var(--cjf-ru)) calc(22 * var(--cjf-ru));
+  column-gap: 0;
+  row-gap: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/mint-graph-board.svg") center / 100% 100% no-repeat;
+  filter: drop-shadow(0 calc(4 * var(--cjf-ru)) calc(8 * var(--cjf-ru)) rgba(68, 36, 56, 0.15));
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-services .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  padding: calc(3 * var(--cjf-ru)) calc(2 * var(--cjf-ru)) calc(6 * var(--cjf-ru));
+  gap: calc(1 * var(--cjf-ru));
+  border: 0;
+  border-radius: calc(8 * var(--cjf-ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-services .hub-icon {
+  position: relative;
+  width: 96%;
+  height: auto;
+  flex: 1 1 auto;
+  min-height: 0;
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-services .hub-icon > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-services .hub-label {
+  flex: none;
+  color: #1b1419;
+  font-size: clamp(10px, calc(20.5 * var(--cjf-ru)), 13.5px);
+  font-weight: 880;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+/* ---------- 5. Monthly Budget Cockpit (<coffee-jelly-purse> Brushed-Metal Psychic Analyzer) ---------- */
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-cockpit {
+  margin: 0 0 calc(8 * var(--cjf-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-cockpit[data-has-dock="false"]:not([hidden])::after,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-cockpit-seam {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home coffee-jelly-purse {
+  display: block;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home #hub-month-budget,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-cockpit-stage,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-cockpit-stage.is-over {
+  position: relative;
+  overflow: visible;
+  border: 0;
+  border-radius: calc(20 * var(--cjf-ru));
+  background: transparent url("assets/home-hd/psychic-analyzer-cockpit.svg") center / 100% 100% no-repeat;
+  box-shadow: 0 calc(5 * var(--cjf-ru)) calc(12 * var(--cjf-ru)) rgba(72, 28, 54, 0.18);
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-stage-btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: calc(13 * var(--cjf-ru)) calc(32 * var(--cjf-ru)) calc(17 * var(--cjf-ru));
+  border: 0;
+  background: transparent;
+  color: var(--cjf-hd-ink);
+  text-align: left;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-stage-btn.is-unconfigured {
+  display: flex;
+  align-items: center;
+  gap: calc(16 * var(--cjf-ru));
+  padding: calc(28 * var(--cjf-ru)) calc(34 * var(--cjf-ru));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-stage-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  min-height: calc(44 * var(--cjf-ru));
+  gap: calc(8 * var(--cjf-ru));
+  margin: 0 0 calc(8 * var(--cjf-ru));
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-eyebrow-left {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: calc(14 * var(--cjf-ru));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-stage-title {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: calc(192 * var(--cjf-ru));
+  padding: 0 calc(8 * var(--cjf-ru));
+  color: #191217;
+  font-size: max(13.5px, calc(28 * var(--cjf-ru)));
+  font-weight: 900;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-status-chip {
+  display: inline-flex;
+  align-items: center;
+  height: max(18px, calc(31 * var(--cjf-ru)));
+  padding: 0 calc(13 * var(--cjf-ru));
+  gap: calc(6 * var(--cjf-ru));
+  border-radius: 999px;
+  font-size: max(9.5px, calc(18.5 * var(--cjf-ru)));
+  font-weight: 840;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-status-chip.is-mint {
+  background: #d81b76;
+  border: 1.5px solid #ffd4ea;
+  color: #ffffff;
+  box-shadow: 0 1px 4px rgba(102, 8, 54, 0.28);
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-status-chip.is-mint i {
+  inline-size: max(6px, calc(10 * var(--cjf-ru)));
+  block-size: max(6px, calc(10 * var(--cjf-ru)));
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 0 4px #ffffff;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-status-chip.is-butter {
+  background: #ffe81f;
+  border: 1.5px solid #1d151c;
+  color: #1d151c;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-status-chip.is-danger {
+  background: #df102d;
+  border: 1.5px solid #ffffff;
+  color: #ffffff;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-stage-total {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: calc(198 * var(--cjf-ru));
+  margin-inline-start: auto;
+  padding: 0 calc(8 * var(--cjf-ru));
+  gap: calc(4 * var(--cjf-ru));
+  color: #1d151c;
+  font-size: max(11px, calc(22 * var(--cjf-ru)));
+  font-weight: 880;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-stage-total b {
+  color: #1d151c;
+  font-weight: 900;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-stage-total svg {
+  width: calc(19 * var(--cjf-ru));
+  height: calc(19 * var(--cjf-ru));
+  color: #1d151c;
+  stroke-width: 2.8;
+}
+
+/* Cockpit Hero Row: Side-by-Side Black Figures + Right Hyper-Glossy Coffee Jelly & "≈ 967个果冻" Tag */
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-cp-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto auto minmax(0, 1fr);
+  align-items: end;
+  gap: 0 calc(14 * var(--cjf-ru));
+  margin: calc(2 * var(--cjf-ru)) 0 calc(4 * var(--cjf-ru));
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-hero-main {
+  grid-column: 1;
+  grid-row: 1;
+  position: relative;
+  padding: 0 calc(12 * var(--cjf-ru)) calc(6 * var(--cjf-ru)) calc(4 * var(--cjf-ru));
+  border-right: 1.6px solid #cda4b7;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-hero-caption {
+  display: block;
+  margin-bottom: calc(3 * var(--cjf-ru));
+  color: #2c1e26;
+  font-size: max(10.5px, calc(20 * var(--cjf-ru)));
+  font-weight: 820;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-hero-figure {
+  position: relative;
+  display: inline-block;
+  padding-bottom: calc(4 * var(--cjf-ru));
+  color: #140e13;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-hero-figure::after,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-safe-val::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(-2 * var(--cjf-ru));
+  height: calc(5 * var(--cjf-ru));
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ff2b8e 0%, #ff65b3 100%);
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-hero-figure .hub-fig-sym {
+  color: #140e13;
+  font-size: max(18px, calc(38 * var(--cjf-ru)));
+  font-weight: 900;
+  margin-right: 0.02em;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-hero-figure .hub-fig-dec {
+  color: #140e13;
+  font-size: max(22px, calc(45 * var(--cjf-ru)));
+  font-weight: 900;
+  letter-spacing: -0.03em;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-hero-figure.is-long .hub-fig-int,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-hero-figure.is-long .hub-fig-dec {
+  font-size: max(17px, calc(34 * var(--cjf-ru)));
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-safe-plinth {
+  grid-column: 2;
+  grid-row: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  min-width: 0;
+  margin: 0;
+  padding: 0 calc(4 * var(--cjf-ru)) calc(6 * var(--cjf-ru)) 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-safe-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  margin-bottom: calc(3 * var(--cjf-ru));
+  color: #2c1e26;
+  font-size: max(10.5px, calc(20 * var(--cjf-ru)));
+  font-weight: 820;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-safe-top em.is-warn {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  font-style: normal;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.08em;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-safe-val {
+  position: relative;
+  display: inline-block;
+  padding-bottom: calc(4 * var(--cjf-ru));
+  line-height: 1;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-safe-val .hub-fig-sym {
+  margin: 0 0.02em 0 0;
+  color: #140e13;
+  font-size: max(17px, calc(35 * var(--cjf-ru)));
+  font-weight: 900;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #140e13;
+  font-size: max(20px, calc(41 * var(--cjf-ru)));
+  font-weight: 900;
+  letter-spacing: -0.03em;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-clay-art,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-unconf-art {
+  content: url("assets/home-hd/cockpit-hero.webp");
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-clay-art {
+  grid-column: 3;
+  grid-row: 1;
+  justify-self: start;
+  align-self: end;
+  position: relative;
+  z-index: 2;
+  width: calc(154 * var(--cjf-ru));
+  max-width: none;
+  height: calc(118 * var(--cjf-ru));
+  margin: calc(-34 * var(--cjf-ru)) 0 calc(-3 * var(--cjf-ru)) calc(-14 * var(--cjf-ru));
+  object-fit: contain;
+  filter: drop-shadow(0 2px 5px rgba(84, 20, 52, 0.22));
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .cjf-jelly-equiv {
+  grid-column: 3;
+  grid-row: 1;
+  justify-self: end;
+  align-self: center;
+  position: relative;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  margin: calc(-10 * var(--cjf-ru)) calc(-6 * var(--cjf-ru)) 0 0;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .cjf-jelly-equiv .cjf-sparkle {
+  position: absolute;
+  left: calc(-20 * var(--cjf-ru));
+  top: calc(-18 * var(--cjf-ru));
+  color: #ffe21f;
+  font-style: normal;
+  font-size: calc(24 * var(--cjf-ru));
+  text-shadow: 0 0 2px #7a4b00, 1px 1px 0 #1d151c;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .cjf-jelly-equiv .cjf-sparkle.is-sm {
+  left: calc(-4 * var(--cjf-ru));
+  top: calc(-24 * var(--cjf-ru));
+  font-size: calc(15 * var(--cjf-ru));
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .cjf-jelly-equiv .cjf-jelly-num {
+  position: relative;
+  display: inline-block;
+  padding: calc(4 * var(--cjf-ru)) calc(12 * var(--cjf-ru));
+  background: linear-gradient(180deg, #fff245 0%, #ffe114 100%);
+  border: 0;
+  border-radius: calc(3 * var(--cjf-ru));
+  box-shadow: 0 calc(3.5 * var(--cjf-ru)) 0 #ff4fa3;
+  color: #160f14;
+  font-size: max(10.5px, calc(21 * var(--cjf-ru)));
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  transform: rotate(-6deg);
+}
+
+/* Progress Bar: Hyper-Glossy 10-Jelly Brushed-Silver Tray + 3D Silver Spoon + "← 今日 XX%" */
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .toy25-calendar-fill,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-ruler-burn,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-ruler-reserved,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-pin-dot {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-ruler-block {
+  position: relative;
+  display: block;
+  padding-top: 0;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-ruler-wrap {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(4 * var(--cjf-ru));
+  height: max(28px, calc(54 * var(--cjf-ru)));
+  margin: 0 0 calc(6 * var(--cjf-ru));
+  padding: 0;
+  background: transparent;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-ruler-track {
+  position: relative;
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  height: max(28px, calc(54 * var(--cjf-ru)));
+  margin-left: calc(-6 * var(--cjf-ru));
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .cjf-jelly-tray-art {
+  display: block;
+  width: calc(100% + 10 * var(--cjf-ru));
+  height: calc(64 * var(--cjf-ru));
+  margin-top: calc(-6 * var(--cjf-ru));
+  object-fit: fill;
+  pointer-events: none;
+  filter: drop-shadow(0 2px 3px rgba(48, 20, 36, 0.16));
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-ruler-pin {
+  position: static !important;
+  left: auto !important;
+  flex: none;
+  display: inline-flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  gap: calc(3 * var(--cjf-ru));
+  transform: none !important;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-ruler-pin::before {
+  content: "←";
+  color: #e61e7e;
+  font-size: max(12px, calc(22 * var(--cjf-ru)));
+  font-weight: 900;
+  line-height: 1;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-pin-tag {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: max(19px, calc(34 * var(--cjf-ru)));
+  margin: 0;
+  padding: 0 calc(10 * var(--cjf-ru));
+  border-radius: calc(6 * var(--cjf-ru));
+  background: linear-gradient(180deg, #ff2e90 0%, #df1674 100%);
+  color: #ffffff;
+  font-size: max(10.5px, calc(20 * var(--cjf-ru)));
+  font-weight: 900;
+  line-height: 1;
+  white-space: nowrap;
+  box-shadow: 0 1px 3px rgba(112, 10, 58, 0.28);
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-story-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: max(20px, calc(34 * var(--cjf-ru)));
+  padding: 0 calc(72 * var(--cjf-ru));
+  color: #1c1318;
+  font-size: max(10.5px, calc(21 * var(--cjf-ru)));
+  font-weight: 860;
+  line-height: 1.2;
+  text-align: center;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-story-row b,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-story-row small,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-story-sep {
+  color: #1c1318;
+  font-size: inherit;
+  font-weight: 880;
+}
+
+/* ---------- 6. Ongoing Accounts: Paper-Clipped Yellow Tag + Washi Filter Bar + Coupon Strip ---------- */
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home.service-home .hub-channel {
+  margin: 0 0 calc(0px - var(--budget-nav-clearance));
+  padding: 0 0 calc(var(--budget-nav-clearance) + 1rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home.service-home .hub-sticky-head {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: calc(8 * var(--cjf-ru));
+  margin: 0 0 calc(7 * var(--cjf-ru));
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home.service-home .hub-crown {
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home.service-home .hub-crown-actions {
+  display: none;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home.service-home .hub-crown-title {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: max(25px, calc(46 * var(--cjf-ru)));
+  margin: 0;
+  padding: 0 calc(18 * var(--cjf-ru)) 0 calc(32 * var(--cjf-ru));
+  background: transparent url("assets/home-hd/ongoing-tag-clip.svg") center / 100% 100% no-repeat;
+  color: #1a1217;
+  font-size: max(12px, calc(23.5 * var(--cjf-ru)));
+  font-weight: 900;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home.service-home .hub-seg-bar {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1.32fr;
+  align-items: center;
+  min-width: 0;
+  height: max(24px, calc(44 * var(--cjf-ru)));
+  padding: 0 calc(10 * var(--cjf-ru));
+  gap: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/washi-bar.svg") center / 100% 100% no-repeat;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home.service-home .hub-seg-btn {
+  position: relative;
+  min-width: 0;
+  min-height: max(22px, calc(38 * var(--cjf-ru)));
+  height: max(22px, calc(38 * var(--cjf-ru)));
+  padding: 0 calc(2 * var(--cjf-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #2d1f27;
+  font-size: max(10.5px, calc(21 * var(--cjf-ru)));
+  font-weight: 840;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home.service-home .hub-seg-btn + .hub-seg-btn::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #160f13;
+  font-weight: 900;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home.service-home .hub-seg-btn[aria-pressed="true"] > span {
+  position: relative;
+  display: inline-block;
+  padding-bottom: calc(2 * var(--cjf-ru));
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home.service-home .hub-seg-btn[aria-pressed="true"] > span::after {
+  content: "";
+  position: absolute;
+  left: -4%;
+  right: -4%;
+  bottom: 0;
+  height: calc(4.5 * var(--cjf-ru));
+  border-radius: 999px;
+  background: #ff2e90;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home.service-home .hub-feed {
+  gap: calc(16 * var(--cjf-ru));
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home.service-home #hub-feed::before {
+  content: "新款限量版咖啡果冻机储蓄  ·  平静普通不超支就是最棒日常";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: max(27px, calc(50 * var(--cjf-ru)));
+  padding: calc(4 * var(--cjf-ru)) calc(82 * var(--cjf-ru));
+  border: 0;
+  border-radius: calc(8 * var(--cjf-ru));
+  background: transparent url("assets/home-hd/motto-coupon-strip.svg") center / 100% 100% no-repeat;
+  box-shadow: 0 calc(2 * var(--cjf-ru)) calc(6 * var(--cjf-ru)) rgba(88, 30, 58, 0.1);
+  color: #1b1318;
+  font-size: max(11px, calc(21.5 * var(--cjf-ru)));
+  font-weight: 900;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: none;
+}
+
+/* Pastel Flyer Styling for Below-the-Fold Wish/Task Cards inside #home */
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #home :is(.hub-spotlight, .hub-ed-sheet, .hub-gauge-card, .hub-stage-hero, .hub-empty-stage) {
+  border: 2px solid #d9468f;
+  border-radius: calc(16 * var(--cjf-ru));
+  background: linear-gradient(180deg, #fffafd 0%, #fff2f8 100%);
+  box-shadow: 0 calc(4 * var(--cjf-ru)) calc(10 * var(--cjf-ru)) rgba(122, 34, 76, 0.12);
+}
+
+/* ---------- 7. Café Mint & Pink Angled Anime Bottom Navigation (#primary-navigation) ---------- */
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.26fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--cjf-nav-dock-h);
+  bottom: 0;
+  padding: 0 calc(8 * var(--cjf-ru));
+  gap: 0;
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("assets/home-hd/cafe-pink-dock.svg") center top / 100% 100% no-repeat;
+  box-shadow: 0 -3px 12px rgba(84, 24, 56, 0.18);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #primary-navigation .nav-item,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #primary-navigation .nav-item[aria-current="page"],
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #primary-navigation .nav-item[aria-current] {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #1c1318;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  inset: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(2 * var(--cjf-ru));
+  width: 100%;
+  height: 100%;
+  padding: 0 0 calc(5 * var(--cjf-ru));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #primary-navigation .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(38px, calc(82 * var(--cjf-ru)));
+  height: max(35px, calc(74 * var(--cjf-ru)));
+  margin-top: calc(-24 * var(--cjf-ru));
+  pointer-events: none;
+  filter: drop-shadow(0 2px 3px rgba(48, 16, 32, 0.22));
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #primary-navigation [data-tab="home"] .nav-face > svg {
+  width: max(46px, calc(98 * var(--cjf-ru)));
+  height: max(40px, calc(84 * var(--cjf-ru)));
+  margin-top: calc(-32 * var(--cjf-ru));
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #primary-navigation [data-tab="settings"] .nav-face > svg {
+  width: max(42px, calc(90 * var(--cjf-ru)));
+  height: max(35px, calc(74 * var(--cjf-ru)));
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #primary-navigation .nav-face > span {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: max(38px, calc(80 * var(--cjf-ru)));
+  height: max(15px, calc(27 * var(--cjf-ru)));
+  margin: 0;
+  padding: 0 calc(10 * var(--cjf-ru));
+  opacity: 1;
+  clip-path: none;
+  border: 1.4px solid #e29ac0;
+  border-radius: 999px;
+  background: #fff9fc;
+  color: #1c1318;
+  font-size: max(10px, calc(20 * var(--cjf-ru)));
+  font-weight: 880;
+  line-height: 1;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #primary-navigation [aria-current] .nav-face > span,
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #primary-navigation #manual-add .nav-face > span {
+  border-color: #c98600;
+  background: linear-gradient(180deg, #fff13a 0%, #ffdb0a 100%);
+  color: #191217;
+  font-weight: 900;
+  box-shadow: 0 1px 3px rgba(104, 18, 56, 0.25);
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #primary-navigation #manual-add {
+  z-index: 4;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #primary-navigation #manual-add .nav-face {
+  inset: auto;
+  width: 100%;
+  height: 100%;
+  justify-content: flex-end;
+  padding-bottom: calc(5 * var(--cjf-ru));
+  gap: calc(1 * var(--cjf-ru));
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(62px, calc(136 * var(--cjf-ru)));
+  height: max(54px, calc(118 * var(--cjf-ru)));
+  margin-top: calc(-58 * var(--cjf-ru));
+  filter: drop-shadow(0 3px 7px rgba(88, 12, 52, 0.34));
+}
+
+html[data-ledger-theme="theme-coffee-jelly-flyer"] #primary-navigation #manual-add .nav-face > span {
+  min-width: max(46px, calc(104 * var(--cjf-ru)));
+}
+
+/* ---------- 8. Narrow 320px / 360px Viewport Zero-Overflow Safeguards ---------- */
+@media (max-width: 360px) {
+  html[data-ledger-theme="theme-coffee-jelly-flyer"] #home.service-home {
+    --hub-edge: calc(16 * var(--cjf-ru));
+  }
+  html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-services {
+    width: calc(100% + 16 * var(--cjf-ru));
+    margin-inline: calc(-8 * var(--cjf-ru));
+  }
+  html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-omni-copy,
+  html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-omni-copy b {
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-omni-cta {
+    width: 64px;
+    font-size: 11px;
+  }
+  html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-rail-label {
+    font-size: 10.5px;
+    padding-inline: 7px;
+  }
+  html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-rail-face {
+    padding-inline: 6px;
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-primary .hub-label {
+    font-size: 11.5px;
+  }
+  html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-services .hub-label {
+    font-size: 9.5px;
+    letter-spacing: -0.04em;
+  }
+  html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-stage-btn {
+    padding-inline: calc(20 * var(--cjf-ru));
+  }
+  html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-stage-title {
+    min-width: 0;
+    font-size: 11.5px;
+  }
+  html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-status-chip {
+    font-size: 8.5px;
+    padding-inline: 6px;
+  }
+  html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-stage-total {
+    min-width: 0;
+    font-size: 10px;
+  }
+  html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-hero-figure .hub-fig-int,
+  html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-hero-figure .hub-fig-dec {
+    font-size: 17px;
+  }
+  html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-safe-val .hub-fig-int,
+  html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-safe-val .hub-fig-dec {
+    font-size: 15.5px;
+  }
+  html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-clay-art {
+    width: 54px;
+    height: 44px;
+  }
+  html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .cjf-jelly-equiv .cjf-jelly-num {
+    font-size: 9px;
+    padding: 2px 5px;
+  }
+  html[data-ledger-theme="theme-coffee-jelly-flyer"] #home .hub-story-row {
+    padding-inline: 28px;
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-coffee-jelly-flyer"] #home.service-home .hub-crown-title {
+    font-size: 10.5px;
+    padding: 0 8px 0 16px;
+  }
+  html[data-ledger-theme="theme-coffee-jelly-flyer"] #home.service-home .hub-seg-btn {
+    font-size: 9.5px;
+    padding-inline: 2px;
+  }
+  html[data-ledger-theme="theme-coffee-jelly-flyer"] #home.service-home #hub-feed::before {
+    padding-inline: 26px;
+    font-size: 9.5px;
+  }
+}

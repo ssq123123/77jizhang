@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="108" viewBox="0 0 768 108" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="dockBase" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c1208"/>
+      <stop offset="48%" stop-color="#1e0b04"/>
+      <stop offset="100%" stop-color="#120502"/>
+    </linearGradient>
+    <linearGradient id="dockDrip" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#612e17"/>
+      <stop offset="48%" stop-color="#401b0b"/>
+      <stop offset="100%" stop-color="#280f05"/>
+    </linearGradient>
+    <linearGradient id="dockGoldTrim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5a10"/>
+      <stop offset="22%" stop-color="#f5ce69"/>
+      <stop offset="50%" stop-color="#fff4be"/>
+      <stop offset="78%" stop-color="#eab94c"/>
+      <stop offset="100%" stop-color="#8b5a10"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Deep espresso-chocolate dock base -->
+  <rect x="0" y="5" width="768" height="103" fill="url(#dockBase)"/>
+
+  <!-- Lush viscous glossy melted dark-chocolate drips with bulbous teardrop tips -->
+  <path d="
+    M 0,5 H 768 V 22
+    C 758,22 754,32 755,48 C 756,58 743,58 744,48 C 745,33 736,22 714,21
+    C 680,20 648,19 630,24 C 620,27 621,44 622,63 C 623,74 609,74 610,63 C 611,43 604,25 584,23
+    C 542,19 492,20 462,24 C 452,26 450,35 451,46 C 452,55 440,55 441,46 C 442,33 434,23 416,22
+    C 386,20 356,20 336,25 C 326,28 327,46 328,67 C 329,78 315,78 316,67 C 317,45 310,26 290,23
+    C 248,19 198,19 168,24 C 158,26 157,37 158,50 C 159,59 147,59 148,50 C 149,36 141,24 122,22
+    C 84,19 46,20 28,25 C 19,28 20,42 21,58 C 22,68 9,68 10,58 C 11,40 6,26 0,23 Z"
+    fill="url(#dockDrip)"/>
+
+  <!-- Curved glossy chocolate highlights -->
+  <path d="M 8,12 C 110,9 235,13 355,11 C 485,9 630,13 760,11" fill="none" stroke="#f2ba8c" stroke-width="2.2" stroke-linecap="round" opacity="0.58"/>
+  <g fill="#f2ba8c" opacity="0.55">
+    <ellipse cx="14.5" cy="56" rx="2.2" ry="5"/><ellipse cx="152" cy="49" rx="2" ry="4.5"/>
+    <ellipse cx="321" cy="64" rx="2.4" ry="6"/><ellipse cx="445" cy="45" rx="2" ry="4"/>
+    <ellipse cx="615" cy="60" rx="2.4" ry="5.5"/><ellipse cx="749" cy="46" rx="2" ry="4.5"/>
+  </g>
+
+  <!-- 24K Brushed Gold Top Trim Bar -->
+  <rect x="0" y="2.5" width="768" height="4.2" fill="url(#dockGoldTrim)"/>
+  <line x1="0" y1="3" x2="768" y2="3" stroke="#fff9d6" stroke-width="1"/>
+  <line x1="0" y1="7" x2="768" y2="7" stroke="#160602" stroke-width="1.2" opacity="0.75"/>
+</svg>

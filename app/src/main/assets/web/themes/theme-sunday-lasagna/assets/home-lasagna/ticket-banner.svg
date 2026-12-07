@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 82" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="tb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faecaf"/>
+      <stop offset="100%" stop-color="#f3dc89"/>
+    </linearGradient>
+  </defs>
+  <!-- Scalloped Sunday comic ticket banner -->
+  <path d="M12 4 H728
+           V20 A9 9 0 0 0 728 38
+           V44 A9 9 0 0 0 728 62
+           V78 H12
+           V62 A9 9 0 0 0 12 44
+           V38 A9 9 0 0 0 12 20
+           Z"
+        fill="url(#tb)" stroke="#19130d" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M20 9 H720" stroke="#fff9d6" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>
+</svg>

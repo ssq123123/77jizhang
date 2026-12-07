@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 175" preserveAspectRatio="none">
+ <defs><linearGradient id="foil" x2=".92" y2=".66"><stop stop-color="#d6a86b"/><stop offset=".08" stop-color="#fff8d2"/><stop offset=".19" stop-color="#b4bce9"/><stop offset=".29" stop-color="#f5d1e3"/><stop offset=".47" stop-color="#fffbde"/><stop offset=".6" stop-color="#c9a88b"/><stop offset=".76" stop-color="#c1ede8"/><stop offset=".86" stop-color="#baa6d3"/><stop offset="1" stop-color="#edbf83"/></linearGradient></defs>
+ <path d="M1 24Q1 12 14 3h48l-7 4H18L5 20v10zm398-3-8-12h-29l-9-6h33q13 6 13 18zm0 133q0 13-14 19h-50l7-5h40l13-13v-9zM1 150l6 11 11 8h25l6 4H16Q2 167 1 150z" fill="url(#foil)"/>
+ <path d="m4 27 14-15h39l6-6h96m77-1h87l5 3h49M3 141v10l14 15h19m338-4 13-13v-9" fill="none" stroke="url(#foil)" stroke-width=".85" vector-effect="non-scaling-stroke"/>
+ <g fill="#b69aa6" opacity=".36"><path d="M348 157h1v7h-1zm3 0h2v7h-2zm4 0h1v7h-1zm3 0h3v7h-3zm5 0h2v7h-2zm4 0h1v7h-1zm3 0h2v7h-2zm4 0h1v7h-1z"/></g>
+</svg>

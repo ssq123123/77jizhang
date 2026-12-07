@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160">
+  <!-- 9-slice Yellow C-Rail Studded Brick Cockpit Frame (slice: 36 84 36 84 fill) -->
+  <defs>
+    <linearGradient id="whitePlate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbfcfd"/>
+      <stop offset="65%" stop-color="#f3f5f8"/>
+      <stop offset="100%" stop-color="#e8ecf1"/>
+    </linearGradient>
+    <linearGradient id="yelFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe138"/>
+      <stop offset="50%" stop-color="#f7c600"/>
+      <stop offset="100%" stop-color="#dda800"/>
+    </linearGradient>
+    <linearGradient id="yelLip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bd8b00"/>
+      <stop offset="100%" stop-color="#8f6600"/>
+    </linearGradient>
+    <linearGradient id="yelStud" x1="0.2" y1="0.1" x2="0.85" y2="0.9">
+      <stop offset="0%" stop-color="#ffef7a"/>
+      <stop offset="50%" stop-color="#f7c702"/>
+      <stop offset="100%" stop-color="#c99500"/>
+    </linearGradient>
+    <linearGradient id="techSlot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4e535b"/>
+      <stop offset="50%" stop-color="#8b929c"/>
+      <stop offset="100%" stop-color="#5d636c"/>
+    </linearGradient>
+    <g id="yStud">
+      <ellipse cx="1" cy="2.2" rx="6.8" ry="6.2" fill="#704e00" opacity="0.38"/>
+      <ellipse cx="0" cy="0" rx="6.4" ry="5.9" fill="url(#yelStud)" stroke="#ad7d00" stroke-width="0.6"/>
+      <path d="M-4.6,-2.4 A5.2,4.8 0 0 1 3.8,-3.1" fill="none" stroke="#fff7ba" stroke-width="1.2" stroke-linecap="round" opacity="0.88"/>
+    </g>
+    <g id="gStud">
+      <circle cx="0" cy="0" r="3.4" fill="#b4bac4" stroke="#3c4047" stroke-width="0.8"/>
+      <circle cx="-0.8" cy="-0.8" r="1.2" fill="#eef1f6" opacity="0.8"/>
+    </g>
+  </defs>
+
+  <!-- Center White Baseplate Card & 3D Bottom Ledge -->
+  <rect x="18" y="14" width="204" height="138" rx="10" fill="#cfd5df"/>
+  <rect x="18" y="10" width="204" height="137" rx="10" fill="url(#whitePlate)" stroke="#c7ced9" stroke-width="1"/>
+  <!-- Crisp Dark Technical Inner Frame Line -->
+  <rect x="27" y="18" width="186" height="122" rx="5" fill="none" stroke="#25282e" stroke-width="1.6"/>
+
+  <!-- Left & Right Vertical Technic Studded Channels ( inside 36..124 repeatable vertical zone: 4 studs @ 22px ) -->
+  <rect x="17" y="20" width="9.5" height="118" fill="url(#techSlot)" stroke="#2f3339" stroke-width="0.8"/>
+  <use href="#gStud" x="21.8" y="47"/>
+  <use href="#gStud" x="21.8" y="69"/>
+  <use href="#gStud" x="21.8" y="91"/>
+  <use href="#gStud" x="21.8" y="113"/>
+
+  <rect x="213.5" y="20" width="9.5" height="118" fill="url(#techSlot)" stroke="#2f3339" stroke-width="0.8"/>
+  <use href="#gStud" x="218.2" y="47"/>
+  <use href="#gStud" x="218.2" y="69"/>
+  <use href="#gStud" x="218.2" y="91"/>
+  <use href="#gStud" x="218.2" y="113"/>
+
+  <!-- Left Yellow Studded C-Rail (3D Lip + Main Yellow Brick C-Arm) -->
+  <path d="M2,24 A20,20 0 0 1 22,4 H78 A4,4 0 0 1 82,8 V20 A3,3 0 0 1 79,23 H21 A3,3 0 0 0 18,26 V134 A3,3 0 0 0 21,137 H79 A3,3 0 0 1 82,140 V153 A4,4 0 0 1 78,157 H22 A20,20 0 0 1 2,137 Z" fill="url(#yelLip)"/>
+  <path d="M2,22 A20,20 0 0 1 22,2 H78 A4,4 0 0 1 82,6 V17 A3,3 0 0 1 79,20 H20 A3,3 0 0 0 17,23 V133 A3,3 0 0 0 20,136 H79 A3,3 0 0 1 82,139 V149 A4,4 0 0 1 78,153 H22 A20,20 0 0 1 2,133 Z" fill="url(#yelFace)" stroke="#b88600" stroke-width="1"/>
+  <path d="M7,21 A16,16 0 0 1 23,5 H77" fill="none" stroke="#fff5a8" stroke-width="1.6" stroke-linecap="round" opacity="0.85"/>
+  <use href="#yStud" x="42" y="11"/>
+  <use href="#yStud" x="66" y="11"/>
+  <use href="#yStud" x="42" y="144.5"/>
+  <use href="#yStud" x="66" y="144.5"/>
+
+  <!-- Right Yellow Studded C-Rail (Mirror) -->
+  <path d="M238,24 A20,20 0 0 0 218,4 H162 A4,4 0 0 0 158,8 V20 A3,3 0 0 0 161,23 H219 A3,3 0 0 1 222,26 V134 A3,3 0 0 1 219,137 H161 A3,3 0 0 0 158,140 V153 A4,4 0 0 0 162,157 H218 A20,20 0 0 0 238,137 Z" fill="url(#yelLip)"/>
+  <path d="M238,22 A20,20 0 0 0 218,2 H162 A4,4 0 0 0 158,6 V17 A3,3 0 0 0 161,20 H220 A3,3 0 0 1 223,23 V133 A3,3 0 0 1 220,136 H161 A3,3 0 0 0 158,139 V149 A4,4 0 0 0 162,153 H218 A20,20 0 0 0 238,133 Z" fill="url(#yelFace)" stroke="#b88600" stroke-width="1"/>
+  <path d="M233,21 A16,16 0 0 0 217,5 H163" fill="none" stroke="#fff5a8" stroke-width="1.6" stroke-linecap="round" opacity="0.85"/>
+  <use href="#yStud" x="174" y="11"/>
+  <use href="#yStud" x="198" y="11"/>
+  <use href="#yStud" x="174" y="144.5"/>
+  <use href="#yStud" x="198" y="144.5"/>
+</svg>

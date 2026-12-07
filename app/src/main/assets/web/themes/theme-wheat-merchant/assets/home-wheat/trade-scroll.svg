@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 316" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="scrollSheet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ecd5aa"/>
+      <stop offset="8%" stop-color="#fbf1dc"/>
+      <stop offset="50%" stop-color="#f8ebd0"/>
+      <stop offset="92%" stop-color="#f3dfc0"/>
+      <stop offset="100%" stop-color="#dfc08e"/>
+    </linearGradient>
+    <linearGradient id="scrollRollL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#be9256"/>
+      <stop offset="38%" stop-color="#f5e2bc"/>
+      <stop offset="72%" stop-color="#dfc08c"/>
+      <stop offset="100%" stop-color="#9e7139"/>
+    </linearGradient>
+    <linearGradient id="scrollRollR" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0%" stop-color="#be9256"/>
+      <stop offset="38%" stop-color="#f5e2bc"/>
+      <stop offset="72%" stop-color="#dfc08c"/>
+      <stop offset="100%" stop-color="#9e7139"/>
+    </linearGradient>
+    <linearGradient id="stalkGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff0ad"/>
+      <stop offset="55%" stop-color="#eab03e"/>
+      <stop offset="100%" stop-color="#ad6b14"/>
+    </linearGradient>
+    <g id="sk">
+      <path d="M0 0 C-5 -5, -5 -13, 0 -17 C5 -13, 5 -5, 0 0 Z" fill="url(#stalkGold)" stroke="#331806" stroke-width="1.35"/>
+      <path d="M0 -16 L0 -23" stroke="#47230a" stroke-width="1.05" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <!-- Shadow onto wooden counter -->
+  <rect x="20" y="18" width="704" height="288" rx="14" fill="#1a0b03" opacity="0.38"/>
+
+  <!-- Main Unfurled Parchment Body with subtle deckled wave -->
+  <path d="M32 18 Q190 13 372 17 Q554 21 712 16 V298 Q554 303 372 299 Q190 295 32 300 Z" fill="url(#scrollSheet)" stroke="#3d200b" stroke-width="2.4"/>
+  <rect x="42" y="26" width="660" height="264" rx="6" fill="none" stroke="#d5b37f" stroke-width="1.2" stroke-dasharray="6 4" opacity="0.65"/>
+
+  <!-- Faint Medieval Trade-Route Map Watermarks (subtle, crisp, non-intrusive) -->
+  <g stroke="#9d7849" stroke-width="1.3" fill="none" opacity="0.32">
+    <!-- Dotted trade routes -->
+    <path d="M88 156 Q210 124 345 158 T630 144" stroke-dasharray="4 5"/>
+    <path d="M165 76 Q290 112 428 78 T605 96" stroke-dasharray="3.5 5"/>
+    <path d="M140 242 Q310 206 490 238" stroke-dasharray="4 5"/>
+    <!-- Route waypoint nodes -->
+    <circle cx="222" cy="138" r="3" fill="#b88f5a"/>
+    <circle cx="372" cy="158" r="3.2" fill="#b88f5a"/>
+    <circle cx="516" cy="148" r="3" fill="#b88f5a"/>
+    <!-- Tiny mountain range sketch upper-center -->
+    <path d="M396 66 L408 49 L419 64 L429 46 L443 66"/>
+    <path d="M268 72 L278 58 L289 72"/>
+    <!-- Tiny spired medieval town sketch upper-right -->
+    <path d="M552 72 V58 L557 52 L562 58 V72 M562 72 V61 H572 V72 M572 72 V48 L576 40 L580 48 V72"/>
+    <!-- Tiny town sketch middle-left -->
+    <path d="M150 166 V153 L155 147 L160 153 V166 M160 166 V156 H170 V166"/>
+  </g>
+
+  <!-- Left Rolled Parchment Scroll Cylinder -->
+  <g stroke="#3a1e0a" stroke-width="2.1">
+    <rect x="14" y="14" width="24" height="288" rx="11" fill="url(#scrollRollL)"/>
+    <!-- Top spiral cap -->
+    <ellipse cx="26" cy="16" rx="14" ry="8" fill="#e6c894"/>
+    <path d="M20 16 C20 13, 31 13, 31 16 C31 18.5, 23 18.5, 24 15.5" fill="none" stroke="#4a270f" stroke-width="1.6"/>
+    <!-- Bottom spiral cap -->
+    <ellipse cx="26" cy="300" rx="14" ry="8" fill="#d4b077"/>
+    <path d="M20 300 C20 297, 31 297, 31 300 C31 302.5, 23 302.5, 24 299.5" fill="none" stroke="#4a270f" stroke-width="1.6"/>
+  </g>
+
+  <!-- Right Rolled Parchment Scroll Cylinder -->
+  <g stroke="#3a1e0a" stroke-width="2.1">
+    <rect x="706" y="14" width="24" height="288" rx="11" fill="url(#scrollRollR)"/>
+    <ellipse cx="718" cy="16" rx="14" ry="8" fill="#e6c894"/>
+    <path d="M712 16 C712 13, 723 13, 723 16 C723 18.5, 715 18.5, 716 15.5" fill="none" stroke="#4a270f" stroke-width="1.6"/>
+    <ellipse cx="718" cy="300" rx="14" ry="8" fill="#d4b077"/>
+    <path d="M712 300 C712 297, 723 297, 723 300 C723 302.5, 715 302.5, 716 299.5" fill="none" stroke="#4a270f" stroke-width="1.6"/>
+  </g>
+
+  <!-- Left Golden Wheat Stalks Framing the Scroll -->
+  <g>
+    <path d="M8 292 C14 236, 18 172, 34 86" fill="none" stroke="#3b1d08" stroke-width="3" stroke-linecap="round"/>
+    <path d="M8 292 C14 236, 18 172, 34 86" fill="none" stroke="#e4ad42" stroke-width="1.6" stroke-linecap="round"/>
+    <use href="#sk" transform="translate(15,232) rotate(-14)"/>
+    <use href="#sk" transform="translate(24,218) rotate(22)"/>
+    <use href="#sk" transform="translate(17,196) rotate(-10)"/>
+    <use href="#sk" transform="translate(27,182) rotate(24)"/>
+    <use href="#sk" transform="translate(20,160) rotate(-8)"/>
+    <use href="#sk" transform="translate(30,146) rotate(26)"/>
+    <use href="#sk" transform="translate(24,124) rotate(-4)"/>
+    <use href="#sk" transform="translate(34,112) rotate(28)"/>
+    <use href="#sk" transform="translate(31,94) rotate(12) scale(0.9)"/>
+  </g>
+
+  <!-- Right Golden Wheat Stalks Framing the Scroll -->
+  <g transform="translate(744,0) scale(-1,1)">
+    <path d="M8 292 C14 236, 18 172, 34 86" fill="none" stroke="#3b1d08" stroke-width="3" stroke-linecap="round"/>
+    <path d="M8 292 C14 236, 18 172, 34 86" fill="none" stroke="#e4ad42" stroke-width="1.6" stroke-linecap="round"/>
+    <use href="#sk" transform="translate(15,232) rotate(-14)"/>
+    <use href="#sk" transform="translate(24,218) rotate(22)"/>
+    <use href="#sk" transform="translate(17,196) rotate(-10)"/>
+    <use href="#sk" transform="translate(27,182) rotate(24)"/>
+    <use href="#sk" transform="translate(20,160) rotate(-8)"/>
+    <use href="#sk" transform="translate(30,146) rotate(26)"/>
+    <use href="#sk" transform="translate(24,124) rotate(-4)"/>
+    <use href="#sk" transform="translate(34,112) rotate(28)"/>
+    <use href="#sk" transform="translate(31,94) rotate(12) scale(0.9)"/>
+  </g>
+</svg>

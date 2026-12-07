@@ -1,0 +1,298 @@
+@font-face {
+  font-family: "Haitang Song";
+  src: url("../assets/haitang/palace-song.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+}
+
+html[data-ledger-theme="theme-16"] {
+  --ht-u: min(.20833333vw, 1.32px);
+  --ht-song: "Haitang Song", "Noto Serif CJK SC", serif;
+  --ht-ink: #211b15;
+  --ht-paper: #f7f3e8;
+  --ht-rose: #a63e50;
+  --ht-label: clamp(.7rem, 3.32vw, 1.1rem);
+  --ht-small: clamp(.64rem, 2.85vw, .94rem);
+  --budget-nav-height: max(3.15rem, calc(64 * var(--ht-u)));
+  --budget-nav-lift: 0px;
+  --budget-nav-clearance: calc(var(--budget-nav-height) + 1.25rem);
+}
+
+/* These two surfaces meet at the actual Android inset. Only Android draws the clock. */
+html[data-ledger-theme="theme-16"] .tab-window.home-window,
+#home .hub-search-zone {
+  --ht-y: 0px;
+  background:
+    url("../assets/haitang/blossom-left.webp") left calc(-15 * var(--ht-u)) top calc(var(--ht-y) - 4 * var(--ht-u)) / calc(228 * var(--ht-u)) auto no-repeat,
+    url("../assets/haitang/eave.webp") right var(--ht-y) / calc(97 * var(--ht-u)) auto no-repeat,
+    url("../assets/haitang/blossom-upper.webp") right calc(77 * var(--ht-u)) top calc(var(--ht-y) + 39 * var(--ht-u)) / calc(91 * var(--ht-u)) auto no-repeat,
+    linear-gradient(164deg,#ccddd1,#d6e3d7 42%,#e9e4d4 94%) center var(--ht-y) / 100% calc(178 * var(--ht-u)) no-repeat,
+    var(--ht-paper);
+}
+#home.service-home {
+  --hub-edge: calc(13 * var(--ht-u));
+  --hub-gap: calc(8 * var(--ht-u));
+  --t2-ink: var(--ht-ink);
+  --t2-ink-2: #46382d;
+  --t2-muted: #685b48;
+  --t2-accent: var(--ht-rose);
+  --t2-accent-strong: #963d49;
+  --t2-canvas: var(--ht-paper);
+  background: var(--ht-paper);
+  color: var(--ht-ink);
+  font-family: var(--ht-song);
+}
+#home .hub-search-zone {
+  --ht-y: calc(0px - var(--home-status-inset,0px));
+  gap: calc(4 * var(--ht-u));
+  padding: max(.4rem,calc(79 * var(--ht-u) - var(--home-status-inset,0px))) calc(36 * var(--ht-u)) calc(10 * var(--ht-u));
+  border-radius: 0 0 calc(12 * var(--ht-u)) calc(12 * var(--ht-u));
+}
+#home .hub-search-zone::after {
+  content: ""; position: absolute; pointer-events: none;
+  inset: auto calc(4 * var(--ht-u)) calc(-20 * var(--ht-u)) auto;
+  inline-size: calc(29 * var(--ht-u)); aspect-ratio: 29/101;
+  background: url("../assets/haitang/eave-tassel.webp") center / contain no-repeat;
+}
+#home .hub-search-capsule {
+  position: relative; min-height: max(2rem,calc(49 * var(--ht-u))); gap: calc(7 * var(--ht-u));
+  padding: calc(5 * var(--ht-u)) calc(12 * var(--ht-u)) calc(6 * var(--ht-u)) calc(17 * var(--ht-u));
+  border: 0; border-radius: 2rem; box-shadow: none;
+  background: url("../assets/haitang/search-frame.svg") center / 100% 100% no-repeat;
+}
+#home .hub-omni-icon { width: calc(24 * var(--ht-u)); height: auto; aspect-ratio: 1; background: none; color: #85aa98; }
+#home .hub-omni-icon svg { width: 100%; height: 100%; stroke-width: 2.8; }
+#home .hub-omni-icon svg path:last-child { display: none; }
+#home .hub-omni-copy { font: 600 clamp(.66rem,3.13vw,1.02rem)/1.2 var(--ht-song); letter-spacing: -.025em; word-spacing: -.17em; color: var(--ht-ink); }
+#home .hub-omni-copy b { color: inherit; font-weight: inherit; }
+#home .hub-omni-cta {
+  height: calc(30 * var(--ht-u)); padding-inline: calc(11 * var(--ht-u));
+  background: linear-gradient(#b44958,#9c3948); border: 1px solid #9c4350;
+  box-shadow: inset 0 1px #d68b89; color: #fff6e8; font: 580 var(--ht-label)/1 var(--ht-song);
+}
+#home .hub-quick-rail { gap: calc(7 * var(--ht-u)); min-width: 0; margin-inline: calc(11 * var(--ht-u)); padding-inline: calc(7 * var(--ht-u)) 0; }
+#home .hub-rail-label { color: var(--ht-ink); font: 650 var(--ht-label)/1 var(--ht-song); opacity: 1; }
+#home .hub-rail-chip { min-height: max(1.68rem,calc(35 * var(--ht-u))); padding: 0; }
+#home .hub-rail-face {
+  height: calc(26 * var(--ht-u)); padding-inline: calc(8 * var(--ht-u));
+  border: 1px solid #e2c8b8; background: linear-gradient(#f4dfd2,#edcfc4); color: var(--ht-ink);
+  box-shadow: inset 0 1px #fff4de, 0 1px 1px #9b8a6b55; font: 600 clamp(.63rem,2.99vw,.99rem)/1 var(--ht-song);
+}
+#home .hub-rail-chip:first-of-type .hub-rail-face { border-color: #c2d2c3; background: linear-gradient(#dbe7da,#c8dfd1); }
+#home .hub-rail-face :is(svg,i) { display: none; }
+
+#home .hub-primary { padding: calc(17 * var(--ht-u)) calc(16 * var(--ht-u)) calc(19 * var(--ht-u)); }
+#home .hub-service { padding: 0; gap: 0; min-height: 0; color: var(--ht-ink); font: 610 var(--ht-label)/1.2 var(--ht-song); }
+#home .hub-label { color: inherit; font-weight: inherit; }
+#home .hub-primary .hub-icon {
+  position: relative; isolation: isolate; box-sizing: border-box;
+  width: min(92%,calc(97 * var(--ht-u))); height: auto; aspect-ratio: 1;
+  border-radius: 50%; border: max(1px,calc(1.5 * var(--ht-u))) solid #aa8754;
+  box-shadow: inset 0 0 0 calc(1.3 * var(--ht-u)) #e8d7a9, inset 0 0 0 calc(2.6 * var(--ht-u)) #ad9268,
+    inset 0 0 calc(8 * var(--ht-u)) calc(4 * var(--ht-u)) #c5b59265, 0 1px 2px #82714e32;
+  background: radial-gradient(ellipse at 45% 35%,#f3ebd6,#f0e9d7 70%,#dfd2b5);
+}
+#home .hub-primary .hub-service:nth-child(even) .hub-icon { background: radial-gradient(ellipse at 45% 35%,#f6e3dc,#f1e0d7 73%,#e2cfbd); }
+#home .hub-primary .hub-icon::after {
+  content: ""; position: absolute; z-index: 1; pointer-events: none;
+  left: 4.4%; top: 79.5%; width: 17%; aspect-ratio: 16/52;
+  background: url("../assets/haitang/silk-tassel.webp") center / contain no-repeat;
+}
+#home .hub-primary .hub-icon > img { width: 83%; height: auto; object-fit: contain; }
+#home .hub-primary .hub-label { margin-top: calc(3 * var(--ht-u)); line-height: calc(21 * var(--ht-u)); }
+#home .hub-primary [data-service="budget"] .hub-label { align-self: flex-end; margin-inline-end: calc(4 * var(--ht-u)); }
+#home .hub-icon .hub-badge:not([hidden]) { left: auto; right: -.1em; top: 0; z-index: 2; background: var(--ht-rose); }
+#home .hub-body { padding-top: 0; border-radius: 0; background: var(--ht-paper); box-shadow: none; }
+#home .hub-services {
+  padding: calc(9 * var(--ht-u)) calc(16 * var(--ht-u)) calc(7 * var(--ht-u)); row-gap: 0;
+  margin-bottom: calc(10 * var(--ht-u)); background: url("../assets/haitang/service-frame.svg") center / 100% 100% no-repeat;
+}
+#home .hub-services .hub-service { min-height: 44px; }
+#home .hub-services .hub-icon { width: min(100%,calc(70 * var(--ht-u))); height: calc(65 * var(--ht-u)); }
+#home .hub-services .hub-icon > img { height: 100%; width: 100%; object-fit: contain; }
+#home .hub-services .hub-label { min-height: calc(20 * var(--ht-u)); line-height: 1.15; }
+#home .hub-services .hub-service:nth-child(n+6) .hub-label { margin-block: calc(-4 * var(--ht-u)) calc(4 * var(--ht-u)); }
+
+#home .hub-cockpit { border-radius: calc(7 * var(--ht-u)); box-shadow: none; }
+#home #hub-month-budget {
+  border: 1px solid #b49970; border-radius: calc(7 * var(--ht-u)); background:
+    url("../assets/haitang/budget-flower-left.webp") left bottom / calc(84 * var(--ht-u)) auto no-repeat,
+    url("../assets/haitang/budget-flower-right.webp") right bottom / calc(63 * var(--ht-u)) auto no-repeat,
+    radial-gradient(ellipse at 54% 42%,#fcf8e9,#f5efdc 80%,#ebe0c8);
+  box-shadow: inset 0 0 0 calc(2 * var(--ht-u)) #d5bd93,inset 0 0 0 calc(3 * var(--ht-u)) #e6d6b5,
+    0 calc(2 * var(--ht-u)) calc(3 * var(--ht-u)) #947c5b4a;
+}
+#home #hub-month-budget::before, #home #hub-month-budget::after,
+#home #hub-month-budget .hub-stage-btn::before, #home #hub-month-budget .hub-stage-btn::after {
+  content: ""; position: absolute; z-index: 1; pointer-events: none; width: calc(39 * var(--ht-u)); aspect-ratio: 41/39;
+  background: url("../assets/haitang/gilt-corner.webp") top left / contain no-repeat;
+}
+#home #hub-month-budget::before { inset: 0 auto auto 0; }
+#home #hub-month-budget::after { inset: 0 0 auto auto; transform: scaleX(-1); }
+#home #hub-month-budget .hub-stage-btn::before { inset: auto auto 0 0; transform: scaleY(-1); }
+#home #hub-month-budget .hub-stage-btn::after { inset: auto 0 0 auto; transform: scale(-1); }
+#home .hub-stage-btn {
+  position: relative; padding: calc(4 * var(--ht-u)) calc(26 * var(--ht-u)) calc(8 * var(--ht-u)) calc(45 * var(--ht-u));
+}
+#home .hub-stage-eyebrow {
+  flex-wrap: wrap; gap: .06rem .3rem; margin: 0; padding: 0 0 calc(2 * var(--ht-u)); min-height: calc(27 * var(--ht-u));
+  border-bottom: 1px solid #d8ccb5; line-height: 1.28;
+}
+#home .hub-eyebrow-left { gap: calc(7 * var(--ht-u)); }
+#home .hub-stage-title { font-size: clamp(.76rem,3.68vw,1.2rem); font-weight: 650; }
+#home .hub-status-chip { height: auto; padding: .15em .5em; gap: .3em; font: 580 var(--ht-small)/1.1 var(--ht-song); }
+#home .hub-status-chip.is-mint { background: #c8ded0; color: #2c4538; border-color: #c2d8c6; }
+#home .hub-status-chip.is-mint i { background: #729d8c; }
+#home .hub-stage-total { margin-inline-start: auto; font: 570 var(--ht-small)/1.2 var(--ht-song); color: var(--ht-ink); }
+#home .hub-stage-total :is(b,svg) { color: inherit; font-weight: 600; }
+#home .hub-cp-hero {
+  position: relative; display: grid; grid-template-columns: minmax(0,1.14fr) minmax(0,1.11fr) minmax(min-content,1fr);
+  align-items: center; gap: 0; min-height: calc(79 * var(--ht-u)); margin: 0;
+}
+#home .hub-cp-hero::after {
+  content: ""; position: absolute; pointer-events: none; inset: auto 32% calc(3 * var(--ht-u)) auto;
+  width: calc(35 * var(--ht-u)); aspect-ratio: 37/21; background: url("../assets/haitang/ingots.webp") center / contain no-repeat;
+}
+#home .hub-hero-main { align-items: center; margin-block-start: calc(-3 * var(--ht-u)); }
+#home .hub-hero-caption { color: var(--ht-ink); font: 550 var(--ht-small)/1.3 var(--ht-song); text-align: center; }
+#home .hub-hero-figure { align-items: baseline; color: var(--ht-ink); font: 590 clamp(1.15rem,5.7vw,2.05rem)/1.12 var(--ht-song); white-space: nowrap; }
+#home .hub-hero-figure.is-long { font-size: clamp(.97rem,4.32vw,1.52rem); }
+#home .hub-hero-figure .hub-fig-int, #home .hub-hero-figure .hub-fig-dec,
+#home .hub-safe-val .hub-fig-int, #home .hub-safe-val .hub-fig-dec { margin: 0; font: inherit; letter-spacing: -.035em; color: inherit; }
+#home .hub-hero-figure .hub-fig-sym, #home .hub-safe-val .hub-fig-sym { font: inherit; font-size: .8em; color: inherit; }
+#home .hub-hero-figure.is-danger { color: #a33340; }
+#home .hub-safe-cluster { display: contents; }
+#home .hub-clay-art {
+  display: block; content: url("../assets/haitang/lady.webp"); justify-self: start; align-self: end;
+  margin: 0 0 calc(-1 * var(--ht-u)) 8%; width: min(82%,calc(80 * var(--ht-u))); height: auto; aspect-ratio: 80/81;
+  object-fit: contain; filter: none; pointer-events: none;
+}
+#home .hub-safe-plinth {
+  align-items: center; min-width: 0; min-height: calc(58 * var(--ht-u)); justify-content: center;
+  padding: calc(8 * var(--ht-u)) calc(5 * var(--ht-u)); border: 0; border-radius: 0; box-shadow: none;
+  background: url("../assets/haitang/rose-plaque.svg") center / 100% 100% no-repeat;
+}
+#home .hub-safe-top { justify-content: center; gap: 0; color: var(--ht-ink); font: 560 clamp(.6rem,2.82vw,.94rem)/1.3 var(--ht-song); }
+#home .hub-safe-top em { font: inherit; color: inherit; }
+#home .hub-safe-top em::before { content: "·"; padding-inline: .08em; }
+#home .hub-safe-val { color: var(--ht-ink); font: 630 clamp(.81rem,3.69vw,1.28rem)/1.06 var(--ht-song); }
+#home .hub-ruler-block { padding: 0; }
+#home .hub-ruler-wrap { height: calc(12 * var(--ht-u)); margin: 0 calc(74 * var(--ht-u)) calc(7 * var(--ht-u)) calc(76 * var(--ht-u)); }
+#home .hub-ruler-track {
+  box-sizing: border-box; height: calc(10 * var(--ht-u)); border: 1px solid #ae9466; border-radius: 99px;
+  background: linear-gradient(#c0d4be,#acd1bd 34%,#7aab9d 85%); box-shadow: inset 0 1px #e5f0d8;
+}
+#home .hub-ruler-burn { background: linear-gradient(#77b3a4,#34867f 52%,#487d6b); box-shadow: inset -1px 0 #776a46; }
+#home .is-over .hub-ruler-burn { background: linear-gradient(#d49983,#ab5153); }
+#home .hub-ruler-reserved { background: repeating-linear-gradient(125deg,#ccb583 0 3px,#ece2bc 3px 6px); }
+#home .hub-ruler-ticks { opacity: .4; }
+#home .hub-ruler-wrap::before, #home .hub-ruler-wrap::after { content: ""; position: absolute; z-index: 1; pointer-events: none; }
+#home .hub-ruler-wrap::before {
+  right: calc(100% - 8 * var(--ht-u)); top: calc(-14 * var(--ht-u)); width: calc(72 * var(--ht-u)); aspect-ratio: 73/38;
+  background: url("../assets/haitang/hairpin-head.webp") center / contain no-repeat;
+}
+#home .hub-ruler-wrap::after {
+  right: calc(-9 * var(--ht-u)); top: calc(-3 * var(--ht-u)); width: calc(46 * var(--ht-u)); aspect-ratio: 47/40;
+  background: url("../assets/haitang/hairpin-clasp.webp") center / contain no-repeat;
+}
+#home .hub-ruler-pin { position: static; transform: none; display: block; }
+#home .hub-pin-dot {
+  position: absolute; left: inherit; top: calc(1 * var(--ht-u)); width: calc(3 * var(--ht-u)); height: calc(8 * var(--ht-u));
+  transform: translateX(-50%); border: 0; border-radius: 1px; background: #665d40; box-shadow: 1px 0 #ecdbac; z-index: 2;
+}
+#home .hub-pin-tag {
+  position: absolute; left: calc(100% + 12 * var(--ht-u)); top: calc(-4 * var(--ht-u)); margin: 0; padding: 0;
+  background: none; color: var(--ht-ink); font: 560 var(--ht-small)/1.25 var(--ht-song);
+}
+#home .hub-story-row { justify-content: center; gap: .1em .28em; margin-inline: 4% 11%; color: var(--ht-ink); font: 550 var(--ht-small)/1.3 var(--ht-song); }
+#home .hub-story-row :is(b,small) { font-size: inherit; color: inherit; }
+#home .hub-story-sep { color: #776751; }
+#home .hub-env-strip { position: relative; background: #f7f2e4ee; margin-block: .34rem .06rem; }
+#home .hub-stage-btn.is-unconfigured { min-height: calc(137 * var(--ht-u)); gap: 3%; padding-inline: 8%; }
+#home .hub-unconf-art { content: url("../assets/haitang/lady.webp"); width: 19%; height: auto; max-height: none; }
+#home .hub-unconf-title { font-family: var(--ht-song); }
+#home .hub-stage-btn.is-unconfigured .hub-micro-pill { white-space: nowrap; color: #53362f; background: #edc7bb; border: 1px solid #c8a480; }
+#home .hub-cockpit-seam { background: #e2d8be; }
+#home .hub-cockpit-dock { background: #f7f1e0; border: 1px solid #c9b48d; border-radius: .4rem; }
+#home .home-ops-notice:not([hidden]) { margin: .25rem 0; background: #f3efdd; border: 1px solid #d6c7a8; border-radius: .3rem; box-shadow: none; }
+#home .home-ops-notice-open { min-height: 2.3rem; }
+#home .home-ops-notice-title { font-family: var(--ht-song); }
+
+#home.service-home .hub-channel { margin-top: calc(5 * var(--ht-u)); border-radius: 0; background: var(--ht-paper); box-shadow: none; }
+#home.service-home .hub-sticky-head { padding-block: calc(2 * var(--ht-u)) 0; margin-bottom: 0; border-radius: 0; background: var(--ht-paper); }
+#home.service-home .hub-crown { flex-wrap: wrap; margin: 0; padding: 0 calc(7 * var(--ht-u)); min-height: calc(27 * var(--ht-u)); }
+#home.service-home .hub-crown :is(.hub-crown-chip,.hub-crown-link) { margin: 0; padding-block: 0; min-height: max(1.5rem,calc(27 * var(--ht-u))); }
+#home.service-home .hub-crown-actions { margin-inline-start: auto; }
+#home.service-home .hub-crown-title { font: 620 clamp(.85rem,4.1vw,1.32rem)/1.2 var(--ht-song); }
+#home .hub-crown-title::before { content: "「"; }
+#home .hub-crown-title::after { content: "」"; }
+#home.service-home .hub-crown-chip-face, #home.service-home .hub-crown-link {
+  padding-inline: .15em; border: 0; background: none; box-shadow: none;
+  color: var(--ht-ink); font: 600 var(--ht-label)/1 var(--ht-song);
+}
+#home.service-home .hub-live-pill { background: #d8e4d5; color: #476c58; }
+#home.service-home .hub-seg-bar {
+  display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: calc(3 * var(--ht-u)); align-items: start;
+  padding: 0 calc(10 * var(--ht-u)); margin-bottom: calc(-4 * var(--ht-u)); border-radius: 0; background: none;
+}
+#home.service-home .hub-seg-btn {
+  height: auto; min-height: max(1.65rem,calc(32 * var(--ht-u))); padding: 0 .03rem calc(3 * var(--ht-u)); gap: .12em;
+  border: 0; border-radius: 0; box-shadow: none; background: url("../assets/haitang/petal.svg") center / 100% 100% no-repeat;
+  color: var(--ht-ink); font: 580 var(--ht-label)/1 var(--ht-song);
+}
+#home.service-home .hub-seg-btn[aria-pressed="true"] { background: transparent url("../assets/haitang/petal-current.svg") center / 100% 100% no-repeat; box-shadow: none; color: #fff4de; }
+#home.service-home .hub-seg-btn i { font: 600 .8em/1 var(--ht-song); }
+#home.service-home .hub-feed {
+  position: relative; padding: .44rem max(.55rem,2.6%) .65rem; border-block: 2px solid #c2a275;
+  background: linear-gradient(90deg,#e8e4ce,#efeede 49%,#e1e5d1);
+}
+#home .hub-feed::before, #home .hub-feed::after {
+  content: ""; position: absolute; pointer-events: none; inset: -.24rem auto 0 0; width: calc(10 * var(--ht-u));
+  border: 1px solid #b89c75; border-radius: .32rem .32rem .2rem .2rem; background: linear-gradient(90deg,#c5b38e,#f3e7cb 46%,#beac88);
+}
+#home .hub-feed::after { inset-inline: auto 0; }
+#home .hub-feed .hub-spotlight { background: transparent; border: 0; border-radius: 0; box-shadow: none; }
+#home .hub-feed .hub-spot-clay { display: none; }
+#home .hub-feed .hub-spot-cta-face { background: #a84653; box-shadow: inset 0 1px #d6918d; color: #fff8ed; }
+#home .hub-feed .hub-spot-orb { background: #f1ecda; box-shadow: inset 0 0 0 1px #cbb68e; }
+#home .hub-feed :is(.hub-ed-sheet,.hub-empty-stage,.hub-gauge-card,.hub-stage-hero) { background-color: #fcf9edf2; border-color: #d2c3a5; }
+
+.native-app #primary-navigation.budget-nav:not([hidden]) {
+  display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); align-items: end; contain: none; overflow: visible;
+  width: 100%; max-width: none; height: var(--budget-nav-height); bottom: 0; padding: 0 .12rem;
+  border: 0; border-top: max(2px,calc(3 * var(--ht-u))) solid #c4ab81; border-radius: .92rem .92rem 0 0;
+  background: radial-gradient(ellipse at 10% 100%,#f4d9cb 0,transparent 22%),linear-gradient(#e6eee1,#dce9de 58%,#c6d9ce);
+  box-shadow: inset 0 1px #f9f5e0,0 -1px 3px #856f514d; backdrop-filter: none; -webkit-backdrop-filter: none;
+}
+#primary-navigation[hidden] { display: none; }
+#primary-navigation.budget-nav .nav-item {
+  min-width: 0; min-height: 44px; width: 100%; height: 100%; border-radius: 0; color: var(--ht-ink);
+  background: none; box-shadow: none; font: 650 var(--ht-label)/1.15 var(--ht-song);
+}
+#primary-navigation .nav-item[aria-current="page"] { color: #913e43; }
+#primary-navigation.budget-nav .nav-face, #primary-navigation.budget-nav #manual-add .nav-face {
+  position: absolute; inset: auto 0 calc(3 * var(--ht-u)); display: flex; flex-direction: column; align-items: center;
+  gap: calc(1 * var(--ht-u)); width: 100%; height: auto; margin: 0; transform: none;
+  background: transparent; border: 0; border-radius: 0; box-shadow: none;
+}
+#primary-navigation.budget-nav .nav-face > span {
+  margin: 0; padding: 0; opacity: 1; clip-path: none; font: inherit; color: inherit; line-height: 1.2;
+}
+#primary-navigation .budget-icon {
+  width: calc(42 * var(--ht-u)); height: calc(35 * var(--ht-u)); fill: none; stroke: none; filter: none; transform: none;
+}
+#primary-navigation .nav-item[aria-current]::before, #primary-navigation .nav-face::before { content: none; }
+#primary-navigation.budget-nav #manual-add { height: calc(100% + 17 * var(--ht-u)); }
+#primary-navigation.budget-nav #manual-add .budget-icon { width: calc(56 * var(--ht-u)); height: calc(56 * var(--ht-u)); overflow: visible; }
+
+@media (max-width: 360px) {
+  #home .hub-services .hub-label { font-size: .64rem; }
+  #home .hub-quick-rail { margin-inline: calc(6 * var(--ht-u)); gap: calc(4 * var(--ht-u)); }
+  #home .hub-rail-face { padding-inline: .35em; }
+  #home .hub-stage-btn { padding-inline: 8% 5%; }
+  #home .hub-hero-figure.is-long { font-size: 1rem; }
+  #home .hub-ruler-wrap { margin-inline: 18% 20%; }
+  #home .hub-story-row { margin-inline: 2%; }
+  #home.service-home .hub-seg-btn { font-size: .66rem; }
+}

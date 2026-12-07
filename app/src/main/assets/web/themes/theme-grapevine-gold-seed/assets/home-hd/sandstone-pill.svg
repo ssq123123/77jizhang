@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 44" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="spFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbf0dc"/>
+      <stop offset="55%" stop-color="#f3dfbe"/>
+      <stop offset="100%" stop-color="#e5caa0"/>
+    </linearGradient>
+    <linearGradient id="spRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d7a253"/>
+      <stop offset="100%" stop-color="#966221"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="217" height="41" rx="20.5" fill="url(#spFill)" stroke="url(#spRim)" stroke-width="2"/>
+  <rect x="4" y="4" width="212" height="36" rx="18" fill="none" stroke="#fff9eb" stroke-opacity="0.85" stroke-width="1.1"/>
+</svg>

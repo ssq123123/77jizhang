@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 152" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wb-amb-main" x1="0" y1="0" x2=".75" y2="1">
+      <stop offset="0" stop-color="#f9c23c"/>
+      <stop offset=".5" stop-color="#f1ab20"/>
+      <stop offset="1" stop-color="#df9312"/>
+    </linearGradient>
+    <linearGradient id="wb-amb-bevel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe699" stop-opacity=".92"/>
+      <stop offset=".7" stop-color="#f4b126" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#9e6206" stop-opacity=".55"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer chamfered RX-78-2 yellow-amber armor plate -->
+  <path d="M16 2.2 H152 L165.8 16 V136 L152 149.8 H16 L2.2 136 V16 Z" fill="url(#wb-amb-main)" stroke="#1b222d" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M17 4.6 H151 L163.4 17 V135 L151 147.4 H17 L4.6 135 V17 Z" fill="none" stroke="url(#wb-amb-bevel)" stroke-width="2"/>
+  <!-- Left & right recessed amber side notches -->
+  <path d="M2.6 41 L11 48 V104 L2.6 111 Z" fill="#cf830e" stroke="#3b2605" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M165.4 41 L157 48 V104 L165.4 111 Z" fill="#cf830e" stroke="#3b2605" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Inner recessed octagonal armor panel line -->
+  <path d="M27 12 H141 L155 26 V126 L141 140 H112 L106 145 H62 L56 140 H27 L13 126 V26 Z" fill="none" stroke="#b9740a" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M28 13.5 H140 L153.5 27 V125" fill="none" stroke="#ffdf85" stroke-width="1" opacity=".75"/>
+  <!-- 4 Corner Rivets -->
+  <g fill="#8c5808" stroke="#231a08" stroke-width="1.4">
+    <circle cx="15.5" cy="15.5" r="3.8"/>
+    <circle cx="152.5" cy="15.5" r="3.8"/>
+    <circle cx="15.5" cy="136.5" r="3.8"/>
+    <circle cx="152.5" cy="136.5" r="3.8"/>
+  </g>
+  <g fill="#ffe49c">
+    <circle cx="14.5" cy="14.5" r="1.1"/>
+    <circle cx="151.5" cy="14.5" r="1.1"/>
+    <circle cx="14.5" cy="135.5" r="1.1"/>
+    <circle cx="151.5" cy="135.5" r="1.1"/>
+  </g>
+</svg>

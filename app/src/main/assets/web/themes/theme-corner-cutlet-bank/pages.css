@@ -1,0 +1,136 @@
+/* Use the actual tab folder, ledger rows and voucher. The binding is decoration,
+   not another header inside the scrollable transaction list. */
+html[data-ledger-theme="theme-corner-cutlet-bank"] :is(.ledger-window,.manual-folder) {
+  --folder-desk: #f6eddf; --folder-paper: var(--cutlet-paper); --folder-stock: #f2d6c9;
+  --folder-backing-deep: #cab094; --folder-backing-mid: #efdec9; --folder-tear-dash: #c8a88b;
+  --folder-accent: #9d4833; --folder-row-rule: #e5d6c8; --folder-day-rule: #d5beaa;
+}
+.ledger-window #ledger[data-direction="income"] {--folder-stock: #dfead9; --folder-backing-mid: #e9eee0; --folder-accent: #3c6449}
+#ledger .ledger-scroll {background: var(--cutlet-cloth)}
+#ledger .ledger-paper {
+  border-color: var(--cutlet-rule);
+  background: linear-gradient(to right,transparent .38rem,var(--cutlet-paper) .38rem),var(--cutlet-gingham),#fff1df;
+  box-shadow: inset .05rem 0 #e8cec1,0 .16rem .48rem #765b3d23;
+}
+.ledger-window #ledger:not(.expense-detail) .ledger-masthead-wrap {
+  background: var(--cutlet-stitch) left bottom / auto 1px repeat-x,
+    linear-gradient(90deg,transparent 4%,#fffaf3eb 24%,#fffaf3f5 72%,#fffaf3b3),var(--cutlet-fiber);
+  border-block-end: 1px dashed var(--cutlet-thread);
+}
+#ledger .ledger-day-header {border-block-end: 1px dashed var(--cutlet-rule); color: var(--cutlet-muted)}
+#ledger .transaction.entry {font-variant-numeric: tabular-nums}
+#ledger .category-icon.category-art {border-radius: 0; background: none; box-shadow: none}
+#ledger .category-art img {object-fit: contain}
+img.category-image[src*="/theme-corner-cutlet-bank/assets/category-icons/"] {border-radius: 0}
+#ledger .empty-state {padding-block: 1.85rem 1.6rem}
+#ledger .empty-state::before {
+  position: static; display: block; content: ""; inline-size: 4.3rem; block-size: 3.3rem;
+  margin: 0 auto .45rem; border: 0; border-radius: 0; box-shadow: none;
+  background: url('assets/objects/bear.webp') center / contain no-repeat;
+}
+#ledger :is(.month-stepper-capsule,#ledger-book-chip,#ledger-stats,.ledger-batch-head-btn,.search-field) {
+  border-color: var(--cutlet-edge); background-color: var(--cutlet-paper); box-shadow: inset 0 0 0 .1rem #fff8ed;
+}
+#ledger :is(.ledger-batch-strip,.ledger-batch-bar) {border-color: var(--cutlet-rule); background: #f6eadc}
+#record-panel {background: var(--cutlet-cloth)}
+#record-panel .record-paper.voucher-card {
+  border: 1px solid var(--cutlet-edge); border-radius: .9rem;
+  background: var(--cutlet-stitch) left .55rem top .35rem / auto 1px repeat-x, var(--cutlet-paper);
+  box-shadow: inset .16rem 0 #f0d6c9,var(--t2-shadow-soft);
+}
+#record-panel .voucher-status-stamp {background: #fff5e7; color: #875436; border: 1px dashed #b18868}
+#record-panel :is(.voucher-note-row,.record-extensions-hub,.record-quiet-footer) {border-color: var(--cutlet-rule)}
+#record-panel .record-topbar,#import .confirm-card {background: var(--cutlet-cloth); border-color: var(--cutlet-rule)}
+#import .record-hero {background: linear-gradient(105deg,#fffaf0 48%,#fffaf0bb),url('assets/objects/reimburse.webp') right .25rem center / auto 95% no-repeat,#fff6e8}
+
+/* Chapters keep the original hero art slots, field semantics and list density. */
+#plans .plan-section > .budget-heading {border-block-end: 1px dashed var(--cutlet-thread)}
+#plans .plan-section > .budget-heading h2 {color: var(--cutlet-ink)}
+#plans :is(.plan-pill,.plan-heading-actions button) {border-color: var(--cutlet-edge); color: #724c35; background: #fff8eb}
+#plans :is(.plan-unpaid-empty,.plan-goal,.plan-subscription-summary,.plan-preset-card),#wish-archive .wish-archive-card {
+  background: var(--cutlet-cloth); border: 1px solid var(--cutlet-rule); box-shadow: var(--cutlet-seam-shadow);
+}
+#plans .plan-calendar,#plans .plan-jar {object-fit: contain; filter: none}
+#plans #plan-unpaid-empty {
+  background: linear-gradient(to bottom,transparent .32rem,var(--cutlet-paper) .32rem),var(--cutlet-gingham),#f9eee3;
+}
+#plans .plan-presets button > span[aria-hidden] {
+  display: inline-block; width: 1.28rem; height: 1.28rem; vertical-align: middle; font-size: 0;
+  background: var(--cutlet-preset) center / contain no-repeat;
+}
+#plans .plan-presets button[onclick*="'rent'"] {--cutlet-preset: url('assets/category-icons/rent.png')}
+#plans .plan-presets button[onclick*="'utilities'"] {--cutlet-preset: url('assets/category-icons/power-bill.png')}
+#plans .plan-presets button[onclick*="'phone'"] {--cutlet-preset: url('assets/category-icons/phone.png')}
+#plans .plan-presets button[onclick*="'internet'"] {--cutlet-preset: url('assets/category-icons/internet.png')}
+#plans .plan-presets button[onclick*="'subscription'"] {--cutlet-preset: url('assets/category-icons/subscription.png')}
+#goal-editor .wish-postcard,#payment-editor .wish-postcard,#goal-detail :is(.wish-detail-overview,.wish-detail-history),
+#wish-savings .ws-vault-sheet,#wish-savings .ws-wish-card,#payment-plans .pp-cockpit-card,#budget-center .bc-hero-card,
+#shared-aa .aa-hero-sheet,#reimbursements .rb-folio,#credit-cycles .cc-repay-card-summary,#installments .ia-detail-card {
+  border: 1px solid var(--cutlet-edge); background-color: var(--cutlet-paper); box-shadow: var(--cutlet-seam-shadow);
+}
+#budget-center .bc-hero-stage,#cashflow-calendar .cc-stage-hero {
+  background: var(--cutlet-stitch) left bottom / auto 1px repeat-x,linear-gradient(115deg,#e9eede,#fff9e9);
+}
+#budget-center .bc-hero-top.is-over {background: #fce3d7; color: var(--t2-danger-ink)}
+#budget-center .bc-pocket-card,#payment-plans .pp-row,#plans .pp-row {border-color: var(--cutlet-rule)}
+#ledger-books .ca-gb-cover,#reimbursements .rb-folio-top,#shared-aa .aa-ticket-head,
+#social-ledger .sl-empty-stage,#gear-studio .gs-empty-stage,#cooling-pool .cp-onboard-card {
+  background: var(--cutlet-stitch) left .28rem top .28rem / auto 1px repeat-x,var(--cutlet-cloth);
+  border-color: var(--cutlet-edge);
+}
+#active-hub .ah-pano-hero,#pending-hub .ph-clay-hero,#installments .ia-hero-card,#credit-cycles .cc-hero-card {
+  border-color: var(--cutlet-edge); background-color: var(--cutlet-paper); box-shadow: var(--cutlet-seam-shadow);
+}
+#goal-detail progress::-webkit-progress-bar {background: var(--t2-well)}
+#goal-detail progress::-webkit-progress-value {background: repeating-linear-gradient(90deg,#95b99a 0 .39rem,#d5e5c9 .39rem .48rem)}
+#assets :is(.assets-overview,.assets-empty-card),#asset-checkup :is(.asset-checkup-card,.asset-checkup-queue-card,.checkup-top-card),
+#account-add :is(.account-add-card,.account-add-balance-card),#asset-review-editor :is(.account-add-card,.account-add-balance-card) {
+  background: var(--cutlet-cloth); border-color: var(--cutlet-edge); box-shadow: var(--cutlet-seam-shadow);
+}
+#assets .assets-overview-lead {border-block-end: 1px dashed var(--cutlet-thread)}
+#assets .assets-art-cluster img {object-fit: contain; filter: none}
+#stats :is(.stats-overview,.stats-card),#expense-category :is(.expense-category-summary,.expense-category-tools),
+#trend :is(.trend-card,.trend-header),#monthly-review .mr2-card,#annual-bill .ab-sheet-card {
+  border-color: var(--cutlet-edge); background-color: var(--cutlet-paper); box-shadow: var(--t2-shadow-soft);
+}
+#stats .stats-ranking,#trend .trend-weeks,#expense-category .expense-category-breakdown {border-block-start: 1px dashed var(--cutlet-thread)}
+
+#settings .profile-account {
+  border: 1px solid var(--cutlet-edge);
+  background: var(--cutlet-stitch) left bottom .28rem / auto 1px repeat-x,
+    linear-gradient(90deg,#fffaf4 37%,#fff9efcf 68%,#fcf1dfb0),url('assets/objects/companions.webp') right .7rem center / auto 50% no-repeat,#f9eddc;
+  box-shadow: var(--cutlet-seam-shadow);
+}
+#settings .profile-section {background: var(--cutlet-paper); border: 1px solid var(--cutlet-rule); box-shadow: var(--cutlet-seam-shadow)}
+#settings .profile-tool {border-color: var(--cutlet-rule)}
+#settings #profile-theme > span:not(.profile-tool-tail) {white-space: nowrap; flex-shrink: 0}
+#settings #profile-theme .profile-tool-tail {min-width: 0; flex-shrink: 1; overflow: hidden}
+#settings #profile-theme-name {min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis}
+#settings .profile-icon.cutlet-menu-icon {padding: 0; background: none; border: 0; border-radius: 0; box-shadow: none; object-fit: contain}
+#settings .profile-avatar {background: #fbecd9; border: 1px dashed var(--cutlet-thread); object-fit: contain}
+#theme-preview .theme-preview-stage,#themes .t2-ts-card,#account-profile .account-profile-membership,
+#vip-benefits .vip-card,#vip-plans .vip-plan {border-color: var(--cutlet-edge); background-color: var(--cutlet-paper)}
+#account-profile .account-vip-card {background-image: url('assets/vip-damask.svg')}
+#global-search :is(.gs-input-shell,.gs-peek-card),#bill-search :is(.bs-ask-hero,.bs-matrix-card,.bs-foot-card),
+#backup-center .import-hero-stage,#smart-entry :is(.se-maker-card,.se-parsed-hero),#help-feedback .hf-hero-card,
+#recognition-settings .sc-bento-card,#privacy-lock .privacy-hero-card,#data-privacy .dp-hero-card {
+  border-color: var(--cutlet-edge); background-color: var(--cutlet-paper); box-shadow: var(--cutlet-seam-shadow);
+}
+#global-search .gs-input-shell {border-style: dashed; background: #fffbf4}
+#home .hub-error,#plans #plans-error:not([hidden]) {
+  display: flex; align-items: center; justify-content: space-between; gap: .6rem;
+  padding: .56rem .68rem .56rem 3.3rem; border: 1px dashed #b99579; border-radius: .88rem;
+  background: #fff8ec url('assets/objects/bear.webp') .55rem center / 2.15rem auto no-repeat;
+  color: var(--t2-danger-ink);
+}
+#home .hub-error button,#plans #plans-error > button {
+  flex: none; min-height: 2.75rem; padding-inline: .65rem; color: #86422e;
+  border-radius: .8rem; background: #f9e8dc; font-weight: 650;
+}
+/* Little swatches identify pages with static headings, without reducing a toolbar's button widths. */
+@media (min-width: 375px) {
+  :is(#plans,#ledger-books,#global-search,#active-hub,#payment-plans,#data-privacy,#about-app) > header h1::before {
+    content: ""; display: inline-block; vertical-align: -.22em; width: 1.2em; height: 1.15em;
+    margin-inline-end: .24em; background: var(--cutlet-glyph) center / contain no-repeat;
+  }
+}

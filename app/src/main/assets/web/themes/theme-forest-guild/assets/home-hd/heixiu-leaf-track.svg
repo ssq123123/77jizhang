@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 568 64">
+  <defs>
+    <linearGradient id="hlGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9be05e"/>
+      <stop offset="55%" stop-color="#68bc43"/>
+      <stop offset="100%" stop-color="#3f8f32"/>
+    </linearGradient>
+    <linearGradient id="hlMuted" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dde0d1"/>
+      <stop offset="100%" stop-color="#c2c7b5"/>
+    </linearGradient>
+    <!-- Reusable Green Leaf -->
+    <g id="leafGreen">
+      <path d="M2,18 C12,6 32,2 56,5 C48,17 31,24 10,22 C5,21 2,20 2,18 Z"
+            fill="url(#hlGreen)" stroke="#275c21" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M5,18 C20,14 36,10 52,7" fill="none" stroke="#275c21" stroke-width="1.3" stroke-linecap="round"/>
+    </g>
+    <!-- Reusable Remaining Muted Leaf -->
+    <g id="leafGray">
+      <path d="M2,18 C12,6 32,2 56,5 C48,17 31,24 10,22 C5,21 2,20 2,18 Z"
+            fill="url(#hlMuted)" stroke="#7c8270" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M5,18 C20,14 36,10 52,7" fill="none" stroke="#7c8270" stroke-width="1.2" stroke-linecap="round"/>
+    </g>
+    <!-- Reusable Cute Round Black Heixiu Sprite -->
+    <g id="heixiu">
+      <!-- Tiny feet/arms -->
+      <ellipse cx="-6" cy="9" rx="2.6" ry="1.8" fill="#1d221e"/>
+      <ellipse cx="6" cy="9" rx="2.6" ry="1.8" fill="#1d221e"/>
+      <ellipse cx="-10" cy="2" rx="2.3" ry="1.6" transform="rotate(-25 -10 2)" fill="#1d221e"/>
+      <ellipse cx="10" cy="1" rx="2.3" ry="1.6" transform="rotate(25 10 1)" fill="#1d221e"/>
+      <!-- Round soot-black body -->
+      <circle cx="0" cy="0" r="10.2" fill="#1e2320" stroke="#101412" stroke-width="1.2"/>
+      <!-- Cute glossy highlight & vertical oval white eyes -->
+      <ellipse cx="-3.5" cy="-4.5" rx="2.2" ry="1.1" transform="rotate(-22 -3.5 -4.5)" fill="#48524c" opacity="0.7"/>
+      <ellipse cx="-3.1" cy="-0.3" rx="2.0" ry="3.1" fill="#ffffff"/>
+      <ellipse cx="3.3" cy="-0.3" rx="2.0" ry="3.1" fill="#ffffff"/>
+    </g>
+  </defs>
+
+  <!-- 8 Stepping Leaves (6 Active Green + 2 Remaining Muted) -->
+  <use href="#leafGreen" x="4"   y="36"/>
+  <use href="#leafGreen" x="74"  y="36"/>
+  <use href="#leafGreen" x="144" y="36"/>
+  <use href="#leafGreen" x="214" y="36"/>
+  <use href="#leafGreen" x="284" y="36"/>
+  <use href="#leafGreen" x="354" y="36"/>
+  <use href="#leafGray"  x="426" y="37"/>
+  <use href="#leafGray"  x="496" y="37"/>
+
+  <!-- Curved Dashed Hopping Arcs + Tiny Arrowheads Between Leaves -->
+  <g fill="none" stroke="#3c372c" stroke-width="1.9" stroke-linecap="round">
+    <path d="M50,24 Q72,11 88,26" stroke-dasharray="4.5 4"/>
+    <path d="M84,26 L89,27 L88,21"/>
+
+    <path d="M120,22 Q142,10 158,25" stroke-dasharray="4.5 4"/>
+    <path d="M154,25 L159,26 L158,20"/>
+
+    <path d="M190,22 Q212,10 228,25" stroke-dasharray="4.5 4"/>
+    <path d="M224,25 L229,26 L228,20"/>
+
+    <path d="M260,22 Q282,10 298,25" stroke-dasharray="4.5 4"/>
+    <path d="M294,25 L299,26 L298,20"/>
+
+    <path d="M330,22 Q352,10 368,25" stroke-dasharray="4.5 4"/>
+    <path d="M364,25 L369,26 L368,20"/>
+  </g>
+
+  <!-- 6 Cute Hopping Black Heixiu Sprites -->
+  <use href="#heixiu" x="35"  y="27"/>
+  <use href="#heixiu" x="105" y="23"/>
+  <use href="#heixiu" x="175" y="22"/>
+  <use href="#heixiu" x="245" y="24"/>
+  <use href="#heixiu" x="315" y="23"/>
+  <use href="#heixiu" x="385" y="27"/>
+</svg>

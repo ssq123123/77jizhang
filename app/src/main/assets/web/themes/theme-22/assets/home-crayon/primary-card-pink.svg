@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 172">
+  <defs>
+    <radialGradient id="cardCreamP" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#fff8e8"/>
+      <stop offset="100%" stop-color="#f8ebd0"/>
+    </radialGradient>
+  </defs>
+  <rect x="7" y="18" width="158" height="149" rx="22" fill="rgba(110,78,45,0.12)"/>
+  <path d="M29,15 C68,14.5 110,14.2 143,15 C156,15.4 164.2,23.6 164.4,36.5 C164.7,74 164.3,115 163.9,145 C163.5,157.5 155.4,165.3 142.5,165.5 C104,165.9 64,166 29.5,165.3 C16.5,164.9 8.3,156.8 7.9,144 C7.4,108 7.7,70 8.1,36.5 C8.4,23.8 16.5,15.3 29,15 Z"
+        fill="url(#cardCreamP)" stroke="#261e1a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="12" y="19.5" width="148" height="141.5" rx="18" fill="none" stroke="#fffdf6" stroke-width="1.6" opacity="0.8"/>
+  <!-- Translucent strawberry-pink pastel washi tape strip at top center -->
+  <g transform="rotate(1.8 86 15)">
+    <path d="M46,4 L126,4 L123.5,9 L126.5,14 L124,19 L127,24 L124.5,28 L46,28 L48.5,23.5 L45,18.5 L48.5,13.5 L45.5,8.5 Z"
+          fill="#f792b7" fill-opacity="0.85" stroke="#df6f98" stroke-width="1.1" stroke-linejoin="round"/>
+    <path d="M52,9 L62,24 M68,7 L78,25 M85,7 L95,25 M102,7 L112,24 M116,8 L121,19"
+          stroke="#ffc4da" stroke-width="2" stroke-linecap="round" opacity="0.58"/>
+  </g>
+</svg>

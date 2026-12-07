@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 716 72" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="kraft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ebd1aa"/>
+      <stop offset="52%" stop-color="#dec094"/>
+      <stop offset="100%" stop-color="#cca878"/>
+    </linearGradient>
+    <pattern id="tapeHz" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+      <rect width="20" height="20" fill="#f0c414"/>
+      <rect width="10" height="20" fill="#17191f"/>
+    </pattern>
+    <radialGradient id="eggGlow" cx="38%" cy="34%" r="62%">
+      <stop offset="0%" stop-color="#fff49c"/>
+      <stop offset="45%" stop-color="#ff9e19"/>
+      <stop offset="88%" stop-color="#ea5408"/>
+      <stop offset="100%" stop-color="#b83604"/>
+    </radialGradient>
+    <clipPath id="kraftClip">
+      <rect x="2" y="2" width="712" height="68" rx="10"/>
+    </clipPath>
+  </defs>
+  <rect x="2" y="2" width="712" height="68" rx="10" fill="url(#kraft)" stroke="#231c15" stroke-width="2.5"/>
+  <rect x="4.5" y="4.5" width="707" height="63" rx="8" fill="none" stroke="#f8e7cc" stroke-opacity="0.6" stroke-width="1.2"/>
+
+  <!-- Subtle kraft grain lines -->
+  <g stroke="#9c7548" stroke-opacity="0.22" stroke-width="1">
+    <line x1="16" y1="22" x2="700" y2="22"/>
+    <line x1="16" y1="51" x2="700" y2="51"/>
+  </g>
+
+  <!-- Corner diagonal hazard tape strips & golden salmon eggs -->
+  <g clip-path="url(#kraftClip)">
+    <polygon points="0,42 64,14 70,28 0,58" fill="url(#tapeHz)"/>
+    <polygon points="646,14 716,42 716,58 640,28" fill="url(#tapeHz)"/>
+  </g>
+
+  <!-- Left Golden Salmon Egg -->
+  <g transform="translate(52,37)">
+    <ellipse cx="0" cy="0" rx="16.5" ry="18.5" transform="rotate(-14)" fill="url(#eggGlow)" stroke="#8c2b04" stroke-width="1.5"/>
+    <circle cx="-2" cy="2" r="5.5" fill="#ff3d00" opacity="0.55"/>
+    <ellipse cx="-5.5" cy="-6.5" rx="5.5" ry="3.2" transform="rotate(-28 -5.5 -6.5)" fill="#ffffff" opacity="0.78"/>
+  </g>
+
+  <!-- Right Golden Salmon Egg -->
+  <g transform="translate(664,37)">
+    <ellipse cx="0" cy="0" rx="16.5" ry="18.5" transform="rotate(-12)" fill="url(#eggGlow)" stroke="#8c2b04" stroke-width="1.5"/>
+    <circle cx="-2" cy="2" r="5.5" fill="#ff3d00" opacity="0.55"/>
+    <ellipse cx="-5.5" cy="-6.5" rx="5.5" ry="3.2" transform="rotate(-28 -5.5 -6.5)" fill="#ffffff" opacity="0.78"/>
+  </g>
+</svg>

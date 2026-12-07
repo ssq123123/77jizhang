@@ -1,0 +1,17 @@
+#theme-list .jx-card {
+  position:relative; isolation:isolate; display:grid; grid-template-columns:minmax(0,1fr) 31%; align-items:center;
+  padding:.9rem 1.12rem; border-radius:1.25rem; border:1px solid #ccb38a; text-align:start;
+  background:linear-gradient(110deg,#fffdf9fa,#fffaf2d9 57%,#f9e4c23a),#f9e3dc url('assets/eaves.webp') center 30% / cover;
+  box-shadow:inset 0 0 0 .17rem #fff,0 .15rem .45rem #67544422; color:#253c5e; overflow:hidden;
+}
+#theme-list .jx-card-copy {display:grid;justify-items:start;min-width:0;gap:.21rem}
+#theme-list .jx-card-copy small {font-size:.73rem;letter-spacing:.12em;color:#76572b}
+#theme-list .jx-card-copy strong {color:#223b5c;font-size:1.12rem;line-height:1.35}
+#theme-list .jx-card-copy b {font-size:.7rem;color:#8d351c;background:#ffead7;border:1px solid #e4c8a6;border-radius:2rem;padding:.1em .62em}
+#theme-list .jx-card-copy [hidden]{display:none}
+#theme-list .jx-card img {display:block;width:100%;height:4.9rem;object-fit:contain}
+#theme-list .jx-card:focus-visible {outline:2px solid #264b79}
+#theme-preview[data-preview-theme="theme-34"] .t2-stage-aura {background:#f9e4db url('assets/eaves.webp') center top/cover}
+.jx-widget-swatch {background:linear-gradient(120deg,#224978 0 33%,#fffdfa 34% 64%,#d3a252 65%)}
+#t2-widget-wallpaper[data-preview-skin="juxialou_chef"] :is(.t2-w-4x2,.t2-w-2x2,.t2-w-4x1) {background:#fffcfa url('assets/cloud-rim.svg') right bottom / auto 53% no-repeat;border:1px solid #c89c58;box-shadow:inset 0 0 0 .14rem white}
+#t2-widget-wallpaper[data-preview-skin="juxialou_chef"] .t2-w-plus-orb {background:transparent url('assets/objects/plus.webp') center/contain no-repeat;color:transparent;box-shadow:none}

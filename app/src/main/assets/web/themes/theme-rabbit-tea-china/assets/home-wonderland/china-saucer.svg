@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 186">
+  <defs>
+    <radialGradient id="cs_rim" cx="42%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#C8DCF0"/>
+      <stop offset="48%" stop-color="#8EB0D1"/>
+      <stop offset="85%" stop-color="#6489AF"/>
+      <stop offset="100%" stop-color="#486B91"/>
+    </radialGradient>
+    <radialGradient id="cs_well" cx="46%" cy="40%" r="62%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="68%" stop-color="#FAF3E6"/>
+      <stop offset="100%" stop-color="#E4D6C0"/>
+    </radialGradient>
+    <linearGradient id="cs_gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF5C4"/>
+      <stop offset="32%" stop-color="#DBA643"/>
+      <stop offset="68%" stop-color="#8D5E13"/>
+      <stop offset="100%" stop-color="#F4D17A"/>
+    </linearGradient>
+  </defs>
+  <!-- 12-Lobed Scalloped Wedgwood Powder-Blue & Gold-Rimmed Bone-China Saucer -->
+  <path d="M96 5
+           C110 5, 118 11, 130 10 C144 9, 154 17, 162 29
+           C174 37, 182 47, 181 61 C180 73, 187 81, 187 93
+           C187 105, 180 113, 181 125 C182 139, 174 149, 162 157
+           C154 169, 144 177, 130 176 C118 175, 110 181, 96 181
+           C82 181, 74 175, 62 176 C48 177, 38 169, 30 157
+           C18 149, 10 139, 11 125 C12 113, 5 105, 5 93
+           C5 81, 12 73, 11 61 C10 47, 18 37, 30 29
+           C38 17, 48 9, 62 10 C74 11, 82 5, 96 5 Z"
+        fill="url(#cs_rim)" stroke="url(#cs_gold)" stroke-width="3.4" stroke-linejoin="round"/>
+  <!-- Inner Gilded Filigree Bead Ring -->
+  <circle cx="96" cy="93" r="80" fill="none" stroke="#FFF4C2" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.72"/>
+  <!-- White Jasperware Floral Relief Motif Around the Powder-Blue Rim -->
+  <g fill="#FFFDF9" opacity="0.88">
+    <circle cx="96" cy="19" r="5"/><circle cx="87" cy="21" r="2.8"/><circle cx="105" cy="21" r="2.8"/>
+    <circle cx="149" cy="40" r="4.8"/><circle cx="142" cy="34" r="2.6"/><circle cx="155" cy="47" r="2.6"/>
+    <circle cx="171" cy="93" r="5"/><circle cx="169" cy="84" r="2.8"/><circle cx="169" cy="102" r="2.8"/>
+    <circle cx="149" cy="146" r="4.8"/><circle cx="155" cy="139" r="2.6"/><circle cx="142" cy="152" r="2.6"/>
+    <circle cx="43" cy="146" r="4.8"/><circle cx="37" cy="139" r="2.6"/><circle cx="50" cy="152" r="2.6"/>
+    <circle cx="21" cy="93" r="5"/><circle cx="23" cy="84" r="2.8"/><circle cx="23" cy="102" r="2.8"/>
+    <circle cx="43" cy="40" r="4.8"/><circle cx="50" cy="34" r="2.6"/><circle cx="37" cy="47" r="2.6"/>
+  </g>
+  <!-- Fluted Ribbing Lines -->
+  <g stroke="#FFFFFF" stroke-width="1" opacity="0.38">
+    <line x1="96" y1="6" x2="96" y2="30"/><line x1="160" y1="30" x2="142" y2="47"/>
+    <line x1="186" y1="93" x2="162" y2="93"/><line x1="160" y1="156" x2="142" y2="139"/>
+    <line x1="32" y1="156" x2="50" y2="139"/><line x1="6" y1="93" x2="30" y2="93"/>
+    <line x1="32" y1="30" x2="50" y2="47"/>
+  </g>
+  <!-- Center Cream-White Bone-China Well with 24k Gold Inner Ring -->
+  <circle cx="96" cy="94" r="61" fill="url(#cs_well)" stroke="url(#cs_gold)" stroke-width="2.5"/>
+  <circle cx="96" cy="94" r="57" fill="none" stroke="#DFCEB4" stroke-width="0.9"/>
+</svg>

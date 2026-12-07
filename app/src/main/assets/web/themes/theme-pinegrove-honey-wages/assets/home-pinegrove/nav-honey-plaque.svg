@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 48" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="nhPlq" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF59D"/>
+      <stop offset="36%" stop-color="#FACC15"/>
+      <stop offset="76%" stop-color="#E5850B"/>
+      <stop offset="100%" stop-color="#A14605"/>
+    </linearGradient>
+  </defs>
+  <path d="M18,3 L150,3 C160,3 166,10 166,22 L165,33 C165,41 159,46 149,46 L19,46 C9,46 2,41 2,33 L3,22 C3,10 9,3 18,3 Z"
+        fill="url(#nhPlq)" stroke="#78350F" stroke-width="2.4"/>
+  <path d="M20,9 L148,9" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.82"/>
+</svg>

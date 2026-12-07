@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <radialGradient id="woodGrain" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#E7CCA3"/>
+      <stop offset="22%" stop-color="#F8EEDB"/>
+      <stop offset="62%" stop-color="#F2E2C6"/>
+      <stop offset="88%" stop-color="#E3CBA5"/>
+      <stop offset="100%" stop-color="#C4A173"/>
+    </radialGradient>
+    <linearGradient id="barkRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="45%" stop-color="#EAE2D5"/>
+      <stop offset="82%" stop-color="#CFC3B1"/>
+      <stop offset="100%" stop-color="#9E907D"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Peeling White Birch Bark Ring -->
+  <path d="M100 4 C132 3, 162 18, 180 43 L176 47 L184 51 C196 72, 198 102, 191 129 L186 131 L189 137 C177 166, 151 188, 118 195 L114 191 L109 196 C75 198, 42 184, 22 157 L26 152 L18 149 C4 124, 2 92, 12 64 L17 63 L15 57 C29 26, 62 5, 100 4 Z"
+        fill="url(#barkRim)" stroke="#5E5243" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <!-- Dark Charcoal Birch Bark Crevices Around Rim -->
+  <g stroke="#3A332B" stroke-width="2.6" stroke-linecap="round" opacity="0.78">
+    <path d="M56 14 L68 9"/><path d="M134 11 L148 18"/><path d="M182 68 L188 82"/>
+    <path d="M185 124 L179 138"/><path d="M138 186 L124 191"/><path d="M62 187 L48 180"/>
+    <path d="M12 126 L8 110"/><path d="M18 58 L26 44"/>
+  </g>
+
+  <!-- Inner Golden Cambium Ring & Sliced Birch Wood Face -->
+  <circle cx="100" cy="100" r="85" fill="#B5864D"/>
+  <circle cx="100" cy="100" r="82.5" fill="url(#woodGrain)" stroke="#9C7342" stroke-width="1.4"/>
+
+  <!-- Concentric Annual Growth Rings -->
+  <g fill="none" stroke="#C6A171" stroke-width="1.15" opacity="0.58">
+    <circle cx="100" cy="100" r="74"/>
+    <ellipse cx="100" cy="100" rx="65" ry="63.5" transform="rotate(14 100 100)"/>
+    <circle cx="100" cy="100" r="54"/>
+    <ellipse cx="100" cy="100" rx="44" ry="42.5" transform="rotate(-18 100 100)"/>
+    <circle cx="100" cy="100" r="33"/>
+    <circle cx="100" cy="100" r="22"/>
+    <circle cx="100" cy="100" r="11"/>
+  </g>
+  <!-- Subtle Radial Wood Pith Checks -->
+  <g stroke="#B8905E" stroke-width="1.1" stroke-linecap="round" opacity="0.45">
+    <line x1="100" y1="100" x2="152" y2="54"/>
+    <line x1="100" y1="100" x2="36" y2="128"/>
+    <line x1="100" y1="100" x2="118" y2="174"/>
+  </g>
+</svg>

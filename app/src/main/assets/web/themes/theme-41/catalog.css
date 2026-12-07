@@ -1,0 +1,21 @@
+#theme-list .tangerine-card {
+  display:flex;align-items:center;justify-content:space-between;position:relative;isolation:isolate;
+  min-inline-size:0;gap:.4rem;padding:.56rem .9rem .56rem 1.08rem;overflow:hidden;text-align:start;
+  border:1px solid #b8834b;border-radius:1.2rem;color:#223a41;
+  background:linear-gradient(94deg,#fffcf4 8%,#fff9ecfa 44%,#fff4d9b8 69%,#cadfcc3b),url('assets/deck.webp') center 58%/cover;
+  box-shadow:inset 0 0 0 .13rem #e3bf89;cursor:pointer;
+}
+.tangerine-card::after {content:"";position:absolute;pointer-events:none;inset:.12rem;border:.28rem solid transparent;border-image:url('assets/rope-rim.svg') 18 / .3rem round}
+.tangerine-card-copy {min-inline-size:0;display:grid;gap:.3rem}.tangerine-card-copy strong {font-size:1rem;line-height:1.35;}
+.tangerine-card-copy b {display:inline-block;border-radius:2em;background:#ffe7c2;color:#843e0d;padding:.13em .65em;font-size:.71rem}
+.tangerine-card-copy [hidden] {display:none}.tangerine-card>img {inline-size:32%;block-size:4.55rem;object-fit:contain}
+.tangerine-card:focus-visible {outline:2px solid #14657d;outline-offset:2px}
+.tangerine-skin-dot {background:linear-gradient(136deg,#2692b5 0 35%,#f5eee0 36% 52%,#fa992e 53%)}
+#theme-preview[data-preview-theme="theme-41"] {background:#eef6f6 url('assets/sea-chart.svg') repeat}
+#t2-widget-wallpaper[data-preview-skin="tangerine_treasury"] :is(.t2-w-4x2,.t2-w-2x2) {background:url('assets/sea-chart.svg') center/9rem,linear-gradient(140deg,#fffaf0,#f6f4e7 56%,#d3edf0);border:2px solid #c89d65}
+#t2-widget-wallpaper[data-preview-skin="tangerine_treasury"] .t2-w-plus-orb {background:transparent url('assets/objects/plus.webp') center/contain no-repeat;color:transparent;box-shadow:none}
+#t2-widget-wallpaper[data-preview-skin="tangerine_treasury"] [data-pin-widget="budget"] {background:linear-gradient(100deg,#fffbf1 28%,#fffaf0ce),url('assets/objects/hero.webp') right .4rem center/auto 84% no-repeat,#dfeff0}
+#t2-widget-wallpaper[data-preview-skin="tangerine_treasury"] .t2-w-quick-item img[src$="/dining.png"] {content:url('assets/category-icons/dining.png')}
+#t2-widget-wallpaper[data-preview-skin="tangerine_treasury"] .t2-w-quick-item img[src$="/coffee.png"] {content:url('assets/category-icons/coffee.png')}
+#t2-widget-wallpaper[data-preview-skin="tangerine_treasury"] .t2-w-quick-item img[src$="/metro.png"] {content:url('assets/category-icons/metro.png')}
+#t2-widget-wallpaper[data-preview-skin="tangerine_treasury"] .t2-w-quick-item img[src$="/online.png"] {content:url('assets/category-icons/online.png')}

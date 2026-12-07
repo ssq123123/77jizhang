@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="nanmuOuter" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c5b3e"/>
+      <stop offset="50%" stop-color="#5d412a"/>
+      <stop offset="100%" stop-color="#3f2b1b"/>
+    </linearGradient>
+    <linearGradient id="nanmuInner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8f6b4a"/>
+      <stop offset="100%" stop-color="#523823"/>
+    </linearGradient>
+    <radialGradient id="silkBack" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#fcf8ee"/>
+      <stop offset="72%" stop-color="#f4ebd8"/>
+      <stop offset="100%" stop-color="#e5d6ba"/>
+    </radialGradient>
+    <!-- Begonia quatrefoil (海棠花窗) outer & inner paths -->
+    <path id="begoniaOuter" d="M 66,14 A 36,36 0 0 1 100,26 A 36,36 0 0 1 134,14 A 52,52 0 0 1 186,66 A 36,36 0 0 1 174,100 A 36,36 0 0 1 186,134 A 52,52 0 0 1 134,186 A 36,36 0 0 1 100,174 A 36,36 0 0 1 66,186 A 52,52 0 0 1 14,134 A 36,36 0 0 1 26,100 A 36,36 0 0 1 14,66 A 52,52 0 0 1 66,14 Z"/>
+    <path id="begoniaMid" d="M 69,24 A 30,30 0 0 1 100,34 A 30,30 0 0 1 131,24 A 43,43 0 0 1 176,69 A 30,30 0 0 1 166,100 A 30,30 0 0 1 176,131 A 43,43 0 0 1 131,176 A 30,30 0 0 1 100,166 A 30,30 0 0 1 69,176 A 43,43 0 0 1 24,131 A 30,30 0 0 1 34,100 A 30,30 0 0 1 24,69 A 43,43 0 0 1 69,24 Z"/>
+    <clipPath id="clipMid">
+      <use href="#begoniaMid"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer carved nanmu wood quatrefoil moulding -->
+  <use href="#begoniaOuter" fill="url(#nanmuOuter)" stroke="#2b1c11" stroke-width="3"/>
+  <!-- Inner bevel highlight -->
+  <use href="#begoniaMid" fill="url(#silkBack)" stroke="#382516" stroke-width="2.5"/>
+
+  <!-- Suzhou lattice mullions (海棠十字锦格棂条) clipped inside window -->
+  <g clip-path="url(#clipMid)" stroke="#684a30" stroke-linecap="round">
+    <!-- Corner lattice grid lines in the 4 lobes -->
+    <g stroke-width="4.2">
+      <line x1="18" y1="54" x2="182" y2="54"/>
+      <line x1="18" y1="146" x2="182" y2="146"/>
+      <line x1="54" y1="18" x2="54" y2="182"/>
+      <line x1="146" y1="18" x2="146" y2="182"/>
+    </g>
+    <g stroke="#9b7855" stroke-width="1.2">
+      <line x1="18" y1="53" x2="182" y2="53"/>
+      <line x1="18" y1="145" x2="182" y2="145"/>
+      <line x1="53" y1="18" x2="53" y2="182"/>
+      <line x1="145" y1="18" x2="145" y2="182"/>
+    </g>
+    <!-- Small decorative corner fretwork crossbars -->
+    <g stroke-width="3.2">
+      <line x1="36" y1="18" x2="36" y2="54"/>
+      <line x1="164" y1="18" x2="164" y2="54"/>
+      <line x1="36" y1="146" x2="36" y2="182"/>
+      <line x1="164" y1="146" x2="164" y2="182"/>
+      <line x1="18" y1="36" x2="54" y2="36"/>
+      <line x1="146" y1="36" x2="182" y2="36"/>
+      <line x1="18" y1="164" x2="54" y2="164"/>
+      <line x1="146" y1="164" x2="182" y2="164"/>
+    </g>
+  </g>
+
+  <!-- Central spacious rounded-begonia silk aperture for primary icon -->
+  <rect x="44" y="44" width="112" height="112" rx="22" fill="url(#silkBack)" stroke="url(#nanmuInner)" stroke-width="5.5"/>
+  <rect x="48" y="48" width="104" height="104" rx="18" fill="none" stroke="#cbb898" stroke-width="1.2"/>
+  <use href="#begoniaMid" fill="none" stroke="#342113" stroke-width="2.2"/>
+</svg>

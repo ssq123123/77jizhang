@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 52" fill="none" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="honeyLiquid" x1="0" y1="4" x2="0" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF3A6"/>
+      <stop offset="30%" stop-color="#FFD954"/>
+      <stop offset="72%" stop-color="#F3A71E"/>
+      <stop offset="100%" stop-color="#D7800E"/>
+    </linearGradient>
+  </defs>
+  <!-- Main liquid honey bar + two cute golden drips at bottom-left -->
+  <path d="M16 4 H404 C412 4, 418 10, 418 18 C418 26, 412 32, 404 32 H66 C60 32, 58 36, 59 41 C60 46, 57 50, 52 50 C47 50, 45 45, 46 40 C47 35, 44 32, 38 32 C32 32, 30 37, 31 43 C32 48, 29 51, 24 51 C19 51, 17 47, 18 41 C19 35, 16 32, 13 31 C6 29, 2 24, 2 18 C2 10, 8 4, 16 4 Z"
+        fill="url(#honeyLiquid)" stroke="#7A440F" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Internal warm amber wave & bright white top specular reflection -->
+  <path d="M14 23 C85 18, 160 27, 240 21 C310 16, 365 25, 408 20" stroke="#DF8912" stroke-width="2.2" stroke-linecap="round" opacity="0.55"/>
+  <path d="M16 10 H398" stroke="#FFFDF0" stroke-width="3.4" stroke-linecap="round" opacity="0.9"/>
+</svg>

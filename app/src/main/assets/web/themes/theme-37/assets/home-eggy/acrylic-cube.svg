@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 125 110" fill="none">
+  <defs>
+    <linearGradient id="lid" x1="62.5" y1="2" x2="62.5" y2="15" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#edf3ff" stop-opacity=".86"/>
+      <stop offset="1" stop-color="#d4d7f7" stop-opacity=".68"/>
+    </linearGradient>
+    <linearGradient id="chamber" x1="62.5" y1="15" x2="62.5" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#dbe7ff" stop-opacity=".68"/>
+      <stop offset=".72" stop-color="#e4e1fd" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#f0deff" stop-opacity=".75"/>
+    </linearGradient>
+    <linearGradient id="sideL" x1="2" y1="55" x2="12" y2="55" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#bab5ec" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#e7ecff" stop-opacity=".34"/>
+    </linearGradient>
+    <linearGradient id="sideR" x1="113" y1="55" x2="123" y2="55" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e7ecff" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#bab5ec" stop-opacity=".58"/>
+    </linearGradient>
+    <linearGradient id="plinthTop" x1="62.5" y1="86" x2="62.5" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3e5ff"/>
+      <stop offset=".6" stop-color="#efd4ff"/>
+      <stop offset="1" stop-color="#e5bffb"/>
+    </linearGradient>
+    <linearGradient id="plinthFront" x1="62.5" y1="101" x2="62.5" y2="108.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fcedff"/>
+      <stop offset=".42" stop-color="#d7b8f6"/>
+      <stop offset="1" stop-color="#a88ce0"/>
+    </linearGradient>
+    <linearGradient id="glint" x1="22" y1="18" x2="88" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".46"/>
+      <stop offset=".45" stop-color="#fff" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Receding 3D Acrylic Top Lid -->
+  <path d="M12.5 2.2H112.5C114.2 2.2 115.6 3 116.5 4.3L122.6 13.4C123.3 14.5 122.5 15.8 121.2 15.8H3.8C2.5 15.8 1.7 14.5 2.4 13.4L8.5 4.3C9.4 3 10.8 2.2 12.5 2.2Z" fill="url(#lid)" stroke="#b6bce8" stroke-width="1.2"/>
+  <path d="M13 7.4H112L117.2 13.4H7.8L13 7.4Z" fill="#fff" fill-opacity=".26" stroke="#c8cdf2" stroke-width=".85"/>
+
+  <!-- Main Clear Acrylic Box Body -->
+  <rect x="2" y="14.2" width="121" height="94" rx="5.5" fill="url(#chamber)" stroke="#aba8e0" stroke-width="1.35"/>
+
+  <!-- Side Acrylic Walls & Inner Depth Lines -->
+  <path d="M2.7 15.2H12.2V90L3.4 101.5V16C3.4 15.5 3 15.2 2.7 15.2Z" fill="url(#sideL)"/>
+  <path d="M122.3 15.2H112.8V90L121.6 101.5V16C121.6 15.5 122 15.2 122.3 15.2Z" fill="url(#sideR)"/>
+  <line x1="12.2" y1="15.5" x2="12.2" y2="88.5" stroke="#b9b8e6" stroke-width=".9" stroke-opacity=".65"/>
+  <line x1="112.8" y1="15.5" x2="112.8" y2="88.5" stroke="#b9b8e6" stroke-width=".9" stroke-opacity=".65"/>
+
+  <!-- Diagonal Glass Reflection -->
+  <polygon points="18,16 44,16 14,68 14,42" fill="url(#glint)"/>
+  <polygon points="52,16 63,16 24,84 14,84" fill="url(#glint)" opacity=".65"/>
+
+  <!-- Pastel Pink-Lilac Display Plinth -->
+  <path d="M13.5 87.5H111.5C112.6 87.5 113.6 88.1 114.2 89L121.4 100.8H3.6L10.8 89C11.4 88.1 12.4 87.5 13.5 87.5Z" fill="url(#plinthTop)" stroke="#e9d2fc" stroke-width=".9"/>
+  <path d="M2.7 101H122.3V103.5C122.3 106.1 120.2 108.2 117.6 108.2H7.4C4.8 108.2 2.7 106.1 2.7 103.5V101Z" fill="url(#plinthFront)"/>
+  <line x1="4" y1="101.2" x2="121" y2="101.2" stroke="#fff" stroke-width="1.15" stroke-opacity=".9"/>
+
+  <!-- Front Top Acrylic Bevel & Specular Edge Glints -->
+  <rect x="3.2" y="14.9" width="118.6" height="3.2" rx="1.4" fill="#fff" fill-opacity=".62"/>
+  <line x1="3.8" y1="18.5" x2="3.8" y2="99" stroke="#fff" stroke-width="1.2" stroke-opacity=".72" stroke-linecap="round"/>
+  <line x1="121.2" y1="18.5" x2="121.2" y2="99" stroke="#fff" stroke-width="1.1" stroke-opacity=".55" stroke-linecap="round"/>
+</svg>

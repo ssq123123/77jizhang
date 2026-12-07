@@ -1,0 +1,1230 @@
+/* Theme 07 ("小绿鸟催记账连胜挑战" / theme-duo-green-ledger) — @3x Ultra-HD 3D Duolingo Home & Dock Rebuild.
+   Every rule is strictly scoped to html[data-ledger-theme="theme-duo-green-ledger"] and affects
+   ONLY .tab-window.home-window, #home, and #primary-navigation. */
+
+html[data-ledger-theme="theme-duo-green-ledger"] .tab-window.home-window,
+html[data-ledger-theme="theme-duo-green-ledger"] #home,
+html[data-ledger-theme="theme-duo-green-ledger"] #primary-navigation {
+  --du: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --duo-snow: #ffffff;
+  --duo-ink: #172814;
+  --duo-green-lip: #368f00;
+  --duo-blue-lip: #0d79bd;
+  --duo-orange-lip: #cc6600;
+  --duo-purple-lip: #7e2ed4;
+  --duo-nav-h: max(56px, calc(114 * var(--du)));
+  --budget-nav-clearance: calc(var(--duo-nav-h) + 1.5rem);
+}
+
+/* ---------- 1. Top Scenic 3D Duolingo Header (.duo-hd-header) ---------- */
+html[data-ledger-theme="theme-duo-green-ledger"] .tab-window.home-window {
+  --hub-wash: var(--duo-snow);
+  --home-status-tint: rgba(25, 86, 6, 0.12);
+  background: var(--duo-snow);
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home.service-home {
+  --hub-edge: calc(20 * var(--du));
+  --hub-gap: calc(12 * var(--du));
+  background: var(--duo-snow);
+  color: var(--duo-ink);
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home.service-home::before,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-search-zone::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .duo-hd-header {
+  position: relative;
+  display: block;
+  margin: calc(2 * var(--du)) calc(6 * var(--du)) calc(4 * var(--du));
+  aspect-ratio: 1480 / 369;
+  width: calc(100% - 12 * var(--du));
+  background: url('assets/home-hd/header-scene.webp') center / 100% 100% no-repeat;
+  overflow: visible;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .duo-bubble-text {
+  position: absolute;
+  left: 51%;
+  right: 11.5%;
+  top: 30%;
+  bottom: 10%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding-left: calc(22 * var(--du));
+  gap: calc(2 * var(--du));
+  color: #13250f;
+  font-size: max(13.5px, calc(30.5 * var(--du)));
+  font-weight: 900;
+  line-height: 1.17;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+/* ---------- 2. 3D Leaf Search Capsule, Push-Button 全局搜 & 3D Quick Rail ---------- */
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-search-zone {
+  position: relative;
+  padding: calc(2 * var(--du)) var(--hub-edge) calc(8 * var(--du));
+  gap: calc(10 * var(--du));
+  background: var(--duo-snow);
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-search-capsule {
+  position: relative;
+  min-height: max(37px, calc(72 * var(--du)));
+  padding: calc(6 * var(--du)) calc(7 * var(--du)) calc(7 * var(--du)) calc(38 * var(--du));
+  gap: calc(10 * var(--du));
+  border: 2.2px solid #86daa4;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ffffff 0%, #f7fdf9 100%);
+  box-shadow:
+    0 3.5px 0 #b4e4c5,
+    0 6px 12px rgba(42, 110, 56, 0.08),
+    inset 0 0 0 2px #e6f8ec;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-search-capsule::before {
+  content: "";
+  position: absolute;
+  top: calc(-18 * var(--du));
+  left: calc(-22 * var(--du));
+  width: calc(62 * var(--du));
+  height: calc(62 * var(--du));
+  background: url('assets/home-hd/search-leaf.webp') center / contain no-repeat;
+  transform: scaleX(-1) rotate(42deg);
+  filter: drop-shadow(0 2px 3px rgba(34, 96, 12, 0.18));
+  pointer-events: none;
+  z-index: 3;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-omni-icon {
+  inline-size: max(18px, calc(34 * var(--du)));
+  block-size: max(18px, calc(34 * var(--du)));
+  border-radius: 0;
+  background: transparent;
+  color: #29ad52;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-omni-icon svg {
+  width: 100%;
+  height: 100%;
+  stroke-width: 2.8;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-omni-icon svg path:last-child {
+  display: none;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-omni-copy b {
+  color: #1f301b;
+  font-size: max(11px, calc(23.5 * var(--du)));
+  font-weight: 720;
+  letter-spacing: -0.015em;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-omni-cta {
+  height: max(27px, calc(54 * var(--du)));
+  padding: 0 calc(28 * var(--du));
+  margin-bottom: calc(2 * var(--du));
+  border: 1px solid #3fa300;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #6ce40f 0%, #58cc02 58%, #47b300 100%);
+  box-shadow:
+    0 4px 0 #2b8a00,
+    0 6px 10px rgba(43, 138, 0, 0.22),
+    inset 0 2px 0 rgba(255, 255, 255, 0.52);
+  color: #ffffff;
+  font-size: max(11.5px, calc(24.5 * var(--du)));
+  font-weight: 880;
+  letter-spacing: 0.02em;
+  text-shadow: 0 1.5px 0 #2b8200;
+}
+
+/* Quick Rail: 快搜 ▶ + Pastel Pills with 3D Glossy Icons */
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-quick-rail {
+  justify-content: space-between;
+  align-items: center;
+  gap: calc(9 * var(--du));
+  padding: 0 calc(2 * var(--du)) calc(2 * var(--du));
+  overflow-x: auto;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-rail-label {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(6 * var(--du));
+  margin: 0 calc(2 * var(--du)) 0 calc(4 * var(--du));
+  color: var(--duo-ink);
+  font-size: max(12px, calc(25.5 * var(--du)));
+  font-weight: 880;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-rail-label::after {
+  content: "▶";
+  color: #42b300;
+  font-size: 0.72em;
+  line-height: 1;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-rail-face svg {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-rail-chip {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: max(24px, calc(46 * var(--du)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-rail-face {
+  width: 100%;
+  justify-content: center;
+  height: max(23px, calc(44 * var(--du)));
+  padding: 0 calc(13 * var(--du));
+  gap: calc(6 * var(--du));
+  border-radius: 999px;
+  font-size: max(10.5px, calc(21 * var(--du)));
+  font-weight: 790;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-quick-rail .hub-rail-chip:nth-of-type(1) .hub-rail-face {
+  background: linear-gradient(180deg, #f3ecff 0%, #e6d9ff 100%);
+  border: 1.5px solid #d4bfff;
+  box-shadow: 0 2.5px 0 #c5abff, inset 0 1px 0 #ffffff;
+  color: #26183d;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-quick-rail .hub-rail-chip:nth-of-type(1) .hub-rail-face::before {
+  content: "";
+  flex: none;
+  width: max(14px, calc(28 * var(--du)));
+  height: max(14px, calc(28 * var(--du)));
+  background: url('assets/home-hd/rail-capsule.webp') center / contain no-repeat;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-quick-rail .hub-rail-chip:nth-of-type(2) .hub-rail-face {
+  background: linear-gradient(180deg, #e7fbe1 0%, #d2f5c8 100%);
+  border: 1.5px solid #b2e8a4;
+  box-shadow: 0 2.5px 0 #99db88, inset 0 1px 0 #ffffff;
+  color: #143310;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-quick-rail .hub-rail-chip:nth-of-type(2) .hub-rail-face::before {
+  content: "";
+  flex: none;
+  width: max(15px, calc(30 * var(--du)));
+  height: max(14px, calc(28 * var(--du)));
+  background: url('assets/home-hd/rail-wechat.webp') center / contain no-repeat;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-quick-rail .hub-rail-chip:nth-of-type(3) .hub-rail-face {
+  background: linear-gradient(180deg, #fff5d9 0%, #ffe9b5 100%);
+  border: 1.5px solid #f7d383;
+  box-shadow: 0 2.5px 0 #ebc060, inset 0 1px 0 #ffffff;
+  color: #4a2303;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-quick-rail .hub-rail-chip:nth-of-type(3) .hub-rail-face::before {
+  content: "";
+  flex: none;
+  width: max(14px, calc(28 * var(--du)));
+  height: max(14px, calc(28 * var(--du)));
+  background: url('assets/home-hd/mini-flame.webp') center / contain no-repeat;
+}
+
+/* ---------- 3. Four Primary Services: Authentic Chunky 3D Duolingo Tactile Tiles ---------- */
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-primary {
+  padding: calc(10 * var(--du)) var(--hub-edge) calc(15 * var(--du));
+  gap: calc(12 * var(--du));
+  background: var(--duo-snow);
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-service {
+  min-height: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-primary .hub-service {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  aspect-ratio: 172 / 160;
+  padding: calc(2 * var(--du)) calc(4 * var(--du)) calc(9 * var(--du));
+  gap: calc(1 * var(--du));
+  border-radius: calc(30 * var(--du));
+  overflow: visible;
+  color: #ffffff;
+  transition: transform 90ms ease, box-shadow 90ms ease;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-primary .hub-service[data-service="books"] {
+  border: 1.5px solid #44a800;
+  background:
+    radial-gradient(circle at 50% 42%, rgba(198, 255, 110, 0.42) 0%, transparent 64%),
+    linear-gradient(180deg, #74e616 0%, #58cc02 55%, #46b000 100%);
+  box-shadow:
+    0 calc(9 * var(--du)) 0 var(--duo-green-lip),
+    0 calc(12 * var(--du)) calc(16 * var(--du)) rgba(52, 132, 0, 0.24),
+    inset 0 2.5px 0 rgba(255, 255, 255, 0.52),
+    inset 0 -2px 0 rgba(36, 98, 0, 0.22);
+  --tile-lip: #2b7500;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-primary .hub-service[data-service="aa"] {
+  border: 1.5px solid #1094d8;
+  background:
+    radial-gradient(circle at 50% 42%, rgba(168, 238, 255, 0.45) 0%, transparent 64%),
+    linear-gradient(180deg, #48c9ff 0%, #1cb0f6 55%, #1196dc 100%);
+  box-shadow:
+    0 calc(9 * var(--du)) 0 var(--duo-blue-lip),
+    0 calc(12 * var(--du)) calc(16 * var(--du)) rgba(14, 118, 182, 0.24),
+    inset 0 2.5px 0 rgba(255, 255, 255, 0.52),
+    inset 0 -2px 0 rgba(10, 88, 142, 0.22);
+  --tile-lip: #0a659e;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-primary .hub-service[data-service="reimburse"] {
+  border: 1.5px solid #dc7800;
+  background:
+    radial-gradient(circle at 50% 42%, rgba(255, 236, 148, 0.45) 0%, transparent 64%),
+    linear-gradient(180deg, #ffb82e 0%, #ff9600 55%, #eb7e00 100%);
+  box-shadow:
+    0 calc(9 * var(--du)) 0 var(--duo-orange-lip),
+    0 calc(12 * var(--du)) calc(16 * var(--du)) rgba(196, 98, 0, 0.24),
+    inset 0 2.5px 0 rgba(255, 255, 255, 0.52),
+    inset 0 -2px 0 rgba(156, 74, 0, 0.22);
+  --tile-lip: #b35600;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-primary .hub-service[data-service="budget"] {
+  border: 1.5px solid #9142e2;
+  background:
+    radial-gradient(circle at 50% 42%, rgba(238, 198, 255, 0.45) 0%, transparent 64%),
+    linear-gradient(180deg, #d28eff 0%, #b464ff 55%, #9945eb 100%);
+  box-shadow:
+    0 calc(9 * var(--du)) 0 var(--duo-purple-lip),
+    0 calc(12 * var(--du)) calc(16 * var(--du)) rgba(122, 44, 204, 0.24),
+    inset 0 2.5px 0 rgba(255, 255, 255, 0.52),
+    inset 0 -2px 0 rgba(88, 26, 156, 0.22);
+  --tile-lip: #6922b3;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-primary .hub-service:active {
+  transform: translateY(calc(4 * var(--du)));
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-primary .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 94%;
+  height: auto;
+  flex: 1 1 auto;
+  min-height: 0;
+  margin-top: calc(-20 * var(--du));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-primary .hub-icon img {
+  position: static;
+  inset: auto;
+  width: 100%;
+  height: 110%;
+  object-fit: contain;
+  filter: drop-shadow(0 3px 5px rgba(18, 36, 10, 0.22));
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-primary .hub-service[data-service="budget"] .hub-icon img {
+  transform: translateY(calc(-6 * var(--du))) scale(0.96);
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-primary .hub-label {
+  flex: none;
+  margin-top: calc(-2 * var(--du));
+  color: #ffffff;
+  font-size: max(13px, calc(28.5 * var(--du)));
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  text-shadow: 0 1.8px 0 var(--tile-lip, rgba(0, 0, 0, 0.35)), 0 2px 4px rgba(0, 0, 0, 0.18);
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-badge:not([hidden]) {
+  z-index: 4;
+  top: calc(-4 * var(--du));
+  left: auto;
+  right: calc(-4 * var(--du));
+  min-width: max(17px, calc(30 * var(--du)));
+  height: max(17px, calc(30 * var(--du)));
+  padding: 0 calc(6 * var(--du));
+  border: 2px solid #ffffff;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ff5447 0%, #df2519 100%);
+  box-shadow: 0 2px 4px rgba(120, 18, 10, 0.35);
+  color: #ffffff;
+}
+
+/* ---------- 4. Ten Secondary Services: Mint Card + 3D Corner Leaves + Oversized 3D Icons ---------- */
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-body {
+  min-height: 0;
+  padding: calc(2 * var(--du)) var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: var(--duo-snow);
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-services {
+  position: relative;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  aspect-ratio: 716 / 276;
+  margin: 0 0 calc(10 * var(--du));
+  padding: calc(8 / 716 * 100%) calc(14 / 716 * 100%) calc(12 / 716 * 100%);
+  column-gap: calc(6 / 716 * 100%);
+  row-gap: calc(6 / 276 * 100%);
+  background: transparent url('assets/home-hd/skill-path-board.svg') center / 100% 100% no-repeat;
+  border: 0;
+  box-shadow: none;
+  filter: drop-shadow(0 3px 8px rgba(42, 118, 68, 0.10));
+  overflow: visible;
+}
+
+/* 3D Glossy Corner Leaves on Top-Left & Top-Right of the 10-Service Card */
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-services::before,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-services::after {
+  content: "";
+  position: absolute;
+  top: calc(-10 * var(--du));
+  width: calc(58 * var(--du));
+  height: calc(58 * var(--du));
+  background: url('assets/home-hd/board-corner-leaf.webp') center / contain no-repeat;
+  pointer-events: none;
+  z-index: 3;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-services::before {
+  left: calc(-8 * var(--du));
+  transform: scaleX(-1) rotate(8deg);
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-services::after {
+  right: calc(-8 * var(--du));
+  transform: rotate(8deg);
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-services .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: calc(1 * var(--du)) 0 calc(3 * var(--du));
+  gap: 0;
+  border-radius: calc(14 * var(--du));
+  background: transparent;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-services .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 96%;
+  height: auto;
+  flex: 1 1 auto;
+  min-height: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-services .hub-icon img {
+  position: static;
+  inset: auto;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform: scale(1.06);
+  filter: drop-shadow(0 2px 3px rgba(18, 42, 24, 0.14));
+}
+
+/* Crisp Vector Ribbons on Subscriptions ("23:59催打卡!") & Cooling ("连胜冻结冰晶·冷静") */
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-services .hub-service[data-service="subscriptions"] .hub-icon::after {
+  content: "";
+  position: absolute;
+  left: -8%;
+  right: -8%;
+  bottom: calc(-3 * var(--du));
+  height: calc(32 * var(--du));
+  background: url('assets/home-hd/sub-ribbon.svg') center bottom / 100% 100% no-repeat;
+  pointer-events: none;
+  z-index: 2;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-services .hub-service[data-service="cooling"] .hub-icon::after {
+  content: "";
+  position: absolute;
+  left: -10%;
+  right: -10%;
+  bottom: calc(-3 * var(--du));
+  height: calc(32 * var(--du));
+  background: url('assets/home-hd/cool-ribbon.svg') center bottom / 100% 100% no-repeat;
+  pointer-events: none;
+  z-index: 2;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-services .hub-label {
+  flex: none;
+  position: relative;
+  z-index: 3;
+  color: var(--duo-ink);
+  font-size: clamp(10px, calc(21.2 * var(--du)), 13.5px);
+  font-weight: 840;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+/* ---------- 5. Monthly Budget Cockpit: 3D Golden Achievement Card ---------- */
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-cockpit {
+  margin: 0 0 calc(10 * var(--du));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home #hub-month-budget,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-cockpit-stage,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-cockpit-stage.is-over {
+  position: relative;
+  overflow: visible;
+  margin-left: calc(-14 * var(--du));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-hd/cockpit-frame.webp') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 4px 10px rgba(142, 92, 6, 0.14));
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-stage-btn {
+  position: relative;
+  padding: calc(20 * var(--du)) calc(24 * var(--du)) calc(24 * var(--du)) calc(42 * var(--du));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--duo-ink);
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-stage-eyebrow {
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(8 * var(--du));
+  min-height: calc(50 * var(--du));
+  margin-bottom: calc(16 * var(--du));
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-eyebrow-left {
+  gap: calc(18 * var(--du));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-stage-title {
+  color: #2b1803;
+  font-size: max(14.5px, calc(32 * var(--du)));
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-status-chip,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-status-chip.is-mint,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-status-chip.is-butter,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-status-chip.is-danger {
+  position: relative;
+  height: max(20px, calc(38 * var(--du)));
+  padding: 0 calc(20 * var(--du)) 0 calc(34 * var(--du));
+  gap: calc(6 * var(--du));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-hd/purple-swallowtail.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: #ffffff;
+  font-size: max(10px, calc(20 * var(--du)));
+  font-weight: 840;
+  letter-spacing: -0.01em;
+  overflow: visible;
+}
+
+/* Unstretched 1:1 3D Faceted Purple Diamond Gem Overlapping Left Edge of Ribbon */
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-status-chip::before {
+  content: "";
+  position: absolute;
+  left: calc(-16 * var(--du));
+  top: 50%;
+  transform: translateY(-48%);
+  width: max(23px, calc(46 * var(--du)));
+  height: max(23px, calc(46 * var(--du)));
+  background: url('assets/home-hd/purple-diamond.webp') center / contain no-repeat;
+  filter: drop-shadow(0 2px 3px rgba(68, 12, 124, 0.3));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-status-chip i {
+  inline-size: max(5.5px, calc(10.5 * var(--du)));
+  block-size: max(5.5px, calc(10.5 * var(--du)));
+  background: #ffffff;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-stage-total {
+  flex: none;
+  height: max(21px, calc(40 * var(--du)));
+  padding: 0 calc(13 * var(--du));
+  gap: calc(3 * var(--du));
+  border: 1.5px solid #ebc975;
+  border-radius: 999px;
+  background: #fffdf7;
+  box-shadow: 0 1.5px 0 #ddb555;
+  color: #2c1c06;
+  font-size: max(10.5px, calc(21.5 * var(--du)));
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-stage-total b {
+  color: #1f1303;
+  font-weight: 880;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-stage-total svg {
+  width: calc(20 * var(--du));
+  height: calc(20 * var(--du));
+  color: #5c3d0c;
+  stroke-width: 2.8;
+}
+
+/* Side-by-Side Dark-Green Amounts + Right 3D Muscular Owl & 365 Streak Crest */
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-cp-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: max-content max-content;
+  align-items: start;
+  justify-content: start;
+  column-gap: calc(16 * var(--du));
+  padding-right: calc(268 * var(--du));
+  margin: 0 0 calc(11 * var(--du));
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-hero-main {
+  grid-column: 1;
+  padding-right: calc(16 * var(--du));
+  border-right: 1.5px solid #ebd49a;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-safe-plinth {
+  grid-column: 2;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-hero-caption,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-safe-top {
+  justify-content: flex-start;
+  gap: 0;
+  margin-bottom: calc(4 * var(--du));
+  color: #2f2008;
+  font-size: max(11px, calc(21.5 * var(--du)));
+  font-weight: 780;
+  line-height: 1.2;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-safe-top em.is-warn {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.08em;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-hero-figure,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-safe-val {
+  color: #093305;
+  line-height: 1.02;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-safe-val .hub-fig-sym {
+  margin-right: calc(2 * var(--du));
+  color: #093305;
+  font-size: max(17.5px, calc(37 * var(--du)));
+  font-weight: 900;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-safe-val .hub-fig-int {
+  margin: 0;
+  color: #093305;
+  font-size: max(19.5px, calc(45 * var(--du)));
+  font-weight: 900;
+  letter-spacing: -0.03em;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-hero-figure .hub-fig-dec,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #093305;
+  font-size: max(17.5px, calc(40 * var(--du)));
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-hero-figure.is-long .hub-fig-int {
+  font-size: max(17px, calc(35 * var(--du)));
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-hero-figure.is-danger .hub-fig-sym,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-hero-figure.is-danger .hub-fig-int,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-hero-figure.is-danger .hub-fig-dec {
+  color: #b82914;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-clay-art,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-unconf-art {
+  content: url('assets/home-hd/cockpit-hero.webp');
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-clay-art {
+  position: absolute;
+  right: calc(-12 * var(--du));
+  top: calc(-6 * var(--du));
+  z-index: 3;
+  width: calc(284 * var(--du));
+  max-width: none;
+  height: calc(158 * var(--du));
+  margin: 0;
+  object-fit: contain;
+  object-position: right center;
+  filter: drop-shadow(0 3px 5px rgba(96, 56, 0, 0.16));
+  pointer-events: none;
+}
+
+/* Warm Golden Streak XP Recessed Capsule & Glossy 3D Gold Bar */
+html[data-ledger-theme="theme-duo-green-ledger"] #home .toy25-calendar-fill,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-ruler-burn,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-ruler-reserved,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-pin-dot {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-ruler-block {
+  padding-top: 0;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-ruler-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(9 * var(--du));
+  width: calc(100% - 262 * var(--du));
+  height: max(23px, calc(44 * var(--du)));
+  margin: 0 0 calc(8 * var(--du));
+  padding: calc(3.5 * var(--du)) calc(12 * var(--du)) calc(3.5 * var(--du)) calc(4 * var(--du));
+  border: 1.5px solid #e2b562;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fceac4 0%, #f6dca2 100%);
+  box-shadow: inset 0 1.5px 3px rgba(156, 98, 12, 0.16);
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-ruler-track {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  gap: calc(8 * var(--du));
+  height: 100%;
+  padding: calc(2.5 * var(--du)) calc(4 * var(--du)) calc(3.5 * var(--du)) calc(11 * var(--du));
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f08d1e 0%, #d86c08 100%);
+  box-shadow: inset 0 1.5px 3px rgba(112, 44, 0, 0.3);
+  overflow: hidden;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-ruler-track::before {
+  content: "Streak XP";
+  flex: none;
+  color: #ffffff;
+  font-size: max(9.8px, calc(19 * var(--du)));
+  font-weight: 880;
+  letter-spacing: -0.01em;
+  text-shadow: 0 1px 1px rgba(120, 48, 0, 0.45);
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-ruler-track::after {
+  content: "";
+  flex: 1 1 auto;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fff580 0%, #ffd014 55%, #eb9e00 100%);
+  box-shadow: 0 2px 0 #c27600, inset 0 2px 0 rgba(255, 255, 255, 0.85);
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-ruler-pin {
+  position: static;
+  flex: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-pin-tag {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  color: #2f1d05;
+  font-size: max(10.5px, calc(21 * var(--du)));
+  font-weight: 860;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-story-row {
+  justify-content: center;
+  padding-right: calc(120 * var(--du));
+  gap: 0.12rem 0.28rem;
+  color: #291b06;
+  font-size: max(10.5px, calc(21 * var(--du)));
+  font-weight: 740;
+  line-height: 1.22;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-story-row b,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-story-row small,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-story-sep {
+  color: #291b06;
+  font-size: inherit;
+  font-weight: 790;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-stage-btn.is-unconfigured {
+  min-height: calc(180 * var(--du));
+  padding: calc(24 * var(--du)) calc(32 * var(--du));
+  gap: calc(14 * var(--du));
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-unconf-art {
+  width: calc(148 * var(--du));
+  height: calc(96 * var(--du));
+}
+
+/* ---------- 6. Ongoing Accounts (#hub-channel) & 3D Streak Flame Motto Banner ---------- */
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-cockpit-seam {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-cockpit-dock {
+  margin-top: calc(10 * var(--du));
+  border: 1.5px solid #d5ebc9;
+  border-radius: calc(20 * var(--du));
+  background: #ffffff;
+  box-shadow: 0 3px 0 #cce4be;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home.service-home .hub-channel {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home.service-home .hub-sticky-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(12 * var(--du));
+  margin: 0 0 calc(9 * var(--du));
+  padding: calc(2 * var(--du)) 0;
+  border-radius: 0;
+  background: var(--duo-snow);
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home.service-home .hub-crown {
+  flex: none;
+  margin: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home.service-home .hub-crown-title {
+  color: #132210;
+  font-size: max(15.5px, calc(33 * var(--du)));
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-duo-green-ledger"] #home.service-home .hub-crown-actions {
+  display: none;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home.service-home .hub-seg-bar {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(8 * var(--du));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home.service-home .hub-seg-btn {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: max(25px, calc(45 * var(--du)));
+  height: max(25px, calc(45 * var(--du)));
+  padding: 0 calc(12 * var(--du));
+  border: 1px solid #e0e6e1;
+  border-radius: 999px;
+  background: #edf1ee;
+  box-shadow: 0 2px 0 #dbe2dd;
+  color: #243322;
+  font-size: max(11px, calc(22 * var(--du)));
+  font-weight: 760;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  border-color: #429e00;
+  background: linear-gradient(180deg, #68df0c 0%, #52c200 100%);
+  box-shadow: 0 3px 0 #358700, inset 0 1.5px 0 rgba(255, 255, 255, 0.48);
+  color: #ffffff;
+  font-weight: 880;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home.service-home .hub-feed {
+  gap: calc(20 * var(--du));
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home.service-home .hub-feed::before {
+  content: "年度百日零冲动消费连胜挑战 · 每天花10秒记账守护火苗";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: max(32px, calc(58 * var(--du)));
+  margin-bottom: calc(56 * var(--du));
+  padding: calc(8 * var(--du)) calc(38 * var(--du)) calc(10 * var(--du)) calc(80 * var(--du));
+  border: 0;
+  border-radius: calc(22 * var(--du));
+  background:
+    url('assets/home-hd/mini-flame.webp') calc(46 * var(--du)) 46% / calc(34 * var(--du)) calc(34 * var(--du)) no-repeat,
+    url('assets/home-hd/streak-motto-banner.svg') center / 100% 100% no-repeat;
+  color: #2b180a;
+  font-size: max(11.5px, calc(23.8 * var(--du)));
+  font-weight: 860;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-spotlight,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-ed-sheet,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-gauge-card,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-stage-hero,
+html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-empty-stage {
+  border: 1.5px solid #bfe6c7;
+  border-radius: calc(22 * var(--du));
+  background: linear-gradient(180deg, #ffffff 0%, #f4fcf6 100%);
+  box-shadow: 0 3px 0 #cde8d3;
+  color: var(--duo-ink);
+}
+
+/* ---------- 7. Clean White 3D Bottom Navigation Dock (#primary-navigation) ---------- */
+html[data-ledger-theme="theme-duo-green-ledger"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.28fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--duo-nav-h);
+  bottom: 0;
+  padding: 0 calc(10 * var(--du));
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-top: 1.5px solid #e4ede2;
+  border-radius: 0;
+  background: #ffffff;
+  box-shadow: 0 -4px 16px rgba(26, 43, 22, 0.06);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #primary-navigation .nav-item,
+html[data-ledger-theme="theme-duo-green-ledger"] #primary-navigation .nav-item[aria-current] {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #1f2e1c;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-duo-green-ledger"] #primary-navigation .nav-item .nav-face::before,
+html[data-ledger-theme="theme-duo-green-ledger"] #primary-navigation [data-tab="settings"][aria-current="page"] .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #primary-navigation .nav-item .nav-face,
+html[data-ledger-theme="theme-duo-green-ledger"] #primary-navigation .nav-item[aria-current="page"] .nav-face {
+  position: static;
+  top: auto;
+  left: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: calc(2 * var(--du));
+  width: 100%;
+  height: 100%;
+  padding: calc(4 * var(--du)) 0 calc(5 * var(--du));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #primary-navigation .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(29px, calc(62 * var(--du)));
+  height: max(29px, calc(62 * var(--du)));
+  stroke: none;
+  fill: none;
+  filter: drop-shadow(0 2px 3px rgba(24, 48, 18, 0.14));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #primary-navigation .nav-item .nav-face > span {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: calc(2 * var(--du)) calc(18 * var(--du));
+  border-radius: 999px;
+  opacity: 1;
+  clip-path: none;
+  color: #1c2b19;
+  font-size: max(11px, calc(22.5 * var(--du)));
+  font-weight: 840;
+  line-height: 1.15;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #primary-navigation .nav-item[aria-current="page"]:not(#manual-add) .nav-face > span {
+  background: #dff7cf;
+  color: #1d5908;
+}
+
+/* Large Raised Circular 3D Green Flame "+" Button (#manual-add) */
+html[data-ledger-theme="theme-duo-green-ledger"] #primary-navigation #manual-add {
+  z-index: 3;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #primary-navigation #manual-add .nav-face {
+  position: relative;
+  top: auto;
+  left: auto;
+  justify-content: flex-start;
+  padding: 0;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(68px, calc(144 * var(--du)));
+  height: max(68px, calc(144 * var(--du)));
+  margin-top: calc(-30 * var(--du));
+  overflow: visible;
+  filter: drop-shadow(0 4px 10px rgba(34, 96, 4, 0.24));
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #primary-navigation #manual-add .nav-face > span {
+  position: absolute;
+  bottom: calc(13 * var(--du));
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0;
+  background: transparent;
+  color: #ffffff;
+  font-size: max(10.5px, calc(21 * var(--du)));
+  font-weight: 900;
+  letter-spacing: 0.01em;
+  text-shadow: 0 1.5px 0 #1b5e00;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-duo-green-ledger"] #primary-navigation #manual-add:active .nav-face > svg {
+  transform: scale(0.95);
+}
+
+/* ---------- 8. Narrow 320px / 380px Viewport Adaptations (Zero Overflow) ---------- */
+@media (max-width: 380px) {
+  html[data-ledger-theme="theme-duo-green-ledger"] #home .duo-bubble-text {
+    padding-left: calc(12 * var(--du));
+    font-size: 12.5px;
+  }
+  html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-stage-eyebrow {
+    gap: 4px;
+  }
+  html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-eyebrow-left {
+    gap: 10px;
+  }
+  html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-status-chip,
+  html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-status-chip.is-mint {
+    padding-inline: 16px 10px;
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-duo-green-ledger"] #home.service-home .hub-sticky-head {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  html[data-ledger-theme="theme-duo-green-ledger"] #home.service-home .hub-seg-bar {
+    width: 100%;
+    flex-basis: 100%;
+  }
+  html[data-ledger-theme="theme-duo-green-ledger"] #home.service-home .hub-feed::before {
+    padding-inline: 44px 18px;
+    font-size: 10.5px;
+  }
+}
+
+@media (max-width: 359px) {
+  html[data-ledger-theme="theme-duo-green-ledger"] #home .duo-bubble-text {
+    font-size: 11px;
+  }
+  html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-search-capsule {
+    padding-inline: 14px 5px;
+    gap: 5px;
+  }
+  html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-omni-cta {
+    padding-inline: 10px;
+    font-size: 11px;
+  }
+  html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-rail-face {
+    padding-inline: 6px;
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-services .hub-label {
+    font-size: 9.2px;
+  }
+  html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-stage-btn {
+    padding-inline: 18px 10px;
+  }
+  html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-stage-title {
+    font-size: 12.5px;
+  }
+  html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-stage-total {
+    padding-inline: 7px;
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-cp-hero {
+    padding-right: 112px;
+    column-gap: 7px;
+  }
+  html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-hero-main {
+    padding-right: 7px;
+  }
+  html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-hero-figure .hub-fig-int,
+  html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-safe-val .hub-fig-int {
+    font-size: 16px;
+  }
+  html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-hero-figure .hub-fig-sym,
+  html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-hero-figure .hub-fig-dec,
+  html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-safe-val .hub-fig-sym,
+  html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-safe-val .hub-fig-dec {
+    font-size: 13.5px;
+  }
+  html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-clay-art {
+    width: 120px;
+    height: 76px;
+    right: -4px;
+    top: -4px;
+  }
+  html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-ruler-wrap {
+    width: calc(100% - 110px);
+    padding-inline: 4px 8px;
+    gap: 5px;
+  }
+  html[data-ledger-theme="theme-duo-green-ledger"] #home .hub-story-row {
+    padding-right: 54px;
+    font-size: 9.2px;
+  }
+  html[data-ledger-theme="theme-duo-green-ledger"] #home.service-home .hub-seg-btn {
+    padding-inline: 5px;
+    font-size: 10px;
+  }
+  html[data-ledger-theme="theme-duo-green-ledger"] #home.service-home .hub-feed::before {
+    background-position: 18px 46%, center;
+    padding-inline: 38px 12px;
+    font-size: 9.2px;
+  }
+  html[data-ledger-theme="theme-duo-green-ledger"] #primary-navigation .nav-item .nav-face > span {
+    padding-inline: 8px;
+    font-size: 10px;
+  }
+}

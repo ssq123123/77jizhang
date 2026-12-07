@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="band" x2=".22" y2="1">
+      <stop stop-color="#b79b64"/>
+      <stop offset=".27" stop-color="#ead6aa"/>
+      <stop offset=".53" stop-color="#ccb58b"/>
+      <stop offset=".72" stop-color="#f4e2b6"/>
+      <stop offset="1" stop-color="#ac8d58"/>
+    </linearGradient>
+    <linearGradient id="panel" x2=".28" y2="1">
+      <stop stop-color="#fbf9f1"/>
+      <stop offset=".5" stop-color="#f0f2f5"/>
+      <stop offset="1" stop-color="#e4e8ee"/>
+    </linearGradient>
+  </defs>
+  <path d="M13 1h74q2.5 0 4.1 1.8l6 6q1.9 1.8 1.9 4.2v74q0 2.4-1.9 4.2l-6 6Q89.5 99 87 99H13q-2.5 0-4.1-1.8l-6-6Q1 89.4 1 87V13q0-2.4 1.9-4.2l6-6Q10.5 1 13 1Z" fill="url(#band)" stroke="#8c7752" stroke-width="1.2"/>
+  <path d="M13.7 4.5h72.6l9.2 9.2v72.6l-9.2 9.2H13.7l-9.2-9.2V13.7Z" fill="url(#panel)" stroke="#9c8254" stroke-width="1"/>
+  <path d="M14.4 6.1h71.2l8.3 8.3v71.2l-8.3 8.3H14.4l-8.3-8.3V14.4Z" fill="none" stroke="#fff8df" stroke-opacity=".85" stroke-width="1"/>
+</svg>

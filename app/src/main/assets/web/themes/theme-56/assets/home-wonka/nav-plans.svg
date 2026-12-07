@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="calGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff7c8"/>
+      <stop offset="40%" stop-color="#edc154"/>
+      <stop offset="82%" stop-color="#bc8219"/>
+      <stop offset="100%" stop-color="#845208"/>
+    </linearGradient>
+    <linearGradient id="calRing" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fffbe0"/>
+      <stop offset="55%" stop-color="#e3af3e"/>
+      <stop offset="100%" stop-color="#764705"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="32" cy="57" rx="20" ry="3.5" fill="#140703" opacity="0.45"/>
+
+  <!-- Main gold calendar plaque with folded corner -->
+  <path d="M15,14 H49 A5,5 0 0,1 54,19 V43 L43,54 H15 A5,5 0 0,1 10,49 V19 A5,5 0 0,1 15,14 Z" fill="url(#calGold)" stroke="#6a3f05" stroke-width="1.2" stroke-linejoin="round"/>
+
+  <!-- Recessed dark-espresso inner grid screen -->
+  <path d="M14.5,25.5 H49.5 V42.5 L42.5,49.5 H14.5 Z" fill="#3a1c08" stroke="#fff3ba" stroke-width="0.8"/>
+
+  <!-- Binder rings -->
+  <rect x="20" y="9" width="5" height="10.5" rx="2.5" fill="url(#calRing)" stroke="#5c3504" stroke-width="0.9"/>
+  <rect x="39" y="9" width="5" height="10.5" rx="2.5" fill="url(#calRing)" stroke="#5c3504" stroke-width="0.9"/>
+
+  <!-- Golden candy dots inside calendar -->
+  <g fill="#ffdf7d">
+    <circle cx="21" cy="32.5" r="2.5"/>
+    <circle cx="28.5" cy="32.5" r="2.5"/>
+    <circle cx="36" cy="32.5" r="2.5"/>
+    <circle cx="43.5" cy="32.5" r="2.5"/>
+    <circle cx="21" cy="40.5" r="2.5"/>
+    <circle cx="28.5" cy="40.5" r="2.5"/>
+    <circle cx="36" cy="40.5" r="2.5"/>
+  </g>
+
+  <!-- Folded corner curl -->
+  <path d="M43,54 V45 A2,2 0 0,1 45,43 H54 Z" fill="#fff4bd" stroke="#6a3f05" stroke-width="1" stroke-linejoin="round"/>
+</svg>

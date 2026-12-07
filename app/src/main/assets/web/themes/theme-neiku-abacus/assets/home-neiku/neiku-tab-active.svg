@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 40" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="tabGold" x1="0" y1="0" x2="0" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCEBA9"/>
+      <stop offset="28%" stop-color="#ECC46E"/>
+      <stop offset="72%" stop-color="#C7943B"/>
+      <stop offset="100%" stop-color="#A67422"/>
+    </linearGradient>
+  </defs>
+  <polygon points="8,1.5 104,1.5 110.5,8 110.5,32 104,38.5 8,38.5 1.5,32 1.5,8"
+           fill="url(#tabGold)" stroke="#FFF4C4" stroke-width="1.4"/>
+  <polygon points="10.5,4.5 101.5,4.5 107.5,10.5 107.5,29.5 101.5,35.5 10.5,35.5 4.5,29.5 4.5,10.5"
+           fill="none" stroke="#6E470F" stroke-width="0.85" opacity="0.62"/>
+</svg>

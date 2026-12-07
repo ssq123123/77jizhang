@@ -1,0 +1,17 @@
+<resources>
+    <style name="ArendelleFjordTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#355CA2</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#DAE3FF</item>
+        <item name="android:navigationBarColor">#F3F5FF</item>
+        <item name="android:windowBackground">#F3F5FF</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="ArendelleFjordAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#355CA2</item>
+        <item name="android:colorBackground">#FAFBFF</item>
+        <item name="android:textColorPrimary">#20253A</item>
+    </style>
+</resources>

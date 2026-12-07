@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 332" fill="none">
+  <defs>
+    <linearGradient id="postL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9c6434"/>
+      <stop offset="32%" stop-color="#c68d57"/>
+      <stop offset="68%" stop-color="#a86e3b"/>
+      <stop offset="100%" stop-color="#7c4c22"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d7a868"/>
+      <stop offset="35%" stop-color="#b47c44"/>
+      <stop offset="100%" stop-color="#8b5829"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faefd2"/>
+      <stop offset="12%" stop-color="#fef8e7"/>
+      <stop offset="86%" stop-color="#fdf5df"/>
+      <stop offset="100%" stop-color="#f7e8c6"/>
+    </linearGradient>
+    <linearGradient id="curl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#efe0ba"/>
+      <stop offset="55%" stop-color="#dcc392"/>
+      <stop offset="100%" stop-color="#b99963"/>
+    </linearGradient>
+  </defs>
+  <!-- Left wooden fence post ear -->
+  <rect x="2" y="8" width="28" height="78" rx="6" fill="url(#postL)" stroke="#683d18" stroke-width="2"/>
+  <ellipse cx="16" cy="9" rx="14" ry="5.5" fill="#d9ab73" stroke="#683d18" stroke-width="2"/>
+  <path d="M11 22v56M21 20v58" stroke="#855126" stroke-width="1.4" stroke-opacity=".55"/>
+  <!-- Right wooden fence post ear -->
+  <rect x="714" y="8" width="28" height="78" rx="6" fill="url(#postL)" stroke="#683d18" stroke-width="2"/>
+  <ellipse cx="728" cy="9" rx="14" ry="5.5" fill="#d9ab73" stroke="#683d18" stroke-width="2"/>
+  <path d="M723 22v56M733 20v58" stroke="#855126" stroke-width="1.4" stroke-opacity=".55"/>
+  <!-- Top horizontal wood rail -->
+  <rect x="18" y="18" width="708" height="16" rx="6" fill="url(#beam)" stroke="#6b4019" stroke-width="2"/>
+  <!-- Drop shadow on meadow -->
+  <path d="M16 44C16 34 24 27 34 27H710C720 27 728 34 728 44V306C728 318 716 329 700 329H34C24 329 16 321 16 311V44Z" fill="#4f7f29" fill-opacity=".28"/>
+  <!-- Main cream parchment sheet with rustic notches & curled bottom-right corner -->
+  <path d="M14 42C14 32.6 21.6 25 31 25H690L696 36L701 25H713C722.4 25 730 32.6 730 42V55L720 59L730 64V303C730 309 714 326 697 326H31C21.6 326 14 318.4 14 309V182L22 178L14 174V42Z"
+        fill="url(#paper)" stroke="#cbb486" stroke-width="2"/>
+  <!-- Inner subtle warm parchment glow -->
+  <path d="M20 43C20 36 25.5 31 32 31H711C718 31 724 36 724 43V301C724 307 710 320 696 320H32C25.5 320 20 315 20 308V43Z"
+        stroke="#fffdf4" stroke-width="2" stroke-opacity=".85"/>
+  <!-- Bottom-right curled page corner -->
+  <path d="M697 326C705 326 726 312 730 302C721 305 711 305 704 299C705 309 702 319 697 326Z"
+        fill="url(#curl)" stroke="#ad8e59" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>

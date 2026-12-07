@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 716 292" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="lacquerFrame" x1="0" y1="0" x2="716" y2="292" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1B2748"/>
+      <stop offset="50%" stop-color="#121A32"/>
+      <stop offset="100%" stop-color="#1D2A4E"/>
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="0" y1="0" x2="716" y2="292" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF2CC"/>
+      <stop offset="50%" stop-color="#DFAD4C"/>
+      <stop offset="100%" stop-color="#AD761D"/>
+    </linearGradient>
+    <linearGradient id="washiGold" x1="358" y1="12" x2="358" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDF4DF"/>
+      <stop offset="52%" stop-color="#FAF0D5"/>
+      <stop offset="100%" stop-color="#F2DCB0"/>
+    </linearGradient>
+    <linearGradient id="cloudFoil" x1="0" y1="0" x2="716" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E4B454" stop-opacity="0.46"/>
+      <stop offset="50%" stop-color="#F3CE7B" stop-opacity="0.56"/>
+      <stop offset="100%" stop-color="#DCAA46" stop-opacity="0.46"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Heian Indigo-Black Lacquer Folding Screen Frame -->
+  <rect x="2" y="2" width="712" height="288" rx="14" fill="url(#lacquerFrame)" stroke="url(#goldTrim)" stroke-width="3"/>
+  <rect x="9" y="9" width="698" height="274" rx="9" fill="url(#washiGold)" stroke="#C89335" stroke-width="2"/>
+  <rect x="13" y="13" width="690" height="266" rx="6" stroke="#FFF8E6" stroke-width="1.2" opacity="0.85"/>
+
+  <!-- Continuous Sweeping Gold-Foil Auspicious Clouds (No Grid Boxes) -->
+  <g fill="url(#cloudFoil)" stroke="#D4A143" stroke-opacity="0.32" stroke-width="1">
+    <path d="M13 44 C46 24 88 26 122 42 C156 22 204 24 238 40 C272 26 312 28 342 40 C378 24 424 24 458 40 C496 24 544 24 580 40 C618 24 664 26 703 42 L703 13 L13 13 Z"/>
+    <path d="M13 148 C48 132 94 134 132 148 C168 134 214 136 250 150 C214 162 168 162 132 152 C94 164 48 162 13 148 Z"/>
+    <path d="M268 148 C306 134 352 134 390 148 C426 136 462 136 492 148 C460 160 424 160 390 152 C352 162 306 160 268 148 Z"/>
+    <path d="M476 148 C514 134 558 134 596 148 C632 132 670 134 703 148 C670 162 632 162 596 152 C558 162 514 162 476 148 Z"/>
+    <path d="M13 250 C52 234 98 236 136 252 C176 234 224 236 262 254 C302 238 348 238 386 254 C428 236 476 236 516 252 C558 234 606 236 644 252 C668 240 688 240 703 250 L703 279 L13 279 Z"/>
+  </g>
+
+  <!-- Gilt brass corner hardware fittings (鎏金包角) -->
+  <g fill="url(#goldTrim)" stroke="#5C3A0E" stroke-width="1.2">
+    <path d="M2 22 L2 8 Q2 2 8 2 L24 2 L18 10 L10 10 L10 18 Z"/>
+    <path d="M714 22 L714 8 Q714 2 708 2 L692 2 L698 10 L706 10 L706 18 Z"/>
+    <path d="M2 270 L2 284 Q2 290 8 290 L24 290 L18 282 L10 282 L10 274 Z"/>
+    <path d="M714 270 L714 284 Q714 290 708 290 L692 290 L698 282 L706 282 L706 274 Z"/>
+  </g>
+</svg>

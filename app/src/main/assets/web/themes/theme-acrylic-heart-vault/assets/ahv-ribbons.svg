@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 50" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="pink" x2="0" y2="1"><stop stop-color="#c84c8c"/><stop offset=".37" stop-color="#ff91c4"/><stop offset=".6" stop-color="#fff6fd"/><stop offset=".78" stop-color="#f9acd1"/><stop offset="1" stop-color="#db7cab"/></linearGradient>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#81c7eb"/><stop offset=".55" stop-color="#edfbff"/><stop offset="1" stop-color="#86c6e1"/></linearGradient>
+    <linearGradient id="lime" x2="0" y2="1"><stop stop-color="#a7cb5c"/><stop offset=".45" stop-color="#fcffe6"/><stop offset="1" stop-color="#c4df85"/></linearGradient>
+  </defs>
+  <path d="M-8 39C30 6 69 34 110 28S174 1 219 12s65 30 107 16 83-13 119 0l44 18" fill="none" stroke="url(#sky)" stroke-width="5"/>
+  <path d="M-8 20C29 1 67 37 126 22s70-28 125-9 98 14 144 14 60 9 93 18" fill="none" stroke="url(#lime)" stroke-width="4.5"/>
+  <path d="M-8 18C31-5 56 23 106 25s73-20 119-4 75 28 119 12 73 13 145-16" fill="none" stroke="url(#pink)" stroke-width="6"/>
+</svg>

@@ -1,0 +1,23 @@
+/* Loaded in every theme: only this catalog entry and the selected skin are styled. */
+#theme-list .m39-catalog {
+  display:grid;position:relative;isolation:isolate;overflow:hidden;grid-template-columns:minmax(0,1fr) minmax(3.6rem,29%);
+  align-items:center;gap:.5rem;padding:.65rem 1.05rem;border:1px solid #d5ddd2;border-radius:1.15rem;
+  text-align:start;color:#2b352d;cursor:pointer;background:#fbfbf6 url('assets/valley-480.webp') center bottom / 100% auto no-repeat;
+  box-shadow:0 .12rem .3rem #26382e12;
+}
+#theme-list .m39-catalog::before {content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,#fafbf5f5,#fffdf4db 44%,transparent 74%)}
+.m39-catalog-copy {display:grid;gap:.4rem}.m39-catalog-copy strong {font-size:1.06rem;line-height:1.35;color:#2b352d}
+.m39-catalog-copy b {display:inline-block;border-radius:2em;padding:.14rem .56rem;font-size:.72rem;background:#e5ede2;color:#35553c}
+.m39-catalog-copy [hidden] {display:none}.m39-catalog > img {width:100%;height:4.6rem;object-fit:contain}
+.m39-catalog:focus-visible {outline:2px solid #466b52;outline-offset:2px}
+#theme-preview[data-preview-theme="theme-39"] {background:linear-gradient(#e7eee5,#fbfaf5 50%,#f6f2e9)}
+.t2-w-skin-dot.m39-swatch {background:linear-gradient(120deg,#536b52 34%,#faf8ee 35% 65%,#aa483b 66%)}
+#t2-widget-wallpaper[data-preview-skin="moomin_handbag"] {
+  --t2-ink:#292e28;--t2-ink-2:#4a5249;--t2-muted:#626a60;--t2-accent:#45644b;--t2-accent-soft:#e1eadf;
+  --t2-cta:linear-gradient(110deg,#5a775e,#3e5d47);--t2-track:#e2e8dc;--t2-heatmap-mint:#71977b;
+  --t2-heatmap-peach:#deb7ab;--t2-heatmap-coral:#b95446;--t2-heatmap-empty:#e4e8df;
+}
+#t2-widget-wallpaper[data-preview-skin="moomin_handbag"] :is(.t2-w-4x2,.t2-w-2x2) {
+  background:#fafbf5 url('assets/valley-480.webp') bottom center/100% auto no-repeat;border:1px solid #c5d2c3}
+#t2-widget-wallpaper[data-preview-skin="moomin_handbag"] .t2-w-plus-orb {color:transparent;background:transparent url('assets/objects/plus.webp') center/contain no-repeat;box-shadow:none}
+#t2-widget-wallpaper[data-preview-skin="moomin_handbag"] .t2-w-cta {background:#46694f;color:white}

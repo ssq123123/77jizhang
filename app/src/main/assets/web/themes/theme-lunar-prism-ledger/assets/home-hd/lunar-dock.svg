@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 124" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="ldPearlSurface" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="52%" stop-color="#f9f6fe"/>
+      <stop offset="100%" stop-color="#eee8fa"/>
+    </linearGradient>
+    <linearGradient id="ldGoldWave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b88128"/>
+      <stop offset="22%" stop-color="#f5cc66"/>
+      <stop offset="50%" stop-color="#fff4c2"/>
+      <stop offset="78%" stop-color="#f5cc66"/>
+      <stop offset="100%" stop-color="#b88128"/>
+    </linearGradient>
+    <linearGradient id="ldGoldVert" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff3be"/>
+      <stop offset="48%" stop-color="#dead46"/>
+      <stop offset="100%" stop-color="#8f5d17"/>
+    </linearGradient>
+    <radialGradient id="ldCenterGlow" cx="50%" cy="18%" r="32%">
+      <stop offset="0%" stop-color="#ffe4f2" stop-opacity="0.72"/>
+      <stop offset="65%" stop-color="#f2eafa" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Pearl-White Curved Dock Body with Central Cradle -->
+  <path d="M 0,28
+           Q 28,12 72,12
+           L 286,12
+           C 318,12 336,30 384,30
+           C 432,30 450,12 482,12
+           L 696,12
+           Q 740,12 768,28
+           L 768,124
+           L 0,124 Z"
+        fill="url(#ldPearlSurface)"/>
+
+  <!-- Soft Rose-Pearl Aura under Central Brooch -->
+  <rect x="220" y="10" width="328" height="114" fill="url(#ldCenterGlow)"/>
+
+  <!-- Golden Filigree Top Wave Trim -->
+  <path d="M 0,28
+           Q 28,12 72,12
+           L 286,12
+           C 318,12 336,30 384,30
+           C 432,30 450,12 482,12
+           L 696,12
+           Q 740,12 768,28"
+        fill="none" stroke="url(#ldGoldWave)" stroke-width="4.2" stroke-linecap="round"/>
+
+  <!-- Secondary Delicate Inner Gold Hairline -->
+  <path d="M 8,34
+           Q 34,19 76,19
+           L 284,19
+           C 318,19 338,37 384,37
+           C 430,37 450,19 484,19
+           L 692,19
+           Q 734,19 760,34"
+        fill="none" stroke="#e4c37e" stroke-opacity="0.72" stroke-width="1.35"/>
+
+  <!-- Left & Right Ornate Golden Filigree Curl Flourishes -->
+  <g fill="none" stroke="url(#ldGoldVert)" stroke-width="2.4" stroke-linecap="round">
+    <path d="M 4,34 C 18,22 38,22 50,30 C 57,35 55,44 47,46 C 40,47 36,41 40,36"/>
+    <path d="M 764,34 C 750,22 730,22 718,30 C 711,35 713,44 721,46 C 728,47 732,41 728,36"/>
+  </g>
+  <circle cx="24" cy="40" r="2.6" fill="url(#ldGoldVert)"/>
+  <circle cx="744" cy="40" r="2.6" fill="url(#ldGoldVert)"/>
+
+  <!-- Central Cradle Golden Wing Accents -->
+  <path d="M 282,12 C 304,12 324,22 344,28 C 324,25 304,18 282,16 Z" fill="url(#ldGoldVert)"/>
+  <path d="M 486,12 C 464,12 444,22 424,28 C 444,25 464,18 486,16 Z" fill="url(#ldGoldVert)"/>
+</svg>

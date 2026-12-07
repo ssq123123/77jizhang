@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 100" fill="none">
+  <defs>
+    <linearGradient id="foil" x2=".6" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ab642b"/><stop offset=".22" stop-color="#ffcc66"/><stop offset=".45" stop-color="#fff4ce"/><stop offset=".64" stop-color="#d78c36"/><stop offset="1" stop-color="#f5bf70"/>
+    </linearGradient>
+    <g id="leaf"><path d="M3 25V14C3 8 8 3 15 3h14c-8 2-12 6-15 12C12 9 6 10 3 25Z" fill="url(#foil)" stroke="#c8863e" stroke-width=".85"/>
+      <path d="M6 17C8 9 14 6 22 5M9 17c2-4 5-6 9-7" stroke="#fff6ce" stroke-width="1.4"/>
+      <path d="m18 4 1.7 3.3-2.8 2.8L15 7Z" fill="#ffcac2" stroke="#cc8748" stroke-width=".7"/></g>
+  </defs>
+  <rect x="1.4" y="1.4" width="173.2" height="97.2" rx="12.5" stroke="url(#foil)" stroke-width="2.8"/>
+  <rect x="4" y="4" width="168" height="92" rx="10" stroke="#f3c583" stroke-width="1.1"/>
+  <use href="#leaf"/><use href="#leaf" transform="translate(176 0) scale(-1 1)"/><use href="#leaf" transform="translate(0 100) scale(1 -1)"/><use href="#leaf" transform="translate(176 100) scale(-1 -1)"/>
+</svg>

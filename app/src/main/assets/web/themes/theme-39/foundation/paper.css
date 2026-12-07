@@ -1,0 +1,43 @@
+/* The shared controls read the theme-two token interface; this pack supplies its own inks. */
+html[data-ledger-theme="theme-39"], html[data-ledger-theme="theme-39"] #first-use {
+  color-scheme:light;accent-color:#44674c;
+  --m39-paper:#fbfaf6;--m39-fog:#edf1ed;--m39-forest:#45644b;--m39-berry:#b34938;
+  --m39-lining:repeating-linear-gradient(102deg,#3d4039 0 3px,#f3f0e6 3px 7px);
+  --t2-canvas-base:var(--m39-paper);--t2-home-canvas:#f2f4f2;--t2-canvas-flat:#f6f6f0;
+  --t2-canvas-glow-peach:#ebece4;--t2-canvas-glow-cream:#e1ebe3;--t2-canvas-wash:linear-gradient(165deg,#edf1ea,#fbfaf6 65%);
+  --t2-canvas:var(--t2-canvas-wash);--t2-coastal-canvas:var(--t2-canvas);--t2-coastal-card:#f4f7f2;--t2-coastal-stage:#edf1eb;
+  --t2-coastal-pill-bg:#e1ebe5;--t2-coastal-pill-ink:#345346;--t2-coastal-sec-bg:#f0f1e9;--t2-coastal-sec-ink:#4c5b50;
+  --t2-coastal-muted:#657166;--t2-coastal-tag:#506558;--t2-coastal-bead-1:#708576;--t2-coastal-bead-2:#d6e2d9;--t2-coastal-bead-3:#343b35;--t2-coastal-bead-4:#faf9f2;
+  --t2-grabber:#c4cbbe;--t2-wallpaper-stage:var(--t2-canvas);--t2-heatmap-mint:#71977b;--t2-heatmap-peach:#deb7ab;--t2-heatmap-coral:#b95446;--t2-heatmap-empty:#e4e8df;
+  --t2-surface:#fffefa;--t2-surface-soft:#f9faf5;--t2-surface-peach:linear-gradient(117deg,#fffefb,#f7f5ec);--t2-well:#eeefe7;
+  --t2-well-soft:#f5f5ed;--t2-well-hover:#e4eadf;--t2-well-active:#d9e3d8;--t2-track:#e7e9de;
+  --t2-glass:#fffefaf2;--t2-glass-border:#fffffff0;--t2-scrim:rgb(31 42 36 / 32%);--t2-scrim-strong:rgb(31 42 36 / 45%);
+  --t2-ink:#292e28;--t2-ink-2:#4a5249;--t2-muted:#626a60;--t2-faint:#757d72;--t2-line:#dde1d8;--t2-line-strong:#c9d1c5;
+  --t2-accent:var(--m39-berry);--t2-accent-strong:#993e32;--t2-accent-deep:#8b352d;--t2-accent-soft:#f7eae3;--t2-accent-soft-2:#f3dbcf;--t2-accent-border:#d7a89b;
+  --t2-cta:linear-gradient(115deg,#af5540,#984137);--t2-cta-press:linear-gradient(115deg,#954532,#7c332c);
+  --t2-cta-shadow:0 3px 9px #964b3529;--t2-cta-shadow-sm:0 2px 5px #90423422;--t2-focus-ring:0 0 0 3px #66866c44;
+  --t2-peach-bg:#f3e1d8;--t2-peach-tint:#fbf3ec;--t2-peach-ink:#923f32;--t2-peach-edge:#d7b3a7;
+  --t2-mint-bg:#e1eee3;--t2-mint-soft:#f0f6ef;--t2-mint-ink:#355c44;--t2-mint-edge:#acc9b4;--t2-mint-cta:linear-gradient(105deg,#638369,#41674d);--t2-mint-shadow:0 3px 8px #375b3a22;
+  --t2-sky-bg:#e2eced;--t2-sky-soft:#f0f6f6;--t2-sky-ink:#3e6472;--t2-sky-edge:#b9cbce;
+  --t2-butter-bg:#f3ead3;--t2-butter-soft:#fbf6ea;--t2-butter-ink:#795a2d;--t2-butter-edge:#dfcda8;--t2-butter-fill:#bba46d;--t2-butter-cta:linear-gradient(115deg,#d2bb84,#bba46d);
+  --t2-lavender-bg:#e9e7ed;--t2-lavender-ink:#645b71;--t2-lavender-edge:#cdc7d9;
+  --t2-danger:#b4483e;--t2-danger-press:#993a34;--t2-danger-soft:#f8e9e3;--t2-danger-ink:#9f3931;--t2-danger-shadow:0 3px 6px #9d413522;
+  --t2-shadow-card:0 .2rem .7rem #35443411;--t2-shadow-soft:0 .12rem .45rem #26382e15;
+  --t2-shadow-pill:inset 0 1px white,0 .12rem .45rem #26382e18;--t2-shadow-modal:0 .4rem 1.8rem #23372a25;
+  --t2-shadow-inset:inset 0 1px 2px #35443412;--t2-drop-ticket:drop-shadow(0 3px 6px #3d4b3d1a);
+  --t2-r-sm:12px;--t2-r-md:16px;--t2-r-lg:20px;--t2-r-card:24px;--t2-r-sheet:28px;--t2-r-pill:999px;
+  --t2-font-sans:system-ui,"Noto Sans CJK SC",sans-serif;
+  --hm-brand:var(--t2-accent);--hm-brand-strong:var(--t2-accent-strong);--hm-brand-deep:var(--t2-accent-deep);--hm-brand-soft:var(--t2-accent-soft);--hm-brand-tint:var(--t2-peach-tint);--hm-brand-grad:var(--t2-cta);--hm-brand-grad-press:var(--t2-cta-press);
+  --hm-ink:var(--t2-ink);--hm-ink-2:var(--t2-ink-2);--hm-muted:var(--t2-muted);--hm-faint:var(--t2-faint);
+  --hm-page:var(--t2-canvas-base);--hm-surface:var(--t2-surface);--hm-surface-2:var(--t2-well);--hm-surface-3:var(--t2-track);--hm-line:var(--t2-line);--hm-line-strong:var(--t2-line-strong);
+  --hm-danger:var(--t2-danger);--hm-danger-soft:var(--t2-danger-soft);--hm-danger-ink:var(--t2-danger-ink);--hm-warning:var(--t2-butter-ink);--hm-warning-soft:var(--t2-butter-bg);--hm-info:var(--t2-sky-ink);--hm-info-soft:var(--t2-sky-bg);
+  --hm-e1:var(--t2-shadow-soft);--hm-e2:var(--t2-shadow-card);--hm-e3:var(--t2-shadow-modal);--hm-glow:var(--t2-cta-shadow);--hm-glow-danger:var(--t2-danger-shadow);--hm-focus:var(--t2-focus-ring);
+  --hm-r-sm:var(--t2-r-sm);--hm-r-md:var(--t2-r-md);--hm-r-lg:var(--t2-r-lg);--hm-r-xl:var(--t2-r-card);--hm-r-sheet:var(--t2-r-sheet);--hm-r-pill:var(--t2-r-pill);
+}
+html[data-ledger-theme="theme-39"], html[data-ledger-theme="theme-39"] body {background:var(--m39-paper);color:var(--t2-ink);font-family:var(--t2-font-sans)}
+html[data-ledger-theme="theme-39"] .tab-window {background:var(--t2-canvas)}
+html[data-ledger-theme="theme-39"] :is(button,[role="button"],[tabindex]):focus-visible {outline:2px solid var(--m39-forest);outline-offset:2px}
+html[data-ledger-theme="theme-39"] [tabindex="-1"]:focus {outline:none}
+html[data-ledger-theme="theme-39"] .switch {background:var(--t2-track)}
+html[data-ledger-theme="theme-39"] .switch[aria-checked="true"] {background:var(--t2-mint-cta)}
+

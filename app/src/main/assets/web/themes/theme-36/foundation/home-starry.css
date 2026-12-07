@@ -1,0 +1,1012 @@
+/* Theme-36 ("繁星打工与吃草省钱") Home & Bottom Navigation Rebuild
+   Coordinates follow the 768x1376 approved design master via --su. */
+
+html[data-ledger-theme="theme-36"] {
+  --su: min(0.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --st-stage-bg: #121018;
+  --st-zine-paper: #f7f5f3;
+  --st-zine-ink: #1b1821;
+  --st-nav-h: max(54px, calc(104 * var(--su)));
+  --budget-nav-clearance: calc(var(--st-nav-h) + 2.15rem);
+  --st-halftone-edge:
+    radial-gradient(circle, rgba(40, 34, 48, .12) calc(1.1 * var(--su)), transparent calc(1.4 * var(--su))) 0 0 / calc(7 * var(--su)) calc(7 * var(--su));
+}
+
+/* ---------- 1. Top Scenic Stage Rig & Status-Bar Bleed ---------- */
+html[data-ledger-theme="theme-36"] .tab-window.home-window {
+  --hub-wash: var(--st-zine-paper);
+  background-color: var(--st-zine-paper);
+  background-image:
+    url('../assets/home-starry/stage.webp'),
+    linear-gradient(90deg, rgba(35,30,44,.04) 0%, transparent 10%, transparent 90%, rgba(35,30,44,.04) 100%);
+  background-repeat: no-repeat, repeat-y;
+  background-position: center top, center top;
+  background-size: min(100%, var(--native-page-max-width, 100%)) calc(264 * var(--su)), 100% auto;
+}
+
+html[data-ledger-theme="theme-36"] #home.service-home {
+  --hub-edge: calc(34 * var(--su));
+  --hub-gap: calc(18 * var(--su));
+  background-color: var(--st-zine-paper);
+  background-image:
+    radial-gradient(ellipse 16% 24% at 0% 24%, rgba(30,25,38,.06), transparent 75%),
+    radial-gradient(ellipse 16% 24% at 100% 24%, rgba(30,25,38,.06), transparent 75%),
+    radial-gradient(ellipse 18% 28% at 100% 78%, rgba(30,25,38,.07), transparent 75%);
+  color: var(--st-zine-ink);
+}
+
+html[data-ledger-theme="theme-36"] #home .starry-stage-rig {
+  display: block;
+  inline-size: 100%;
+  block-size: max(0px, calc(213 * var(--su) - var(--home-status-inset, 0px)));
+  background: var(--st-stage-bg) url('../assets/home-starry/stage.webp')
+    center calc(0px - var(--home-status-inset, 0px)) / 100% calc(264 * var(--su)) no-repeat;
+  pointer-events: none;
+}
+
+/* ---------- 2. Search Zone & Kessoku Band Quick Rail ---------- */
+html[data-ledger-theme="theme-36"] #home .hub-search-zone {
+  overflow: visible;
+  gap: calc(15 * var(--su));
+  padding: 0 calc(30 * var(--su)) calc(8 * var(--su));
+  background:
+    url('../assets/home-starry/stage.webp') center calc(-213 * var(--su)) / 100% calc(264 * var(--su)) no-repeat,
+    linear-gradient(180deg, var(--st-stage-bg) 0 calc(51 * var(--su)), var(--st-zine-paper) calc(51 * var(--su)) 100%);
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-search-zone::before {
+  content: none;
+  display: none;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-search-capsule {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+  gap: calc(10 * var(--su));
+  min-height: max(38px, calc(72 * var(--su)));
+  padding: calc(8 * var(--su)) calc(14 * var(--su)) calc(8 * var(--su)) calc(22 * var(--su));
+  border: max(1.5px, calc(2.6 * var(--su))) solid #1d1a22;
+  border-radius: calc(18 * var(--su));
+  background: #f9f7f2;
+  box-shadow: 0 calc(3 * var(--su)) calc(6 * var(--su)) rgba(24, 20, 30, .14);
+}
+
+/* Translucent Pink Masking Tape (Top-Left) & Yellow Masking Tape (Top-Right) */
+html[data-ledger-theme="theme-36"] #home .hub-search-capsule::before,
+html[data-ledger-theme="theme-36"] #home .hub-search-capsule::after {
+  content: "";
+  position: absolute;
+  z-index: 3;
+  pointer-events: none;
+  border-radius: 1px;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-search-capsule::before {
+  left: calc(-26 * var(--su));
+  top: calc(-7 * var(--su));
+  width: calc(94 * var(--su));
+  height: calc(28 * var(--su));
+  transform: rotate(-36deg);
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 92 28'%3E%3Cpath d='M3 2 L89 2 L87 7 L90 12 L87 17 L90 22 L88 26 L2 26 L5 21 L2 16 L5 11 L2 6 Z' fill='%23ff6fa8' fill-opacity='0.78'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  filter: drop-shadow(0 1px 1px rgba(20, 16, 26, .16));
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-search-capsule::after {
+  right: calc(-24 * var(--su));
+  top: calc(-5 * var(--su));
+  width: calc(90 * var(--su));
+  height: calc(28 * var(--su));
+  transform: rotate(43deg);
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 92 28'%3E%3Cpath d='M3 2 L89 2 L87 7 L90 12 L87 17 L90 22 L88 26 L2 26 L5 21 L2 16 L5 11 L2 6 Z' fill='%23ffe054' fill-opacity='0.82'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  filter: drop-shadow(0 1px 1px rgba(20, 16, 26, .16));
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-omni-icon {
+  width: max(18px, calc(34 * var(--su)));
+  height: max(18px, calc(34 * var(--su)));
+  border-radius: 0;
+  background: transparent;
+  color: #18151e;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-omni-icon svg {
+  width: 100%;
+  height: 100%;
+  stroke-width: 2.6;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-omni-icon svg path:nth-of-type(2) {
+  display: none;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-36"] #home .hub-omni-copy b {
+  color: #18151e;
+  font-size: max(10.5px, calc(24 * var(--su)));
+  font-weight: 800;
+  letter-spacing: -.01em;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-omni-cta {
+  height: max(24px, calc(46 * var(--su)));
+  padding: 0 calc(20 * var(--su));
+  border: max(1.5px, calc(2.5 * var(--su))) solid #1d1a22;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f66c63 0%, #eb564e 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .38);
+  color: #ffffff;
+  font-size: max(11px, calc(23 * var(--su)));
+  font-weight: 800;
+  letter-spacing: .01em;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-quick-rail {
+  gap: calc(11 * var(--su));
+  padding: calc(2 * var(--su)) calc(16 * var(--su)) calc(2 * var(--su));
+  justify-content: space-between;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-rail-label {
+  margin: 0;
+  color: #18151e;
+  font-size: max(12px, calc(26 * var(--su)));
+  font-weight: 850;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-rail-chip {
+  min-height: max(24px, calc(40 * var(--su)));
+  padding: calc(2 * var(--su)) 0;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-rail-face {
+  height: max(22px, calc(38 * var(--su)));
+  padding: 0 calc(18 * var(--su));
+  border: 1.2px solid rgba(29, 26, 34, .42);
+  border-radius: 999px;
+  color: #18151e;
+  font-size: max(10.5px, calc(22 * var(--su)));
+  font-weight: 800;
+  box-shadow:
+    0 0 0 max(1.5px, calc(2.8 * var(--su))) #ffffff,
+    0 calc(2 * var(--su)) calc(5 * var(--su)) rgba(28, 22, 34, .16);
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-quick-rail button.hub-rail-chip:nth-of-type(1) .hub-rail-face {
+  background: #ff73ac;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-quick-rail button.hub-rail-chip:nth-of-type(2) .hub-rail-face {
+  background: #5c92f0;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-quick-rail button.hub-rail-chip:nth-of-type(3) .hub-rail-face {
+  background: #ffe25c;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-rail-face :is(i, svg, .hub-rail-dot) {
+  display: none;
+}
+
+/* ---------- 3. Primary 4 Band Stickers ---------- */
+html[data-ledger-theme="theme-36"] #home .hub-primary {
+  border-bottom: 0;
+  background: transparent;
+  padding: calc(2 * var(--su)) calc(26 * var(--su)) calc(10 * var(--su));
+  gap: calc(6 * var(--su));
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-service {
+  min-height: 0;
+  padding: 0;
+  border-radius: calc(10 * var(--su));
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-primary .hub-service {
+  --icon-size: calc(130 * var(--su));
+  gap: calc(5 * var(--su));
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-primary .hub-icon {
+  width: min(100%, calc(146 * var(--su)));
+  height: var(--icon-size);
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-icon::before {
+  content: none;
+  display: none;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-primary .hub-label {
+  color: #18151e;
+  font-size: max(13px, calc(27 * var(--su)));
+  font-weight: 850;
+  line-height: 1.2;
+}
+
+html[data-ledger-theme="theme-36"] #home #hub-reimburse-count.hub-badge:not([hidden]) {
+  top: 0;
+  left: auto;
+  right: 6%;
+  min-width: max(17px, calc(30 * var(--su)));
+  height: max(17px, calc(30 * var(--su)));
+  border: max(1.5px, calc(2.2 * var(--su))) solid #1d1a22;
+  background: #ff5896;
+  color: #ffffff;
+  font-size: max(10px, calc(18 * var(--su)));
+  font-weight: 850;
+  box-shadow: 0 0 0 1.5px #ffffff;
+}
+
+/* ---------- 4. Secondary 10 Services — Gaffer-Taped Band Flyer ---------- */
+html[data-ledger-theme="theme-36"] #home .hub-body {
+  padding: calc(2 * var(--su)) var(--hub-edge) var(--budget-nav-clearance);
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-services {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  margin: 0 0 calc(24 * var(--su));
+  padding: calc(9 * var(--su)) calc(14 * var(--su)) calc(10 * var(--su));
+  gap: calc(7 * var(--su)) calc(4 * var(--su));
+  border: max(1.5px, calc(2.6 * var(--su))) solid #221f26;
+  border-radius: 0;
+  background-color: #ffffff;
+  background-image: radial-gradient(circle, #beb9b4 calc(1.3 * var(--su)), transparent calc(1.6 * var(--su)));
+  background-size: calc(22 * var(--su)) calc(22 * var(--su));
+  background-position: calc(10 * var(--su)) calc(10 * var(--su));
+  box-shadow: 0 calc(3 * var(--su)) calc(8 * var(--su)) rgba(26, 22, 32, .08);
+}
+
+/* 4 Angled Black Gaffer-Tape Strips at All 4 Corners */
+html[data-ledger-theme="theme-36"] #home .hub-services::before {
+  content: "";
+  position: absolute;
+  inset: calc(-18 * var(--su));
+  z-index: 3;
+  pointer-events: none;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 70 70'%3E%3Cg transform='translate(32 32) rotate(-45)'%3E%3Cpath d='M-34 -10 L34 -10 L32 -5 L35 0 L32 5 L34 10 L-34 10 L-32 5 L-35 0 L-32 -5 Z' fill='%23232127'/%3E%3C/g%3E%3C/svg%3E") left top / calc(66 * var(--su)) calc(66 * var(--su)) no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 70 70'%3E%3Cg transform='translate(38 32) rotate(45)'%3E%3Cpath d='M-34 -10 L34 -10 L32 -5 L35 0 L32 5 L34 10 L-34 10 L-32 5 L-35 0 L-32 -5 Z' fill='%23232127'/%3E%3C/g%3E%3C/svg%3E") right top / calc(66 * var(--su)) calc(66 * var(--su)) no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 70 70'%3E%3Cg transform='translate(32 38) rotate(45)'%3E%3Cpath d='M-34 -10 L34 -10 L32 -5 L35 0 L32 5 L34 10 L-34 10 L-32 5 L-35 0 L-32 -5 Z' fill='%23232127'/%3E%3C/g%3E%3C/svg%3E") left bottom / calc(66 * var(--su)) calc(66 * var(--su)) no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 70 70'%3E%3Cg transform='translate(38 38) rotate(-45)'%3E%3Cpath d='M-34 -10 L34 -10 L32 -5 L35 0 L32 5 L34 10 L-34 10 L-32 5 L-35 0 L-32 -5 Z' fill='%23232127'/%3E%3C/g%3E%3C/svg%3E") right bottom / calc(66 * var(--su)) calc(66 * var(--su)) no-repeat;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-services .hub-service {
+  --icon-size: calc(102 * var(--su));
+  gap: calc(4 * var(--su));
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-services .hub-icon {
+  width: min(100%, calc(122 * var(--su)));
+  height: var(--icon-size);
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-services .hub-label {
+  color: #18151e;
+  font-size: max(10.5px, calc(23.5 * var(--su)));
+  font-weight: 820;
+  line-height: 1.22;
+}
+
+/* ---------- 5. Monthly Budget Cockpit (#hub-month-budget) ---------- */
+html[data-ledger-theme="theme-36"] #home .hub-cockpit {
+  margin: 0 0 calc(18 * var(--su));
+  background: none;
+  box-shadow: none;
+  border-radius: 0;
+}
+
+/* Scalloped/Notched Pink Ticket Flyer */
+html[data-ledger-theme="theme-36"] #home #hub-month-budget,
+html[data-ledger-theme="theme-36"] #home .hub-cockpit[data-has-dock="false"] #hub-month-budget {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background:
+    /* Left scalloped comic edge */
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 282' preserveAspectRatio='none'%3E%3Cpath d='M22 1.4 H1.5 V26 A7.5 7.5 0 0 1 1.5 41 V52 A7.5 7.5 0 0 1 1.5 67 V78 A7.5 7.5 0 0 1 1.5 93 V119 A22 22 0 0 1 1.5 163 V189 A7.5 7.5 0 0 1 1.5 204 V215 A7.5 7.5 0 0 1 1.5 230 V241 A7.5 7.5 0 0 1 1.5 256 V280.6 H22 Z' fill='%23fbd9e8'/%3E%3Cpath d='M22 1.4 H1.5 V26 A7.5 7.5 0 0 1 1.5 41 V52 A7.5 7.5 0 0 1 1.5 67 V78 A7.5 7.5 0 0 1 1.5 93 V119 A22 22 0 0 1 1.5 163 V189 A7.5 7.5 0 0 1 1.5 204 V215 A7.5 7.5 0 0 1 1.5 230 V241 A7.5 7.5 0 0 1 1.5 256 V280.6 H22' fill='none' stroke='%231d1a22' stroke-width='2.7' stroke-linejoin='round'/%3E%3C/svg%3E") left top / calc(22 * var(--su)) 100% no-repeat,
+    /* Right scalloped comic edge */
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 282' preserveAspectRatio='none'%3E%3Cpath d='M0 1.4 H20.5 V26 A7.5 7.5 0 0 0 20.5 41 V52 A7.5 7.5 0 0 0 20.5 67 V78 A7.5 7.5 0 0 0 20.5 93 V119 A22 22 0 0 0 20.5 163 V189 A7.5 7.5 0 0 0 20.5 204 V215 A7.5 7.5 0 0 0 20.5 230 V241 A7.5 7.5 0 0 0 20.5 256 V280.6 H0 Z' fill='%23fde5f0'/%3E%3Cpath d='M0 1.4 H20.5 V26 A7.5 7.5 0 0 0 20.5 41 V52 A7.5 7.5 0 0 0 20.5 67 V78 A7.5 7.5 0 0 0 20.5 93 V119 A22 22 0 0 0 20.5 163 V189 A7.5 7.5 0 0 0 20.5 204 V215 A7.5 7.5 0 0 0 20.5 230 V241 A7.5 7.5 0 0 0 20.5 256 V280.6 H0' fill='none' stroke='%231d1a22' stroke-width='2.7' stroke-linejoin='round'/%3E%3C/svg%3E") right top / calc(22 * var(--su)) 100% no-repeat,
+    /* Top & bottom comic borders + pink flyer gradient */
+    linear-gradient(180deg, #1d1a22 0 max(1.5px, calc(2.6 * var(--su))), transparent max(1.5px, calc(2.6 * var(--su))) calc(100% - max(1.5px, calc(2.6 * var(--su)))), #1d1a22 calc(100% - max(1.5px, calc(2.6 * var(--su)))) 100%) center / calc(100% - 42 * var(--su)) 100% no-repeat,
+    linear-gradient(108deg, #fbd8e7 0%, #fdeaf2 100%) center / calc(100% - 40 * var(--su)) calc(100% - 2px) no-repeat;
+  filter: drop-shadow(0 calc(3 * var(--su)) calc(6 * var(--su)) rgba(28, 22, 34, .1));
+}
+
+html[data-ledger-theme="theme-36"] #home #hub-month-budget::after {
+  content: none;
+  display: none;
+}
+
+/* 4 Colored Masking Tapes on #hub-month-budget (Pink TL, Yellow TR, Blue BL, Yellow BR) */
+html[data-ledger-theme="theme-36"] #home #hub-month-budget::before {
+  content: "";
+  position: absolute;
+  inset: calc(-20 * var(--su)) calc(-18 * var(--su));
+  z-index: 5;
+  pointer-events: none;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Cg transform='translate(42 42) rotate(-43)'%3E%3Cpath d='M-46 -12 L46 -12 L43 -6 L47 0 L43 6 L46 12 L-46 12 L-43 6 L-47 0 L-43 -6 Z' fill='%23ff6ca8' fill-opacity='0.78'/%3E%3C/g%3E%3C/svg%3E") left top / calc(96 * var(--su)) calc(96 * var(--su)) no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Cg transform='translate(54 42) rotate(42)'%3E%3Cpath d='M-46 -12 L46 -12 L43 -6 L47 0 L43 6 L46 12 L-46 12 L-43 6 L-47 0 L-43 -6 Z' fill='%23ffe156' fill-opacity='0.82'/%3E%3C/g%3E%3C/svg%3E") right top / calc(96 * var(--su)) calc(96 * var(--su)) no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Cg transform='translate(42 54) rotate(43)'%3E%3Cpath d='M-46 -12 L46 -12 L43 -6 L47 0 L43 6 L46 12 L-46 12 L-43 6 L-47 0 L-43 -6 Z' fill='%23568cf0' fill-opacity='0.82'/%3E%3C/g%3E%3C/svg%3E") left bottom / calc(96 * var(--su)) calc(96 * var(--su)) no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Cg transform='translate(54 54) rotate(-44)'%3E%3Cpath d='M-46 -12 L46 -12 L43 -6 L47 0 L43 6 L46 12 L-46 12 L-43 6 L-47 0 L-43 -6 Z' fill='%23ffe156' fill-opacity='0.82'/%3E%3C/g%3E%3C/svg%3E") right bottom / calc(96 * var(--su)) calc(96 * var(--su)) no-repeat;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-stage-btn {
+  position: relative;
+  padding: calc(18 * var(--su)) calc(28 * var(--su)) calc(14 * var(--su)) calc(32 * var(--su));
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-stage-btn::before {
+  content: none;
+  display: none;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-stage-eyebrow {
+  position: relative;
+  z-index: 1;
+  margin-bottom: calc(8 * var(--su));
+  padding-bottom: calc(10 * var(--su));
+  border-bottom: 1px solid rgba(29, 26, 34, .34);
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-eyebrow-left {
+  gap: calc(10 * var(--su));
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-stage-title {
+  color: #17141d;
+  font-size: max(14px, calc(34 * var(--su)));
+  font-weight: 860;
+  letter-spacing: -.02em;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-status-chip {
+  height: max(19px, calc(36 * var(--su)));
+  padding: 0 calc(14 * var(--su));
+  border-radius: 999px;
+  font-size: max(10px, calc(21 * var(--su)));
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-status-chip.is-mint {
+  border: 0;
+  background: #9ce6ca;
+  color: #17141d;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-status-chip i {
+  width: max(5px, calc(10 * var(--su)));
+  height: max(5px, calc(10 * var(--su)));
+  background: #17141d;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-stage-total,
+html[data-ledger-theme="theme-36"] #home .hub-stage-total b,
+html[data-ledger-theme="theme-36"] #home .hub-stage-total svg {
+  color: #17141d;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-stage-total {
+  gap: calc(3 * var(--su));
+  font-size: max(11px, calc(24 * var(--su)));
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-stage-total b {
+  margin-left: calc(3 * var(--su));
+  font-weight: 850;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-stage-total svg {
+  width: calc(22 * var(--su));
+  height: calc(22 * var(--su));
+}
+
+/* Cream + Halftone Hero Stage Panel */
+html[data-ledger-theme="theme-36"] #home .hub-cp-hero {
+  position: relative;
+  z-index: 2;
+  align-items: center;
+  justify-content: space-between;
+  min-height: calc(128 * var(--su));
+  margin-bottom: calc(10 * var(--su));
+  padding: calc(12 * var(--su)) calc(4 * var(--su)) calc(12 * var(--su)) calc(16 * var(--su));
+  border-radius: calc(14 * var(--su));
+  background:
+    linear-gradient(90deg, #fcf9f7 0 60%, rgba(252, 249, 247, 0) 76%),
+    radial-gradient(circle, rgba(226, 146, 178, .36) calc(1.5 * var(--su)), transparent calc(1.9 * var(--su))) 0 0 / calc(7.5 * var(--su)) calc(7.5 * var(--su)),
+    #fdf3f7;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-hero-main {
+  position: relative;
+  z-index: 2;
+  max-width: 55%;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-hero-caption {
+  margin-bottom: calc(6 * var(--su));
+  color: #1c1922;
+  font-size: max(11px, calc(24 * var(--su)));
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-hero-figure {
+  color: #141218;
+  font-size: max(21px, calc(62 * var(--su)));
+  font-weight: 860;
+  line-height: 1.02;
+  letter-spacing: -.03em;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-hero-figure.is-long {
+  font-size: max(18px, calc(48 * var(--su)));
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-hero-figure .hub-fig-sym {
+  color: inherit;
+  font-size: .78em;
+  font-weight: 850;
+  margin-right: .03em;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-hero-figure :is(.hub-fig-int, .hub-fig-dec) {
+  color: inherit;
+  font-size: 1em;
+  font-weight: 860;
+  letter-spacing: -.03em;
+  margin: 0;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-hero-figure.is-danger :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  color: #cc2946;
+}
+
+/* Bocchi Mascot & Crisp Notched White Safe-to-Spend Plinth */
+html[data-ledger-theme="theme-36"] #home .hub-safe-cluster {
+  position: static;
+  padding: 0;
+  flex: 0 0 auto;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-clay-art,
+html[data-ledger-theme="theme-36"] #home .hub-unconf-art {
+  content: url('../assets/home-starry/bocchi-payday.webp');
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-clay-art {
+  position: absolute;
+  right: calc(162 * var(--su));
+  bottom: calc(-19.5 * var(--su));
+  z-index: 2;
+  width: calc(164 * var(--su));
+  height: calc(242 * var(--su));
+  max-height: none;
+  margin: 0;
+  object-fit: contain;
+  object-position: center bottom;
+  filter: none;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-safe-plinth {
+  position: relative;
+  z-index: 3;
+  align-items: center;
+  justify-content: center;
+  min-width: max(84px, calc(156 * var(--su)));
+  padding: calc(12 * var(--su)) calc(12 * var(--su)) calc(12 * var(--su)) calc(16 * var(--su));
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 156 84' preserveAspectRatio='none'%3E%3Cpath d='M9 1.5 H147 A7.5 7.5 0 0 1 154.5 9 V75 A7.5 7.5 0 0 1 147 82.5 H9 A7.5 7.5 0 0 1 1.5 75 V58 A9 9 0 0 0 1.5 40 V9 A7.5 7.5 0 0 1 9 1.5 Z' fill='%23fbf9f6' stroke='%231d1a22' stroke-width='2.6' stroke-linejoin='round'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-safe-top {
+  justify-content: center;
+  gap: 0;
+  margin-bottom: calc(4 * var(--su));
+  color: #1c1922;
+  font-size: max(9.5px, calc(19.5 * var(--su)));
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-safe-top em {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 .06em;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-safe-val {
+  justify-content: center;
+  color: #141218;
+  font-size: max(13px, calc(31 * var(--su)));
+  font-weight: 860;
+  letter-spacing: -.02em;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-safe-val :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  margin: 0;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-safe-val .hub-fig-sym {
+  font-size: .88em;
+  margin-right: .02em;
+}
+
+/* Braided Hot-Pink Guitar Cable + Silver Grommet + 1/4" AMP Plug */
+html[data-ledger-theme="theme-36"] #home .hub-ruler-block {
+  position: relative;
+  z-index: 3;
+  padding-top: 0;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-ruler-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: max(20px, calc(38 * var(--su)));
+  margin: 0 calc(158 * var(--su)) calc(8 * var(--su)) calc(18 * var(--su));
+}
+
+/* Left silver jack ring */
+html[data-ledger-theme="theme-36"] #home .hub-ruler-wrap::before {
+  content: "";
+  position: absolute;
+  left: calc(-18 * var(--su));
+  top: 50%;
+  z-index: 1;
+  width: max(20px, calc(40 * var(--su)));
+  height: max(20px, calc(40 * var(--su)));
+  transform: translateY(-50%);
+  background: url('../assets/home-starry/jack-ring.svg') center / contain no-repeat;
+  pointer-events: none;
+}
+
+/* Right 1/4" AMP quarter-inch plug */
+html[data-ledger-theme="theme-36"] #home .hub-ruler-wrap::after {
+  content: "";
+  position: absolute;
+  right: calc(-158 * var(--su));
+  top: 50%;
+  z-index: 3;
+  width: calc(162 * var(--su));
+  height: max(18px, calc(34 * var(--su)));
+  transform: translateY(-50%);
+  background: url('../assets/home-starry/amp-plug.svg') left center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-ruler-track {
+  position: relative;
+  z-index: 2;
+  flex: 1 1 auto;
+  width: 100%;
+  height: max(10px, calc(19 * var(--su)));
+  border-top: max(1.5px, calc(2.4 * var(--su))) solid #1b1821;
+  border-bottom: max(1.5px, calc(2.4 * var(--su))) solid #1b1821;
+  border-left: max(1.5px, calc(2.4 * var(--su))) solid #1b1821;
+  border-radius: 999px 0 0 999px;
+  background: #f35393 url('../assets/home-starry/cable-braid.svg') left center / auto 100% repeat-x;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-36"] #home .hub-pin-dot {
+  display: none;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-ruler-burn {
+  background: rgba(180, 18, 86, .22);
+  border-radius: 999px 0 0 999px;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-ruler-reserved {
+  background: repeating-linear-gradient(-45deg, rgba(255, 226, 92, .38) 0 3px, rgba(255, 255, 255, .25) 3px 6px);
+  box-shadow: none;
+  border-radius: 0;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-ruler-pin {
+  top: 50%;
+  z-index: 4;
+  transform: translate(-68%, -50%);
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-pin-tag {
+  margin: 0;
+  padding: calc(3 * var(--su)) calc(14 * var(--su));
+  border-radius: 999px;
+  background: #141218;
+  color: #ffffff;
+  font-size: max(9.5px, calc(20 * var(--su)));
+  font-weight: 820;
+  line-height: 1.25;
+  box-shadow: 0 0 0 max(1.5px, calc(2.6 * var(--su))) #fde6f0;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-story-row {
+  justify-content: center;
+  gap: .1em .34em;
+  color: #1a1720;
+  font-size: max(10.5px, calc(23 * var(--su)));
+  font-weight: 780;
+  line-height: 1.3;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-story-row :is(b, small, .hub-story-sep) {
+  color: inherit;
+  font-size: inherit;
+  font-weight: 820;
+}
+
+/* Unconfigured Budget State */
+html[data-ledger-theme="theme-36"] #home .hub-stage-btn.is-unconfigured {
+  display: flex;
+  align-items: center;
+  gap: calc(16 * var(--su));
+  min-height: calc(150 * var(--su));
+  padding: calc(22 * var(--su)) calc(30 * var(--su));
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-unconf-art {
+  position: static;
+  width: calc(96 * var(--su));
+  height: calc(136 * var(--su));
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-unconf-title {
+  color: #17141d;
+  font-size: max(13px, calc(27 * var(--su)));
+  font-weight: 850;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-unconf-sub {
+  color: #3d3644;
+  font-size: max(10.5px, calc(20 * var(--su)));
+  font-weight: 650;
+}
+
+html[data-ledger-theme="theme-36"] #home .is-unconfigured .hub-micro-pill {
+  height: max(26px, calc(46 * var(--su)));
+  padding: 0 calc(18 * var(--su));
+  border: max(1.5px, calc(2.4 * var(--su))) solid #1d1a22;
+  background: #ff6ca8;
+  color: #17141d;
+  font-size: max(11px, calc(21 * var(--su)));
+  font-weight: 850;
+  box-shadow: 0 2px 0 #1d1a22;
+}
+
+/* ---------- 6. Pending Tasks (#hub-tasks-dock) & Active Hub (#hub-channel) ---------- */
+html[data-ledger-theme="theme-36"] #home #hub-cockpit-seam {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-36"] #home #hub-tasks-dock {
+  position: relative;
+  margin-top: calc(18 * var(--su));
+  padding: calc(14 * var(--su)) calc(32 * var(--su)) calc(12 * var(--su));
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 140' preserveAspectRatio='none'%3E%3Cpath d='M22 1.4 H1.5 V18 A7 7 0 0 1 1.5 32 V42 A7 7 0 0 1 1.5 56 V66 A15 15 0 0 1 1.5 94 V104 A7 7 0 0 1 1.5 118 V138.6 H22 Z' fill='%23fbfaf8'/%3E%3Cpath d='M22 1.4 H1.5 V18 A7 7 0 0 1 1.5 32 V42 A7 7 0 0 1 1.5 56 V66 A15 15 0 0 1 1.5 94 V104 A7 7 0 0 1 1.5 118 V138.6 H22' fill='none' stroke='%231d1a22' stroke-width='2.7' stroke-linejoin='round'/%3E%3C/svg%3E") left top / calc(22 * var(--su)) 100% no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 140' preserveAspectRatio='none'%3E%3Cpath d='M0 1.4 H20.5 V18 A7 7 0 0 0 20.5 32 V42 A7 7 0 0 0 20.5 56 V66 A15 15 0 0 0 20.5 94 V104 A7 7 0 0 0 20.5 118 V138.6 H0 Z' fill='%23fbfaf8'/%3E%3Cpath d='M0 1.4 H20.5 V18 A7 7 0 0 0 20.5 32 V42 A7 7 0 0 0 20.5 56 V66 A15 15 0 0 0 20.5 94 V104 A7 7 0 0 0 20.5 118 V138.6 H0' fill='none' stroke='%231d1a22' stroke-width='2.7' stroke-linejoin='round'/%3E%3C/svg%3E") right top / calc(22 * var(--su)) 100% no-repeat,
+    linear-gradient(180deg, #1d1a22 0 max(1.5px, calc(2.6 * var(--su))), transparent max(1.5px, calc(2.6 * var(--su))) calc(100% - max(1.5px, calc(2.6 * var(--su)))), #1d1a22 calc(100% - max(1.5px, calc(2.6 * var(--su)))) 100%) center / calc(100% - 42 * var(--su)) 100% no-repeat,
+    linear-gradient(#fbfaf8, #fbfaf8) center / calc(100% - 40 * var(--su)) calc(100% - 2px) no-repeat;
+  filter: drop-shadow(0 calc(3 * var(--su)) calc(6 * var(--su)) rgba(28, 22, 34, .08));
+}
+
+html[data-ledger-theme="theme-36"] #home #hub-tasks-dock::after {
+  content: none;
+  display: none;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-dock-head {
+  min-height: calc(42 * var(--su));
+  padding-bottom: calc(8 * var(--su));
+  border-bottom: max(1.2px, calc(2 * var(--su))) solid #221f26;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-dock-title {
+  color: #17141d;
+  font-size: max(13px, calc(26 * var(--su)));
+  font-weight: 860;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-dock-count {
+  display: none;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-dock-summary {
+  color: #17141d;
+  font-size: max(13px, calc(26 * var(--su)));
+  font-weight: 860;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-dock-summary::before {
+  content: "· ";
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-dock-enter {
+  height: auto;
+  padding: 0;
+  background: transparent;
+  color: #3a3442;
+  font-size: max(11px, calc(21 * var(--su)));
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-dock-row {
+  min-height: calc(58 * var(--su));
+  padding: calc(10 * var(--su)) 0 calc(4 * var(--su));
+  border-top-color: rgba(34, 31, 38, .16);
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-dock-cal {
+  width: max(26px, calc(46 * var(--su)));
+  height: max(28px, calc(48 * var(--su)));
+  border: 1.5px solid #1d1a22;
+  border-radius: calc(8 * var(--su));
+  background: #ffffff;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-dock-cal-top {
+  background: #ff73ac;
+  color: #17141d;
+  font-weight: 850;
+  border-bottom: 1px solid #1d1a22;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-dock-line1 strong {
+  color: #17141d;
+  font-size: max(12.5px, calc(25 * var(--su)));
+  font-weight: 840;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-task-amt,
+html[data-ledger-theme="theme-36"] #home .hub-task-amt.is-out {
+  color: #17141d;
+  font-size: max(12.5px, calc(26 * var(--su)));
+  font-weight: 860;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-dock-row .hub-micro-pill {
+  height: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #17141d;
+  font-size: max(12px, calc(25 * var(--su)));
+  font-weight: 850;
+}
+
+html[data-ledger-theme="theme-36"] #home .hub-dock-row .hub-micro-pill svg {
+  width: calc(22 * var(--su));
+  height: calc(22 * var(--su));
+}
+
+/* Active Financial Hub (#hub-channel) Crisp Zine Flyer Card */
+html[data-ledger-theme="theme-36"] #home.service-home .hub-channel {
+  margin: calc(2 * var(--su)) 0 0;
+  padding: calc(14 * var(--su)) calc(24 * var(--su)) calc(22 * var(--su));
+  border: max(1.5px, calc(2.6 * var(--su))) solid #1d1a22;
+  border-radius: calc(6 * var(--su));
+  background: #fbfaf8;
+  box-shadow: 0 calc(3 * var(--su)) calc(8 * var(--su)) rgba(26, 22, 32, .08);
+}
+
+html[data-ledger-theme="theme-36"] #home.service-home .hub-sticky-head {
+  margin: 0 0 calc(14 * var(--su));
+  padding: calc(10 * var(--su)) 0 calc(10 * var(--su));
+  border-radius: 0;
+  border-bottom: 1.5px solid #221f26;
+  background: #fbfaf8;
+}
+
+html[data-ledger-theme="theme-36"] #home.service-home .hub-feed > * {
+  border: 1.5px solid #221f26;
+  background: #ffffff;
+  box-shadow: 0 calc(2 * var(--su)) 0 rgba(29, 26, 34, .12);
+}
+
+html[data-ledger-theme="theme-36"] #home.service-home .hub-crown-title {
+  color: #17141d;
+  font-size: max(14px, calc(28 * var(--su)));
+  font-weight: 860;
+}
+
+html[data-ledger-theme="theme-36"] #home.service-home .hub-crown-chip-face {
+  border: 1.5px solid #1d1a22;
+  background: #ffe25c;
+  color: #17141d;
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-36"] #home.service-home .hub-crown-link {
+  color: #17141d;
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-36"] #home.service-home .hub-seg-bar {
+  border: 1.5px solid #221f26;
+  background: #f1ecee;
+}
+
+html[data-ledger-theme="theme-36"] #home.service-home .hub-seg-btn {
+  color: #36303d;
+  font-weight: 760;
+}
+
+html[data-ledger-theme="theme-36"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  background: #ff73ac;
+  color: #17141d;
+  font-weight: 850;
+  box-shadow: inset 0 0 0 1.4px #1d1a22;
+}
+
+/* ---------- 7. Bottom Navigation (#primary-navigation) ---------- */
+html[data-ledger-theme="theme-36"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.16fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 100%));
+  max-width: var(--native-page-max-width, 100%);
+  height: var(--st-nav-h);
+  bottom: 0;
+  padding: 0 calc(8 * var(--su));
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-top: max(1.5px, calc(2.5 * var(--su))) solid #34323d;
+  border-radius: 0;
+  background: #1b1b22;
+  box-shadow: 0 -2px 10px rgba(10, 8, 16, .28);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-36"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-36"] #primary-navigation .nav-item {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  padding: 0;
+  border-radius: 0;
+  overflow: visible;
+  background: transparent;
+  color: #a7a4b2;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-36"] #primary-navigation .nav-item[aria-current="page"] {
+  color: #ffffff;
+}
+
+html[data-ledger-theme="theme-36"] #primary-navigation .nav-item[aria-current="page"]::after {
+  content: "";
+  position: absolute;
+  top: calc(-2.5 * var(--su));
+  left: 0;
+  right: 0;
+  height: max(2.5px, calc(5 * var(--su)));
+  background: #ffffff;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-36"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(3 * var(--su));
+  width: 100%;
+  height: 100%;
+  padding: 0 0 calc(8 * var(--su));
+  transform: none !important;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-36"] #primary-navigation .nav-face > svg {
+  display: block;
+  width: calc(58 * var(--su));
+  height: calc(54 * var(--su));
+  overflow: visible;
+  stroke: none;
+  fill: none;
+  filter: none;
+}
+
+html[data-ledger-theme="theme-36"] #primary-navigation .nav-face > span {
+  display: block !important;
+  position: static;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: inherit;
+  font-size: max(10.5px, calc(22 * var(--su)));
+  font-weight: 680;
+  line-height: 1.18;
+}
+
+html[data-ledger-theme="theme-36"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+  color: #ffffff;
+  font-weight: 850;
+}
+
+html[data-ledger-theme="theme-36"] #primary-navigation #manual-add .nav-face {
+  justify-content: flex-end;
+}
+
+html[data-ledger-theme="theme-36"] #primary-navigation #manual-add .nav-face > svg {
+  position: absolute;
+  bottom: calc(33 * var(--su));
+  width: calc(102 * var(--su));
+  height: calc(102 * var(--su));
+  filter: drop-shadow(0 calc(3 * var(--su)) calc(5 * var(--su)) rgba(10, 8, 16, .42));
+}
+
+html[data-ledger-theme="theme-36"] #primary-navigation #manual-add:active .nav-face > svg {
+  transform: scale(.95);
+}
+
+/* ---------- 8. Narrow 320px Responsive Safeguards ---------- */
+@media (max-width: 360px) {
+  html[data-ledger-theme="theme-36"] #home .hub-quick-rail {
+    padding-inline: calc(6 * var(--su));
+    gap: calc(8 * var(--su));
+  }
+  html[data-ledger-theme="theme-36"] #home .hub-rail-face {
+    padding-inline: calc(11 * var(--su));
+  }
+  html[data-ledger-theme="theme-36"] #home .hub-clay-art {
+    right: calc(192 * var(--su));
+    bottom: calc(-19 * var(--su));
+    width: calc(122 * var(--su));
+    height: calc(180 * var(--su));
+  }
+  html[data-ledger-theme="theme-36"] #home .hub-safe-plinth {
+    min-width: 78px;
+    padding-inline: calc(8 * var(--su)) calc(10 * var(--su));
+  }
+  html[data-ledger-theme="theme-36"] #home .hub-eyebrow-left {
+    gap: calc(6 * var(--su));
+  }
+  html[data-ledger-theme="theme-36"] #home.service-home .hub-seg-btn {
+    padding-inline: .24rem;
+    font-size: .68rem;
+  }
+}

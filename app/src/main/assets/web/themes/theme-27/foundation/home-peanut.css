@@ -1,0 +1,1004 @@
+/* Theme 27 ("阿尼亚的花生金库 · SPY×FAMILY") — Ultra-HD @3x Home & Bottom Navigation Rebuild.
+   1 * var(--pu) = 1px on the 768x1376 master; non-home pages in academy.css stay untouched. */
+
+html[data-ledger-theme="theme-27"] {
+  --pu: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --pv-home-cream: #f9f4e1;
+  --pv-home-paper: #fdfaf0;
+  --pv-home-manilla: #e0c492;
+  --pv-home-ebony: #181c21;
+  --pv-home-gold: #dfb451;
+  --pv-home-crimson: #932229;
+  --pv-lounge-art: url('../assets/home-peanut/forger-lounge.webp');
+  --pv-nav-h: max(54px, calc(104 * var(--pu)));
+  --budget-nav-clearance: calc(var(--pv-nav-h) + 1.85rem);
+}
+
+/* ---------- 1. Top 1960s Ostania Forger Lounge Scenic Header ---------- */
+html[data-ledger-theme="theme-27"] .tab-window.home-window {
+  --hub-wash: var(--pv-home-cream);
+  --home-status-tint: rgba(24, 38, 34, 0.16);
+  background:
+    var(--home-status-scrim),
+    var(--pv-lounge-art) center top / min(100%, var(--native-page-max-width, 560px)) auto no-repeat,
+    var(--pv-home-cream);
+}
+
+html[data-ledger-theme="theme-27"] #home.service-home {
+  --hub-edge: calc(24 * var(--pu));
+  --hub-gap: calc(12 * var(--pu));
+  background: transparent;
+  color: #1a1d22;
+}
+
+html[data-ledger-theme="theme-27"] #home .pv-lounge-scene {
+  display: block;
+  block-size: max(0px, calc(248 * var(--pu) - var(--home-status-inset, 0px)));
+  background: var(--pv-lounge-art) center calc(0px - var(--home-status-inset, 0px)) / 100% auto no-repeat;
+  pointer-events: none;
+}
+
+/* ---------- 2. Search Capsule (Crimson Wax Seal) & Paperclipped Quick Rail ---------- */
+html[data-ledger-theme="theme-27"] #home .hub-search-zone {
+  position: sticky;
+  top: 0;
+  z-index: 6;
+  margin-top: calc(-14 * var(--pu));
+  padding: calc(10 * var(--pu)) var(--hub-edge) calc(6 * var(--pu));
+  gap: calc(11 * var(--pu));
+  border-top: 1.5px solid #efe4c6;
+  border-radius: calc(26 * var(--pu)) calc(26 * var(--pu)) 0 0;
+  background: var(--pv-home-cream);
+  box-shadow: 0 calc(-3 * var(--pu)) calc(10 * var(--pu)) rgba(36, 28, 16, 0.14);
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-search-capsule {
+  position: relative;
+  overflow: visible;
+  min-height: max(34px, calc(60 * var(--pu)));
+  padding: calc(4 * var(--pu)) calc(6 * var(--pu)) calc(4 * var(--pu)) calc(74 * var(--pu));
+  gap: calc(6 * var(--pu));
+  border: 1.5px solid #c2ad80;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fefcf4 0%, #f9f3e2 100%);
+  box-shadow:
+    inset 0 1px 0 #ffffff,
+    0 calc(3 * var(--pu)) calc(8 * var(--pu)) rgba(64, 48, 22, 0.12);
+}
+
+/* Crimson 'SECRET' Wax Seal on Left End of Search Capsule */
+html[data-ledger-theme="theme-27"] #home .hub-search-capsule::before {
+  content: "";
+  position: absolute;
+  left: calc(-8 * var(--pu));
+  top: 50%;
+  width: max(44px, calc(86 * var(--pu)));
+  height: max(44px, calc(86 * var(--pu)));
+  transform: translateY(-50%);
+  background: url('../assets/home-peanut/wax-seal.svg') center / contain no-repeat;
+  pointer-events: none;
+  z-index: 2;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-omni-icon {
+  width: max(15px, calc(28 * var(--pu)));
+  height: max(15px, calc(28 * var(--pu)));
+  border-radius: 0;
+  background: transparent;
+  color: #6b6352;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-omni-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-omni-icon svg path:nth-of-type(2) {
+  display: none;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-27"] #home .hub-omni-copy b {
+  color: #191c20;
+  font-size: max(10.5px, calc(21.5 * var(--pu)));
+  font-weight: 760;
+  letter-spacing: -0.025em;
+}
+
+/* Burgundy & Gold Imperial '全局搜' Button with Mini Shield Emblem */
+html[data-ledger-theme="theme-27"] #home .hub-omni-cta {
+  gap: calc(6 * var(--pu));
+  height: max(24px, calc(46 * var(--pu)));
+  padding: 0 calc(16 * var(--pu)) 0 calc(12 * var(--pu));
+  border: 2px solid #d5ad53;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #98262d 0%, #73161c 100%);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 224, 156, 0.35),
+    0 calc(2 * var(--pu)) calc(5 * var(--pu)) rgba(68, 16, 20, 0.28);
+  color: #faefd0;
+  font-size: max(10.5px, calc(22 * var(--pu)));
+  font-weight: 780;
+  letter-spacing: 0.01em;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-omni-cta::before {
+  content: "";
+  flex: none;
+  width: max(12px, calc(23 * var(--pu)));
+  height: max(12px, calc(23 * var(--pu)));
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' fill='none'%3E%3Ccircle cx='14' cy='14' r='12.5' stroke='%23f3d382' stroke-width='1.8'/%3E%3Cpath d='M14 5.5 C16.2 7.2 19 7.8 21 7.6 C21.3 11.4 20.6 15.8 14 21.8 C7.4 15.8 6.7 11.4 7 7.6 C9 7.8 11.8 7.2 14 5.5 Z' stroke='%23f3d382' stroke-width='1.7' stroke-linejoin='round'/%3E%3Cpath d='M11 12.5 H17 M14 9.5 V16.5' stroke='%23f3d382' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* Quick Search Rail with Brass Paperclips on Top-Right of Chips */
+html[data-ledger-theme="theme-27"] #home .hub-quick-rail {
+  justify-content: space-between;
+  gap: calc(10 * var(--pu));
+  padding: calc(3 * var(--pu)) calc(2 * var(--pu)) calc(1 * var(--pu)) calc(10 * var(--pu));
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-27"] #home .hub-rail-face svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-rail-label {
+  margin: 0 calc(2 * var(--pu)) 0 0;
+  color: #191c20;
+  font-size: max(11.5px, calc(25 * var(--pu)));
+  font-weight: 840;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-rail-chip {
+  flex: 1 1 0;
+  justify-content: center;
+  min-height: max(22px, calc(41 * var(--pu)));
+  padding: 0;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-rail-face {
+  position: relative;
+  justify-content: center;
+  width: 100%;
+  height: max(21px, calc(40 * var(--pu)));
+  padding: 0 calc(15 * var(--pu)) 0 calc(10 * var(--pu));
+  border: 1.5px solid #cab892;
+  border-radius: calc(8 * var(--pu));
+  background: linear-gradient(180deg, #f8f2e2 0%, #efe5cf 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    0 calc(2 * var(--pu)) calc(4 * var(--pu)) rgba(68, 52, 24, 0.12);
+  color: #1a1d22;
+  font-size: max(10px, calc(21 * var(--pu)));
+  font-weight: 760;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-rail-face::after {
+  content: "";
+  position: absolute;
+  top: calc(-6 * var(--pu));
+  right: calc(6 * var(--pu));
+  width: max(8px, calc(14 * var(--pu)));
+  height: max(15px, calc(27 * var(--pu)));
+  background: url('../assets/home-peanut/paperclip.svg') center / contain no-repeat;
+  pointer-events: none;
+}
+
+/* ---------- 3. Four Primary Services on Eden Black-Gold Laurel Shields ---------- */
+html[data-ledger-theme="theme-27"] #home .hub-primary {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: calc(8 * var(--pu));
+  padding: calc(2 * var(--pu)) calc(24 * var(--pu)) calc(8 * var(--pu));
+  background: var(--pv-home-cream) !important;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-primary .hub-service {
+  min-height: 0;
+  padding: 0;
+  gap: calc(3 * var(--pu));
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-primary .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: calc(146 * var(--pu));
+  height: auto;
+  aspect-ratio: 210 / 172;
+  background: url('../assets/home-peanut/eden-shield.svg') center bottom / 100% 96% no-repeat;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-primary .hub-icon img {
+  width: 77%;
+  height: 83%;
+  object-fit: contain;
+  transform: translateY(-4%);
+  filter: drop-shadow(0 calc(3 * var(--pu)) calc(4 * var(--pu)) rgba(10, 10, 12, 0.42));
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-primary .hub-label {
+  color: #191c21;
+  font-size: max(12px, calc(25.5 * var(--pu)));
+  font-weight: 840;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-badge:not([hidden]) {
+  z-index: 3;
+  top: 0;
+  left: auto;
+  right: 6%;
+  min-width: max(16px, calc(28 * var(--pu)));
+  height: max(16px, calc(28 * var(--pu)));
+  padding: 0 calc(6 * var(--pu));
+  border: 1.5px solid #f6dfa0;
+  background: linear-gradient(180deg, #b62b33, #7c171d);
+  color: #fff9eb;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.35);
+}
+
+/* ---------- 4. Ten Secondary Dossier Index Cards in Manilla Folder Tray ---------- */
+html[data-ledger-theme="theme-27"] #home .hub-body {
+  min-height: 0;
+  padding: calc(2 * var(--pu)) var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: var(--pv-home-cream);
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-services {
+  position: relative;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  column-gap: calc(11 * var(--pu));
+  row-gap: calc(12 * var(--pu));
+  margin: 0 0 calc(12 * var(--pu));
+  padding: calc(15 * var(--pu)) calc(15 * var(--pu)) calc(13 * var(--pu));
+  border: 2px solid #9f804c;
+  border-radius: calc(16 * var(--pu));
+  background: linear-gradient(180deg, #e5cba0 0%, #dfc290 100%);
+  box-shadow:
+    inset 0 0 0 calc(4.5 * var(--pu)) #e4c99a,
+    inset 0 0 0 calc(6 * var(--pu)) #8d6f3f,
+    0 calc(4 * var(--pu)) calc(10 * var(--pu)) rgba(68, 48, 18, 0.14);
+}
+
+/* Right-side protruding curved manilla folder tab ear */
+html[data-ledger-theme="theme-27"] #home .hub-services::after {
+  content: "";
+  position: absolute;
+  top: calc(18 * var(--pu));
+  right: calc(-13 * var(--pu));
+  width: calc(13 * var(--pu));
+  height: calc(108 * var(--pu));
+  border: 2px solid #9f804c;
+  border-left: 0;
+  border-radius: 0 calc(14 * var(--pu)) calc(14 * var(--pu)) 0;
+  background: linear-gradient(180deg, #f8f2e1 0%, #eee4cc 100%);
+  box-shadow: 2px 2px 5px rgba(68, 48, 18, 0.12);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-services .hub-service {
+  position: relative;
+  overflow: visible;
+  justify-content: space-between;
+  min-height: 0;
+  padding: calc(7 * var(--pu)) calc(3 * var(--pu)) calc(6 * var(--pu));
+  gap: calc(2 * var(--pu));
+  border: 1.5px solid #b59b6d;
+  border-radius: calc(8 * var(--pu));
+  background: linear-gradient(180deg, #fefcf4 0%, #f8f2e1 100%);
+  box-shadow:
+    inset 0 1px 0 #ffffff,
+    0 calc(2 * var(--pu)) calc(4 * var(--pu)) rgba(66, 48, 20, 0.15);
+}
+
+/* Brass Paperclip at Top-Left of Every Dossier Index Card */
+html[data-ledger-theme="theme-27"] #home .hub-services .hub-service::before {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  top: calc(-8 * var(--pu));
+  left: calc(6 * var(--pu));
+  width: max(8px, calc(16 * var(--pu)));
+  height: max(16px, calc(30 * var(--pu)));
+  background: url('../assets/home-peanut/paperclip.svg') center / contain no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-services .hub-icon {
+  width: 84%;
+  height: auto;
+  aspect-ratio: 1 / 0.78;
+  place-items: center;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-services .hub-icon img {
+  width: 96%;
+  height: 96%;
+  object-fit: contain;
+  filter: none;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-services .hub-label {
+  color: #191c21;
+  font-size: clamp(9.5px, calc(19.5 * var(--pu)), 13px);
+  font-weight: 820;
+  line-height: 1.14;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+}
+
+/* ---------- 5. Monthly Budget Cockpit: Imperial Scholar Frame ---------- */
+html[data-ledger-theme="theme-27"] #home .hub-cockpit {
+  margin: 0 0 calc(13 * var(--pu));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-cockpit-stage::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-27"] #home #hub-month-budget,
+html[data-ledger-theme="theme-27"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-27"] #home .hub-cockpit-stage.is-over {
+  overflow: visible;
+  border: 0;
+  border-radius: calc(22 * var(--pu));
+  background: transparent url('../assets/home-peanut/eden-cockpit.svg') center / 100% 100% no-repeat;
+  box-shadow: 0 calc(4 * var(--pu)) calc(12 * var(--pu)) rgba(32, 26, 16, 0.20);
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-stage-btn {
+  position: relative;
+  padding: calc(14 * var(--pu)) calc(34 * var(--pu)) calc(16 * var(--pu));
+  border: 0;
+  background: transparent;
+  color: #191c21;
+}
+
+/* Black Header Bar Row inside Eden Cockpit */
+html[data-ledger-theme="theme-27"] #home .hub-stage-eyebrow {
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: calc(8 * var(--pu));
+  min-height: calc(35 * var(--pu));
+  margin-bottom: calc(15 * var(--pu));
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-eyebrow-left {
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: calc(9 * var(--pu));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-stage-title {
+  color: #fcf7ea;
+  font-size: max(12.5px, calc(26.5 * var(--pu)));
+  font-weight: 840;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+/* Emerald-Green Capsule Pill for .pv-honors (and fallback .hub-status-chip) */
+html[data-ledger-theme="theme-27"] #home .pv-honors,
+html[data-ledger-theme="theme-27"] #home .hub-status-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(6 * var(--pu));
+  height: max(17px, calc(32 * var(--pu)));
+  padding: 0 calc(11 * var(--pu));
+  border: 1.5px solid #59a88a;
+  border-radius: 999px;
+  background: #295e4c;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  color: #e4fff1;
+  font-size: max(9px, calc(18.5 * var(--pu)));
+  font-weight: 740;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-27"] #home .pv-honors i,
+html[data-ledger-theme="theme-27"] #home .hub-status-chip i {
+  flex: none;
+  width: max(5.5px, calc(10 * var(--pu)));
+  height: max(5.5px, calc(10 * var(--pu)));
+  border-radius: 50%;
+  background: #84f5c4 !important;
+  box-shadow: 0 0 4px rgba(132, 245, 196, 0.65);
+}
+
+html[data-ledger-theme="theme-27"] #home .pv-honors b {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-stage-total {
+  flex: none;
+  gap: calc(3 * var(--pu));
+  margin-inline-start: auto;
+  color: #f6eed9;
+  font-size: max(10.5px, calc(22 * var(--pu)));
+  font-weight: 680;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-stage-total b {
+  color: #fffaf0;
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-stage-total svg {
+  width: calc(19 * var(--pu));
+  height: calc(19 * var(--pu));
+  color: #e2bd64;
+}
+
+/* Cockpit Hero: Remaining Money + Anya & Bond Mascot + Tilted Lined Secret Note */
+html[data-ledger-theme="theme-27"] #home .hub-cp-hero {
+  container-type: inline-size;
+  display: grid;
+  grid-template-columns: minmax(0, 1.28fr) minmax(0, 0.96fr) minmax(0, 0.96fr);
+  align-items: center;
+  gap: calc(6 * var(--pu));
+  margin: calc(2 * var(--pu)) 0 calc(6 * var(--pu));
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-hero-main {
+  min-width: 0;
+  padding-left: calc(2 * var(--pu));
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-hero-caption {
+  margin-bottom: calc(4 * var(--pu));
+  color: #24262b;
+  font-size: max(10.5px, calc(22 * var(--pu)));
+  font-weight: 740;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-hero-figure {
+  color: #14171c;
+  line-height: 1.02;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-hero-figure :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  margin: 0;
+  color: #14171c;
+  font-size: clamp(1.3rem, 7.6cqi, 2.45rem);
+  font-weight: 900;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-hero-figure.is-long :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  font-size: clamp(1.04rem, 5.8cqi, 1.9rem);
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-hero-figure.is-danger :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  color: #a6242b;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-clay-art,
+html[data-ledger-theme="theme-27"] #home .hub-unconf-art {
+  content: url('../assets/home-peanut/anya-bond-peanut.webp');
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-clay-art {
+  position: relative;
+  z-index: 3;
+  justify-self: center;
+  width: 110%;
+  max-width: calc(210 * var(--pu));
+  max-height: none;
+  height: auto;
+  aspect-ratio: 540 / 430;
+  margin: calc(-26 * var(--pu)) calc(-10 * var(--pu)) calc(-14 * var(--pu));
+  object-fit: contain;
+  filter: drop-shadow(0 2px 4px rgba(32, 24, 12, 0.18));
+}
+
+/* Tilted Lined Notebook '今日安心花·滚存' Card + Overlapping Red SECRET Stamp */
+html[data-ledger-theme="theme-27"] #home .hub-safe-plinth {
+  position: relative;
+  z-index: 2;
+  overflow: visible;
+  align-items: center;
+  justify-content: center;
+  padding: calc(8 * var(--pu)) calc(10 * var(--pu)) calc(10 * var(--pu));
+  border: 1.5px solid #8c7d62;
+  border-radius: calc(6 * var(--pu));
+  background:
+    repeating-linear-gradient(
+      180deg,
+      transparent 0 calc(14 * var(--pu)),
+      rgba(176, 162, 132, 0.32) calc(14 * var(--pu)) calc(15 * var(--pu))
+    ),
+    #fdfaf0;
+  box-shadow:
+    inset 0 1px 0 #ffffff,
+    0 calc(3 * var(--pu)) calc(7 * var(--pu)) rgba(42, 32, 16, 0.14);
+  text-align: center;
+  transform: rotate(-3deg);
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-safe-plinth::after {
+  content: "";
+  position: absolute;
+  right: calc(-14 * var(--pu));
+  bottom: calc(-16 * var(--pu));
+  width: max(28px, calc(58 * var(--pu)));
+  height: max(28px, calc(58 * var(--pu)));
+  background: url('../assets/home-peanut/secret-stamp.svg') center / contain no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-safe-top {
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 0;
+  width: 100%;
+  margin-bottom: calc(4 * var(--pu));
+  padding-bottom: calc(3 * var(--pu));
+  border-bottom: 1.5px solid rgba(182, 62, 68, 0.45);
+  color: #1f2226;
+  font-size: max(9px, calc(18 * var(--pu)));
+  font-weight: 760;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-safe-top em {
+  color: inherit;
+  font: inherit;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.08em;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-safe-val {
+  justify-content: center;
+  color: #14171c;
+  line-height: 1.06;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-safe-val :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  margin: 0;
+  color: #14171c;
+  font-size: clamp(0.92rem, 4.6cqi, 1.6rem);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+/* 3D Plump Golden Stella Stars Progress Bar */
+html[data-ledger-theme="theme-27"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-27"] #home .hub-pin-dot,
+html[data-ledger-theme="theme-27"] #home .hub-ruler-burn,
+html[data-ledger-theme="theme-27"] #home .hub-ruler-reserved {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-ruler-block {
+  position: relative;
+  z-index: 4;
+  padding-top: calc(2 * var(--pu));
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-ruler-wrap {
+  position: relative;
+  height: max(20px, calc(37 * var(--pu)));
+  margin: 0 0 calc(9 * var(--pu));
+  overflow: visible;
+}
+
+/* Oversized 8 3D Stella Stars jutting slightly past top & bottom of the dark capsule track */
+html[data-ledger-theme="theme-27"] #home .hub-ruler-wrap::after {
+  content: "";
+  position: absolute;
+  left: calc(4 * var(--pu));
+  top: 50%;
+  width: 78%;
+  height: calc(50 * var(--pu));
+  transform: translateY(-50%);
+  background: url('../assets/home-peanut/stella-bar.svg') left center / 100% 100% no-repeat;
+  pointer-events: none;
+  z-index: 2;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-ruler-track {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 2px solid #bd9542;
+  border-radius: 999px;
+  background:
+    linear-gradient(90deg, rgba(240, 192, 76, 0.52) 0%, rgba(226, 172, 56, 0.36) 74%, rgba(30, 34, 41, 0) 81%),
+    linear-gradient(180deg, #1b1f25 0%, #2a2f37 100%);
+  box-shadow:
+    inset 0 2px 4px rgba(0, 0, 0, 0.65),
+    0 2px 4px rgba(42, 32, 16, 0.14);
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-ruler-pin {
+  position: absolute;
+  z-index: 3;
+  left: auto !important;
+  right: calc(15 * var(--pu)) !important;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  transform: none !important;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-pin-tag {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #fcf3d8;
+  font-size: max(10px, calc(21 * var(--pu)));
+  font-weight: 780;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-story-row {
+  justify-content: flex-start;
+  gap: 0.1rem 0.28rem;
+  padding-left: calc(2 * var(--pu));
+  color: #1a1e23;
+  font-size: max(10.5px, calc(21.5 * var(--pu)));
+  font-weight: 740;
+  line-height: 1.2;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-story-row :is(b, small, .hub-story-sep) {
+  color: inherit;
+  font-size: inherit;
+  font-weight: 780;
+}
+
+/* Unconfigured Monthly Budget State */
+html[data-ledger-theme="theme-27"] #home .hub-stage-btn.is-unconfigured {
+  min-height: calc(190 * var(--pu));
+  padding: calc(70 * var(--pu)) calc(28 * var(--pu)) calc(22 * var(--pu));
+  gap: calc(16 * var(--pu));
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-unconf-art {
+  width: calc(136 * var(--pu));
+  height: auto;
+  aspect-ratio: 540 / 430;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-stage-btn.is-unconfigured .hub-micro-pill {
+  border: 1.5px solid #d5ad53;
+  background: linear-gradient(180deg, #98262d 0%, #73161c 100%);
+  color: #faefd0;
+}
+
+/* ---------- 6. Top-Tabbed Manilla Folder: 进行中账务 & Motto Banner ---------- */
+html[data-ledger-theme="theme-27"] #home .hub-cockpit-seam {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-27"] #home .hub-cockpit-dock {
+  margin-top: calc(10 * var(--pu));
+  padding: calc(12 * var(--pu)) calc(18 * var(--pu));
+  border: 1.5px solid #bda272;
+  border-radius: calc(14 * var(--pu));
+  background: #fcf8ec;
+}
+
+html[data-ledger-theme="theme-27"] #home.service-home .hub-channel {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+/* Folder Top Tab Bar: '进行中账务' Cream Tab + 5 Manilla Index Tabs */
+html[data-ledger-theme="theme-27"] #home.service-home .hub-sticky-head {
+  position: relative;
+  top: auto;
+  z-index: 2;
+  display: flex;
+  align-items: flex-end;
+  gap: 0;
+  margin: 0;
+  padding: 0 calc(8 * var(--pu)) 0 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-27"] #home.service-home .hub-crown {
+  position: relative;
+  z-index: 3;
+  flex: 0 0 auto;
+  margin: 0 0 -2px;
+  padding: calc(10 * var(--pu)) calc(22 * var(--pu)) calc(10 * var(--pu)) calc(20 * var(--pu));
+  border: 1.5px solid #bca374;
+  border-bottom: 2px solid #fcf8ee;
+  border-radius: calc(14 * var(--pu)) calc(18 * var(--pu)) 0 0;
+  background: #fcf8ee;
+  box-shadow: inset 0 1px 0 #ffffff;
+}
+
+html[data-ledger-theme="theme-27"] #home.service-home .hub-crown-actions,
+html[data-ledger-theme="theme-27"] #home.service-home .hub-live-pill {
+  display: none;
+}
+
+html[data-ledger-theme="theme-27"] #home.service-home .hub-crown-title {
+  color: #171a1f;
+  font-size: max(13.5px, calc(28.5 * var(--pu)));
+  font-weight: 860;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-27"] #home.service-home .hub-seg-bar {
+  position: relative;
+  z-index: 1;
+  flex: 1 1 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1.54fr;
+  gap: calc(3 * var(--pu));
+  min-width: 0;
+  margin: 0 0 -1.5px calc(-3 * var(--pu));
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-27"] #home.service-home .hub-seg-btn {
+  min-width: 0;
+  min-height: max(23px, calc(42 * var(--pu)));
+  height: max(23px, calc(42 * var(--pu)));
+  padding: 0 calc(5 * var(--pu));
+  border: 1.5px solid #b59661;
+  border-bottom: 1.5px solid #bca374;
+  border-radius: calc(10 * var(--pu)) calc(14 * var(--pu)) 0 0;
+  background: linear-gradient(180deg, #e5cba0 0%, #dbc08e 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 248, 232, 0.65);
+  color: #1c1f24;
+  font-size: max(10px, calc(21 * var(--pu)));
+  font-weight: 760;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-27"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  border-color: #2c3038;
+  border-bottom-color: #191d23;
+  background: linear-gradient(180deg, #282d36 0%, #191d23 100%);
+  box-shadow: inset 0 1px 0 rgba(246, 216, 138, 0.35);
+  color: #fcf3d8;
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-27"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+/* Manilla Folder Sheet Body & Spy Motto Strip */
+html[data-ledger-theme="theme-27"] #home.service-home .hub-feed {
+  position: relative;
+  z-index: 2;
+  gap: calc(12 * var(--pu));
+  padding: calc(13 * var(--pu)) calc(18 * var(--pu)) calc(18 * var(--pu));
+  border: 1.5px solid #bca374;
+  border-radius: 0 calc(16 * var(--pu)) calc(16 * var(--pu)) calc(16 * var(--pu));
+  background: linear-gradient(180deg, #fcf8ee 0%, #f8f2e1 100%);
+  box-shadow:
+    inset 0 1px 0 #ffffff,
+    0 calc(4 * var(--pu)) calc(10 * var(--pu)) rgba(64, 48, 20, 0.10);
+}
+
+html[data-ledger-theme="theme-27"] #home.service-home .hub-feed::before {
+  content: "集齐八颗星星奖励花生大餐 · 家庭伪装预算完美执行中";
+  display: flex;
+  align-items: center;
+  padding: calc(2 * var(--pu)) calc(2 * var(--pu)) calc(8 * var(--pu));
+  border-bottom: 1px dashed #d2c19c;
+  color: #1a1e23;
+  font-size: max(11px, calc(23.5 * var(--pu)));
+  font-weight: 780;
+  letter-spacing: 0.025em;
+  line-height: 1.3;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-27"] #home :is(.hub-spotlight, .hub-ed-sheet, .hub-gauge-card, .hub-stage-hero, .hub-empty-stage) {
+  border: 1.5px solid #cab489;
+  border-radius: calc(14 * var(--pu));
+  background: #fffdf7;
+  box-shadow: 0 2px 6px rgba(64, 48, 20, 0.08);
+}
+
+/* ---------- 7. Charcoal-Black & Gold Bottom Navigation Dock ---------- */
+html[data-ledger-theme="theme-27"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.28fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--pv-nav-h);
+  bottom: 0;
+  padding: 0 calc(8 * var(--pu));
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-top: 2.5px solid #d7ae52;
+  border-radius: 0;
+  background: linear-gradient(180deg, #21252c 0%, #181c20 42%, #14171b 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 232, 168, 0.32),
+    0 -4px 16px rgba(18, 20, 24, 0.35);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-27"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-27"] #primary-navigation .nav-item {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #dec17d;
+}
+
+html[data-ledger-theme="theme-27"] #primary-navigation .nav-item[aria-current="page"],
+html[data-ledger-theme="theme-27"] #primary-navigation .nav-item[aria-current] {
+  color: #fce59e;
+}
+
+html[data-ledger-theme="theme-27"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-27"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-27"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(3 * var(--pu));
+  width: 100%;
+  height: 100%;
+  padding: calc(4 * var(--pu)) 0 calc(7 * var(--pu));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-27"] #primary-navigation .nav-item .budget-icon {
+  display: block;
+  flex: none;
+  width: max(25px, calc(58 * var(--pu)));
+  height: max(24px, calc(54 * var(--pu)));
+  stroke: none;
+  fill: none;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.55));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-27"] #primary-navigation [data-tab="settings"] .budget-icon {
+  width: max(26px, calc(60 * var(--pu)));
+  height: max(25px, calc(56 * var(--pu)));
+}
+
+html[data-ledger-theme="theme-27"] #primary-navigation .nav-face > span {
+  position: static;
+  display: block !important;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: inherit;
+  font-size: max(11px, calc(22.5 * var(--pu)));
+  font-weight: 680;
+  line-height: 1.15;
+  text-shadow: 0 1px 2px #090b0d;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-27"] #primary-navigation [aria-current] .nav-face > span,
+html[data-ledger-theme="theme-27"] #primary-navigation #manual-add .nav-face > span {
+  color: #fce6a2;
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-27"] #primary-navigation #manual-add {
+  z-index: 3;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-27"] #primary-navigation #manual-add .nav-face {
+  justify-content: flex-end;
+  padding-bottom: calc(7 * var(--pu));
+  gap: calc(2 * var(--pu));
+}
+
+html[data-ledger-theme="theme-27"] #primary-navigation #manual-add .budget-icon {
+  width: max(48px, calc(106 * var(--pu)));
+  height: max(48px, calc(106 * var(--pu)));
+  margin-top: calc(-42 * var(--pu));
+  transform: none;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.6));
+}
+
+html[data-ledger-theme="theme-27"] #primary-navigation #manual-add:active .budget-icon {
+  transform: scale(0.95);
+}
+
+/* ---------- 8. Narrow 320px Viewport Adaptations ---------- */
+@media (max-width: 360px) {
+  html[data-ledger-theme="theme-27"] #home .hub-search-zone {
+    padding-inline: calc(16 * var(--pu));
+  }
+  html[data-ledger-theme="theme-27"] #home .hub-search-capsule {
+    padding-inline: calc(66 * var(--pu)) calc(5 * var(--pu));
+  }
+  html[data-ledger-theme="theme-27"] #home .hub-omni-cta {
+    padding-inline: calc(10 * var(--pu));
+  }
+  html[data-ledger-theme="theme-27"] #home .hub-rail-face {
+    padding-inline: calc(7 * var(--pu));
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-27"] #home .hub-body {
+    padding-inline: calc(16 * var(--pu));
+  }
+  html[data-ledger-theme="theme-27"] #home .hub-services {
+    column-gap: calc(6 * var(--pu));
+    padding-inline: calc(10 * var(--pu));
+  }
+  html[data-ledger-theme="theme-27"] #home .hub-services::after {
+    display: none;
+  }
+  html[data-ledger-theme="theme-27"] #home .hub-services .hub-label {
+    font-size: 9px;
+  }
+  html[data-ledger-theme="theme-27"] #home .hub-stage-btn {
+    padding-inline: calc(22 * var(--pu));
+  }
+  html[data-ledger-theme="theme-27"] #home.service-home .hub-crown {
+    padding-inline: calc(12 * var(--pu));
+  }
+  html[data-ledger-theme="theme-27"] #home.service-home .hub-seg-btn {
+    padding-inline: calc(3 * var(--pu));
+    font-size: 9.5px;
+  }
+}

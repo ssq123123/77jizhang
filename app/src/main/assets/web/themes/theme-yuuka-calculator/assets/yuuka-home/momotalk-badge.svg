@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" fill="none">
+  <defs>
+    <linearGradient id="momo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a8bff"/>
+      <stop offset="100%" stop-color="#1567e4"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="42" height="42" rx="10" fill="url(#momo)" stroke="#7cc2ff" stroke-width="1"/>
+  <path d="M11 13.5 C11 12.1 12.1 11 13.5 11 H30.5 C31.9 11 33 12.1 33 13.5 V25.5 C33 26.9 31.9 28 30.5 28 H20.5 L14.5 33 V28 H13.5 C12.1 28 11 26.9 11 25.5 Z" fill="#ffffff"/>
+</svg>

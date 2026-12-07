@@ -1,0 +1,13 @@
+#theme-list .m24-catalog {
+  position:relative; isolation:isolate; display:flex; align-items:end; overflow:hidden; min-height:8.6rem;
+  padding:.85rem 1rem; text-align:start; border:1px solid #ffe5c8; border-radius:1.2rem;
+  background:#bde7fa url('assets/street.webp') center 45%/cover no-repeat;
+  box-shadow:inset 0 0 0 2px #ffffff95,0 3px 8px #9f604b20;
+}
+.m24-catalog .m24-catalog-copy {position:relative;z-index:1;max-width:67%;display:grid;gap:.12rem;padding:.42rem .75rem .52rem;
+  color:#362419;background:#fff9edf5;border-radius:.72rem;box-shadow:0 2px 2px #925d3d30}
+.m24-catalog-copy small {color:#ab482d;font-weight:700;font-size:.68rem}
+.m24-catalog-copy strong {font:750 1.03rem/1.3 system-ui,sans-serif}
+.m24-catalog-copy b:not([hidden]) {display:inline-block;font-size:.66rem;border-radius:2rem;background:#ffdfb4;color:#744015;padding:.09rem .44rem}
+#theme-list .m24-catalog > img {position:absolute;right:1%;bottom:0;width:33%;height:92%;object-fit:contain;object-position:center bottom;pointer-events:none}
+#theme-preview[data-preview-theme="theme-24"] .t2-stage-aura {background:#ffe1cd url('assets/street.webp') center/cover}

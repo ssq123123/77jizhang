@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 84" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="steelOuter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c6d0da"/>
+      <stop offset="22%" stop-color="#9aa6b4"/>
+      <stop offset="78%" stop-color="#758292"/>
+      <stop offset="100%" stop-color="#535f6e"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="716" height="80" rx="40" fill="url(#steelOuter)" stroke="#2b3540" stroke-width="3"/>
+  <rect x="6" y="5" width="708" height="74" rx="37" fill="none" stroke="rgba(255,255,255,0.48)" stroke-width="1.5"/>
+  <g fill="#d8e0e8" stroke="#3c4754" stroke-width="1.1">
+    <circle cx="26" cy="14" r="2.4"/><circle cx="150" cy="7" r="2.2"/><circle cx="300" cy="7" r="2.2"/>
+    <circle cx="450" cy="7" r="2.2"/><circle cx="575" cy="7.5" r="2.2"/><circle cx="694" cy="14" r="2.4"/>
+    <circle cx="26" cy="70" r="2.4"/><circle cx="150" cy="77" r="2.2"/><circle cx="300" cy="77" r="2.2"/>
+    <circle cx="450" cy="77" r="2.2"/><circle cx="575" cy="76.5" r="2.2"/><circle cx="694" cy="70" r="2.4"/>
+  </g>
+</svg>

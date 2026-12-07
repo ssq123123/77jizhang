@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="capPurple" x1="6" y1="18" x2="22" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C98BFF"/>
+      <stop offset="55%" stop-color="#9B4DFF"/>
+      <stop offset="100%" stop-color="#7126D1"/>
+    </linearGradient>
+    <linearGradient id="capWhite" x1="16" y1="4" x2="31" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#F2ECFF"/>
+      <stop offset="100%" stop-color="#D7C6F7"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(-42 18 18)">
+    <rect x="6" y="10" width="24" height="16" rx="8" fill="#641EC2" transform="translate(0 1.6)"/>
+    <path d="M18 10H22C26.418 10 30 13.582 30 18C30 22.418 26.418 26 22 26H18V10Z" fill="url(#capWhite)"/>
+    <path d="M14 10H18V26H14C9.582 26 6 22.418 6 18C6 13.582 9.582 10 14 10Z" fill="url(#capPurple)"/>
+    <rect x="6" y="10" width="24" height="16" rx="8" stroke="#6C25C9" stroke-width="1.6"/>
+    <line x1="18" y1="10.5" x2="18" y2="25.5" stroke="#7E38DB" stroke-width="1.4"/>
+    <path d="M10.5 13.8H24.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.82"/>
+  </g>
+</svg>

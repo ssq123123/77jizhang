@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 60" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="scrollBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbf4e3"/>
+      <stop offset="55%" stop-color="#f5ead1"/>
+      <stop offset="100%" stop-color="#eadab8"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="698" height="54" rx="14" fill="url(#scrollBg)" stroke="#152420" stroke-width="2.4"/>
+  <rect x="8" y="8" width="688" height="44" rx="10" fill="none" stroke="#cbb58b" stroke-width="1.2"/>
+  <!-- Subtle antique diamond talisman watermarks on left & right -->
+  <g fill="#e5d3ad" opacity="0.65">
+    <polygon points="34,15 49,30 34,45 19,30"/>
+    <circle cx="34" cy="30" r="5" fill="#fbf4e3"/>
+    <polygon points="670,15 685,30 670,45 655,30"/>
+    <circle cx="670" cy="30" r="5" fill="#fbf4e3"/>
+  </g>
+</svg>

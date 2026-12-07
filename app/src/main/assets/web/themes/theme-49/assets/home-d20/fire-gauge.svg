@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 38" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="gaugeBrass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f6df9d"/>
+      <stop offset="48%" stop-color="#c69645"/>
+      <stop offset="100%" stop-color="#7c561c"/>
+    </linearGradient>
+    <linearGradient id="gaugeWell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#260e0a"/>
+      <stop offset="55%" stop-color="#3f1711"/>
+      <stop offset="100%" stop-color="#220b08"/>
+    </linearGradient>
+  </defs>
+  <!-- Brass-Rimmed Spell Slot Channel -->
+  <path d="M18,5 L592,5 C596,5 598,8 598,12 L598,26 C598,30 596,33 592,33 L18,33 L3,19 Z"
+        fill="url(#gaugeBrass)" stroke="#1b0e07" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Pointed Left Brass Diamond Finial Accent -->
+  <polygon points="3,19 16,8 23,19 16,30" fill="#f7e2a4" stroke="#2c170b" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Dark Ember Recessed Track Interior -->
+  <rect x="20" y="9" width="573" height="20" rx="6" fill="url(#gaugeWell)" stroke="#140705" stroke-width="1.4"/>
+</svg>

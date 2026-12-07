@@ -1,0 +1,982 @@
+/* Theme 33 — 兔小姐山坡收银台 (Storybook Hillside Market & Cashier Till)
+   Proportional unit --mu maps 1px on the 768x1376 approved design master. */
+
+html[data-ledger-theme="theme-33"],
+html[data-ledger-theme="theme-33"] .workspace {
+  --mu: min(.130208333vw, calc(var(--native-page-max-width) / 768));
+  --v33-cream: #fbf7ef;
+  --v33-paper: #fffdf9;
+  --v33-ink: #1b201b;
+  --v33-ink-soft: #4e534a;
+  --v33-scene-height: calc(246 * var(--mu));
+  --v33-nav-h: clamp(3.35rem, calc(100 * var(--mu)), 4.35rem);
+  --budget-nav-height: var(--v33-nav-h);
+  --budget-nav-lift: 0px;
+  --budget-nav-clearance: calc(var(--v33-nav-h) + 1.25rem);
+}
+
+/* =========================================================
+   1. TOP SCENIC HILLSIDE HEADER (hillside.webp)
+   ========================================================= */
+html[data-ledger-theme="theme-33"] .tab-window.home-window {
+  --hub-wash: var(--v33-cream);
+  background:
+    #b4e2fa url('../assets/home-market/hillside.webp')
+    center top / min(100%, var(--native-page-max-width)) var(--v33-scene-height) no-repeat;
+}
+
+#home.service-home {
+  --hub-edge: calc(50 * var(--mu));
+  --hub-gap: calc(14 * var(--mu));
+  --hub-search-height: clamp(3.9rem, calc(130 * var(--mu)), 5.2rem);
+  --t2-home-canvas: var(--v33-cream);
+  background: var(--v33-cream);
+  color: var(--v33-ink);
+}
+
+#home .v33-horizon {
+  display: block;
+  height: max(0px, calc(var(--v33-scene-height) - var(--home-status-inset, 0px)));
+  background:
+    #b4e2fa url('../assets/home-market/hillside.webp')
+    center bottom / 100% var(--v33-scene-height) no-repeat;
+  pointer-events: none;
+}
+
+/* =========================================================
+   2. SEARCH CAPSULE & PASTEL QUICK RAIL
+   ========================================================= */
+#home .hub-search-zone {
+  margin-top: 0;
+  padding: calc(4 * var(--mu)) var(--hub-edge) calc(8 * var(--mu));
+  gap: calc(12 * var(--mu));
+  background: linear-gradient(
+    180deg,
+    #9fda68 0%,
+    #ace17b 22%,
+    #ceeaa9 52%,
+    #eff5d9 80%,
+    var(--v33-cream) 100%
+  );
+}
+
+#home .hub-search-capsule {
+  gap: calc(10 * var(--mu));
+  min-height: clamp(2.1rem, calc(62 * var(--mu)), 2.9rem);
+  padding: calc(6 * var(--mu)) calc(8 * var(--mu)) calc(6 * var(--mu)) calc(22 * var(--mu));
+  border: 1.5px solid #454a42;
+  border-radius: 999px;
+  background: #ffffff;
+  box-shadow: 0 calc(3 * var(--mu)) calc(8 * var(--mu)) rgba(68, 92, 46, .12);
+}
+
+#home .hub-omni-icon {
+  display: none;
+}
+
+#home .hub-omni-copy {
+  color: var(--v33-ink);
+  font-size: clamp(.68rem, calc(24.2 * var(--mu)), .94rem);
+  font-weight: 680;
+  letter-spacing: -.015em;
+}
+
+#home .hub-omni-copy b {
+  color: inherit;
+  font-weight: inherit;
+}
+
+#home .hub-omni-cta {
+  height: clamp(1.52rem, calc(46 * var(--mu)), 2.15rem);
+  padding: 0 calc(23 * var(--mu));
+  border: 0;
+  border-radius: 999px;
+  background: #f47a55;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .32), 0 1px 3px rgba(190, 78, 44, .22);
+  color: #ffffff;
+  font-size: clamp(.68rem, calc(24 * var(--mu)), .92rem);
+  font-weight: 760;
+}
+
+#home .hub-quick-rail {
+  justify-content: space-between;
+  gap: calc(10 * var(--mu));
+  padding: 0 calc(4 * var(--mu));
+}
+
+#home .hub-rail-label {
+  margin-right: calc(2 * var(--mu));
+  color: var(--v33-ink);
+  font-size: clamp(.72rem, calc(26 * var(--mu)), .98rem);
+  font-weight: 820;
+  opacity: 1;
+}
+
+#home .hub-rail-chip {
+  min-height: clamp(1.5rem, calc(46 * var(--mu)), 2.1rem);
+  padding: calc(2 * var(--mu)) 0;
+}
+
+#home .hub-rail-face {
+  height: clamp(1.38rem, calc(42 * var(--mu)), 1.95rem);
+  padding: 0 calc(15 * var(--mu));
+  border: 0;
+  border-radius: calc(9 * var(--mu));
+  box-shadow: 0 calc(2 * var(--mu)) calc(5 * var(--mu)) rgba(58, 54, 44, .09);
+  color: var(--v33-ink);
+  font-size: clamp(.63rem, calc(23 * var(--mu)), .88rem);
+  font-weight: 700;
+}
+
+#home .hub-rail-face svg,
+#home .hub-rail-dot {
+  display: none;
+}
+
+#home .hub-rail-chip:nth-of-type(1) .hub-rail-face { background: #bdf0c9; }
+#home .hub-rail-chip:nth-of-type(2) .hub-rail-face { background: #e2d4f8; }
+#home .hub-rail-chip:nth-of-type(3) .hub-rail-face { background: #fcefad; }
+
+/* =========================================================
+   3. FOUR PRIMARY CIRCULAR STICKER BADGES
+   ========================================================= */
+#home .hub-primary {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: calc(18 * var(--mu));
+  padding: calc(2 * var(--mu)) var(--hub-edge) calc(8 * var(--mu));
+  background: var(--v33-cream);
+}
+
+#home .hub-primary .hub-service {
+  aspect-ratio: 1;
+  min-height: 0;
+  justify-content: space-between;
+  gap: calc(2 * var(--mu));
+  padding: calc(9 * var(--mu)) calc(7 * var(--mu)) calc(11 * var(--mu));
+  border-radius: 50%;
+  box-shadow: 0 calc(3 * var(--mu)) calc(8 * var(--mu)) rgba(86, 76, 58, .06);
+  font-size: clamp(.72rem, calc(25.5 * var(--mu)), .98rem);
+}
+
+#home .hub-primary .hub-service:nth-child(1) { background: #bce4fa; }
+#home .hub-primary .hub-service:nth-child(2) { background: #cdeca6; }
+#home .hub-primary .hub-service:nth-child(3) { background: #f6efe4; }
+#home .hub-primary .hub-service:nth-child(4) { background: #fccbc4; }
+
+#home .hub-primary .hub-service .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 78%;
+  height: 68%;
+  flex: 0 0 auto;
+}
+
+#home .hub-primary .hub-service .hub-icon img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+#home .hub-primary .hub-service:nth-child(2) .hub-icon {
+  width: 88%;
+}
+
+#home .hub-primary .hub-service .hub-label {
+  color: var(--v33-ink);
+  font-weight: 760;
+  line-height: 1.12;
+  white-space: nowrap;
+}
+
+#home .hub-primary .hub-badge {
+  top: calc(-4 * var(--mu));
+  right: calc(-4 * var(--mu));
+  left: auto;
+  border: 1.5px solid #ffffff;
+  background: #ea5b42;
+  color: #ffffff;
+}
+
+/* =========================================================
+   4. HUB BODY & TWO 3D PASTEL SUPERMARKET SHELVES
+   ========================================================= */
+#home .hub-body {
+  padding: calc(4 * var(--mu)) var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: var(--v33-cream);
+  box-shadow: none;
+}
+
+#home .hub-services {
+  --v33-rail-h: clamp(1.1rem, calc(30 * var(--mu)), 1.46rem);
+  --v33-ledge-h: calc(22 * var(--mu));
+  --v33-rail-cap: calc(20 * var(--mu));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: end;
+  gap: calc(16 * var(--mu)) 0;
+  margin: 0 calc(6 * var(--mu)) calc(15 * var(--mu));
+  padding: 0;
+  background: none;
+}
+
+#home .hub-services .hub-service {
+  position: relative;
+  isolation: isolate;
+  justify-content: flex-end;
+  gap: 0;
+  min-height: clamp(2.9rem, calc(112 * var(--mu)), 4.5rem);
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  font-size: clamp(.63rem, calc(22.5 * var(--mu)), .88rem);
+}
+
+/* Receding 3D lilac-pink trapezoid shelf deck */
+#home .hub-services .hub-service::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 0;
+  right: 0;
+  bottom: var(--v33-rail-h);
+  height: var(--v33-ledge-h);
+  background: linear-gradient(180deg, #dfc3d8 0%, #d2b3ca 68%, #bfa0b8 100%);
+  border-top: 1px solid #ead5e4;
+  pointer-events: none;
+}
+
+/* Subtle perspective slot dividers on middle planks */
+#home .hub-services .hub-service:not(:nth-child(5n))::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: 0;
+  bottom: var(--v33-rail-h);
+  width: 1px;
+  height: var(--v33-ledge-h);
+  background: rgba(164, 128, 155, .36);
+  pointer-events: none;
+}
+
+#home .hub-services .hub-service:nth-child(5n+1)::before {
+  left: calc(-1 * var(--v33-rail-cap) + calc(3 * var(--mu)));
+  clip-path: polygon(calc(17 * var(--mu)) 0, 100% 0, 100% 100%, 0 100%);
+}
+
+#home .hub-services .hub-service:nth-child(5n)::before {
+  right: calc(-1 * var(--v33-rail-cap) + calc(3 * var(--mu)));
+  clip-path: polygon(0 0, calc(100% - calc(17 * var(--mu))) 0, 100% 100%, 0 100%);
+}
+
+#home .hub-services .hub-icon {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 78%;
+  height: clamp(2rem, calc(76 * var(--mu)), 3.2rem);
+  margin-bottom: calc(6 * var(--mu));
+  overflow: visible;
+}
+
+#home .hub-services .hub-icon img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+/* Front pink price-rail strip + end-rivets on far left (5n+1) and far right (5n) */
+#home .hub-services .hub-label {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-height: var(--v33-rail-h);
+  padding: calc(2 * var(--mu)) 0;
+  background: #f2c6dc;
+  box-shadow: 0 calc(2 * var(--mu)) calc(4 * var(--mu)) rgba(145, 108, 130, .12);
+  color: var(--v33-ink);
+  font-weight: 740;
+  line-height: 1.1;
+  letter-spacing: -.02em;
+  white-space: nowrap;
+}
+
+#home .hub-services .hub-service:nth-child(5n+1) .hub-label::before,
+#home .hub-services .hub-service:nth-child(5n) .hub-label::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: var(--v33-rail-cap);
+  box-shadow: 0 calc(2 * var(--mu)) calc(4 * var(--mu)) rgba(145, 108, 130, .12);
+  pointer-events: none;
+}
+
+#home .hub-services .hub-service:nth-child(5n+1) .hub-label::before {
+  right: 100%;
+  border-radius: 999px 0 0 999px;
+  background:
+    radial-gradient(circle calc(6 * var(--mu)) at calc(13 * var(--mu)) 50%, #cc96b2 90%, transparent 100%),
+    #f2c6dc;
+}
+
+#home .hub-services .hub-service:nth-child(5n) .hub-label::after {
+  left: 100%;
+  border-radius: 0 999px 999px 0;
+  background:
+    radial-gradient(circle calc(6 * var(--mu)) at calc(100% - calc(13 * var(--mu))) 50%, #cc96b2 90%, transparent 100%),
+    #f2c6dc;
+}
+
+/* =========================================================
+   5. MONTHLY BUDGET COCKPIT — PERFORATED RECEIPT & TRAIN
+   ========================================================= */
+#home .hub-cockpit {
+  margin: 0 0 calc(11 * var(--mu));
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#home .hub-cockpit #hub-month-budget,
+#home .hub-cockpit[data-has-dock="false"] #hub-month-budget {
+  position: relative;
+  overflow: visible;
+  border-style: solid;
+  border-width: calc(15 * var(--mu));
+  border-image: url('../assets/home-market/ticket-frame.svg') 20 fill / calc(15 * var(--mu)) round;
+  border-radius: 0;
+  background: none;
+  filter: drop-shadow(0 calc(3 * var(--mu)) calc(8 * var(--mu)) rgba(112, 96, 72, .09));
+}
+
+#home .hub-stage-btn {
+  padding: calc(2 * var(--mu)) calc(10 * var(--mu)) calc(2 * var(--mu));
+}
+
+#home .hub-stage-eyebrow {
+  margin-bottom: calc(7 * var(--mu));
+  padding-bottom: calc(7 * var(--mu));
+  border-bottom: 1px dashed #e6ded0;
+}
+
+#home .hub-eyebrow-left {
+  gap: calc(10 * var(--mu));
+  flex-wrap: wrap;
+}
+
+#home .hub-stage-title {
+  color: var(--v33-ink);
+  font-size: clamp(.86rem, calc(31 * var(--mu)), 1.15rem);
+  font-weight: 820;
+}
+
+#home .hub-status-chip {
+  height: clamp(1.12rem, calc(35 * var(--mu)), 1.5rem);
+  padding: 0 calc(13 * var(--mu));
+  border: 0;
+  font-size: clamp(.62rem, calc(21.5 * var(--mu)), .82rem);
+  font-weight: 740;
+}
+
+#home .hub-status-chip.is-mint {
+  background: #c7f0d4;
+  color: #1c4c31;
+}
+
+#home .hub-status-chip.is-mint i {
+  width: calc(10 * var(--mu));
+  height: calc(10 * var(--mu));
+  background: #3aa56b;
+}
+
+#home .hub-stage-total {
+  color: var(--v33-ink);
+  font-size: clamp(.7rem, calc(24.5 * var(--mu)), .92rem);
+  font-weight: 660;
+}
+
+#home .hub-stage-total b {
+  color: var(--v33-ink);
+  font-weight: 790;
+}
+
+#home .hub-stage-total svg {
+  color: var(--v33-ink);
+}
+
+#home .hub-cp-hero {
+  position: relative;
+  align-items: center;
+  justify-content: space-between;
+  min-height: clamp(2.85rem, calc(92 * var(--mu)), 4.2rem);
+  margin-bottom: calc(2 * var(--mu));
+  gap: calc(8 * var(--mu));
+}
+
+#home .hub-hero-main {
+  position: relative;
+  z-index: 1;
+  flex: 0 1 auto;
+  max-width: 46%;
+}
+
+#home .hub-hero-caption {
+  margin-bottom: calc(4 * var(--mu));
+  color: var(--v33-ink);
+  font-size: clamp(.68rem, calc(24.5 * var(--mu)), .92rem);
+  font-weight: 680;
+}
+
+#home .hub-hero-figure {
+  color: #121512;
+}
+
+#home .hub-hero-figure .hub-fig-sym,
+#home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: inherit;
+  font-size: clamp(1rem, calc(39 * var(--mu)), 1.42rem);
+  font-weight: 820;
+}
+
+#home .hub-hero-figure .hub-fig-int {
+  color: inherit;
+  font-size: clamp(1.42rem, calc(55 * var(--mu)), 2rem);
+  font-weight: 860;
+  letter-spacing: -.03em;
+}
+
+#home .hub-hero-figure.is-long .hub-fig-int {
+  font-size: clamp(1.18rem, calc(44 * var(--mu)), 1.6rem);
+}
+
+#home .hub-safe-cluster {
+  position: static;
+  flex: 1 1 auto;
+  justify-content: flex-end;
+  padding: 0;
+}
+
+#home .hub-clay-art,
+#home .hub-unconf-art {
+  content: url('../assets/home-market/rabbit-till.webp');
+}
+
+#home .hub-clay-art {
+  position: absolute;
+  z-index: 1;
+  left: 41.5%;
+  bottom: calc(-8 * var(--mu));
+  width: 34%;
+  max-width: calc(204 * var(--mu));
+  height: auto;
+  aspect-ratio: 201 / 131;
+  margin: 0;
+  filter: none;
+  pointer-events: none;
+}
+
+/* Tilted perforated paper receipt slip on the right */
+#home .hub-safe-plinth {
+  position: relative;
+  z-index: 2;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  min-width: clamp(4.5rem, calc(134 * var(--mu)), 6.1rem);
+  padding: calc(4 * var(--mu)) calc(8 * var(--mu));
+  border-style: solid;
+  border-width: calc(9 * var(--mu));
+  border-image: url('../assets/home-market/ticket-frame.svg') 20 fill / calc(9 * var(--mu)) round;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  filter: drop-shadow(0 calc(2 * var(--mu)) calc(4 * var(--mu)) rgba(96, 82, 60, .09));
+  transform: rotate(-2deg);
+  text-align: center;
+}
+
+#home .hub-safe-top {
+  justify-content: center;
+  gap: 0;
+  margin-bottom: calc(2 * var(--mu));
+  color: var(--v33-ink);
+  font-size: clamp(.56rem, calc(18.5 * var(--mu)), .73rem);
+  font-weight: 720;
+}
+
+#home .hub-safe-top em {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+#home .hub-safe-top em::before {
+  content: "·";
+  padding: 0 .08em;
+}
+
+#home .hub-safe-val {
+  justify-content: center;
+  color: #121512;
+  font-size: clamp(.78rem, calc(28 * var(--mu)), 1.04rem);
+  font-weight: 840;
+}
+
+#home .hub-safe-val .hub-fig-sym,
+#home .hub-safe-val .hub-fig-int,
+#home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/* Bottom row: story text on left + wooden railroad sleepers & train on right */
+#home .hub-ruler-block {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: calc(12 * var(--mu));
+  padding-top: calc(12 * var(--mu));
+}
+
+#home .hub-story-row {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding-top: calc(7 * var(--mu));
+  border-top: 1px dashed #e5ddd0;
+  gap: .06rem .18rem;
+  color: var(--v33-ink);
+  font-size: clamp(.56rem, calc(19.5 * var(--mu)), .76rem);
+  font-weight: 660;
+  line-height: 1.3;
+}
+
+#home .hub-story-row b,
+#home .hub-story-row small {
+  color: inherit;
+  font-size: inherit;
+}
+
+#home .hub-ruler-wrap {
+  --v33-rail-l: calc(44 * var(--mu));
+  --v33-rail-r: calc(104 * var(--mu));
+  position: relative;
+  flex: 0 0 calc(68 * var(--mu));
+  height: clamp(.68rem, calc(20 * var(--mu)), .92rem);
+  margin: 0 var(--v33-rail-r) 0 var(--v33-rail-l);
+}
+
+#home .hub-ruler-track {
+  position: relative;
+  display: block;
+  height: 100%;
+  margin: 0 calc(-1 * var(--v33-rail-r)) 0 calc(-1 * var(--v33-rail-l));
+  overflow: hidden;
+  border: 0;
+  border-radius: 2px;
+  background: url('../assets/home-market/rail-track.svg') left center / auto 100% repeat-x;
+  box-shadow: none;
+}
+
+#home .hub-ruler-ticks {
+  display: none;
+}
+
+#home .hub-ruler-burn {
+  top: 24%;
+  height: 52%;
+  border-radius: 2px;
+  background: rgba(244, 122, 85, .34);
+}
+
+#home .hub-ruler-reserved {
+  top: 24%;
+  bottom: 24%;
+  border-radius: 2px;
+  background: rgba(92, 176, 236, .34);
+  box-shadow: none;
+}
+
+#home .hub-ruler-pin {
+  top: 0;
+  bottom: 0;
+  right: 0;
+  display: block;
+  transform: none;
+}
+
+#home .hub-pin-tag {
+  position: absolute;
+  right: calc(4 * var(--mu) - var(--v33-rail-r));
+  bottom: calc(100% + calc(2 * var(--mu)));
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--v33-ink);
+  font-size: clamp(.56rem, calc(19.5 * var(--mu)), .76rem);
+  font-weight: 780;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+#home .hub-pin-dot {
+  position: absolute;
+  left: 0;
+  bottom: calc(2 * var(--mu));
+  width: clamp(1.7rem, calc(52 * var(--mu)), 2.45rem);
+  height: auto;
+  aspect-ratio: 84 / 62;
+  border: 0;
+  border-radius: 0;
+  background: url('../assets/home-market/train-pin.svg') center / contain no-repeat;
+  box-shadow: none;
+  transform: translateX(-98%);
+}
+
+/* Unconfigured cockpit state */
+#home .hub-stage-btn.is-unconfigured {
+  padding: calc(8 * var(--mu)) calc(10 * var(--mu));
+  gap: calc(12 * var(--mu));
+}
+
+#home .hub-unconf-art {
+  width: clamp(3.3rem, calc(118 * var(--mu)), 4.8rem);
+  height: auto;
+  aspect-ratio: 201 / 131;
+}
+
+#home .hub-unconf-title {
+  font-size: clamp(.78rem, calc(26 * var(--mu)), .94rem);
+}
+
+#home .hub-stage-btn.is-unconfigured .hub-micro-pill {
+  border: 0;
+  background: #f47a55;
+  box-shadow: 0 2px 5px rgba(196, 82, 48, .22);
+  color: #ffffff;
+}
+
+/* Pending tasks dock beneath budget ticket */
+#home .hub-cockpit-seam {
+  display: none;
+}
+
+#home .hub-cockpit-dock {
+  margin-top: calc(12 * var(--mu));
+  padding: calc(10 * var(--mu)) calc(20 * var(--mu)) calc(12 * var(--mu));
+  border: 1.5px dashed #ddd4c6;
+  border-radius: calc(18 * var(--mu));
+  background: var(--v33-paper);
+  box-shadow: 0 calc(2 * var(--mu)) calc(6 * var(--mu)) rgba(112, 96, 72, .06);
+}
+
+#home .hub-dock-enter {
+  background: #fde8df;
+  color: #c84a2d;
+}
+
+#home .hub-dock-wish-ribbon {
+  border-color: #b4dff6;
+  background: #dff2fc;
+  color: #1f4f73;
+}
+
+/* =========================================================
+   6. ACTIVE ACCOUNTS (#hub-channel)
+   ========================================================= */
+#home.service-home .hub-channel {
+  margin: 0;
+  padding: 0 0 calc(16 * var(--mu));
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#home.service-home .hub-sticky-head {
+  margin: 0 0 calc(8 * var(--mu));
+  padding: calc(4 * var(--mu)) 0 calc(4 * var(--mu));
+  border-radius: 0;
+  background: var(--v33-cream);
+}
+
+#home.service-home .hub-crown {
+  padding: 0 calc(2 * var(--mu));
+  margin-bottom: calc(8 * var(--mu));
+}
+
+#home.service-home .hub-crown-title {
+  color: var(--v33-ink);
+  font-size: clamp(.92rem, calc(31 * var(--mu)), 1.16rem);
+  font-weight: 820;
+}
+
+#home.service-home .hub-live-pill {
+  padding: calc(4 * var(--mu)) calc(14 * var(--mu));
+  background: #c5eed3;
+  color: #1d4d32;
+  font-size: clamp(.64rem, calc(21 * var(--mu)), .8rem);
+  font-weight: 740;
+}
+
+#home.service-home .hub-live-dot {
+  background: #3aa56b;
+}
+
+#home.service-home .hub-crown-chip-face {
+  border: 1px solid #dfd6c7;
+  background: #f2ece1;
+  color: var(--v33-ink);
+}
+
+#home.service-home .hub-crown-link {
+  color: var(--v33-ink-soft);
+}
+
+#home.service-home .hub-seg-bar {
+  display: flex;
+  align-items: center;
+  gap: calc(11 * var(--mu));
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+#home.service-home .hub-seg-bar::-webkit-scrollbar {
+  display: none;
+}
+
+#home.service-home .hub-seg-btn {
+  flex: 1 0 auto;
+  min-width: 0;
+  height: clamp(1.55rem, calc(43 * var(--mu)), 2.05rem);
+  padding: 0 calc(16 * var(--mu));
+  border-radius: 999px;
+  background: #f2ece1;
+  box-shadow: none;
+  color: var(--v33-ink);
+  font-size: clamp(.68rem, calc(24 * var(--mu)), .9rem);
+  font-weight: 700;
+}
+
+#home.service-home .hub-seg-btn i {
+  font-size: .92em;
+  font-weight: 740;
+  opacity: 1;
+}
+
+#home.service-home .hub-seg-btn[aria-pressed="true"] {
+  background: #bfead2;
+  box-shadow: none;
+  color: #16241c;
+  font-weight: 800;
+}
+
+#home .hub-spotlight,
+#home .hub-ed-sheet,
+#home .hub-card,
+#home .hub-feed .hub-empty-stage {
+  border: 1px solid #b8e0f6;
+  border-radius: calc(20 * var(--mu));
+  background: #cceafa;
+  box-shadow: 0 calc(2 * var(--mu)) calc(6 * var(--mu)) rgba(64, 114, 152, .08);
+}
+
+#home .hub-spot-orb {
+  background: #ffffff;
+}
+
+#home .hub-spot-clay {
+  content: url('../assets/home-market/wishes.webp');
+  width: 2.1rem;
+  height: 2.1rem;
+}
+
+#home .hub-spot-cta-face {
+  background: #f47a55;
+  color: #ffffff;
+}
+
+#home .hub-spot-bar {
+  background: rgba(255, 255, 255, .72);
+}
+
+#home .hub-spot-fill {
+  background: #f47a55;
+}
+
+/* =========================================================
+   7. BOTTOM NAVIGATION — BUTTER-CREAM HILLTOP DOCK
+   ========================================================= */
+#primary-navigation.budget-nav {
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.24fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width));
+  height: var(--v33-nav-h);
+  bottom: 0;
+  left: 50%;
+  right: auto;
+  transform: translateX(-50%);
+  padding: 0 calc(24 * var(--mu));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+#primary-navigation.budget-nav[hidden] {
+  display: none;
+}
+
+#primary-navigation.budget-nav::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: calc(8 * var(--mu)) 0 0;
+  border-top: 1.5px solid #e4dbc6;
+  border-radius: 50% 50% 0 0 / calc(18 * var(--mu)) calc(18 * var(--mu)) 0 0;
+  background: linear-gradient(180deg, #faf2df 0%, #f8f0dc 100%);
+  box-shadow: 0 -3px 10px rgba(96, 82, 54, .08);
+  pointer-events: none;
+}
+
+#primary-navigation.budget-nav .nav-item {
+  position: relative;
+  display: block;
+  min-width: 0;
+  min-height: 100%;
+  height: 100%;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--v33-ink);
+  overflow: visible;
+}
+
+#primary-navigation.budget-nav .nav-face {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  width: 100%;
+  height: 100%;
+  padding-bottom: calc(10 * var(--mu));
+  gap: calc(3 * var(--mu));
+  transform: none !important;
+}
+
+#primary-navigation.budget-nav .nav-face > svg {
+  width: clamp(2rem, calc(66 * var(--mu)), 2.95rem);
+  height: clamp(1.85rem, calc(60 * var(--mu)), 2.7rem);
+  margin-top: calc(-18 * var(--mu));
+  flex: none;
+  overflow: visible;
+  stroke: none;
+  fill: none;
+  pointer-events: none;
+}
+
+#primary-navigation.budget-nav #manual-add .nav-face > svg {
+  width: clamp(3.3rem, calc(110 * var(--mu)), 4.9rem);
+  height: clamp(2.12rem, calc(71 * var(--mu)), 3.15rem);
+  margin-top: calc(-26 * var(--mu));
+  filter: drop-shadow(0 calc(2 * var(--mu)) calc(4 * var(--mu)) rgba(145, 108, 28, .18));
+}
+
+#primary-navigation.budget-nav .nav-face > span {
+  display: block;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: var(--v33-ink);
+  font-size: clamp(.68rem, calc(23.5 * var(--mu)), .88rem);
+  font-weight: 720;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+#primary-navigation.budget-nav [aria-current="page"] .nav-face > span,
+#primary-navigation.budget-nav #manual-add .nav-face > span {
+  color: #121612;
+  font-weight: 820;
+}
+
+#primary-navigation.budget-nav [data-tab="settings"] .nav-face::before {
+  display: none;
+}
+
+/* =========================================================
+   8. NARROW VIEWPORT GUARDRAILS (320px - 360px)
+   ========================================================= */
+@media (max-width: 360px) {
+  #home.service-home {
+    --hub-edge: .55rem;
+  }
+  #home .hub-primary {
+    gap: .35rem;
+  }
+  #home .hub-primary .hub-service {
+    font-size: .68rem;
+    padding: .3rem .2rem .36rem;
+  }
+  #home .hub-services {
+    --v33-rail-cap: .55rem;
+    margin-inline: .15rem;
+  }
+  #home .hub-services .hub-service .hub-label {
+    font-size: .6rem;
+    letter-spacing: -.04em;
+  }
+  #home .hub-clay-art {
+    left: 43%;
+    width: 27%;
+  }
+  #home .hub-safe-plinth {
+    min-width: 4.2rem;
+    padding: .24rem .34rem;
+  }
+  #home .hub-ruler-block {
+    flex-direction: column;
+    align-items: stretch;
+    gap: .36rem;
+  }
+  #home .hub-ruler-wrap {
+    --v33-rail-l: 1.4rem;
+    --v33-rail-r: 3.1rem;
+    align-self: flex-end;
+    width: 2.8rem;
+    flex: none;
+  }
+  #home .hub-pin-dot {
+    width: 1.65rem;
+    transform: translateX(-85%);
+  }
+  #primary-navigation.budget-nav {
+    padding-inline: .3rem;
+  }
+  #primary-navigation.budget-nav .nav-face > span {
+    font-size: .65rem;
+  }
+}

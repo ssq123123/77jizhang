@@ -1,0 +1,932 @@
+/* Theme 55: 卡皮巴拉 · 柚子温泉佛系存钱池 (768-unit proportional design grid) */
+html[data-ledger-theme="theme-55"] {
+  --ou: min(calc(100vw / 768), calc(var(--native-page-max-width, 560px) / 768));
+  --os-top-h: calc(345 * var(--ou));
+  --os-full-h: calc(1758 * var(--ou));
+  --os-deep-ink: #121c1a;
+  --os-wood-ink: #1f160d;
+  --os-yuzu-cta: linear-gradient(180deg, #ffc74d 0%, #f5941e 58%, #df7711 100%);
+  --budget-nav-height: max(3.32rem, calc(104 * var(--ou)));
+  --budget-nav-lift: 0px;
+  --budget-nav-clearance: calc(var(--budget-nav-height) + .9rem);
+}
+
+/* Seamless outdoor rock hot spring + bamboo water spout + floating yuzus across status inset */
+html[data-ledger-theme="theme-55"] .tab-window.home-window {
+  --hub-wash: #82d6d0;
+  background:
+    url('../assets/onsen-home/onsen-top.webp') center top / min(100%, var(--native-page-max-width)) var(--os-top-h) no-repeat,
+    #82d6d0;
+}
+
+html[data-ledger-theme="theme-55"] #home.service-home::before {
+  display: none;
+}
+
+html[data-ledger-theme="theme-55"] #home.service-home {
+  --hub-edge: calc(38 * var(--ou));
+  --hub-gap: calc(16 * var(--ou));
+  --os-mast: max(calc(24 * var(--ou)), calc(208 * var(--ou) - var(--home-status-inset, 0px)));
+  color: var(--os-deep-ink);
+  background:
+    url('../assets/onsen-home/onsen-water-full.webp') center calc(0px - var(--home-status-inset, 0px)) / 100% var(--os-full-h) no-repeat,
+    #58b2aa;
+}
+
+/* Search Zone: Hinoki-Wood Rimmed Milky Capsule + Yuzu Leaf & Aqua-Glass Pills */
+html[data-ledger-theme="theme-55"] #home .hub-search-zone {
+  position: sticky;
+  top: calc(0px - var(--os-mast));
+  z-index: 4;
+  gap: calc(14 * var(--ou));
+  padding: var(--os-mast) calc(74 * var(--ou)) calc(10 * var(--ou));
+  background:
+    url('../assets/onsen-home/onsen-top.webp') center calc(0px - var(--home-status-inset, 0px)) / 100% var(--os-top-h) no-repeat;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-search-capsule {
+  min-height: max(2.38rem, calc(68 * var(--ou)));
+  padding: 0 calc(12 * var(--ou)) 0 calc(18 * var(--ou));
+  gap: calc(10 * var(--ou));
+  border: max(2px, calc(4 * var(--ou))) solid #deb178;
+  border-radius: 99px;
+  background: linear-gradient(180deg, #fffef9 0%, #f9f3e6 100%);
+  box-shadow:
+    inset 0 1px 0 #fff,
+    0 0 0 1px rgba(180, 128, 72, .35),
+    0 calc(6 * var(--ou)) calc(14 * var(--ou)) rgba(18, 76, 74, .24);
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-omni-icon {
+  width: calc(36 * var(--ou));
+  height: calc(36 * var(--ou));
+  border-radius: 0;
+  background: transparent url('../assets/onsen-home/search-yuzu.webp') center / contain no-repeat;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-omni-icon svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-55"] #home .hub-omni-copy b {
+  color: #31342c;
+  font-size: max(.62rem, calc(21.5 * var(--ou)));
+  font-weight: 590;
+  letter-spacing: -.03em;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-omni-cta {
+  height: max(1.58rem, calc(48 * var(--ou)));
+  padding: 0 calc(20 * var(--ou));
+  border: 1px solid #d47915;
+  border-radius: 99px;
+  background: var(--os-yuzu-cta);
+  box-shadow: inset 0 1px rgba(255, 248, 214, .82), 0 2px 4px rgba(168, 88, 12, .28);
+  color: #fffdf7;
+  font-size: max(.65rem, calc(22.5 * var(--ou)));
+  font-weight: 740;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-quick-rail {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(9 * var(--ou));
+  margin-inline: calc(-28 * var(--ou));
+  padding: 0 calc(4 * var(--ou));
+  overflow-x: auto;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-rail-label {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(4 * var(--ou));
+  margin-right: calc(2 * var(--ou));
+  color: #0e1f1d;
+  font-size: max(.7rem, calc(24.5 * var(--ou)));
+  font-weight: 760;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-rail-label::after {
+  content: '';
+  display: inline-block;
+  width: calc(32 * var(--ou));
+  height: calc(26 * var(--ou));
+  background: url('../assets/onsen-home/rail-leaf.svg') center / contain no-repeat;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-rail-chip {
+  min-height: max(1.58rem, calc(44 * var(--ou)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-rail-face {
+  height: max(1.42rem, calc(40 * var(--ou)));
+  padding: 0 calc(13 * var(--ou));
+  border: 1px solid rgba(255, 255, 255, .78);
+  border-radius: 99px;
+  background: linear-gradient(180deg, rgba(232, 253, 250, .78) 0%, rgba(180, 237, 232, .62) 100%);
+  box-shadow: inset 0 1px rgba(255, 255, 255, .88), 0 2px 5px rgba(18, 86, 84, .14);
+  color: #0f211f;
+  font-size: max(.61rem, calc(20.5 * var(--ou)));
+  font-weight: 660;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-rail-face svg,
+html[data-ledger-theme="theme-55"] #home .hub-rail-dot {
+  display: none;
+}
+
+/* Primary 4 Floating Round Hinoki-Wood Trays with Water-Ripple Rings */
+html[data-ledger-theme="theme-55"] #home .hub-primary {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: calc(6 * var(--ou));
+  padding: calc(4 * var(--ou)) calc(34 * var(--ou)) calc(10 * var(--ou));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-primary .hub-service {
+  min-height: 0;
+  gap: calc(2 * var(--ou));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-primary .hub-icon {
+  display: block;
+  position: relative;
+  isolation: isolate;
+  width: min(98%, calc(158 * var(--ou)));
+  height: calc(134 * var(--ou));
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-primary .hub-icon::before,
+html[data-ledger-theme="theme-55"] #home .hub-services .hub-icon::before {
+  content: '';
+  display: block;
+  position: absolute;
+  inset: auto 2% calc(-5 * var(--ou));
+  height: 40%;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: url('../assets/onsen-home/water-ripple.svg') center bottom / 100% 100% no-repeat;
+  pointer-events: none;
+  z-index: -1;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-primary .hub-label {
+  color: #0e1d1b;
+  font-size: max(.75rem, calc(26.5 * var(--ou)));
+  font-weight: 740;
+  line-height: 1.2;
+  text-shadow: 0 1px 2px rgba(218, 252, 250, .68);
+}
+
+/* 10 Open-Water 3D Onsen Props Floating Over Ripple Saucers (NO Opaque White Body!) */
+html[data-ledger-theme="theme-55"] #home .hub-body {
+  min-height: 0;
+  padding: calc(4 * var(--ou)) var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-services {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  row-gap: calc(12 * var(--ou));
+  margin: 0 calc(-8 * var(--ou)) calc(18 * var(--ou));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-services .hub-service {
+  min-height: 0;
+  gap: calc(4 * var(--ou));
+  padding: calc(2 * var(--ou)) 0;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-services .hub-icon {
+  display: block;
+  position: relative;
+  isolation: isolate;
+  width: min(92%, calc(118 * var(--ou)));
+  height: calc(104 * var(--ou));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-icon > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-services .hub-label {
+  white-space: nowrap;
+  color: #0e1d1b;
+  font-size: max(.62rem, calc(22 * var(--ou)));
+  font-weight: 720;
+  line-height: 1.24;
+  letter-spacing: -.015em;
+  text-shadow: 0 1px 2px rgba(218, 252, 250, .68);
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-badge {
+  left: auto;
+  right: calc(4 * var(--ou));
+  top: calc(2 * var(--ou));
+  z-index: 2;
+  background: #df6917;
+  border-color: #fffdf8;
+}
+
+/* Monthly Cockpit: Floating Hinoki-Wood Framed Cream Card (Inset to reveal floating yuzus!) */
+html[data-ledger-theme="theme-55"] #home .hub-cockpit {
+  margin: 0 calc(56 * var(--ou)) calc(18 * var(--ou));
+  border-radius: calc(34 * var(--ou));
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-cockpit-stage,
+html[data-ledger-theme="theme-55"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage {
+  position: relative;
+  overflow: visible;
+  border: max(3px, calc(7 * var(--ou))) solid #dfb37c;
+  border-radius: calc(34 * var(--ou));
+  background: linear-gradient(180deg, #fcfffe 0%, #f6fcfb 100%);
+  box-shadow:
+    inset 0 0 0 1.5px #ffffff,
+    0 0 0 1px rgba(176, 124, 66, .42),
+    0 calc(8 * var(--ou)) calc(20 * var(--ou)) rgba(16, 68, 66, .26);
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-cockpit-stage.is-over {
+  border-color: #df9a78;
+  background: linear-gradient(180deg, #fffaf6 0%, #ffefe6 100%);
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-stage-btn {
+  padding: calc(18 * var(--ou)) calc(24 * var(--ou)) calc(16 * var(--ou));
+}
+
+/* Eyebrow with Red Vertical Stamp "汤印" + Stacked Title & Mint Chip */
+html[data-ledger-theme="theme-55"] #home .hub-stage-eyebrow {
+  align-items: center;
+  margin-bottom: calc(6 * var(--ou));
+  gap: calc(8 * var(--ou));
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-eyebrow-left {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  column-gap: calc(10 * var(--ou));
+  row-gap: calc(5 * var(--ou));
+  align-items: center;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-eyebrow-left::before {
+  content: '';
+  grid-row: 1 / 3;
+  grid-column: 1;
+  width: calc(36 * var(--ou));
+  height: calc(58 * var(--ou));
+  background: url('../assets/onsen-home/yu-stamp.svg') center / contain no-repeat;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-stage-title {
+  grid-row: 1;
+  grid-column: 2;
+  color: #121817;
+  font-size: max(.84rem, calc(31 * var(--ou)));
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-status-chip {
+  grid-row: 2;
+  grid-column: 2;
+  justify-self: start;
+  height: max(1.1rem, calc(31 * var(--ou)));
+  padding: 0 calc(12 * var(--ou));
+  gap: calc(6 * var(--ou));
+  border: 0;
+  border-radius: 99px;
+  font-size: max(.58rem, calc(19.5 * var(--ou)));
+  font-weight: 680;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-status-chip i {
+  width: calc(11 * var(--ou));
+  height: calc(11 * var(--ou));
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-status-chip.is-mint {
+  background: #d5f3ed;
+  color: #173531;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-status-chip.is-mint i {
+  background: #28a896;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-stage-total {
+  color: #161d1b;
+  font-size: max(.66rem, calc(22.5 * var(--ou)));
+  font-weight: 660;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-stage-total b,
+html[data-ledger-theme="theme-55"] #home .hub-stage-total svg {
+  color: #121817;
+}
+
+/* Hero Row: Left Balance + Center Capybara in Hinoki Tub + Right Cedar Plaque */
+html[data-ledger-theme="theme-55"] #home .hub-cp-hero {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr) max-content;
+  align-items: center;
+  gap: calc(4 * var(--ou));
+  margin: calc(2 * var(--ou)) 0 calc(4 * var(--ou));
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-hero-main {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-hero-caption {
+  margin-bottom: calc(4 * var(--ou));
+  color: #161f1d;
+  font-size: max(.62rem, calc(20.5 * var(--ou)));
+  font-weight: 640;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-hero-figure {
+  color: #101615;
+  line-height: 1.04;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-hero-figure .hub-fig-sym {
+  margin-right: .04em;
+  color: inherit;
+  font-size: max(.92rem, calc(31 * var(--ou)));
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-hero-figure .hub-fig-int {
+  color: inherit;
+  font-size: max(1.18rem, calc(39 * var(--ou)));
+  font-weight: 820;
+  letter-spacing: -.03em;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-hero-figure.is-long .hub-fig-int {
+  font-size: max(.98rem, calc(31 * var(--ou)));
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-hero-figure .hub-fig-dec {
+  margin-left: .02em;
+  color: inherit;
+  font-size: max(.78rem, calc(26 * var(--ou)));
+  font-weight: 760;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-clay-art {
+  grid-area: 1 / 2;
+  justify-self: center;
+  align-self: end;
+  display: block;
+  width: 100%;
+  max-width: calc(164 * var(--ou));
+  height: calc(120 * var(--ou));
+  margin: calc(-14 * var(--ou)) 0 calc(-6 * var(--ou));
+  object-fit: contain;
+  object-position: center bottom;
+  filter: none;
+  z-index: 1;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-safe-plinth {
+  grid-area: 1 / 3;
+  align-items: center;
+  justify-content: center;
+  min-width: calc(174 * var(--ou));
+  padding: calc(10 * var(--ou)) calc(14 * var(--ou)) calc(20 * var(--ou));
+  border: 0;
+  border-radius: 0;
+  background: url('../assets/onsen-home/cedar-plaque.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  text-align: center;
+  z-index: 2;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-safe-top {
+  justify-content: center;
+  gap: .08em;
+  margin-bottom: calc(2 * var(--ou));
+  color: var(--os-wood-ink);
+  font-size: max(.55rem, calc(18.5 * var(--ou)));
+  font-weight: 680;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-safe-top em {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-safe-top em::before {
+  content: '·';
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-safe-val {
+  justify-content: center;
+  color: #160f08;
+  font-size: max(.78rem, calc(25.5 * var(--ou)));
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-safe-val :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  margin: 0;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/* Halved Green Bamboo Trough Filled with Turquoise Spring Water + Floating Yuzu */
+html[data-ledger-theme="theme-55"] #home .hub-ruler-block {
+  padding-top: calc(4 * var(--ou));
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-ruler-wrap {
+  position: relative;
+  margin: 0 0 calc(8 * var(--ou));
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-ruler-track {
+  position: relative;
+  height: max(1.22rem, calc(38 * var(--ou)));
+  padding: calc(7 * var(--ou)) calc(14 * var(--ou)) calc(11 * var(--ou));
+  box-sizing: border-box;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: url('../assets/onsen-home/bamboo-trough.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-55"] #home .os-bamboo-water {
+  position: absolute;
+  left: calc(14 * var(--ou));
+  top: calc(8 * var(--ou));
+  bottom: calc(11 * var(--ou));
+  max-width: calc(100% - 28 * var(--ou));
+  border-radius: calc(5 * var(--ou));
+  background: linear-gradient(180deg, #58c8c0 0%, #a5f2eb 44%, #76ddd5 100%);
+  box-shadow: inset 0 1px rgba(255, 255, 255, .78);
+  pointer-events: none;
+  z-index: 1;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-ruler-burn {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  border-radius: calc(5 * var(--ou));
+  background: linear-gradient(90deg, #3fb4ac, #77e2da);
+  opacity: .55;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-ruler-reserved {
+  top: calc(8 * var(--ou));
+  bottom: calc(11 * var(--ou));
+  z-index: 2;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-ruler-ticks {
+  display: none;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-ruler-pin {
+  top: 46%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: calc(4 * var(--ou));
+  transform: translate(-88%, -50%);
+  z-index: 4;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-pin-tag {
+  margin: 0;
+  padding: 0 calc(2 * var(--ou));
+  border-radius: 0;
+  background: transparent;
+  color: #0e1f1d;
+  font-size: max(.58rem, calc(20 * var(--ou)));
+  font-weight: 780;
+  text-shadow: 0 0 4px rgba(228, 255, 252, .92);
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-pin-dot {
+  width: calc(34 * var(--ou));
+  height: calc(34 * var(--ou));
+  border: 0;
+  border-radius: 0;
+  background: url('../assets/onsen-home/pin-yuzu.webp') center / contain no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-story-row {
+  justify-content: center;
+  color: #141d1b;
+  font-size: max(.62rem, calc(21 * var(--ou)));
+  font-weight: 660;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-story-row :is(b, small) {
+  color: inherit;
+  font-size: inherit;
+}
+
+/* Unconfigured & Pending Tasks Dock */
+html[data-ledger-theme="theme-55"] #home .hub-stage-btn.is-unconfigured {
+  gap: calc(10 * var(--ou));
+  min-height: calc(148 * var(--ou));
+  padding: calc(18 * var(--ou)) calc(16 * var(--ou));
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-stage-btn.is-unconfigured .hub-unconf-title {
+  font-size: max(.77rem, calc(25.5 * var(--ou)));
+  letter-spacing: -.02em;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-stage-btn.is-unconfigured .hub-unconf-sub {
+  font-size: max(.62rem, calc(20 * var(--ou)));
+  line-height: 1.35;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-unconf-art {
+  width: calc(96 * var(--ou));
+  height: calc(76 * var(--ou));
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-cockpit-seam {
+  display: none;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-cockpit-dock {
+  margin-top: calc(10 * var(--ou));
+  padding: calc(10 * var(--ou)) calc(20 * var(--ou)) calc(14 * var(--ou));
+  border: max(2px, calc(4 * var(--ou))) solid #dfb37c;
+  border-radius: calc(24 * var(--ou));
+  background: rgba(250, 254, 253, .95);
+  box-shadow: 0 calc(6 * var(--ou)) calc(14 * var(--ou)) rgba(16, 68, 66, .18);
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-dock-enter,
+html[data-ledger-theme="theme-55"] #home .hub-micro-pill.is-jelly {
+  border: 1px solid #d47915;
+  background: var(--os-yuzu-cta);
+  color: #fffdf7;
+}
+
+/* Active Hub (#hub-channel): Frosted Mist-White Floating Card + Hinoki Filter Pills */
+html[data-ledger-theme="theme-55"] #home.service-home .hub-channel,
+html[data-ledger-theme="theme-55"] #home.service-home .hub-channel[data-hub-objects] {
+  min-height: 0;
+  margin: 0 calc(56 * var(--ou)) calc(12 * var(--ou));
+  padding: calc(16 * var(--ou)) calc(20 * var(--ou)) calc(18 * var(--ou));
+  border: 1.5px solid rgba(255, 255, 255, .94);
+  border-radius: calc(28 * var(--ou));
+  background: linear-gradient(180deg, rgba(248, 254, 253, .95) 0%, rgba(233, 248, 247, .93) 100%);
+  box-shadow: 0 calc(8 * var(--ou)) calc(20 * var(--ou)) rgba(18, 72, 70, .2);
+}
+
+html[data-ledger-theme="theme-55"] #home.service-home .hub-sticky-head {
+  position: static;
+  margin: 0 0 calc(12 * var(--ou));
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-55"] #home.service-home .hub-crown {
+  padding: 0;
+  margin-bottom: calc(12 * var(--ou));
+  gap: calc(6 * var(--ou));
+}
+
+html[data-ledger-theme="theme-55"] #home.service-home .hub-crown-main {
+  gap: calc(6 * var(--ou));
+}
+
+html[data-ledger-theme="theme-55"] #home.service-home .hub-crown-title {
+  color: #111917;
+  font-size: max(.84rem, calc(30 * var(--ou)));
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-55"] #home.service-home .hub-live-pill {
+  padding: 0 calc(4 * var(--ou));
+  background: transparent;
+  color: #16302d;
+  font-size: max(.64rem, calc(21.5 * var(--ou)));
+  font-weight: 680;
+}
+
+html[data-ledger-theme="theme-55"] #home.service-home .hub-live-pill::before {
+  content: '·';
+  margin-right: calc(4 * var(--ou));
+  color: #5b7874;
+}
+
+html[data-ledger-theme="theme-55"] #home.service-home .hub-live-dot {
+  width: calc(11 * var(--ou));
+  height: calc(11 * var(--ou));
+  background: #28a896;
+}
+
+html[data-ledger-theme="theme-55"] #home.service-home .hub-crown-chip-face {
+  height: max(1.2rem, calc(34 * var(--ou)));
+  padding: 0 calc(12 * var(--ou));
+  border: 1px solid #cfa069;
+  background: linear-gradient(180deg, #f5dec0, #e8c291);
+  color: var(--os-wood-ink);
+  font-size: max(.6rem, calc(19.5 * var(--ou)));
+  font-weight: 700;
+}
+
+html[data-ledger-theme="theme-55"] #home.service-home .hub-crown-link {
+  color: #294c48;
+  font-size: max(.63rem, calc(20.5 * var(--ou)));
+  font-weight: 700;
+}
+
+html[data-ledger-theme="theme-55"] #home.service-home .hub-seg-bar {
+  display: flex;
+  align-items: center;
+  gap: calc(8 * var(--ou));
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-55"] #home.service-home .hub-seg-btn {
+  flex: 1 1 auto;
+  height: max(1.54rem, calc(43 * var(--ou)));
+  min-height: max(1.54rem, calc(43 * var(--ou)));
+  padding: 0 calc(8 * var(--ou));
+  border: 1px solid #c99b64;
+  border-radius: 99px;
+  background: linear-gradient(180deg, #f0d5ae 0%, #e1b884 100%);
+  box-shadow: inset 0 1px rgba(255, 246, 228, .82), 0 1px 2px rgba(96, 64, 28, .15);
+  color: var(--os-wood-ink);
+  font-size: max(.61rem, calc(21 * var(--ou)));
+  font-weight: 680;
+}
+
+html[data-ledger-theme="theme-55"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  border-color: #b58146;
+  background: linear-gradient(180deg, #e5bc86 0%, #d19c5f 100%);
+  box-shadow: inset 0 1px rgba(255, 242, 218, .78), 0 1px 3px rgba(96, 64, 28, .22);
+  color: #181007;
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-55"] #home.service-home .hub-seg-btn i {
+  font-size: .92em;
+  font-weight: inherit;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-feed :is(.hub-spotlight, .hub-ed-sheet, .hub-empty-stage, .hub-stage-hero, .hub-gauge-card) {
+  border: 1px solid rgba(196, 230, 226, .85);
+  border-radius: calc(20 * var(--ou));
+  background: rgba(255, 255, 255, .78);
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-spot-open {
+  padding: calc(14 * var(--ou)) calc(16 * var(--ou)) calc(16 * var(--ou));
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-spot-clay {
+  display: none;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-spot-main {
+  gap: calc(10 * var(--ou));
+  padding-right: calc(132 * var(--ou));
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-spot-name {
+  font-size: max(.78rem, calc(26 * var(--ou)));
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-spot-cta {
+  right: calc(14 * var(--ou));
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-empty-stage {
+  align-items: flex-start;
+  padding: calc(16 * var(--ou)) calc(16 * var(--ou));
+  gap: calc(12 * var(--ou));
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-empty-actions {
+  gap: calc(8 * var(--ou));
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-preset-btn {
+  min-height: max(1.85rem, calc(46 * var(--ou)));
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-preset-btn .hub-pill-face {
+  height: max(1.36rem, calc(38 * var(--ou)));
+  padding: 0 calc(14 * var(--ou));
+  font-size: max(.62rem, calc(20 * var(--ou)));
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-empty-clay,
+html[data-ledger-theme="theme-55"] #home .hub-stage-clay {
+  content: url('../assets/onsen-home/svc-wishes.webp');
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-spot-orb {
+  background: #dff4f1;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-spot-orb img {
+  content: url('../assets/onsen-home/svc-wishes.webp');
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-tag.is-glass {
+  background: #dbf3ee;
+  color: #185850;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-spot-cta-face {
+  border: 1px solid #d47915;
+  background: var(--os-yuzu-cta);
+  color: #fffdf7;
+  box-shadow: inset 0 1px rgba(255, 248, 214, .8), 0 2px 4px rgba(168, 88, 12, .22);
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-spot-bar {
+  background: #d8ece9;
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-spot-fill {
+  background: linear-gradient(90deg, #4ec4bc, #f49b24);
+}
+
+html[data-ledger-theme="theme-55"] #home .hub-spot-pct,
+html[data-ledger-theme="theme-55"] #home .hub-spot-figs strong {
+  color: #c96a0e;
+}
+
+/* Bottom Navigation: Rounded Grained Hinoki-Wood Plank Dock with All 5 Visible Labels */
+html[data-ledger-theme="theme-55"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: stretch;
+  inset-inline: 0;
+  bottom: 0;
+  margin-inline: auto;
+  transform: none;
+  width: min(100%, var(--native-page-max-width));
+  max-width: var(--native-page-max-width);
+  height: var(--budget-nav-height);
+  padding: 0 calc(8 * var(--ou));
+  overflow: visible;
+  border: 0;
+  border-radius: calc(24 * var(--ou)) calc(24 * var(--ou)) 0 0;
+  background: url('../assets/onsen-home/hinoki-nav.svg') center top / 100% 100% no-repeat;
+  box-shadow: 0 -3px 12px rgba(22, 64, 62, .2);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-55"] #primary-navigation .nav-item {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--os-wood-ink);
+}
+
+html[data-ledger-theme="theme-55"] #primary-navigation .nav-item .nav-face,
+html[data-ledger-theme="theme-55"] #primary-navigation #manual-add .nav-face {
+  position: absolute;
+  inset: auto 0 calc(6 * var(--ou));
+  transform: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(2 * var(--ou));
+  width: 100%;
+  height: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-55"] #primary-navigation .nav-item .nav-face::before,
+html[data-ledger-theme="theme-55"] #primary-navigation .nav-item::before {
+  display: none;
+}
+
+html[data-ledger-theme="theme-55"] #primary-navigation .nav-face > svg {
+  display: block;
+  width: calc(68 * var(--ou));
+  height: calc(68 * var(--ou));
+  fill: none;
+  stroke: none;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-55"] #primary-navigation [data-tab="home"] .nav-face > svg {
+  width: calc(74 * var(--ou));
+  height: calc(70 * var(--ou));
+}
+
+html[data-ledger-theme="theme-55"] #primary-navigation #manual-add .nav-face > svg {
+  width: calc(94 * var(--ou));
+  height: calc(92 * var(--ou));
+  margin-bottom: calc(-2 * var(--ou));
+}
+
+html[data-ledger-theme="theme-55"] #primary-navigation .nav-face > span {
+  display: block;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: var(--os-wood-ink);
+  font-size: max(.65rem, calc(21.5 * var(--ou)));
+  font-weight: 740;
+  line-height: 1.18;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-55"] #primary-navigation [aria-current="page"] .nav-face > span {
+  font-weight: 820;
+}
+
+/* Narrow 320px Viewport Safeguards */
+@media (max-width: 355px) {
+  html[data-ledger-theme="theme-55"] #home .hub-search-zone {
+    padding-inline: calc(34 * var(--ou));
+  }
+  html[data-ledger-theme="theme-55"] #home .hub-quick-rail {
+    margin-inline: calc(-14 * var(--ou));
+    gap: calc(5 * var(--ou));
+  }
+  html[data-ledger-theme="theme-55"] #home .hub-cockpit {
+    margin-inline: calc(12 * var(--ou));
+  }
+  html[data-ledger-theme="theme-55"] #home .hub-stage-btn {
+    padding-inline: calc(16 * var(--ou));
+  }
+  html[data-ledger-theme="theme-55"] #home .hub-clay-art {
+    display: block;
+    max-width: calc(114 * var(--ou));
+    height: calc(96 * var(--ou));
+  }
+  html[data-ledger-theme="theme-55"] #home .hub-safe-plinth {
+    min-width: calc(148 * var(--ou));
+    padding-inline: calc(8 * var(--ou));
+  }
+  html[data-ledger-theme="theme-55"] #home.service-home .hub-channel,
+  html[data-ledger-theme="theme-55"] #home.service-home .hub-channel[data-hub-objects] {
+    margin-inline: calc(18 * var(--ou));
+    padding-inline: calc(14 * var(--ou));
+  }
+  html[data-ledger-theme="theme-55"] #home.service-home .hub-seg-btn {
+    padding-inline: calc(4 * var(--ou));
+    font-size: .58rem;
+  }
+  html[data-ledger-theme="theme-55"] #home .hub-services .hub-label {
+    font-size: .59rem;
+    letter-spacing: -.03em;
+  }
+}

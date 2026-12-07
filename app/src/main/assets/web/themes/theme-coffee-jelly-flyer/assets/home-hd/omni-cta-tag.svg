@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 162 78">
+  <defs>
+    <linearGradient id="tagYel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff455"/>
+      <stop offset="100%" stop-color="#ffdd12"/>
+    </linearGradient>
+    <linearGradient id="clipSil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="48%" stop-color="#d5dde8"/>
+      <stop offset="100%" stop-color="#788699"/>
+    </linearGradient>
+  </defs>
+  <!-- Tilted Scalloped Yellow Supermarket Coupon Tag with Red-Pink Dashed Inner Stitching -->
+  <g transform="translate(78, 42) rotate(-4.5)">
+    <path d="M-67,-24 Q-61,-29 -55,-24 T-43,-24 T-31,-24 T-19,-24 T-7,-24 T5,-24 T17,-24 T29,-24 T41,-24 T53,-24 Q62,-27 67,-20
+             Q72,-14 67,-7 Q72,0 67,8 Q72,16 65,22
+             Q58,27 52,22 T40,22 T28,22 T16,22 T4,22 T-8,22 T-20,22 T-32,22 T-44,22 T-56,22 Q-65,26 -68,18
+             Q-73,10 -68,2 Q-73,-6 -68,-14 Q-73,-20 -67,-24 Z"
+          fill="url(#tagYel)" stroke="#1d151c" stroke-width="2.5" stroke-linejoin="round"/>
+    <rect x="-59" y="-18" width="118" height="34" rx="4" fill="none" stroke="#e81d5c" stroke-width="2.8" stroke-dasharray="6.5 4.5"/>
+  </g>
+  <!-- Realistic 3D Metallic Silver Paperclip Clasping Top-Right -->
+  <g transform="translate(135, 19) rotate(28)">
+    <path d="M-7.5,17 L-7.5,-11 A7.5,7.5 0 0,1 7.5,-11 L7.5,19 A5,5 0 0,1 -2.5,19 L-2.5,-7 A2.7,2.7 0 0,1 2.9,-7 L2.9,14"
+          fill="none" stroke="#1d151c" stroke-width="5.6" stroke-linecap="round"/>
+    <path d="M-7.5,17 L-7.5,-11 A7.5,7.5 0 0,1 7.5,-11 L7.5,19 A5,5 0 0,1 -2.5,19 L-2.5,-7 A2.7,2.7 0 0,1 2.9,-7 L2.9,14"
+          fill="none" stroke="url(#clipSil)" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+/* Visible from every theme; selectors never style other packs' cards. */
+#theme-list .farm-catalog-card {
+  display:flex; align-items:center; justify-content:space-between; gap:1rem; overflow:hidden; position:relative;
+  box-sizing:border-box; padding:1rem 1.25rem; min-height:8.5rem; width:100%; text-align:start;
+  border:1px solid #abc57e; border-radius:1.25rem; color:#26351e;
+  background:linear-gradient(90deg,rgba(255,255,237,.95) 6%,rgba(255,255,232,.76) 53%,rgba(255,255,240,.12)),
+    url('assets/meadow.webp') center/cover;
+}
+.farm-catalog-copy { display:grid; justify-items:start; gap:.28rem; }
+.farm-catalog-copy strong {font:750 1.22rem/1.3 system-ui,sans-serif; color:#213b22}
+.farm-edition {font:750 .62rem/1.2 system-ui,sans-serif;letter-spacing:.13em;color:#497143}
+.farm-catalog-tags { display:flex; gap:.35rem }
+.farm-catalog-tags span:not([hidden]) {background:#eef6d4; color:#365322; border:1px solid #bad38e; border-radius:1rem; padding:.12rem .48rem; font-size:.68rem}
+.farm-catalog-link {font-size:.75rem;color:#236443;font-weight:700}
+#theme-list .farm-catalog-card .farm-catalog-print {position:absolute;inset:auto 8% -1.4rem auto;width:5.25rem;height:8.8rem;max-width:28%;object-position:top;object-fit:cover;border:3px solid #fffef2;border-radius:.55rem;transform:rotate(6deg);box-shadow:0 2px 8px #556c3e40;}
+#theme-preview[data-preview-theme="theme-5"] .t2-stage-aura {background:#e2edcd url('assets/meadow.webp') center/cover}

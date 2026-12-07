@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 46">
+  <defs>
+    <linearGradient id="fullBadge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff8bf"/>
+      <stop offset="100%" stop-color="#f5c938"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="61" height="43" rx="9" fill="url(#fullBadge)" stroke="#5c4006" stroke-width="2"/>
+  <rect x="3.5" y="3.5" width="57" height="39" rx="7" fill="none" stroke="rgba(255,255,255,0.65)" stroke-width="1"/>
+  <text x="32" y="21" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16.5" font-weight="900" fill="#1b1304">90%</text>
+  <text x="32" y="37" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="900" letter-spacing="0.4" fill="#2b1f07">FULL</text>
+</svg>

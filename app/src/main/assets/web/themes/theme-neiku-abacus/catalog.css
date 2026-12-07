@@ -1,0 +1,47 @@
+#theme-list .neiku-catalog-card {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .65rem;
+  overflow: hidden;
+  padding: .6rem 1rem;
+  border: 1px solid #c99e6b;
+  border-radius: 1rem;
+  background: #faf0df url("assets/xuan-paper.webp") repeat;
+  box-shadow: inset 0 0 0 .16rem #fff7e8;
+  color: #2c2017;
+  text-align: start;
+  cursor: pointer;
+}
+.neiku-catalog-card::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url("assets/river-ink.webp") right bottom / 68% auto no-repeat;
+  content: "";
+  pointer-events: none;
+}
+.neiku-catalog-copy { display: grid; gap: .26rem; min-width: 0; }
+.neiku-catalog-copy strong { font-size: 1.06rem; line-height: 1.35; }
+.neiku-catalog-copy b {
+  display: inline-block;
+  border: 1px solid #d9b991;
+  border-radius: 1rem;
+  padding: .12em .65em;
+  background: #fff7e9;
+  color: #784023;
+  font-size: .7rem;
+}
+.neiku-catalog-copy [hidden] { display: none; }
+.neiku-catalog-card > img { width: min(36%, 7rem); height: 4.1rem; object-fit: contain; }
+#theme-list .neiku-catalog-card:focus-visible { outline: 2px solid #a33720; outline-offset: 2px; }
+#theme-preview[data-preview-theme="theme-neiku-abacus"] {
+  background:linear-gradient(115deg,#fff8ecf0,#f7ead9e8),url("assets/xuan-paper.webp") repeat;
+}
+#theme-preview[data-preview-theme="theme-neiku-abacus"] #theme-preview-title { color:#563a28; }
+#t2-widget-wallpaper[data-preview-skin="neiku_abacus"] [data-pin-widget] {
+  background:linear-gradient(95deg,#fff7eaff 45%,#fff7eacd),url("assets/objects/widget-mark.webp") right .3rem center/auto 70% no-repeat,#eee0c8;
+  border-color:#b99464;
+}

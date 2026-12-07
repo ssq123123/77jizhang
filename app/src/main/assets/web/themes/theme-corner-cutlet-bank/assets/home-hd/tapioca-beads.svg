@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 44" fill="none">
+  <defs>
+    <linearGradient id="sageTrack" x1="0" y1="8" x2="0" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B6CB95"/>
+      <stop offset="100%" stop-color="#98B175"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer cream recessed track -->
+  <rect x="2" y="9" width="516" height="28" rx="14" fill="#FBF4E6" stroke="#B99878" stroke-width="2"/>
+  <!-- Sage-green progress bar fill up to ~90% -->
+  <rect x="4" y="11" width="466" height="24" rx="12" fill="url(#sageTrack)"/>
+  <path d="M16 35 H464" stroke="#7A915B" stroke-width="1.5" stroke-opacity="0.45"/>
+
+  <!-- 9 Cute Smiling Pastel Tapioca Beads sitting snugly side-by-side -->
+  <!-- 1: Sakura Pink -->
+  <g transform="translate(4, 5)">
+    <ellipse cx="23" cy="18" rx="21.5" ry="15.5" fill="#F5C2C1" stroke="#4C2D19" stroke-width="2.2"/>
+    <ellipse cx="15" cy="11" rx="5" ry="2.2" fill="#FFFFFF" fill-opacity="0.55" transform="rotate(-15 15 11)"/>
+    <circle cx="16.5" cy="18.5" r="1.7" fill="#4C2D19"/>
+    <circle cx="29.5" cy="18.5" r="1.7" fill="#4C2D19"/>
+    <path d="M21.2 19.5 H24.8" stroke="#4C2D19" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <!-- 2: Butter Cream -->
+  <g transform="translate(46, 5)">
+    <ellipse cx="23" cy="18" rx="21.5" ry="15.5" fill="#FAE4AE" stroke="#4C2D19" stroke-width="2.2"/>
+    <ellipse cx="15" cy="11" rx="5" ry="2.2" fill="#FFFFFF" fill-opacity="0.55" transform="rotate(-15 15 11)"/>
+    <circle cx="16.5" cy="18.5" r="1.7" fill="#4C2D19"/>
+    <circle cx="29.5" cy="18.5" r="1.7" fill="#4C2D19"/>
+    <path d="M21.2 19.5 Q23 21 24.8 19.5" stroke="#4C2D19" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <!-- 3: Sky Blue -->
+  <g transform="translate(88, 5)">
+    <ellipse cx="23" cy="18" rx="21.5" ry="15.5" fill="#C4DFEC" stroke="#4C2D19" stroke-width="2.2"/>
+    <ellipse cx="15" cy="11" rx="5" ry="2.2" fill="#FFFFFF" fill-opacity="0.55" transform="rotate(-15 15 11)"/>
+    <circle cx="16.5" cy="18.5" r="1.7" fill="#4C2D19"/>
+    <circle cx="29.5" cy="18.5" r="1.7" fill="#4C2D19"/>
+    <path d="M21.2 19.5 H24.8" stroke="#4C2D19" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <!-- 4: Apple Sage Green -->
+  <g transform="translate(130, 5)">
+    <ellipse cx="23" cy="18" rx="21.5" ry="15.5" fill="#D5E4AE" stroke="#4C2D19" stroke-width="2.2"/>
+    <ellipse cx="15" cy="11" rx="5" ry="2.2" fill="#FFFFFF" fill-opacity="0.55" transform="rotate(-15 15 11)"/>
+    <circle cx="16.5" cy="18.5" r="1.7" fill="#4C2D19"/>
+    <circle cx="29.5" cy="18.5" r="1.7" fill="#4C2D19"/>
+    <path d="M21.2 19.5 Q23 21 24.8 19.5" stroke="#4C2D19" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <!-- 5: Rose Pink -->
+  <g transform="translate(172, 5)">
+    <ellipse cx="23" cy="18" rx="21.5" ry="15.5" fill="#F6C5C4" stroke="#4C2D19" stroke-width="2.2"/>
+    <ellipse cx="15" cy="11" rx="5" ry="2.2" fill="#FFFFFF" fill-opacity="0.55" transform="rotate(-15 15 11)"/>
+    <circle cx="16.5" cy="18.5" r="1.7" fill="#4C2D19"/>
+    <circle cx="29.5" cy="18.5" r="1.7" fill="#4C2D19"/>
+    <path d="M21.2 19.5 H24.8" stroke="#4C2D19" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <!-- 6: Apricot Cream -->
+  <g transform="translate(214, 5)">
+    <ellipse cx="23" cy="18" rx="21.5" ry="15.5" fill="#F9D9AE" stroke="#4C2D19" stroke-width="2.2"/>
+    <ellipse cx="15" cy="11" rx="5" ry="2.2" fill="#FFFFFF" fill-opacity="0.55" transform="rotate(-15 15 11)"/>
+    <circle cx="16.5" cy="18.5" r="1.7" fill="#4C2D19"/>
+    <circle cx="29.5" cy="18.5" r="1.7" fill="#4C2D19"/>
+    <path d="M21.2 19.5 Q23 21 24.8 19.5" stroke="#4C2D19" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <!-- 7: Powder Blue -->
+  <g transform="translate(256, 5)">
+    <ellipse cx="23" cy="18" rx="21.5" ry="15.5" fill="#C6E1EE" stroke="#4C2D19" stroke-width="2.2"/>
+    <ellipse cx="15" cy="11" rx="5" ry="2.2" fill="#FFFFFF" fill-opacity="0.55" transform="rotate(-15 15 11)"/>
+    <circle cx="16.5" cy="18.5" r="1.7" fill="#4C2D19"/>
+    <circle cx="29.5" cy="18.5" r="1.7" fill="#4C2D19"/>
+    <path d="M21.2 19.5 H24.8" stroke="#4C2D19" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <!-- 8: Lemon Butter -->
+  <g transform="translate(298, 5)">
+    <ellipse cx="23" cy="18" rx="21.5" ry="15.5" fill="#FAE2A0" stroke="#4C2D19" stroke-width="2.2"/>
+    <ellipse cx="15" cy="11" rx="5" ry="2.2" fill="#FFFFFF" fill-opacity="0.55" transform="rotate(-15 15 11)"/>
+    <circle cx="16.5" cy="18.5" r="1.7" fill="#4C2D19"/>
+    <circle cx="29.5" cy="18.5" r="1.7" fill="#4C2D19"/>
+    <path d="M21.2 19.5 Q23 21 24.8 19.5" stroke="#4C2D19" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <!-- 9: Soft Lavender -->
+  <g transform="translate(340, 5)">
+    <ellipse cx="23" cy="18" rx="21.5" ry="15.5" fill="#DFCFE7" stroke="#4C2D19" stroke-width="2.2"/>
+    <ellipse cx="15" cy="11" rx="5" ry="2.2" fill="#FFFFFF" fill-opacity="0.55" transform="rotate(-15 15 11)"/>
+    <circle cx="16.5" cy="18.5" r="1.7" fill="#4C2D19"/>
+    <circle cx="29.5" cy="18.5" r="1.7" fill="#4C2D19"/>
+    <path d="M21.2 19.5 H24.8" stroke="#4C2D19" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+</svg>

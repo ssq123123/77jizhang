@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 148" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="ironBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#484b52"/>
+      <stop offset="40%" stop-color="#23252a"/>
+      <stop offset="100%" stop-color="#111215"/>
+    </linearGradient>
+    <linearGradient id="stoneLedge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d2ad90"/>
+      <stop offset="40%" stop-color="#b48364"/>
+      <stop offset="100%" stop-color="#87583d"/>
+    </linearGradient>
+  </defs>
+  <!-- Upper & lower wrought-iron horizontal rails -->
+  <rect x="0" y="34" width="768" height="7" fill="url(#ironBar)"/>
+  <rect x="0" y="114" width="768" height="7" fill="url(#ironBar)"/>
+  <!-- Vertical wrought-iron pickets -->
+  <g fill="#1d1f24" stroke="#3c4048" stroke-width="0.8">
+    <rect x="14" y="36" width="5" height="82"/>
+    <rect x="38" y="36" width="5" height="82"/>
+    <rect x="188" y="36" width="5" height="82"/>
+    <rect x="381" y="36" width="5" height="82"/>
+    <rect x="574" y="36" width="5" height="82"/>
+    <rect x="725" y="36" width="5" height="82"/>
+    <rect x="749" y="36" width="5" height="82"/>
+  </g>
+  <!-- Warm brownstone ledge sill at bottom -->
+  <rect x="0" y="132" width="768" height="16" fill="url(#stoneLedge)"/>
+  <line x1="0" y1="133" x2="768" y2="133" stroke="#edd2b9" stroke-opacity="0.55" stroke-width="1.5"/>
+</svg>

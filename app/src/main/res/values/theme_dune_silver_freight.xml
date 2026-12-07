@@ -1,0 +1,17 @@
+<resources>
+    <style name="DuneSilverFreightWindow" parent="@style/ThemeTwoAppTheme">
+        <item name="android:colorAccent">#B64913</item>
+        <item name="android:statusBarColor">#E7D3C2</item>
+        <item name="android:navigationBarColor">#F3EDE7</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">#F3EDE7</item>
+    </style>
+    <style name="DuneSilverFreightAlert" parent="@style/ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#A84412</item>
+        <item name="android:colorBackground">#FFFCF7</item>
+        <item name="android:textColorPrimary">#28221D</item>
+        <item name="android:textColorSecondary">#594F47</item>
+    </style>
+</resources>
+

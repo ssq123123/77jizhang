@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 112" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="dockObsidian" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f1f2d"/>
+      <stop offset="55%" stop-color="#0a1721"/>
+      <stop offset="100%" stop-color="#071018"/>
+    </linearGradient>
+    <linearGradient id="dockCradle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#192836"/>
+      <stop offset="60%" stop-color="#222320"/>
+      <stop offset="100%" stop-color="#2d2416"/>
+    </linearGradient>
+    <linearGradient id="dockGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2d89c"/>
+      <stop offset="50%" stop-color="#c89d46"/>
+      <stop offset="100%" stop-color="#7c5d26"/>
+    </linearGradient>
+    <linearGradient id="dockTopRule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8c6c34"/>
+      <stop offset="22%" stop-color="#e2c27e"/>
+      <stop offset="50%" stop-color="#f4dca0"/>
+      <stop offset="78%" stop-color="#e2c27e"/>
+      <stop offset="100%" stop-color="#8c6c34"/>
+    </linearGradient>
+  </defs>
+  <!-- Main dark obsidian dock background -->
+  <rect x="0" y="5" width="768" height="107" fill="url(#dockObsidian)"/>
+  <!-- Brushed gold top rail -->
+  <rect x="0" y="3" width="768" height="3.5" fill="url(#dockTopRule)"/>
+  <line x1="0" y1="7.5" x2="768" y2="7.5" stroke="#040a10" stroke-width="1.5"/>
+
+  <!-- Center Hextech V-Wing Cradle cradling the protruding '记一笔' orb -->
+  <polygon points="282,5 486,5 442,107 326,107" fill="url(#dockCradle)"/>
+  <!-- Left & Right ornate angled gold V-wings -->
+  <polygon points="256,4 292,4 334,104 434,104 476,4 512,4 494,16 481,16 442,110 326,110 287,16 274,16" fill="url(#dockGold)" stroke="#3d2c12" stroke-width="1"/>
+  <!-- Inner dark groove inside V-wings for sculpted League Client depth -->
+  <polyline points="266,7 289,7 329,106 439,106 479,7 502,7" fill="none" stroke="#2c1f0d" stroke-width="1.8"/>
+  <polyline points="295,9 334,102 434,102 473,9" fill="none" stroke="#ffebb5" stroke-opacity="0.45" stroke-width="1.1"/>
+</svg>

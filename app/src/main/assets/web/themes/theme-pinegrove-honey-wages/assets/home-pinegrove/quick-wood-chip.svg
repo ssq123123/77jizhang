@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 44" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="qcStrip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FCF3DE"/>
+      <stop offset="60%" stop-color="#F2DCB4"/>
+      <stop offset="100%" stop-color="#DFBE8B"/>
+    </linearGradient>
+  </defs>
+  <path d="M8,3 L212,3 L218,11 L215,23 L218,34 L211,41 L9,41 L2,34 L5,22 L2,10 Z"
+        fill="url(#qcStrip)" stroke="#754922" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M14,7 L206,7" stroke="#FFFFFF" stroke-width="1.5" opacity="0.7"/>
+  <!-- Left & Right Iron Nails Tucked Cleanly Near Ends -->
+  <circle cx="8.5" cy="22" r="2.7" fill="#57473A" stroke="#291D14" stroke-width="1"/>
+  <circle cx="211.5" cy="22" r="2.7" fill="#57473A" stroke="#291D14" stroke-width="1"/>
+</svg>

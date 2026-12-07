@@ -1,0 +1,17 @@
+<resources>
+    <style name="SpendingCourtTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#285488</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#F2D7B4</item>
+        <item name="android:navigationBarColor">#FFFCF7</item>
+        <item name="android:windowBackground">#FFFCF7</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="SpendingCourtAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#285488</item>
+        <item name="android:colorBackground">#FFFCF7</item>
+        <item name="android:textColorPrimary">#292733</item>
+    </style>
+</resources>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 44" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="kraftFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E4C89E"/>
+      <stop offset="52%" stop-color="#D7B585"/>
+      <stop offset="100%" stop-color="#C79F6B"/>
+    </linearGradient>
+    <radialGradient id="eyeletBrass" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#F6DA8B"/>
+      <stop offset="55%" stop-color="#AC7D2B"/>
+      <stop offset="100%" stop-color="#5B3D0E"/>
+    </radialGradient>
+  </defs>
+  <path d="M13 15 L24 5 L218 5 Q225 5 225 12 L225 34 Q225 41 218 41 L24 41 L13 31 Z"
+        fill="#3E2A14" fill-opacity="0.22" transform="translate(0, 1.6)"/>
+  <path d="M13 14 L24 4 L218 4 Q225 4 225 11 L225 33 Q225 40 218 40 L24 40 L13 30 Z"
+        fill="url(#kraftFill)" stroke="#8F6B3E" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M15 15 L25 6 L217 6 Q222.5 6 222.5 11.5 L222.5 32.5 Q222.5 38 217 38 L25 38 L15 29 Z"
+        fill="none" stroke="#F6E5C8" stroke-width="0.9" stroke-opacity="0.55"/>
+  <circle cx="24" cy="22" r="4.6" fill="url(#eyeletBrass)" stroke="#4E330B" stroke-width="0.9"/>
+  <circle cx="24" cy="22" r="2.3" fill="#F3EDE0" stroke="#5A3E12" stroke-width="0.7"/>
+  <path d="M22.8 21.5 C15 17, 3.5 17, 2.5 23 C1.5 28.5, 13.5 28.5, 22.8 23"
+        fill="none" stroke="#7A5325" stroke-width="3" stroke-linecap="round"/>
+  <path d="M22.8 21.5 C15 17, 3.5 17, 2.5 23 C1.5 28.5, 13.5 28.5, 22.8 23"
+        fill="none" stroke="#CFA46B" stroke-width="1.5" stroke-dasharray="2.5 1.8" stroke-linecap="round"/>
+  <circle cx="20" cy="22.3" r="2.2" fill="#B58950" stroke="#6B461C" stroke-width="0.85"/>
+</svg>

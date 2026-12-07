@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 118 44" fill="none">
+  <defs>
+    <linearGradient id="rFill" x1="0" y1="3" x2="0" y2="41" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF385C"/>
+      <stop offset="45%" stop-color="#D4143A"/>
+      <stop offset="100%" stop-color="#7D081F"/>
+    </linearGradient>
+    <linearGradient id="rGloss" x1="0" y1="5" x2="0" y2="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <rect x="2.5" y="2.5" width="113" height="39" rx="19.5" fill="url(#rFill)" stroke="#FF6B88" stroke-width="2"/>
+  <rect x="8" y="5.5" width="102" height="15" rx="7.5" fill="url(#rGloss)"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<defs><linearGradient id="pink" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ff9abd"/><stop offset=".55" stop-color="#ef5389"/><stop offset="1" stop-color="#b52c61"/></linearGradient><pattern id="dot" x="0" y="0" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#ffd7e4"/></pattern></defs>
+<path d="M13 19C27 7 71 6 85 19c13 14-6 46-24 66-7 8-12 12-19 6C26 75 1 36 13 19z" fill="#f9f3ea" stroke="#39323a" stroke-width="3"/>
+<path d="M17 22C27 13 69 12 81 22c9 12-9 43-25 60-6 7-9 9-14 4C28 71 7 35 17 22z" fill="url(#pink)" stroke="#bd436d" stroke-width="1.7"/>
+<path d="M21 25c12-8 46-9 57-1 5 5 0 18-7 31C64 68 54 80 47 84 36 74 12 36 21 25z" fill="url(#dot)" opacity=".6"/>
+<path d="M44 29h11v15h14v11H55v15H44V55H30V44h14z" fill="#8d3358" opacity=".5" transform="translate(0 2)"/><path d="M44 28h11v15h14v11H55v15H44V54H30V43h14z" fill="#fffdf8"/></svg>

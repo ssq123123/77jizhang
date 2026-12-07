@@ -1,0 +1,17 @@
+<resources>
+    <style name="JourneyWestAppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#216653</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#E4F0E9</item>
+        <item name="android:navigationBarColor">#F4F6EF</item>
+        <item name="android:windowBackground">#F4F6EF</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="JourneyWestAlertDialog" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#216653</item>
+        <item name="android:colorBackground">#FFFCF3</item>
+        <item name="android:textColorPrimary">#213730</item>
+    </style>
+</resources>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 824 900" fill="none" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="upperWood" x1="0" y1="0" x2="0" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7E5C8"/>
+      <stop offset="65%" stop-color="#F1D8B3"/>
+      <stop offset="100%" stop-color="#E5C294"/>
+    </linearGradient>
+    <linearGradient id="stepRiser" x1="0" y1="196" x2="0" y2="226" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D5AA78"/>
+      <stop offset="45%" stop-color="#E7C496"/>
+      <stop offset="100%" stop-color="#F5E2C3"/>
+    </linearGradient>
+    <linearGradient id="lowerWood" x1="0" y1="220" x2="0" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6E5C7"/>
+      <stop offset="50%" stop-color="#F2DCBA"/>
+      <stop offset="100%" stop-color="#EBD0A7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Upper oak floorboard zone (behind Search + 4 Primary Coasters) -->
+  <rect x="0" y="0" width="824" height="210" fill="url(#upperWood)"/>
+  <path d="M0 58 L280 18 M120 120 L510 52 M420 148 L824 78" stroke="#DDB889" stroke-width="1.4" stroke-opacity="0.45"/>
+  <path d="M40 175 Q240 165 440 176 M500 172 Q660 180 800 171" stroke="#D8B282" stroke-width="1.3" stroke-opacity="0.4"/>
+
+  <!-- Cozy wooden room ledge / step molding right above 10-service mat -->
+  <polygon points="0,236 44,198 780,198 824,236 824,254 0,254" fill="url(#stepRiser)"/>
+  <polyline points="0,236 44,198 780,198 824,236" stroke="#BA8B59" stroke-width="2"/>
+  <polyline points="0,245 48,207 776,207 824,245" stroke="#FFF4DF" stroke-width="1.5" stroke-opacity="0.75"/>
+
+  <!-- Lower warm oak woodgrain stage (behind Secondary Mat, Cockpit & Ongoing Accounts) -->
+  <polygon points="0,246 48,208 776,208 824,246 824,900 0,900" fill="url(#lowerWood)"/>
+  <!-- Subtle perspective wood plank lines along left & right margins -->
+  <line x1="36" y1="220" x2="6" y2="620" stroke="#DAB587" stroke-width="1.3" stroke-opacity="0.45"/>
+  <line x1="788" y1="220" x2="818" y2="620" stroke="#DAB587" stroke-width="1.3" stroke-opacity="0.45"/>
+  <line x1="0" y1="538" x2="824" y2="538" stroke="#DFBC90" stroke-width="1.2" stroke-opacity="0.38"/>
+  <line x1="0" y1="760" x2="824" y2="760" stroke="#DFBC90" stroke-width="1.2" stroke-opacity="0.38"/>
+</svg>

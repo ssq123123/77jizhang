@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 292" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="slateBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e262f"/>
+      <stop offset="21%" stop-color="#1a222a"/>
+      <stop offset="22%" stop-color="#252e38"/>
+      <stop offset="78%" stop-color="#1d252e"/>
+      <stop offset="100%" stop-color="#151b22"/>
+    </linearGradient>
+    <linearGradient id="sterlingOuter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e5ecf2"/>
+      <stop offset="28%" stop-color="#a8b3bf"/>
+      <stop offset="65%" stop-color="#6a7582"/>
+      <stop offset="100%" stop-color="#454e59"/>
+    </linearGradient>
+    <linearGradient id="sterlingScroll" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eef4f9"/>
+      <stop offset="50%" stop-color="#9ca8b5"/>
+      <stop offset="100%" stop-color="#586370"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main Dark Slate-Steel Cockpit Plate -->
+  <rect x="4" y="4" width="696" height="284" rx="18" fill="url(#slateBody)" stroke="url(#sterlingOuter)" stroke-width="4.2"/>
+  <rect x="10" y="10" width="684" height="272" rx="13" fill="none" stroke="#11161c" stroke-width="2"/>
+  <rect x="13" y="13" width="678" height="266" rx="11" fill="none" stroke="#8e9aa8" stroke-opacity="0.52" stroke-width="1.2"/>
+
+  <!-- Eyebrow Header Divider Line -->
+  <line x1="16" y1="63" x2="688" y2="63" stroke="#10151b" stroke-width="1.8"/>
+  <line x1="16" y1="65" x2="688" y2="65" stroke="#53606e" stroke-opacity="0.45" stroke-width="1"/>
+
+  <!-- Side Engraved Silver Pilasters -->
+  <path d="M13,78 L21,88 L21,218 L13,228" fill="none" stroke="url(#sterlingScroll)" stroke-width="1.6"/>
+  <path d="M691,78 L683,88 L683,218 L691,228" fill="none" stroke="url(#sterlingScroll)" stroke-width="1.6"/>
+
+  <!-- Ornate Victorian Acanthus Filigree Corner Flourishes -->
+  <!-- Top-Left Filigree -->
+  <g fill="none" stroke="url(#sterlingScroll)" stroke-width="1.8" stroke-linecap="round">
+    <path d="M14,38 C14,20 22,14 40,14"/>
+    <path d="M18,28 C25,28 28,22 24,18 C20,15 16,19 18,24"/>
+    <circle cx="46" cy="14" r="2.2" fill="#dce4ec"/>
+  </g>
+  <!-- Top-Right Filigree -->
+  <g fill="none" stroke="url(#sterlingScroll)" stroke-width="1.8" stroke-linecap="round">
+    <path d="M690,38 C690,20 682,14 664,14"/>
+    <path d="M686,28 C679,28 676,22 680,18 C684,15 688,19 686,24"/>
+    <circle cx="658" cy="14" r="2.2" fill="#dce4ec"/>
+  </g>
+  <!-- Bottom-Left Rich Scroll Volutes -->
+  <g fill="none" stroke="url(#sterlingScroll)" stroke-width="2" stroke-linecap="round">
+    <path d="M14,238 C14,264 24,276 54,276"/>
+    <path d="M18,252 C28,250 34,258 30,266 C26,272 19,269 21,262"/>
+    <path d="M34,274 C42,265 54,266 58,274"/>
+    <circle cx="24" cy="264" r="2" fill="#dce4ec"/>
+    <circle cx="64" cy="276" r="2.2" fill="#dce4ec"/>
+  </g>
+  <!-- Bottom-Right Rich Scroll Volutes -->
+  <g fill="none" stroke="url(#sterlingScroll)" stroke-width="2" stroke-linecap="round">
+    <path d="M690,238 C690,264 680,276 650,276"/>
+    <path d="M686,252 C676,250 670,258 674,266 C678,272 685,269 683,262"/>
+    <path d="M670,274 C662,265 650,266 646,274"/>
+    <circle cx="680" cy="264" r="2" fill="#dce4ec"/>
+    <circle cx="640" cy="276" r="2.2" fill="#dce4ec"/>
+  </g>
+</svg>

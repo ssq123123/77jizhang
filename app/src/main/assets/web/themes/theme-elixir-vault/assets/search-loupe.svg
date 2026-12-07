@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56">
+  <defs>
+    <linearGradient id="enamel" x2=".45" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ffad55"/><stop offset=".34" stop-color="#ff5221"/><stop offset=".72" stop-color="#b72809"/><stop offset="1" stop-color="#e75f22"/>
+    </linearGradient>
+  </defs>
+  <path d="m34 37 4-4 14 12q2 2 0 5l-2 2q-2 1-4-1Z" fill="url(#enamel)" stroke="#8f310e" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="23" cy="22.5" r="16.5" fill="#fff7e5" stroke="#8b300e" stroke-width="7"/>
+  <circle cx="23" cy="21.5" r="16.5" fill="none" stroke="url(#enamel)" stroke-width="5.1"/>
+  <path d="M10.2 18.2a13.4 13.4 0 0 1 14-10M39.5 36.3l9.3 8.8" fill="none" stroke="#ffd39a" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

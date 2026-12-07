@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 76" fill="none" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="pinkCloth" x1="0" y1="0" x2="720" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FADAD9"/>
+      <stop offset="50%" stop-color="#F8D2D1"/>
+      <stop offset="100%" stop-color="#FAD9D8"/>
+    </linearGradient>
+    <pattern id="pinkDots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="2.3" fill="#FFF7F7" fill-opacity="0.62"/>
+      <circle cx="17" cy="17" r="2.3" fill="#FFF7F7" fill-opacity="0.62"/>
+    </pattern>
+  </defs>
+
+  <!-- Scalloped white/pink lace frill border -->
+  <rect x="2" y="3" width="716" height="70" rx="24" fill="#FFF9F8" stroke="#CE9795" stroke-width="2"/>
+  <rect x="5" y="6" width="710" height="64" rx="21" fill="none" stroke="#F4D3D2" stroke-width="4" stroke-dasharray="3 6" stroke-linecap="round"/>
+
+  <!-- Pastel sakura-pink polka-dot cotton interior -->
+  <rect x="8.5" y="9.5" width="703" height="57" rx="18" fill="url(#pinkCloth)" stroke="#D9A3A1" stroke-width="1.4"/>
+  <rect x="8.5" y="9.5" width="703" height="57" rx="18" fill="url(#pinkDots)"/>
+
+  <!-- Inner delicate sewing stitch -->
+  <rect x="14" y="14.5" width="692" height="47" rx="14" fill="none" stroke="#C58886" stroke-width="1.5" stroke-dasharray="6 4.5" stroke-linecap="round"/>
+</svg>

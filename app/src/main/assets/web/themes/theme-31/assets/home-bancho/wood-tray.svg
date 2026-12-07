@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 184" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="trayRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7e5c6"/>
+      <stop offset="52%" stop-color="#e8c899"/>
+      <stop offset="100%" stop-color="#cfa067"/>
+    </linearGradient>
+    <linearGradient id="trayWell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ebd1a7"/>
+      <stop offset="22%" stop-color="#f5e3c4"/>
+      <stop offset="100%" stop-color="#faeed8"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft elevation shadow -->
+  <rect x="4" y="8" width="172" height="174" rx="28" fill="#5c3816" opacity="0.20"/>
+  <!-- Outer bevelled hinoki frame -->
+  <rect x="3" y="3" width="174" height="174" rx="27" fill="url(#trayRim)" stroke="#b3834c" stroke-width="2.2"/>
+  <rect x="5.5" y="5.5" width="169" height="169" rx="24.5" fill="none" stroke="#fff9ec" stroke-width="1.6" opacity="0.88"/>
+  <!-- Inner recessed wood tray -->
+  <rect x="12" y="12" width="156" height="156" rx="19" fill="url(#trayWell)" stroke="#c79961" stroke-width="1.5"/>
+  <!-- Subtle hinoki grain inside well -->
+  <g fill="none" stroke="#dfc296" stroke-width="1" opacity="0.45">
+    <path d="M18 46 Q75 43 130 47 T162 45"/>
+    <path d="M18 86 Q85 89 135 85 T162 87"/>
+    <path d="M18 128 Q70 125 125 129 T162 127"/>
+    <path d="M18 152 Q90 154 162 151"/>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 716 78" preserveAspectRatio="none">
+  <defs>
+    <pattern id="ginghamTrim" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect width="24" height="24" fill="#f4f8ff"/>
+      <rect width="12" height="24" fill="#6390d8" fill-opacity="0.65"/>
+      <rect width="24" height="12" fill="#6390d8" fill-opacity="0.65"/>
+      <rect width="12" height="12" fill="#254f96"/>
+    </pattern>
+    <linearGradient id="parchmentSearch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffaf0"/>
+      <stop offset="55%" stop-color="#fdf3dc"/>
+      <stop offset="100%" stop-color="#f6e6c6"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer blue-and-white gingham capsule -->
+  <rect x="1.5" y="1.5" width="713" height="75" rx="37.5" fill="url(#ginghamTrim)" stroke="#1a396d" stroke-width="2.5"/>
+  <!-- Inner stitched cream parchment capsule -->
+  <rect x="7.5" y="7.5" width="701" height="63" rx="31.5" fill="url(#parchmentSearch)" stroke="#b68655" stroke-width="1.8"/>
+  <rect x="12.5" y="12.5" width="691" height="53" rx="26.5" fill="none" stroke="#9e6f42" stroke-width="1.5" stroke-dasharray="5.5 4"/>
+</svg>

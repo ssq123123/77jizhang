@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 46" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="plGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ecc06b"/>
+      <stop offset="50%" stop-color="#c28935"/>
+      <stop offset="100%" stop-color="#875416"/>
+    </linearGradient>
+    <linearGradient id="plSand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdf3e1"/>
+      <stop offset="58%" stop-color="#f4e0bc"/>
+      <stop offset="100%" stop-color="#e5c899"/>
+    </linearGradient>
+  </defs>
+  <polygon points="14,2 146,2 158,14 158,32 146,44 14,44 2,32 2,14" fill="url(#plGold)" stroke="#693e0d" stroke-width="1.6"/>
+  <polygon points="16,5 144,5 154,15 154,31 144,41 16,41 6,31 6,15" fill="url(#plSand)" stroke="#fff9ec" stroke-width="1.1"/>
+  <polygon points="18,8 142,8 150,16 150,30 142,38 18,38 10,30 10,16" fill="none" stroke="#c89649" stroke-opacity="0.55" stroke-width="0.9"/>
+  <circle cx="15" cy="23" r="1.8" fill="#a87328"/>
+  <circle cx="145" cy="23" r="1.8" fill="#a87328"/>
+</svg>

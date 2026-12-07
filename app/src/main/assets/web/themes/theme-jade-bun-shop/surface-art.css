@@ -1,0 +1,6 @@
+/* The inherited CSS lives in theme-2; resolve its illustrated declarations against this pack. */
+
+.account-profile-membership {
+  background: url('assets/vip-damask.svg') right center / auto 100% no-repeat,
+    linear-gradient(116deg, #483323, #2c241d 63%, #392829);
+}

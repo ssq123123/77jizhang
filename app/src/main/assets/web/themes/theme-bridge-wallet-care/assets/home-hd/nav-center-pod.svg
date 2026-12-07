@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <linearGradient id="ncRing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff836b"/>
+      <stop offset="48%" stop-color="#e34935"/>
+      <stop offset="100%" stop-color="#b42415"/>
+    </linearGradient>
+    <radialGradient id="ncDome" cx="50%" cy="36%" r="62%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="62%" stop-color="#fbf2ed"/>
+      <stop offset="88%" stop-color="#ecddd5"/>
+      <stop offset="100%" stop-color="#d8bfb3"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer Coral-Red Circular Bezel -->
+  <circle cx="80" cy="80" r="76" fill="url(#ncRing)" stroke="#ffb09f" stroke-width="1.5"/>
+  <path d="M32 26 A68 68 0 0 1 128 26" fill="none" stroke="#ffc2b5" stroke-width="2.6" stroke-linecap="round" opacity="0.72"/>
+
+  <!-- Inner Plump White Quilted Baymax Cushion -->
+  <circle cx="80" cy="80" r="65" fill="url(#ncDome)" stroke="#ffffff" stroke-width="2"/>
+
+  <!-- Subtle Radial Quilt Creases Around Inner Rim -->
+  <g stroke="#dac3b7" stroke-width="1.6" stroke-linecap="round" opacity="0.7">
+    <line x1="80" y1="17" x2="80" y2="24"/>
+    <line x1="42" y1="29" x2="47" y2="35"/>
+    <line x1="118" y1="29" x2="113" y2="35"/>
+    <line x1="19" y1="64" x2="26" y2="66"/>
+    <line x1="141" y1="64" x2="134" y2="66"/>
+    <line x1="22" y1="104" x2="29" y2="100"/>
+    <line x1="138" y1="104" x2="131" y2="100"/>
+  </g>
+
+  <circle cx="80" cy="80" r="58" fill="none" stroke="#dec8bd" stroke-width="1.2" stroke-dasharray="4.5 3.8" opacity="0.75"/>
+</svg>

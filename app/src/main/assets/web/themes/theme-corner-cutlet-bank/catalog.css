@@ -1,0 +1,29 @@
+/* Loaded while another theme is active too. */
+#theme-list .cutlet-catalog-card {
+  position: relative; isolation: isolate; display: flex; align-items: center; justify-content: space-between;
+  gap: .52rem; padding: .78rem 1rem; overflow: hidden;
+  border: 1px solid #cba887; border-radius: 1.05rem; color: #3d3027;
+  background: linear-gradient(105deg,#fffcf6ee 20%,#fff3df78), #fff4df url('assets/cotton.webp') repeat;
+  box-shadow: inset 0 0 0 .15rem #fffaf1,0 .13rem .35rem #70523e26;
+}
+#theme-list .cutlet-catalog-card::before {
+  content: ""; position: absolute; z-index: -1; inset: .22rem; border: 1px dashed #c69c7a;
+  border-radius: .84rem; pointer-events: none;
+}
+#theme-list .cutlet-catalog-card::after {content: none}
+#theme-list .cutlet-catalog-card > div {min-width: 0; flex: 1}
+#theme-list .cutlet-catalog-card strong {display: block; color: #3d3027; line-height: 1.35; font-size: 1.05rem}
+#theme-list .cutlet-catalog-status {display: flex; gap: .25rem; flex-wrap: wrap; margin-top: .3rem}
+#theme-list .cutlet-catalog-status b {padding: .13rem .47rem; border: 1px dashed #ba9b71; border-radius: 1rem; background: #fff0d7; color: #755232; font-size: .73rem}
+#theme-list .cutlet-catalog-status [data-theme-current] {background: #e6f0e1; color: #375d42; border-color: #8ea78b}
+#theme-list .cutlet-catalog-card [hidden] {display: none}
+#theme-list .cutlet-catalog-card > img {width: clamp(3.5rem,17vw,5.8rem); height: 4.6rem; object-fit: contain}
+#theme-list .cutlet-catalog-card:focus-visible {outline: 2px solid #8f4833; outline-offset: 2px}
+/* Some catalog controls are rendered under the currently applied theme. */
+#themes [data-widget-skin="corner_cutlet_bank"] {color: #6f4133; background-color: #fff4e8; border-color: #be9478}
+#themes [data-widget-skin="corner_cutlet_bank"][aria-pressed="true"] {border: 2px solid #916448; background: #f5e3d4}
+#theme-preview[data-preview-theme="theme-corner-cutlet-bank"] .t2-device-stage {
+  background: linear-gradient(120deg,#faeddeab,#fff8e7b8),#faf1e5 url('assets/cotton.webp') repeat;
+}
+#theme-preview[data-preview-theme="theme-corner-cutlet-bank"] .t2-device-frame {border-color: #bda48f; background-color: #ecd7c4}
+#theme-preview[data-preview-theme="theme-corner-cutlet-bank"] .t2-device-speaker {background-color: #816453}

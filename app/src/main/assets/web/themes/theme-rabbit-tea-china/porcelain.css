@@ -1,0 +1,36 @@
+html[data-ledger-theme="theme-rabbit-tea-china"] {
+  --rt-cream:#fff9ef; --rt-pink:#f6dddd; --rt-blue:#678aa0; --rt-deep:#294f60;
+  --rt-gold:#c59c6d; --rt-ink:#322a26; --rt-muted:#705e55; --rt-red:#b4483b;
+  --rt-porcelain:linear-gradient(143deg,#fffdf8,#fff6ed 58%,#f5e4da);
+  --rt-jasper:linear-gradient(127deg,#82a4b7,#456d83 52%,#31586b);
+  --rt-blush:linear-gradient(132deg,#fff9f0,#fbe6e2 65%,#eed3d2);
+  --rt-gilt:linear-gradient(115deg,#916336,#edce91 25%,#fff3c4 42%,#aa763c 60%,#f0d6a2 82%,#a36d3a);
+  --rt-rim:inset 0 0 0 1px #fffaf0,inset 0 -2px 2px #d6b5918a,0 2px 4px #5f39351a;
+  --rt-canvas:radial-gradient(ellipse at 10% 5%,#f8dfdf,transparent 63%),linear-gradient(145deg,#fae9e4,#fff7ee 51%,#e8eced);
+  --t2-canvas-base:#faf0e9; --t2-canvas-flat:#fbf2e9; --t2-canvas:var(--rt-canvas); --t2-canvas-wash:var(--rt-canvas);
+  --t2-home-canvas:#fae9e4; --t2-surface:#fffbf4; --t2-surface-soft:#fff8f1; --t2-surface-peach:var(--rt-blush);
+  --t2-glass:#fffbf4f5; --t2-glass-border:#dfc6ae; --t2-well:#f5e7de; --t2-well-soft:#fbf0e8;
+  --t2-well-hover:#f2e0d6; --t2-well-active:#e9d4c6; --t2-track:#ecddd2;
+  --t2-ink:var(--rt-ink); --t2-ink-2:#53443c; --t2-muted:var(--rt-muted); --t2-faint:#91796b;
+  --t2-line:#e5d3c2; --t2-line-strong:#d1b79d; --t2-accent:#b95044; --t2-accent-strong:#a73832; --t2-accent-deep:#90332f;
+  --t2-accent-soft:#fbe4df; --t2-accent-soft-2:#f5d3cc; --t2-accent-border:#dbaba1;
+  --t2-cta:linear-gradient(125deg,#cf6652,#ae433c); --t2-cta-press:linear-gradient(125deg,#be5043,#943a32);
+  --t2-peach-bg:#fae0d9; --t2-peach-tint:#fff2e9; --t2-peach-ink:#a03e36; --t2-peach-edge:#e2b7a6;
+  --t2-mint-bg:#dcece0; --t2-mint-soft:#eff5ec; --t2-mint-ink:#286547; --t2-mint-edge:#a1c4ac;
+  --t2-mint-cta:linear-gradient(130deg,#518b70,#306b54);
+  --t2-sky-bg:#e0ebf1; --t2-sky-soft:#f0f5f7; --t2-sky-ink:#355e76; --t2-sky-edge:#b2c6d3;
+  --t2-butter-bg:#f7ead5; --t2-butter-soft:#fff7e7; --t2-butter-ink:#785628; --t2-butter-edge:#d5bd8f;
+  --t2-lavender-bg:#efe2eb; --t2-lavender-ink:#70516b; --t2-lavender-edge:#cfb5c4;
+  --t2-danger:#bf463e; --t2-danger-ink:#a53732; --t2-danger-soft:#ffe5e0;
+  --t2-shadow-card:0 3px 9px -4px #744d3c43,inset 0 1px #fffaf0; --t2-shadow-soft:0 2px 5px #825d421c;
+  --t2-shadow-pill:var(--rt-rim); --t2-focus-ring:0 0 0 3px #7195a64d; --t2-scrim:#33292759;
+  --t2-coastal-canvas:var(--rt-canvas); --t2-coastal-card:var(--rt-porcelain); --t2-coastal-stage:var(--rt-blush);
+  --t2-coastal-pill-bg:#dceaf0; --t2-coastal-pill-ink:#315770; --t2-coastal-muted:var(--rt-muted);
+  --hm-paper:var(--rt-cream); --hm-ink:var(--rt-ink); --hm-muted:var(--rt-muted);
+  --budget-nav-height:clamp(3.3rem,15vw,4.05rem); --budget-nav-lift:clamp(.35rem,1.6vw,.65rem);
+}
+body.native-app,.tab-window.plan-window,.tab-window.profile-window,.tab-window.stats-window {background:var(--rt-canvas)}
+.screen:not(#home) {color:var(--rt-ink)}
+.rt-posted {inline-size:1.7rem;block-size:1.5rem;object-fit:contain;vertical-align:middle;margin-inline-end:.38rem}
+.screen :focus-visible,.budget-nav :focus-visible,#sheet :focus-visible {outline:2px solid var(--rt-deep);outline-offset:2px}
+dialog::backdrop {background:var(--t2-scrim);backdrop-filter:none}

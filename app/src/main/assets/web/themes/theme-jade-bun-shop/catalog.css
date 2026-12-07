@@ -1,0 +1,50 @@
+#theme-list .jb-theme-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .7rem;
+  padding: .55rem 1rem;
+  overflow: hidden;
+  color: #213f2a;
+  text-align: start;
+  border: 1px solid #ae8456;
+  border-radius: 1.15rem;
+  background: linear-gradient(90deg, #fff5df 8%, #fff5e5ed 39%, #fff5e51a 82%),
+    url('assets/morning-market.webp') center 40% / cover;
+  box-shadow: inset 0 0 0 2px #fff7dd, inset 0 0 0 3px #cfad76;
+}
+#theme-list .jb-card-ink { position: relative; min-width: 0; line-height: 1.5; }
+#theme-list .jb-card-ink strong { color: #25462e; font-size: 1.04rem; }
+#theme-list .jb-card-ink b {
+  display: inline-block;
+  margin-top: .16rem;
+  padding: .08em .65em;
+  border: 1px solid #b2c5a9;
+  border-radius: 99px;
+  background: #e6eedc;
+  color: #305c37;
+  font-size: .7rem;
+}
+#theme-list .jb-card-ink [hidden] { display: none; }
+#theme-list .jb-theme-card > img { width: 25%; height: 4rem; object-fit: contain; }
+#theme-list .jb-theme-card:focus-visible { outline: 2px solid #305d3c; outline-offset: 2px; }
+#theme-preview[data-preview-theme="theme-jade-bun-shop"] { background-color: #f8f1df; }
+#theme-preview .jb-audition {
+  margin-inline-start: .43rem; padding: .16rem .5rem; border: 1px solid #b4bf95; border-radius: 99px;
+  color: #365c3c; background: #edf2dc; font: inherit; cursor: pointer;
+}
+#theme-preview[data-preview-theme="theme-jade-bun-shop"] .t2-device-stage {
+  background: linear-gradient(140deg,#e6e7ce,#fff7e6,#ead6b5);
+  border-color: #c7b180;
+}
+#t2-widget-wallpaper[data-preview-skin="jade_bun_shop"] [data-pin-widget] {
+  background-color: #fff8e6;
+  border: 1px solid #bea574;
+  box-shadow: inset 0 0 0 .13rem #fff9df, inset 0 0 0 .18rem #c6b28b;
+}
+#t2-widget-wallpaper[data-preview-skin="jade_bun_shop"] .t2-w-plus-orb {
+  color: transparent;
+  background: transparent url('assets/objects/widget-add.webp') center / contain no-repeat;
+  box-shadow: none;
+}

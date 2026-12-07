@@ -1,0 +1,24 @@
+#theme-list .egg37-catalog {
+  display:grid; grid-template-columns:minmax(0,1fr) minmax(4rem,32%); align-items:center;
+  box-sizing:border-box; padding:.8rem 1.15rem; gap:.3rem; text-align:start; cursor:pointer;
+  background:linear-gradient(100deg,#fffaf3 8%,#fff7efed 48%,transparent),#b8dcff url('assets/island-sky.webp') center/cover;
+  border:1px solid #efd0bd; border-radius:1.5rem; box-shadow:inset 0 2px 0 white,0 .15rem .4rem #a46a7430;
+}
+.egg37-copy {display:grid;gap:.2rem;color:#362739}
+.egg37-copy small {font-size:.69rem;font-weight:700;color:#8d4a32}
+.egg37-copy strong {font-size:1.05rem;line-height:1.25}
+.egg37-copy b {display:inline-block;padding:.13em .62em;background:#ffdfbb;border-radius:2em;color:#8b3a17;font-size:.71rem}
+.egg37-copy [hidden] {display:none}
+.egg37-catalog > img {width:100%;height:4.7rem;object-fit:contain}
+.egg37-catalog:focus-visible {outline:2px solid #ae431f}
+#theme-preview[data-preview-theme="theme-37"] {background:linear-gradient(#d6eaff,#fffaf1 56%,#ffe8e8)}
+.egg37-swatch {background:linear-gradient(135deg,#ff963f 30%,#ffce60 32% 45%,#c6a8f8 47% 71%,#92e0d4 73%)}
+#t2-widget-wallpaper[data-preview-skin="eggy_rainbow_house"] :is(.t2-w-4x2,.t2-w-2x2) {
+  background:linear-gradient(125deg,#fffaf3,#fff1e7 57%,#f5eafa);border:1px solid #f0cebc;box-shadow:inset 0 2px 0 white,0 .15rem .4rem #7b5e8126;
+}
+#t2-widget-wallpaper[data-preview-skin="eggy_rainbow_house"] .t2-w-plus-orb {background:transparent url('assets/objects/plus.webp') center/contain no-repeat;color:transparent;box-shadow:none}
+#t2-widget-wallpaper[data-preview-skin="eggy_rainbow_house"] .t2-w-prog > i {background:linear-gradient(90deg,#ffbe6c,#f07542)}
+#t2-widget-wallpaper[data-preview-skin="eggy_rainbow_house"] .t2-w-quick-item img[src$="/category-icons/dining.png"] {content:url('assets/category-icons/dining.png')}
+#t2-widget-wallpaper[data-preview-skin="eggy_rainbow_house"] .t2-w-quick-item img[src$="/category-icons/coffee.png"] {content:url('assets/category-icons/coffee.png')}
+#t2-widget-wallpaper[data-preview-skin="eggy_rainbow_house"] .t2-w-quick-item img[src$="/category-icons/metro.png"] {content:url('assets/category-icons/metro.png')}
+#t2-widget-wallpaper[data-preview-skin="eggy_rainbow_house"] .t2-w-quick-item img[src$="/category-icons/online.png"] {content:url('assets/category-icons/online.png')}

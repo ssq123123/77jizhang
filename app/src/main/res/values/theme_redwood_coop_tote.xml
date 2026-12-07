@@ -1,0 +1,16 @@
+<resources>
+    <style name="RedwoodCoopToteTheme" parent="@style/ThemeTwoAppTheme">
+        <item name="android:colorAccent">#286144</item>
+        <item name="android:statusBarColor">#EAE1C6</item>
+        <item name="android:navigationBarColor">#F6EDDB</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">#F6EDDB</item>
+    </style>
+    <style name="RedwoodCoopToteAlert" parent="@style/ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#285B3D</item>
+        <item name="android:colorBackground">#FFFAED</item>
+        <item name="android:textColorPrimary">#27251E</item>
+        <item name="android:textColorSecondary">#595746</item>
+    </style>
+</resources>

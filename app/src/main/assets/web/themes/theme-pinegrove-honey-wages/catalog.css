@@ -1,0 +1,12 @@
+#theme-list .pg-wages-card {display:flex;align-items:center;justify-content:space-between;min-width:0;position:relative;overflow:hidden;isolation:isolate;padding:.72rem .95rem;gap:.34rem;background:linear-gradient(95deg,#fff9e9 12%,#fff3dfef 54%,#f9e9d339),url("assets/clearing.webp") center/cover;border:1px solid #d5ae7d;border-radius:1.05rem;box-shadow:inset 0 0 0 2px #fff5d9,0 .13rem .26rem #794f282c;color:#38281c;text-align:start;cursor:pointer}
+#theme-list .pg-wages-card::after {content:"";position:absolute;inset:0;pointer-events:none;border:.68rem solid transparent;border-image:url("assets/bark-edge.svg") 29 / 1 stretch}
+#theme-list .pg-wages-copy {min-width:0;display:grid;gap:.3rem;max-width:75%}
+#theme-list .pg-wages-copy strong {font-size:1rem;line-height:1.28;color:#34261c}
+#theme-list .pg-wages-copy b {display:inline-block;font-size:.7rem;padding:.12em .54em;background:#fff4d9;border:1px solid #cba980;border-radius:1em;color:#734726}
+#theme-list .pg-wages-copy [hidden] {display:none}
+#theme-list .pg-wages-copy [data-theme-current] {background:#e5f3dc;border-color:#a7c3a0;color:#295939}
+#theme-list .pg-wages-card>img {width:clamp(3rem,24%,6rem);height:4rem;object-fit:contain}
+#theme-list .pg-wages-card:focus-visible {outline:2px solid #266540;outline-offset:2px}
+#theme-preview[data-preview-theme="theme-pinegrove-honey-wages"] {background:#fbf4e7 url("assets/birch-grain.svg") left top/15rem auto}
+#theme-preview[data-preview-theme="theme-pinegrove-honey-wages"] #theme-preview-title {color:#422f20}
+#t2-widget-wallpaper[data-preview-skin="pinegrove_honey_wages"] [data-pin-widget] {border-color:#cfaa80;background:linear-gradient(95deg,#fff9eb 45%,#fff5e4bd),url("assets/objects/widget-mark.webp") right .32rem center/auto 76% no-repeat,#f6e7cc}

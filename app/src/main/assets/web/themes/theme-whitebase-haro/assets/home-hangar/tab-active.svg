@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 48" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wb-tab-act" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#356de5"/>
+      <stop offset=".52" stop-color="#2556c7"/>
+      <stop offset="1" stop-color="#1b41a1"/>
+    </linearGradient>
+  </defs>
+  <polygon points="15,2 129,2 142,24 129,46 15,46 2,24" fill="url(#wb-tab-act)" stroke="#12234d" stroke-width="2.3" stroke-linejoin="round"/>
+  <polyline points="5,24 16,4.5 128,4.5 139,24" fill="none" stroke="#7aa6ff" stroke-width="1.5" opacity=".75"/>
+</svg>

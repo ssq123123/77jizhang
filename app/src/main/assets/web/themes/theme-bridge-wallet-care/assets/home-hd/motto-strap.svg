@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 72" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="msStrap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="56%" stop-color="#faf1ec"/>
+      <stop offset="100%" stop-color="#e8d6cd"/>
+    </linearGradient>
+    <linearGradient id="msCoral" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f36e56"/>
+      <stop offset="55%" stop-color="#dd432f"/>
+      <stop offset="100%" stop-color="#b42617"/>
+    </linearGradient>
+    <linearGradient id="msLed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a2ffb0"/>
+      <stop offset="50%" stop-color="#30e454"/>
+      <stop offset="100%" stop-color="#14a434"/>
+    </linearGradient>
+    <linearGradient id="msTube" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffaf7"/>
+      <stop offset="70%" stop-color="#ebd9d0"/>
+      <stop offset="100%" stop-color="#d6beb2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left & Right Curved Inflatable Tubes & Red/Green Cuffs -->
+  <path d="M0 54 Q14 30 34 30 L48 30 L48 44 L34 44 Q18 44 0 68 Z" fill="url(#msTube)"/>
+  <path d="M768 54 Q754 30 734 30 L720 30 L720 44 L734 44 Q750 44 768 68 Z" fill="url(#msTube)"/>
+
+  <rect x="26" y="21" width="12" height="30" rx="5" fill="url(#msLed)"/>
+  <rect x="34" y="18" width="14" height="36" rx="6" fill="url(#msCoral)"/>
+
+  <rect x="730" y="21" width="12" height="30" rx="5" fill="url(#msLed)"/>
+  <rect x="720" y="18" width="14" height="36" rx="6" fill="url(#msCoral)"/>
+
+  <!-- Quilted White Inflatable Strap Banner -->
+  <rect x="44" y="6" width="680" height="60" rx="14" fill="url(#msStrap)" stroke="#ffffff" stroke-width="1.8"/>
+  <rect x="45" y="7" width="678" height="58" rx="13" fill="none" stroke="#d8c0b4" stroke-width="1.1"/>
+  <rect x="52" y="12" width="664" height="48" rx="10" fill="none" stroke="#dcc6bb" stroke-width="1.2" stroke-dasharray="5 4"/>
+
+  <!-- Strap Loop Tabs -->
+  <rect x="44" y="27" width="13" height="18" rx="4" fill="#f3e5de" stroke="#d4bbb0" stroke-width="1"/>
+  <rect x="711" y="27" width="13" height="18" rx="4" fill="#f3e5de" stroke="#d4bbb0" stroke-width="1"/>
+
+  <!-- Crisp Medical Heart-ECG Clipboard Icon Centered Symmetrically Left of Copy -->
+  <g transform="translate(76, 10) rotate(-6 22 26)">
+    <rect x="2" y="5" width="38" height="44" rx="7" fill="url(#msCoral)" stroke="#a82416" stroke-width="1"/>
+    <rect x="7" y="10" width="28" height="34" rx="4" fill="#fffaf7"/>
+    <rect x="13" y="1" width="16" height="8" rx="3.5" fill="#f5c355" stroke="#c58a24" stroke-width="1"/>
+    <path d="M21 37.5 C20.2 36.8 11.5 30.8 11.5 24.4 C11.5 20.8 14.3 18.4 17.4 18.4 C19.2 18.4 20.4 19.3 21 20.4 C21.6 19.3 22.8 18.4 24.6 18.4 C27.7 18.4 30.5 20.8 30.5 24.4 C30.5 30.8 21.8 36.8 21 37.5 Z" fill="#e64632"/>
+    <path d="M13 27.6 H17 L18.6 23.8 L21 31.2 L22.9 25.8 L24.3 27.6 H29" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

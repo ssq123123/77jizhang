@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 716 286" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="cpLeather" x1="0" y1="0" x2="0" y2="286" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A86238"/>
+      <stop offset="0.5" stop-color="#844724"/>
+      <stop offset="1" stop-color="#5B2D14"/>
+    </linearGradient>
+    <linearGradient id="cpPaper" x1="0" y1="14" x2="0" y2="272" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FCF4E6"/>
+      <stop offset="0.55" stop-color="#F6E8CF"/>
+      <stop offset="1" stop-color="#EBD6B3"/>
+    </linearGradient>
+    <linearGradient id="cpBrass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF3C2"/>
+      <stop offset="0.4" stop-color="#DFAF52"/>
+      <stop offset="1" stop-color="#764C17"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Leather Trunk Rim -->
+  <rect x="2" y="2" width="712" height="282" rx="28" fill="url(#cpLeather)" stroke="#3E1D0B" stroke-width="3.2"/>
+  <rect x="8.5" y="8.5" width="699" height="269" rx="22" stroke="#ECC68E" stroke-width="1.7" stroke-dasharray="7 5" stroke-linecap="round"/>
+  <!-- Inner Warm Parchment Panel -->
+  <rect x="14" y="14" width="688" height="258" rx="17" fill="url(#cpPaper)" stroke="#8F6034" stroke-width="2.2"/>
+  <rect x="19" y="19" width="678" height="248" rx="13" stroke="#B68E5E" stroke-width="1.2" stroke-dasharray="5.5 4" opacity="0.72"/>
+  <!-- Top Twin Brass Latches -->
+  <rect x="142" y="1" width="44" height="14" rx="3.5" fill="url(#cpBrass)" stroke="#4A2D0B" stroke-width="1.3"/>
+  <rect x="155" y="4" width="18" height="7.5" rx="2" fill="#7D5219" stroke="#FFF0B8" stroke-width="0.8"/>
+  <rect x="530" y="1" width="44" height="14" rx="3.5" fill="url(#cpBrass)" stroke="#4A2D0B" stroke-width="1.3"/>
+  <rect x="543" y="4" width="18" height="7.5" rx="2" fill="#7D5219" stroke="#FFF0B8" stroke-width="0.8"/>
+</svg>

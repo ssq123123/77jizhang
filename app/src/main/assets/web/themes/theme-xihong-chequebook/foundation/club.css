@@ -1,0 +1,49 @@
+html[data-ledger-theme="theme-xihong-chequebook"],
+html[data-ledger-theme="theme-xihong-chequebook"] #first-use {
+  color-scheme:light;accent-color:#245d3d;
+  --xh-paper:#fff6df;--xh-card:#fffcf4;--xh-ink:#282118;--xh-green:#245738;--xh-green-deep:#173d2a;
+  --xh-red:#ae3a16;--xh-gold:#b38a40;--xh-fine:#d6bc84;--xh-stub:#806a46;--xh-bone:#eee0be;
+  --xh-engraving:url('../assets/vip-damask.svg');--xh-field:url('../assets/pitch.svg');
+  --xh-hairline:inset 0 0 0 2px #fff9e8,inset 0 0 0 3px #d9be85;
+  --t2-canvas-base:var(--xh-paper);--t2-home-canvas:var(--xh-paper);--t2-canvas-flat:#fff9ea;
+  --t2-canvas-glow-peach:#f6e6b9;--t2-canvas-glow-cream:#f7edce;
+  --t2-canvas-wash:linear-gradient(155deg,#f2e3bc,#fffbef 43%,#fff6df);
+  --t2-canvas:var(--t2-canvas-wash);--t2-coastal-canvas:var(--t2-canvas);
+  --t2-coastal-card:linear-gradient(118deg,#fff9e7,#f2e5c0);--t2-coastal-stage:linear-gradient(135deg,#e6eacb,#faf1cf);
+  --t2-coastal-pill-bg:#e1ecd8;--t2-coastal-pill-ink:#235a38;--t2-coastal-sec-bg:#f0e5cc;--t2-coastal-sec-ink:#524831;
+  --t2-coastal-muted:#756746;--t2-coastal-tag:#7d6d4c;--t2-coastal-bead-1:#30724d;--t2-coastal-bead-2:#d0a44e;
+  --t2-coastal-bead-3:#1d412b;--t2-coastal-bead-4:#f1e6c5;--t2-grabber:#d9cbae;
+  --t2-wallpaper-stage:var(--xh-engraving) repeat,linear-gradient(128deg,#e4d8ac,#f9edca,#dbe4c7);
+  --t2-heatmap-mint:#408364;--t2-heatmap-peach:#e3ab75;--t2-heatmap-coral:#be4a27;--t2-heatmap-empty:#eae1ce;
+  --t2-surface:var(--xh-card);--t2-surface-soft:#fff8e9;
+  --t2-surface-peach:linear-gradient(115deg,#fff9e3,#f3e3bc);--t2-well:#f5edd8;--t2-well-soft:#fbf4e3;
+  --t2-well-hover:#efe2c4;--t2-well-active:#e7d5af;--t2-track:#eadfc5;--t2-glass:#fff9ecf2;--t2-glass-border:#e4cc93;
+  --t2-scrim:rgba(32,40,28,.40);--t2-scrim-strong:rgba(29,35,24,.52);
+  --t2-ink:var(--xh-ink);--t2-ink-2:#574935;--t2-muted:#76664e;--t2-faint:#938468;--t2-line:#ebdfc5;--t2-line-strong:#d7bd8c;
+  --t2-accent:var(--xh-red);--t2-accent-strong:#9a3217;--t2-accent-deep:#842815;--t2-accent-soft:#fff0dd;--t2-accent-soft-2:#ffdfbd;
+  --t2-accent-border:#dfb388;--t2-cta:linear-gradient(125deg,#c85c23,#aa3b19);--t2-cta-press:linear-gradient(125deg,#ab481f,#943018);
+  --t2-cta-shadow:inset 0 1px #ffdba1,0 .17rem .42rem #7e451a26;--t2-cta-shadow-sm:inset 0 1px #ffdda7,0 .1rem .2rem #6a441e24;
+  --t2-focus-ring:0 0 0 3px #467d5259;--t2-peach-bg:#fae4cf;--t2-peach-tint:#fff6e9;--t2-peach-ink:#9c371a;--t2-peach-edge:#dfb893;
+  --t2-mint-bg:#e2eedb;--t2-mint-soft:#f1f7e8;--t2-mint-ink:#215b38;--t2-mint-edge:#a6c39e;
+  --t2-mint-cta:linear-gradient(120deg,#447a4e,#205839);--t2-mint-shadow:0 .15rem .35rem #315a3426;
+  --t2-sky-bg:#dfeaf0;--t2-sky-soft:#edf4f5;--t2-sky-ink:#305c74;--t2-sky-edge:#afc4c9;
+  --t2-butter-bg:#f6e8bb;--t2-butter-soft:#fff6da;--t2-butter-ink:#795514;--t2-butter-edge:#d4b779;--t2-butter-fill:#c59938;
+  --t2-butter-cta:linear-gradient(130deg,#f3d88c,#d5a649);--t2-lavender-bg:#e9e6ee;--t2-lavender-ink:#62516c;--t2-lavender-edge:#bfb0c0;
+  --t2-danger:#bd4227;--t2-danger-press:#9f351e;--t2-danger-soft:#ffe5d9;--t2-danger-ink:#a5321d;--t2-danger-shadow:0 .12rem .35rem #8d41262b;
+  --t2-shadow-card:0 .15rem .5rem #6d552419;--t2-shadow-soft:0 .11rem .35rem #54451e17;
+  --t2-shadow-pill:inset 0 1px #fffdf4,0 .12rem .24rem #49391220;--t2-shadow-modal:0 .6rem 1.7rem #392e1c35;
+  --t2-shadow-inset:inset 0 1px 2px #644e1812;--hm-brand-tint:#fff7de
+}
+html[data-ledger-theme="theme-xihong-chequebook"] .tab-window:not(.home-window),
+html[data-ledger-theme="theme-xihong-chequebook"] .screen:not(#home) {
+  background-color:var(--xh-paper)
+}
+html[data-ledger-theme="theme-xihong-chequebook"] :focus-visible {outline-color:var(--xh-green)}
+html[data-ledger-theme="theme-xihong-chequebook"] dialog::backdrop {background:var(--t2-scrim);backdrop-filter:none;-webkit-backdrop-filter:none}
+html[data-ledger-theme="theme-xihong-chequebook"] .toast {background:#20492f;color:#fff9e7;border:1px solid #bea165}
+.xh-receipt-stamp {width:1.55em;height:1.55em;margin-inline-end:.34em;vertical-align:middle;object-fit:contain}
+@media (prefers-reduced-motion:no-preference) {
+  .toast.show .xh-receipt-stamp {animation:xh-imprint .25s ease-out}
+  @keyframes xh-imprint {from {transform:translateY(-.18em) rotate(-9deg) scale(1.12)}to {transform:none}}
+}
+

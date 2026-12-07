@@ -1,0 +1,17 @@
+#theme-list .rift-catalog-card {
+  position:relative; isolation:isolate; overflow:hidden; display:flex; align-items:center;
+  box-sizing:border-box; padding:1rem 1.25rem; min-height:8.5rem; text-align:start;
+  border:2px solid #ae8a4c; border-radius:1rem;
+  background:#183b39 linear-gradient(90deg,#133735 20%,#234d43cc 68%,transparent);
+  box-shadow:inset 0 0 0 1px #e7ce99;
+  color:#fff3d3;
+}
+.rift-catalog-card::before {content:""; position:absolute; z-index:-1; inset:0; pointer-events:none;
+  background:linear-gradient(90deg,#112e2ce8 4%,#133832b3 46%,#1537342b),url('assets/rift.webp') center 40%/cover}
+.rift-catalog-copy {display:grid;justify-items:start;gap:.22rem}
+.rift-catalog-copy small {font-size:.71rem;letter-spacing:.1em;color:#f3d59c}
+.rift-catalog-copy strong {color:#fff5db;font:750 1.3rem/1.35 system-ui,sans-serif}
+.rift-catalog-copy .rift-catalog-tag b:not([hidden]) {display:inline-block;padding:.08rem .46rem;border:1px solid #bd9e67;border-radius:1rem;color:#ffdfa0;background:#25392c;font-size:.66rem}
+.rift-catalog-link {font-size:.76rem;color:#fff3d4;font-weight:650}
+#theme-list .rift-catalog-art {position:absolute;pointer-events:none;inset:7% 6% auto auto;width:37%;height:86%;object-fit:contain;filter:drop-shadow(0 .22rem .25rem #0e231e80)}
+#theme-preview[data-preview-theme="theme-8"] .t2-stage-aura {background:#183e38 url('assets/rift.webp') center/cover}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <radialGradient id="badgeFill" cx="50%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="68%" stop-color="#F9F0DF"/>
+      <stop offset="100%" stop-color="#F2E2CA"/>
+    </radialGradient>
+  </defs>
+  <!-- Soft subtle paper shadow -->
+  <circle cx="100" cy="103" r="94" fill="#5A3F32" opacity="0.10"/>
+  <!-- Outer Cream Rim -->
+  <circle cx="100" cy="99" r="94" fill="#FAF3E3" stroke="#3B2824" stroke-width="3.2"/>
+  <!-- Inner Framed Medallion -->
+  <circle cx="100" cy="99" r="85.5" fill="url(#badgeFill)" stroke="#BEA38B" stroke-width="2"/>
+  <!-- Delicate Top Highlight Arc -->
+  <path d="M36 56A78 78 0 0 1 164 56" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.78"/>
+</svg>

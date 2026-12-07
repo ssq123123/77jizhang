@@ -1,0 +1,17 @@
+<resources>
+    <style name="SeineMenuTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#B33722</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#F1E1D6</item>
+        <item name="android:navigationBarColor">#FCF7F1</item>
+        <item name="android:windowBackground">#FCF7F1</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="SeineMenuAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#B33722</item>
+        <item name="android:colorBackground">#FFFDF7</item>
+        <item name="android:textColorPrimary">#29231F</item>
+    </style>
+</resources>

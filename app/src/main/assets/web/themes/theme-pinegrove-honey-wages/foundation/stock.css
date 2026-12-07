@@ -1,0 +1,22 @@
+html[data-ledger-theme="theme-pinegrove-honey-wages"] {
+  color-scheme:light;
+  --pg-ink:#332318;--pg-brown:#664731;--pg-bark:#986743;--pg-rind:#ddbb8e;--pg-fir:#275d41;--pg-orange:#ad3a16;
+  --pg-grain:url("/web/themes/theme-pinegrove-honey-wages/assets/birch-grain.svg");--pg-paper:var(--pg-grain) left top/15rem auto repeat,linear-gradient(130deg,#fffdf6,#fbefdf 84%,#f3dec0);
+  --pg-cut:var(--pg-grain) center/10rem auto repeat,linear-gradient(157deg,#fff0c8,#f9cf91 72%,#edb680);
+  --pg-keyshadow:inset 0 .08rem #fff8e5,inset 0 -.17rem #cc9769,0 .12rem .18rem #6b442c32;
+  --pg-papershadow:inset 0 .1rem #fffdf3,0 .11rem .3rem #6d4d3030;
+  --t2-canvas-base:#faf4e9;--t2-home-canvas:#f9f1e6;--t2-canvas-flat:#faf6ef;--t2-canvas:var(--pg-paper);--t2-canvas-wash:var(--pg-paper);
+  --t2-surface:#fffaf2;--t2-surface-soft:#fffdf8;--t2-surface-peach:linear-gradient(120deg,#ffe6bc,#fff6e8);--t2-well:#f4e9d9;--t2-well-soft:#faf2e6;--t2-well-hover:#f2e2c9;--t2-well-active:#ecd7b8;--t2-track:#e8d9c4;
+  --t2-ink:var(--pg-ink);--t2-ink-2:var(--pg-brown);--t2-muted:#766250;--t2-faint:#95816f;--t2-line:#e6d5bf;--t2-line-strong:#d6b995;
+  --t2-accent:var(--pg-orange);--t2-accent-strong:#9f3415;--t2-accent-deep:#83280f;--t2-accent-soft:#ffeddf;--t2-accent-soft-2:#fbe1ce;--t2-accent-border:#e6af8a;
+  --t2-cta:linear-gradient(155deg,#c54e1c,#a83213);--t2-cta-press:linear-gradient(145deg,#ae4018,#922c13);--t2-cta-shadow:inset 0 1px #f7ac75,0 .15rem .35rem #ac4d2f38;--t2-cta-shadow-sm:var(--t2-cta-shadow);
+  --t2-peach-bg:#ffe4d3;--t2-peach-tint:#fff1e4;--t2-peach-ink:#963913;--t2-peach-edge:#ebbd9c;
+  --t2-mint-bg:#deefdb;--t2-mint-soft:#edf6e9;--t2-mint-ink:#245f3f;--t2-mint-edge:#a8cba8;--t2-mint-cta:linear-gradient(145deg,#38774e,#22593c);
+  --t2-sky-bg:#e0eff5;--t2-sky-soft:#eff7f9;--t2-sky-ink:#255a78;--t2-sky-edge:#a9c8d2;
+  --t2-butter-bg:#ffe9bb;--t2-butter-soft:#fff4d7;--t2-butter-ink:#7c4a12;--t2-butter-edge:#deb978;
+  --t2-lavender-bg:#f0e6f1;--t2-lavender-ink:#68507f;--t2-lavender-edge:#ccb7d2;
+  --t2-danger:#b43825;--t2-danger-ink:#922e20;--t2-danger-soft:#fce8df;--t2-scrim:rgb(40 30 21 / .43);--t2-scrim-strong:rgb(33 27 19 / .53);
+  --t2-shadow-card:var(--pg-papershadow);--t2-shadow-soft:0 .1rem .25rem #5b3b1e24;--t2-focus-ring:0 0 0 3px #37765c55;
+  --t2-r-card:1.12rem;--t2-r-lg:.95rem;--t2-r-md:.72rem;--t2-r-sm:.55rem;
+  --hm-brand:var(--pg-orange);--hm-page:var(--t2-canvas-base);accent-color:var(--pg-fir);
+}

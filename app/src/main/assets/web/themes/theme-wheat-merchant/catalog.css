@@ -1,0 +1,9 @@
+.theme-card.wm-catalog {
+  position: relative; isolation: isolate; display: flex; align-items: center; justify-content: space-between;
+  overflow: hidden; color: #382519; background: linear-gradient(100deg,#fff6e7 20%,#ffefcfdb 60%,#edd29e77),url('assets/scenes/road.webp') center / cover;
+  border: 1px solid #bf9555; box-shadow: inset 0 0 0 2px #fff2d5, inset 0 0 0 3px #d2ab74;
+}
+.wm-catalog .wm-card-copy { position: relative; z-index: 1; min-width: 0; padding: .22rem .1rem; }
+.wm-catalog [data-theme-title] { display: block; font: bold 1.04rem/1.4 "Noto Serif CJK SC","Songti SC",serif; }
+.wm-catalog .wm-card-copy b { font-size: .7rem; color: #80351f; }
+.wm-catalog > img { flex: none; width: 27%; max-height: 4.5rem; object-fit: contain; }

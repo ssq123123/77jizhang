@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 42 36" fill="none">
+  <!-- Crisp celadon-emerald bamboo sprig ornament for quick-search chips -->
+  <path d="M26 28 C20 22 14 14 6 7" stroke="#2D6A3E" stroke-width="2.1" stroke-linecap="round"/>
+  <path d="M23 19 C16 10 8 6 2 5 C7 13 14 18 23 19 Z" fill="#5CB265" stroke="#255D34" stroke-width="1.1"/>
+  <path d="M25 22 C15 21 7 24 2 29 C10 29 18 27 25 22 Z" fill="#469952" stroke="#255D34" stroke-width="1.1"/>
+  <path d="M28 16 C27 9 30 4 35 2 C35 8 33 13 28 16 Z" fill="#74C678" stroke="#2A6639" stroke-width="1"/>
+  <circle cx="27" cy="21" r="2" fill="#D59B38"/>
+</svg>

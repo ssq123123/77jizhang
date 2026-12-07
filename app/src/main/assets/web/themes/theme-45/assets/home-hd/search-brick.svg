@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 96">
+  <!-- Stacked Red & Yellow 2x2 Glossy Toy Brick Cap for #hub-search -->
+  <defs>
+    <linearGradient id="rTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff493d"/>
+      <stop offset="55%" stop-color="#dc2419"/>
+      <stop offset="100%" stop-color="#ad140b"/>
+    </linearGradient>
+    <linearGradient id="yBot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe44d"/>
+      <stop offset="55%" stop-color="#f7c600"/>
+      <stop offset="100%" stop-color="#cc9800"/>
+    </linearGradient>
+  </defs>
+  <!-- Bottom Yellow Brick -->
+  <rect x="2" y="48" width="60" height="44" rx="8" fill="#a67900"/>
+  <rect x="2" y="44" width="60" height="44" rx="8" fill="url(#yBot)" stroke="#ba8800" stroke-width="1.2"/>
+  <path d="M10,46.5 H54" stroke="#fff7b5" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+  <!-- Yellow brick stud peeking under step -->
+  <ellipse cx="46" cy="43" rx="9" ry="4.2" fill="#ffd926" stroke="#b88600" stroke-width="0.9"/>
+
+  <!-- Top Red Brick (stepped diagonal/interlocking overlap like master sheet) -->
+  <path d="M2,16 A10,10 0 0 1 12,6 H54 A8,8 0 0 1 62,14 V44 L22,60 H8 A6,6 0 0 1 2,54 Z" fill="#8f0f08"/>
+  <path d="M2,14 A10,10 0 0 1 12,4 H54 A8,8 0 0 1 62,12 V41 L22,57 H8 A6,6 0 0 1 2,51 Z" fill="url(#rTop)" stroke="#9c120a" stroke-width="1.2"/>
+  <!-- Top red studs -->
+  <rect x="11" y="0.8" width="17" height="5.5" rx="2" fill="#ef3429" stroke="#9c120a" stroke-width="0.9"/>
+  <rect x="35" y="0.8" width="17" height="5.5" rx="2" fill="#ef3429" stroke="#9c120a" stroke-width="0.9"/>
+  <path d="M11,7 H53" stroke="#ff958d" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+</svg>

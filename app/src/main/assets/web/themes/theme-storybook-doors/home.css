@@ -1,0 +1,1118 @@
+/* Theme 02 ("童话门工坊 · theme-storybook-doors") — Ultra-HD (@3x Retina) Home & Bottom Navigation.
+   Every selector is strictly scoped under html[data-ledger-theme="theme-storybook-doors"]. */
+
+html[data-ledger-theme="theme-storybook-doors"] {
+  --du: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --sd-steel-bg: #465565;
+  --sd-steel-deep: #34414f;
+  --sd-header-art: url('assets/home-doors/doors-header.webp');
+  --sd-nav-h: max(54px, calc(110 * var(--du)));
+  --budget-nav-height: var(--sd-nav-h);
+  --budget-nav-clearance: calc(var(--sd-nav-h) + 1.45rem);
+}
+
+/* ---------- 1. Top Scenic Monster Door Factory Header ---------- */
+html[data-ledger-theme="theme-storybook-doors"] .tab-window.home-window {
+  --frieze: none;
+  --hub-wash: var(--sd-steel-bg);
+  --home-status-tint: rgba(15, 25, 36, 0.24);
+  background:
+    var(--home-status-scrim),
+    var(--sd-header-art) center top / min(100%, var(--native-page-max-width, 560px)) auto no-repeat,
+    var(--sd-steel-bg);
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home.service-home {
+  --hub-edge: calc(12 * var(--du));
+  --hub-gap: calc(8 * var(--du));
+  --hub-search-height: calc(128 * var(--du));
+  background: var(--sd-steel-bg);
+  color: #1c1814;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .sd-factory-header {
+  display: block;
+  block-size: max(0px, calc(244 * var(--du) - var(--home-status-inset, 0px)));
+  background: var(--sd-header-art) center bottom / 100% auto no-repeat;
+  pointer-events: none;
+}
+
+/* ---------- 2. Riveted Industrial Steel Search Capsule & Quick-Search Plates ---------- */
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-search-zone {
+  isolation: isolate;
+  overflow: visible;
+  gap: calc(7 * var(--du));
+  padding: calc(8 * var(--du)) calc(24 * var(--du)) calc(9 * var(--du));
+  background: url('assets/home-doors/search-beam.svg') center top / 100% 100% no-repeat;
+  box-shadow: 0 calc(3 * var(--du)) calc(8 * var(--du)) rgba(16, 24, 34, 0.34);
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-search-capsule {
+  position: relative;
+  min-height: max(38px, calc(72 * var(--du)));
+  padding: calc(7 * var(--du)) calc(10 * var(--du)) calc(7 * var(--du)) calc(12 * var(--du));
+  gap: calc(8 * var(--du));
+  border: 0;
+  border-radius: 999px;
+  background: transparent url('assets/home-doors/search-capsule.svg') center / 100% 100% no-repeat;
+  box-shadow: 0 calc(3 * var(--du)) calc(6 * var(--du)) rgba(18, 26, 36, 0.32);
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-omni-icon {
+  position: absolute;
+  left: max(16px, calc(28 * var(--du)));
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  inline-size: max(16px, calc(32 * var(--du)));
+  block-size: max(16px, calc(32 * var(--du)));
+  border-radius: 0;
+  background: none;
+  color: #3f4a56;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-omni-icon svg {
+  width: 100%;
+  height: 100%;
+  visibility: visible;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-omni-icon svg path:last-child {
+  display: none;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-omni-copy {
+  display: block;
+  flex: 1 1 0;
+  min-width: 0;
+  box-sizing: border-box;
+  height: max(27px, calc(54 * var(--du)));
+  line-height: max(23px, calc(49 * var(--du)));
+  padding: 0 max(13px, calc(22 * var(--du))) 0 max(30px, calc(56 * var(--du)));
+  border: 2px solid #576371;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #e3ddd2 0%, #f7f4ec 20%, #f2ede2 85%, #ded7c9 100%);
+  box-shadow: inset 0 1.5px 2.5px rgba(48, 40, 30, 0.18);
+  color: #1b1713;
+  font-size: max(10.5px, calc(21.5 * var(--du)));
+  font-weight: 840;
+  letter-spacing: -0.015em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-omni-copy b {
+  color: #1b1713;
+  font-size: inherit;
+  font-weight: 840;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-omni-cta {
+  flex: none;
+  min-width: max(62px, calc(142 * var(--du)));
+  height: max(27px, calc(54 * var(--du)));
+  padding: 0 calc(18 * var(--du));
+  border: 0;
+  border-radius: 999px;
+  background: transparent url('assets/home-doors/cta-yellow.svg') center / 100% 100% no-repeat;
+  box-shadow: 0 calc(2 * var(--du)) calc(4 * var(--du)) rgba(36, 26, 4, 0.32);
+  color: #1b1304;
+  font-size: max(11.5px, calc(23.5 * var(--du)));
+  font-weight: 880;
+  letter-spacing: 0.02em;
+  text-shadow: 0 1px 0 rgba(255, 250, 210, 0.72);
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-quick-rail {
+  justify-content: space-between;
+  align-items: center;
+  gap: calc(6 * var(--du));
+  padding: 0;
+  overflow: hidden;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-rail-face svg {
+  display: none;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-rail-label {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: max(20px, calc(36 * var(--du)));
+  margin: 0;
+  padding: 0 max(11px, calc(20 * var(--du)));
+  background: transparent url('assets/home-doors/rail-badge-yellow.svg') center / 100% 100% no-repeat;
+  color: #1b1304;
+  font-size: max(10px, calc(19.5 * var(--du)));
+  font-weight: 880;
+  opacity: 1;
+  text-shadow: 0 1px 0 rgba(255, 248, 200, 0.72);
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-rail-chip {
+  flex: 1 1 auto;
+  min-width: 0;
+  justify-content: center;
+  min-height: max(20px, calc(36 * var(--du)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-rail-face {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  justify-content: center;
+  height: max(20px, calc(36 * var(--du)));
+  padding: 0 max(11px, calc(18 * var(--du)));
+  border: 0;
+  border-radius: calc(6 * var(--du));
+  background: transparent url('assets/home-doors/rail-plate-steel.svg') center / 100% 100% no-repeat;
+  box-shadow: 0 calc(2 * var(--du)) calc(4 * var(--du)) rgba(18, 24, 30, 0.25);
+  color: #1d1813;
+  font-size: max(10px, calc(18.8 * var(--du)));
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  overflow: hidden;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-rail-face > span {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ---------- 3. Overhead Conveyor Rail & 4 Primary Business Doors ---------- */
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-primary {
+  position: relative;
+  padding: calc(4 * var(--du)) calc(24 * var(--du)) calc(10 * var(--du));
+  gap: calc(12 * var(--du));
+  align-items: end;
+  background: url('assets/home-doors/doors-stage-bg.svg') center top / 100% 100% no-repeat;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-service {
+  min-height: 0;
+  padding: 0;
+  border-radius: calc(8 * var(--du));
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-icon > img {
+  pointer-events: none;
+  user-select: none;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-primary .hub-service {
+  position: relative;
+  gap: 0;
+  height: auto;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-primary .hub-icon {
+  position: relative;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 380 / 440;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-primary .hub-icon > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-primary .hub-label {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 86%;
+  height: max(19px, calc(36 * var(--du)));
+  margin-top: calc(-31 * var(--du));
+  padding: 0 calc(10 * var(--du));
+  background: transparent url('assets/home-doors/door-nameplate.svg') center / 100% 100% no-repeat;
+  box-shadow: 0 calc(2 * var(--du)) calc(4 * var(--du)) rgba(20, 14, 6, 0.35);
+  color: #1b140b;
+  font-size: max(11.5px, calc(23.5 * var(--du)));
+  font-weight: 880;
+  line-height: 1;
+  white-space: nowrap;
+  text-shadow: 0 1px 0 rgba(255, 250, 234, 0.78);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-primary .hub-badge:not([hidden]) {
+  z-index: 3;
+  top: calc(10 * var(--du));
+  left: auto;
+  right: 8%;
+  min-width: max(16px, calc(30 * var(--du)));
+  height: max(16px, calc(30 * var(--du)));
+  padding: 0 calc(6 * var(--du));
+  border: 1.5px solid #fff7de;
+  background: linear-gradient(180deg, #ef4836, #ad1e12);
+  color: #ffffff;
+  box-shadow: 0 2px 5px rgba(24, 8, 4, 0.45);
+}
+
+/* ---------- 4. Powder-Blue Polka-Dot & Riveted Steel 5x2 Cabinet ---------- */
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-body {
+  position: relative;
+  min-height: 0;
+  padding: calc(5 * var(--du)) calc(12 * var(--du)) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: linear-gradient(180deg, #4b5b6b 0%, #3d4b5a 50%, #354250 100%);
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-services {
+  box-sizing: border-box;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  height: calc(288 * var(--du));
+  margin: 0 0 calc(8 * var(--du));
+  padding: calc(16 * var(--du)) calc(18 * var(--du));
+  column-gap: 0;
+  row-gap: 0;
+  border: 0;
+  border-radius: calc(24 * var(--du));
+  background: transparent url('assets/home-doors/services-cabinet.svg') center / 100% 100% no-repeat;
+  box-shadow: 0 calc(5 * var(--du)) calc(12 * var(--du)) rgba(14, 22, 32, 0.34);
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-services .hub-service {
+  justify-content: space-between;
+  height: 100%;
+  min-width: 0;
+  padding: calc(4 * var(--du)) calc(3 * var(--du)) calc(6 * var(--du));
+  gap: calc(1 * var(--du));
+  border-radius: calc(8 * var(--du));
+  color: #161a1f;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-services .hub-icon {
+  position: relative;
+  width: 90%;
+  height: auto;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-services .hub-icon > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-services .hub-label {
+  flex: none;
+  color: #15191e;
+  font-size: clamp(10px, calc(20 * var(--du)), 13px);
+  font-weight: 860;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+/* ---------- 5. Dark-Teal Steel Wallet Cockpit & Scream-Energy Cylinder Gauge ---------- */
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-cockpit {
+  margin: 0 0 calc(8 * var(--du));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home #hub-month-budget,
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-cockpit-stage.is-over {
+  overflow: visible;
+  border: 0;
+  border-radius: calc(22 * var(--du));
+  background: transparent url('assets/home-doors/cockpit-console.svg') center / 100% 100% no-repeat;
+  box-shadow: 0 calc(6 * var(--du)) calc(14 * var(--du)) rgba(10, 18, 26, 0.38);
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-stage-btn:not(.is-unconfigured) {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.96fr) calc(216 * var(--du));
+  grid-template-rows: auto auto auto;
+  column-gap: calc(8 * var(--du));
+  row-gap: calc(7 * var(--du));
+  align-items: stretch;
+  padding: calc(14 * var(--du)) calc(26 * var(--du)) calc(14 * var(--du)) calc(34 * var(--du));
+  border: 0;
+  background: transparent;
+  color: #ffffff;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-stage-btn.is-unconfigured {
+  padding: calc(20 * var(--du)) calc(28 * var(--du));
+  color: #ffffff;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-unconf-title {
+  color: #ffffff;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-unconf-sub {
+  color: #c2e3ef;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-stage-eyebrow {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: calc(8 * var(--du));
+  min-height: calc(40 * var(--du));
+  padding-bottom: calc(5 * var(--du));
+  margin: 0;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-eyebrow-left {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: calc(10 * var(--du));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-stage-title {
+  color: #ffffff;
+  font-size: max(14px, calc(30 * var(--du)));
+  font-weight: 880;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  text-shadow: 0 2px 3px rgba(5, 18, 24, 0.72);
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-status-chip {
+  height: max(18px, calc(32 * var(--du)));
+  padding: 0 calc(11 * var(--du));
+  gap: calc(6 * var(--du));
+  border-radius: 999px;
+  font-size: max(9.5px, calc(18.5 * var(--du)));
+  font-weight: 780;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-status-chip.is-mint {
+  background: linear-gradient(180deg, #1ea85c, #137d42);
+  border: 1.4px solid #54eb95;
+  color: #ffffff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-status-chip.is-mint i {
+  inline-size: max(5.5px, calc(10.5 * var(--du)));
+  block-size: max(5.5px, calc(10.5 * var(--du)));
+  border-radius: 50%;
+  background: #67ff9f;
+  box-shadow: 0 0 5px #67ff9f;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-status-chip.is-butter {
+  background: #694908;
+  border: 1.4px solid #ffd429;
+  color: #fff0a6;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-status-chip.is-danger {
+  background: #871c16;
+  border: 1.4px solid #ff7d73;
+  color: #ffffff;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-stage-total {
+  margin-left: auto;
+  padding-left: calc(12 * var(--du));
+  border-left: 1.5px solid rgba(164, 218, 238, 0.35);
+  gap: calc(4 * var(--du));
+  color: #e8f6fc;
+  font-size: max(11px, calc(23 * var(--du)));
+  font-weight: 780;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-stage-total b {
+  color: #ffffff;
+  font-size: max(12.5px, calc(26 * var(--du)));
+  font-weight: 880;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-stage-total svg {
+  width: calc(19 * var(--du));
+  height: calc(19 * var(--du));
+  color: #d6eef8;
+}
+
+/* Flatten hero wrapper so readout boxes + canister bar + right duo align in 2D grid */
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-cp-hero,
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-hero-main,
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-safe-plinth {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  padding: calc(8 * var(--du)) calc(8 * var(--du)) calc(9 * var(--du));
+  border: 1.8px solid #6b95a8;
+  border-radius: calc(12 * var(--du));
+  background:
+    radial-gradient(circle at 6px 6px, #8bb0c2 0 1.4px, transparent 2px),
+    radial-gradient(circle at calc(100% - 6px) 6px, #8bb0c2 0 1.4px, transparent 2px),
+    linear-gradient(180deg, #0d2f3d 0%, #123e4f 100%);
+  box-shadow:
+    inset 0 2px 5px rgba(4, 16, 22, 0.62),
+    0 1px 0 rgba(164, 222, 244, 0.22);
+  text-align: center;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-hero-main {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-safe-plinth {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-hero-caption,
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-safe-top {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  margin-bottom: calc(3 * var(--du));
+  color: #e4f4fa;
+  font-size: max(9.5px, calc(19 * var(--du)));
+  font-weight: 760;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-safe-top em.is-warn {
+  font-style: normal;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-safe-top em::before {
+  content: " · ";
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-hero-figure,
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-safe-val {
+  justify-content: center;
+  line-height: 1.04;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-hero-figure .hub-fig-int,
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: #fff6db;
+  font-size: max(16.5px, calc(37 * var(--du)));
+  font-weight: 880;
+  letter-spacing: -0.025em;
+  text-shadow: 0 2px 4px rgba(4, 16, 22, 0.65);
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-hero-figure.is-long .hub-fig-sym,
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-hero-figure.is-long .hub-fig-int,
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-hero-figure.is-long .hub-fig-dec {
+  font-size: max(13.5px, calc(29 * var(--du)));
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-hero-figure.is-danger .hub-fig-sym,
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-hero-figure.is-danger .hub-fig-int,
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-hero-figure.is-danger .hub-fig-dec {
+  color: #ff948a;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #fff6db;
+  font-size: max(16px, calc(35 * var(--du)));
+  font-weight: 880;
+  letter-spacing: -0.025em;
+  text-shadow: 0 2px 4px rgba(4, 16, 22, 0.65);
+}
+
+/* Right-side Door + Glowing Canister Duo spanning rows 2..3 (including <=350px!) */
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-clay-art,
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-unconf-art {
+  content: url('assets/home-doors/door-canister-duo.webp');
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-clay-art {
+  display: block !important;
+  grid-column: 3;
+  grid-row: 2 / 4;
+  align-self: end;
+  justify-self: center;
+  width: calc(224 * var(--du));
+  max-width: 105%;
+  height: calc(204 * var(--du));
+  margin: calc(-4 * var(--du)) calc(-8 * var(--du)) calc(-6 * var(--du)) 0;
+  object-fit: contain;
+  object-position: center bottom;
+  filter: drop-shadow(0 3px 6px rgba(4, 16, 22, 0.55));
+  pointer-events: none;
+}
+
+/* Horizontal Yellow Scream-Energy Cylinder Gauge Bar */
+html[data-ledger-theme="theme-storybook-doors"] #home .toy25-calendar-fill,
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-pin-dot,
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-pin-tag::after {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-ruler-block {
+  grid-column: 1 / 3;
+  grid-row: 3;
+  display: flex;
+  flex-direction: column;
+  gap: calc(5 * var(--du));
+  padding: 0;
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-ruler-wrap {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: max(33px, calc(66 * var(--du)));
+  margin: 0;
+  padding: 0;
+  background: transparent url('assets/home-doors/canister-bar.svg') center / 100% 100% no-repeat;
+  filter: drop-shadow(0 3px 5px rgba(5, 16, 22, 0.48));
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-ruler-wrap::before {
+  content: none;
+  display: none;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-ruler-wrap::after {
+  content: "";
+  position: absolute;
+  right: 12.1%;
+  top: 20%;
+  bottom: 20%;
+  width: 12.6%;
+  z-index: 3;
+  background: url('assets/home-doors/canister-badge.svg') center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-ruler-track {
+  position: absolute;
+  z-index: 1;
+  left: 30.5%;
+  right: 11.8%;
+  top: 21.5%;
+  bottom: 21.5%;
+  width: auto;
+  height: auto;
+  border-radius: calc(7 * var(--du));
+  transform: scaleX(-1);
+  background:
+    radial-gradient(circle at 18% 62%, rgba(255, 255, 240, 0.85) 0 2px, transparent 2.6px),
+    radial-gradient(circle at 42% 38%, rgba(255, 255, 240, 0.8) 0 2.4px, transparent 3px),
+    radial-gradient(circle at 68% 66%, rgba(255, 255, 240, 0.85) 0 2px, transparent 2.6px),
+    radial-gradient(circle at 84% 42%, rgba(255, 255, 240, 0.78) 0 1.8px, transparent 2.4px),
+    linear-gradient(180deg, #fff8a6 0%, #ffdc2e 45%, #f5a305 100%);
+  box-shadow:
+    inset 0 2px 2px rgba(255, 255, 255, 0.7),
+    0 0 calc(8 * var(--du)) rgba(255, 218, 42, 0.55);
+  overflow: hidden;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-ruler-burn {
+  background: #4e3507;
+  box-shadow: none;
+  border-radius: 0;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-ruler-reserved {
+  background: repeating-linear-gradient(45deg, #6b4b0e 0 3px, #855e14 3px 6px);
+  box-shadow: none;
+  border-radius: 0;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-ruler-pin {
+  position: absolute;
+  left: 9.8% !important;
+  width: 20.6%;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-pin-tag {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #181103;
+  font-size: max(9.5px, calc(20.5 * var(--du)));
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  text-shadow: 0 1px 0 rgba(255, 248, 195, 0.75);
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-story-row {
+  padding-left: calc(8 * var(--du));
+  color: #eef8fc;
+  font-size: max(9.5px, calc(19 * var(--du)));
+  font-weight: 740;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-story-row b {
+  color: #ffffff;
+  font-weight: 860;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-story-row small,
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-story-sep {
+  color: #cde6f2;
+  font-size: inherit;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-env-strip {
+  grid-column: 1 / -1;
+}
+
+/* Pending Tasks Dock below Cockpit (when active) */
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-cockpit-seam {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-cockpit-dock {
+  margin-top: calc(8 * var(--du));
+  border: 2px solid #293846;
+  border-radius: calc(14 * var(--du));
+  background: #f8f3e8;
+  color: #241c14;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-dock-ico img[src$="/reimbursement.png"] { content: url('assets/home-doors/reimburse.webp'); }
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-dock-ico img[src$="/bank-card.png"] { content: url('assets/home-doors/credit.webp'); }
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-dock-ico img[src$="/cooling-capsule-clay.webp"] { content: url('assets/home-doors/cooling.webp'); }
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-dock-ico img[src$="/savings.png"] { content: url('assets/home-doors/wishes.webp'); }
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-dock-ico img[src$="/gift.png"] { content: url('assets/home-doors/gift.webp'); }
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-dock-ico img[src$="/photography.png"],
+html[data-ledger-theme="theme-storybook-doors"] #home .hub-dock-ico img[src$="/office.png"] { content: url('assets/home-doors/gear.webp'); }
+
+/* ---------- 6. Ongoing Channel (#hub-channel) & Boo's Flower Motto Plaque ---------- */
+html[data-ledger-theme="theme-storybook-doors"] #home.service-home .hub-channel {
+  margin: 0 0 calc(0px - var(--budget-nav-clearance));
+  padding: 0 0 calc(var(--budget-nav-clearance) + 1rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home.service-home .hub-sticky-head {
+  position: static;
+  top: auto;
+  display: flex;
+  align-items: center;
+  gap: calc(6 * var(--du));
+  margin: 0 0 calc(7 * var(--du));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home.service-home .hub-crown {
+  flex: none;
+  min-height: 0;
+  margin: 0;
+  padding: 0 calc(24 * var(--du));
+  height: max(22px, calc(41 * var(--du)));
+  display: inline-flex;
+  align-items: center;
+  border: 0;
+  background: transparent url('assets/home-doors/crown-plate-yellow.svg') center / 100% 100% no-repeat;
+  box-shadow: 0 calc(2 * var(--du)) calc(4 * var(--du)) rgba(20, 14, 4, 0.3);
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home.service-home .hub-crown-title {
+  margin: 0;
+  color: #1b1304;
+  font-size: max(11px, calc(21.5 * var(--du)));
+  font-weight: 880;
+  white-space: nowrap;
+  text-shadow: 0 1px 0 rgba(255, 248, 198, 0.75);
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-storybook-doors"] #home.service-home .hub-crown-actions {
+  display: none;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home.service-home .hub-seg-bar {
+  flex: 1 1 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1.48fr;
+  gap: calc(6 * var(--du));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home.service-home .hub-seg-btn {
+  min-width: 0;
+  min-height: max(22px, calc(41 * var(--du)));
+  height: max(22px, calc(41 * var(--du)));
+  padding: 0 calc(8 * var(--du));
+  border: 0;
+  border-radius: calc(6 * var(--du));
+  background: transparent url('assets/home-doors/rail-plate-steel.svg') center / 100% 100% no-repeat;
+  box-shadow: 0 calc(2 * var(--du)) calc(4 * var(--du)) rgba(16, 22, 28, 0.28);
+  color: #241d16;
+  font-size: max(10px, calc(19.5 * var(--du)));
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  background-image: url('assets/home-doors/door-nameplate.svg');
+  color: #161008;
+  font-weight: 880;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home.service-home .hub-feed {
+  gap: calc(10 * var(--du));
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home.service-home #hub-feed::before {
+  content: "推开心愿之门旅行储蓄基金 · 每一笔精明记账都化作满满正能量";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: max(28px, calc(50 * var(--du)));
+  padding: calc(6 * var(--du)) calc(96 * var(--du));
+  border: 2px solid #473d31;
+  border-radius: calc(11 * var(--du));
+  background:
+    url('assets/home-doors/motto-flower-left.svg') left calc(22 * var(--du)) center / calc(54 * var(--du)) auto no-repeat,
+    url('assets/home-doors/motto-flower-right.svg') right calc(22 * var(--du)) center / calc(54 * var(--du)) auto no-repeat,
+    radial-gradient(circle at calc(12 * var(--du)) 50%, #9d8e78 0 2px, #473d31 2.2px 3px, transparent 3.4px),
+    radial-gradient(circle at calc(100% - 12 * var(--du)) 50%, #9d8e78 0 2px, #473d31 2.2px 3px, transparent 3.4px),
+    linear-gradient(180deg, #fcf8ef 0%, #f0e7d6 35%, #dfd2bc 85%, #cab99f 100%);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.8),
+    0 calc(3 * var(--du)) calc(8 * var(--du)) rgba(14, 20, 28, 0.3);
+  color: #1e1710;
+  font-size: max(10px, calc(19.2 * var(--du)));
+  font-weight: 860;
+  line-height: 1.28;
+  letter-spacing: -0.015em;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.78);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #home :is(.hub-spotlight, .hub-ed-sheet, .hub-gauge-card, .hub-stage-hero, .hub-empty-stage) {
+  border: 2px solid #3c3328;
+  border-radius: calc(14 * var(--du));
+  background: linear-gradient(180deg, #fcf8f0 0%, #f2eade 100%);
+  box-shadow: 0 calc(4 * var(--du)) calc(10 * var(--du)) rgba(16, 22, 30, 0.25);
+  color: #211912;
+}
+
+/* ---------- 7. Riveted Steel-and-Wood Factory Bottom Navigation Dock ---------- */
+html[data-ledger-theme="theme-storybook-doors"] #primary-navigation.budget-nav,
+html[data-ledger-theme="theme-storybook-doors"].native-app #primary-navigation.budget-nav,
+html[data-ledger-theme="theme-storybook-doors"] .native-app #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.18fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--sd-nav-h);
+  bottom: 0;
+  padding: 0 calc(10 * var(--du));
+  gap: 0;
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent url('assets/home-doors/nav-dock.svg') center top / 100% 100% no-repeat;
+  box-shadow: 0 -4px 14px rgba(14, 20, 28, 0.44);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #primary-navigation .nav-item,
+html[data-ledger-theme="theme-storybook-doors"] #primary-navigation .nav-item[aria-current],
+html[data-ledger-theme="theme-storybook-doors"] #primary-navigation .nav-item[aria-pressed="true"] {
+  position: relative;
+  flex: 1 1 0;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #1c140b;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-storybook-doors"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  inset: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0 0 calc(10 * var(--du));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #primary-navigation .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(30px, calc(64 * var(--du)));
+  height: max(30px, calc(64 * var(--du)));
+  margin-top: calc(-14 * var(--du));
+  margin-bottom: calc(-4 * var(--du));
+  stroke: none;
+  fill: none;
+  filter: drop-shadow(0 2px 4px rgba(18, 10, 4, 0.55));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #primary-navigation [data-tab="home"] .nav-face > svg {
+  width: max(36px, calc(76 * var(--du)));
+  height: max(36px, calc(76 * var(--du)));
+  margin-top: calc(-26 * var(--du));
+  margin-bottom: calc(-5 * var(--du));
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #primary-navigation #manual-add {
+  z-index: 3;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(42px, calc(90 * var(--du)));
+  height: max(42px, calc(90 * var(--du)));
+  margin-top: calc(-36 * var(--du));
+  margin-bottom: calc(-7 * var(--du));
+  filter: drop-shadow(0 3px 8px rgba(255, 206, 36, 0.48)) drop-shadow(0 3px 6px rgba(18, 10, 4, 0.6));
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #primary-navigation .nav-face > span,
+html[data-ledger-theme="theme-storybook-doors"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span {
+  position: relative;
+  z-index: 2;
+  inset: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 88%;
+  height: max(17px, calc(31 * var(--du)));
+  margin: 0;
+  padding: 0 calc(6 * var(--du));
+  border-radius: calc(5 * var(--du));
+  background: transparent url('assets/home-doors/nav-plate.svg') center / 100% 100% no-repeat;
+  box-shadow: 0 2px 4px rgba(18, 10, 4, 0.45);
+  opacity: 1;
+  clip-path: none;
+  transform: none;
+  color: #1d150c;
+  font-size: max(10.5px, calc(21 * var(--du)));
+  font-weight: 880;
+  line-height: 1;
+  white-space: nowrap;
+  text-shadow: 0 1px 0 rgba(255, 250, 230, 0.75);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-storybook-doors"] #primary-navigation .nav-item[aria-current="page"] .nav-face > span,
+html[data-ledger-theme="theme-storybook-doors"] #primary-navigation .nav-item[aria-current] .nav-face > span,
+html[data-ledger-theme="theme-storybook-doors"] #primary-navigation #manual-add .nav-face > span {
+  background-image: url('assets/home-doors/nav-plate-gold.svg');
+  color: #191103;
+  text-shadow: 0 1px 0 rgba(255, 250, 200, 0.8);
+}
+
+/* ---------- 8. Narrow 320px Viewport Adaptations ---------- */
+@media (max-width: 365px) {
+  html[data-ledger-theme="theme-storybook-doors"] #home .hub-search-zone {
+    padding-inline: calc(16 * var(--du));
+  }
+  html[data-ledger-theme="theme-storybook-doors"] #home .hub-omni-icon {
+    left: 14px;
+    inline-size: 14px;
+    block-size: 14px;
+  }
+  html[data-ledger-theme="theme-storybook-doors"] #home .hub-omni-copy {
+    padding-left: 26px;
+    padding-right: 12px;
+    font-size: 10px;
+  }
+  html[data-ledger-theme="theme-storybook-doors"] #home .hub-omni-cta {
+    min-width: 54px;
+    padding-inline: 9px;
+    font-size: 11px;
+  }
+  html[data-ledger-theme="theme-storybook-doors"] #home .hub-quick-rail {
+    gap: 4px;
+  }
+  html[data-ledger-theme="theme-storybook-doors"] #home .hub-rail-label {
+    padding-inline: 10px;
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-storybook-doors"] #home .hub-rail-face {
+    padding-inline: 10px;
+    font-size: 9.5px;
+  }
+  html[data-ledger-theme="theme-storybook-doors"] #home .hub-services .hub-label {
+    font-size: 9.5px;
+    letter-spacing: -0.04em;
+  }
+  html[data-ledger-theme="theme-storybook-doors"] #home .hub-stage-btn:not(.is-unconfigured) {
+    grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr) calc(160 * var(--du));
+    column-gap: calc(6 * var(--du));
+    padding-inline: 14px 10px;
+  }
+  html[data-ledger-theme="theme-storybook-doors"] #home .hub-safe-plinth {
+    min-width: 0 !important;
+    padding-inline: calc(6 * var(--du));
+  }
+  html[data-ledger-theme="theme-storybook-doors"] #home .hub-stage-title {
+    font-size: 12.5px;
+  }
+  html[data-ledger-theme="theme-storybook-doors"] #home .hub-status-chip {
+    padding-inline: 6px;
+    font-size: 9px;
+  }
+  html[data-ledger-theme="theme-storybook-doors"] #home .hub-stage-total {
+    padding-left: 5px;
+    font-size: 10px;
+  }
+  html[data-ledger-theme="theme-storybook-doors"] #home .hub-stage-total b {
+    font-size: 11px;
+  }
+  html[data-ledger-theme="theme-storybook-doors"] #home .hub-hero-caption,
+  html[data-ledger-theme="theme-storybook-doors"] #home .hub-safe-top {
+    font-size: 9px;
+  }
+  html[data-ledger-theme="theme-storybook-doors"] #home .hub-hero-figure .hub-fig-sym,
+  html[data-ledger-theme="theme-storybook-doors"] #home .hub-hero-figure .hub-fig-int,
+  html[data-ledger-theme="theme-storybook-doors"] #home .hub-hero-figure .hub-fig-dec,
+  html[data-ledger-theme="theme-storybook-doors"] #home .hub-safe-val .hub-fig-sym,
+  html[data-ledger-theme="theme-storybook-doors"] #home .hub-safe-val .hub-fig-int,
+  html[data-ledger-theme="theme-storybook-doors"] #home .hub-safe-val .hub-fig-dec {
+    font-size: 14px;
+  }
+  html[data-ledger-theme="theme-storybook-doors"] #home .hub-clay-art {
+    display: block !important;
+    width: calc(168 * var(--du));
+    height: calc(162 * var(--du));
+    margin-right: calc(-4 * var(--du));
+  }
+  html[data-ledger-theme="theme-storybook-doors"] #home .hub-pin-tag {
+    font-size: 8.5px;
+  }
+  html[data-ledger-theme="theme-storybook-doors"] #home .hub-story-row {
+    font-size: 9px;
+  }
+  html[data-ledger-theme="theme-storybook-doors"] #home.service-home .hub-crown {
+    padding-inline: 11px;
+  }
+  html[data-ledger-theme="theme-storybook-doors"] #home.service-home .hub-crown-title {
+    font-size: 10px;
+  }
+  html[data-ledger-theme="theme-storybook-doors"] #home.service-home .hub-seg-bar {
+    grid-template-columns: 1fr 1fr 1fr 1fr 1.56fr;
+    gap: 3px;
+  }
+  html[data-ledger-theme="theme-storybook-doors"] #home.service-home .hub-seg-btn {
+    font-size: 9.5px;
+    padding-inline: 6px;
+  }
+  html[data-ledger-theme="theme-storybook-doors"] #home.service-home #hub-feed::before {
+    padding: 6px 46px;
+    font-size: 9.5px;
+    line-height: 1.32;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+    background:
+      url('assets/home-doors/motto-flower-left.svg') left 12px center / 28px auto no-repeat,
+      url('assets/home-doors/motto-flower-right.svg') right 12px center / 28px auto no-repeat,
+      radial-gradient(circle at 6px 50%, #9d8e78 0 1.6px, #473d31 1.8px 2.5px, transparent 2.9px),
+      radial-gradient(circle at calc(100% - 6px) 50%, #9d8e78 0 1.6px, #473d31 1.8px 2.5px, transparent 2.9px),
+      linear-gradient(180deg, #fcf8ef 0%, #f0e7d6 35%, #dfd2bc 85%, #cab99f 100%);
+  }
+}

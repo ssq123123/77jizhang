@@ -1,0 +1,8 @@
+.theme-card.rt-catalog {box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;isolation:isolate;text-align:start;overflow:hidden;position:relative;gap:.5rem;min-height:7rem;padding:.75rem 1rem;border:1px solid #c3a16e;border-radius:1rem;color:#362c28;background:linear-gradient(110deg,#fffaf1 25%,#fff4ede6 59%,#efdad8bf),url("assets/garden-small.webp") center/cover;box-shadow:inset 0 0 0 2px #fff9eb,inset 0 0 0 3px #e1c8a2,0 2px 4px #61463622}
+.rt-catalog > div {display:grid;gap:.5rem;min-width:0}
+.rt-catalog > img {align-self:flex-end;width:clamp(4.6rem,28%,7.5rem);max-height:6rem;object-fit:contain}
+.rt-catalog strong {font-size:clamp(.94rem,4vw,1.14rem);line-height:1.4}
+.rt-catalog b {display:inline-block;padding:.15rem .46rem;color:#345d6d;background:#e3edf0;border:1px solid #c4ae8b;border-radius:1rem;font-size:.69rem}
+.rt-catalog [data-theme-current] {color:#38664e;background:#e5efdF}
+.rt-catalog [hidden] {display:none}
+.rt-catalog:focus-visible {outline:2px solid #3c6577;outline-offset:2px}

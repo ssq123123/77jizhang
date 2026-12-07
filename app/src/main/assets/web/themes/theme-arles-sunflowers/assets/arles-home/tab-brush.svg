@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 156 48" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="cadmium" x1="0" y1="0" x2="1" y2="0.15">
+      <stop offset="0%" stop-color="#d89e22"/>
+      <stop offset="32%" stop-color="#ecc043"/>
+      <stop offset="72%" stop-color="#e3b132"/>
+      <stop offset="100%" stop-color="#cca027"/>
+    </linearGradient>
+  </defs>
+  <!-- Multi-bristle impasto brushstroke silhouette -->
+  <path d="M14 6 C46 3.5 108 3.5 140 6.5 C150 7.5 154 11 146 14.5 C153 17 155 22 148 25.5 C154 29 151 34 142 36.5 C148 39 144 42.5 134 43 C98 44.5 48 44.5 16 42.5 C7 41.5 3 37 9 33.5 C2 30 3 24 10 21 C3 17 5 10 14 6 Z"
+        fill="url(#cadmium)"/>
+  <!-- Impasto bristle ridges -->
+  <path d="M18 12 C56 9.5 102 9.5 138 12" fill="none" stroke="#fae07a" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+  <path d="M15 36 C54 38 104 38 136 35.5" fill="none" stroke="#b57f14" stroke-width="1.8" stroke-linecap="round" opacity="0.52"/>
+</svg>

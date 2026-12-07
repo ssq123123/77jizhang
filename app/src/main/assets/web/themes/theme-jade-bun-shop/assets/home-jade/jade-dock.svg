@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 144" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="jd-terrace" x1="0" y1="24" x2="0" y2="144" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#BCECD2"/>
+      <stop offset="0.18" stop-color="#76C29B"/>
+      <stop offset="0.62" stop-color="#3E8B66"/>
+      <stop offset="1" stop-color="#22573E"/>
+    </linearGradient>
+    <linearGradient id="jd-pedestal" x1="384" y1="4" x2="384" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E4FCEE"/>
+      <stop offset="0.28" stop-color="#99DFBD"/>
+      <stop offset="0.72" stop-color="#4B9A74"/>
+      <stop offset="1" stop-color="#286246"/>
+    </linearGradient>
+    <linearGradient id="jd-skirt" x1="0" y1="112" x2="0" y2="144" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#58A882"/>
+      <stop offset="1" stop-color="#1E4D36"/>
+    </linearGradient>
+    <linearGradient id="jd-gold" x1="0" y1="26" x2="768" y2="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#C89B44"/>
+      <stop offset="0.5" stop-color="#FCE49C"/>
+      <stop offset="1" stop-color="#C89B44"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Scalloped celadon-jade cloud terrace main bar -->
+  <path d="M0 44
+           C22 28 56 26 84 36
+           C116 26 154 26 184 38
+           C214 28 252 28 282 38
+           L486 38
+           C516 28 554 28 584 38
+           C614 26 652 26 684 36
+           C712 26 746 28 768 44
+           V144 H0 Z"
+        fill="url(#jd-terrace)" stroke="#1E5139" stroke-width="2"/>
+
+  <!-- Luminous top jade rim highlight -->
+  <path d="M4 45 C26 31 56 30 84 39 C116 29 154 29 184 41 C214 31 252 31 282 41
+           M486 41 C516 31 554 31 584 41 C614 29 652 29 684 39 C712 30 742 31 764 45"
+        stroke="#E9FFF2" stroke-width="2.2" stroke-linecap="round" stroke-opacity="0.8"/>
+
+  <!-- Subtle gold inlay rule across terrace -->
+  <line x1="16" y1="49" x2="752" y2="49" stroke="url(#jd-gold)" stroke-width="1.3" stroke-opacity="0.65"/>
+
+  <!-- Elevated central carved celadon-jade cloud lotus pedestal for #manual-add -->
+  <path d="M276 86
+           C266 74 270 54 288 50
+           C296 30 322 20 344 26
+           C358 12 410 12 424 26
+           C446 20 472 30 480 50
+           C498 54 502 74 492 86
+           C500 104 488 124 466 128
+           C444 138 324 138 302 128
+           C280 124 268 104 276 86 Z"
+        fill="url(#jd-pedestal)" stroke="#21583E" stroke-width="2.2"/>
+
+  <!-- Carved ruyi cloud volutes on left & right wings of central pedestal -->
+  <path d="M294 84 C282 80 282 64 295 61 C304 59 308 68 302 73
+           M474 84 C486 80 486 64 473 61 C464 59 460 68 466 73
+           M312 110 C300 112 298 98 308 94
+           M456 110 C468 112 470 98 460 94"
+        stroke="#ECFFF4" stroke-width="2.4" stroke-linecap="round"/>
+
+  <!-- Decorative lower jade cloud-fret skirt along bottom edge -->
+  <path d="M0 128 C38 118 76 118 114 128 C152 118 190 118 228 128 L540 128 C578 118 616 118 654 128 C692 118 730 118 768 128 V144 H0 Z"
+        fill="url(#jd-skirt)" stroke="#9BE0BE" stroke-width="1.2" stroke-opacity="0.6"/>
+</svg>

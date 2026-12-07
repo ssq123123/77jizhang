@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="100" viewBox="0 0 220 100" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wood" x2=".12" y2="1"><stop stop-color="#f2b364"/><stop offset=".14" stop-color="#cf823b"/><stop offset=".42" stop-color="#a45823"/><stop offset=".72" stop-color="#7e3c16"/><stop offset=".9" stop-color="#914717"/><stop offset="1" stop-color="#4d2816"/></linearGradient>
+    <radialGradient id="light" cx=".32" cy=".13" r=".76"><stop stop-color="#ffc27d" stop-opacity=".63"/><stop offset=".55" stop-color="#df8841" stop-opacity=".06"/><stop offset="1" stop-color="#633310" stop-opacity=".25"/></radialGradient>
+    <clipPath id="body"><path d="M49 3Q110-2 173 4C194 6 216 24 218 47c2 26-18 43-43 47-35 5-92 5-128 1C18 91 2 76 2 53 1 30 23 8 49 3Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#body)"><path fill="url(#wood)" d="M0 0h220v100H0z"/>
+    <g fill="none" stroke="#603314" opacity=".29" stroke-width="1.3"><path d="M-17 30C28 1 45 23 98 12S203-8 243 19M-9 34C38 5 50 28 102 17S213 2 232 28M-9 39C36 14 57 31 99 24s84-17 131 9M-11 74C39 42 36 57 72 49S159 39 173 42s25 3 60-8M-7 76C34 61 57 71 107 53s55-3 71-7 35-6 50-14M-5 84C34 74 67 78 106 63s75-8 123-16M1 94C63 79 77 97 132 76s84-3 107-28"/><path d="M146 30q25-13 40-5-7 2-18 4-18 6-22 1zm9 2q20-2 23-5"/></g>
+    <path fill="url(#light)" d="M0 0h220v100H0z"/><path d="M22 26Q38 7 66 7l67-2" fill="none" stroke="#ffdb9b" stroke-width="3" opacity=".61"/>
+    <path d="M5 65q8 25 40 29 66 9 127-1 28-3 40-24" fill="none" stroke="#45230e" stroke-width="5" opacity=".53"/>
+  </g>
+</svg>

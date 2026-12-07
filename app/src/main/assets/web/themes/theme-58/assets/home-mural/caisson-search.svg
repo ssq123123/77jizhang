@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 716 76" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="csGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0cf82"/>
+      <stop offset="50%" stop-color="#c99842"/>
+      <stop offset="100%" stop-color="#8f6520"/>
+    </linearGradient>
+    <linearGradient id="csMalachite" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1e4968"/>
+      <stop offset="20%" stop-color="#2b7668"/>
+      <stop offset="50%" stop-color="#235c5c"/>
+      <stop offset="80%" stop-color="#2b7668"/>
+      <stop offset="100%" stop-color="#1e4968"/>
+    </linearGradient>
+    <linearGradient id="csSilk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdf7ea"/>
+      <stop offset="100%" stop-color="#f5e8ce"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer gilt-framed Dunhuang coffered plaque -->
+  <rect x="1.5" y="1.5" width="713" height="73" rx="11" fill="url(#csMalachite)" stroke="url(#csGold)" stroke-width="2.6"/>
+  <rect x="4.5" y="4.5" width="707" height="67" rx="8.5" fill="none" stroke="#e8c374" stroke-opacity="0.65" stroke-width="1"/>
+
+  <!-- Four cinnabar & lapis cloud-scroll corner mounts -->
+  <g stroke="#e2b969" stroke-width="1.2">
+    <path d="M4,18 L4,9 Q4,4 9,4 L34,4 Q28,11 20,12 Q12,13 11,22 Q6,21 4,18 Z" fill="#b4432f"/>
+    <path d="M712,18 L712,9 Q712,4 707,4 L682,4 Q688,11 696,12 Q704,13 705,22 Q710,21 712,18 Z" fill="#b4432f"/>
+    <path d="M4,58 L4,67 Q4,72 9,72 L34,72 Q28,65 20,64 Q12,63 11,54 Q6,55 4,58 Z" fill="#b4432f"/>
+    <path d="M712,58 L712,67 Q712,72 707,72 L682,72 Q688,65 696,64 Q704,63 705,54 Q710,55 712,58 Z" fill="#b4432f"/>
+  </g>
+  <!-- Corner lapis pearls -->
+  <circle cx="11" cy="11" r="3.2" fill="#1e4968" stroke="#ecc777" stroke-width="1"/>
+  <circle cx="705" cy="11" r="3.2" fill="#1e4968" stroke="#ecc777" stroke-width="1"/>
+  <circle cx="11" cy="65" r="3.2" fill="#1e4968" stroke="#ecc777" stroke-width="1"/>
+  <circle cx="705" cy="65" r="3.2" fill="#1e4968" stroke="#ecc777" stroke-width="1"/>
+
+  <!-- Subtle cloud scroll filigree along top & bottom bands -->
+  <g fill="none" stroke="#e8c476" stroke-opacity="0.55" stroke-width="1.1">
+    <path d="M60,5.5 Q80,2 100,5.5 T140,5.5 T180,5.5 M536,5.5 Q556,2 576,5.5 T616,5.5 T656,5.5"/>
+    <path d="M60,70.5 Q80,74 100,70.5 T140,70.5 T180,70.5 M536,70.5 Q556,74 576,70.5 T616,70.5 T656,70.5"/>
+  </g>
+
+  <!-- Inner Silk-Parchment Capsule -->
+  <rect x="12" y="8.5" width="692" height="59" rx="29.5" fill="url(#csSilk)" stroke="url(#csGold)" stroke-width="2.2"/>
+  <rect x="15" y="11.5" width="686" height="53" rx="26.5" fill="none" stroke="#d9bc84" stroke-width="0.9"/>
+</svg>

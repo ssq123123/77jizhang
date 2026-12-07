@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 300" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="rk_jasper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#BED6EC"/>
+      <stop offset="48%" stop-color="#86A9CB"/>
+      <stop offset="100%" stop-color="#5B80A6"/>
+    </linearGradient>
+    <linearGradient id="rk_stage" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="56%" stop-color="#FBF3E4"/>
+      <stop offset="100%" stop-color="#EFE2CC"/>
+    </linearGradient>
+    <linearGradient id="rk_gilt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF6C6"/>
+      <stop offset="30%" stop-color="#DDA945"/>
+      <stop offset="65%" stop-color="#8D5E13"/>
+      <stop offset="100%" stop-color="#F4D17A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ornate Wedgwood-Blue & Gold Rococo Jasperware Outer Frame -->
+  <path d="M56 5
+           C124 1, 238 11, 372 9 C506 11, 620 1, 688 5
+           C722 7, 741 30, 739 70 C736 110, 742 132, 742 150
+           C742 168, 736 190, 739 230 C741 270, 722 293, 688 295
+           C620 299, 506 289, 372 293 C238 289, 124 299, 56 295
+           C22 293, 3 270, 5 230 C8 190, 2 168, 2 150
+           C2 132, 8 110, 5 70 C3 30, 22 7, 56 5 Z"
+        fill="url(#rk_jasper)" stroke="url(#rk_gilt)" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- White Jasperware Acanthus Scroll Relief Along Blue Rim -->
+  <g fill="none" stroke="#FFFDF9" stroke-width="2" stroke-linecap="round" opacity="0.86">
+    <path d="M72 15 Q140 8 210 16"/><path d="M534 16 Q604 8 672 15"/>
+    <path d="M72 285 Q140 292 210 284"/><path d="M534 284 Q604 292 672 285"/>
+    <path d="M18 54 Q10 88 18 112"/><path d="M18 188 Q10 212 18 246"/>
+    <path d="M726 54 Q734 88 726 112"/><path d="M726 188 Q734 212 726 246"/>
+  </g>
+
+  <!-- Gilded Top & Bottom Rococo Crest Scrolls -->
+  <path d="M292 9 Q372 -2 452 9" fill="none" stroke="url(#rk_gilt)" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M292 292 Q372 302 452 292" fill="none" stroke="url(#rk_gilt)" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Inner Warm Cream Bone-China Stage -->
+  <path d="M58 22 L686 22 C704 22, 714 36, 714 58 L714 242 C714 264, 704 278, 686 278 L58 278 C40 278, 30 264, 30 242 L30 58 C30 36, 40 22, 58 22 Z"
+        fill="url(#rk_stage)" stroke="url(#rk_gilt)" stroke-width="2.8"/>
+  <rect x="35" y="27" width="674" height="246" rx="22" fill="none" stroke="#E0CEB0" stroke-width="1"/>
+
+  <!-- Left & Right Pilaster White Jasperware Cameo Relief Bunnies -->
+  <g transform="translate(18, 150)">
+    <ellipse cx="0" cy="0" rx="14.5" ry="29" fill="#789EC4" stroke="#FFF4C2" stroke-width="1.6"/>
+    <path d="M-3 15 C-8.5 15, -9.5 7.5, -5 2 C-6.5 -2, -5 -6.5, -1 -5.5 C-3.5 -14, -1 -19, 2 -17 C3 -16, 2 -10, 2 -5.5 C5 -13, 8.5 -16, 9.5 -14 C10.5 -12, 6.5 -6.5, 4 -3.5 C7.5 -1, 8.5 5.5, 5.5 11.5 C8.5 13.5, 8.5 15, 4 15 Z"
+          fill="#FFFDF9"/>
+  </g>
+  <g transform="translate(726, 150) scale(-1, 1)">
+    <ellipse cx="0" cy="0" rx="14.5" ry="29" fill="#789EC4" stroke="#FFF4C2" stroke-width="1.6"/>
+    <path d="M-3 15 C-8.5 15, -9.5 7.5, -5 2 C-6.5 -2, -5 -6.5, -1 -5.5 C-3.5 -14, -1 -19, 2 -17 C3 -16, 2 -10, 2 -5.5 C5 -13, 8.5 -16, 9.5 -14 C10.5 -12, 6.5 -6.5, 4 -3.5 C7.5 -1, 8.5 5.5, 5.5 11.5 C8.5 13.5, 8.5 15, 4 15 Z"
+          fill="#FFFDF9"/>
+  </g>
+
+  <!-- Lower-Left & Lower-Right Blooming Pink English Roses & Leaves -->
+  <g transform="translate(82, 275)">
+    <ellipse cx="-22" cy="-2" rx="14" ry="5.8" transform="rotate(-18 -22 -2)" fill="#366232"/>
+    <ellipse cx="22" cy="3" rx="14" ry="5.8" transform="rotate(14 22 3)" fill="#366232"/>
+    <ellipse cx="4" cy="-11" rx="11" ry="4.8" transform="rotate(-35 4 -11)" fill="#497A42"/>
+    <circle cx="-4" cy="0" r="12.5" fill="#DE6879" stroke="#8C2838" stroke-width="1.1"/>
+    <circle cx="-4" cy="-1" r="7" fill="#F8B4C0"/>
+    <circle cx="12" cy="4" r="9" fill="#EA8595" stroke="#8C2838" stroke-width="1"/>
+    <circle cx="12" cy="3" r="4.8" fill="#FCD4DC"/>
+  </g>
+  <g transform="translate(662, 273)">
+    <ellipse cx="-24" cy="4" rx="14" ry="5.8" transform="rotate(-14 -24 4)" fill="#366232"/>
+    <ellipse cx="22" cy="-4" rx="14" ry="5.8" transform="rotate(20 22 -4)" fill="#366232"/>
+    <ellipse cx="-2" cy="-12" rx="11" ry="4.8" transform="rotate(32 -2 -12)" fill="#497A42"/>
+    <circle cx="4" cy="0" r="13.5" fill="#DE6879" stroke="#8C2838" stroke-width="1.1"/>
+    <circle cx="4" cy="-1" r="7.5" fill="#F8B4C0"/>
+    <circle cx="-13" cy="5" r="9.5" fill="#EA8595" stroke="#8C2838" stroke-width="1"/>
+    <circle cx="-13" cy="4" r="5" fill="#FCD4DC"/>
+  </g>
+</svg>

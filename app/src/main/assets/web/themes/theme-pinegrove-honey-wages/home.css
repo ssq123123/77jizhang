@@ -1,0 +1,57 @@
+html[data-ledger-theme="theme-pinegrove-honey-wages"] .tab-window.home-window {
+  --pg-search-wash:linear-gradient(90deg,#daedf1 2%,#eef1e4 58%,#c5d7bf);
+  background:var(--pg-search-wash);
+}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home.service-home {--hub-wash:#f3e6d0;--hub-edge:clamp(.28rem,1.75vw,.75rem);--budget-nav-clearance:calc(clamp(3.8rem,16vw,4.8rem) + 1.05rem + env(safe-area-inset-bottom));background:var(--pg-paper)}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-search-zone {background:var(--pg-search-wash);padding:.32rem var(--hub-edge) .18rem}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-search-capsule {background:var(--pg-paper);border:1px solid var(--pg-rind);box-shadow:inset 0 .12rem #fffdf6,0 .12rem .2rem #67492a40}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-omni-icon {color:var(--pg-orange);background:#ffead4}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-omni-cta {background:var(--t2-cta);color:white;box-shadow:var(--t2-cta-shadow-sm)}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .pg-clearing {display:block;width:100%;height:auto;aspect-ratio:841/199;object-fit:cover;object-position:center;pointer-events:none}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-quick-rail {margin:0;padding:.15rem var(--hub-edge);background:var(--pg-paper);box-shadow:inset 0 1px #fff8ec}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-rail-label {color:var(--pg-brown);opacity:1}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-rail-face {background:#fffcf5;border-color:#e3c6a8;box-shadow:0 1px 2px #62412b29}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-primary {gap:clamp(.14rem,.8vw,.32rem);padding:.23rem var(--hub-edge) .36rem}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-primary .hub-service {justify-content:center;gap:.12rem;padding:.25rem .12rem .36rem;min-height:clamp(4.25rem,20vw,6.4rem);background:var(--pg-cut);border:1px solid #cea06a;border-radius:1rem .88rem 1.05rem .81rem;box-shadow:var(--pg-keyshadow)}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-primary .hub-icon {position:relative;width:86%;height:clamp(2.45rem,12.2vw,3.9rem)}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-primary .hub-label {color:var(--pg-ink);font-weight:760;line-height:1.25}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-badge:not([hidden]) {top:-.22rem;left:auto;right:.02rem;background:#ad381a;color:white;z-index:1}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-body {padding-top:.12rem;background:none;box-shadow:none}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-services {row-gap:.18rem;column-gap:.14rem;margin-bottom:.55rem}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-services .hub-service {justify-content:center;gap:.12rem;padding:.08rem 0;min-height:clamp(3.4rem,15.5vw,5rem)}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-services .hub-icon {width:77%;height:clamp(2.02rem,9.6vw,3rem);padding:.12rem .28rem .19rem;box-sizing:border-box;border:1px solid #e9c697;border-radius:55% 48% 46% 43%;background:var(--pg-cut);box-shadow:var(--pg-keyshadow)}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-services .hub-label {color:var(--pg-ink);font-weight:660}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-service .hub-icon {position:relative}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-service .hub-icon>img {position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-services .hub-icon>img {inset:4% 5% 6%;width:90%;height:90%}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-cockpit {background:none;border:0;box-shadow:none;overflow:visible}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home :is(.hub-cockpit-stage,.hub-cockpit-dock),html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage {position:relative;border:1px solid var(--pg-rind);border-radius:1.35rem;background:var(--pg-paper);box-shadow:var(--pg-papershadow)}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home :is(.hub-cockpit-stage,.hub-cockpit-dock)::after {position:absolute;inset:0;content:"";pointer-events:none;border:.95rem solid transparent;border-image:url("assets/bark-edge.svg") 29 / 1 stretch}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-stage-btn {padding:.8rem clamp(.8rem,4.5vw,1.55rem) .85rem}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-stage-eyebrow,html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-eyebrow-left {flex-wrap:wrap;gap:.11rem .38rem}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-stage-total {margin-inline-start:auto}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-cp-hero {display:flex;align-items:center;flex-wrap:wrap;gap:.12rem .24rem;margin:.25rem 0 .92rem}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-hero-main {min-width:0;max-width:100%;flex:0 1 auto}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-safe-cluster {display:contents}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-clay-art {position:static;display:block;flex:1 1 16%;width:16%;min-width:0;max-width:36%;height:clamp(2.75rem,16vw,5.6rem);object-fit:contain;object-position:bottom;filter:none;margin:0}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-safe-plinth {background:#fffaf2;border:1px solid #e7cdb1;box-shadow:var(--pg-papershadow);padding:.37rem .48rem;border-radius:1.12rem;min-width:0;margin-inline-start:auto}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-unconf-art {width:clamp(4rem,18vw,6rem);height:auto;filter:none}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-cockpit-stage.is-over {background-color:#fff0e1;border-color:#ca8764}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-ruler-track {background:#fffcf6;box-shadow:inset 0 1px 3px #8a624f55}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-ruler-burn {background:linear-gradient(90deg,#d96325,#b73d10)}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-ruler-reserved {background:repeating-linear-gradient(125deg,#9ec8d9 0 3px,#e2f2f4 3px 6px)}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-pin-dot,html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-pin-tag {background:#36271d;color:white}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-cockpit-seam {height:.42rem;background:none}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-cockpit-seam>* {visibility:hidden}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-dock-row {border-color:var(--t2-line)}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-dock-enter {color:var(--pg-orange)}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #home .hub-sticky-head {background:#faf1e5}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #primary-navigation.budget-nav {--pg-nav-height:clamp(3.8rem,16vw,4.8rem);width:min(100%,40rem);max-width:100%;bottom:0;height:calc(var(--pg-nav-height) + env(safe-area-inset-bottom));padding:.15rem .32rem calc(.22rem + env(safe-area-inset-bottom));border-radius:1.22rem 1.22rem 0 0;border:1px solid var(--pg-rind);background:var(--pg-paper);box-shadow:inset 0 .1rem #fffef4,0 -.13rem .25rem #603a1e36;backdrop-filter:none}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #primary-navigation.budget-nav:not([hidden]) {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:stretch;gap:.12rem}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #primary-navigation .nav-item {min-width:0;min-height:2.75rem;color:#492e1b;background:none;border:0;box-shadow:none}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #primary-navigation .nav-item[aria-current="page"] {border-radius:.88rem;background:var(--pg-cut);box-shadow:var(--pg-keyshadow);color:#512f10}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #primary-navigation .nav-face {top:50%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:.12rem;transform:translate(-50%,-50%)}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #primary-navigation .nav-face>svg {width:clamp(1.45rem,6.5vw,1.95rem);height:clamp(1.45rem,6.5vw,1.95rem)}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #primary-navigation .nav-face>span {display:block;opacity:1;clip-path:none;margin:0;line-height:1.1;white-space:nowrap;font-weight:690;color:inherit}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #primary-navigation #manual-add .nav-face {inset:0;width:100%;height:100%;transform:none}
+html[data-ledger-theme="theme-pinegrove-honey-wages"] #primary-navigation #manual-add svg {width:100%;height:100%;overflow:visible;pointer-events:none}

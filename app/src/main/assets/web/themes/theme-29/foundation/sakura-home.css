@@ -1,0 +1,929 @@
+/* Dream Wand & Clow Cards Home — 768-unit proportional layout with HD 1376px assets & crisp vector ornaments. */
+html[data-ledger-theme="theme-29"] {
+  --su: min(calc(100vw / 768), calc(var(--native-page-max-width, 560px) / 768));
+  --sj-wash: #fdf1f3;
+  --sj-plum: #24131f;
+  --sj-edge: calc(44 * var(--su));
+  --sj-hero-h: calc(240 * var(--su));
+  --sj-hero: url('../assets/sakura-home/sky-hero.webp');
+  --budget-nav-height: max(3.35rem, calc(106 * var(--su)));
+  --budget-nav-lift: calc(4 * var(--su));
+  --budget-nav-clearance: calc(var(--budget-nav-height) + var(--budget-nav-lift) + 0.85rem);
+}
+
+html[data-ledger-theme="theme-29"] .tab-window.home-window {
+  --hub-wash: var(--sj-wash);
+  background:
+    var(--sj-hero) center top / min(100%, var(--native-page-max-width)) var(--sj-hero-h) no-repeat,
+    var(--sj-wash);
+}
+
+html[data-ledger-theme="theme-29"] #home.service-home {
+  --hub-wash: var(--sj-wash);
+  --hub-edge: var(--sj-edge);
+  --hub-gap: calc(16 * var(--su));
+  color: var(--sj-plum);
+  background: var(--sj-wash);
+  scroll-padding-top: calc(var(--hub-search-height) + 0.25rem);
+}
+
+html[data-ledger-theme="theme-29"] #home .sj-sky-stage {
+  position: relative;
+  width: 100%;
+  height: max(calc(76 * var(--su)), calc(184 * var(--su) - var(--home-status-inset, 0px)));
+  background: var(--sj-hero) center calc(0px - var(--home-status-inset, 0px)) / 100% var(--sj-hero-h) no-repeat;
+  pointer-events: none;
+}
+
+/* ---------- Angel-Winged Magical Search Capsule & Ribbon-Ear Chips ---------- */
+html[data-ledger-theme="theme-29"] #home .hub-search-zone {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  padding: calc(2 * var(--su)) var(--hub-edge) calc(10 * var(--su));
+  gap: calc(10 * var(--su));
+  background: linear-gradient(180deg, rgba(253, 241, 243, 0) 0%, rgba(253, 241, 243, 0.95) 26%, rgba(253, 241, 243, 0.96) 86%, rgba(253, 241, 243, 0) 100%);
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-search-capsule {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+  width: calc(100% - 92 * var(--su));
+  margin-inline: auto;
+  min-height: max(2.38rem, calc(62 * var(--su)));
+  padding: 0 calc(10 * var(--su)) 0 calc(16 * var(--su));
+  gap: calc(8 * var(--su));
+  border: 2px solid #96642b;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ffffff 0%, #fff8fa 100%);
+  box-shadow: inset 0 0 0 2.5px #ebd08c, inset 0 0 0 3.5px #b98945, 0 3px 8px rgba(138, 86, 102, 0.16);
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-search-capsule::before,
+html[data-ledger-theme="theme-29"] #home .hub-search-capsule::after {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  bottom: calc(1 * var(--su));
+  width: calc(88 * var(--su));
+  height: calc(78 * var(--su));
+  background: url('../assets/sakura-home/search-wing.svg') center / contain no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-search-capsule::before {
+  left: calc(-66 * var(--su));
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-search-capsule::after {
+  right: calc(-66 * var(--su));
+  transform: scaleX(-1);
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-omni-icon {
+  width: max(1.18rem, calc(36 * var(--su)));
+  height: max(1.18rem, calc(36 * var(--su)));
+  background: transparent;
+  border-radius: 0;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-omni-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-29"] #home .hub-omni-copy b {
+  color: var(--sj-plum);
+  font-size: max(0.66rem, calc(20.5 * var(--su)));
+  font-weight: 740;
+  letter-spacing: -0.025em;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-omni-cta {
+  height: max(1.62rem, calc(44 * var(--su)));
+  padding: 0 calc(20 * var(--su));
+  border: 1.4px solid #94324c;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #df5c7c 0%, #c1395d 100%);
+  box-shadow: inset 0 1px #ffacc2;
+  color: #ffffff;
+  font-size: max(0.68rem, calc(20 * var(--su)));
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-quick-rail {
+  min-width: 0;
+  gap: calc(6 * var(--su));
+  padding: 0;
+  align-items: center;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-rail-label {
+  color: var(--sj-plum);
+  font-size: max(0.72rem, calc(24 * var(--su)));
+  font-weight: 820;
+  opacity: 1;
+  margin-right: calc(4 * var(--su));
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-rail-chip {
+  flex: 1 0 auto;
+  min-height: max(1.6rem, calc(42 * var(--su)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-rail-face {
+  justify-content: center;
+  width: 100%;
+  height: max(1.48rem, calc(38 * var(--su)));
+  padding: 0 calc(16 * var(--su));
+  border: 0;
+  border-radius: 0;
+  background: url('../assets/sakura-home/chip-frame.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: var(--sj-plum);
+  font-size: max(0.62rem, calc(19.5 * var(--su)));
+  font-weight: 730;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-rail-face :is(svg, .hub-rail-dot) {
+  display: none;
+}
+
+/* ---------- Primary 4 Clow/Sakura Vertical Tarot Cards ---------- */
+html[data-ledger-theme="theme-29"] #home .hub-primary {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: calc(12 * var(--su));
+  padding: calc(4 * var(--su)) var(--hub-edge) calc(14 * var(--su));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-primary .hub-service {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) calc(46 * var(--su));
+  align-items: center;
+  justify-items: center;
+  aspect-ratio: 160 / 266;
+  min-height: 0;
+  gap: max(3.5px, calc(8 * var(--su)));
+  padding: calc(48 * var(--su)) calc(14 * var(--su)) calc(14 * var(--su));
+  border-radius: 0;
+  background: url('../assets/sakura-home/tarot-frame.svg') center / 100% 100% no-repeat;
+  filter: drop-shadow(0 3px 7px rgba(128, 78, 92, 0.14));
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-primary .hub-icon {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-primary .hub-icon > img {
+  width: 92%;
+  height: 94%;
+  min-width: 0;
+  min-height: 0;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  filter: none;
+  transform: none;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-primary .hub-label {
+  align-self: center;
+  margin: 0;
+  padding-top: calc(2 * var(--su));
+  color: var(--sj-plum);
+  font-size: max(0.7rem, calc(21 * var(--su)));
+  font-weight: 820;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-badge {
+  left: auto;
+  right: 0.1rem;
+  top: 0.15rem;
+  background: #c8335b;
+  border-color: #fff8ea;
+  z-index: 2;
+}
+
+/* ---------- Main Body & 10 Golden-Medallion Services ---------- */
+html[data-ledger-theme="theme-29"] #home .hub-body {
+  min-height: 0;
+  padding: 0 var(--hub-edge) var(--budget-nav-clearance);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-services {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  row-gap: calc(14 * var(--su));
+  margin: 0 calc(-22 * var(--su)) calc(22 * var(--su));
+  padding: calc(4 * var(--su)) calc(22 * var(--su)) calc(8 * var(--su));
+  border: 0;
+  border-radius: 0;
+  background: url('../assets/sakura-home/services-panel.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-services .hub-service {
+  display: grid;
+  grid-template-rows: calc(90 * var(--su)) auto;
+  gap: max(3.5px, calc(8 * var(--su)));
+  align-items: center;
+  justify-items: center;
+  min-height: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-services .hub-icon {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: center;
+  width: calc(92 * var(--su));
+  height: calc(90 * var(--su));
+  min-width: 0;
+  min-height: 0;
+  max-width: 94%;
+  background: transparent;
+  box-shadow: none;
+  transform: none;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-services .hub-icon > img {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  filter: none;
+  transform: none;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-services .hub-label {
+  margin: 0;
+  color: var(--sj-plum);
+  font-size: max(0.62rem, calc(20 * var(--su)));
+  font-weight: 760;
+  line-height: 1.18;
+  white-space: nowrap;
+  letter-spacing: -0.02em;
+}
+
+/* ---------- Monthly Cockpit (#hub-month-budget) ---------- */
+html[data-ledger-theme="theme-29"] #home .hub-cockpit {
+  position: relative;
+  margin: calc(8 * var(--su)) 0 calc(16 * var(--su));
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-29"] #home #hub-month-budget {
+  position: relative;
+  overflow: visible;
+  border: 0;
+  border-radius: calc(14 * var(--su));
+  background: url('../assets/sakura-home/cockpit-frame.svg') center / 100% 100% no-repeat;
+  box-shadow: 0 5px 14px rgba(138, 82, 102, 0.12);
+}
+
+html[data-ledger-theme="theme-29"] #home #hub-month-budget::before {
+  content: "";
+  position: absolute;
+  top: calc(-24 * var(--su));
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(276 * var(--su));
+  height: calc(58 * var(--su));
+  background: url('../assets/sakura-home/bow-wings-crest.svg') center / contain no-repeat;
+  pointer-events: none;
+  z-index: 3;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-stage-btn {
+  padding: calc(22 * var(--su)) calc(26 * var(--su)) calc(18 * var(--su));
+  color: var(--sj-plum);
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-stage-eyebrow {
+  position: relative;
+  z-index: 4;
+  margin-bottom: calc(10 * var(--su));
+  gap: 0.2rem 0.3rem;
+  flex-wrap: wrap;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-eyebrow-left {
+  gap: calc(10 * var(--su));
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-stage-title {
+  color: var(--sj-plum);
+  font-size: max(0.8rem, calc(26 * var(--su)));
+  font-weight: 840;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-status-chip {
+  height: max(1.18rem, calc(34 * var(--su)));
+  padding: 0 calc(12 * var(--su));
+  border-radius: 999px;
+  font-size: max(0.58rem, calc(19 * var(--su)));
+  font-weight: 740;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-status-chip.is-mint {
+  background: #c7838a;
+  border: 1px solid #b56f77;
+  color: #ffffff;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-status-chip.is-mint i {
+  background: #ffffff;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-stage-total,
+html[data-ledger-theme="theme-29"] #home .hub-stage-total b,
+html[data-ledger-theme="theme-29"] #home .hub-stage-total svg {
+  color: var(--sj-plum);
+  font-size: max(0.66rem, calc(21 * var(--su)));
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-stage-total {
+  margin-inline-start: auto;
+  font-weight: 680;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-stage-total b {
+  font-weight: 800;
+}
+
+/* Cockpit Hero Row: Balance + Kero Pudding + Winged Safe Plaque */
+html[data-ledger-theme="theme-29"] #home .hub-cp-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: calc(4 * var(--su));
+  margin: 0 0 calc(6 * var(--su));
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-hero-main {
+  grid-column: 1;
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-hero-caption {
+  color: var(--sj-plum);
+  font-size: max(0.66rem, calc(20.5 * var(--su)));
+  font-weight: 700;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-hero-figure {
+  color: var(--sj-plum);
+  font-size: max(1.2rem, calc(38 * var(--su)));
+  font-weight: 840;
+  line-height: 1.08;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-hero-figure.is-long {
+  font-size: max(0.98rem, calc(31 * var(--su)));
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-hero-figure :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec),
+html[data-ledger-theme="theme-29"] #home .hub-safe-val :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  letter-spacing: -0.03em;
+  margin: 0;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-hero-figure.is-danger {
+  color: #a82048;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-safe-cluster {
+  display: contents;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-clay-art {
+  display: block;
+  grid-column: 2;
+  position: static;
+  content: url('../assets/sakura-home/kero-pudding.webp');
+  width: clamp(2.65rem, calc(136 * var(--su)), 5.8rem);
+  height: auto;
+  aspect-ratio: 273 / 228;
+  object-fit: contain;
+  margin: calc(-4 * var(--su)) calc(-2 * var(--su)) 0;
+  filter: none;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-safe-plinth {
+  grid-column: 3;
+  align-items: center;
+  justify-content: center;
+  min-width: calc(202 * var(--su));
+  padding: calc(10 * var(--su)) calc(28 * var(--su));
+  border: 0;
+  border-radius: 0;
+  background: url('../assets/sakura-home/safe-plaque.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-safe-top {
+  justify-content: center;
+  gap: 0.08em;
+  margin-bottom: calc(2 * var(--su));
+  color: var(--sj-plum);
+  font-size: max(0.56rem, calc(18 * var(--su)));
+  font-weight: 720;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-safe-top em {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-safe-top em::before {
+  content: "·";
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-safe-val {
+  color: var(--sj-plum);
+  font-size: max(0.88rem, calc(28 * var(--su)));
+  font-weight: 840;
+  line-height: 1.1;
+}
+
+/* Dream/Star Wand Progress Bar */
+html[data-ledger-theme="theme-29"] #home .hub-ruler-block {
+  padding-top: calc(16 * var(--su));
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-ruler-wrap {
+  position: relative;
+  margin: 0 calc(28 * var(--su)) calc(10 * var(--su)) calc(22 * var(--su));
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-ruler-track {
+  --sj-pace: 86%;
+  position: relative;
+  overflow: visible;
+  height: max(0.52rem, calc(14 * var(--su)));
+  border: 1.3px solid #96642b;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fae8ed 0%, #f1d2dc 100%);
+  box-shadow: inset 0 1px #ffffff;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-ruler-track::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: var(--sj-pace);
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ffd4e2 0%, #f185a8 52%, #d8658b 100%);
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.7);
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-ruler-wrap::before {
+  content: "";
+  position: absolute;
+  z-index: 3;
+  left: calc(-26 * var(--su));
+  top: 50%;
+  transform: translateY(-50%);
+  width: calc(38 * var(--su));
+  height: calc(27 * var(--su));
+  background: url('../assets/sakura-home/wand-ruby.svg') center / contain no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-ruler-wrap::after {
+  content: "";
+  position: absolute;
+  z-index: 3;
+  right: calc(-34 * var(--su));
+  top: 50%;
+  transform: translateY(-50%);
+  width: calc(58 * var(--su));
+  height: calc(68 * var(--su));
+  background: url('../assets/sakura-home/wand-star-seal.svg') center / contain no-repeat;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-ruler-ticks,
+html[data-ledger-theme="theme-29"] #home .hub-pin-dot {
+  display: none;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-ruler-burn {
+  opacity: 0;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-ruler-reserved {
+  background: repeating-linear-gradient(-45deg, #e7c27d 0 3px, #faeccb 3px 6px);
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-ruler-pin {
+  top: calc(-28 * var(--su));
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-pin-tag {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  color: var(--sj-plum);
+  font-size: max(0.62rem, calc(19.5 * var(--su)));
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-story-row {
+  justify-content: center;
+  padding: 0 calc(20 * var(--su));
+  color: var(--sj-plum);
+  font-size: max(0.61rem, calc(19.5 * var(--su)));
+  font-weight: 680;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-story-row b,
+html[data-ledger-theme="theme-29"] #home .hub-story-row small {
+  color: var(--sj-plum);
+  font-size: inherit;
+}
+
+/* Unconfigured & Dock States */
+html[data-ledger-theme="theme-29"] #home .hub-stage-btn.is-unconfigured {
+  padding: calc(28 * var(--su)) calc(26 * var(--su)) calc(20 * var(--su));
+  gap: calc(12 * var(--su));
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-unconf-art {
+  content: url('../assets/sakura-home/kero-pudding.webp');
+  width: calc(116 * var(--su));
+  height: calc(97 * var(--su));
+  object-fit: contain;
+}
+
+html[data-ledger-theme="theme-29"] #home #hub-cockpit-seam {
+  display: none;
+}
+
+html[data-ledger-theme="theme-29"] #home #hub-tasks-dock {
+  margin-top: calc(12 * var(--su));
+  border: 1.5px solid #bfa065;
+  border-radius: calc(14 * var(--su));
+  background: linear-gradient(180deg, #fff9fb 0%, #fdebf0 100%);
+  box-shadow: inset 0 0 0 2px #f6e4bc, 0 4px 10px rgba(138, 82, 102, 0.08);
+}
+
+/* ---------- Active Hub (#hub-channel) & Golden Tarot Spotlight ---------- */
+html[data-ledger-theme="theme-29"] #home.service-home .hub-channel {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-29"] #home.service-home .hub-sticky-head {
+  margin: 0 0 calc(10 * var(--su));
+  padding: calc(2 * var(--su)) 0;
+  border-radius: 0;
+  background: var(--sj-wash);
+}
+
+html[data-ledger-theme="theme-29"] #home.service-home .hub-crown {
+  padding: 0;
+  margin-bottom: calc(10 * var(--su));
+}
+
+html[data-ledger-theme="theme-29"] #home.service-home .hub-crown-title {
+  color: var(--sj-plum);
+  font-size: max(0.9rem, calc(30 * var(--su)));
+  font-weight: 840;
+}
+
+html[data-ledger-theme="theme-29"] #home.service-home .hub-live-pill {
+  background: #f9d8e0;
+  border: 1px solid #ebaab9;
+  color: var(--sj-plum);
+  font-size: max(0.62rem, calc(19 * var(--su)));
+  font-weight: 740;
+}
+
+html[data-ledger-theme="theme-29"] #home.service-home .hub-live-dot {
+  background: #bf6477;
+}
+
+html[data-ledger-theme="theme-29"] #home.service-home .hub-crown-chip-face {
+  height: max(1.5rem, calc(38 * var(--su)));
+  padding: 0 calc(16 * var(--su));
+  border: 1px solid #ebb2c0;
+  border-radius: 999px;
+  background: #fce0e7;
+  color: var(--sj-plum);
+  font-size: max(0.68rem, calc(21 * var(--su)));
+  font-weight: 750;
+}
+
+html[data-ledger-theme="theme-29"] #home.service-home .hub-crown-link {
+  color: var(--sj-plum);
+  font-size: max(0.7rem, calc(22 * var(--su)));
+  font-weight: 750;
+}
+
+html[data-ledger-theme="theme-29"] #home.service-home .hub-seg-bar {
+  padding: 0;
+  gap: calc(8 * var(--su));
+  background: transparent;
+  border-radius: 0;
+}
+
+html[data-ledger-theme="theme-29"] #home.service-home .hub-seg-btn {
+  height: max(1.7rem, calc(44 * var(--su)));
+  min-height: max(1.7rem, calc(44 * var(--su)));
+  padding: 0 calc(10 * var(--su));
+  border: 0;
+  border-radius: 0;
+  background: url('../assets/sakura-home/tab-pill.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: var(--sj-plum);
+  font-size: max(0.66rem, calc(20.5 * var(--su)));
+  font-weight: 740;
+}
+
+html[data-ledger-theme="theme-29"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  background: url('../assets/sakura-home/tab-pill-active.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: var(--sj-plum);
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-29"] #home.service-home .hub-seg-btn i {
+  opacity: 0.95;
+  font-size: 0.92em;
+}
+
+/* Golden Tarot-Parchment Spotlight Card */
+html[data-ledger-theme="theme-29"] #home .hub-spotlight {
+  border: 0;
+  border-radius: calc(12 * var(--su));
+  background: url('../assets/sakura-home/spotlight-frame.svg') center / 100% 100% no-repeat;
+  box-shadow: 0 4px 10px rgba(136, 86, 52, 0.14);
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-spotlight :is(.hub-spot-clay, .hub-spot-top, .hub-spot-progress-row, .hub-spot-orb) {
+  display: none;
+}
+
+html[data-ledger-theme="theme-29"] #home.service-home .hub-spot-open {
+  padding: calc(15 * var(--su)) calc(22 * var(--su));
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-spot-main {
+  padding-right: calc(126 * var(--su));
+  min-height: max(1.9rem, calc(38 * var(--su)));
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-spot-copy {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.1rem 0.28rem;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-spot-name {
+  color: var(--sj-plum);
+  font-size: max(0.76rem, calc(23.5 * var(--su)));
+  font-weight: 840;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-spot-figs {
+  margin: 0;
+  color: var(--sj-plum);
+  font-size: max(0.74rem, calc(22.5 * var(--su)));
+  font-weight: 760;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-spot-figs::before {
+  content: "· ";
+  color: #6b4832;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-spot-figs strong {
+  color: var(--sj-plum);
+  font-size: inherit;
+  font-weight: 840;
+}
+
+html[data-ledger-theme="theme-29"] #home.service-home .hub-spot-cta {
+  right: calc(18 * var(--su));
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-spot-cta-face {
+  height: max(1.64rem, calc(42 * var(--su)));
+  padding: 0 calc(18 * var(--su));
+  border: 1.4px solid #8c2a46;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #dc5275 0%, #be3257 100%);
+  box-shadow: inset 0 1px #ffabc1;
+  color: #ffffff;
+  font-size: max(0.68rem, calc(20.5 * var(--su)));
+  font-weight: 780;
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-ed-sheet,
+html[data-ledger-theme="theme-29"] #home .hub-empty-stage,
+html[data-ledger-theme="theme-29"] #home .hub-stage-hero,
+html[data-ledger-theme="theme-29"] #home .hub-gauge-card {
+  border: 1.5px solid #caa363;
+  border-radius: calc(14 * var(--su));
+  background: linear-gradient(180deg, #fffafc 0%, #fdebf1 100%);
+  box-shadow: inset 0 0 0 2px #f7e6bf, 0 3px 10px rgba(138, 82, 102, 0.08);
+}
+
+html[data-ledger-theme="theme-29"] #home .hub-empty-clay {
+  content: url('../assets/sakura-home/svc-wishes.webp');
+}
+
+/* ---------- Unfurling Pink-Cream Ribbon Scroll Bottom Navigation ---------- */
+html[data-ledger-theme="theme-29"] #primary-navigation.bottom-nav.budget-nav:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: stretch;
+  width: min(calc(100% - 12 * var(--su)), var(--native-page-max-width, 560px));
+  max-width: none;
+  height: var(--budget-nav-height);
+  bottom: var(--budget-nav-lift);
+  padding: 0 calc(34 * var(--su));
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: url('../assets/sakura-home/nav-scroll.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 4px 10px rgba(132, 74, 92, 0.18));
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-29"] #primary-navigation .nav-item {
+  min-width: 0;
+  min-height: 0;
+  overflow: visible;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--sj-plum);
+}
+
+html[data-ledger-theme="theme-29"] #primary-navigation .nav-item .nav-face {
+  position: absolute;
+  inset: auto 0 calc(8 * var(--su));
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(2 * var(--su));
+  transform: none;
+}
+
+html[data-ledger-theme="theme-29"] #primary-navigation .nav-item .nav-face::before {
+  display: none;
+}
+
+html[data-ledger-theme="theme-29"] #primary-navigation .nav-item .budget-icon {
+  display: block;
+  width: max(1.45rem, calc(52 * var(--su)));
+  height: max(1.3rem, calc(46 * var(--su)));
+  fill: none;
+  stroke: none;
+}
+
+html[data-ledger-theme="theme-29"] #primary-navigation [data-tab="settings"] .budget-icon {
+  width: max(1.85rem, calc(68 * var(--su)));
+}
+
+html[data-ledger-theme="theme-29"] #primary-navigation #manual-add .budget-icon {
+  width: max(3.35rem, calc(122 * var(--su)));
+  height: max(2.55rem, calc(93 * var(--su)));
+}
+
+html[data-ledger-theme="theme-29"] #primary-navigation .nav-face > span {
+  display: block;
+  margin: 0;
+  height: auto;
+  opacity: 1;
+  clip-path: none;
+  color: var(--sj-plum);
+  font-size: max(0.68rem, calc(20 * var(--su)));
+  font-weight: 780;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-29"] #primary-navigation [aria-current="page"] .nav-face > span {
+  color: #6b1d3f;
+  font-weight: 840;
+}
+
+/* ---------- Narrow Screen 320px Adaptations ---------- */
+@media (max-width: 355px) {
+  html[data-ledger-theme="theme-29"] #home.service-home {
+    --hub-edge: calc(24 * var(--su));
+  }
+  html[data-ledger-theme="theme-29"] #home .hub-search-capsule {
+    width: calc(100% - 96 * var(--su));
+    padding-inline: calc(10 * var(--su)) calc(7 * var(--su));
+    gap: calc(5 * var(--su));
+  }
+  html[data-ledger-theme="theme-29"] #home .hub-search-capsule::before,
+  html[data-ledger-theme="theme-29"] #home .hub-search-capsule::after {
+    width: calc(68 * var(--su));
+    height: calc(62 * var(--su));
+  }
+  html[data-ledger-theme="theme-29"] #home .hub-search-capsule::before {
+    left: calc(-52 * var(--su));
+  }
+  html[data-ledger-theme="theme-29"] #home .hub-search-capsule::after {
+    right: calc(-52 * var(--su));
+  }
+  html[data-ledger-theme="theme-29"] #home .hub-omni-copy,
+  html[data-ledger-theme="theme-29"] #home .hub-omni-copy b {
+    font-size: 0.6rem;
+  }
+  html[data-ledger-theme="theme-29"] #home .hub-omni-cta {
+    padding-inline: 0.5rem;
+    font-size: 0.63rem;
+  }
+  html[data-ledger-theme="theme-29"] #home .hub-services {
+    margin-inline: calc(-12 * var(--su));
+    padding-inline: calc(12 * var(--su));
+  }
+  html[data-ledger-theme="theme-29"] #home .hub-stage-btn {
+    padding-inline: 0.6rem;
+  }
+  html[data-ledger-theme="theme-29"] #home .hub-cp-hero {
+    gap: 2px;
+  }
+  html[data-ledger-theme="theme-29"] #home .hub-hero-figure {
+    font-size: 1.08rem;
+  }
+  html[data-ledger-theme="theme-29"] #home .hub-clay-art {
+    display: block;
+    width: 2.65rem;
+    margin: 0 -2px;
+  }
+  html[data-ledger-theme="theme-29"] #home .hub-safe-plinth {
+    min-width: 0;
+    padding: 0.34rem 0.65rem;
+  }
+  html[data-ledger-theme="theme-29"] #home .hub-safe-top {
+    font-size: 0.51rem;
+  }
+  html[data-ledger-theme="theme-29"] #home .hub-safe-val {
+    font-size: 0.76rem;
+  }
+  html[data-ledger-theme="theme-29"] #home .hub-seg-bar {
+    gap: 0.14rem;
+  }
+  html[data-ledger-theme="theme-29"] #home.service-home .hub-seg-btn {
+    padding-inline: 0.28rem;
+    font-size: 0.62rem;
+  }
+  html[data-ledger-theme="theme-29"] #home .hub-spot-figs::before {
+    content: "";
+  }
+  html[data-ledger-theme="theme-29"] #home .hub-spot-copy {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

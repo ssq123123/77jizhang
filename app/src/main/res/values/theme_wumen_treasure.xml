@@ -1,0 +1,14 @@
+<resources>
+    <style name="WumenTreasureTheme" parent="ThemeTwoAppTheme">
+        <item name="android:colorAccent">#A5412A</item>
+        <item name="android:windowBackground">#FBF3E8</item>
+        <item name="android:statusBarColor">#F8F0E5</item>
+        <item name="android:navigationBarColor">#FBF3E8</item>
+    </style>
+    <style name="WumenTreasureAlert" parent="ThemeTwoAlertDialog">
+        <item name="android:colorAccent">#A5412A</item>
+        <item name="android:colorBackground">#FFFAF1</item>
+        <item name="android:textColorPrimary">#302C24</item>
+        <item name="android:textColorSecondary">#655C4F</item>
+    </style>
+</resources>

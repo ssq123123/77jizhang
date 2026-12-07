@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 106" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="dockTopLip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3c585"/>
+      <stop offset="100%" stop-color="#df9f59"/>
+    </linearGradient>
+    <linearGradient id="dockPlank" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dc9b54"/>
+      <stop offset="52%" stop-color="#ca853f"/>
+      <stop offset="100%" stop-color="#b46f2c"/>
+    </linearGradient>
+    <linearGradient id="starGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff07c"/>
+      <stop offset="55%" stop-color="#fbd03c"/>
+      <stop offset="100%" stop-color="#e59e1a"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="2" width="768" height="12" fill="url(#dockTopLip)" stroke="#5c3618" stroke-width="2.4"/>
+  <rect x="0" y="14" width="768" height="92" fill="url(#dockPlank)"/>
+  <line x1="0" y1="14" x2="768" y2="14" stroke="#5c3618" stroke-width="2.2"/>
+  <path d="M 0 38 Q 180 32, 380 40 T 768 35" fill="none" stroke="#995b20" stroke-width="1.6" opacity="0.42"/>
+  <path d="M 0 72 Q 240 79, 480 69 T 768 75" fill="none" stroke="#995b20" stroke-width="1.5" opacity="0.38"/>
+  <ellipse cx="92" cy="56" rx="18" ry="4.5" fill="none" stroke="#995b20" stroke-width="1.3" opacity="0.32"/>
+  <ellipse cx="678" cy="60" rx="20" ry="5" fill="none" stroke="#995b20" stroke-width="1.3" opacity="0.32"/>
+  
+  <g>
+    <polygon points="156.20,32.50 159.96,40.82 169.04,41.83 162.29,47.98 164.14,56.92 156.20,52.40 148.26,56.92 150.11,47.98 143.36,41.83 152.44,40.82" transform="translate(0, 2)" fill="#7d4a12" opacity="0.45"/>
+    <polygon points="156.20,32.50 159.96,40.82 169.04,41.83 162.29,47.98 164.14,56.92 156.20,52.40 148.26,56.92 150.11,47.98 143.36,41.83 152.44,40.82" fill="url(#starGold)" stroke="#683b0e" stroke-width="2.1" stroke-linejoin="round"/>
+    <circle cx="153.2" cy="43" r="2.1" fill="#fffbe0" opacity="0.85"/>
+  </g>
+  <g>
+    <polygon points="300.40,32.50 304.16,40.82 313.24,41.83 306.49,47.98 308.34,56.92 300.40,52.40 292.46,56.92 294.31,47.98 287.56,41.83 296.64,40.82" transform="translate(0, 2)" fill="#7d4a12" opacity="0.45"/>
+    <polygon points="300.40,32.50 304.16,40.82 313.24,41.83 306.49,47.98 308.34,56.92 300.40,52.40 292.46,56.92 294.31,47.98 287.56,41.83 296.64,40.82" fill="url(#starGold)" stroke="#683b0e" stroke-width="2.1" stroke-linejoin="round"/>
+    <circle cx="297.4" cy="43" r="2.1" fill="#fffbe0" opacity="0.85"/>
+  </g>
+  <g>
+    <polygon points="467.70,32.50 471.46,40.82 480.54,41.83 473.79,47.98 475.64,56.92 467.70,52.40 459.76,56.92 461.61,47.98 454.86,41.83 463.94,40.82" transform="translate(0, 2)" fill="#7d4a12" opacity="0.45"/>
+    <polygon points="467.70,32.50 471.46,40.82 480.54,41.83 473.79,47.98 475.64,56.92 467.70,52.40 459.76,56.92 461.61,47.98 454.86,41.83 463.94,40.82" fill="url(#starGold)" stroke="#683b0e" stroke-width="2.1" stroke-linejoin="round"/>
+    <circle cx="464.7" cy="43" r="2.1" fill="#fffbe0" opacity="0.85"/>
+  </g>
+  <g>
+    <polygon points="611.90,32.50 615.66,40.82 624.74,41.83 617.99,47.98 619.84,56.92 611.90,52.40 603.96,56.92 605.81,47.98 599.06,41.83 608.14,40.82" transform="translate(0, 2)" fill="#7d4a12" opacity="0.45"/>
+    <polygon points="611.90,32.50 615.66,40.82 624.74,41.83 617.99,47.98 619.84,56.92 611.90,52.40 603.96,56.92 605.81,47.98 599.06,41.83 608.14,40.82" fill="url(#starGold)" stroke="#683b0e" stroke-width="2.1" stroke-linejoin="round"/>
+    <circle cx="608.9" cy="43" r="2.1" fill="#fffbe0" opacity="0.85"/>
+  </g>
+</svg>

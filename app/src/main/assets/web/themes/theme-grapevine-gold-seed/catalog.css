@@ -1,0 +1,25 @@
+#theme-list .gv-gold-seed-card {
+  position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;justify-content:space-between;
+  gap:.4rem;padding:.72rem .82rem .78rem;border:1px solid #ac7643;border-radius:.95rem;
+  color:#382419;background:#f8e8ce url("assets/linen.webp") repeat;box-shadow:inset 0 0 0 2px #fff2dd,0 .12rem .24rem #65391c30;text-align:start;
+}
+#theme-list .gv-gold-seed-card::before {
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(90deg,#fcedd7 6%,#fdecdae6 40%,#f9ead22b 72%),url("assets/courtyard.webp") 58% 50%/cover;
+}
+#theme-list .gv-gold-seed-card::after {
+  content:"";position:absolute;inset:auto 0 0;height:.34rem;background:#8a4235 url("assets/ikat.webp") center/auto 1.2rem;
+  border-top:1px solid #bd8c4a;pointer-events:none;
+}
+#theme-list .gv-card-label {min-width:0;max-width:72%;display:grid;gap:.35rem}
+#theme-list .gv-card-label strong {color:#382419;font-size:1.02rem;line-height:1.34;text-shadow:0 1px #fff5dc}
+#theme-list .gv-card-label b {display:inline-block;padding:.12em .55em;border:1px solid #ab8254;border-radius:1em;font-size:.7rem;background:#fff2da;color:#683519}
+#theme-list .gv-card-label b[data-theme-current] {background:#e3efda;color:#23553b;border-color:#9abb92}
+#theme-list .gv-card-label [hidden] {display:none}
+#theme-list .gv-gold-seed-card>img {height:4rem;width:25%;object-fit:contain;pointer-events:none}
+#theme-list .gv-gold-seed-card:focus-visible {outline:2px solid #2c536a;outline-offset:2px}
+#theme-preview[data-preview-theme="theme-grapevine-gold-seed"] {background:#f6e6cc url("assets/linen.webp") repeat;color:#34271d}
+#theme-preview[data-preview-theme="theme-grapevine-gold-seed"] #theme-preview-title {color:#512d19}
+#t2-widget-wallpaper[data-preview-skin="grapevine_gold_seed"] [data-pin-widget] {
+  background:url("assets/objects/widget-mark.webp") right .6rem center/auto 80% no-repeat,#f8ecd5;border-color:#af8557;color:#412e21;
+}

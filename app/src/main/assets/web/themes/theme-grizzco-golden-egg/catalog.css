@@ -1,0 +1,23 @@
+/* The catalog remains visible when another theme is worn. Scope to this card, preview or widget skin only. */
+#theme-list .grizzco-catalog {
+  position:relative;display:flex;align-items:center;justify-content:space-between;overflow:hidden;
+  gap:.45rem;padding:.52rem .85rem;text-align:start;color:#171a22;cursor:pointer;
+  background:url("assets/ink-corners.svg") center/100% auto no-repeat,#fbf8f2 url("assets/paper.svg") center/15.5rem;
+  border:1.5px solid #2b2a31;border-radius:1.02rem .65rem .94rem .75rem;box-shadow:0 .13rem 0 #37343b59;
+}
+#theme-list .grizzco-catalog::after {
+  content:"";position:absolute;left:.68rem;bottom:0;width:3.2rem;height:.19rem;pointer-events:none;
+  background:repeating-linear-gradient(128deg,#202129 0 .29rem,#dff000 .3rem .62rem);
+}
+#theme-list .grizzco-swingtag {display:grid;gap:.35rem;min-width:0;max-width:75%}
+#theme-list .grizzco-swingtag strong {font-weight:800;line-height:1.25;color:#181a22}
+#theme-list .grizzco-swingtag b {display:inline-block;padding:.1em .62em;border-radius:1em;border:1px solid #55555b;background:#fffdf8;color:#252730;font-size:.75rem}
+#theme-list .grizzco-swingtag b[data-theme-current] {background:#def7bf;color:#1d542f}
+#theme-list .grizzco-swingtag [hidden] {display:none}
+#theme-list .grizzco-catalog>img {width:clamp(3.4rem,23%,5.5rem);height:4.4rem;object-fit:contain;pointer-events:none}
+#theme-list .grizzco-catalog:focus-visible {outline:2px solid #095f67;outline-offset:2px}
+#theme-preview[data-preview-theme="theme-grizzco-golden-egg"] {background:#fbf8f2 url("assets/paper.svg") center/15.5rem;color:#181a22}
+#theme-preview[data-preview-theme="theme-grizzco-golden-egg"] .t2-showcase-stage {background:#eeeee2 url("assets/ink-corners.svg") center top/cover}
+#theme-preview[data-preview-theme="theme-grizzco-golden-egg"] .t2-scene-callout {color:#20212a;border-color:#595958;background:#fffdf7}
+#t2-widget-wallpaper[data-preview-skin="grizzco_golden_egg"] [data-pin-widget] {border:1.5px solid #465354;background:linear-gradient(110deg,#fffdf5 42%,#fffdf5e0 77%,#ffffff5c),url("assets/objects/widget-mark.webp") right .4rem center/auto 75% no-repeat,#f5f6da}
+

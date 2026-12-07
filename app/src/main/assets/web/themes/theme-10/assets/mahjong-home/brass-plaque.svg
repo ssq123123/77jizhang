@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 96" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="bpGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#efe0b4"/>
+      <stop offset="48%" stop-color="#dec182"/>
+      <stop offset="100%" stop-color="#c69f56"/>
+    </linearGradient>
+  </defs>
+  <polygon points="12,2 204,2 214,12 214,84 204,94 12,94 2,84 2,12" fill="url(#bpGold)" stroke="#9a7536" stroke-width="2"/>
+  <polygon points="15,6 201,6 210,15 210,81 201,90 15,90 6,81 6,15" fill="none" stroke="#7d5b24" stroke-width="1.2"/>
+  <!-- Corner scroll accents -->
+  <path d="M10,22 V13 L19,10 M206,22 V13 L197,10 M10,74 V83 L19,86 M206,74 V83 L197,86" fill="none" stroke="#856228" stroke-width="1.4" stroke-linecap="round"/>
+</svg>

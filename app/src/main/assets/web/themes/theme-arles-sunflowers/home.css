@@ -1,0 +1,786 @@
+/* Van Gogh Starry Night, Sunflowers & Arles Wheatfield Home (768-grid proportional layout).
+   Inner pages remain governed by studio.css and inherited.css. */
+html[data-ledger-theme="theme-arles-sunflowers"] {
+  --vg: min(calc(100vw / 768), calc(var(--native-page-max-width, 560px) / 768));
+  --vg-mast: calc(92 * var(--vg));
+  --vg-scene-h: calc(var(--home-status-inset, 0px) + 272 * var(--vg));
+  --budget-nav-height: max(3.3rem, calc(114 * var(--vg)));
+  --budget-nav-lift: 0px;
+  --budget-nav-clearance: calc(var(--budget-nav-height) + calc(22 * var(--vg)));
+  /* Self-contained rag-paper tile prevents 404 when --t2-canvas is referenced from theme-2/pages/*.css */
+  --ar-rag-uri: url("data:image/webp;base64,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");
+  --ar-paper: #fffaf0 var(--ar-rag-uri) center / 7rem repeat;
+  --ar-canvas: #fbf4e4 var(--ar-rag-uri) center / 9rem repeat;
+  --t2-canvas: var(--ar-canvas);
+  --t2-coastal-canvas: var(--ar-canvas);
+  --t2-coastal-card: var(--ar-paper);
+}
+
+html[data-ledger-theme="theme-arles-sunflowers"] .tab-window.home-window {
+  --home-status-scene-content: none;
+  --hub-wash: #f5eedb;
+  background:
+    url('assets/arles-home/header-scene.webp') center top / min(100%, var(--native-page-max-width, 560px)) var(--vg-scene-h) no-repeat,
+    var(--ar-paper);
+}
+
+#home.service-home {
+  --hub-edge: calc(24 * var(--vg));
+  --hub-wash: #f5eedb;
+  --hub-gap: calc(18 * var(--vg));
+  background:
+    url('assets/arles-home/header-scene.webp') center calc(0px - var(--home-status-inset, 0px)) / 100% var(--vg-scene-h) no-repeat,
+    var(--ar-paper);
+  color: #1c1710;
+}
+
+#home.service-home::before {
+  display: none;
+}
+
+/* ---------- Impasto Sky/Wheatfield Search & Brushstroke Quick Rail ---------- */
+#home .hub-search-zone {
+  position: sticky;
+  top: calc(0px - var(--vg-mast));
+  z-index: 4;
+  gap: calc(12 * var(--vg));
+  padding: var(--vg-mast) var(--hub-edge) calc(10 * var(--vg));
+  background:
+    url('assets/arles-home/header-scene.webp') center calc(0px - var(--home-status-inset, 0px)) / 100% var(--vg-scene-h) no-repeat,
+    #4c6c37;
+}
+
+#home .hub-search-capsule {
+  min-height: max(42px, calc(74 * var(--vg)));
+  padding: calc(6 * var(--vg)) calc(12 * var(--vg)) calc(6 * var(--vg)) calc(26 * var(--vg));
+  gap: calc(10 * var(--vg));
+  border: max(2.5px, calc(4.2 * var(--vg))) solid #1c4688;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f8f5ea 0%, #f1ead8 100%);
+  box-shadow:
+    inset 0 0 0 max(2px, calc(3 * var(--vg))) #d69c2f,
+    inset 0 1px 0 #fffdf7,
+    0 calc(4 * var(--vg)) calc(10 * var(--vg)) rgba(16, 32, 56, .32);
+}
+
+#home .hub-omni-icon {
+  display: none;
+}
+
+#home .hub-omni-copy,
+#home .hub-omni-copy b {
+  color: #19150e;
+  font-size: max(.66rem, calc(23.5 * var(--vg)));
+  font-weight: 760;
+  letter-spacing: -.02em;
+}
+
+#home .hub-omni-cta {
+  height: max(30px, calc(52 * var(--vg)));
+  padding: 0 calc(24 * var(--vg));
+  border: 1.5px solid #6f2e0c;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ba6227 0%, #924014 100%);
+  box-shadow: inset 0 1px 1px #e8a45c, 0 1px 2px rgba(42, 20, 8, .28);
+  color: #fffaf0;
+  font-size: max(.7rem, calc(24 * var(--vg)));
+  font-weight: 780;
+}
+
+#home .hub-quick-rail {
+  gap: calc(10 * var(--vg));
+  padding: 0 calc(6 * var(--vg));
+  align-items: center;
+}
+
+#home .hub-rail-label {
+  margin-right: calc(4 * var(--vg));
+  color: #fffbe9;
+  font-size: max(.74rem, calc(25 * var(--vg)));
+  font-weight: 820;
+  opacity: 1;
+  text-shadow: 0 1px 3px rgba(12, 26, 14, .9), 0 0 6px rgba(18, 38, 18, .65);
+}
+
+#home .hub-rail-chip {
+  flex: 1 0 auto;
+  min-height: max(28px, calc(46 * var(--vg)));
+  padding: 0;
+}
+
+#home .hub-rail-face {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: max(26px, calc(44 * var(--vg)));
+  padding: 0 calc(16 * var(--vg));
+  border: 0;
+  border-radius: 999px;
+  background: url('assets/arles-home/brush-pill.svg') center / 100% 100% no-repeat;
+  box-shadow: 0 2px 4px rgba(34, 24, 8, .28);
+  color: #fffdf2;
+  font-size: max(.62rem, calc(21 * var(--vg)));
+  font-weight: 740;
+  text-shadow: 0 1px 2px rgba(66, 36, 6, .78);
+}
+
+#home .hub-rail-face :is(svg, .hub-rail-dot) {
+  display: none;
+}
+
+/* ---------- Primary 4 Stretched Linen Artist Canvases ---------- */
+#home .hub-primary {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: calc(14 * var(--vg));
+  padding: calc(4 * var(--vg)) var(--hub-edge) calc(14 * var(--vg));
+  background: transparent;
+}
+
+#home .hub-primary .hub-service {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) calc(34 * var(--vg));
+  justify-items: center;
+  align-items: stretch;
+  aspect-ratio: 168 / 172;
+  min-height: 0;
+  gap: calc(4 * var(--vg));
+  padding: calc(12 * var(--vg)) calc(10 * var(--vg)) calc(8 * var(--vg));
+  border-radius: calc(4 * var(--vg));
+  background: url('assets/arles-home/canvas-card.svg') center / 100% 100% no-repeat;
+  filter: drop-shadow(0 calc(4 * var(--vg)) calc(6 * var(--vg)) rgba(68, 50, 22, .22));
+}
+
+#home .hub-primary .hub-icon {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+}
+
+#home .hub-primary .hub-label {
+  align-self: center;
+  color: #1b160f;
+  font-size: max(.76rem, calc(25.5 * var(--vg)));
+  font-weight: 800;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+/* ---------- Body & Open 2x5 Cobalt-Blue & Ochre Painted Grid ---------- */
+#home .hub-body {
+  min-height: 0;
+  padding: calc(4 * var(--vg)) var(--hub-edge) var(--budget-nav-clearance);
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+#home .hub-services {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  height: calc(272 * var(--vg));
+  margin: 0 0 calc(16 * var(--vg));
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: url('assets/arles-home/services-grid.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+#home .hub-services .hub-service {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) calc(38 * var(--vg));
+  justify-items: center;
+  align-items: stretch;
+  min-height: 0;
+  height: 100%;
+  gap: calc(2 * var(--vg));
+  padding: calc(10 * var(--vg)) calc(6 * var(--vg)) calc(6 * var(--vg));
+  border-radius: 0;
+}
+
+#home .hub-services .hub-icon {
+  display: block;
+  width: 86%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+}
+
+#home .hub-service .hub-icon {
+  display: block;
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+}
+
+#home .hub-service .hub-icon > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+#home .hub-services .hub-label {
+  align-self: center;
+  color: #1b160f;
+  font-size: max(.62rem, calc(21.5 * var(--vg)));
+  font-weight: 780;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+#home .hub-service .hub-badge {
+  left: auto;
+  right: 2%;
+  top: -.08rem;
+  background: #ad3819;
+  color: #fff;
+  box-shadow: 0 1px 2px rgba(68, 36, 12, .35);
+}
+
+/* ---------- Carved Gilded Wooden Oil-Painting Gallery Frame (#hub-month-budget) ---------- */
+#home .hub-cockpit {
+  margin: 0 0 calc(16 * var(--vg));
+  border-radius: 0;
+  box-shadow: none;
+}
+
+#home .hub-cockpit-stage,
+#home .hub-cockpit[data-has-dock] .hub-cockpit-stage {
+  position: relative;
+  overflow: visible;
+  border-style: solid;
+  border-width: calc(32 * var(--vg));
+  border-image: url('assets/arles-home/gallery-frame.svg') 35 fill / calc(32 * var(--vg)) stretch;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  filter: drop-shadow(0 calc(5 * var(--vg)) calc(9 * var(--vg)) rgba(62, 44, 16, .26));
+}
+
+#home .hub-stage-btn {
+  padding: calc(10 * var(--vg)) calc(14 * var(--vg)) calc(8 * var(--vg));
+  border-radius: 0;
+  text-align: start;
+}
+
+#home .hub-stage-eyebrow {
+  margin-bottom: calc(6 * var(--vg));
+  gap: calc(8 * var(--vg));
+}
+
+#home .hub-eyebrow-left {
+  gap: calc(10 * var(--vg));
+}
+
+#home .hub-stage-title {
+  color: #17130d;
+  font-size: max(.82rem, calc(28 * var(--vg)));
+  font-weight: 840;
+}
+
+#home .hub-status-chip {
+  height: calc(36 * var(--vg));
+  padding: 0 calc(14 * var(--vg));
+  border-radius: 999px;
+  font-size: max(.6rem, calc(20 * var(--vg)));
+  font-weight: 760;
+}
+
+#home .hub-status-chip.is-mint {
+  background: #4d704f;
+  border-color: #3f5e41;
+  color: #fffdf5;
+}
+
+#home .hub-status-chip.is-mint i {
+  background: #eef7e8;
+}
+
+#home .hub-stage-total,
+#home .hub-stage-total b {
+  color: #1c1710;
+  font-size: max(.68rem, calc(23 * var(--vg)));
+  font-weight: 740;
+}
+
+#home .hub-cp-hero {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr) max-content;
+  align-items: center;
+  gap: calc(6 * var(--vg));
+  margin-bottom: calc(6 * var(--vg));
+}
+
+#home .hub-hero-main {
+  grid-area: 1 / 1;
+}
+
+#home .hub-hero-caption {
+  margin-bottom: calc(4 * var(--vg));
+  color: #2b2419;
+  font-size: max(.66rem, calc(22 * var(--vg)));
+  font-weight: 700;
+}
+
+#home .hub-hero-figure {
+  color: #14110b;
+  font-size: max(1.2rem, calc(44 * var(--vg)));
+  font-weight: 860;
+  line-height: 1.04;
+  white-space: nowrap;
+}
+
+#home .hub-hero-figure.is-long {
+  font-size: max(.98rem, calc(33 * var(--vg)));
+}
+
+#home :is(.hub-hero-figure, .hub-safe-val) :is(.hub-fig-sym, .hub-fig-int, .hub-fig-dec) {
+  margin: 0;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  letter-spacing: -.03em;
+}
+
+#home .hub-hero-figure.is-danger {
+  color: #9e3218;
+}
+
+#home .hub-safe-cluster {
+  display: contents;
+}
+
+#home .hub-clay-art {
+  grid-area: 1 / 2;
+  justify-self: center;
+  width: 100%;
+  max-width: calc(164 * var(--vg));
+  height: calc(108 * var(--vg));
+  margin: 0;
+  content: url('assets/arles-home/cockpit-sunflowers.webp');
+  object-fit: contain;
+  filter: none;
+}
+
+#home .hub-safe-plinth {
+  grid-area: 1 / 3;
+  align-items: center;
+  justify-content: center;
+  min-width: calc(184 * var(--vg));
+  padding: calc(10 * var(--vg)) calc(14 * var(--vg));
+  border: 0;
+  border-radius: calc(6 * var(--vg));
+  background: url('assets/arles-home/safe-plaque.svg') center / 100% 100% no-repeat;
+  box-shadow: 0 2px 4px rgba(84, 66, 32, .12);
+  text-align: center;
+}
+
+#home .hub-safe-top {
+  justify-content: center;
+  gap: .1em;
+  margin-bottom: calc(2 * var(--vg));
+  color: #241e15;
+  font-size: max(.58rem, calc(19 * var(--vg)));
+  font-weight: 720;
+}
+
+#home .hub-safe-top em {
+  color: inherit;
+  font: inherit;
+}
+
+#home .hub-safe-top em::before {
+  content: "·";
+}
+
+#home .hub-safe-val {
+  color: #14110b;
+  font-size: max(.88rem, calc(29 * var(--vg)));
+  font-weight: 840;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+/* Swirling Cobalt Starry Night Impasto Wave + Glowing Yellow Star */
+#home .hub-ruler-block {
+  padding-top: calc(4 * var(--vg));
+}
+
+#home .hub-ruler-wrap {
+  position: relative;
+  height: calc(36 * var(--vg));
+  margin-bottom: calc(6 * var(--vg));
+}
+
+#home .hub-ruler-track {
+  position: relative;
+  height: calc(28 * var(--vg));
+  margin-top: calc(4 * var(--vg));
+  overflow: hidden;
+  border: 1px solid #dccba9;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #e7d9b9 0%, #efe3c8 60%, #ead8b2 100%);
+  box-shadow: inset 0 1px 2px rgba(96, 74, 34, .18);
+}
+
+#home .hub-ruler-ticks {
+  display: none;
+}
+
+/* Paint the swirling Starry Night cobalt-to-gold impasto wave up to progress% */
+#home .hub-ruler-track::before {
+  content: "";
+  position: absolute;
+  inset: 0 calc(14 * var(--vg)) 0 0;
+  background: url('assets/arles-home/ruler-wave.svg') left center / 100% 100% no-repeat;
+  border-radius: 999px;
+  pointer-events: none;
+}
+
+#home .hub-ruler-burn {
+  position: relative;
+  z-index: 1;
+  background: linear-gradient(90deg, rgba(22, 66, 138, .35), rgba(226, 174, 36, .35));
+}
+
+#home .hub-ruler-reserved {
+  z-index: 1;
+  background: repeating-linear-gradient(120deg, rgba(216, 231, 241, .55) 0 3px, rgba(142, 180, 209, .55) 3px 6px);
+}
+
+#home .hub-ruler-pin {
+  position: absolute;
+  inset: 0;
+  left: 0 !important;
+  transform: none;
+  display: block;
+  pointer-events: none;
+}
+
+#home .hub-pin-tag {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  margin: 0;
+  padding: 0;
+  transform: translate(-50%, -44%);
+  background: transparent;
+  color: #fffef9;
+  font-size: max(.64rem, calc(21.5 * var(--vg)));
+  font-weight: 820;
+  text-shadow:
+    0 1px 3px #102a56,
+    0 0 5px #163b78,
+    1px 0 2px #102a56,
+    -1px 0 2px #102a56;
+  z-index: 3;
+}
+
+#home .hub-pin-dot {
+  position: absolute;
+  right: calc(84 * var(--vg));
+  top: 50%;
+  width: calc(48 * var(--vg));
+  height: calc(48 * var(--vg));
+  transform: translateY(-46%);
+  border: 0;
+  border-radius: 0;
+  background: url('assets/arles-home/ruler-star.svg') center / contain no-repeat;
+  box-shadow: none;
+  z-index: 2;
+}
+
+#home .hub-story-row {
+  justify-content: center;
+  padding-inline-end: 0;
+  gap: .1rem calc(8 * var(--vg));
+  color: #1f1911;
+  font-size: max(.6rem, calc(20.5 * var(--vg)));
+  font-weight: 720;
+}
+
+#home .hub-story-row :is(b, small, .hub-story-sep) {
+  color: inherit;
+  font-size: inherit;
+  font-weight: 780;
+}
+
+#home .hub-stage-btn.is-unconfigured {
+  min-height: calc(154 * var(--vg));
+  gap: calc(14 * var(--vg));
+}
+
+#home .hub-unconf-art {
+  width: calc(118 * var(--vg));
+  height: calc(92 * var(--vg));
+  content: url('assets/arles-home/cockpit-sunflowers.webp');
+  object-fit: contain;
+}
+
+#home .hub-cockpit-seam {
+  display: none !important;
+}
+
+#home .hub-cockpit-dock {
+  margin-top: calc(12 * var(--vg));
+  padding: calc(10 * var(--vg)) calc(18 * var(--vg));
+  border: 1.5px solid #d5c29d;
+  border-radius: calc(10 * var(--vg));
+  background: #faf3e2;
+  box-shadow: var(--ar-keyline), 0 3px 7px rgba(82, 62, 26, .14);
+}
+
+#home .hub-dock-enter,
+#home .hub-task-amt {
+  color: var(--ar-terra);
+}
+
+/* ---------- Stretched Linen Active Hub (#hub-channel) ---------- */
+#home.service-home .hub-channel {
+  margin: 0 0 calc(8 * var(--vg));
+  padding: calc(14 * var(--vg)) calc(20 * var(--vg)) calc(18 * var(--vg));
+  border: 1.5px solid #d8c6a2;
+  border-radius: calc(10 * var(--vg));
+  background: #faf4e4;
+  box-shadow:
+    inset 0 0 0 2px #fffdf7,
+    0 calc(4 * var(--vg)) calc(8 * var(--vg)) rgba(74, 56, 24, .16);
+}
+
+#home.service-home .hub-channel[data-hub-objects] {
+  min-height: 0;
+}
+
+#home.service-home .hub-sticky-head {
+  position: relative;
+  top: 0;
+  margin: 0 0 calc(10 * var(--vg));
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+#home.service-home .hub-crown {
+  margin-bottom: calc(8 * var(--vg));
+  padding: 0 0 calc(6 * var(--vg));
+  border-bottom: 1px solid #e5d8bc;
+}
+
+#home.service-home .hub-crown-title {
+  color: #18130c;
+  font-size: max(.86rem, calc(28 * var(--vg)));
+  font-weight: 840;
+}
+
+#home.service-home .hub-live-pill {
+  background: #e4efd9;
+  color: #2f5e3e;
+}
+
+#home.service-home .hub-crown-chip-face,
+#home.service-home .hub-crown-link {
+  height: auto;
+  padding: 0 calc(4 * var(--vg));
+  border: 0;
+  background: transparent;
+  color: #1c1710;
+  font-size: max(.7rem, calc(23 * var(--vg)));
+  font-weight: 740;
+}
+
+#home.service-home .hub-crown-link::before {
+  content: "";
+  display: inline-block;
+  height: .9em;
+  margin-right: calc(10 * var(--vg));
+  border-left: 1.5px solid #cfc0a2;
+}
+
+#home.service-home .hub-seg-bar {
+  gap: calc(4 * var(--vg));
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+}
+
+#home.service-home .hub-seg-btn {
+  min-height: calc(42 * var(--vg));
+  height: calc(42 * var(--vg));
+  padding: 0 calc(8 * var(--vg));
+  border-radius: 0;
+  background: transparent;
+  color: #241d13;
+  font-size: max(.72rem, calc(24 * var(--vg)));
+  font-weight: 740;
+  box-shadow: none;
+}
+
+#home.service-home .hub-seg-btn[aria-pressed="true"] {
+  background: url('assets/arles-home/tab-brush.svg') center / 100% 92% no-repeat;
+  color: #16110a;
+  font-weight: 840;
+  box-shadow: none;
+}
+
+#home .hub-spotlight,
+#home .hub-ed-sheet,
+#home .hub-empty-stage,
+#home .hub-stage-hero,
+#home .hub-gauge-card {
+  border: 1px solid #dfd0b0;
+  border-radius: calc(8 * var(--vg));
+  background: linear-gradient(105deg, #f3e8ce 0%, #f8f0dc 60%, #efe1c0 100%);
+  box-shadow: inset 0 1px 0 #fffcf4;
+}
+
+#home .hub-spot-clay,
+#home .hub-empty-clay {
+  content: url('assets/arles-home/cockpit-sunflowers.webp');
+}
+
+#home .hub-spot-orb {
+  width: calc(74 * var(--vg));
+  height: calc(44 * var(--vg));
+  border-radius: calc(6 * var(--vg));
+  border: 1px solid #8a7344;
+  background: url('assets/arles-home/wheatfield-thumb.webp') center / cover no-repeat;
+}
+
+#home .hub-spot-orb :is(img, svg) {
+  display: none;
+}
+
+#home .hub-spot-cta-face {
+  background: linear-gradient(180deg, #c16b29 0%, #994817 100%);
+  border: 1px solid #78350e;
+  color: #fffaf0;
+}
+
+#home .hub-spot-fill {
+  background: linear-gradient(90deg, #214e8f, #dfa528);
+}
+
+#home #hub-data-error .hub-error {
+  display: flex;
+  align-items: center;
+  gap: .48rem;
+  min-height: 3.3rem;
+  padding: .42rem .55rem;
+  border: 1px solid #d8bc92;
+  border-radius: .95rem;
+  background: var(--ar-paper);
+}
+
+/* ---------- Grained Wooden Artist Palette Bottom Navigation ---------- */
+#primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: stretch;
+  inset-inline: 0;
+  bottom: 0;
+  margin-inline: auto;
+  transform: none;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: none;
+  height: var(--budget-nav-height);
+  padding: calc(16 * var(--vg)) 0 0;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: url('assets/arles-home/nav-palette.svg') center bottom / 100% 100% no-repeat;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+#primary-navigation .nav-item {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #fff8e8;
+}
+
+#primary-navigation .nav-item .nav-face,
+#primary-navigation #manual-add .nav-face {
+  position: absolute;
+  inset: auto 0 calc(5 * var(--vg));
+  left: 0;
+  top: auto;
+  transform: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(2 * var(--vg));
+  width: 100%;
+  height: auto;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#primary-navigation .nav-item .nav-face::before,
+#primary-navigation .nav-item::before {
+  display: none;
+}
+
+#primary-navigation .nav-face > svg {
+  display: block;
+  width: calc(68 * var(--vg));
+  height: calc(54 * var(--vg));
+  fill: none;
+  stroke: none;
+}
+
+#primary-navigation [data-tab="settings"] .nav-face > svg {
+  width: calc(82 * var(--vg));
+  height: calc(50 * var(--vg));
+}
+
+#primary-navigation #manual-add .nav-face > svg {
+  width: calc(96 * var(--vg));
+  height: calc(90 * var(--vg));
+  margin-bottom: calc(1 * var(--vg));
+  filter: drop-shadow(0 calc(2 * var(--vg)) calc(4 * var(--vg)) rgba(28, 14, 4, .45));
+}
+
+#primary-navigation .nav-face > span,
+#primary-navigation .nav-item[aria-current] .nav-face > span {
+  display: block;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: #fff9ec;
+  font-size: max(.68rem, calc(21 * var(--vg)));
+  font-weight: 760;
+  line-height: 1.15;
+  text-shadow: 0 1px 3px rgba(24, 12, 4, .85);
+}
+
+@media (max-width: 355px) {
+  #home .hub-rail-face {
+    padding-inline: calc(10 * var(--vg));
+    letter-spacing: -.03em;
+  }
+  #home .hub-services .hub-label {
+    letter-spacing: -.035em;
+  }
+  #home .hub-safe-plinth {
+    min-width: calc(156 * var(--vg));
+    padding-inline: calc(8 * var(--vg));
+  }
+  #home .hub-clay-art {
+    max-width: calc(128 * var(--vg));
+  }
+}

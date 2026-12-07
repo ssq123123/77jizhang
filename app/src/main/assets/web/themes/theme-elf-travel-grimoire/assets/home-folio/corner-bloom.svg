@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="82" viewBox="0 0 70 82">
+  <defs>
+    <linearGradient id="petal" x2=".78" y2="1">
+      <stop stop-color="#a9c9e3"/><stop offset=".5" stop-color="#688abf"/><stop offset="1" stop-color="#48689e"/>
+    </linearGradient>
+    <g id="bloom">
+      <g fill="url(#petal)" stroke="#4f6791" stroke-width=".6" stroke-linejoin="round">
+        <path id="p" d="M0 1C-4-2-7-9-3-13c3-4 9-2 9 2C7-6 3-1 0 1Z"/>
+        <use href="#p" transform="rotate(72)"/><use href="#p" transform="rotate(144)"/>
+        <use href="#p" transform="rotate(216)"/><use href="#p" transform="rotate(288)"/>
+      </g>
+      <circle r="3.3" fill="#eec779" stroke="#98683f" stroke-width=".75"/>
+      <path d="M-1.5-.5q1-2 3-.9" fill="none" stroke="#fff4b7" stroke-width="1.1" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#647448" stroke-width="1.4" stroke-linecap="round">
+    <path d="M17 67Q16 43 27 24t31-12M32 27q17-7 31 0M19 51q-8-5-10-15m12 2q14 0 23-4"/>
+    <g fill="#778353" stroke-width=".65">
+      <path d="M14 69q-7-7-1-17 5 6 1 17ZM13 47Q2 42 4 34q9 4 9 13Zm13-8q1-10 10-10-2 7-10 10Zm16-18q3-11 13-11-4 8-13 11Zm6 13q9-6 14-2-6 5-14 2Z"/>
+    </g>
+  </g>
+  <use href="#bloom" transform="translate(27 22) rotate(16) scale(1.28)"/>
+  <use href="#bloom" transform="translate(11 31) rotate(36) scale(.67)"/>
+  <use href="#bloom" transform="translate(54 13) rotate(42) scale(.72)"/>
+  <path d="M32 47q-8 8-3 13 6-4 3-13ZM56 29q12 0 13 6-10 2-13-6Z" fill="#7498c4" stroke="#52709e" stroke-width=".9"/>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 52" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="purpRibbon" x1="32" y1="10" x2="336" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A552FF"/>
+      <stop offset="55%" stop-color="#8A35E6"/>
+      <stop offset="100%" stop-color="#7322CC"/>
+    </linearGradient>
+    <linearGradient id="gemTop" x1="12" y1="6" x2="44" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6E3FF"/>
+      <stop offset="100%" stop-color="#C882FF"/>
+    </linearGradient>
+    <linearGradient id="gemBot" x1="12" y1="22" x2="44" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A84DFF"/>
+      <stop offset="100%" stop-color="#6818BA"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Swallowtail notched purple ribbon -->
+  <path d="M30 11H336L323 26L336 41H30V11Z" fill="#5A14A3" transform="translate(0 2)"/>
+  <path d="M30 10H336L323 25.5L336 41H30V10Z" fill="url(#purpRibbon)" stroke="#F4E3FF" stroke-width="1.5" stroke-linejoin="round"/>
+
+  <!-- Faceted 3D Diamond Gem on Left -->
+  <g>
+    <polygon points="15,8 41,8 52,21 28,47 4,21" fill="#521099" transform="translate(0 2)"/>
+    <polygon points="15,7 41,7 52,20 28,46 4,20" fill="url(#gemBot)" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Crown facets -->
+    <polygon points="15,7 41,7 52,20 4,20" fill="url(#gemTop)"/>
+    <polygon points="21,7 35,7 39,20 17,20" fill="#FAEEFF"/>
+    <!-- Lower pavilion center facet -->
+    <polygon points="17,20 39,20 28,46" fill="#9238F0"/>
+    <polygon points="4,20 17,20 28,46" fill="#B566FF"/>
+    <polygon points="39,20 52,20 28,46" fill="#6F1BC4"/>
+    <line x1="4" y1="20" x2="52" y2="20" stroke="#FFFFFF" stroke-width="1.4" opacity="0.85"/>
+  </g>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 242">
+  <defs>
+    <linearGradient id="boltGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff6ac0"/>
+      <stop offset="100%" stop-color="#ff1480"/>
+    </linearGradient>
+    <linearGradient id="starYellow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff44f"/>
+      <stop offset="100%" stop-color="#ffdc00"/>
+    </linearGradient>
+    <filter id="logoHalo" x="-20%" y="-25%" width="140%" height="155%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#ffffff" flood-opacity="0.98"/>
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#361024" flood-opacity="0.32"/>
+    </filter>
+    <filter id="burstGlow" x="-22%" y="-22%" width="144%" height="144%">
+      <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#ff3898" flood-opacity="0.55"/>
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#2c0d1d" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Top-Left Saiki K. Anime Title + Pink Psychic Lightning Slash (ends cleanly left of 最高级 frame!) -->
+  <g filter="url(#logoHalo)">
+    <polygon points="148,58 292,40 262,55 316,49 228,68 256,56 144,65"
+             fill="url(#boltGrad)" stroke="#ffffff" stroke-width="4.8" stroke-linejoin="round" paint-order="stroke fill"/>
+    <polygon points="148,58 292,40 262,55 316,49 228,68 256,56 144,65"
+             fill="url(#boltGrad)" stroke="#a30b52" stroke-width="1.3" stroke-linejoin="round"/>
+
+    <text x="34" y="56" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif"
+          font-size="52" font-weight="900" fill="#140f13" stroke="#ffffff" stroke-width="10.5"
+          stroke-linejoin="round" paint-order="stroke fill" letter-spacing="1">齐木楠雄</text>
+
+    <text x="32" y="93" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif"
+          font-size="22.2" font-weight="900" fill="#140f13" stroke="#ffffff" stroke-width="7"
+          stroke-linejoin="round" paint-order="stroke fill" letter-spacing="-0.2">298日元咖啡果冻精算师</text>
+  </g>
+
+  <!-- Right Supermarket Flyer Jagged Starburst ("¥298 / 绝赞特卖") -->
+  <g transform="translate(672, 134) rotate(-6)" filter="url(#burstGlow)">
+    <polygon points="
+      0,-66 17,-50 40,-61 44,-40 71,-45 62,-23 87,-18 69,-1
+      88,16 64,26 74,47 46,45 44,65 21,52 2,68 -16,51
+      -41,64 -46,44 -74,47 -63,25 -87,15 -68,-3 -85,-22 -60,-27
+      -67,-47 -40,-42 -35,-62 -14,-49"
+      fill="#ffffff" stroke="#ffffff" stroke-width="6.5" stroke-linejoin="round"/>
+    <polygon points="
+      0,-61 16,-46 37,-56 41,-37 66,-41 58,-21 81,-17 64,-1
+      82,15 59,24 69,43 43,42 41,60 19,48 2,63 -15,47
+      -38,59 -42,41 -68,44 -58,23 -81,14 -63,-3 -79,-20 -55,-25
+      -62,-44 -37,-39 -32,-57 -13,-45"
+      fill="url(#starYellow)" stroke="#e51738" stroke-width="3.8" stroke-linejoin="round"/>
+    <text x="0" y="-4" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif"
+          font-size="40" font-weight="900" fill="#e0102c" stroke="#fffab3" stroke-width="2.2"
+          paint-order="stroke fill" letter-spacing="-0.5">¥298</text>
+    <text x="1" y="30" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif"
+          font-size="24.5" font-weight="900" fill="#1b1318" letter-spacing="1">绝赞特卖</text>
+  </g>
+</svg>

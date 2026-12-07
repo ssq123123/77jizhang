@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 184" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="dockBrass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff1bf"/>
+      <stop offset="26%" stop-color="#e5b353"/>
+      <stop offset="65%" stop-color="#b4781f"/>
+      <stop offset="100%" stop-color="#693e0a"/>
+    </linearGradient>
+    <linearGradient id="dockInterior" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#583c26"/>
+      <stop offset="42%" stop-color="#3c281a"/>
+      <stop offset="100%" stop-color="#241810"/>
+    </linearGradient>
+    <radialGradient id="centerGlow" cx="50%" cy="52%" r="48%">
+      <stop offset="0%" stop-color="#ff9924" stop-opacity="0.45"/>
+      <stop offset="65%" stop-color="#9e4d14" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#2a1c12" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="homeGlow" cx="11%" cy="58%" r="22%">
+      <stop offset="0%" stop-color="#ff9e2c" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#3c281a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="dkRv" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fff8d8"/>
+      <stop offset="48%" stop-color="#dfaf50"/>
+      <stop offset="100%" stop-color="#5c3507"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer Arched Brass Bulkhead Frame with Central Raised Porthole Arch -->
+  <path d="M4,184 L4,68 C4,40 24,24 54,24 L298,24 A94,94 0 0,1 470,24 L714,24 C744,24 764,40 764,68 L764,184 Z" fill="url(#dockBrass)" stroke="#3e2204" stroke-width="2.4"/>
+
+  <!-- Inner Dark Bronze-Wood Submarine Deck Well -->
+  <path d="M18,184 L18,70 C18,50 32,38 56,38 L305,38 A82,82 0 0,1 463,38 L712,38 C736,38 750,50 750,70 L750,184 Z" fill="url(#dockInterior)" stroke="#4d2c07" stroke-width="2"/>
+  <path d="M18,184 L18,70 C18,50 32,38 56,38 L305,38 A82,82 0 0,1 463,38 L712,38 C736,38 750,50 750,70 L750,184 Z" fill="url(#homeGlow)"/>
+
+  <!-- Subtle Vertical Bulkhead Dividers -->
+  <line x1="156" y1="44" x2="156" y2="178" stroke="#7c5636" stroke-width="1.3" stroke-opacity="0.32"/>
+  <line x1="612" y1="44" x2="612" y2="178" stroke="#7c5636" stroke-width="1.3" stroke-opacity="0.32"/>
+
+  <!-- Central Raised Brass Porthole Ring for #manual-add -->
+  <circle cx="384" cy="100" r="88" fill="url(#dockBrass)" stroke="#3f2304" stroke-width="2.2"/>
+  <circle cx="384" cy="100" r="73" fill="#2c1d12" stroke="#fae199" stroke-width="1.2" stroke-opacity="0.55"/>
+  <circle cx="384" cy="100" r="71" fill="url(#centerGlow)"/>
+
+  <!-- Brass Rivets along Top Arch & Center Porthole -->
+  <g fill="url(#dkRv)" stroke="#4c2c06" stroke-width="0.7">
+    <circle cx="24" cy="48" r="3.4"/>
+    <circle cx="72" cy="31" r="3.4"/>
+    <circle cx="136" cy="31" r="3.4"/>
+    <circle cx="200" cy="31" r="3.4"/>
+    <circle cx="264" cy="31" r="3.4"/>
+    <circle cx="504" cy="31" r="3.4"/>
+    <circle cx="568" cy="31" r="3.4"/>
+    <circle cx="632" cy="31" r="3.4"/>
+    <circle cx="696" cy="31" r="3.4"/>
+    <circle cx="744" cy="48" r="3.4"/>
+
+    <!-- Center Porthole Ring Rivets -->
+    <circle cx="304" cy="96" r="3.4"/>
+    <circle cx="319" cy="52" r="3.4"/>
+    <circle cx="384" cy="20" r="3.4"/>
+    <circle cx="449" cy="52" r="3.4"/>
+    <circle cx="464" cy="96" r="3.4"/>
+    <circle cx="308" cy="136" r="3.4"/>
+    <circle cx="460" cy="136" r="3.4"/>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 172" fill="none">
+  <defs>
+    <linearGradient id="woolGrad" x1="16" y1="8" x2="160" y2="168" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#243D5C"/>
+      <stop offset="0.52" stop-color="#1A2E47"/>
+      <stop offset="1" stop-color="#111F32"/>
+    </linearGradient>
+    <linearGradient id="leatherPiping" x1="0" y1="0" x2="0" y2="172" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#CFA36A"/>
+      <stop offset="0.5" stop-color="#9B693C"/>
+      <stop offset="1" stop-color="#6B4221"/>
+    </linearGradient>
+    <pattern id="woolTwill" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M-2 10 L10 -2 M2 14 L14 2" stroke="#315076" stroke-width="1.1" opacity="0.35"/>
+      <path d="M0 12 L12 0" stroke="#0D1929" stroke-width="1.1" opacity="0.42"/>
+    </pattern>
+    <linearGradient id="hornToggle" x1="58" y1="112" x2="118" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EEC078"/>
+      <stop offset="0.35" stop-color="#CB863E"/>
+      <stop offset="0.72" stop-color="#8C4F1E"/>
+      <stop offset="1" stop-color="#562C0D"/>
+    </linearGradient>
+  </defs>
+  <rect x="2.5" y="2.5" width="171" height="167" rx="21" fill="url(#woolGrad)" stroke="url(#leatherPiping)" stroke-width="3.4"/>
+  <rect x="4" y="4" width="168" height="164" rx="19.5" fill="url(#woolTwill)"/>
+  <line x1="88" y1="10" x2="88" y2="162" stroke="#0E1A2B" stroke-width="2.2" opacity="0.55"/>
+  <line x1="89.8" y1="10" x2="89.8" y2="162" stroke="#36557A" stroke-width="1" opacity="0.35"/>
+  <rect x="9.5" y="9.5" width="157" height="153" rx="15" stroke="#D7AD74" stroke-width="1.9" stroke-dasharray="6.5 4.8" stroke-linecap="round"/>
+
+  <!-- Duffle Coat Leather Patches, Rope Loops & Sculpted Wooden Horn Toggle -->
+  <path d="M46 121 C56 115 68 116 78 121 C68 126 56 127 46 121 Z" stroke="#CFA166" stroke-width="2.8" fill="none"/>
+  <path d="M130 121 C120 115 108 116 98 121 C108 126 120 127 130 121 Z" stroke="#CFA166" stroke-width="2.8" fill="none"/>
+  <path d="M60 118.5 C72 114.5 104 114.5 116 118.5 C119 119.5 119 123.5 116 124.5 C104 128 72 128 60 124.5 C57 123.5 57 119.5 60 118.5 Z" fill="url(#hornToggle)" stroke="#3B1D07" stroke-width="1.5"/>
+  <path d="M66 119 C78 116.8 98 116.8 110 119" stroke="#FDE3B4" stroke-width="1.3" stroke-linecap="round" opacity="0.7"/>
+  <!-- Vertical Center Leather Loop Over Toggle -->
+  <rect x="84.5" y="114.5" width="7" height="14" rx="2.5" fill="#C88642" stroke="#47230A" stroke-width="1.2"/>
+</svg>

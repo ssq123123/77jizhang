@@ -1,0 +1,17 @@
+<resources>
+    <style name="SakuraJournalTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#B82A59</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#FAD4E0</item>
+        <item name="android:navigationBarColor">#FFFBFD</item>
+        <item name="android:windowBackground">#FFFBFD</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="SakuraJournalAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#A1214C</item>
+        <item name="android:colorBackground">#FFFBFD</item>
+        <item name="android:textColorPrimary">#35212F</item>
+    </style>
+</resources>

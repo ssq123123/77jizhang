@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 184">
+  <defs>
+    <linearGradient id="ceilGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eee7d6"/>
+      <stop offset="100%" stop-color="#dfd6c1"/>
+    </linearGradient>
+    <linearGradient id="wallGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d2c9b4"/>
+      <stop offset="28%" stop-color="#dcd4c1"/>
+      <stop offset="100%" stop-color="#d5ccb8"/>
+    </linearGradient>
+    <radialGradient id="signFace" cx="50%" cy="48%" r="62%">
+      <stop offset="0%" stop-color="#2c634c"/>
+      <stop offset="68%" stop-color="#1d4635"/>
+      <stop offset="100%" stop-color="#153528"/>
+    </radialGradient>
+    <linearGradient id="bladeMint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9ed0bc"/>
+      <stop offset="55%" stop-color="#7eb39e"/>
+      <stop offset="100%" stop-color="#619681"/>
+    </linearGradient>
+    <linearGradient id="neonTextFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff8c4a"/>
+      <stop offset="50%" stop-color="#f25329"/>
+      <stop offset="100%" stop-color="#d63919"/>
+    </linearGradient>
+    <filter id="neonBloom" x="-15%" y="-25%" width="130%" height="150%">
+      <feGaussianBlur stdDeviation="3.4" result="blur"/>
+    </filter>
+    <clipPath id="leftPillarClip">
+      <polygon points="0,16 56,24 56,184 0,184"/>
+    </clipPath>
+    <clipPath id="rightPillarClip">
+      <polygon points="712,24 768,16 768,184 712,184"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm retro plaster ceiling -->
+  <rect x="0" y="0" width="768" height="52" fill="url(#ceilGrad)"/>
+  <polygon points="56,24 74,45 694,45 712,24" fill="#d7ceb9" stroke="#362f29" stroke-width="1.6"/>
+  <line x1="0" y1="16" x2="56" y2="24" stroke="#362f29" stroke-width="1.8"/>
+  <line x1="768" y1="16" x2="712" y2="24" stroke="#362f29" stroke-width="1.8"/>
+
+  <!-- Back Cha Chaan Teng wood-paneled wall -->
+  <rect x="56" y="45" width="656" height="139" fill="url(#wallGrad)"/>
+  <line x1="84" y1="45" x2="84" y2="184" stroke="#bfb6a0" stroke-width="1.2" opacity="0.65"/><line x1="112" y1="45" x2="112" y2="184" stroke="#bfb6a0" stroke-width="1.2" opacity="0.65"/><line x1="140" y1="45" x2="140" y2="184" stroke="#bfb6a0" stroke-width="1.2" opacity="0.65"/><line x1="168" y1="45" x2="168" y2="184" stroke="#bfb6a0" stroke-width="1.2" opacity="0.65"/><line x1="196" y1="45" x2="196" y2="184" stroke="#bfb6a0" stroke-width="1.2" opacity="0.65"/><line x1="224" y1="45" x2="224" y2="184" stroke="#bfb6a0" stroke-width="1.2" opacity="0.65"/><line x1="252" y1="45" x2="252" y2="184" stroke="#bfb6a0" stroke-width="1.2" opacity="0.65"/><line x1="280" y1="45" x2="280" y2="184" stroke="#bfb6a0" stroke-width="1.2" opacity="0.65"/><line x1="308" y1="45" x2="308" y2="184" stroke="#bfb6a0" stroke-width="1.2" opacity="0.65"/><line x1="336" y1="45" x2="336" y2="184" stroke="#bfb6a0" stroke-width="1.2" opacity="0.65"/><line x1="364" y1="45" x2="364" y2="184" stroke="#bfb6a0" stroke-width="1.2" opacity="0.65"/><line x1="392" y1="45" x2="392" y2="184" stroke="#bfb6a0" stroke-width="1.2" opacity="0.65"/><line x1="420" y1="45" x2="420" y2="184" stroke="#bfb6a0" stroke-width="1.2" opacity="0.65"/><line x1="448" y1="45" x2="448" y2="184" stroke="#bfb6a0" stroke-width="1.2" opacity="0.65"/><line x1="476" y1="45" x2="476" y2="184" stroke="#bfb6a0" stroke-width="1.2" opacity="0.65"/><line x1="504" y1="45" x2="504" y2="184" stroke="#bfb6a0" stroke-width="1.2" opacity="0.65"/><line x1="532" y1="45" x2="532" y2="184" stroke="#bfb6a0" stroke-width="1.2" opacity="0.65"/><line x1="560" y1="45" x2="560" y2="184" stroke="#bfb6a0" stroke-width="1.2" opacity="0.65"/><line x1="588" y1="45" x2="588" y2="184" stroke="#bfb6a0" stroke-width="1.2" opacity="0.65"/><line x1="616" y1="45" x2="616" y2="184" stroke="#bfb6a0" stroke-width="1.2" opacity="0.65"/><line x1="644" y1="45" x2="644" y2="184" stroke="#bfb6a0" stroke-width="1.2" opacity="0.65"/><line x1="672" y1="45" x2="672" y2="184" stroke="#bfb6a0" stroke-width="1.2" opacity="0.65"/><line x1="700" y1="45" x2="700" y2="184" stroke="#bfb6a0" stroke-width="1.2" opacity="0.65"/>
+  <rect x="56" y="43" width="656" height="6" fill="#c3b9a2" stroke="#362f29" stroke-width="1.6"/>
+
+  <!-- Left & Right Mint Mosaic Tile Pillars -->
+  <g clip-path="url(#leftPillarClip)">
+    <rect x="0" y="14" width="56" height="172" fill="#f3f8f3"/><rect x="0.8" y="14.8" width="12.4" height="12.4" rx="1.6" fill="#98c8b5"/><rect x="14.8" y="14.8" width="12.4" height="12.4" rx="1.6" fill="#a6d4c2"/><rect x="28.8" y="14.8" width="12.4" height="12.4" rx="1.6" fill="#c1e5d8"/><rect x="42.8" y="14.8" width="12.4" height="12.4" rx="1.6" fill="#c1e5d8"/><path d="M44.6 21.6 V16.6 H49.6" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round" fill="none"/><rect x="0.8" y="28.8" width="12.4" height="12.4" rx="1.6" fill="#98c8b5"/><rect x="14.8" y="28.8" width="12.4" height="12.4" rx="1.6" fill="#c1e5d8"/><rect x="28.8" y="28.8" width="12.4" height="12.4" rx="1.6" fill="#add8c7"/><rect x="42.8" y="28.8" width="12.4" height="12.4" rx="1.6" fill="#b5ded0"/><path d="M44.6 35.6 V30.6 H49.6" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round" fill="none"/><rect x="0.8" y="42.8" width="12.4" height="12.4" rx="1.6" fill="#c1e5d8"/><rect x="14.8" y="42.8" width="12.4" height="12.4" rx="1.6" fill="#c1e5d8"/><rect x="28.8" y="42.8" width="12.4" height="12.4" rx="1.6" fill="#c1e5d8"/><rect x="42.8" y="42.8" width="12.4" height="12.4" rx="1.6" fill="#98c8b5"/><rect x="0.8" y="56.8" width="12.4" height="12.4" rx="1.6" fill="#add8c7"/><rect x="14.8" y="56.8" width="12.4" height="12.4" rx="1.6" fill="#b5ded0"/><rect x="28.8" y="56.8" width="12.4" height="12.4" rx="1.6" fill="#a6d4c2"/><rect x="42.8" y="56.8" width="12.4" height="12.4" rx="1.6" fill="#a6d4c2"/><rect x="0.8" y="70.8" width="12.4" height="12.4" rx="1.6" fill="#c1e5d8"/><rect x="14.8" y="70.8" width="12.4" height="12.4" rx="1.6" fill="#98c8b5"/><path d="M16.6 77.6 V72.6 H21.6" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round" fill="none"/><rect x="28.8" y="70.8" width="12.4" height="12.4" rx="1.6" fill="#c1e5d8"/><rect x="42.8" y="70.8" width="12.4" height="12.4" rx="1.6" fill="#98c8b5"/><rect x="0.8" y="84.8" width="12.4" height="12.4" rx="1.6" fill="#a6d4c2"/><path d="M2.6 91.6 V86.6 H7.6" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round" fill="none"/><rect x="14.8" y="84.8" width="12.4" height="12.4" rx="1.6" fill="#add8c7"/><rect x="28.8" y="84.8" width="12.4" height="12.4" rx="1.6" fill="#a6d4c2"/><rect x="42.8" y="84.8" width="12.4" height="12.4" rx="1.6" fill="#b5ded0"/><path d="M44.6 91.6 V86.6 H49.6" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round" fill="none"/><rect x="0.8" y="98.8" width="12.4" height="12.4" rx="1.6" fill="#a6d4c2"/><rect x="14.8" y="98.8" width="12.4" height="12.4" rx="1.6" fill="#c1e5d8"/><rect x="28.8" y="98.8" width="12.4" height="12.4" rx="1.6" fill="#98c8b5"/><rect x="42.8" y="98.8" width="12.4" height="12.4" rx="1.6" fill="#c1e5d8"/><rect x="0.8" y="112.8" width="12.4" height="12.4" rx="1.6" fill="#add8c7"/><rect x="14.8" y="112.8" width="12.4" height="12.4" rx="1.6" fill="#add8c7"/><path d="M16.6 119.6 V114.6 H21.6" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round" fill="none"/><rect x="28.8" y="112.8" width="12.4" height="12.4" rx="1.6" fill="#a6d4c2"/><rect x="42.8" y="112.8" width="12.4" height="12.4" rx="1.6" fill="#98c8b5"/><path d="M44.6 119.6 V114.6 H49.6" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round" fill="none"/><rect x="0.8" y="126.8" width="12.4" height="12.4" rx="1.6" fill="#c1e5d8"/><rect x="14.8" y="126.8" width="12.4" height="12.4" rx="1.6" fill="#add8c7"/><rect x="28.8" y="126.8" width="12.4" height="12.4" rx="1.6" fill="#b5ded0"/><rect x="42.8" y="126.8" width="12.4" height="12.4" rx="1.6" fill="#98c8b5"/><rect x="0.8" y="140.8" width="12.4" height="12.4" rx="1.6" fill="#b5ded0"/><rect x="14.8" y="140.8" width="12.4" height="12.4" rx="1.6" fill="#b5ded0"/><path d="M16.6 147.6 V142.6 H21.6" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round" fill="none"/><rect x="28.8" y="140.8" width="12.4" height="12.4" rx="1.6" fill="#b5ded0"/><rect x="42.8" y="140.8" width="12.4" height="12.4" rx="1.6" fill="#c1e5d8"/><rect x="0.8" y="154.8" width="12.4" height="12.4" rx="1.6" fill="#a6d4c2"/><rect x="14.8" y="154.8" width="12.4" height="12.4" rx="1.6" fill="#add8c7"/><rect x="28.8" y="154.8" width="12.4" height="12.4" rx="1.6" fill="#a6d4c2"/><path d="M30.6 161.6 V156.6 H35.6" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round" fill="none"/><rect x="42.8" y="154.8" width="12.4" height="12.4" rx="1.6" fill="#b5ded0"/><rect x="0.8" y="168.8" width="12.4" height="12.4" rx="1.6" fill="#a6d4c2"/><rect x="14.8" y="168.8" width="12.4" height="12.4" rx="1.6" fill="#a6d4c2"/><rect x="28.8" y="168.8" width="12.4" height="12.4" rx="1.6" fill="#add8c7"/><path d="M30.6 175.6 V170.6 H35.6" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round" fill="none"/><rect x="42.8" y="168.8" width="12.4" height="12.4" rx="1.6" fill="#b5ded0"/><rect x="0.8" y="182.8" width="12.4" height="2.7" rx="1.6" fill="#a6d4c2"/><rect x="14.8" y="182.8" width="12.4" height="2.7" rx="1.6" fill="#add8c7"/><rect x="28.8" y="182.8" width="12.4" height="2.7" rx="1.6" fill="#add8c7"/><rect x="42.8" y="182.8" width="12.4" height="2.7" rx="1.6" fill="#98c8b5"/>
+    <rect x="49" y="14" width="7" height="172" fill="#000000" fill-opacity="0.06"/>
+  </g>
+  <polyline points="0,16 56,24 56,184" fill="none" stroke="#2c332d" stroke-width="2.2"/>
+
+  <g clip-path="url(#rightPillarClip)">
+    <rect x="712" y="14" width="56" height="172" fill="#f3f8f3"/><rect x="712.8" y="14.8" width="12.4" height="12.4" rx="1.6" fill="#98c8b5"/><rect x="726.8" y="14.8" width="12.4" height="12.4" rx="1.6" fill="#c1e5d8"/><rect x="740.8" y="14.8" width="12.4" height="12.4" rx="1.6" fill="#b5ded0"/><rect x="754.8" y="14.8" width="12.4" height="12.4" rx="1.6" fill="#a6d4c2"/><rect x="712.8" y="28.8" width="12.4" height="12.4" rx="1.6" fill="#a6d4c2"/><rect x="726.8" y="28.8" width="12.4" height="12.4" rx="1.6" fill="#a6d4c2"/><rect x="740.8" y="28.8" width="12.4" height="12.4" rx="1.6" fill="#c1e5d8"/><rect x="754.8" y="28.8" width="12.4" height="12.4" rx="1.6" fill="#b5ded0"/><rect x="712.8" y="42.8" width="12.4" height="12.4" rx="1.6" fill="#add8c7"/><rect x="726.8" y="42.8" width="12.4" height="12.4" rx="1.6" fill="#add8c7"/><rect x="740.8" y="42.8" width="12.4" height="12.4" rx="1.6" fill="#b5ded0"/><rect x="754.8" y="42.8" width="12.4" height="12.4" rx="1.6" fill="#b5ded0"/><path d="M756.6 49.6 V44.6 H761.6" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round" fill="none"/><rect x="712.8" y="56.8" width="12.4" height="12.4" rx="1.6" fill="#c1e5d8"/><path d="M714.6 63.6 V58.6 H719.6" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round" fill="none"/><rect x="726.8" y="56.8" width="12.4" height="12.4" rx="1.6" fill="#c1e5d8"/><rect x="740.8" y="56.8" width="12.4" height="12.4" rx="1.6" fill="#b5ded0"/><rect x="754.8" y="56.8" width="12.4" height="12.4" rx="1.6" fill="#add8c7"/><rect x="712.8" y="70.8" width="12.4" height="12.4" rx="1.6" fill="#add8c7"/><rect x="726.8" y="70.8" width="12.4" height="12.4" rx="1.6" fill="#b5ded0"/><rect x="740.8" y="70.8" width="12.4" height="12.4" rx="1.6" fill="#98c8b5"/><rect x="754.8" y="70.8" width="12.4" height="12.4" rx="1.6" fill="#98c8b5"/><rect x="712.8" y="84.8" width="12.4" height="12.4" rx="1.6" fill="#add8c7"/><path d="M714.6 91.6 V86.6 H719.6" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round" fill="none"/><rect x="726.8" y="84.8" width="12.4" height="12.4" rx="1.6" fill="#b5ded0"/><rect x="740.8" y="84.8" width="12.4" height="12.4" rx="1.6" fill="#a6d4c2"/><rect x="754.8" y="84.8" width="12.4" height="12.4" rx="1.6" fill="#c1e5d8"/><rect x="712.8" y="98.8" width="12.4" height="12.4" rx="1.6" fill="#98c8b5"/><path d="M714.6 105.6 V100.6 H719.6" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round" fill="none"/><rect x="726.8" y="98.8" width="12.4" height="12.4" rx="1.6" fill="#98c8b5"/><rect x="740.8" y="98.8" width="12.4" height="12.4" rx="1.6" fill="#98c8b5"/><rect x="754.8" y="98.8" width="12.4" height="12.4" rx="1.6" fill="#a6d4c2"/><rect x="712.8" y="112.8" width="12.4" height="12.4" rx="1.6" fill="#b5ded0"/><rect x="726.8" y="112.8" width="12.4" height="12.4" rx="1.6" fill="#98c8b5"/><rect x="740.8" y="112.8" width="12.4" height="12.4" rx="1.6" fill="#b5ded0"/><rect x="754.8" y="112.8" width="12.4" height="12.4" rx="1.6" fill="#98c8b5"/><rect x="712.8" y="126.8" width="12.4" height="12.4" rx="1.6" fill="#98c8b5"/><rect x="726.8" y="126.8" width="12.4" height="12.4" rx="1.6" fill="#a6d4c2"/><path d="M728.6 133.6 V128.6 H733.6" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round" fill="none"/><rect x="740.8" y="126.8" width="12.4" height="12.4" rx="1.6" fill="#c1e5d8"/><path d="M742.6 133.6 V128.6 H747.6" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round" fill="none"/><rect x="754.8" y="126.8" width="12.4" height="12.4" rx="1.6" fill="#a6d4c2"/><rect x="712.8" y="140.8" width="12.4" height="12.4" rx="1.6" fill="#add8c7"/><path d="M714.6 147.6 V142.6 H719.6" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round" fill="none"/><rect x="726.8" y="140.8" width="12.4" height="12.4" rx="1.6" fill="#b5ded0"/><rect x="740.8" y="140.8" width="12.4" height="12.4" rx="1.6" fill="#c1e5d8"/><rect x="754.8" y="140.8" width="12.4" height="12.4" rx="1.6" fill="#add8c7"/><rect x="712.8" y="154.8" width="12.4" height="12.4" rx="1.6" fill="#b5ded0"/><rect x="726.8" y="154.8" width="12.4" height="12.4" rx="1.6" fill="#add8c7"/><rect x="740.8" y="154.8" width="12.4" height="12.4" rx="1.6" fill="#add8c7"/><rect x="754.8" y="154.8" width="12.4" height="12.4" rx="1.6" fill="#add8c7"/><rect x="712.8" y="168.8" width="12.4" height="12.4" rx="1.6" fill="#b5ded0"/><rect x="726.8" y="168.8" width="12.4" height="12.4" rx="1.6" fill="#a6d4c2"/><rect x="740.8" y="168.8" width="12.4" height="12.4" rx="1.6" fill="#b5ded0"/><rect x="754.8" y="168.8" width="12.4" height="12.4" rx="1.6" fill="#add8c7"/><rect x="712.8" y="182.8" width="12.4" height="2.7" rx="1.6" fill="#98c8b5"/><rect x="726.8" y="182.8" width="12.4" height="2.7" rx="1.6" fill="#98c8b5"/><rect x="740.8" y="182.8" width="12.4" height="2.7" rx="1.6" fill="#add8c7"/><rect x="754.8" y="182.8" width="12.4" height="2.7" rx="1.6" fill="#a6d4c2"/>
+    <rect x="712" y="14" width="7" height="172" fill="#000000" fill-opacity="0.06"/>
+  </g>
+  <polyline points="768,16 712,24 712,184" fill="none" stroke="#2c332d" stroke-width="2.2"/>
+
+  <!-- 8 Crisp Vertical HK Cafe Menu Tags -->
+  
+    <g>
+      <line x1="82.5" y1="43" x2="82.5" y2="77.0" stroke="#2d2621" stroke-width="1.8"/>
+      <rect x="67.5" y="75.5" width="33" height="95" rx="3.5" fill="#000000" fill-opacity="0.12"/>
+      <rect x="66" y="73" width="33" height="95" rx="3.5" fill="#fbf3e0" stroke="#332922" stroke-width="1.8"/>
+      <rect x="69.6" y="76.8" width="25.8" height="87.4" rx="1.8" fill="none" stroke="#c84a37" stroke-width="1.15"/>
+      <circle cx="82.5" cy="79.5" r="1.7" fill="#332922"/>
+      <text x="82.5" y="96.5" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="15.6" font-weight="700" fill="#ad2c1d">丝</text><text x="82.5" y="116.0" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="15.6" font-weight="700" fill="#ad2c1d">袜</text><text x="82.5" y="135.5" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="15.6" font-weight="700" fill="#ad2c1d">奶</text><text x="82.5" y="155.0" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="15.6" font-weight="700" fill="#ad2c1d">茶</text>
+    </g>
+    <g>
+      <line x1="122.5" y1="43" x2="122.5" y2="77.0" stroke="#2d2621" stroke-width="1.8"/>
+      <rect x="107.5" y="75.5" width="33" height="95" rx="3.5" fill="#000000" fill-opacity="0.12"/>
+      <rect x="106" y="73" width="33" height="95" rx="3.5" fill="#fbf3e0" stroke="#332922" stroke-width="1.8"/>
+      <rect x="109.6" y="76.8" width="25.8" height="87.4" rx="1.8" fill="none" stroke="#c84a37" stroke-width="1.15"/>
+      <circle cx="122.5" cy="79.5" r="1.7" fill="#332922"/>
+      <text x="122.5" y="96.5" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="15.6" font-weight="700" fill="#ad2c1d">酥</text><text x="122.5" y="116.0" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="15.6" font-weight="700" fill="#ad2c1d">皮</text><text x="122.5" y="135.5" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="15.6" font-weight="700" fill="#ad2c1d">蛋</text><text x="122.5" y="155.0" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="15.6" font-weight="700" fill="#ad2c1d">挞</text>
+    </g>
+    <g>
+      <line x1="162.5" y1="43" x2="162.5" y2="77.0" stroke="#2d2621" stroke-width="1.8"/>
+      <rect x="147.5" y="75.5" width="33" height="95" rx="3.5" fill="#000000" fill-opacity="0.12"/>
+      <rect x="146" y="73" width="33" height="95" rx="3.5" fill="#fbf3e0" stroke="#332922" stroke-width="1.8"/>
+      <rect x="149.6" y="76.8" width="25.8" height="87.4" rx="1.8" fill="none" stroke="#c84a37" stroke-width="1.15"/>
+      <circle cx="162.5" cy="79.5" r="1.7" fill="#332922"/>
+      <text x="162.5" y="93.5" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#ad2c1d">冰</text><text x="162.5" y="109.4" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#ad2c1d">镇</text><text x="162.5" y="125.3" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#ad2c1d">菠</text><text x="162.5" y="141.1" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#ad2c1d">萝</text><text x="162.5" y="157.0" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#ad2c1d">油</text>
+    </g>
+    <g>
+      <line x1="202.5" y1="43" x2="202.5" y2="77.0" stroke="#2d2621" stroke-width="1.8"/>
+      <rect x="187.5" y="75.5" width="33" height="95" rx="3.5" fill="#000000" fill-opacity="0.12"/>
+      <rect x="186" y="73" width="33" height="95" rx="3.5" fill="#fbf3e0" stroke="#332922" stroke-width="1.8"/>
+      <rect x="189.6" y="76.8" width="25.8" height="87.4" rx="1.8" fill="none" stroke="#c84a37" stroke-width="1.15"/>
+      <circle cx="202.5" cy="79.5" r="1.7" fill="#332922"/>
+      <text x="202.5" y="101.5" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="16.8" font-weight="700" fill="#ad2c1d">西</text><text x="202.5" y="125.8" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="16.8" font-weight="700" fill="#ad2c1d">多</text><text x="202.5" y="150.0" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="16.8" font-weight="700" fill="#ad2c1d">士</text>
+    </g>
+  
+    <g>
+      <line x1="565.5" y1="43" x2="565.5" y2="77.0" stroke="#2d2621" stroke-width="1.8"/>
+      <rect x="550.5" y="75.5" width="33" height="95" rx="3.5" fill="#000000" fill-opacity="0.12"/>
+      <rect x="549" y="73" width="33" height="95" rx="3.5" fill="#fbf3e0" stroke="#332922" stroke-width="1.8"/>
+      <rect x="552.6" y="76.8" width="25.8" height="87.4" rx="1.8" fill="none" stroke="#c84a37" stroke-width="1.15"/>
+      <circle cx="565.5" cy="79.5" r="1.7" fill="#332922"/>
+      <text x="565.5" y="96.5" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="15.6" font-weight="700" fill="#ad2c1d">鱼</text><text x="565.5" y="116.0" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="15.6" font-weight="700" fill="#ad2c1d">蛋</text><text x="565.5" y="135.5" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="15.6" font-weight="700" fill="#ad2c1d">粗</text><text x="565.5" y="155.0" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="15.6" font-weight="700" fill="#ad2c1d">面</text>
+    </g>
+    <g>
+      <line x1="605.5" y1="43" x2="605.5" y2="77.0" stroke="#2d2621" stroke-width="1.8"/>
+      <rect x="590.5" y="75.5" width="33" height="95" rx="3.5" fill="#000000" fill-opacity="0.12"/>
+      <rect x="589" y="73" width="33" height="95" rx="3.5" fill="#fbf3e0" stroke="#332922" stroke-width="1.8"/>
+      <rect x="592.6" y="76.8" width="25.8" height="87.4" rx="1.8" fill="none" stroke="#c84a37" stroke-width="1.15"/>
+      <circle cx="605.5" cy="79.5" r="1.7" fill="#332922"/>
+      <text x="605.5" y="101.5" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="16.8" font-weight="700" fill="#ad2c1d">冻</text><text x="605.5" y="125.8" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="16.8" font-weight="700" fill="#ad2c1d">柠</text><text x="605.5" y="150.0" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="16.8" font-weight="700" fill="#ad2c1d">茶</text>
+    </g>
+    <g>
+      <line x1="645.5" y1="43" x2="645.5" y2="77.0" stroke="#2d2621" stroke-width="1.8"/>
+      <rect x="630.5" y="75.5" width="33" height="95" rx="3.5" fill="#000000" fill-opacity="0.12"/>
+      <rect x="629" y="73" width="33" height="95" rx="3.5" fill="#fbf3e0" stroke="#332922" stroke-width="1.8"/>
+      <rect x="632.6" y="76.8" width="25.8" height="87.4" rx="1.8" fill="none" stroke="#c84a37" stroke-width="1.15"/>
+      <circle cx="645.5" cy="79.5" r="1.7" fill="#332922"/>
+      <text x="645.5" y="96.5" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="15.6" font-weight="700" fill="#ad2c1d">干</text><text x="645.5" y="116.0" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="15.6" font-weight="700" fill="#ad2c1d">炒</text><text x="645.5" y="135.5" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="15.6" font-weight="700" fill="#ad2c1d">牛</text><text x="645.5" y="155.0" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="15.6" font-weight="700" fill="#ad2c1d">河</text>
+    </g>
+    <g>
+      <line x1="685.5" y1="43" x2="685.5" y2="77.0" stroke="#2d2621" stroke-width="1.8"/>
+      <rect x="670.5" y="75.5" width="33" height="95" rx="3.5" fill="#000000" fill-opacity="0.12"/>
+      <rect x="669" y="73" width="33" height="95" rx="3.5" fill="#fbf3e0" stroke="#332922" stroke-width="1.8"/>
+      <rect x="672.6" y="76.8" width="25.8" height="87.4" rx="1.8" fill="none" stroke="#c84a37" stroke-width="1.15"/>
+      <circle cx="685.5" cy="79.5" r="1.7" fill="#332922"/>
+      <text x="685.5" y="96.5" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="15.6" font-weight="700" fill="#ad2c1d">马</text><text x="685.5" y="116.0" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="15.6" font-weight="700" fill="#ad2c1d">尔</text><text x="685.5" y="135.5" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="15.6" font-weight="700" fill="#ad2c1d">代</text><text x="685.5" y="155.0" text-anchor="middle" font-family="'STKaiti','KaiTi','Microsoft YaHei',sans-serif" font-size="15.6" font-weight="700" fill="#ad2c1d">夫</text>
+    </g>
+
+  <!-- Glowing Retro Neon Signboard: 春田花花冰室 -->
+  <g>
+    <!-- Hanging iron rods -->
+    <line x1="286" y1="45" x2="286" y2="66" stroke="#242925" stroke-width="3.2"/>
+    <line x1="482" y1="45" x2="482" y2="66" stroke="#242925" stroke-width="3.2"/>
+    <circle cx="286" cy="64" r="3.6" fill="#859c8e" stroke="#242925" stroke-width="1.6"/>
+    <circle cx="482" cy="64" r="3.6" fill="#859c8e" stroke="#242925" stroke-width="1.6"/>
+
+    <!-- Signboard drop shadow -->
+    <rect x="234" y="68" width="304" height="106" rx="18" fill="#000000" fill-opacity="0.18"/>
+    <!-- Signboard outer dark-emerald metal frame -->
+    <rect x="232" y="64" width="304" height="106" rx="18" fill="url(#signFace)" stroke="#1f2822" stroke-width="2.5"/>
+    <!-- Neon border outer soft bloom -->
+    <rect x="240" y="72" width="288" height="90" rx="12" fill="none" stroke="#6ce0a3" stroke-width="5.5" opacity="0.32" filter="url(#neonBloom)"/>
+    <!-- Crisp mint-cream neon outer border tube -->
+    <rect x="240" y="72" width="288" height="90" rx="12" fill="none" stroke="#e4fce6" stroke-width="2.8"/>
+    <!-- Inner vintage jade-gold trim -->
+    <rect x="246.5" y="78.5" width="275" height="77" rx="8.5" fill="none" stroke="#85cca8" stroke-width="1.25" opacity="0.85"/>
+
+    <!-- Corner brass rivets -->
+    <circle cx="254" cy="86" r="2" fill="#bfe8cf"/>
+    <circle cx="514" cy="86" r="2" fill="#bfe8cf"/>
+    <circle cx="254" cy="148" r="2" fill="#bfe8cf"/>
+    <circle cx="514" cy="148" r="2" fill="#bfe8cf"/>
+
+    <!-- Neon Signboard Text: 春田花花冰室 -->
+    <text x="384" y="131" text-anchor="middle" font-family="'STLITI','SIMLI','STKaiti','KaiTi','Microsoft YaHei',serif" font-size="40.5" font-weight="700" letter-spacing="2.5" fill="#ff5924" stroke="#ff5924" stroke-width="7" opacity="0.48" filter="url(#neonBloom)">春田花花冰室</text>
+    <text x="384" y="133" text-anchor="middle" font-family="'STLITI','SIMLI','STKaiti','KaiTi','Microsoft YaHei',serif" font-size="40.5" font-weight="700" letter-spacing="2.5" fill="#10271d" stroke="#10271d" stroke-width="4.5">春田花花冰室</text>
+    <text x="384" y="131" text-anchor="middle" font-family="'STLITI','SIMLI','STKaiti','KaiTi','Microsoft YaHei',serif" font-size="40.5" font-weight="700" letter-spacing="2.5" fill="url(#neonTextFill)" stroke="#ff884d" stroke-width="1.8">春田花花冰室</text>
+    <text x="384" y="131" text-anchor="middle" font-family="'STLITI','SIMLI','STKaiti','KaiTi','Microsoft YaHei',serif" font-size="40.5" font-weight="700" letter-spacing="2.5" fill="none" stroke="#ffeac0" stroke-width="0.85">春田花花冰室</text>
+  </g>
+
+  <!-- Vintage Mint-Green 3-Blade Ceiling Fan (front blade overlaps signboard top slightly) -->
+  <g>
+    <!-- Upper-left fan blade -->
+    <path d="M366,35 L281,10 C273,8 269,14 275,19 L358,42 Z" fill="url(#bladeMint)" stroke="#252e28" stroke-width="2" stroke-linejoin="round"/>
+    <line x1="354" y1="36" x2="288" y2="16" stroke="#dcf2e7" stroke-width="1.3" stroke-linecap="round" opacity="0.65"/>
+
+    <!-- Upper-right fan blade -->
+    <path d="M402,36 L491,17 C499,16 503,23 495,27 L406,43 Z" fill="url(#bladeMint)" stroke="#252e28" stroke-width="2" stroke-linejoin="round"/>
+    <line x1="412" y1="38" x2="486" y2="22" stroke="#dcf2e7" stroke-width="1.3" stroke-linecap="round" opacity="0.65"/>
+
+    <!-- Ceiling canopy & downrod -->
+    <path d="M370,0 H398 L393,11 C390,14 378,14 375,11 Z" fill="#78af99" stroke="#252e28" stroke-width="2"/>
+    <rect x="381" y="12" width="6" height="21" fill="#689e88" stroke="#252e28" stroke-width="1.8"/>
+
+    <!-- Motor hub -->
+    <ellipse cx="384" cy="39" rx="24" ry="9.5" fill="#7cb39d" stroke="#252e28" stroke-width="2"/>
+    <ellipse cx="384" cy="37" rx="17" ry="5.5" fill="#9bd0bb" stroke="#252e28" stroke-width="1.5"/>
+    <ellipse cx="384" cy="43" rx="11" ry="4" fill="#598d78" stroke="#252e28" stroke-width="1.6"/>
+
+    <!-- Front-left foreshortened blade (casting subtle shadow on signboard frame) -->
+    <path d="M377,45 L344,75 C339,79 349,83 356,78 L387,47 Z" fill="#000000" fill-opacity="0.16"/>
+    <path d="M375,43 L342,72 C337,76 347,80 354,75 L386,45 Z" fill="url(#bladeMint)" stroke="#252e28" stroke-width="2" stroke-linejoin="round"/>
+    <line x1="376" y1="47" x2="349" y2="72" stroke="#dcf2e7" stroke-width="1.3" stroke-linecap="round" opacity="0.7"/>
+  </g>
+</svg>

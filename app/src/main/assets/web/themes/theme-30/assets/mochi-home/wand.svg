@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="w-rod" x1="28" y1="28" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffd0ea"/>
+      <stop offset=".5" stop-color="#e5a6ef"/>
+      <stop offset="1" stop-color="#b987e6"/>
+    </linearGradient>
+    <linearGradient id="w-star" x1="12" y1="8" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff59e"/>
+      <stop offset=".55" stop-color="#ffd652"/>
+      <stop offset="1" stop-color="#f5aa36"/>
+    </linearGradient>
+    <linearGradient id="w-gem" x1="18" y1="16" x2="33" y2="32" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffd9ec"/>
+      <stop offset="1" stop-color="#ff8fbe"/>
+    </linearGradient>
+  </defs>
+  <path d="M31 27 56 52a4.2 4.2 0 0 1-6 6L25 33Z" fill="url(#w-rod)" stroke="#6d2d56" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M25.5 6.5c1.3 0 2.5.7 3.1 1.9l3.3 6.5 7.2 1.1c1.3.2 2.4 1.1 2.8 2.4.4 1.3.1 2.7-.9 3.6l-5.2 5.1 1.2 7.2c.2 1.3-.3 2.6-1.4 3.4-1.1.8-2.5.9-3.7.3L25.5 34.6l-6.4 3.4c-1.2.6-2.6.5-3.7-.3-1.1-.8-1.6-2.1-1.4-3.4l1.2-7.2-5.2-5.1c-1-.9-1.3-2.3-.9-3.6.4-1.3 1.5-2.2 2.8-2.4l7.2-1.1 3.3-6.5c.6-1.2 1.8-1.9 3.1-1.9Z" fill="url(#w-star)" stroke="#6d2d56" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M25.5 14.2 27.6 18.5l4.7.7-3.4 3.3.8 4.7-4.2-2.2-4.2 2.2.8-4.7-3.4-3.3 4.7-.7Z" fill="url(#w-gem)" stroke="#a84476" stroke-width="1.6" stroke-linejoin="round"/>
+  <ellipse cx="21" cy="14" rx="3" ry="1.6" transform="rotate(-28 21 14)" fill="#ffffff" fill-opacity=".85"/>
+  <circle cx="50" cy="16" r="2.2" fill="#ffe47a"/>
+  <circle cx="14" cy="46" r="2" fill="#ffb3d6"/>
+</svg>

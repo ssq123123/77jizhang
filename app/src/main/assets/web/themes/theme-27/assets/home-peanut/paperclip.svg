@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 72" fill="none">
+  <defs>
+    <linearGradient id="brassClip" x1="6" y1="4" x2="30" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fae199"/>
+      <stop offset="45%" stop-color="#dfb250"/>
+      <stop offset="100%" stop-color="#ad7c24"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft cast shadow on card -->
+  <path d="M12 18 V53 C12 61, 26 61, 26 53 V14 C26 6, 10 6, 10 15 V47 C10 52.5, 20 52.5, 20 47 V21"
+        transform="translate(2.2, 2.5)" stroke="#2c2010" stroke-opacity="0.22" stroke-width="5.2" stroke-linecap="round"/>
+  <!-- Dark ink outline -->
+  <path d="M12 18 V53 C12 61, 26 61, 26 53 V14 C26 6, 10 6, 10 15 V47 C10 52.5, 20 52.5, 20 47 V21"
+        stroke="#2c1e0e" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Metallic brass wire -->
+  <path d="M12 18 V53 C12 61, 26 61, 26 53 V14 C26 6, 10 6, 10 15 V47 C10 52.5, 20 52.5, 20 47 V21"
+        stroke="url(#brassClip)" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,17 @@
+<resources>
+    <style name="BrickVaultTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#AD341D</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#F6EFE9</item>
+        <item name="android:navigationBarColor">#F7F1EB</item>
+        <item name="android:windowBackground">#F7F1EB</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="BrickVaultAlert" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#76429A</item>
+        <item name="android:colorBackground">#FFFCF9</item>
+        <item name="android:textColorPrimary">#241D1A</item>
+    </style>
+</resources>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 298 53" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="stone" x1=".1" y1="1" x2=".75" y2="0"><stop stop-color="#939dc2"/><stop offset=".44" stop-color="#a7a9ca"/><stop offset=".77" stop-color="#b6aec4"/><stop offset="1" stop-color="#e4bbac"/></linearGradient>
+    <linearGradient id="flank" x1=".14" y1="0" x2=".73" y2="1"><stop stop-color="#e8a67f"/><stop offset=".42" stop-color="#a67d77"/><stop offset=".72" stop-color="#777591"/><stop offset="1" stop-color="#9c9bb9"/></linearGradient>
+    <radialGradient id="scree"><stop stop-color="#8d95bb" stop-opacity=".55"/><stop offset="1" stop-color="#8690b7" stop-opacity="0"/></radialGradient>
+    <clipPath id="surface"><path d="M6 53Q33 35 67 26 110 12 151 13q44-1 94 16l28 10 21 14Z"/></clipPath>
+    <filter id="grain"><feTurbulence baseFrequency=".54" numOctaves="3" stitchTiles="stitch" type="fractalNoise"/></filter>
+  </defs>
+  <path d="M231 30q12-7 20-10l9-7 7 2q-1 11 6 28l-34-8" fill="url(#flank)" stroke="#56464d" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M244 27q4-2 8-6m11 1 2 7 2 6" fill="none" stroke="#71606a" stroke-linecap="round"/>
+  <g clip-path="url(#surface)">
+    <path d="M0 9h298v45H0z" fill="url(#stone)"/><ellipse cx="90" cy="45" rx="74" ry="28" fill="url(#scree)"/>
+    <path d="M0 9h298v45H0z" filter="url(#grain)" opacity=".16" style="mix-blend-mode:soft-light"/>
+    <g stroke="#606076" stroke-linecap="round" fill="none" stroke-width="1.05">
+      <path d="M98 32q2-5 8-6l13-1q-1 5-9 5l-9-.4-2 3m22-8 3 4 2 .4m-47 12q1-4 4-5l3 .7m-55 6 2-2m186-3q5-5 10-4l8 3-1 1.5-10-2.7m13 0q0 3 2 4m6-7 3 1"/>
+      <path d="m177 24 1 0m2 0h.4m3-.3h.8m44 2 1.3.5m-23-3 2 .7m2 .6 1.1.3m-119 11 3-.5" stroke-width=".8"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#50424a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 52q32-21 64-27 37-12 76-12m12 .2q18 .9 31 3m1.4.2q23 2.5 48 12.1 35 11.5 54 24" stroke-width="1.25"/>
+    <path d="M35 44q5-7 8-20 1-4 5-5l6-2 3-.5q6 7 17 11" fill="url(#flank)" stroke="none"/>
+    <path d="M35 43q5-7 8-20 1-4 5-5l6-2 3-.5q5 7 17 12m-29-4-.3 8m4-3.8-1.6 7.4m9-14q5 4.5 10 6.4" stroke-width="1.05"/>
+    <path d="m44.8 22 3-1.7 2.8.2 2-2 3.2-.6-1.4 2.1-3.6 2-2.1-.1-2.2 1Z" fill="#c88963" stroke-width=".8"/>
+    <path d="M46 15c2-2-2-4-4-5-2-1-1-3 1-5m6 9c-4-4 3-5 1-8m212 6c2-2-2-4 1-6s5-.5 6-3m-4 10c3-4 5-2 8-4" stroke-width=".75" opacity=".85"/>
+  </g>
+</svg>

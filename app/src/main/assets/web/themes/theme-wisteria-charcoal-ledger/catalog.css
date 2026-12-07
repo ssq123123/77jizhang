@@ -1,0 +1,35 @@
+#theme-list .wcl-theme-card {
+  position: relative; isolation: isolate; display: flex; align-items: center; justify-content: space-between;
+  gap: .6rem; padding: .7rem .9rem .65rem 1.12rem; overflow: hidden;
+  border: 1px solid #d3b8cc; border-radius: 1.1rem; color: #382a34; text-align: start;
+  background: url('assets/canopy.svg') right top / auto 1.5rem repeat-x,
+    linear-gradient(106deg, #fffaf6 8%, #faeaf0 59%, #f0deed);
+  box-shadow: inset 0 0 0 1px #fffdfa;
+}
+#theme-list .wcl-theme-card::before {
+  content: ""; position: absolute; inset: 0 auto 0 0; width: .36rem; pointer-events: none;
+  background: #abc5ac url('assets/ichimatsu.svg') 0 0 / .48rem;
+}
+#theme-list .wcl-card-label { min-width: 0; padding-top: .35rem; }
+#theme-list .wcl-card-label strong { color: #34252e; font-size: 1.02rem; line-height: 1.28; overflow-wrap: anywhere; }
+#theme-list .wcl-card-label b {
+  display: inline-block; margin-top: .22rem; padding: .07rem .54rem;
+  border: 1px solid #ccb5ca; border-radius: 2rem; color: #5b3c62; background: #f1e7f2;
+  font-size: .69rem;
+}
+#theme-list .wcl-card-label [data-theme-current] { background: #e2f0e5; color: #315a41; border-color: #abc4ae; }
+#theme-list .wcl-card-label [hidden] { display: none; }
+#theme-list .wcl-theme-card > img { width: 25%; max-height: 4.3rem; object-fit: contain; }
+#theme-list .wcl-theme-card:focus-visible { outline: 2px solid #734d79; outline-offset: 2px; }
+#theme-preview[data-preview-theme="theme-wisteria-charcoal-ledger"] .t2-device-stage {
+  background: url('assets/canopy.svg') top center / 100% auto no-repeat, linear-gradient(155deg,#f2dce8,#fcf5ee 62%,#ebddec);
+  border-color: #cab0c3;
+}
+#t2-widget-wallpaper[data-preview-skin="wisteria_charcoal_ledger"] [data-pin-widget] {
+  background-color: #fff9f8; border: 1px solid #c2a7bd;
+  box-shadow: inset .19rem 0 #57816a, inset .3rem 0 #d5e5d9, 0 .1rem .4rem #55384f24;
+}
+#t2-widget-wallpaper[data-preview-skin="wisteria_charcoal_ledger"] .t2-w-plus-orb {
+  background: transparent url('assets/objects/widget-add.webp') center / contain no-repeat;
+  color: transparent; box-shadow: none;
+}

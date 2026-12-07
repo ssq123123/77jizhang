@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 48" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wb-tab-idl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eaeff6"/>
+      <stop offset=".55" stop-color="#dfe6f0"/>
+      <stop offset="1" stop-color="#cfd9e6"/>
+    </linearGradient>
+  </defs>
+  <polygon points="15,2 129,2 142,24 129,46 15,46 2,24" fill="url(#wb-tab-idl)" stroke="#2b3544" stroke-width="2.1" stroke-linejoin="round"/>
+  <polyline points="5,24 16,4.5 128,4.5 139,24" fill="none" stroke="#ffffff" stroke-width="1.5" opacity=".88"/>
+</svg>

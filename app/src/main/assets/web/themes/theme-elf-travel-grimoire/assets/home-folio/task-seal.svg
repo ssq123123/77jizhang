@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="65" height="65" viewBox="0 0 65 65">
+  <defs><radialGradient id="wax" cx=".33" cy=".25" r=".82"><stop stop-color="#c96c58"/><stop offset=".48" stop-color="#a04336"/><stop offset="1" stop-color="#582427"/></radialGradient></defs>
+  <path d="M29 2c7-1 10 2 17 5s11 2 13 11l4 13c1 6-2 12-4 18s-10 7-14 11c-5 4-11 4-17 2l-11-5c-7-1-9-5-12-11-1-5-4-9-3-15s5-10 6-15S14 8 20 6Z" fill="url(#wax)" stroke="#662530" stroke-width="2.3"/>
+  <path d="M28 7c7-2 10 2 16 4 7 1 10 3 11 10 3 6 5 11 2 17s-2 11-9 13c-5 2-10 8-16 7-6 0-10-5-16-6-6-2-8-7-9-13-3-5-1-10 2-15 1-6 3-11 9-12Z" fill="none" stroke="#d88065" stroke-opacity=".8" stroke-width="1.55"/>
+  <circle cx="32.5" cy="32" r="21.5" fill="none" stroke="#7c312c" stroke-width="1.9"/>
+  <path d="M16 25c3-7 9-11 16-12m4 38c6-1 12-5 14-11" fill="none" stroke="#dfa17e" stroke-width="1.35" stroke-linecap="round"/>
+</svg>

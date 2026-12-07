@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 76">
+  <!-- Rising comic steam wisps -->
+  <g fill="none" stroke="#1b140e" stroke-width="2.4" stroke-linecap="round">
+    <path d="M33 14 C31 9, 36 6, 34 2"/>
+    <path d="M46 13 C44 8, 49 5, 47 1"/>
+    <path d="M59 14 C57 9, 62 6, 60 2"/>
+  </g>
+  <!-- Retro cream toaster oven body -->
+  <rect x="8" y="18" width="76" height="52" rx="8" fill="#f5e6c3" stroke="#19130d" stroke-width="3"/>
+  <!-- Top warm highlight & vents -->
+  <path d="M15 22 H77" stroke="#fffdf2" stroke-width="2" stroke-linecap="round"/>
+  <!-- Inner glowing oven window -->
+  <rect x="16" y="29" width="50" height="31" rx="4" fill="#ffbe3b" stroke="#19130d" stroke-width="2.6"/>
+  <!-- Top heating element glow -->
+  <path d="M20 33 H62" stroke="#e03a16" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Mini bubbling lasagna dish inside oven -->
+  <path d="M22 49 H60 L57 57 H25 Z" fill="#fff8eb" stroke="#19130d" stroke-width="2"/>
+  <path d="M23 49 C26 44, 34 43, 41 45 C48 43, 55 44, 59 49 Z" fill="#e65317" stroke="#19130d" stroke-width="1.8"/>
+  <path d="M25 48 C30 45, 36 46, 42 45 C48 46, 53 45, 57 48" stroke="#ffd94a" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Right control dials -->
+  <circle cx="75" cy="36" r="4" fill="#d94126" stroke="#19130d" stroke-width="2"/>
+  <circle cx="75" cy="49" r="4" fill="#e8b838" stroke="#19130d" stroke-width="2"/>
+  <!-- Oven handle bar -->
+  <rect x="20" y="23" width="42" height="3.6" rx="1.8" fill="#fff9ea" stroke="#19130d" stroke-width="1.8"/>
+  <!-- Little feet -->
+  <path d="M16 70 v4 M76 70 v4" stroke="#19130d" stroke-width="3.2" stroke-linecap="round"/>
+</svg>

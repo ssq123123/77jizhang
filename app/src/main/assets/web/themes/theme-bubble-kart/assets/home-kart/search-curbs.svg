@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 56" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="asphalt" x1="0" y1="0" x2="0" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5d6675"/>
+      <stop offset="100%" stop-color="#7c8b9e" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Top asphalt lip behind search capsule top curve -->
+  <rect x="0" y="0" width="768" height="22" fill="url(#asphalt)" opacity=".65"/>
+  <!-- Left exiting curb -->
+  <polygon points="0,0 64,0 0,36" fill="#6b7688"/>
+  <polygon points="0,0 44,0 0,25" fill="#ffffff"/>
+  <polygon points="0,0 24,0 0,14" fill="#ea3f31"/>
+  <line x1="60" y1="0" x2="0" y2="34" stroke="#d8ecfa" stroke-width="3"/>
+  <!-- Right exiting curb -->
+  <polygon points="768,0 704,0 768,36" fill="#6b7688"/>
+  <polygon points="768,0 724,0 768,25" fill="#ffffff"/>
+  <polygon points="768,0 744,0 768,14" fill="#ea3f31"/>
+  <line x1="708" y1="0" x2="768" y2="34" stroke="#d8ecfa" stroke-width="3"/>
+</svg>

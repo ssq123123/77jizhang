@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="64" viewBox="0 0 96 64">
+  <rect width="96" height="64" fill="#8f1d0d"/>
+  <!-- Savory bubbling tomato meat-sauce ragu chunks -->
+  <g fill="#ba2e17" stroke="#590e04" stroke-width="1.4">
+    <ellipse cx="16" cy="18" rx="9" ry="5.5"/>
+    <ellipse cx="42" cy="15" rx="10" ry="6"/>
+    <ellipse cx="72" cy="19" rx="11" ry="6"/>
+    <ellipse cx="28" cy="34" rx="11" ry="6"/>
+    <ellipse cx="58" cy="33" rx="10" ry="5.8"/>
+    <ellipse cx="84" cy="36" rx="9" ry="5.5"/>
+    <ellipse cx="15" cy="50" rx="10" ry="5.5"/>
+    <ellipse cx="46" cy="49" rx="12" ry="6"/>
+    <ellipse cx="76" cy="51" rx="10" ry="5.5"/>
+  </g>
+  <!-- Glossy sauce highlights -->
+  <g fill="#f26b44" opacity="0.72">
+    <ellipse cx="14" cy="16" rx="4" ry="1.8"/>
+    <ellipse cx="40" cy="13" rx="4.5" ry="1.8"/>
+    <ellipse cx="70" cy="17" rx="4.5" ry="1.8"/>
+    <ellipse cx="26" cy="32" rx="4.5" ry="1.8"/>
+    <ellipse cx="56" cy="31" rx="4" ry="1.8"/>
+    <ellipse cx="44" cy="47" rx="5" ry="2"/>
+    <ellipse cx="74" cy="49" rx="4" ry="1.8"/>
+  </g>
+</svg>

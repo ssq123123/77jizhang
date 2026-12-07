@@ -1,0 +1,1004 @@
+/* Theme 31 ("班乔寿司店营业日报") — Ultra-HD @3x Home & Sushi Counter Navigation Rebuild.
+   Every rule is strictly scoped under html[data-ledger-theme="theme-31"]; non-home pages in counter.css remain untouched. */
+
+html[data-ledger-theme="theme-31"],
+html[data-ledger-theme="theme-31"] #first-use {
+  --bu: min(.130208333vw, calc(var(--native-page-max-width, 560px) / 768));
+  --bancho-ink: #23180f;
+  --bancho-ink-soft: #4e3b29;
+  --bancho-muted: #6e5946;
+  --bancho-hinoki-light: #f8edd8;
+  --bancho-hinoki-mid: #eed7b1;
+  --bancho-hinoki-rim: #dfb883;
+  --bancho-cedar-dark: #8d5a30;
+  --bancho-salmon: #e8533c;
+  --bancho-header-art: url('../assets/home-bancho/bluehole-noren.webp');
+  --bancho-wood-grain:
+    repeating-linear-gradient(
+      90deg,
+      rgba(205, 160, 104, 0.11) 0px,
+      rgba(255, 248, 232, 0.14) 7px,
+      rgba(196, 149, 92, 0.08) 15px,
+      rgba(250, 238, 214, 0.12) 26px
+    ),
+    linear-gradient(180deg, #f8edd8 0%, #f5e6ca 48%, #f1dec0 100%);
+  /* Prevent theme-2 stylesheets from resolving counter.css's relative ../assets/hinoki.webp as a 404 */
+  --t2-canvas: var(--bancho-wood-grain);
+  --bancho-nav-h: max(54px, calc(104 * var(--bu)));
+  --budget-nav-clearance: calc(var(--bancho-nav-h) + 1.4rem);
+}
+
+/* ---------- 1. Top Scenic Blue Hole & Indigo Noren Header ---------- */
+html[data-ledger-theme="theme-31"] .tab-window.home-window {
+  --hub-wash: #f5e4c8;
+  --home-status-tint: rgba(8, 62, 114, 0.24);
+  background:
+    var(--home-status-scrim),
+    var(--bancho-header-art) center top / min(100%, var(--native-page-max-width, 560px)) auto no-repeat,
+    #f5e4c8;
+}
+
+html[data-ledger-theme="theme-31"] #home.service-home {
+  --hub-edge: calc(24 * var(--bu));
+  --hub-gap: calc(14 * var(--bu));
+  background: var(--bancho-wood-grain);
+  color: var(--bancho-ink);
+}
+
+html[data-ledger-theme="theme-31"] #home .bancho-ocean-noren {
+  display: block;
+  width: 100%;
+  block-size: calc(198 * var(--bu));
+  margin-top: calc(0px - var(--home-status-inset, 0px));
+  background: var(--bancho-header-art) center bottom / 100% auto no-repeat;
+  pointer-events: none;
+}
+
+/* ---------- 2. Hinoki Counter Search Tray & Hanging Cedar Plaques ---------- */
+html[data-ledger-theme="theme-31"] #home .hub-search-zone {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  gap: 0;
+  padding: calc(4 * var(--bu)) var(--hub-edge) calc(8 * var(--bu));
+  background:
+    /* Horizontal counter moulding ledge separating search tray from quick-rail frieze */
+    linear-gradient(
+      180deg,
+      rgba(241, 219, 185, 0.97) 0%,
+      #ecd1a6 calc(78 * var(--bu)),
+      #c69358 calc(80 * var(--bu)),
+      #f6e2be calc(84 * var(--bu)),
+      #dfb680 calc(87 * var(--bu)),
+      #d6a972 calc(122 * var(--bu)),
+      #cb9c63 100%
+    );
+  border-bottom: 1.5px solid #ad7d46;
+  box-shadow: 0 3px 8px rgba(84, 49, 16, 0.16);
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-search-capsule {
+  position: relative;
+  min-height: max(38px, calc(68 * var(--bu)));
+  padding: calc(7 * var(--bu)) calc(10 * var(--bu));
+  gap: calc(8 * var(--bu));
+  border: 1.5px solid #a87640;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #e7c493 0%, #dfb883 52%, #cca068 100%);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 248, 232, 0.82),
+    0 3px 6px rgba(76, 44, 15, 0.22);
+}
+
+/* Crisp #fffdf8 inner porcelain capsule inside recessed wooden rim */
+html[data-ledger-theme="theme-31"] #home .hub-search-capsule::before {
+  content: "";
+  position: absolute;
+  inset: calc(6 * var(--bu)) calc(7 * var(--bu));
+  border-radius: 999px;
+  border: 1px solid #cfa36d;
+  background: #fffdf8;
+  box-shadow: inset 0 1.5px 3px rgba(120, 82, 42, 0.14);
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-omni-icon,
+html[data-ledger-theme="theme-31"] #home .hub-rail-dot,
+html[data-ledger-theme="theme-31"] #home .hub-rail-face svg {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-omni-copy,
+html[data-ledger-theme="theme-31"] #home .hub-omni-copy b {
+  position: relative;
+  z-index: 1;
+  padding-inline-start: calc(16 * var(--bu));
+  color: #6b5846;
+  font-size: max(11.5px, calc(23.5 * var(--bu)));
+  font-weight: 560;
+  letter-spacing: -0.01em;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-omni-cta {
+  position: relative;
+  z-index: 1;
+  height: max(26px, calc(48 * var(--bu)));
+  margin-inline-end: calc(4 * var(--bu));
+  padding: 0 calc(24 * var(--bu));
+  border: 1px solid #c63b25;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f36a52 0%, #e8533c 55%, #d63f29 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 224, 214, 0.65),
+    0 2px 4px rgba(164, 50, 30, 0.28);
+  color: #ffffff;
+  font-size: max(11.5px, calc(23 * var(--bu)));
+  font-weight: 780;
+  letter-spacing: 0.02em;
+}
+
+/* Quick Rail: 3 Hanging Cedar Menu Plaques with Iron Rings */
+html[data-ledger-theme="theme-31"] #home .hub-quick-rail {
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: calc(8 * var(--bu));
+  margin-top: calc(4 * var(--bu));
+  padding: 0 calc(2 * var(--bu));
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-rail-label {
+  margin: 0 calc(2 * var(--bu)) calc(6 * var(--bu)) calc(4 * var(--bu));
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #20150c;
+  font-size: max(12.5px, calc(26 * var(--bu)));
+  font-weight: 850;
+  opacity: 1;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-rail-chip {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: max(28px, calc(54 * var(--bu)));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-rail-face {
+  justify-content: center;
+  width: 100%;
+  height: max(28px, calc(54 * var(--bu)));
+  padding: calc(10 * var(--bu)) calc(8 * var(--bu)) calc(2 * var(--bu));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-bancho/hanging-plaque.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: #22170e;
+  font-size: max(10.5px, calc(21 * var(--bu)));
+  font-weight: 760;
+  letter-spacing: -0.02em;
+}
+
+/* ---------- 3. Four Primary Services: Bevelled Hinoki Wood Trays (Label on Top!) ---------- */
+html[data-ledger-theme="theme-31"] #home .hub-primary {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: calc(13 * var(--bu));
+  padding: calc(8 * var(--bu)) var(--hub-edge) calc(4 * var(--bu));
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-primary .hub-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 0;
+  aspect-ratio: 170 / 156;
+  padding: calc(10 * var(--bu)) calc(6 * var(--bu)) calc(6 * var(--bu));
+  gap: 0;
+  border: 0;
+  border-radius: calc(26 * var(--bu));
+  background: transparent url('../assets/home-bancho/wood-tray.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-primary .hub-label {
+  order: -1;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #21160d;
+  font-size: max(12.5px, calc(25.5 * var(--bu)));
+  font-weight: 840;
+  line-height: 1.12;
+  letter-spacing: 0.01em;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-primary .hub-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 94%;
+  block-size: auto;
+  flex: 1 1 0;
+  min-height: 0;
+  background: none;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-primary .hub-icon img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 3px 4px rgba(82, 48, 16, 0.22));
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-badge:not([hidden]) {
+  z-index: 3;
+  top: calc(-6 * var(--bu));
+  left: auto;
+  right: calc(-4 * var(--bu));
+  min-width: max(16px, calc(28 * var(--bu)));
+  height: max(16px, calc(28 * var(--bu)));
+  padding: 0 calc(6 * var(--bu));
+  border: 1.5px solid #fffaf0;
+  background: linear-gradient(180deg, #f05f46, #cf3922);
+  color: #ffffff;
+  box-shadow: 0 2px 5px rgba(90, 32, 16, 0.35);
+}
+
+/* ---------- 4. Ten Secondary Services: Sushi Geta Serving Boards on Hinoki Counter ---------- */
+html[data-ledger-theme="theme-31"] #home .hub-body {
+  min-height: 0;
+  padding: calc(2 * var(--bu)) var(--hub-edge) var(--budget-nav-clearance);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-services {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: start;
+  column-gap: calc(8 * var(--bu));
+  row-gap: calc(4 * var(--bu));
+  margin: 0 calc(-4 * var(--bu)) calc(10 * var(--bu));
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-services .hub-service {
+  min-height: 0;
+  padding: 0;
+  gap: calc(1 * var(--bu));
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-services .hub-icon {
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 1 / 0.74;
+  background: none;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-services .hub-icon img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: contain;
+  transform: scale(1.06);
+  transform-origin: center bottom;
+  filter: drop-shadow(0 3px 4px rgba(88, 52, 18, 0.20));
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-services .hub-label {
+  color: #241910;
+  font-size: clamp(10px, calc(20.5 * var(--bu)), 13.5px);
+  font-weight: 760;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+/* ---------- 5. Monthly Budget Cockpit: Framed Hinoki Sushi Menu Board ---------- */
+html[data-ledger-theme="theme-31"] #home .hub-cockpit {
+  margin: 0 0 calc(9 * var(--bu));
+  border-radius: calc(20 * var(--bu));
+  box-shadow: none;
+  filter: none;
+}
+
+html[data-ledger-theme="theme-31"] #home #hub-month-budget,
+html[data-ledger-theme="theme-31"] #home .hub-cockpit[data-has-dock="false"] .hub-cockpit-stage,
+html[data-ledger-theme="theme-31"] #home .hub-cockpit-stage.is-over {
+  position: relative;
+  overflow: visible;
+  border: 1.5px solid #a87640;
+  border-radius: calc(20 * var(--bu));
+  background:
+    /* Cream inner menu paper inset at top + warm hinoki wood frame below */
+    linear-gradient(
+      180deg,
+      #e6c391 0%,
+      #deb67f calc(14 * var(--bu)),
+      #deb67f calc(100% - 92 * var(--bu)),
+      #e2bb86 calc(100% - 92 * var(--bu)),
+      #d1a36b 100%
+    );
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 248, 232, 0.85),
+    0 5px 12px rgba(88, 52, 18, 0.22);
+}
+
+/* Cream menu sheet recessed inside the upper portion of the hinoki menu board */
+html[data-ledger-theme="theme-31"] #home .hub-cockpit-stage::after {
+  content: "";
+  position: absolute;
+  inset: calc(9 * var(--bu)) calc(11 * var(--bu)) calc(88 * var(--bu));
+  border: 1.2px solid #c99c66;
+  border-radius: calc(12 * var(--bu));
+  background: linear-gradient(180deg, #fffefb 0%, #fcf5e7 100%);
+  box-shadow: inset 0 1px 0 #ffffff;
+  pointer-events: none;
+  z-index: 0;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-stage-btn {
+  position: relative;
+  z-index: 1;
+  padding: calc(15 * var(--bu)) calc(22 * var(--bu)) calc(10 * var(--bu));
+  color: var(--bancho-ink);
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-stage-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(8 * var(--bu));
+  margin-bottom: calc(8 * var(--bu));
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-eyebrow-left {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(10 * var(--bu));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-stage-title {
+  color: #1f160e;
+  font-size: max(13.5px, calc(28 * var(--bu)));
+  font-weight: 860;
+  letter-spacing: -0.01em;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-status-chip {
+  height: max(19px, calc(34 * var(--bu)));
+  padding: 0 calc(13 * var(--bu));
+  gap: calc(6 * var(--bu));
+  border-radius: 999px;
+  font-size: max(10px, calc(19.5 * var(--bu)));
+  font-weight: 720;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-status-chip.is-mint {
+  background: linear-gradient(180deg, #77b35b 0%, #58933e 100%);
+  border: 1px solid #4a7f33;
+  color: #ffffff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-status-chip.is-mint i {
+  width: max(6px, calc(11 * var(--bu)));
+  height: max(6px, calc(11 * var(--bu)));
+  border-radius: 50%;
+  background: #ffffff;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-status-chip.is-butter {
+  background: linear-gradient(180deg, #df9b32, #bd7818);
+  border: 1px solid #965b0c;
+  color: #fffdf7;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-status-chip.is-danger {
+  background: linear-gradient(180deg, #e3553d, #bd3620);
+  border: 1px solid #962614;
+  color: #ffffff;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-stage-total {
+  gap: calc(3 * var(--bu));
+  color: #362619;
+  font-size: max(11px, calc(22 * var(--bu)));
+  font-weight: 680;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-stage-total b {
+  color: #1f160e;
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-stage-total svg {
+  width: calc(20 * var(--bu));
+  height: calc(20 * var(--bu));
+  color: #543d28;
+}
+
+/* Cockpit Hero: Remaining Spend + Bancho & Dave Duo + Standing Wood Menu Sign */
+html[data-ledger-theme="theme-31"] #home .hub-cp-hero {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: calc(4 * var(--bu));
+  min-height: calc(98 * var(--bu));
+  margin-bottom: calc(6 * var(--bu));
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-hero-main {
+  flex: 0 1 auto;
+  min-width: 0;
+  padding-bottom: calc(10 * var(--bu));
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-hero-caption {
+  display: block;
+  margin-bottom: calc(4 * var(--bu));
+  color: #36271a;
+  font-size: max(11px, calc(22 * var(--bu)));
+  font-weight: 680;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-hero-figure {
+  color: #140e09;
+  line-height: 1;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-hero-figure .hub-fig-sym,
+html[data-ledger-theme="theme-31"] #home .hub-hero-figure .hub-fig-int {
+  margin: 0;
+  color: #140e09;
+  font-size: max(22px, calc(50 * var(--bu)));
+  font-weight: 900;
+  letter-spacing: -0.03em;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-hero-figure .hub-fig-dec {
+  margin: 0;
+  color: #140e09;
+  font-size: max(18px, calc(41 * var(--bu)));
+  font-weight: 860;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-hero-figure.is-long .hub-fig-sym,
+html[data-ledger-theme="theme-31"] #home .hub-hero-figure.is-long .hub-fig-int,
+html[data-ledger-theme="theme-31"] #home .hub-hero-figure.is-long .hub-fig-dec {
+  font-size: max(17px, calc(37 * var(--bu)));
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-hero-figure.is-danger .hub-fig-sym,
+html[data-ledger-theme="theme-31"] #home .hub-hero-figure.is-danger .hub-fig-int,
+html[data-ledger-theme="theme-31"] #home .hub-hero-figure.is-danger .hub-fig-dec {
+  color: #c9341d;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-safe-cluster {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  gap: calc(2 * var(--bu));
+  min-width: 0;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-clay-art,
+html[data-ledger-theme="theme-31"] #home .hub-unconf-art {
+  content: url('../assets/home-bancho/bancho-dave-duo.webp');
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-clay-art {
+  flex: 0 1 auto;
+  width: calc(206 * var(--bu));
+  height: auto;
+  aspect-ratio: 460 / 285;
+  margin: calc(-20 * var(--bu)) calc(-2 * var(--bu)) calc(-8 * var(--bu)) calc(-12 * var(--bu));
+  object-fit: contain;
+  filter: drop-shadow(0 2px 4px rgba(54, 32, 12, 0.20));
+}
+
+/* Standing Wooden Table Menu Sign ("今日安心花·滚存") */
+html[data-ledger-theme="theme-31"] #home .hub-safe-plinth {
+  position: relative;
+  flex: 0 0 auto;
+  min-width: calc(178 * var(--bu));
+  padding: calc(10 * var(--bu)) calc(14 * var(--bu)) calc(24 * var(--bu));
+  margin-bottom: calc(-7 * var(--bu));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-bancho/standing-sign.svg') center / 100% 100% no-repeat;
+  box-shadow: none;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-safe-top {
+  justify-content: center;
+  gap: 0;
+  margin-bottom: calc(2 * var(--bu));
+  color: #382719;
+  font-size: max(9.5px, calc(18.5 * var(--bu)));
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-safe-top em,
+html[data-ledger-theme="theme-31"] #home .hub-safe-top em.is-mint,
+html[data-ledger-theme="theme-31"] #home .hub-safe-top em.is-warn {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: inherit;
+  font-style: normal;
+  font-weight: inherit;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-safe-top em::before {
+  content: "·";
+  margin: 0 0.08em;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-safe-val {
+  justify-content: center;
+  color: #160f0a;
+  line-height: 1.05;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-safe-val .hub-fig-sym,
+html[data-ledger-theme="theme-31"] #home .hub-safe-val .hub-fig-int,
+html[data-ledger-theme="theme-31"] #home .hub-safe-val .hub-fig-dec {
+  margin: 0;
+  color: #160f0a;
+  font-size: max(13.5px, calc(28.5 * var(--bu)));
+  font-weight: 860;
+  letter-spacing: -0.02em;
+}
+
+/* Wasabi Grater Paddle Progress Track & Salmon Nigiri Pin */
+html[data-ledger-theme="theme-31"] #home .hub-ruler-ticks {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-ruler-block {
+  position: relative;
+  padding-top: calc(2 * var(--bu));
+}
+
+/* .hub-ruler-wrap spans ONLY the recessed trough so left:XX% on .hub-ruler-pin
+   matches width:XX% on .toy25-calendar-fill with 100% mathematical accuracy! */
+html[data-ledger-theme="theme-31"] #home .hub-ruler-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: max(27px, calc(52 * var(--bu)));
+  margin: 0 calc(8 * var(--bu)) calc(4 * var(--bu)) calc(172 * var(--bu));
+  padding: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-ruler-wrap::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(-180 * var(--bu));
+  right: calc(-18 * var(--bu));
+  background: transparent url('../assets/home-bancho/wasabi-paddle.svg') center / 100% 100% no-repeat;
+  pointer-events: none;
+  z-index: 0;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-ruler-track {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: max(13px, calc(25 * var(--bu)));
+  border: 0;
+  border-radius: calc(8 * var(--bu));
+  background: transparent;
+  box-shadow: none;
+  overflow: hidden;
+}
+
+/* Fresh grated-wasabi green progress fill */
+html[data-ledger-theme="theme-31"] #home .toy25-calendar-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  z-index: 1;
+  display: block !important;
+  border-radius: calc(8 * var(--bu));
+  background:
+    repeating-linear-gradient(
+      115deg,
+      rgba(225, 248, 152, 0.22) 0px,
+      rgba(225, 248, 152, 0.22) 4px,
+      rgba(82, 130, 34, 0.14) 4px,
+      rgba(82, 130, 34, 0.14) 9px
+    ),
+    linear-gradient(180deg, #b5dc64 0%, #86be43 52%, #5c9129 100%);
+  border: 1px solid #4d7b21;
+  box-shadow: inset 0 1.5px 0 rgba(242, 255, 196, 0.72);
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-ruler-burn {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  border-radius: calc(8 * var(--bu));
+  background: linear-gradient(180deg, #a7d456 0%, #76b037 55%, #518422 100%);
+  box-shadow: inset 0 1.5px 0 rgba(238, 255, 184, 0.65);
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-ruler-reserved {
+  z-index: 2;
+  background: repeating-linear-gradient(135deg, #74b8c8 0 3px, #b8e4ed 3px 6px);
+}
+
+/* Position pin directly at the right tip of the green grated-wasabi fill */
+html[data-ledger-theme="theme-31"] #home .hub-ruler-pin {
+  position: absolute;
+  z-index: 4;
+  top: 50%;
+  margin-left: 0;
+  transform: translate(-72%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+}
+
+/* Cute Salmon Nigiri Sushi sitting right above the '今日 XX%' label */
+html[data-ledger-theme="theme-31"] #home .hub-pin-dot {
+  order: -1;
+  width: max(28px, calc(54 * var(--bu)));
+  height: max(18px, calc(34 * var(--bu)));
+  margin: calc(-21 * var(--bu)) 0 calc(-3 * var(--bu));
+  border: 0;
+  border-radius: 0;
+  background: transparent url('../assets/home-bancho/nigiri-pin.svg') center / contain no-repeat;
+  box-shadow: none;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-pin-tag {
+  margin: 0;
+  padding: 0 calc(6 * var(--bu));
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #ffffff;
+  font-size: max(9.5px, calc(18.5 * var(--bu)));
+  font-weight: 800;
+  line-height: 1.1;
+  white-space: nowrap;
+  text-shadow: 0 1px 2px rgba(42, 68, 16, 0.95), 0 0 4px rgba(42, 68, 16, 0.85);
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-story-row {
+  justify-content: center;
+  gap: 0.1rem 0.28rem;
+  color: #261a10;
+  font-size: max(10.5px, calc(20.5 * var(--bu)));
+  font-weight: 680;
+  line-height: 1.25;
+  text-align: center;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-story-row b {
+  color: #1a110a;
+  font-weight: 820;
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-story-row small,
+html[data-ledger-theme="theme-31"] #home .hub-story-sep {
+  color: #463322;
+  font-size: inherit;
+}
+
+/* Unconfigured budget fallback */
+html[data-ledger-theme="theme-31"] #home .hub-stage-btn.is-unconfigured {
+  padding: calc(20 * var(--bu)) calc(24 * var(--bu)) calc(24 * var(--bu));
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-stage-btn.is-unconfigured ~ *,
+html[data-ledger-theme="theme-31"] #home .hub-cockpit-stage:has(.is-unconfigured)::after {
+  inset: calc(10 * var(--bu)) calc(12 * var(--bu));
+}
+
+html[data-ledger-theme="theme-31"] #home .hub-unconf-art {
+  width: calc(138 * var(--bu));
+  height: auto;
+}
+
+/* ---------- 6. Ongoing Accounts: Wooden Plaques & Menu Closing Slip ---------- */
+html[data-ledger-theme="theme-31"] #home .hub-cockpit-seam {
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-31"] #home.service-home .hub-channel {
+  margin: 0 0 calc(0px - var(--budget-nav-clearance));
+  padding: 0 0 calc(var(--budget-nav-clearance) + 1rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+/* Single-row Header + 5 Wooden Plaques matching mockup */
+html[data-ledger-theme="theme-31"] #home.service-home .hub-sticky-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(12 * var(--bu));
+  margin: 0 0 calc(8 * var(--bu));
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-31"] #home.service-home .hub-crown {
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 0;
+}
+
+html[data-ledger-theme="theme-31"] #home.service-home .hub-crown-title {
+  color: #1f150c;
+  font-size: max(14.5px, calc(30 * var(--bu)));
+  font-weight: 860;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-31"] #home.service-home .hub-live-pill,
+html[data-ledger-theme="theme-31"] #home.service-home .hub-crown-actions {
+  display: none;
+}
+
+html[data-ledger-theme="theme-31"] #home.service-home .hub-seg-bar {
+  flex: 1 1 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1.56fr;
+  gap: calc(8 * var(--bu));
+  min-width: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+html[data-ledger-theme="theme-31"] #home.service-home .hub-seg-btn {
+  min-width: 0;
+  min-height: max(25px, calc(44 * var(--bu)));
+  height: max(25px, calc(44 * var(--bu)));
+  padding: 0 calc(4 * var(--bu));
+  border: 1.4px solid #b58852;
+  border-radius: calc(7 * var(--bu));
+  background: linear-gradient(180deg, #f3dcb6 0%, #ead0a5 55%, #dec08e 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 249, 236, 0.82),
+    0 2px 3px rgba(84, 50, 18, 0.16);
+  color: #261a10;
+  font-size: max(10.5px, calc(21.5 * var(--bu)));
+  font-weight: 760;
+  white-space: nowrap;
+}
+
+html[data-ledger-theme="theme-31"] #home.service-home .hub-seg-btn[aria-pressed="true"] {
+  border-color: #5e3819;
+  background: linear-gradient(180deg, #9d683b 0%, #8d5a30 55%, #754822 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(235, 192, 146, 0.45),
+    0 2px 4px rgba(68, 38, 12, 0.28);
+  color: #fffaf2;
+  font-weight: 800;
+}
+
+html[data-ledger-theme="theme-31"] #home.service-home .hub-seg-btn i {
+  display: none;
+}
+
+/* Menu Closing Slip (#hub-feed::before) */
+html[data-ledger-theme="theme-31"] #home.service-home .hub-feed {
+  gap: calc(12 * var(--bu));
+}
+
+html[data-ledger-theme="theme-31"] #home.service-home .hub-feed::before {
+  content: "升级深海氧气瓶心愿 · 每日打烊准时盘点收支";
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: max(34px, calc(62 * var(--bu)));
+  padding: calc(10 * var(--bu)) calc(20 * var(--bu)) calc(10 * var(--bu)) calc(32 * var(--bu));
+  border: 1px solid #e2c9a4;
+  border-radius: calc(12 * var(--bu));
+  background:
+    linear-gradient(90deg, transparent calc(14 * var(--bu)), #c19462 calc(14 * var(--bu)), #c19462 calc(21 * var(--bu)), transparent calc(21 * var(--bu))) no-repeat,
+    linear-gradient(180deg, #fffefb 0%, #fbf5e9 100%);
+  background-size: 100% 72%, 100% 100%;
+  background-position: left center, center;
+  box-shadow: 0 3px 8px rgba(92, 56, 20, 0.10);
+  color: #23180f;
+  font-size: max(12px, calc(24.5 * var(--bu)));
+  font-weight: 780;
+  letter-spacing: 0.01em;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-31"] #home :is(.hub-spotlight, .hub-ed-sheet, .hub-gauge-card, .hub-stage-hero, .hub-empty-stage) {
+  border: 1px solid #dfc49d;
+  border-radius: calc(14 * var(--bu));
+  background: linear-gradient(180deg, #fffefb 0%, #faf2e3 100%);
+  box-shadow: 0 3px 10px rgba(92, 56, 20, 0.10);
+}
+
+/* ---------- 7. Hinoki Sushi Counter Bottom Navigation Dock ---------- */
+html[data-ledger-theme="theme-31"] #primary-navigation.budget-nav {
+  grid-template-columns: 1fr 1fr 1.18fr 1fr 1fr;
+  align-items: stretch;
+  width: min(100%, var(--native-page-max-width, 560px));
+  max-width: var(--native-page-max-width, 560px);
+  height: var(--bancho-nav-h);
+  left: 50%;
+  right: auto;
+  bottom: 0;
+  transform: translateX(-50%);
+  padding: 0 calc(8 * var(--bu));
+  overflow: visible;
+  contain: none;
+  border: 0;
+  border-top: 1.5px solid #b6854d;
+  border-radius: 0;
+  background:
+    repeating-linear-gradient(
+      0deg,
+      rgba(182, 130, 72, 0.09) 0px,
+      rgba(255, 244, 222, 0.12) 4px,
+      rgba(176, 124, 66, 0.07) 9px
+    ),
+    linear-gradient(180deg, #eed0a2 0%, #dfba84 42%, #cfa268 100%);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 246, 228, 0.85),
+    0 -4px 14px rgba(76, 45, 14, 0.20);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+html[data-ledger-theme="theme-31"] #primary-navigation.budget-nav:not([hidden]) {
+  display: grid;
+}
+
+html[data-ledger-theme="theme-31"] #primary-navigation .nav-item {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #281b10;
+}
+
+html[data-ledger-theme="theme-31"] #primary-navigation .nav-item[aria-current]::before,
+html[data-ledger-theme="theme-31"] #primary-navigation .nav-item .nav-face::before {
+  content: none !important;
+  display: none !important;
+}
+
+html[data-ledger-theme="theme-31"] #primary-navigation .nav-item .nav-face {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(2 * var(--bu));
+  width: 100%;
+  height: 100%;
+  padding: calc(4 * var(--bu)) 0 calc(7 * var(--bu));
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none !important;
+}
+
+html[data-ledger-theme="theme-31"] #primary-navigation .nav-face > svg {
+  display: block;
+  flex: none;
+  width: max(32px, calc(68 * var(--bu)));
+  height: max(30px, calc(62 * var(--bu)));
+  stroke: none;
+  fill: none;
+  filter: drop-shadow(0 2px 3px rgba(68, 39, 12, 0.26));
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-31"] #primary-navigation .nav-face > span,
+html[data-ledger-theme="theme-31"] #primary-navigation [aria-current="page"] .nav-face > span {
+  position: static;
+  display: block;
+  margin: 0;
+  opacity: 1;
+  clip-path: none;
+  color: #24180e;
+  font-size: max(11px, calc(22 * var(--bu)));
+  font-weight: 760;
+  line-height: 1.15;
+  pointer-events: none;
+}
+
+html[data-ledger-theme="theme-31"] #primary-navigation [aria-current="page"] .nav-face > span,
+html[data-ledger-theme="theme-31"] #primary-navigation #manual-add .nav-face > span {
+  color: #191008;
+  font-weight: 850;
+}
+
+html[data-ledger-theme="theme-31"] #primary-navigation #manual-add {
+  z-index: 2;
+  overflow: visible;
+}
+
+html[data-ledger-theme="theme-31"] #primary-navigation #manual-add .nav-face > svg {
+  width: max(46px, calc(96 * var(--bu)));
+  height: max(42px, calc(86 * var(--bu)));
+  margin-top: calc(-34 * var(--bu));
+  filter: drop-shadow(0 3px 6px rgba(68, 39, 12, 0.30));
+}
+
+/* ---------- 8. Narrow 320px Viewport Adaptations ---------- */
+@media (max-width: 375px) {
+  html[data-ledger-theme="theme-31"] #home.service-home .hub-sticky-head {
+    flex-wrap: wrap;
+    gap: calc(8 * var(--bu));
+  }
+  html[data-ledger-theme="theme-31"] #home.service-home .hub-seg-bar {
+    flex: 1 1 100%;
+  }
+}
+
+@media (max-width: 360px) {
+  html[data-ledger-theme="theme-31"] #home .hub-search-zone {
+    padding-inline: calc(16 * var(--bu));
+  }
+  html[data-ledger-theme="theme-31"] #home .hub-omni-cta {
+    padding-inline: calc(14 * var(--bu));
+  }
+  html[data-ledger-theme="theme-31"] #home .hub-rail-face {
+    padding-inline: calc(4 * var(--bu));
+    font-size: 10px;
+  }
+  html[data-ledger-theme="theme-31"] #home .hub-primary,
+  html[data-ledger-theme="theme-31"] #home .hub-body {
+    padding-inline: calc(16 * var(--bu));
+  }
+  html[data-ledger-theme="theme-31"] #home .hub-services .hub-label {
+    font-size: 10px;
+  }
+  html[data-ledger-theme="theme-31"] #home .hub-clay-art {
+    width: calc(150 * var(--bu));
+  }
+  html[data-ledger-theme="theme-31"] #home .hub-safe-plinth {
+    min-width: calc(148 * var(--bu));
+    padding-inline: calc(8 * var(--bu));
+  }
+  html[data-ledger-theme="theme-31"] #home .hub-ruler-wrap {
+    margin-left: calc(116 * var(--bu));
+  }
+  html[data-ledger-theme="theme-31"] #home .hub-ruler-wrap::before {
+    left: calc(-122 * var(--bu));
+  }
+}

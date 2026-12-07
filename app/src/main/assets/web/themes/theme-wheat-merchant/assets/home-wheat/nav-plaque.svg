@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 42" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="npPaper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdf4df"/>
+      <stop offset="55%" stop-color="#f2dec0"/>
+      <stop offset="100%" stop-color="#dfc08d"/>
+    </linearGradient>
+  </defs>
+  <path d="M12 3 H120 Q120 10 128 11 V31 Q120 32 120 39 H12 Q12 32 4 31 V11 Q12 10 12 3 Z" fill="url(#npPaper)" stroke="#381d0a" stroke-width="2.1" stroke-linejoin="round"/>
+  <path d="M16 7 H116 Q117 13 123 14 V28 Q117 29 116 35 H16 Q15 29 9 28 V14 Q15 13 16 7 Z" fill="none" stroke="#c89e62" stroke-width="1"/>
+</svg>

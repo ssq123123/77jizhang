@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="676" height="62" viewBox="0 0 676 62" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="miniTicket" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fdf1c0"/>
+      <stop offset="32%" stop-color="#ebd07e"/>
+      <stop offset="62%" stop-color="#fbf0bd"/>
+      <stop offset="100%" stop-color="#d4a748"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Scalloped miniature 24K Golden Ticket banner -->
+  <path d="
+    M 20,4 H 656
+    A 12,12 0 0,0 668,16
+    V 21 A 5,5 0 0,0 668,31
+    V 35 A 5,5 0 0,0 668,45
+    V 46
+    A 12,12 0 0,0 656,58
+    H 20
+    A 12,12 0 0,0 8,46
+    V 45 A 5,5 0 0,0 8,35
+    V 31 A 5,5 0 0,0 8,21
+    V 16
+    A 12,12 0 0,0 20,4 Z"
+    fill="url(#miniTicket)" stroke="#8b5e16" stroke-width="1.4" stroke-linejoin="round"/>
+
+  <!-- Inner engraved hairline -->
+  <rect x="16" y="9.5" width="644" height="43" rx="6" fill="none" stroke="#9e7022" stroke-width="0.95" stroke-opacity="0.72"/>
+  <rect x="18" y="11.5" width="640" height="39" rx="4.5" fill="none" stroke="#fff9d6" stroke-width="0.85" stroke-opacity="0.7"/>
+
+  <!-- Crisp Art-Deco / Baroque Corner Fan Ornaments (matching reference ticket corners) -->
+  <g stroke="#96681c" stroke-width="1.15" fill="none" stroke-linecap="round" opacity="0.76">
+    <!-- Top-Left & Bottom-Left Fans -->
+    <path d="M18,24 A15,15 0 0,0 33,10 M18,19 L36,12 M18,15 L26,10"/>
+    <path d="M18,38 A15,15 0 0,1 33,52 M18,43 L36,50 M18,47 L26,52"/>
+    <!-- Top-Right & Bottom-Right Fans -->
+    <path d="M658,24 A15,15 0 0,1 643,10 M658,19 L640,12 M658,15 L650,10"/>
+    <path d="M658,38 A15,15 0 0,0 643,52 M658,43 L640,50 M658,47 L650,52"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+#theme-list .pasture-catalog {
+  box-sizing:border-box; display:grid; grid-template-columns:minmax(0,1fr) minmax(5rem,33%); align-items:center; gap:.45rem;
+  position:relative; padding:.85rem 1.1rem; border:1px solid #c2d2af; border-radius:1.3rem; text-align:start;
+  background:linear-gradient(100deg,#fffdf5fa,#fffdf2ed 49%,#fff8e936 82%),#d5edfa url('assets/meadow.webp') center 57%/cover;
+  box-shadow:0 .14rem .35rem #49653a22; cursor:pointer;
+}
+.pasture-card-copy {display:grid;gap:.45rem;position:relative}
+.pasture-card-copy strong {font-size:1rem;line-height:1.4;color:#352e26}
+.pasture-card-copy b {display:inline-block;color:#326133;background:#e5f3ce;border:1px solid #bcd69e;border-radius:2em;font-size:.72rem;padding:.13em .65em}
+.pasture-card-copy [hidden] {display:none}.pasture-catalog>img {width:100%;height:4.8rem;object-fit:contain}
+.pasture-catalog:focus-visible {outline:2px solid #386e37}
+#theme-preview[data-preview-theme="theme-38"] {background:linear-gradient(#d5eeff,#fbfff7 50%,#edf3e6)}
+.pasture-38-dot {background:linear-gradient(140deg,#8bd0f9 0 35%,#9bc75c 36% 64%,#e86142 65%)}
+#t2-widget-wallpaper[data-preview-skin="grassland_pan"] :is(.t2-w-4x2,.t2-w-2x2) {
+  background:linear-gradient(110deg,#fffdf8fa 32%,#fffdf8e3 68%,#fffdf88c),url('assets/meadow.webp') center 62%/cover;
+  outline:1px dashed #bccb9e;outline-offset:-.25rem;
+}
+#t2-widget-wallpaper[data-preview-skin="grassland_pan"] .t2-w-plus-orb {
+  background:transparent url('assets/props/pan.webp') center/contain no-repeat;color:transparent;box-shadow:none;
+}
+#t2-widget-wallpaper[data-preview-skin="grassland_pan"] {--t2-heatmap-mint:#b3ce8f;--t2-heatmap-peach:#f1be83;--t2-heatmap-coral:#d26743}
+#t2-widget-wallpaper[data-preview-skin="grassland_pan"] .t2-w-quick-item img[src$="/dining.png"] {content:url('assets/category-icons/dining.png')}
+#t2-widget-wallpaper[data-preview-skin="grassland_pan"] .t2-w-quick-item img[src$="/coffee.png"] {content:url('assets/category-icons/coffee.png')}
+#t2-widget-wallpaper[data-preview-skin="grassland_pan"] .t2-w-quick-item img[src$="/metro.png"] {content:url('assets/category-icons/metro.png')}
+#t2-widget-wallpaper[data-preview-skin="grassland_pan"] .t2-w-quick-item img[src$="/online.png"] {content:url('assets/category-icons/online.png')}
